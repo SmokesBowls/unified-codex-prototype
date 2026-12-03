@@ -130,6 +130,57 @@ class CodexTests(unittest.TestCase):
         self.assertTrue(out["validation"]["ok"])
         self.assertEqual(out["content_sha256"], self.good["content_sha256"])
 
+    # --- Sheetsmith sheets (plugin optional: the compiler reads the plain note + layout JSON) ---
+    SHEET = ("---\nsheet-layout: Ob-Scene Character\n{fm}---\n\n## Identity\n\n```sheet\nname: Testa\nrole: scout\n```\n\n"
+             "## Vitality\n\n```sheet\ncurrent: 8\nmax: 10\n```\n\n## Body\n\n```sheet\nradius: {radius}\nheight: 1.8\n```\n\n"
+             "## Actions\n\n```sheet\nmove: yes\njump: no\n```\n\n## Temperament\n\n```sheet\naggression: 9\n```\n\n"
+             "## Backstory\n\nprose is not read\n")
+
+    def _sheet_vault(self, fm="", radius="0.4"):
+        v = self.vault()
+        d = os.path.join(v, "Sheetsmith layouts")
+        os.makedirs(d, exist_ok=True)
+        shutil.copy(os.path.join(ROOT, "codex_vault", "Sheetsmith layouts", "Ob-Scene Character.sheetsmith"), d)
+        with open(os.path.join(v, "Testa.md"), "w", encoding="utf-8") as fh:
+            fh.write(self.SHEET.format(fm=fm, radius=radius))
+        return v
+
+    def test_sheet_note_compiles_to_engine_named_properties(self):
+        out = compile_vault(self._sheet_vault(), self.ms_root)
+        self.assertTrue(out["validation"]["ok"], out["validation"]["errors"])
+        r = next(r for r in out["records"] if r["document_ref"]["path"] == "Testa.md")
+        self.assertEqual((r["record_ref"], r["category"], r["title"]), ("proposed.char.testa", "character", "Testa"))
+        p = r["properties"]
+        self.assertEqual((p["stats_max_hp"], p["stats_start_hp"], p["physical_collision_radius"], p["actions"]),
+                         (10, 8, 0.4, ["move"]))
+        self.assertEqual(p["physical_collision_radius_basis"], "design")
+
+    def test_sheet_and_frontmatter_cannot_both_declare_a_field(self):
+        errs = self.errors(self._sheet_vault(fm="physical_collision_radius: 0.5\n"))
+        self.assertTrue(any("both the sheet and frontmatter" in e for e in errs), errs)
+
+    def test_sheet_value_must_be_a_number(self):
+        errs = self.errors(self._sheet_vault(radius="wide"))
+        self.assertTrue(any("'wide' is not a number" in e for e in errs), errs)
+
+    def test_unmapped_sheet_layout_is_not_codex_content(self):
+        v = self.vault()
+        with open(os.path.join(v, "Goblin.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nsheet-layout: Starter 5e\n---\n\n## Hit points\n\n```sheet\nmax: 12\n```\n")
+        out = compile_vault(v, self.ms_root)
+        self.assertTrue(out["validation"]["ok"])
+        self.assertEqual(out["content_sha256"], self.good["content_sha256"])
+
+    def test_engain_entity_refuses_out_of_range_trait(self):
+        sys.path.insert(0, os.path.join(ROOT, "integration", "engain"))
+        from codex_to_engain import entity_from_record
+        out = compile_vault(self._sheet_vault(), self.ms_root)
+        r = next(r for r in out["records"] if r["document_ref"]["path"] == "Testa.md")
+        ent, refused, _ = entity_from_record(r)
+        self.assertEqual((ent["radius"], ent["health"], ent["max_health"]), (0.4, 8, 10))
+        self.assertNotIn("aggression", ent)
+        self.assertEqual(refused, ["aggression=9: must be 0..1"])
+
     # --- failure detection (mutation tests) ---
     def test_stale_source_is_detected_not_transferred(self):
         root = os.path.join(self.tmp, "ms_copy_stale")

@@ -1,0 +1,284 @@
+{
+	"name": "Ob-Scene Character",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "passport",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"fields": [
+				{
+					"key": "role",
+					"name": "Role"
+				},
+				{
+					"key": "archetype",
+					"name": "Archetype"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 6,
+				"height": 2
+			}
+		},
+		{
+			"id": "health",
+			"type": "pool",
+			"label": "Vitality",
+			"short": "HP",
+			"maxSource": "character",
+			"position": {
+				"col": 7,
+				"row": 1,
+				"width": 4,
+				"height": 1
+			}
+		},
+		{
+			"id": "load_allowed",
+			"type": "card",
+			"label": "Carrying capacity",
+			"key": "load_allowed",
+			"signed": false,
+			"hideNote": true,
+			"position": {
+				"col": 11,
+				"row": 1,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "solid",
+			"type": "track",
+			"label": "Solid",
+			"count": 1,
+			"sense": "progress",
+			"position": {
+				"col": 7,
+				"row": 2,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "allow_diagonal",
+			"type": "track",
+			"label": "Diagonal movement",
+			"count": 1,
+			"sense": "progress",
+			"position": {
+				"col": 9,
+				"row": 2,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "actions",
+			"type": "track",
+			"label": "Actions",
+			"count": 1,
+			"sense": "progress",
+			"rows": [
+				{
+					"key": "move",
+					"name": "Move"
+				},
+				{
+					"key": "jump",
+					"name": "Jump"
+				},
+				{
+					"key": "carry",
+					"name": "Carry"
+				}
+			],
+			"position": {
+				"col": 11,
+				"row": 2,
+				"width": 2,
+				"height": 2
+			}
+		},
+		{
+			"id": "body",
+			"type": "card-set",
+			"label": "Body",
+			"signed": false,
+			"entries": [
+				{
+					"key": "radius",
+					"name": "Collision radius"
+				},
+				{
+					"key": "height",
+					"name": "Collision height"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 4,
+				"height": 1
+			}
+		},
+		{
+			"id": "movement",
+			"type": "card-set",
+			"label": "Movement",
+			"signed": false,
+			"entries": [
+				{
+					"key": "step_distance",
+					"name": "Step distance"
+				},
+				{
+					"key": "move_duration",
+					"name": "Move duration (s)"
+				},
+				{
+					"key": "max_step_height",
+					"name": "Max step height"
+				}
+			],
+			"position": {
+				"col": 5,
+				"row": 3,
+				"width": 6,
+				"height": 1
+			}
+		},
+		{
+			"id": "senses",
+			"type": "card-set",
+			"label": "Senses",
+			"signed": false,
+			"entries": [
+				{
+					"key": "vision_range",
+					"name": "Vision range"
+				},
+				{
+					"key": "vision_fov",
+					"name": "Field of view (deg)"
+				},
+				{
+					"key": "vision_height",
+					"name": "Eye height"
+				},
+				{
+					"key": "hearing_range",
+					"name": "Hearing range"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 4,
+				"width": 12,
+				"height": 1
+			}
+		},
+		{
+			"id": "temperament",
+			"type": "card-set",
+			"label": "Temperament",
+			"signed": false,
+			"entries": [
+				{
+					"key": "aggression",
+					"name": "Aggression (0-1)"
+				},
+				{
+					"key": "caution",
+					"name": "Caution (0-1)"
+				},
+				{
+					"key": "persistence",
+					"name": "Persistence (0-1)"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 5,
+				"width": 6,
+				"height": 1
+			}
+		},
+		{
+			"id": "starting_items",
+			"type": "table",
+			"label": "Starting items",
+			"rowHeader": "Item",
+			"openRows": true,
+			"columns": [
+				{
+					"key": "Qty",
+					"type": "number",
+					"min": 0
+				},
+				{
+					"key": "Worn",
+					"type": "toggle"
+				}
+			],
+			"position": {
+				"col": 7,
+				"row": 5,
+				"width": 6,
+				"height": 3
+			}
+		},
+		{
+			"id": "knowledge",
+			"type": "rich-text",
+			"label": "Starting knowledge",
+			"position": {
+				"col": 1,
+				"row": 6,
+				"width": 6,
+				"height": 2
+			}
+		},
+		{
+			"id": "appearance",
+			"type": "rich-text",
+			"label": "Appearance",
+			"position": {
+				"col": 1,
+				"row": 8,
+				"width": 4,
+				"height": 3
+			}
+		},
+		{
+			"id": "traits",
+			"type": "rich-text",
+			"label": "Traits",
+			"position": {
+				"col": 5,
+				"row": 8,
+				"width": 4,
+				"height": 3
+			}
+		},
+		{
+			"id": "backstory",
+			"type": "rich-text",
+			"label": "Backstory",
+			"position": {
+				"col": 9,
+				"row": 8,
+				"width": 4,
+				"height": 3
+			}
+		}
+	]
+}

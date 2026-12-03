@@ -15,6 +15,7 @@ import re
 from . import evidence as ev
 from .model import BASIS, CATEGORIES, CONNECTED, ENTITY_CATEGORIES, LINK_FIELDS, SCOPES
 from .notes import LinkIndex, NoteError, links_in, read_vault
+from .sheet import sheet_properties
 
 CONTRACT = "codex.export.v0-prototype"
 # Asset references are asset identities, not engine paths: "<pack>:<path relative to the pack root>".
@@ -37,6 +38,14 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
     errors, warnings = [], []
     E = lambda n, m: errors.append(f"{n.path}: {m}")
     W = lambda n, m: warnings.append(f"{n.path}: {m}")
+
+    for n in notes:  # Sheetsmith sheets on a Codex-mapped layout become properties of their note
+        add, errs, warns = sheet_properties(vault, n)
+        n.props.update(add)
+        for m in errs:
+            E(n, m)
+        for m in warns:
+            W(n, m)
 
     recs = [n for n in notes if n.props.get("category")]
     by_id, by_path = {}, {}

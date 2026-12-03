@@ -1,0 +1,19 @@
+{
+  "name": "basic character sheet",
+  "description": "",
+  "createdAt": "2026-12-03T10:28:17.746Z",
+  "blocks": [
+    {
+      "id": "q633xh2b",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "Untitled character.md",
+      "promptFile": "tools/sheetsmith-populate.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "Goblin Test.md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}
