@@ -1,0 +1,18 @@
+# Nested third-party repositories (own git history; origins are not ours)
+pkm-assistant-upstream/
+pkm-assistant-harness/
+
+# Generated: python3 -m codex compile codex_vault --out out/codex_export.json
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local backups
+.checkpoints/
+
+# Plugin/app private data and installed builds (not Codex content)
+codex_vault/.pkm-assistant/
+codex_vault/.obsidian/plugins/
+codex_vault/.obsidian/workspace*.json
+codex_vault/.trash/

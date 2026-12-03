@@ -1,0 +1,145 @@
+views:
+  - type: cards
+    name: Characters
+    filters:
+      and:
+        - note.category == "character"
+    order:
+      - file.name
+      - species
+      - faction
+      - aliases
+      - asset_portrait
+  - type: table
+    name: Location hierarchy
+    filters:
+      and:
+        - note.category == "location"
+    groupBy:
+      property: parent
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - parent
+      - parent_basis
+      - mobile
+  - type: table
+    name: Environmental scenes
+    filters:
+      and:
+        - note.category == "environment"
+    groupBy:
+      property: location
+      direction: ASC
+    order:
+      - file.name
+      - location
+      - connects_to
+      - asset_scene
+  - type: table
+    name: Inventory
+    filters:
+      and:
+        - note.category == "object"
+    groupBy:
+      property: held_by
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - held_by
+      - located_at
+      - role_of
+  - type: table
+    name: Factions
+    filters:
+      and:
+        - note.category == "faction"
+    order:
+      - file.name
+      - leader
+      - connected_characters
+  - type: table
+    name: Faction members
+    filters:
+      and:
+        - note.category == "character"
+    groupBy:
+      property: faction
+      direction: ASC
+    order:
+      - file.name
+      - faction
+      - faction_basis
+  - type: table
+    name: Events
+    filters:
+      and:
+        - note.category == "event"
+    order:
+      - file.name
+      - participants
+      - locations
+      - environments
+      - objects_involved
+      - state_changes
+  - type: table
+    name: World facts vs design
+    filters:
+      and:
+        - note.category == "assertion"
+    groupBy:
+      property: basis
+      direction: ASC
+    order:
+      - subject
+      - predicate
+      - value
+      - value_ref
+      - canon_status
+      - time_from
+  - type: table
+    name: Evidence
+    filters:
+      and:
+        - note.category == "assertion"
+    order:
+      - subject
+      - predicate
+      - evidence
+  - type: table
+    name: Display (design)
+    filters:
+      and:
+        - note.category == "display"
+    order:
+      - file.name
+      - presents
+      - presentation
+      - presentation_decision
+  - type: table
+    name: Asset slots
+    filters:
+      or:
+        - note.category == "character"
+        - note.category == "object"
+        - note.category == "environment"
+    order:
+      - file.name
+      - category
+      - asset_model
+      - asset_portrait
+      - asset_scene
+  - type: table
+    name: Facts linked to this note
+    filters:
+      and:
+        - note.category == "assertion"
+        - file.hasLink(this.file)
+    order:
+      - predicate
+      - value
+      - value_ref
+      - basis
+      - time_from

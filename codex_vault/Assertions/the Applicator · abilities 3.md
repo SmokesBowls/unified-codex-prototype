@@ -1,0 +1,26 @@
+---
+id: proposed.char.applicator#abilities[2]
+category: assertion
+title: the Applicator · abilities 3
+subject: '[[the Applicator]]'
+predicate: abilities
+value: navigation by extrapolating schematics
+value_ref: null
+basis: world_fact
+canon_status: proposed
+time_from: null
+time_to: null
+epistemic: unassessed
+perspective: unassessed
+branch: unassessed
+evidence:
+- book_06_the_ragnarok/030_ummade_army.md@89feff8f1868610ae49c1d76ec90b4f62601542dc5b8ac5dd6d9748f1d59fa40#L856
+origin: ch030-downloads-registry
+confirmed_by: null
+confirmed_at: null
+confirmed_hash: null
+codex_generated: true
+---
+# the Applicator — abilities
+
+> 030_ummade_army.md L856: *According to schematics I'm extrapolating from architectural cues,* the Applicator projected while guiding navigation through maze of corridors, *command systems should be centralized. Upper sections. Requires ascending approximately fifteen miles through structure designed to resist exactly this k
