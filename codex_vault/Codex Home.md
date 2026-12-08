@@ -5,7 +5,9 @@ Manuscript evidence comes only from EngAIn's active vault (Downloads testing cop
 
 - **World fact** (`basis: world_fact`): stated by the manuscript, with hash-bound evidence.
 - **Design** (`basis: design`): Game Bible / author decisions. Never canon by itself.
-- Environmental scene = physical area · Event = what happens · Display = how it is shown.
+- Environmental scene = physical area · Event = what happens.
+- Game blueprint = game design and progression (Play Game). Explore blueprint = a choreographed, non-playable
+  scene about one subject (Explore World). Both use the same assets.
 
 ## Characters
 ![[Codex.base#Characters]]
@@ -28,8 +30,11 @@ Manuscript evidence comes only from EngAIn's active vault (Downloads testing cop
 ## World facts vs design
 ![[Codex.base#World facts vs design]]
 
-## Display design
-![[Codex.base#Display (design)]]
+## Game blueprints
+![[Codex.base#Game blueprints]]
+
+## Explore blueprints
+![[Codex.base#Explore blueprints]]
 
 ## Asset slots
 ![[Codex.base#Asset slots]]

@@ -1,0 +1,48 @@
+<!-- scene: The Infiltration, manuscript 030_ummade_army.md L828-949, 10618 chars. qwen3:8b: 28s, prompt_tokens=2074 output_tokens=1352 -->
+- character: Geralt  
+- character: Jin  
+- character: Zaron  
+- group: Five  
+- faction: Anunnaki  
+- location: cargo bay  
+- location: command center  
+- object: transport beam platform  
+- ability: telekinetic force  
+- ability: creative fire  
+- event: infiltration  
+- concept: rematerialization  
+- concept: stealth phase  
+- concept: unauthorized access  
+- concept: command systems  
+- concept: override protocols  
+- entity: Applicator  
+- group: Anunnaki soldiers  
+- concept: cosmic order  
+- concept: unauthorized access  
+- concept: security mobilization  
+- concept: resistance  
+- concept: infiltration force  
+- concept: sabotage  
+- concept: false signatures  
+- concept: chokepoints  
+- concept: ambush  
+- concept: vertical spaces  
+- concept: fortified position  
+- concept: cosmic order  
+- concept: unauthorized access  
+- concept: command systems  
+- concept: override protocols  
+- concept: security forces  
+- concept: defensive stance  
+- concept: tactical stealth  
+- concept: creative assertion  
+- concept: mechanical function  
+- concept: cosmic order  
+- concept: unauthorized access  
+- concept: command systems  
+- concept: override protocols  
+- concept: security forces  
+- concept: defensive stance  
+- concept: tactical stealth  
+- concept: creative assertion  
+- concept: mechanical function

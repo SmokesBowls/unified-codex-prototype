@@ -61,7 +61,7 @@ def edit_properties(note_path: str, edits: dict) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--godot-project", default="/mnt/data-drive/godot-dream-codex-binding")
+    ap.add_argument("--godot-project", default="/mnt/data-drive/Ob-Scene-EngAIn/godot-dream-codex-binding")
     ap.add_argument("--godot", default="godot")
     a = ap.parse_args()
     out_dir = os.path.join(ROOT, "out", "workflow")

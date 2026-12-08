@@ -13,7 +13,8 @@ import os
 import re
 
 from . import evidence as ev
-from .model import BASIS, CATEGORIES, CONNECTED, ENTITY_CATEGORIES, LINK_FIELDS, SCOPES
+from .model import (BASIS, BLUEPRINTS, CATEGORIES, CONNECTED, ENTITY_CATEGORIES, LINK_FIELDS, RECORD_META, SCOPES,
+                    admitted)
 from .notes import LinkIndex, NoteError, links_in, read_vault
 from .sheet import sheet_properties
 
@@ -27,10 +28,15 @@ def is_asset_slot(key: str) -> bool:
     return key.startswith("asset_") and not key.endswith(ASSET_META)
 
 
-def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: dict | None = None) -> dict:
+def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: dict | None = None,
+                  temporary_packs: set | None = None) -> dict:
     """asset_packs: {pack name: directory}. Assigned asset references in a registered pack must exist there;
-    references to unregistered packs are reported as unverified warnings."""
+    references to unregistered packs are reported as unverified warnings.
+    temporary_packs: names of registered packs whose assets are stand-ins; uses of them are reported as temporary."""
     asset_packs = dict(asset_packs or {})
+    temporary_packs = set(temporary_packs or ())
+    if temporary_packs - set(asset_packs):
+        raise ValueError(f"temporary packs not registered: {sorted(temporary_packs - set(asset_packs))}")
     root, resolved_via = ev.resolve_manuscript_root(manuscript_root)
     ms = ev.Manuscript(root)
     notes = read_vault(vault)
@@ -47,7 +53,8 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
         for m in warns:
             W(n, m)
 
-    recs = [n for n in notes if n.props.get("category")]
+    recs = [n for n in notes if n.props.get("category") and admitted(n.path)]
+    not_admitted = sorted(n.path for n in notes if n.props.get("category") and not admitted(n.path))
     by_id, by_path = {}, {}
     for n in recs:
         p = n.props
@@ -133,8 +140,10 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
             rec["evidence"]["assertion"] = evs
             assertions.append(rec)
         else:
-            if cat in ("display", "environment") and p.get("basis") != "design":
+            if (cat in BLUEPRINTS or cat in ("environment", "explore_defaults")) and p.get("basis") != "design":
                 E(n, f"{cat} records are design (basis: design), never world facts")
+            if cat == "explore_blueprint" and not p.get("subject"):
+                E(n, "explore_blueprint needs a subject (the record the camera stays on)")
             records.append(rec)
 
     # ---- derived views (relations are stored once; inverses are derived here) ----
@@ -174,7 +183,12 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
                        "participants": prop(e, "participants") or [], "locations": prop(e, "locations") or [],
                        "environments": prop(e, "environments") or [], "objects": prop(e, "objects_involved") or [],
                        "state_changes": prop(e, "state_changes") or [],
-                       "displays": [d["record_ref"] for d in cats("display") if prop(d, "presents") == e["record_ref"]]})
+                       "game_blueprints": [d["record_ref"] for d in cats("game_blueprint")
+                                           if prop(d, "presents") == e["record_ref"]]})
+    explore = collections.defaultdict(list)   # subject -> its explore blueprints (what Explore World can play)
+    for b in cats("explore_blueprint"):
+        if prop(b, "subject"):
+            explore[prop(b, "subject")].append(b["record_ref"])
     facts_by_subject = collections.defaultdict(lambda: {"world_fact": 0, "design": 0, "unknown": 0, "registry_structure": 0})
     for a in assertions:
         if prop(a, "subject") is None:          # subject failed to resolve; already reported as an error
@@ -202,6 +216,8 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
     if unassigned:
         warnings.append(f"{len(unassigned)} asset references unassigned (design work outstanding)")
 
+    explore_readiness = readiness(records, R, assets, temporary_packs, errors)
+
     # Godex compatibility: connected_* lists must match the links the record actually has
     for r in records:
         expect = collections.defaultdict(set)
@@ -226,15 +242,77 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
         "contract": CONTRACT,
         "manuscript": {"root": root, "resolved_via": resolved_via},
         "asset_packs": asset_packs,
+        "temporary_asset_packs": sorted(temporary_packs),
         "counts": dict(collections.Counter(r["category"] for r in records + assertions)),
         "records": records,
         "assertions": assertions,
         "views": {"location_tree": location_tree, "inventory": dict(inventory), "faction_members": dict(members),
                   "events": events, "facts_by_subject": dict(facts_by_subject), "assets": assets,
-                  "unassigned_assets": unassigned},
-        "validation": {"ok": not errors, "errors": errors, "warnings": warnings,
+                  "unassigned_assets": unassigned, "explore_blueprints": dict(explore),
+                  "explore_readiness": explore_readiness},
+        "validation": {"ok": not errors, "errors": errors, "warnings": warnings, "not_admitted": not_admitted,
                        "evidence_status": dict(ev_status)},
     }
     body = json.dumps({k: v for k, v in out.items() if k != "validation"}, sort_keys=True, ensure_ascii=False)
     out["content_sha256"] = hashlib.sha256(body.encode()).hexdigest()
+    return out
+
+
+def readiness(records: list, R: dict, assets: dict, temporary_packs: set, errors: list) -> dict:
+    """Per explore blueprint: can Explore World play it, and if not, what is missing.
+
+    status  ready            every linked record exists and every required asset slot is assigned
+            ready_temporary  as ready, but at least one assigned asset comes from a temporary pack
+            blocked          `reasons` says what is missing; nothing is ever substituted
+    effective: the explore_defaults settings with the blueprint's own values on top.
+    """
+    defaults = [r for r in records if r["category"] == "explore_defaults"]
+    if len(defaults) > 1:
+        errors.append("more than one explore_defaults note: " + ", ".join(r["document_ref"]["path"] for r in defaults))
+    settings = {k: v for k, v in (defaults[0]["properties"] if defaults else {}).items()
+                if k not in RECORD_META and not k.startswith("connected_")}
+    out = {}
+    for b in (r for r in records if r["category"] == "explore_blueprint"):
+        p = b["properties"]
+        effective = {k: v if p.get(k) is None else p[k] for k, v in settings.items()}
+        optional = set(effective.get("optional_asset_slots") or [])
+        reasons, temporary, linked = [], [], []
+
+        def need(value, what):
+            for v in value if isinstance(value, list) else [value]:
+                if v in (None, ""):
+                    continue
+                if isinstance(v, str) and v in R:
+                    linked.append(R[v])
+                else:  # a plain name: the author wrote it, but no record exists to load
+                    reasons.append(f"{what} {v}: no Codex record")
+
+        need(p.get("subject"), "subject")
+        need(p.get("place"), "place")
+        need(p.get("environments"), "environment")
+        need(p.get("cast"), "cast")
+        need(p.get("props"), "prop")
+        envs = [r for r in linked if r["category"] == "environment"]
+        for place in (R.get(p.get("place")),):
+            if place and place["category"] == "location":
+                envs += [r for r in records if r["category"] == "environment"
+                         and r["properties"].get("location") == place["record_ref"]]
+        if not envs:
+            reasons.append("environment not assigned")
+        seen = set()
+        for r in linked + envs:
+            if r["record_ref"] in seen or r["category"] == "location":
+                continue  # a location is loaded through its environments
+            seen.add(r["record_ref"])
+            slots = {k: v for k, v in assets.get(r["record_ref"], {}).items() if k not in optional}
+            if not slots:
+                reasons.append(f"{r['title']}: no asset slots")
+            for k, v in sorted(slots.items()):
+                if not v:
+                    reasons.append(f"{r['title']}: {k} not assigned")
+                elif str(v).split(":", 1)[0] in temporary_packs:
+                    temporary.append(f"{r['title']}: {k} = {v}")
+        status = "blocked" if reasons else ("ready_temporary" if temporary else "ready")
+        out[b["record_ref"]] = {"status": status, "reasons": reasons, "temporary_assets": temporary,
+                                "environments": sorted({e["record_ref"] for e in envs}), "effective": effective}
     return out

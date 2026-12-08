@@ -45,6 +45,7 @@ source_chapters:
 - '030'
 aliases:
 - Ragnarok
+- Host
 connected_characters:
 - '[[Mika]]'
 - '[[Oreck]]'

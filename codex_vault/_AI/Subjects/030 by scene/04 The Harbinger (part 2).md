@@ -1,0 +1,26 @@
+<!-- scene: The Harbinger (part 2), manuscript 030_ummade_army.md L250-361, 7033 chars. qwen3:8b: 77s, prompt_tokens=1605 output_tokens=3766 -->
+- character: Geralt  
+- character: Jin  
+- character: Zaron  
+- character: the Applicator  
+- group: The Five  
+- group: Two hundred forty-nine people  
+- location: Compound  
+- faction: Anunnaki  
+- object: Cyborg weapon  
+- entity: Xal'Zirith  
+- entity: Void  
+- concept: Erasure  
+- concept: Creative fire  
+- concept: Liberation movement  
+- concept: Guerrilla force  
+- concept: Witness  
+- concept: Memory  
+- concept: Burden  
+- concept: Ragnarok  
+- concept: Entropy  
+- concept: Victories that looked like defeats  
+- event: War for Earth's liberation  
+- event: Eighty-five years of war  
+- event: Decades of fighting empire  
+- event: Battles won and lost

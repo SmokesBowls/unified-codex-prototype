@@ -2,7 +2,11 @@
 id: proposed.faction.liberation_movement
 category: faction
 title: Liberation movement (Geralt's)
-codex_generated: true
+codex_generated: false
+aliases:
+- Legion
+- the Legion
+- Shattered Legion
 summary: null
 chapter: '030'
 tags:

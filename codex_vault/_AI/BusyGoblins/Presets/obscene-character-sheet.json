@@ -1,0 +1,19 @@
+{
+  "name": "ob-scene character sheet",
+  "description": "One character evidence profile -> one Ob-Scene Character sheet note. Model is set in tools/obscene-populate.md frontmatter.",
+  "createdAt": "2026-12-04T00:00:00.000Z",
+  "blocks": [
+    {
+      "id": "obscene01",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/Geralt profile (23-34).md",
+      "promptFile": "tools/obscene-populate.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Geralt (goblin).md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}

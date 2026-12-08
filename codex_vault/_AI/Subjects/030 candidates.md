@@ -1,0 +1,27 @@
+- character: Geralt  
+- character: Ragnarok  
+- character: Dren  
+- character: Jin  
+- character: Kael  
+- character: Tess  
+- character: Vale  
+- character: Ren  
+- character: Xal'Zirith  
+- group: Five  
+- faction: Anunnaki  
+- location: Compound 1  
+- location: Compound 2  
+- location: Compound 3  
+- location: Compound 4  
+- location: Crescent Mountains  
+- location: Earth  
+- region: Crescent Mountains  
+- object: Dragon Mail Armor  
+- object: Stolen Anunnaki Access Key  
+- ability: Creative Fire Manifestation  
+- ability: Telekinetic Manipulation  
+- ability: Direct Interface Computational Override  
+- concept: Aeon Keeper  
+- concept: Zaron  
+- concept: Applicator  
+- event: Conceptual unmaking

@@ -33,7 +33,8 @@ CHAPTER = "book_06_the_ragnarok/030_ummade_army.md"
 BIBLE_DIR = "game_sequence_from_editorial_vault_not_downloads_vault"
 ORIGIN = "ch030-downloads-registry"
 FOLDER = {"character": "Characters", "location": "Locations", "object": "Objects", "faction": "Factions",
-          "event": "Events", "environment": "Environments", "display": "Display", "assertion": "Assertions"}
+          "event": "Events", "environment": "Environments", "game_blueprint": "Game Blueprints", "explore_blueprint": "Explore Blueprints",
+          "assertion": "Assertions"}
 BASIS = {"book": "world_fact", "design": "design", "unknown": "unknown"}
 CANON = {"world_fact": "proposed", "design": "design_decision", "unknown": "unassessed", "registry_structure": "unassessed"}
 
@@ -287,13 +288,13 @@ class Importer:
         bible = (e.get("gameplay_direction") or {}).get("bible")
         if bible:
             refs = self.evid(bible.get("src"))
-            self.new_note(f"{e['id']}#gameplay_direction.bible", "display", f"Display · {n['title']}", {
+            self.new_note(f"{e['id']}#gameplay_direction.bible", "game_blueprint", f"Game Blueprint · {n['title']}", {
                 "presents": f"[[{n['title']}]]", "environments": p["environments"],
                 "presentation": bible.get("v"), "presentation_decision": e.get("presentation_decision", "undecided"),
                 "mode": None, "camera": None, "render_target": None,
                 "basis": "design", "canon_status": "design_decision", "design_evidence": refs,
-                "record_origin": ORIGIN, "tags": ["codex/display"]},
-                body="# Display design (not world truth)\n\n" + self.quote_body(refs))
+                "record_origin": ORIGIN, "tags": ["codex/game_blueprint"]},
+                body="# Game blueprint (design, not world truth)\n\n" + self.quote_body(refs))
         n["body"] = f"# {n['title']}\n\n" + (self.quote_body(p.get("summary_evidence", [])) if p.get("summary_evidence") else "")
 
     def notes_by_title(self, title):
@@ -316,7 +317,7 @@ class Importer:
             "segmentation_note": "Prototype default: one environmental scene per location an event uses. A location may "
                                  "hold many environmental scenes; splitting space into presentable areas is a design decision."},
             body=f"# Environmental scene in {self.title_of(loc_id)}\n\nPhysical area only. What happens here lives in events; "
-                 "how it is shown lives in display notes.")
+                 "how it is shown lives in blueprints.")
 
     def connected(self):
         title_to_id = {n["title"]: rid for rid, n in self.notes.items()}

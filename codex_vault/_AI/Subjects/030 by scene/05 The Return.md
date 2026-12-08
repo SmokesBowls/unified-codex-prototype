@@ -1,0 +1,16 @@
+<!-- scene: The Return, manuscript 030_ummade_army.md L362-509, 11661 chars. qwen3:8b: 80s, prompt_tokens=2437 output_tokens=1290 -->
+- character: Geralt  
+- group: Five  
+- character: Mika  
+- character: Oreck  
+- character: Dren  
+- location: compound  
+- entity: Xal'Zirith  
+- entity: Harbinger  
+- entity: Applicator  
+- entity: Zaron  
+- concept: conceptual assault  
+- concept: unmaking  
+- concept: reality alteration  
+- concept: memory manipulation  
+- concept: retroactive unmaking

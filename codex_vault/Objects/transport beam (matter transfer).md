@@ -2,7 +2,10 @@
 id: proposed.obj.transport_beam
 category: object
 title: transport beam (matter transfer)
-codex_generated: true
+codex_generated: false
+aliases:
+- transport beam
+- transport beams
 summary: null
 chapter: '030'
 tags:

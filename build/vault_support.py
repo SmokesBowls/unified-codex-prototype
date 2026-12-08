@@ -20,7 +20,8 @@ TYPES = {
     "environments": LIST, "objects_involved": LIST, "prerequisites": LIST, "consequences": LIST, "state_changes": LIST,
     "connected_characters": LIST, "connected_locations": LIST, "connected_artifacts": LIST, "connected_factions": LIST,
     "dialogue_triggers": LIST, "structures": LIST, "entrances": LIST, "connects_to": LIST, "source_chapters": LIST,
-    "levels_skipped": LIST, "stats_max_hp": "number", "stats_max_mp": "number",
+    "levels_skipped": LIST, "cast": LIST, "props": LIST, "effects": LIST,
+    "optional_asset_slots": LIST, "stats_max_hp": "number", "stats_max_mp": "number",
 }
 
 COMMON = """id:
@@ -116,13 +117,23 @@ leader:
 leader_basis: unknown
 leader_evidence: []
 """,
-    "Display": COMMON.format(cat="display") + """presents:
+    "Game Blueprint": COMMON.format(cat="game_blueprint") + """presents:
 environments: []
 presentation:
 presentation_decision: undecided
 mode:
 camera:
 render_target:
+basis: design
+canon_status: design_decision
+design_evidence: []
+""",
+    "Explore Blueprint": COMMON.format(cat="explore_blueprint") + """subject:
+place:
+environments: []
+cast: []
+props: []
+effects: []
 basis: design
 canon_status: design_decision
 design_evidence: []
@@ -275,15 +286,25 @@ BASE = """views:
       - predicate
       - evidence
   - type: table
-    name: Display (design)
+    name: Game blueprints
     filters:
       and:
-        - note.category == "display"
+        - note.category == "game_blueprint"
     order:
       - file.name
       - presents
       - presentation
       - presentation_decision
+  - type: table
+    name: Explore blueprints
+    filters:
+      and:
+        - note.category == "explore_blueprint"
+    order:
+      - file.name
+      - subject
+      - environments
+      - cast
   - type: table
     name: Asset slots
     filters:
@@ -318,7 +339,9 @@ Manuscript evidence comes only from EngAIn's active vault (Downloads testing cop
 
 - **World fact** (`basis: world_fact`): stated by the manuscript, with hash-bound evidence.
 - **Design** (`basis: design`): Game Bible / author decisions. Never canon by itself.
-- Environmental scene = physical area · Event = what happens · Display = how it is shown.
+- Environmental scene = physical area · Event = what happens.
+- Game blueprint = game design and progression (Play Game). Explore blueprint = a choreographed, non-playable
+  scene about one subject (Explore World). Both use the same assets.
 
 ## Characters
 ![[Codex.base#Characters]]
@@ -341,8 +364,11 @@ Manuscript evidence comes only from EngAIn's active vault (Downloads testing cop
 ## World facts vs design
 ![[Codex.base#World facts vs design]]
 
-## Display design
-![[Codex.base#Display (design)]]
+## Game blueprints
+![[Codex.base#Game blueprints]]
+
+## Explore blueprints
+![[Codex.base#Explore blueprints]]
 
 ## Asset slots
 ![[Codex.base#Asset slots]]

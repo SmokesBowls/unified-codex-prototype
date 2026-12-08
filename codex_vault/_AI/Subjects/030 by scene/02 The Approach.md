@@ -1,0 +1,17 @@
+<!-- scene: The Approach, manuscript 030_ummade_army.md L75-140, 4420 chars. qwen3:8b: 42s, prompt_tokens=1053 output_tokens=1830 -->
+- location: third compound  
+- region: desert region  
+- group: The Five  
+- character: Jin  
+- entity: Applicator  
+- character: Zaron  
+- location: compound  
+- group: assault teams  
+- object: bioluminescent markers  
+- group: warriors  
+- faction: Anunnaki  
+- concept: energy signatures  
+- concept: conceptual reality-manipulation  
+- concept: darkness  
+- entity: It  
+- group: slaves

@@ -1,0 +1,16 @@
+<!-- scene: The Override, manuscript 030_ummade_army.md L950-1061, 10062 chars. qwen3:8b: 40s, prompt_tokens=1985 output_tokens=1960 -->
+- character: Geralt  
+- entity: Applicator  
+- character: Zaron  
+- group: Anunnaki  
+- group: security forces  
+- location: crescent mountains  
+- location: vessel  
+- object: piloting interface  
+- object: Applicator's interface  
+- event: override  
+- event: crash  
+- event: vessel movement towards mountains  
+- event: forced override  
+- concept: Ragnarok designation  
+- concept: cosmic order being negotiable

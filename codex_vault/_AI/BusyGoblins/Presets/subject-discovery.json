@@ -1,0 +1,19 @@
+{
+  "name": "subject discovery",
+  "description": "Stage 1: list the subjects a NotebookLM chapter file names, one '- type: Name' per line. Output feeds build/create_subject_stubs.py. Model is set in tools/subject-discovery.md.",
+  "createdAt": "2026-12-05T00:00:00.000Z",
+  "blocks": [
+    {
+      "id": "subjects01",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "codex/chapter/chapter 29.md",
+      "promptFile": "tools/subject-discovery.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/Subjects/030 candidates.md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}

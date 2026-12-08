@@ -2,7 +2,9 @@
 id: proposed.loc.desert_region
 category: location
 title: desert_region
-codex_generated: true
+codex_generated: false
+aliases:
+- desert region
 summary: null
 chapter: '030'
 tags:

@@ -2,7 +2,9 @@
 id: proposed.obj.access_key
 category: object
 title: stolen Anunnaki access key (vessel credentials)
-codex_generated: true
+codex_generated: false
+aliases:
+- access key
 summary: null
 chapter: '030'
 tags:

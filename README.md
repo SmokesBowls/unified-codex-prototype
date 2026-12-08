@@ -11,7 +11,7 @@
 ## Use it
 
 ```bash
-cd /mnt/data-drive/unified-codex-prototype
+cd /mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype
 
 # validate + compile the vault to JSON (Obsidian not needed or running)
 python3 -m codex compile codex_vault --out out/codex_export.json
@@ -25,10 +25,21 @@ python3 -m pytest -q -p no:cacheprovider tests
 
 # regenerate the vault from the registry dataset (deletes only notes marked codex_generated: true)
 python3 build/import_registry.py /mnt/data-drive/EngAIn_Recovery/CH030_WORLD_REGISTRIES_DOWNLOADS codex_vault --replace-generated
+
+# linked reading copy of a chapter: same text, entry names become [[links]]; manuscript is only read.
+# Overwrites the output file; prints mentions per entry, entries never matched, and unlinked capitalised words.
+python3 build/link_reading_copy.py /home/mytruelove/Downloads/obsidianburdenNov25/book_06_the_ragnarok/030_ummade_army.md codex_vault codex_vault/Reading/030_ummade_army.md
+
+# Stage 1 subject stubs. Discovery is the goblin preset "subject discovery" (tools/subject-discovery.md -> _AI/Subjects/<ch> candidates.md).
+# This creates near-empty notes for new subjects only (subject_type, not category: the compiler ignores them).
+# It reuses existing ones and reports look-alikes without merging. Rerunning creates nothing new.
+# Note: NotebookLM "chapter N" is manuscript file N+1 (it numbers by the chapter headings inside the text).
+python3 build/create_subject_stubs.py "codex_vault/_AI/Subjects/030 candidates.md" codex_vault \
+    --found-in "030_ummade_army.md (NotebookLM chapter 29)" --report "codex_vault/_AI/Subjects/030 report.md"
 ```
 
 **Authoring in Obsidian:** Open folder as vault → `codex_vault`, then open `Codex Home.md`.
-- Templates live in `Templates/` (Character, Location, Environmental scene, Event, Object, Faction, Display, Assertion, Ability).
+- Templates live in `Templates/` (Character, Location, Environmental scene, Event, Object, Faction, Game Blueprint, Explore Blueprint, Assertion, Ability).
 - Views live in `Codex.base`.
 - Every entity note embeds "Facts linked to this note".
 
@@ -42,10 +53,15 @@ python3 build/import_registry.py /mnt/data-drive/EngAIn_Recovery/CH030_WORLD_REG
 | Object and inventory relationships | `held_by` / `located_at` on objects (stored once); view **Inventory**; `views.inventory` (Geralt: Dragon Mail, access key) |
 | Factions | `Factions/` (4); views **Factions** and **Faction members**; `views.faction_members` |
 | Events across entities and locations | `Events/` (7): participants, locations (from the registry, verified links, and timeline states inside the event's sections), environments, objects, state changes (links to the timeline assertions), prerequisites, consequences |
-| Display scenes | `Display/` (7): Game Bible direction per event, `basis: design`, `presentation_decision: undecided` |
+| Game blueprints | `Game Blueprints/` (7): Game Bible direction per event, `basis: design`, `presentation_decision: undecided` (formerly Display; record IDs unchanged) |
+| Explore blueprints | `Explore Blueprints/` (none yet): a choreographed, non-playable scene about one `subject`, with `environments` and `cast`; export view `explore_blueprints` lists them per subject |
+| Explore defaults | `Explore Blueprints/Explore defaults.md` (`category: explore_defaults`, at most one): behaviour every explore blueprint inherits unless it sets the same field; merged per blueprint into `views.explore_readiness.<id>.effective` |
+| Explore readiness | `views.explore_readiness`: per explore blueprint `ready` / `ready_temporary` / `blocked` with `reasons` (no record, environment not assigned, slot not assigned). Nothing is substituted; `optional_asset_slots` in the defaults relaxes slots |
+| Temporary assets | `--temporary-asset-pack NAME=DIR` registers a pack whose every use is reported as temporary (`temporary_asset_packs` in the export) |
+| Record admission | Notes under `_AI/` (AI drafts, experiment and test-run outputs) never become records, whatever their category; they are listed in `validation.not_admitted` |
 | Source evidence | 348 evidence references `path@sha256#Lnn`, verified against the live Downloads files; each assertion note quotes its lines |
 | Asset references | `asset_*` slots on characters, objects and environments; view **Asset slots**; `views.assets` / `unassigned_assets` (all 15 empty: no assets exist yet) |
-| World fact vs gameplay design | `basis` / `canon_status` on every value and assertion; view **World facts vs design**. Design is never canon; display and environment records must be design (enforced) |
+| World fact vs gameplay design | `basis` / `canon_status` on every value and assertion; view **World facts vs design**. Design is never canon; blueprint and environment records must be design (enforced) |
 | Machine-readable, Obsidian-independent | `out/codex_export.json` (`codex.export.v0-prototype`). The compile result is identical with `.obsidian/`, `Templates/`, `Codex.base` and the home note deleted (tested) |
 | Godex compatibility | All Godex fields kept on every record (`id, category, title, summary, chapter, tags, status, revision, era, connected_*, unlock_condition, dialogue_triggers`); `connected_*` is derived and checked. `out/legacy_records.json` holds 435 historical entries read into the same shape |
 
@@ -66,7 +82,7 @@ python3 build/import_registry.py /mnt/data-drive/EngAIn_Recovery/CH030_WORLD_REG
 - **Scene concepts:**
   - environment = physical area (design segmentation of a location);
   - event = what happens, across one or more locations or environments;
-  - display = presentation (design, not world truth).
+  - game blueprint = game design and progression; explore blueprint = a choreographed scene about one subject (both design, not world truth, and both use the same assets).
 
   These are not new subsystems, only record categories.
 - **Authorities kept:**
@@ -131,7 +147,7 @@ Two Python bytecode caches were written into EngAIn by an early run that importe
 - an unresolved link;
 - a world fact without evidence;
 - a minted `entity_id`;
-- a display marked as world fact;
+- a game blueprint marked as world fact;
 - a duplicate id;
 - the importer refusing to delete author notes;
 - the legacy reader on a real historical entry;
@@ -172,8 +188,8 @@ Two Python bytecode caches were written into EngAIn by an early run that importe
 
 **Third consumer:** the existing godot-dream player, bound to Geralt's Codex record.
 
-**Where:** git worktree `/mnt/data-drive/godot-dream-codex-binding`, branch **`codex-binding`**, created from `main` @ `03b9769`.
-- The original checkout `/mnt/data-drive/godot-dream` (branch `main`) is untouched.
+**Where:** git worktree `/mnt/data-drive/Ob-Scene-EngAIn/godot-dream-codex-binding`, branch **`codex-binding`**, created from `main` @ `03b9769`.
+- The original checkout `/mnt/data-drive/Ob-Scene-EngAIn/godot-dream` (branch `main`) is untouched.
 - Checkpoint: `/mnt/data-drive/_checkpoints/godot-dream_20261201_1729_pre_codex_binding.zip`, sha256 `9f0eded0…`, 441 files, verified.
 - Nothing is committed.
 
@@ -181,7 +197,7 @@ Two Python bytecode caches were written into EngAIn by an early run that importe
 - `Characters/Geralt.md` now assigns `asset_sprite_idle/run/jump` to the `stand2/run2/jump2` proof set.
 - It is marked `asset_assignment_status: temporary_test_asset`, with a note that it is not canonical art.
 - It is now `codex_generated: false` (author-owned), so `import_registry.py --replace-generated` refuses to run rather than overwrite it.
-- `out/codex_export.json` was recompiled with `--asset-pack godot-dream=/mnt/data-drive/godot-dream`.
+- `out/codex_export.json` was recompiled with `--asset-pack godot-dream=/mnt/data-drive/Ob-Scene-EngAIn/godot-dream`.
 
 **Codex changes:**
 - `compile.py`:
@@ -198,3 +214,13 @@ Two Python bytecode caches were written into EngAIn by an early run that importe
 - Compiles five variants: set1, set2, unassigned, invalid-unverified, and rejected-by-Codex.
 - Runs Godot: **16/16 PASS**.
 # unified-codex-prototype
+
+## Compile command (current)
+
+```
+python3 -m codex compile codex_vault --manuscript-root /home/mytruelove/Downloads/obsidianburdenNov25 \
+  --asset-pack godot-dream=/mnt/data-drive/Ob-Scene-EngAIn/godot-dream \
+  --temporary-asset-pack temp=/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets \
+  --out out/codex_export.json
+```
+Run from `unified-codex-prototype/`. Writes `out/codex_export.json`; exit 1 if validation fails. Paths are arguments, never code.

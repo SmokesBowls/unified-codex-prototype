@@ -2,7 +2,9 @@
 id: proposed.faction.aeon_keepers
 category: faction
 title: Aeon Keepers
-codex_generated: true
+codex_generated: false
+aliases:
+- aeon keepers
 summary: null
 chapter: '030'
 tags:

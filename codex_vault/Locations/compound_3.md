@@ -2,7 +2,10 @@
 id: proposed.loc.compound_3
 category: location
 title: compound_3
-codex_generated: true
+codex_generated: false
+aliases:
+- third compound
+- Third compound
 summary: null
 chapter: '030'
 tags:

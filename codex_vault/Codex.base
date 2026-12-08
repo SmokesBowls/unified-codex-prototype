@@ -109,15 +109,25 @@ views:
       - predicate
       - evidence
   - type: table
-    name: Display (design)
+    name: Game blueprints
     filters:
       and:
-        - note.category == "display"
+        - note.category == "game_blueprint"
     order:
       - file.name
       - presents
       - presentation
       - presentation_decision
+  - type: table
+    name: Explore blueprints
+    filters:
+      and:
+        - note.category == "explore_blueprint"
+    order:
+      - file.name
+      - subject
+      - environments
+      - cast
   - type: table
     name: Asset slots
     filters:

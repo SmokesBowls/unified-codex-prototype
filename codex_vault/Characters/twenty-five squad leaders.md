@@ -2,7 +2,9 @@
 id: proposed.char.squad_leaders
 category: character
 title: twenty-five squad leaders
-codex_generated: true
+codex_generated: false
+aliases:
+- squad leaders
 summary: null
 chapter: '030'
 tags:

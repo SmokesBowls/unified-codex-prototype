@@ -2,7 +2,12 @@
 id: proposed.char.erased_249
 category: character
 title: the 249 unmade warriors
-codex_generated: true
+codex_generated: false
+aliases:
+- two hundred forty-nine
+- Two hundred forty-nine
+- two hundred fifty
+- Two hundred fifty
 summary: null
 chapter: '030'
 tags:

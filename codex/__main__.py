@@ -1,6 +1,7 @@
 """Codex prototype CLI (no Obsidian required).
 
-  python3 -m codex compile  <vault> [--manuscript-root DIR] [--out FILE]   validate + machine-readable JSON
+  python3 -m codex compile  <vault> [--manuscript-root DIR] [--asset-pack NAME=DIR] [--temporary-asset-pack NAME=DIR]
+                            [--out FILE]   validate + machine-readable JSON
   python3 -m codex validate <vault> [--manuscript-root DIR]                 validation report only
   python3 -m codex legacy   <file.md> [...]                                 read historical @tag entries
 Exit code 1 when validation fails.
@@ -23,6 +24,8 @@ def main(argv=None) -> int:
         p.add_argument("--manuscript-root")
         p.add_argument("--asset-pack", action="append", default=[], metavar="NAME=DIR",
                        help="register an asset pack so assigned asset references can be verified")
+        p.add_argument("--temporary-asset-pack", action="append", default=[], metavar="NAME=DIR",
+                       help="register an asset pack whose assets are stand-ins; every use is marked temporary")
         if name == "compile":
             p.add_argument("--out")
     p = sub.add_parser("legacy")
@@ -33,13 +36,17 @@ def main(argv=None) -> int:
         recs = [r for f in a.files for r in read_legacy(open(f, encoding="utf-8").read(), f)]
         json.dump(recs, sys.stdout, indent=1, ensure_ascii=False); print()
         return 0
-    packs = {}
-    for spec in a.asset_pack:
+    packs, temporary = {}, set()
+    for spec in a.temporary_asset_pack:
+        temporary.add(spec.partition("=")[0])
+    for spec in a.asset_pack + a.temporary_asset_pack:
         name, sep, d = spec.partition("=")
         if not sep or not name or not os.path.isdir(d):
             raise SystemExit(f"--asset-pack expects NAME=DIR with an existing DIR: {spec!r}")
+        if name in packs:
+            raise SystemExit(f"asset pack {name!r} registered twice")
         packs[name] = os.path.abspath(d)
-    out = compile_vault(a.vault, a.manuscript_root, packs)
+    out = compile_vault(a.vault, a.manuscript_root, packs, temporary)
     v = out["validation"]
     if a.cmd == "compile" and a.out:
         if not a.out.endswith(".json"):

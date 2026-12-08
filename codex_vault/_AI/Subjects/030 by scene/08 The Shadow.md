@@ -1,0 +1,14 @@
+<!-- scene: The Shadow, manuscript 030_ummade_army.md L754-827, 6685 chars. qwen3:8b: 45s, prompt_tokens=1406 output_tokens=2247 -->
+- location: Shadow  
+- group: Anunnaki  
+- character: Geralt  
+- group: Five  
+- object: Applicator  
+- location: vessel  
+- object: Dragon Mail  
+- object: armor  
+- object: access key  
+- event: liberation  
+- object: processing centers  
+- object: barriers  
+- object: transport beam

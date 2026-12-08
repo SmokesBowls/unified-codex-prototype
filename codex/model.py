@@ -3,7 +3,8 @@
 Keeps Godex's information model (title, id, category, summary, chapter, tags, connected_*, unlock_condition,
 dialogue_triggers; @version split into status + revision; @timeline renamed era) and adds what the Codex
 needs from Ob-Scene and the CH030 work: evidence references, basis (world fact vs design), the five scope
-dimensions, and the three conceptual scene types (environment, event, display).
+dimensions, the conceptual scene types (environment, event), and two kinds of blueprint (game_blueprint: game
+design and progression; explore_blueprint: a choreographed, non-playable scene about one subject).
 
 Three kinds of reference are kept apart:
   document reference  note path + content sha256, or a manuscript evidence span (evidence.py)
@@ -11,7 +12,9 @@ Three kinds of reference are kept apart:
   world entity id     `entity_id`, minted only by EngAInOS (Lexicon layer 4). Always null in this prototype.
 """
 
-CATEGORIES = {"character", "location", "object", "faction", "event", "environment", "display", "assertion"}
+CATEGORIES = {"character", "location", "object", "faction", "event", "environment", "game_blueprint", "explore_blueprint",
+              "explore_defaults", "assertion"}
+BLUEPRINTS = {"game_blueprint", "explore_blueprint"}   # design records; they share assets, never own them
 ENTITY_CATEGORIES = {"character", "location", "object", "faction"}   # may later receive an EngAInOS entity id
 BASIS = {"world_fact", "design", "unknown", "registry_structure"}
 # world_fact          stated by the manuscript; must carry verifiable evidence
@@ -34,6 +37,22 @@ LINK_FIELDS = {
     "faction": ("leader",),
     "event": ("participants", "locations", "environments", "objects_involved", "prerequisites", "consequences", "state_changes"),
     "environment": ("location", "connects_to"),
-    "display": ("presents", "environments"),
+    "game_blueprint": ("presents", "environments"),
+    "explore_blueprint": ("subject", "place", "environments", "cast", "props"),
     "assertion": ("subject", "value_ref"),
 }
+
+
+# Record admission: notes in these top-level folders are working material (AI drafts, experiment and test-run
+# outputs). They stay in the vault and can be read, but never become Codex records, whatever their category.
+WORKSPACE_DIRS = ("_AI",)
+
+
+def admitted(path: str) -> bool:
+    """Vault-relative note path -> may this note become a record?"""
+    return path.replace("\\", "/").split("/", 1)[0] not in WORKSPACE_DIRS
+
+# Fields every record carries for bookkeeping. Anything else on the explore_defaults note is a behaviour setting that
+# every explore blueprint inherits unless it states the same field itself.
+RECORD_META = set(GODEX_FIELDS) | {"record_origin", "basis", "canon_status", "design_evidence", "aliases", "entity_id",
+                                   "codex_generated"}

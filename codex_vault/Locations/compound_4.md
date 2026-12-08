@@ -2,7 +2,9 @@
 id: proposed.loc.compound_4
 category: location
 title: compound_4
-codex_generated: true
+codex_generated: false
+aliases:
+- fourth compound
 summary: null
 chapter: '030'
 tags:

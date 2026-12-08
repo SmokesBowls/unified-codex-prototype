@@ -23,7 +23,7 @@ import import_registry as imp  # noqa: E402
 from vault_support import write_support  # noqa: E402
 
 DATASET = "/mnt/data-drive/EngAIn_Recovery/CH030_WORLD_REGISTRIES_DOWNLOADS"
-GODOT_DREAM = "/mnt/data-drive/godot-dream"
+GODOT_DREAM = "/mnt/data-drive/Ob-Scene-EngAIn/godot-dream"
 LEGACY_SAMPLE = ("/mnt/data-drive/Aaaburdensbook-main/old/BurdensBook/act01/chapter_00_intro/intro_01_pro_cinnamatic/"
                  "codex triggers /factions/annunaki_dignitaries.md")
 
@@ -79,7 +79,7 @@ class CodexTests(unittest.TestCase):
 
     def test_world_fact_and_design_are_separated(self):
         for r in self.good["records"]:
-            if r["category"] in ("display", "environment"):
+            if r["category"] in ("game_blueprint", "explore_blueprint", "environment"):
                 self.assertEqual(r["properties"]["basis"], "design")
                 self.assertEqual(r["properties"]["canon_status"], "design_decision")
         for a in self.good["assertions"]:
@@ -219,11 +219,100 @@ class CodexTests(unittest.TestCase):
         edit_prop(os.path.join(v, "Characters", "Geralt.md"), "entity_id", "entity_id: char1")
         self.assertTrue(any("minted by EngAInOS" in e for e in self.errors(v)))
 
-    def test_display_cannot_be_world_fact(self):
+    def test_game_blueprint_cannot_be_world_fact(self):
         v = self.vault()
-        d = os.listdir(os.path.join(v, "Display"))[0]
-        edit_prop(os.path.join(v, "Display", d), "basis", "basis: world_fact")
+        d = os.listdir(os.path.join(v, "Game Blueprints"))[0]
+        edit_prop(os.path.join(v, "Game Blueprints", d), "basis", "basis: world_fact")
         self.assertTrue(any("never world facts" in e for e in self.errors(v)))
+
+    def test_explore_blueprint_indexed_by_subject(self):
+        v = self.vault()
+        os.makedirs(os.path.join(v, "Explore Blueprints"))
+        with open(os.path.join(v, "Explore Blueprints", "Mika practises.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nid: test.explore.mika\ncategory: explore_blueprint\nsubject: '[[Mika]]'\n"
+                     "cast:\n- '[[Geralt]]'\nbasis: design\ncanon_status: design_decision\n---\n")
+        out = compile_vault(v, self.ms_root)
+        self.assertNotIn("Explore Blueprints/Mika practises.md", " ".join(out["validation"]["errors"]))
+        subject = next(r["properties"]["subject"] for r in out["records"] if r["record_ref"] == "test.explore.mika")
+        self.assertEqual(out["views"]["explore_blueprints"][subject], ["test.explore.mika"])
+
+    def test_explore_blueprint_needs_subject(self):
+        v = self.vault()
+        os.makedirs(os.path.join(v, "Explore Blueprints"))
+        with open(os.path.join(v, "Explore Blueprints", "x.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nid: test.explore.x\ncategory: explore_blueprint\nbasis: design\n---\n")
+        self.assertTrue(any("needs a subject" in e for e in self.errors(v)))
+
+    def test_workspace_notes_are_not_admitted(self):
+        v = self.vault()
+        os.makedirs(os.path.join(v, "_AI", "Test runs"))
+        src = os.path.join(v, "Characters", "Geralt.md")
+        text = open(src, encoding="utf-8").read().replace("id: proposed.char.geralt", "id: test.char.geralt_run", 1)
+        open(os.path.join(v, "_AI", "Test runs", "Geralt run.md"), "w", encoding="utf-8").write(text)
+        out = compile_vault(v, self.ms_root)
+        self.assertNotIn("test.char.geralt_run", [r["record_ref"] for r in out["records"]])
+        self.assertIn("_AI/Test runs/Geralt run.md", out["validation"]["not_admitted"])
+        self.assertTrue(out["validation"]["ok"], out["validation"]["errors"][:3])
+
+    # --- explore readiness ---
+    def explore_vault(self, blueprint_extra="", defaults_extra=""):
+        """Test vault with one explore blueprint (subject Zaron at the rocky prominence) and one defaults note."""
+        v = self.vault()
+        os.makedirs(os.path.join(v, "Explore Blueprints"))
+        with open(os.path.join(v, "Explore Blueprints", "bp.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nid: test.explore.bp\ncategory: explore_blueprint\nsubject: '[[Zaron]]'\n"
+                     "place: '[[rocky prominence]]'\nbasis: design\n" + blueprint_extra + "---\n")
+        with open(os.path.join(v, "Explore Blueprints", "defaults.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nid: test.explore.defaults\ncategory: explore_defaults\ncamera: follow_subject\n"
+                     "interaction: 'off'\nbasis: design\n" + defaults_extra + "---\n")
+        for rel, slot in (("Characters/Zaron.md", "asset_model"),):
+            p = os.path.join(v, rel)
+            if slot + ":" not in open(p, encoding="utf-8").read():
+                with open(p, encoding="utf-8") as fh:
+                    t = fh.read()
+                open(p, "w", encoding="utf-8").write(t.replace("\n---\n", f"\n{slot}: null\n{slot}_basis: design\n---\n", 1))
+        return v
+
+    def assign(self, v, rel, slot, value):
+        edit_prop(os.path.join(v, rel), slot, f"{slot}: {value}")
+
+    def test_explore_blocked_lists_every_missing_piece(self):
+        v = self.explore_vault(blueprint_extra="cast:\n- Somebody Unrecorded\n")
+        r = compile_vault(v, self.ms_root)["views"]["explore_readiness"]["test.explore.bp"]
+        self.assertEqual(r["status"], "blocked")
+        self.assertIn("cast Somebody Unrecorded: no Codex record", r["reasons"])
+        self.assertIn("Zaron: asset_model not assigned", r["reasons"])
+        self.assertTrue(any(x.endswith("asset_scene not assigned") for x in r["reasons"]))
+        self.assertEqual(r["effective"], {"camera": "follow_subject", "interaction": "off"})
+
+    def test_explore_ready_temporary_and_ready(self):
+        pack = tempfile.mkdtemp(dir=self.tmp)
+        for f in ("zaron.png", "prominence.tscn"):
+            open(os.path.join(pack, f), "w").close()
+        v = self.explore_vault(blueprint_extra="camera: fixed\n")
+        self.assign(v, "Characters/Zaron.md", "asset_model", "temp:zaron.png")
+        self.assign(v, "Environments/Env · rocky prominence.md", "asset_scene", "temp:prominence.tscn")
+        out = compile_vault(v, self.ms_root, {"temp": pack}, {"temp"})
+        self.assertTrue(out["validation"]["ok"], out["validation"]["errors"][:3])
+        r = out["views"]["explore_readiness"]["test.explore.bp"]
+        self.assertEqual((r["status"], r["reasons"]), ("ready_temporary", []))
+        self.assertEqual(len(r["temporary_assets"]), 2)
+        self.assertEqual(r["effective"]["camera"], "fixed")              # the blueprint's own value wins
+        self.assertEqual(out["temporary_asset_packs"], ["temp"])
+        out = compile_vault(v, self.ms_root, {"temp": pack})              # same pack, not marked temporary
+        self.assertEqual(out["views"]["explore_readiness"]["test.explore.bp"]["status"], "ready")
+
+    def test_explore_optional_slots_and_single_defaults(self):
+        v = self.explore_vault(defaults_extra="optional_asset_slots:\n- asset_model\n- asset_scene\n")
+        r = compile_vault(v, self.ms_root)["views"]["explore_readiness"]["test.explore.bp"]
+        self.assertFalse(any("asset_model" in x or "asset_scene" in x for x in r["reasons"]), r["reasons"])
+        with open(os.path.join(v, "Explore Blueprints", "defaults2.md"), "w", encoding="utf-8") as fh:
+            fh.write("---\nid: test.explore.defaults2\ncategory: explore_defaults\nbasis: design\n---\n")
+        self.assertTrue(any("more than one explore_defaults" in e for e in self.errors(v)))
+
+    def test_temporary_pack_must_be_registered(self):
+        with self.assertRaises(ValueError):
+            compile_vault(self.vault(), self.ms_root, {}, {"temp"})
 
     def test_duplicate_record_id(self):
         v = self.vault()
@@ -295,3 +384,34 @@ class CodexTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_reading_copy_links_exact_names_only():
+    from build.link_reading_copy import link_text
+    names = {"Jin": "Jin", "The Five": "The Five", "the Applicator": "the Applicator"}
+    text = "Jin and the Five waited. The Applicator noted it. Jinx and [[Jin]] stay as they are."
+    out, counts = link_text(text, names)
+    assert out == ("[[Jin]] and [[The Five|the Five]] waited. [[the Applicator|The Applicator]] noted it. "
+                   "Jinx and [[Jin]] stay as they are.")
+    assert counts == {"Jin": 1, "The Five": 1, "the Applicator": 1}
+
+
+def test_subject_stubs_reuse_flag_and_create_once(tmp_path):
+    from build import create_subject_stubs as cs
+    v = tmp_path / "v"
+    (v / "Characters").mkdir(parents=True)
+    (v / "Characters" / "The Five.md").write_text("---\ncategory: character\ntitle: The Five\n---\n")
+    (v / "Characters" / "Geralt.md").write_text("---\ncategory: character\ntitle: Geralt\naliases: [Ragnarok]\n---\n")
+    (v / "Objects").mkdir()
+    (v / "Objects" / "Dragon Mail.md").write_text("---\ncategory: object\ntitle: Dragon Mail\n---\n")
+    c = tmp_path / "c.md"
+    c.write_text("- group: Five\n- character: Ragnarok\n- object: Dragon Mail Armor\n- ability: Creative Fire\n"
+                 "- concept: Creative Fire\n- bogus line\n")
+    rep = cs.run(str(c), str(v), "ch 030")
+    assert [r.split(" ->")[0] for r in rep["reused"]] == ["group: Five", "concept: Creative Fire"]
+    assert "listed as concept, note says ability" in rep["reused"][1]  # same name twice: one note, types flagged
+    assert len(rep["ambiguous"]) == 2 and len(rep["skipped"]) == 1  # alias, look-alike; bad line
+    assert rep["created"] == ["ability: [[Creative Fire]] (Abilities/Creative Fire.md)"]
+    stub = (v / "Abilities" / "Creative Fire.md").read_text()
+    assert "subject_type: ability" in stub and "category" not in stub
+    assert cs.run(str(c), str(v), "ch 030")["created"] == []  # a rerun creates nothing

@@ -1,31 +1,39 @@
 ---
 id:
-category: display
+category: explore_blueprint
 title: "{{title}}"
 summary:
 chapter:
 tags:
-  - codex/display
+  - codex/explore_blueprint
 status: proposed
 revision: 1
 era:
 unlock_condition:
 dialogue_triggers: []
 record_origin: author
-presents:
+subject:
+place:
 environments: []
-presentation:
-presentation_decision: undecided
-mode:
-camera:
-render_target:
+cast: []
+props: []
+effects: []
 basis: design
 canon_status: design_decision
 design_evidence: []
 ---
 # {{title}}
 
-## Evidence
+## Place
+
+## Cast
+| Who | Role in the scene |
+|---|---|
+
+## Beats
+1. 
+
+## Open
 
 ## Notes
 

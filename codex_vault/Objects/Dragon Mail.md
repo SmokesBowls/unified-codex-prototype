@@ -2,7 +2,10 @@
 id: proposed.obj.dragon_mail
 category: object
 title: Dragon Mail
-codex_generated: true
+codex_generated: false
+aliases:
+- dragonmail
+- Dragonmail
 summary: null
 chapter: '030'
 tags:

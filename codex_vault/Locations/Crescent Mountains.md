@@ -2,7 +2,9 @@
 id: proposed.loc.crescent_mountains
 category: location
 title: Crescent Mountains
-codex_generated: true
+codex_generated: false
+aliases:
+- crescent mountains
 summary: null
 chapter: '030'
 tags:

@@ -1,7 +1,7 @@
 ---
 id: proposed.event.030_2_unmaking#gameplay_direction.bible
-category: display
-title: Display · 030_2_unmaking
+category: game_blueprint
+title: Game Blueprint · 030_2_unmaking
 presents: '[[030_2_unmaking]]'
 environments:
 - '[[Env · compound_3]]'
@@ -17,13 +17,13 @@ design_evidence:
 - game_sequence_from_editorial_vault_not_downloads_vault/game sequence-030-032.md@faafb8351bc3950867ce50e874fb1f603c7b3daeb9ade172f053c2026c5edbfe#L32-70
 record_origin: ch030-downloads-registry
 tags:
-- codex/display
+- codex/game_blueprint
 codex_generated: true
 connected_characters: []
 connected_locations: []
 connected_artifacts: []
 connected_factions: []
 ---
-# Display design (not world truth)
+# Game blueprint (design, not world truth)
 
 > game sequence-030-032.md L32-70: ### **030.2 — The Harbinger**  The player approaches the compound using the same mechanics established during the previous liberation campaigns.  But this time, there are no slaves to rescue. No guards to defeat. No Overseer.  The compound is empty.  Once the army enters, the exits cease to exist.  
