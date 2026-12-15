@@ -3,6 +3,8 @@
   python3 -m codex compile  <vault> [--manuscript-root DIR] [--asset-pack NAME=DIR] [--temporary-asset-pack NAME=DIR]
                             [--out FILE]   validate + machine-readable JSON
   python3 -m codex validate <vault> [--manuscript-root DIR]                 validation report only
+  python3 -m codex scenes   <vault> [compile options] --player REF --kit RES_DIR --out-dir DIR
+                                                                            EngAIn scene docs + asset pack (codex/scenes.py)
   python3 -m codex legacy   <file.md> [...]                                 read historical @tag entries
 Exit code 1 when validation fails.
 """
@@ -13,12 +15,13 @@ import sys
 
 from .compile import compile_vault
 from .legacy import read_legacy
+from .scenes import emit_scenes
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="codex")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("compile", "validate"):
+    for name in ("compile", "validate", "scenes"):
         p = sub.add_parser(name)
         p.add_argument("vault")
         p.add_argument("--manuscript-root")
@@ -28,6 +31,10 @@ def main(argv=None) -> int:
                        help="register an asset pack whose assets are stand-ins; every use is marked temporary")
         if name == "compile":
             p.add_argument("--out")
+        if name == "scenes":
+            p.add_argument("--player", required=True, help="character record_ref the player controls")
+            p.add_argument("--kit", required=True, help="host res:// folder holding codex_piece.tscn and codex_player.tscn")
+            p.add_argument("--out-dir", required=True)
     p = sub.add_parser("legacy")
     p.add_argument("files", nargs="+")
     a = ap.parse_args(argv)
@@ -48,6 +55,13 @@ def main(argv=None) -> int:
         packs[name] = os.path.abspath(d)
     out = compile_vault(a.vault, a.manuscript_root, packs, temporary)
     v = out["validation"]
+    if a.cmd == "scenes":
+        if not v["ok"]:
+            print("\n".join("ERROR " + e for e in v["errors"][:40]))
+            return 1
+        res = emit_scenes(out, a.player, a.kit.rstrip("/"), a.out_dir)
+        print(json.dumps(res, indent=1, ensure_ascii=False))
+        return 0 if res["ok"] else 1
     if a.cmd == "compile" and a.out:
         if not a.out.endswith(".json"):
             raise SystemExit("--out must be a .json file")

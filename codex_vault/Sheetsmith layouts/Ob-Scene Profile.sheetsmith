@@ -1,0 +1,1275 @@
+{
+	"name": "Ob-Scene Profile",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "identity",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 6,
+				"height": 2
+			},
+			"fields": [
+				{
+					"key": "entity_id",
+					"name": "Id"
+				},
+				{
+					"key": "species",
+					"name": "Species"
+				},
+				{
+					"key": "active_form_id",
+					"name": "Form"
+				},
+				{
+					"key": "level",
+					"name": "Level"
+				},
+				{
+					"key": "progression_stage",
+					"name": "Stage"
+				},
+				{
+					"key": "schema_version",
+					"name": "Schema"
+				},
+				{
+					"key": "aliases",
+					"name": "Aliases",
+					"list": true
+				}
+			]
+		},
+		{
+			"id": "resource_hp",
+			"type": "pool",
+			"label": "resource.hp",
+			"short": "HP",
+			"maxSource": "character",
+			"position": {
+				"col": 7,
+				"row": 1,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "resource_stamina",
+			"type": "pool",
+			"label": "resource.stamina",
+			"short": "Stamina",
+			"maxSource": "character",
+			"position": {
+				"col": 10,
+				"row": 1,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "resource_void",
+			"type": "pool",
+			"label": "resource.void",
+			"short": "Void",
+			"maxSource": "character",
+			"position": {
+				"col": 7,
+				"row": 2,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "resource_vrill",
+			"type": "pool",
+			"label": "resource.vrill",
+			"short": "Vrill",
+			"maxSource": "character",
+			"position": {
+				"col": 10,
+				"row": 2,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "resource_blood_volume",
+			"type": "pool",
+			"label": "resource.blood_volume",
+			"short": "Blood",
+			"maxSource": "character",
+			"position": {
+				"col": 7,
+				"row": 3,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "resource_barrier",
+			"type": "pool",
+			"label": "resource.barrier",
+			"short": "Barrier",
+			"maxSource": "character",
+			"position": {
+				"col": 10,
+				"row": 3,
+				"width": 3,
+				"height": 1
+			}
+		},
+		{
+			"id": "state_consciousness",
+			"type": "track",
+			"label": "state.consciousness",
+			"sense": "harm",
+			"levels": [
+				"alert",
+				"impaired",
+				"unconscious",
+				"coma"
+			],
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "state_exhaustion",
+			"type": "track",
+			"label": "state.exhaustion",
+			"sense": "harm",
+			"levels": [
+				"none",
+				"tier 1",
+				"tier 2",
+				"tier 3",
+				"tier 4",
+				"tier 5",
+				"tier 6"
+			],
+			"position": {
+				"col": 3,
+				"row": 3,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "state_pain_shock",
+			"type": "track",
+			"label": "state.pain_shock",
+			"sense": "harm",
+			"count": 1,
+			"position": {
+				"col": 5,
+				"row": 3,
+				"width": 2,
+				"height": 1
+			}
+		},
+		{
+			"id": "state",
+			"type": "table",
+			"label": "States",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "current",
+					"type": "number"
+				},
+				{
+					"key": "max",
+					"type": "number"
+				},
+				{
+					"key": "stage"
+				},
+				{
+					"key": "threshold_warning"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "source"
+				},
+				{
+					"key": "onset"
+				},
+				{
+					"key": "duration"
+				},
+				{
+					"key": "modifiers",
+					"secondary": true
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 4,
+				"width": 12,
+				"height": 6
+			},
+			"rows": [
+				{
+					"label": "state.pain"
+				},
+				{
+					"label": "state.body_temperature"
+				},
+				{
+					"label": "state.hypoxia"
+				},
+				{
+					"label": "state.wetness"
+				},
+				{
+					"label": "state.blood_loss"
+				},
+				{
+					"label": "state.wound_severity"
+				},
+				{
+					"label": "state.stress"
+				},
+				{
+					"label": "state.panic"
+				},
+				{
+					"label": "state.fear"
+				},
+				{
+					"label": "state.focus"
+				},
+				{
+					"label": "state.coma"
+				},
+				{
+					"label": "state.dizziness"
+				},
+				{
+					"label": "state.hunger"
+				},
+				{
+					"label": "state.thirst"
+				},
+				{
+					"label": "state.caloric_balance"
+				},
+				{
+					"label": "state.neural_heat"
+				},
+				{
+					"label": "state.temporal_integrity"
+				},
+				{
+					"label": "state.anchor_strain"
+				},
+				{
+					"label": "state.corruption"
+				},
+				{
+					"label": "state.elemental_saturation"
+				},
+				{
+					"label": "state.memory_integrity"
+				},
+				{
+					"label": "state.perceptual_state"
+				},
+				{
+					"label": "state.consciousness_persistence"
+				},
+				{
+					"label": "state.consciousness_integration"
+				},
+				{
+					"label": "state.distributed_consciousness"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "cond",
+			"type": "table",
+			"label": "Conditions",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "category",
+					"type": "level",
+					"levels": [
+						"—",
+						"physiological",
+						"pathological",
+						"environmental",
+						"magical",
+						"temporal",
+						"structural",
+						"behavioral"
+					],
+					"input": "select"
+				},
+				{
+					"key": "active",
+					"type": "toggle"
+				},
+				{
+					"key": "severity"
+				},
+				{
+					"key": "source"
+				},
+				{
+					"key": "duration"
+				},
+				{
+					"key": "modifiers",
+					"secondary": true
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 10,
+				"width": 12,
+				"height": 5
+			},
+			"rows": [
+				{
+					"label": "cond.bleeding"
+				},
+				{
+					"label": "cond.infection"
+				},
+				{
+					"label": "cond.necrosis"
+				},
+				{
+					"label": "cond.fever"
+				},
+				{
+					"label": "cond.swelling"
+				},
+				{
+					"label": "cond.hypothermia"
+				},
+				{
+					"label": "cond.hyperthermia"
+				},
+				{
+					"label": "cond.atmospheric_toxicity"
+				},
+				{
+					"label": "cond.magical_backlash"
+				},
+				{
+					"label": "cond.resonance_misalignment"
+				},
+				{
+					"label": "cond.temporal_displacement"
+				},
+				{
+					"label": "cond.dimensional_instability"
+				},
+				{
+					"label": "cond.structural_stress"
+				},
+				{
+					"label": "cond.structural_fracture"
+				},
+				{
+					"label": "cond.morale_shift"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "derived",
+			"type": "table",
+			"label": "Derived",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "cached_value",
+					"type": "number"
+				},
+				{
+					"key": "stale",
+					"type": "toggle"
+				},
+				{
+					"key": "dependency_version"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 15,
+				"width": 6,
+				"height": 5
+			},
+			"rows": [
+				{
+					"label": "derived.vitality"
+				},
+				{
+					"label": "derived.effective_weight"
+				},
+				{
+					"label": "derived.encumbrance"
+				},
+				{
+					"label": "derived.total_armor"
+				},
+				{
+					"label": "derived.total_barrier"
+				},
+				{
+					"label": "derived.total_resistance"
+				},
+				{
+					"label": "derived.effective_stamina_recovery"
+				},
+				{
+					"label": "derived.effective_void_recovery"
+				},
+				{
+					"label": "derived.effective_vrill_recovery"
+				},
+				{
+					"label": "phys.mass"
+				},
+				{
+					"label": "phys.volume"
+				}
+			]
+		},
+		{
+			"id": "env",
+			"type": "table",
+			"label": "Environment",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "units"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "scene"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 7,
+				"row": 15,
+				"width": 6,
+				"height": 5
+			},
+			"rows": [
+				{
+					"label": "env.time"
+				},
+				{
+					"label": "env.terrain_type"
+				},
+				{
+					"label": "env.climate"
+				},
+				{
+					"label": "env.weather"
+				},
+				{
+					"label": "env.temperature"
+				},
+				{
+					"label": "env.wind_direction"
+				},
+				{
+					"label": "env.wind_intensity"
+				},
+				{
+					"label": "env.pressure"
+				},
+				{
+					"label": "env.oxygen_availability"
+				},
+				{
+					"label": "env.atmospheric_toxicity"
+				},
+				{
+					"label": "env.radiation"
+				},
+				{
+					"label": "env.gravity_magnitude"
+				},
+				{
+					"label": "env.gravity_vector"
+				},
+				{
+					"label": "env.depth"
+				},
+				{
+					"label": "env.water_depth"
+				},
+				{
+					"label": "env.water_pressure"
+				},
+				{
+					"label": "env.fluid_flow"
+				},
+				{
+					"label": "env.friction"
+				},
+				{
+					"label": "env.traction"
+				},
+				{
+					"label": "env.terrain_stability"
+				},
+				{
+					"label": "env.vegetation_growth"
+				},
+				{
+					"label": "env.erosion"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "details",
+			"type": "tab-set",
+			"label": "Details",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 20,
+				"width": 12,
+				"height": 8
+			},
+			"children": [
+				{
+					"id": "tab_attributes",
+					"type": "group",
+					"label": "Attributes and resources",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "attr",
+							"type": "table",
+							"label": "Attributes",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "base",
+									"type": "number"
+								},
+								{
+									"key": "effective",
+									"type": "number"
+								},
+								{
+									"key": "max_capacity",
+									"type": "number"
+								},
+								{
+									"key": "current",
+									"type": "number"
+								},
+								{
+									"key": "qualitative_capability"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"rows": [
+								{
+									"label": "attr.str"
+								},
+								{
+									"label": "attr.agi"
+								},
+								{
+									"label": "attr.con"
+								},
+								{
+									"label": "attr.per"
+								},
+								{
+									"label": "attr.int"
+								},
+								{
+									"label": "attr.wil"
+								},
+								{
+									"label": "attr.end"
+								}
+							]
+						},
+						{
+							"id": "resource",
+							"type": "table",
+							"label": "Resource accounting",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "base_capacity",
+									"type": "number"
+								},
+								{
+									"key": "reserved",
+									"type": "number"
+								},
+								{
+									"key": "available",
+									"type": "number"
+								},
+								{
+									"key": "expenditure_rate",
+									"type": "number"
+								},
+								{
+									"key": "recovery_rate",
+									"type": "number"
+								},
+								{
+									"key": "qualitative_capability"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 7,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"rows": [
+								{
+									"label": "resource.hp"
+								},
+								{
+									"label": "resource.stamina"
+								},
+								{
+									"label": "resource.void"
+								},
+								{
+									"label": "resource.vrill"
+								},
+								{
+									"label": "resource.blood_volume"
+								},
+								{
+									"label": "resource.barrier"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "tab_effects",
+					"type": "group",
+					"label": "Active modifiers",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "effect",
+							"type": "table",
+							"label": "Effects",
+							"rowHeader": "effect",
+							"columns": [
+								{
+									"key": "type",
+									"type": "level",
+									"levels": [
+										"—",
+										"effect.buff",
+										"effect.debuff",
+										"effect.persistent_wound"
+									],
+									"input": "select"
+								},
+								{
+									"key": "target_id"
+								},
+								{
+									"key": "stacking",
+									"type": "level",
+									"levels": [
+										"—",
+										"add",
+										"multiply",
+										"max",
+										"replace",
+										"unique"
+									],
+									"input": "select"
+								},
+								{
+									"key": "amount",
+									"type": "number"
+								},
+								{
+									"key": "priority",
+									"type": "number"
+								},
+								{
+									"key": "duration"
+								},
+								{
+									"key": "source"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_body",
+					"type": "group",
+					"label": "Physiology and traits",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "phys",
+							"type": "table",
+							"label": "Physiology",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "value"
+								},
+								{
+									"key": "stage"
+								},
+								{
+									"key": "qualitative_capability"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"rows": [
+								{
+									"label": "phys.tissue_layers"
+								},
+								{
+									"label": "phys.motor_nerve_integrity"
+								},
+								{
+									"label": "phys.sensory_nerve_integrity"
+								},
+								{
+									"label": "phys.artery_rupture_risk"
+								},
+								{
+									"label": "phys.metabolic_rate"
+								}
+							]
+						},
+						{
+							"id": "trait",
+							"type": "table",
+							"label": "Traits",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "trait_value"
+								},
+								{
+									"key": "constraints"
+								},
+								{
+									"key": "qualitative_capability"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 7,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"rows": [
+								{
+									"label": "trait.oxygen_dependency"
+								},
+								{
+									"label": "trait.gravity_adaptation"
+								},
+								{
+									"label": "trait.atmospheric_compatibility"
+								},
+								{
+									"label": "trait.biome_compatibility"
+								},
+								{
+									"label": "trait.thermal_tolerance"
+								},
+								{
+									"label": "trait.pressure_tolerance"
+								},
+								{
+									"label": "trait.damage_channel_vulnerability"
+								},
+								{
+									"label": "trait.damage_channel_resistance"
+								},
+								{
+									"label": "trait.essence_affinity"
+								},
+								{
+									"label": "trait.essence_resistance"
+								},
+								{
+									"label": "trait.source_compatibility"
+								},
+								{
+									"label": "trait.bloodline_compatibility"
+								},
+								{
+									"label": "trait.mutation_susceptibility"
+								},
+								{
+									"label": "trait.psychic_sensitivity"
+								}
+							],
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_equipment",
+					"type": "group",
+					"label": "Gear",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "equip",
+							"type": "table",
+							"label": "Equipment",
+							"rowHeader": "item",
+							"columns": [
+								{
+									"key": "qty",
+									"type": "number",
+									"min": 0
+								},
+								{
+									"key": "worn",
+									"type": "toggle"
+								},
+								{
+									"key": "item_ref"
+								},
+								{
+									"key": "durability",
+									"type": "number"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_relationships",
+					"type": "group",
+					"label": "Links",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "rel",
+							"type": "table",
+							"label": "Relationships",
+							"rowHeader": "relation",
+							"columns": [
+								{
+									"key": "type",
+									"type": "level",
+									"levels": [
+										"—",
+										"rel.allegiance",
+										"rel.faction_standing",
+										"rel.authority_standing",
+										"rel.command_capacity",
+										"rel.intent_binding",
+										"rel.anchor_connection",
+										"rel.source_compatibility",
+										"rel.resonance_compatibility",
+										"rel.network_integrity",
+										"rel.companion_bond",
+										"rel.collective_morale",
+										"rel.formation_cohesion",
+										"rel.collective_synchronization",
+										"rel.distributed_recognition"
+									],
+									"input": "select"
+								},
+								{
+									"key": "target_id"
+								},
+								{
+									"key": "strength",
+									"type": "number"
+								},
+								{
+									"key": "state"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_progression",
+					"type": "group",
+					"label": "Progression and initialization",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "prog",
+							"type": "table",
+							"label": "Progression",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "state",
+									"type": "level",
+									"levels": [
+										"—",
+										"innate",
+										"learned",
+										"unlocked",
+										"evolving"
+									],
+									"input": "select"
+								},
+								{
+									"key": "achieved_at"
+								},
+								{
+									"key": "chapter"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"openRows": true
+						},
+						{
+							"id": "init",
+							"type": "table",
+							"label": "Initialization",
+							"rowHeader": "element",
+							"columns": [
+								{
+									"key": "initial_base",
+									"type": "number"
+								},
+								{
+									"key": "initial_max_capacity",
+									"type": "number"
+								},
+								{
+									"key": "initial_current",
+									"type": "number"
+								},
+								{
+									"key": "initial_reserved",
+									"type": "number"
+								},
+								{
+									"key": "initialization_source"
+								},
+								{
+									"key": "allowed_range"
+								},
+								{
+									"key": "chapter_override"
+								}
+							],
+							"position": {
+								"col": 7,
+								"row": 1,
+								"width": 6,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_forms",
+					"type": "group",
+					"label": "Alternate forms",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "forms",
+							"type": "table",
+							"label": "Forms",
+							"rowHeader": "form_id",
+							"columns": [
+								{
+									"key": "kind",
+									"type": "level",
+									"levels": [
+										"—",
+										"form.alternate",
+										"form.transformation",
+										"form.corruption_state",
+										"form.elemental_manifestation",
+										"form.mechanical_conversion"
+									],
+									"input": "select"
+								},
+								{
+									"key": "profile_ref"
+								},
+								{
+									"key": "state"
+								},
+								{
+									"key": "provenance",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_provenance",
+					"type": "group",
+					"label": "Sources",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "provenance",
+							"type": "table",
+							"label": "Provenance",
+							"rowHeader": "field",
+							"columns": [
+								{
+									"key": "value"
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"rows": [
+								{
+									"label": "source_document"
+								},
+								{
+									"label": "chapter_range"
+								},
+								{
+									"label": "evidence_class"
+								},
+								{
+									"label": "confidence"
+								},
+								{
+									"label": "extracted_date"
+								},
+								{
+									"label": "extractor"
+								},
+								{
+									"label": "supersedes"
+								},
+								{
+									"label": "notes"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "tab_narrative",
+					"type": "group",
+					"label": "Narrative",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "appearance",
+							"type": "rich-text",
+							"label": "Appearance",
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 4,
+								"height": 8
+							}
+						},
+						{
+							"id": "backstory",
+							"type": "rich-text",
+							"label": "Backstory",
+							"position": {
+								"col": 5,
+								"row": 1,
+								"width": 4,
+								"height": 8
+							}
+						},
+						{
+							"id": "notes",
+							"type": "rich-text",
+							"label": "Notes",
+							"position": {
+								"col": 9,
+								"row": 1,
+								"width": 4,
+								"height": 8
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

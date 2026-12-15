@@ -44,6 +44,10 @@ stats_max_mp: null
 stats_max_mp_basis: design
 spells: null
 spells_basis: design
+asset_sprite_run: temp:characters/keen/keen.png
+asset_sprite_run_basis: design
+asset_assignment_status: temporary_test_asset
+asset_assignment_note: 'Stand-in sprite (temporary pack), not Mika artwork.'
 source_chapters:
 - '030'
 connected_characters: []

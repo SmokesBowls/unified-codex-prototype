@@ -1,0 +1,283 @@
+{
+	"name": "Ob-Scene Element",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "identity",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 12,
+				"height": 2
+			},
+			"fields": [
+				{
+					"key": "element_id",
+					"name": "Id"
+				},
+				{
+					"key": "type",
+					"name": "Type"
+				},
+				{
+					"key": "subtype",
+					"name": "Subtype"
+				},
+				{
+					"key": "deprecated",
+					"name": "Deprecated"
+				},
+				{
+					"key": "superseded_by",
+					"name": "Superseded by"
+				},
+				{
+					"key": "schema_version",
+					"name": "Schema"
+				},
+				{
+					"key": "aliases",
+					"name": "Aliases",
+					"list": true
+				}
+			]
+		},
+		{
+			"id": "classification",
+			"type": "table",
+			"label": "Classification",
+			"rowHeader": "context_id",
+			"columns": [
+				{
+					"key": "requirement",
+					"type": "level",
+					"levels": [
+						"—",
+						"required",
+						"candidate",
+						"undetermined",
+						"not_required"
+					],
+					"input": "select"
+				},
+				{
+					"key": "activation",
+					"type": "level",
+					"levels": [
+						"—",
+						"universal",
+						"conditional"
+					],
+					"input": "select"
+				},
+				{
+					"key": "scope_tags"
+				},
+				{
+					"key": "progression",
+					"type": "level",
+					"levels": [
+						"—",
+						"innate",
+						"learned",
+						"unlocked",
+						"evolving"
+					],
+					"input": "select"
+				},
+				{
+					"key": "implementation_priority",
+					"type": "level",
+					"levels": [
+						"—",
+						"immediate",
+						"scheduled",
+						"deferred"
+					],
+					"input": "select"
+				},
+				{
+					"key": "simulation_depth",
+					"type": "level",
+					"levels": [
+						"—",
+						"full",
+						"simplified",
+						"selective",
+						"abstracted"
+					],
+					"input": "select"
+				},
+				{
+					"key": "engine_capability",
+					"type": "level",
+					"levels": [
+						"—",
+						"unaudited",
+						"verified",
+						"partial",
+						"missing"
+					],
+					"input": "select"
+				},
+				{
+					"key": "representation",
+					"type": "level",
+					"levels": [
+						"—",
+						"simulated",
+						"scripted",
+						"narrative"
+					],
+					"input": "select"
+				},
+				{
+					"key": "visibility",
+					"type": "level",
+					"levels": [
+						"—",
+						"hidden",
+						"simulation_only",
+						"player_visible",
+						"detail_expanded"
+					],
+					"input": "select"
+				},
+				{
+					"key": "priority",
+					"type": "number"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 12,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "default"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "fields",
+			"type": "table",
+			"label": "Type-specific fields",
+			"rowHeader": "field",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 7,
+				"width": 6,
+				"height": 5
+			},
+			"openRows": true
+		},
+		{
+			"id": "extraction",
+			"type": "table",
+			"label": "Extraction override",
+			"rowHeader": "field",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 7,
+				"row": 7,
+				"width": 6,
+				"height": 5
+			},
+			"rows": [
+				{
+					"label": "extraction_instruction"
+				},
+				{
+					"label": "evidence_criteria"
+				},
+				{
+					"label": "missing_evidence_behavior"
+				},
+				{
+					"label": "confidence_floor"
+				}
+			]
+		},
+		{
+			"id": "provenance",
+			"type": "table",
+			"label": "Provenance",
+			"rowHeader": "field",
+			"columns": [
+				{
+					"key": "value"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 12,
+				"width": 6,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "source_document"
+				},
+				{
+					"label": "chapter_range"
+				},
+				{
+					"label": "evidence_class"
+				},
+				{
+					"label": "confidence"
+				},
+				{
+					"label": "extracted_date"
+				},
+				{
+					"label": "extractor"
+				},
+				{
+					"label": "supersedes"
+				},
+				{
+					"label": "notes"
+				}
+			]
+		},
+		{
+			"id": "notes",
+			"type": "rich-text",
+			"label": "Notes",
+			"position": {
+				"col": 7,
+				"row": 12,
+				"width": 6,
+				"height": 4
+			}
+		}
+	]
+}

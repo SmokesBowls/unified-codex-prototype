@@ -1,0 +1,314 @@
+{
+	"name": "Ob-Scene Item",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "identity",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 12,
+				"height": 2
+			},
+			"fields": [
+				{
+					"key": "item_id",
+					"name": "Id"
+				},
+				{
+					"key": "kind",
+					"name": "Kind"
+				},
+				{
+					"key": "schema_version",
+					"name": "Schema"
+				},
+				{
+					"key": "aliases",
+					"name": "Aliases",
+					"list": true
+				}
+			]
+		},
+		{
+			"id": "material",
+			"type": "table",
+			"label": "Material",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "units"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 6,
+				"height": 8
+			},
+			"rows": [
+				{
+					"label": "material.hardness"
+				},
+				{
+					"label": "material.elasticity"
+				},
+				{
+					"label": "material.density"
+				},
+				{
+					"label": "material.permeability"
+				},
+				{
+					"label": "material.flammability"
+				},
+				{
+					"label": "material.electrical_conductivity"
+				},
+				{
+					"label": "material.thermal_conductivity"
+				},
+				{
+					"label": "material.phase_state"
+				},
+				{
+					"label": "material.resonance_frequency"
+				},
+				{
+					"label": "material.resonance_amplitude"
+				},
+				{
+					"label": "material.structural_integrity"
+				},
+				{
+					"label": "material.structural_stress"
+				},
+				{
+					"label": "material.structural_strain"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "equip",
+			"type": "table",
+			"label": "Equipment",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "units"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 7,
+				"row": 3,
+				"width": 6,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "equip.armor"
+				},
+				{
+					"label": "equip.barrier_bonus"
+				},
+				{
+					"label": "equip.resistances"
+				},
+				{
+					"label": "equip.durability"
+				},
+				{
+					"label": "equip.degradation_rate"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "struct",
+			"type": "table",
+			"label": "Structure",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "units"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 7,
+				"row": 7,
+				"width": 6,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "struct.integrity"
+				},
+				{
+					"label": "struct.stress"
+				},
+				{
+					"label": "struct.strain"
+				},
+				{
+					"label": "struct.network_integrity"
+				},
+				{
+					"label": "struct.dependency"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "effect",
+			"type": "table",
+			"label": "Granted effects",
+			"rowHeader": "effect",
+			"columns": [
+				{
+					"key": "type",
+					"type": "level",
+					"levels": [
+						"—",
+						"effect.buff",
+						"effect.debuff",
+						"effect.persistent_wound"
+					],
+					"input": "select"
+				},
+				{
+					"key": "target_id"
+				},
+				{
+					"key": "stacking",
+					"type": "level",
+					"levels": [
+						"—",
+						"add",
+						"multiply",
+						"max",
+						"replace",
+						"unique"
+					],
+					"input": "select"
+				},
+				{
+					"key": "amount",
+					"type": "number"
+				},
+				{
+					"key": "priority",
+					"type": "number"
+				},
+				{
+					"key": "duration"
+				},
+				{
+					"key": "source"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 11,
+				"width": 12,
+				"height": 3
+			},
+			"openRows": true
+		},
+		{
+			"id": "provenance",
+			"type": "table",
+			"label": "Provenance",
+			"rowHeader": "field",
+			"columns": [
+				{
+					"key": "value"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 14,
+				"width": 6,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "source_document"
+				},
+				{
+					"label": "chapter_range"
+				},
+				{
+					"label": "evidence_class"
+				},
+				{
+					"label": "confidence"
+				},
+				{
+					"label": "extracted_date"
+				},
+				{
+					"label": "extractor"
+				},
+				{
+					"label": "supersedes"
+				},
+				{
+					"label": "notes"
+				}
+			]
+		},
+		{
+			"id": "description",
+			"type": "rich-text",
+			"label": "Description",
+			"position": {
+				"col": 7,
+				"row": 14,
+				"width": 6,
+				"height": 4
+			}
+		}
+	]
+}

@@ -1,0 +1,180 @@
+"""Codex environments -> EngAIn scene documents + an engain.assets_manifest.v1 pack + a scene library index.
+
+Input is a compiled export (compile_vault). An environment record becomes a scene when it lays out its space:
+  extent:      [width, depth] in metres
+  structures:  [{id, kind: ground|water|wall|prop, asset: '<pack>:<path>', at: [x, z], size: [w, h_or_depth],
+                 region?: [x, y, w, h] px, tile?: metres per texture repeat, solid?: bool}]
+  entrances:   [{id, at: [x, z], size: [w, d], to: '<environment record_ref>', arrive: [x, z]}]
+Records without structures are skipped (reported). Nothing here admits or mints anything: entity ids are
+derived from record refs and stay provisional until EngAInOS mints world ids.
+
+Outputs, all in out_dir:
+  scenes/<scene_id>.json   scene doc for EngAIn /scene/load (scene_id, segments, entities with authored positions)
+  scene_index.json         scene library index ({"scenes": [{id, name, file}]}) for EngAIn clients
+  assets.manifest.json     engain.assets_manifest.v1: entity id -> {mode: scene, path: <kit piece>, codex: {...}}
+  engain.manifest.json     engain.manifest.v1 selecting this library and pack (point a client at it)
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+
+from .compile import ASSET_REF
+
+KINDS = {"ground", "water", "wall", "prop"}
+SCENE_PREFIX = "scene.codex_"
+
+
+def _slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
+
+
+def scene_id_of(env_ref: str) -> str:
+    return SCENE_PREFIX + _slug(env_ref.split("#", 1)[0].rsplit(".", 1)[-1])
+
+
+def entity_id_of(env_ref: str, local_id: str) -> str:
+    # Godot node names cannot hold . : @ / " %, and the host names nodes after entity ids.
+    return f"{_slug(scene_id_of(env_ref)[len(SCENE_PREFIX):])}__{_slug(local_id)}"
+
+
+def _resolve(ref: str, packs: dict, where: str, errors: list) -> str | None:
+    m = ASSET_REF.match(str(ref or ""))
+    if not m or ".." in m["path"].split("/"):
+        errors.append(f"{where}: asset reference must be '<pack>:<relative path>': {ref!r}")
+        return None
+    root = packs.get(m["pack"])
+    path = os.path.join(root, m["path"]) if root else None
+    if not path or not os.path.isfile(path):
+        errors.append(f"{where}: asset not found: {ref}")
+        return None
+    return path
+
+
+def _xz(v, where: str, errors: list, name: str) -> list | None:
+    if (isinstance(v, list) and len(v) == 2 and all(isinstance(n, (int, float)) and not isinstance(n, bool) for n in v)):
+        return [float(v[0]), float(v[1])]
+    errors.append(f"{where}: {name} must be [number, number], got {v!r}")
+    return None
+
+
+def _sprite_frames(png: str) -> dict:
+    """Aseprite JSON sidecar (same stem) -> {frames, frame_w, frame_h}; one frame when absent."""
+    side = os.path.splitext(png)[0] + ".json"
+    if not os.path.isfile(side):
+        return {"frames": 1}
+    frames = list((json.load(open(side, encoding="utf-8")).get("frames") or {}).values())
+    if not frames:
+        return {"frames": 1}
+    f = frames[0]["frame"]
+    return {"frames": len(frames), "frame_w": f["w"], "frame_h": f["h"]}
+
+
+def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str) -> dict:
+    packs = export.get("asset_packs") or {}
+    temporary = set(export.get("temporary_asset_packs") or ())
+    R = {r["record_ref"]: r for r in export["records"]}
+    errors, skipped, scenes, entities = [], [], [], {}
+
+    player = R.get(player_ref)
+    if not player or player["category"] != "character":
+        raise ValueError(f"player {player_ref!r} is not a character record")
+    sprite_ref = player["properties"].get("asset_sprite_run") or player["properties"].get("asset_sprite_idle")
+    sprite = _resolve(sprite_ref, packs, f"{player_ref}: asset_sprite_run", errors)
+    player_id = entity_id_of("codex.char", player_ref.rsplit(".", 1)[-1])
+    if sprite:
+        entities[player_id] = {"mode": "scene", "path": f"{kit}/codex_player.tscn",
+                               "codex": {"record_ref": player_ref, "kind": "player", "texture": sprite,
+                                         "asset": sprite_ref, "temporary": sprite_ref.split(":", 1)[0] in temporary,
+                                         **_sprite_frames(sprite)}}
+
+    envs = [r for r in export["records"] if r["category"] == "environment"]
+    for env in envs:
+        p, ref = env["properties"], env["record_ref"]
+        if not p.get("structures"):
+            skipped.append(ref)
+            continue
+        sid, where = scene_id_of(ref), env["document_ref"]["path"]
+        doc_entities = []
+        for s in p["structures"]:
+            w = f"{where}: structures[{s.get('id')!r}]"
+            kind = s.get("kind")
+            if kind not in KINDS or not s.get("id"):
+                errors.append(f"{w}: needs id and kind in {sorted(KINDS)}")
+                continue
+            tex, at, size = _resolve(s.get("asset"), packs, w, errors), _xz(s.get("at"), w, errors, "at"), \
+                _xz(s.get("size"), w, errors, "size")
+            if not (tex and at and size):
+                continue
+            eid = entity_id_of(ref, s["id"])
+            doc_entities.append({"entity_id": eid, "name": s["id"], "type": kind, "at": at})
+            entities[eid] = {"mode": "scene", "path": f"{kit}/codex_piece.tscn",
+                             "codex": {"record_ref": ref, "structure": s["id"], "kind": kind, "texture": tex,
+                                       "asset": s["asset"], "temporary": s["asset"].split(":", 1)[0] in temporary,
+                                       "region": s.get("region"), "size": size, "tile": s.get("tile"),
+                                       "solid": s.get("solid", True)}}
+        for e in p.get("entrances") or []:
+            w = f"{where}: entrances[{e.get('id')!r}]"
+            at, size, arrive = (_xz(e.get("at"), w, errors, "at"), _xz(e.get("size"), w, errors, "size"),
+                                _xz(e.get("arrive"), w, errors, "arrive"))
+            to = e.get("to")
+            if to not in (p.get("connects_to") or []):
+                errors.append(f"{w}: 'to' must be one of connects_to: {to!r}")
+                continue
+            if not (R.get(to) or {}).get("properties", {}).get("structures"):
+                errors.append(f"{w}: {to} has no layout (structures)")
+                continue
+            if not (at and size and arrive and e.get("id")):
+                continue
+            eid = entity_id_of(ref, e["id"])
+            doc_entities.append({"entity_id": eid, "name": e["id"], "type": "exit", "at": at})
+            entities[eid] = {"mode": "scene", "path": f"{kit}/codex_piece.tscn",
+                             "codex": {"record_ref": ref, "structure": e["id"], "kind": "exit", "size": size,
+                                       "to_scene": scene_id_of(to), "to_env": to, "arrive": arrive}}
+        start = next((e.get("arrive") for e in p.get("entrances") or [] if e.get("arrive")), [0, 0])
+        doc_entities.append({"entity_id": player_id, "name": player["title"], "type": "player", "at": start})
+
+        loc = R.get(p.get("location")) or {}
+        facts = [f"{k}: {v}" for k, v in sorted((loc.get("properties") or {}).items())
+                 if k in ("role", "type") and v]
+        evidence = sorted({x["ref"] for xs in (loc.get("evidence") or {}).values() for x in xs})
+        doc = {
+            "scene_id": sid, "@id": sid, "title": env["title"],
+            "segments": [{"id": f"{sid}.seg_0", "type": "environment",
+                          "text": f"{env['title']}. " + "; ".join(facts), "evidence": evidence}],
+            # authored positions: EngAIn's bridge reads (x, y, z) with z up, so ground [x, z] -> {x, y: z, z: 0}
+            "entities": [{"entity_id": d["entity_id"], "id": d["entity_id"], "name": d["name"], "type": d["type"],
+                          "position": {"x": d["at"][0], "y": d["at"][1], "z": 0.0}} for d in doc_entities],
+            "codex": {"record_ref": ref, "location": p.get("location"), "extent": p.get("extent"),
+                      "export_sha256": export.get("content_sha256")},
+        }
+        scenes.append(doc)
+
+    if errors:
+        return {"ok": False, "errors": errors, "skipped": skipped}
+    os.makedirs(os.path.join(out_dir, "scenes"), exist_ok=True)
+    index = []
+    for doc in scenes:
+        path = os.path.abspath(os.path.join(out_dir, "scenes", doc["scene_id"] + ".json"))
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(doc, fh, indent=1, ensure_ascii=False, sort_keys=True)
+        index.append({"id": doc["scene_id"], "name": doc["title"], "file": path, "format_status": "playable"})
+    out = os.path.abspath(out_dir)
+    files = {
+        "scene_index.json": {"scenes": index},
+        "assets.manifest.json": {"spec_version": "engain.assets_manifest.v1", "asset_pack_id": "codex",
+                                 "fallback": {"entity": {"mode": "procedural_capsule"},
+                                              "assistant_avatar": {"mode": "procedural_dragon"}},
+                                 "entities": entities, "types": {}},
+        "engain.manifest.json": {"spec_version": "engain.manifest.v1",
+                                 "active": {"asset_pack": "codex", "scene_library": "codex"},
+                                 "asset_packs": {"codex": {"root": out, "manifest": f"{out}/assets.manifest.json"}},
+                                 "scene_libraries": {"codex": {"root": f"{out}/scenes",
+                                                               "index": f"{out}/scene_index.json"}}},
+    }
+    for name, body in files.items():
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
+            json.dump(body, fh, indent=1, ensure_ascii=False, sort_keys=True)
+    return {"ok": True, "scenes": [d["scene_id"] for d in scenes], "entities": len(entities), "skipped": skipped,
+            "out_dir": out}

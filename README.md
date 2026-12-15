@@ -224,3 +224,31 @@ python3 -m codex compile codex_vault --manuscript-root /home/mytruelove/Download
   --out out/codex_export.json
 ```
 Run from `unified-codex-prototype/`. Writes `out/codex_export.json`; exit 1 if validation fails. Paths are arguments, never code.
+
+## Playable scenes through EngAIn (added 2026-12-09)
+
+`python3 -m codex scenes` turns environment records that lay out their space (`extent`, `structures`,
+`entrances`, `connects_to`; all `basis: design`) into EngAIn scene documents plus an
+`engain.assets_manifest.v1` pack (`codex/scenes.py`):
+
+```
+python3 -m codex scenes codex_vault \
+  --temporary-asset-pack temp=/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets \
+  --player proposed.char.mika --kit res://acceptance_game/kit --out-dir out/engain
+```
+Writes `out/engain/{scenes/*.json, scene_index.json, assets.manifest.json, engain.manifest.json}`; vault unchanged.
+Exit 1 on any unresolved asset or exit. Laid out today: `Env · compound_1` ⇄ `Env · command center
+(former Overseer's quarters)` (ch030); player Mika with the temporary `keen` sheet.
+
+Path: scene doc → host scene chooser → signed `/scene/load` (EngAIn runtime, isolated 8790) → snapshot
+`bridge_entities` (ids + authored positions kept) → asset manifest per entity id → kit piece
+(`semantic_copy/acceptance_game/kit/`: ground, water, wall, prop, exit, player). Exits call the host's
+own scene-load path. Dragon's scene context reads Codex scenes from the runtime snapshot (`source: codex`).
+
+Run it live: `/mnt/data-drive/EngAIn_Recovery/bin/engain_acceptance.sh start --with-codex-scenes --with-edit-authority`,
+then "Launch Dragon" in the editor and pick a Codex scene in the game's chooser. Headless check (world running):
+`semantic_copy/acceptance_game/kit/tests/drive_two_scenes.gd` (10 checks, screenshots). Tests: `tests/test_scenes.py`.
+
+Limitations of this test: entity ids are derived from record refs (no EngAInOS minting); movement is local
+to the Godot client (not an EngAIn command); layouts are hand-authored design values; the host is the
+disposable acceptance copy; the scenes are not Stageroom packets, so 8785 does not serve them.

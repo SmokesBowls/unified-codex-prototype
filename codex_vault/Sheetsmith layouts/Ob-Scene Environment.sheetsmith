@@ -1,0 +1,247 @@
+{
+	"name": "Ob-Scene Environment",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "identity",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 12,
+				"height": 2
+			},
+			"fields": [
+				{
+					"key": "scene_id",
+					"name": "Scene"
+				},
+				{
+					"key": "schema_version",
+					"name": "Schema"
+				},
+				{
+					"key": "aliases",
+					"name": "Aliases",
+					"list": true
+				}
+			]
+		},
+		{
+			"id": "env",
+			"type": "table",
+			"label": "Environment",
+			"rowHeader": "element",
+			"columns": [
+				{
+					"key": "value"
+				},
+				{
+					"key": "units"
+				},
+				{
+					"key": "qualitative_capability"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 8,
+				"height": 8
+			},
+			"rows": [
+				{
+					"label": "env.time"
+				},
+				{
+					"label": "env.terrain_type"
+				},
+				{
+					"label": "env.climate"
+				},
+				{
+					"label": "env.weather"
+				},
+				{
+					"label": "env.temperature"
+				},
+				{
+					"label": "env.wind_direction"
+				},
+				{
+					"label": "env.wind_intensity"
+				},
+				{
+					"label": "env.pressure"
+				},
+				{
+					"label": "env.oxygen_availability"
+				},
+				{
+					"label": "env.atmospheric_toxicity"
+				},
+				{
+					"label": "env.radiation"
+				},
+				{
+					"label": "env.gravity_magnitude"
+				},
+				{
+					"label": "env.gravity_vector"
+				},
+				{
+					"label": "env.depth"
+				},
+				{
+					"label": "env.water_depth"
+				},
+				{
+					"label": "env.water_pressure"
+				},
+				{
+					"label": "env.fluid_flow"
+				},
+				{
+					"label": "env.friction"
+				},
+				{
+					"label": "env.traction"
+				},
+				{
+					"label": "env.terrain_stability"
+				},
+				{
+					"label": "env.vegetation_growth"
+				},
+				{
+					"label": "env.erosion"
+				}
+			],
+			"openRows": true
+		},
+		{
+			"id": "effect",
+			"type": "table",
+			"label": "Environmental effects",
+			"rowHeader": "effect",
+			"columns": [
+				{
+					"key": "type",
+					"type": "level",
+					"levels": [
+						"—",
+						"effect.buff",
+						"effect.debuff",
+						"effect.persistent_wound"
+					],
+					"input": "select"
+				},
+				{
+					"key": "target_id"
+				},
+				{
+					"key": "stacking",
+					"type": "level",
+					"levels": [
+						"—",
+						"add",
+						"multiply",
+						"max",
+						"replace",
+						"unique"
+					],
+					"input": "select"
+				},
+				{
+					"key": "amount",
+					"type": "number"
+				},
+				{
+					"key": "priority",
+					"type": "number"
+				},
+				{
+					"key": "duration"
+				},
+				{
+					"key": "source"
+				},
+				{
+					"key": "provenance",
+					"secondary": true
+				}
+			],
+			"position": {
+				"col": 9,
+				"row": 3,
+				"width": 4,
+				"height": 8
+			},
+			"openRows": true
+		},
+		{
+			"id": "provenance",
+			"type": "table",
+			"label": "Provenance",
+			"rowHeader": "field",
+			"columns": [
+				{
+					"key": "value"
+				}
+			],
+			"position": {
+				"col": 1,
+				"row": 11,
+				"width": 6,
+				"height": 4
+			},
+			"rows": [
+				{
+					"label": "source_document"
+				},
+				{
+					"label": "chapter_range"
+				},
+				{
+					"label": "evidence_class"
+				},
+				{
+					"label": "confidence"
+				},
+				{
+					"label": "extracted_date"
+				},
+				{
+					"label": "extractor"
+				},
+				{
+					"label": "supersedes"
+				},
+				{
+					"label": "notes"
+				}
+			]
+		},
+		{
+			"id": "description",
+			"type": "rich-text",
+			"label": "Description",
+			"position": {
+				"col": 7,
+				"row": 11,
+				"width": 6,
+				"height": 4
+			}
+		}
+	]
+}
