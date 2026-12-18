@@ -1,0 +1,55 @@
+{
+  "name": "jorik ch036 variant D",
+  "createdAt": "2026-12-15T00:00:00.000Z",
+  "description": "Variant D (benchmarked 2026-12-15): fill, verify, complete, then a 4th pass that only empties the Qty cells. Writes 'Jorik D (...)' notes in Test runs; review '(4 final)' and run tools/sheet-check on it. The original 'jorik ch036' preset is unchanged.",
+  "blocks": [
+    {
+      "id": "pass1",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/Jorik (ch036).md",
+      "promptFile": "tools/obscene-populate-d.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik D (1 fill).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass2",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/Jorik (ch036).md",
+      "promptFile": "tools/goblin-verify-d.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik D (2 verify).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass3",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Test runs/Jorik D (1 fill).md",
+      "promptFile": "tools/goblin-complete-d.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik D (3 complete).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass4",
+      "operation": "process",
+      "sourceType": "previous",
+      "sourcePath": "",
+      "promptFile": "tools/goblin-strip-counts.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik D (4 final).md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}

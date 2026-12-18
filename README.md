@@ -252,3 +252,53 @@ then "Launch Dragon" in the editor and pick a Codex scene in the game's chooser.
 Limitations of this test: entity ids are derived from record refs (no EngAInOS minting); movement is local
 to the Godot client (not an EngAIn command); layouts are hand-authored design values; the host is the
 disposable acceptance copy; the scenes are not Stageroom packets, so 8785 does not serve them.
+
+## Chapter 036 slice: Jorik in Heartpeak and the obsidian stairwell (added 2026-12-15)
+
+**The profile pipeline** (Ob-Scene Profile since 2026-12-16; see "Ob-Scene Profile" below):
+1. **Busy Goblins** preset `jorik ch036 profile` writes `_AI/BusyGoblins/Test runs/Jorik P (3 final).md`.
+2. **`tools/sheet-check/sheet_check.py`** checks it (must show no FAIL).
+3. **`tools/sheet-check/merge_profile.py`** adds the sections the Codex note lacks. `--sections` picks which; without `--write` it is a dry run.
+
+The Variant D preset (`jorik ch036 variant D`, Character layout) is kept but no longer developed.
+
+**Scenes:** `Env · Heartpeak` (with the Heartpeak spire) ⇄ `Env · obsidian stairwell`, joined through the spire's fold. Their layouts are **placeholders** (`layout_status: placeholder`) built from the temporary pack. Jorik uses the temporary `keen` sheet.
+
+Build:
+```
+python3 -m codex scenes codex_vault \
+  --temporary-asset-pack temp=/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets \
+  --player proposed.char.jorik --kit res://acceptance_game/kit --out-dir out/engain_ch036
+```
+
+Play live:
+```
+CODEX_OUT=/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/out/engain_ch036 \
+  /mnt/data-drive/EngAIn_Recovery/bin/engain_acceptance.sh start --with-codex-scenes
+```
+Then pick `Env · Heartpeak` in the game's chooser.
+
+**Headless check:** `semantic_copy/acceptance_game/kit/tests/drive_ch036.gd`, 11 checks, PASS on 2026-12-15. Screenshots are in `EngAIn_Recovery/CH036_PLAYABLE_2026-12-15/`.
+
+**Items: deferred by owner decision (2026-12-15).** Player inventory in EngAIn is not needed now; scene load registers combat stats only. The game's item list will live in its own place once the in-game items are decided. A bow can be one of them, and Jorik can get an item invented for his profile then. Codex already links the horn bow (`held_by: [[Jorik]]` → export `views.inventory`) if the runtime ever picks it up.
+
+## Ob-Scene Profile: the character layout (2026-12-16)
+
+The owner's decision: `Ob-Scene Profile` replaces `Ob-Scene Character` for character development. Character notes are still compiled, for backward compatibility only.
+
+**Compiler** (`codex/sheet.py`, `profile_properties`):
+- A Profile note compiles to one structured `profile` property (with `profile_basis: design`). It is keyed exactly as the note is: section labels (registry ids such as `resource.hp`), table row names (`attr.str`) and column keys.
+- A pool keeps `current` and `max` apart. A table keeps every column, and a blank cell is `null`. A track stores its index or yes/no. Identity stays text, so `level: 01` stays `"01"`.
+- Nothing is flattened into scalar properties, defaulted or derived. An empty section is absent.
+- Errors: a table header that doesn't match the layout, a word in a number column, an enum or track index out of range, a duplicate row, and Identity and frontmatter both declaring a field (`name`/title, `species`, `aliases`, `entity_id`).
+- A `[[link]]` in `item_ref`, `target_id` or `profile_ref` compiles to the record reference; an unresolved link is an error.
+- An Identity `entity_id` is kept as written, with a warning; the record's `entity_id` stays unset, because EngAInOS mints ids.
+
+**Test fixtures:**
+- **Geralt:** `tests/fixtures/geralt_profile.md` is a byte-for-byte copy of the owner's hand-filled `Templates/geralt profile.md`. Its numbers are authored design values, not book evidence. `tests/test_profile.py` proves they compile unchanged and structured.
+- **Jorik:** `Characters/Jorik.md` is on the Profile layout since 2026-12-16. The checkpoint is `EngAIn_Recovery/checkpoints/codex_profile_switch_pre_2026-12-16.zip`. Its frontmatter, citations, links, Appearance and Backstory are unchanged. Archetype moved from the old sheet into frontmatter (`archetype: scout`, `archetype_basis: design`), so it compiles to the same property.
+
+**Goblin preset** `jorik ch036 profile`, with prompts `tools/obscene-profile-fill.md`, `goblin-profile-verify.md` and `goblin-profile-complete.md`:
+- It runs three passes: fill, verify, complete. There is no count-stripping pass.
+- It fills only Identity, Equipment, Appearance and Backstory, with a rule that a fact goes in only when this character acts, holds or is described in that line.
+- Mechanical sections stay empty for the designer. A number goes in only when the book states it, and sheet_check enforces that.

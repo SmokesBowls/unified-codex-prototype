@@ -1,0 +1,300 @@
+---
+chapter_number: '086'
+chapter: fragmented_beginning/sanctuary_to_storm
+index_kind: objects
+source: book_16_fragmented_beginning/086_sanctuary_to_storm.md
+source_sha256: 4c21c2ff5fed1a60e65dd0bac4483ca7c17770070dc90b8f9a39792e6d928f59
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · fragmented_beginning/sanctuary_to_storm
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **crystalline formations** ×1 (lines 6): fragmented_beginning/sanctuary_to_storm#w36
+- **sanctuary's entrance** ×1 (lines 6): fragmented_beginning/sanctuary_to_storm#w4884occ2
+- **Mr. GPT** ×21 (lines 6, 14, 20, 34, 46, 56, 98, 110, 114, 130, 140, 148, 156, 166, 172, 174, 196, 212, 218, 232, 236) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w17108, fragmented_beginning/sanctuary_to_storm#w17108occ2, fragmented_beginning/sanctuary_to_storm#w17108occ3, fragmented_beginning/sanctuary_to_storm#w17108occ4, fragmented_beginning/sanctuary_to_storm#w17108occ5, fragmented_beginning/sanctuary_to_storm#w17108occ6 …
+- **GPT** ×50 (lines 6, 14, 16, 20, 32, 34, 46, 48, 56, 60, 68, 78, 82, 84, 98, 110, 114, 118, 126, 130, 140, 148, 154, 156, 166, 172, 174, 190, 194, 196, 208, 212, 218, 222, 232, 236, 242, 246, 250, 254, 258, 266, 274, 280, 292, 298, 304) [all caps]: fragmented_beginning/sanctuary_to_storm#w17109, fragmented_beginning/sanctuary_to_storm#w17109occ2, fragmented_beginning/sanctuary_to_storm#w17109occ3, fragmented_beginning/sanctuary_to_storm#w17109occ4, fragmented_beginning/sanctuary_to_storm#w17109occ5, fragmented_beginning/sanctuary_to_storm#w17109occ6 …
+- **stellar fusion** ×4 (lines 8, 148, 152, 174): fragmented_beginning/sanctuary_to_storm#w3071, fragmented_beginning/sanctuary_to_storm#w3071occ6, fragmented_beginning/sanctuary_to_storm#w3071occ8, fragmented_beginning/sanctuary_to_storm#w3071occ10
+- **resonance chamber** ×1 (lines 10): fragmented_beginning/sanctuary_to_storm#w496
+- **wind** ×7 (lines 10, 20, 42, 62, 76, 174, 234): fragmented_beginning/sanctuary_to_storm#w579, fragmented_beginning/sanctuary_to_storm#w579occ2, fragmented_beginning/sanctuary_to_storm#w579occ3, fragmented_beginning/sanctuary_to_storm#w579occ4, fragmented_beginning/sanctuary_to_storm#w579occ5, fragmented_beginning/sanctuary_to_storm#w579occ6 …
+- **Void Spire resonance** ×4 (lines 10, 22, 32, 140): fragmented_beginning/sanctuary_to_storm#w5570, fragmented_beginning/sanctuary_to_storm#w5570occ3, fragmented_beginning/sanctuary_to_storm#w5570occ4, fragmented_beginning/sanctuary_to_storm#w5570occ7
+- **Rongtai** ×13 (lines 12, 24, 62, 66, 70, 96, 128, 136, 164, 228, 230, 268, 306) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w17130, fragmented_beginning/sanctuary_to_storm#w17130occ2, fragmented_beginning/sanctuary_to_storm#w17130occ3, fragmented_beginning/sanctuary_to_storm#w17130occ4, fragmented_beginning/sanctuary_to_storm#w17130occ5, fragmented_beginning/sanctuary_to_storm#w17130occ6 …
+- **shadow-light magic** ×5 (lines 12, 62, 122, 228, 306): fragmented_beginning/sanctuary_to_storm#w799, fragmented_beginning/sanctuary_to_storm#w799occ2, fragmented_beginning/sanctuary_to_storm#w799occ3, fragmented_beginning/sanctuary_to_storm#w799occ4, fragmented_beginning/sanctuary_to_storm#w799occ6
+- **magic** ×16 (lines 12, 62, 110, 122, 144, 148, 154, 156, 208, 216, 226, 228, 306, 308): fragmented_beginning/sanctuary_to_storm#w288, fragmented_beginning/sanctuary_to_storm#w288occ2, fragmented_beginning/sanctuary_to_storm#w288occ3, fragmented_beginning/sanctuary_to_storm#w288occ4, fragmented_beginning/sanctuary_to_storm#w288occ5, fragmented_beginning/sanctuary_to_storm#w288occ6 …
+- **aurora** ×1 (lines 12): fragmented_beginning/sanctuary_to_storm#w5961
+- **crystalline device** ×1 (lines 14): fragmented_beginning/sanctuary_to_storm#w36occ2
+- **device** ×3 (lines 14, 244, 282): fragmented_beginning/sanctuary_to_storm#w5561, fragmented_beginning/sanctuary_to_storm#w5561occ2, fragmented_beginning/sanctuary_to_storm#w5561occ3
+- **otherworldly energy** ×1 (lines 14): fragmented_beginning/sanctuary_to_storm#w17218
+- **protocols** ×1 (lines 14) [variant of Protocols]: fragmented_beginning/sanctuary_to_storm#w3057
+- **Protocols** ×1 (lines 14) [variant of protocols]: fragmented_beginning/sanctuary_to_storm#w9655
+- **sanctuary** ×9 (lines 16, 26, 28, 46, 48, 60, 122, 212, 312): fragmented_beginning/sanctuary_to_storm#w4884occ3, fragmented_beginning/sanctuary_to_storm#w4884occ5, fragmented_beginning/sanctuary_to_storm#w4884occ6, fragmented_beginning/sanctuary_to_storm#w4884occ7, fragmented_beginning/sanctuary_to_storm#w4884occ8, fragmented_beginning/sanctuary_to_storm#w4884occ9 …
+- **Crimson Blood carrier** ×1 (lines 16): fragmented_beginning/sanctuary_to_storm#w2984
+- **dragon mail fragments** ×1 (lines 16): fragmented_beginning/sanctuary_to_storm#w9129
+- **Isla** ×23 (lines 18, 38, 54, 72, 74, 80, 82, 102, 112, 160, 180, 182, 184, 186, 188, 202, 204, 224, 262, 270, 272, 276, 308) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w17249, fragmented_beginning/sanctuary_to_storm#w17249occ2, fragmented_beginning/sanctuary_to_storm#w17249occ3, fragmented_beginning/sanctuary_to_storm#w17249occ4, fragmented_beginning/sanctuary_to_storm#w17249occ5, fragmented_beginning/sanctuary_to_storm#w17249occ6 …
+- **research materials** ×1 (lines 18): fragmented_beginning/sanctuary_to_storm#w6302
+- **waterproof satchel** ×1 (lines 18): fragmented_beginning/sanctuary_to_storm#w19028
+- **scholar** ×5 (lines 18, 54, 114, 184, 224): fragmented_beginning/sanctuary_to_storm#w12528, fragmented_beginning/sanctuary_to_storm#w12528occ3, fragmented_beginning/sanctuary_to_storm#w12528occ4, fragmented_beginning/sanctuary_to_storm#w12528occ5, fragmented_beginning/sanctuary_to_storm#w12528occ6
+- **sanctuary's knowledge** ×1 (lines 18): fragmented_beginning/sanctuary_to_storm#w4884occ4
+- **texts** ×2 (lines 18, 40): fragmented_beginning/sanctuary_to_storm#w10252, fragmented_beginning/sanctuary_to_storm#w10252occ2
+- **languages** ×1 (lines 18): fragmented_beginning/sanctuary_to_storm#w6056
+- **Nephilim** ×5 (lines 18, 36, 76, 86, 304) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w3771, fragmented_beginning/sanctuary_to_storm#w3771occ2, fragmented_beginning/sanctuary_to_storm#w3771occ3, fragmented_beginning/sanctuary_to_storm#w3771occ4, fragmented_beginning/sanctuary_to_storm#w3771occ6
+- **traveling cloak** ×2 (lines 20, 130): fragmented_beginning/sanctuary_to_storm#w1474, fragmented_beginning/sanctuary_to_storm#w1474occ2
+- **crystalline hook** ×1 (lines 20): fragmented_beginning/sanctuary_to_storm#w36occ3
+- **ancient** ×6 (lines 20, 22, 50, 74, 104, 142): fragmented_beginning/sanctuary_to_storm#w821, fragmented_beginning/sanctuary_to_storm#w821occ2, fragmented_beginning/sanctuary_to_storm#w821occ4, fragmented_beginning/sanctuary_to_storm#w821occ5, fragmented_beginning/sanctuary_to_storm#w821occ6, fragmented_beginning/sanctuary_to_storm#w821occ7
+- **The Tidecallers** ×2 (lines 20, 88): fragmented_beginning/sanctuary_to_storm#w10occ13, fragmented_beginning/sanctuary_to_storm#w10occ44
+- **forces** ×14 (lines 20, 52, 98, 124, 134, 152, 176, 188, 198, 200, 202, 266, 284, 300): fragmented_beginning/sanctuary_to_storm#w476, fragmented_beginning/sanctuary_to_storm#w476occ2, fragmented_beginning/sanctuary_to_storm#w476occ3, fragmented_beginning/sanctuary_to_storm#w476occ4, fragmented_beginning/sanctuary_to_storm#w476occ5, fragmented_beginning/sanctuary_to_storm#w476occ6 …
+- **The Highland Giants** ×4 (lines 20, 76, 90, 238): fragmented_beginning/sanctuary_to_storm#w10occ14, fragmented_beginning/sanctuary_to_storm#w10occ40, fragmented_beginning/sanctuary_to_storm#w10occ45, fragmented_beginning/sanctuary_to_storm#w10occ93
+- **Highland Giants** ×8 (lines 20, 56, 90, 100, 214, 232, 236, 238) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w4023, fragmented_beginning/sanctuary_to_storm#w4023occ3, fragmented_beginning/sanctuary_to_storm#w4023occ5, fragmented_beginning/sanctuary_to_storm#w4023occ6, fragmented_beginning/sanctuary_to_storm#w4023occ7, fragmented_beginning/sanctuary_to_storm#w4023occ8 …
+- **The Forest Giants** ×2 (lines 20, 92): fragmented_beginning/sanctuary_to_storm#w10occ15, fragmented_beginning/sanctuary_to_storm#w10occ46
+- **geometric patterns** ×1 (lines 22): fragmented_beginning/sanctuary_to_storm#w1175occ2
+- **Anunnaki** ×5 (lines 22, 98, 102, 104, 294) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: fragmented_beginning/sanctuary_to_storm#w2976, fragmented_beginning/sanctuary_to_storm#w2976occ2, fragmented_beginning/sanctuary_to_storm#w2976occ3, fragmented_beginning/sanctuary_to_storm#w2976occ4, fragmented_beginning/sanctuary_to_storm#w2976occ5
+- **consciousness** ×3 (lines 22, 242, 298): fragmented_beginning/sanctuary_to_storm#w30, fragmented_beginning/sanctuary_to_storm#w30occ2, fragmented_beginning/sanctuary_to_storm#w30occ3
+- **stellar energy** ×6 (lines 24, 56, 84, 208, 254, 292): fragmented_beginning/sanctuary_to_storm#w3071occ3, fragmented_beginning/sanctuary_to_storm#w3071occ4, fragmented_beginning/sanctuary_to_storm#w3071occ5, fragmented_beginning/sanctuary_to_storm#w3071occ12, fragmented_beginning/sanctuary_to_storm#w3071occ13, fragmented_beginning/sanctuary_to_storm#w3071occ14
+- **Earth Giant settlement** ×1 (lines 28): fragmented_beginning/sanctuary_to_storm#w116occ2
+- **massive being** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w420
+- **Birds** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w17657
+- **smaller creatures** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w1430
+- **tree line** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w1371
+- **moss and lichen** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w2150
+- **saplings** ×1 (lines 30): fragmented_beginning/sanctuary_to_storm#w17011
+- **bones** ×2 (lines 32, 286): fragmented_beginning/sanctuary_to_storm#w3286, fragmented_beginning/sanctuary_to_storm#w3286occ2
+- **Fifth Coming** ×8 (lines 34, 114, 224, 280, 284, 292, 296, 298) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w4405, fragmented_beginning/sanctuary_to_storm#w4405occ2, fragmented_beginning/sanctuary_to_storm#w4405occ3, fragmented_beginning/sanctuary_to_storm#w4405occ4, fragmented_beginning/sanctuary_to_storm#w4405occ5, fragmented_beginning/sanctuary_to_storm#w4405occ6 …
+- **chest** ×6 (lines 36, 60, 130, 172, 176, 246): fragmented_beginning/sanctuary_to_storm#w1927, fragmented_beginning/sanctuary_to_storm#w1927occ2, fragmented_beginning/sanctuary_to_storm#w1927occ3, fragmented_beginning/sanctuary_to_storm#w1927occ4, fragmented_beginning/sanctuary_to_storm#w1927occ5, fragmented_beginning/sanctuary_to_storm#w1927occ6
+- **Earth Giants** ×4 (lines 36, 42, 86, 100) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w116occ3, fragmented_beginning/sanctuary_to_storm#w116occ4, fragmented_beginning/sanctuary_to_storm#w116occ7, fragmented_beginning/sanctuary_to_storm#w116occ8
+- **Aeon Keepers** ×2 (lines 36, 242) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: fragmented_beginning/sanctuary_to_storm#w45, fragmented_beginning/sanctuary_to_storm#w45occ2
+- **wounds** ×2 (lines 36, 286): fragmented_beginning/sanctuary_to_storm#w3672, fragmented_beginning/sanctuary_to_storm#w3672occ2
+- **scholar's certainty** ×1 (lines 38) [?]: fragmented_beginning/sanctuary_to_storm#w12528occ2
+- **Sundering** ×3 (lines 38, 76, 96) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w3810, fragmented_beginning/sanctuary_to_storm#w3810occ2, fragmented_beginning/sanctuary_to_storm#w3810occ3
+- **ancient texts** ×1 (lines 40): fragmented_beginning/sanctuary_to_storm#w821occ3
+- **The windship** ×5 (lines 42, 58, 120, 134, 262): fragmented_beginning/sanctuary_to_storm#w10occ25, fragmented_beginning/sanctuary_to_storm#w10occ34, fragmented_beginning/sanctuary_to_storm#w10occ53, fragmented_beginning/sanctuary_to_storm#w10occ58, fragmented_beginning/sanctuary_to_storm#w10occ100
+- **windship** ×6 (lines 42, 58, 120, 134, 138, 262): fragmented_beginning/sanctuary_to_storm#w19040, fragmented_beginning/sanctuary_to_storm#w19040occ2, fragmented_beginning/sanctuary_to_storm#w19040occ3, fragmented_beginning/sanctuary_to_storm#w19040occ4, fragmented_beginning/sanctuary_to_storm#w19040occ5, fragmented_beginning/sanctuary_to_storm#w19040occ6
+- **hybrid** ×2 (lines 42, 198): fragmented_beginning/sanctuary_to_storm#w5838, fragmented_beginning/sanctuary_to_storm#w5838occ2
+- **hull** ×2 (lines 42, 134): fragmented_beginning/sanctuary_to_storm#w3818, fragmented_beginning/sanctuary_to_storm#w3818occ2
+- **tree** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w1371occ2
+- **Earth Giant methods** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w116occ5
+- **wood** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w2127
+- **steel** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w8619
+- **Crystalline sails** ×1 (lines 42) [variant of crystalline sails]: fragmented_beginning/sanctuary_to_storm#w6114
+- **magical currents** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w374
+- **navigation runes** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w5680
+- **changing conditions** ×1 (lines 42): fragmented_beginning/sanctuary_to_storm#w5796
+- **ship** ×7 (lines 44, 50, 72, 116, 138, 264, 278): fragmented_beginning/sanctuary_to_storm#w7448, fragmented_beginning/sanctuary_to_storm#w7448occ2, fragmented_beginning/sanctuary_to_storm#w7448occ3, fragmented_beginning/sanctuary_to_storm#w7448occ4, fragmented_beginning/sanctuary_to_storm#w7448occ5, fragmented_beginning/sanctuary_to_storm#w7448occ6 …
+- **gangplank** ×1 (lines 44): fragmented_beginning/sanctuary_to_storm#w19041
+- **weather-worn human** ×1 (lines 44): fragmented_beginning/sanctuary_to_storm#w3963
+- **leathery skin** ×1 (lines 44): fragmented_beginning/sanctuary_to_storm#w11076
+- **harsh elements** ×1 (lines 44): fragmented_beginning/sanctuary_to_storm#w6145
+- **Captain Moros** ×2 (lines 44, 106) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w11015, fragmented_beginning/sanctuary_to_storm#w11015occ2
+- **hermit of Kavurn's Echo** ×2 (lines 46, 208): fragmented_beginning/sanctuary_to_storm#w19043, fragmented_beginning/sanctuary_to_storm#w19043occ3
+- **small token** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w1634occ2
+- **crystalline compass** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w36occ4
+- **north** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w6226
+- **strongest concentration of vril energy** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w8107
+- **artifact** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w9256
+- **early days** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w2642
+- **trusted traders** ×1 (lines 48): fragmented_beginning/sanctuary_to_storm#w4361
+- **Seeker's Star** ×1 (lines 50): fragmented_beginning/sanctuary_to_storm#w19046
+- **Storm Giant trader** ×1 (lines 50): fragmented_beginning/sanctuary_to_storm#w5821occ2
+- **keeper of ancient knowledge** ×1 (lines 50): fragmented_beginning/sanctuary_to_storm#w7237
+- **Ironwater** ×3 (lines 52, 106, 108) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w19048, fragmented_beginning/sanctuary_to_storm#w19048occ2, fragmented_beginning/sanctuary_to_storm#w19048occ3
+- **Mages Guild** ×1 (lines 52) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w11274
+- **Guild** ×12 (lines 52, 56, 112, 118, 140, 226, 230, 240, 264, 286, 296, 300) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w16135, fragmented_beginning/sanctuary_to_storm#w16135occ2, fragmented_beginning/sanctuary_to_storm#w16135occ3, fragmented_beginning/sanctuary_to_storm#w16135occ4, fragmented_beginning/sanctuary_to_storm#w16135occ5, fragmented_beginning/sanctuary_to_storm#w16135occ7 …
+- **Ironspire** ×3 (lines 52, 54, 300) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w2635, fragmented_beginning/sanctuary_to_storm#w2635occ2, fragmented_beginning/sanctuary_to_storm#w2635occ3
+- **regulations** ×1 (lines 52): fragmented_beginning/sanctuary_to_storm#w7511
+- **vril harvesting** ×1 (lines 54): fragmented_beginning/sanctuary_to_storm#w18942occ2
+- **Earth Giant dock workers** ×1 (lines 58): fragmented_beginning/sanctuary_to_storm#w116occ6
+- **mooring lines** ×1 (lines 58): fragmented_beginning/sanctuary_to_storm#w13994
+- **ropes** ×1 (lines 58): fragmented_beginning/sanctuary_to_storm#w14175
+- **tree trunks** ×1 (lines 58): fragmented_beginning/sanctuary_to_storm#w1371occ3
+- **crystalline sails** ×3 (lines 58, 120, 138) [variant of Crystalline sails]: fragmented_beginning/sanctuary_to_storm#w36occ5, fragmented_beginning/sanctuary_to_storm#w36occ6, fragmented_beginning/sanctuary_to_storm#w36occ7
+- **morning breeze** ×1 (lines 58): fragmented_beginning/sanctuary_to_storm#w1671occ2
+- **Void Spire resonance key** ×2 (lines 60, 130): fragmented_beginning/sanctuary_to_storm#w5570occ5, fragmented_beginning/sanctuary_to_storm#w5570occ6
+- **resonance key** ×4 (lines 60, 130, 176, 246): fragmented_beginning/sanctuary_to_storm#w496occ9, fragmented_beginning/sanctuary_to_storm#w496occ10, fragmented_beginning/sanctuary_to_storm#w496occ14, fragmented_beginning/sanctuary_to_storm#w496occ18
+- **dark hair** ×1 (lines 62): fragmented_beginning/sanctuary_to_storm#w1698
+- **nimbus** ×1 (lines 62): fragmented_beginning/sanctuary_to_storm#w19054
+- **glow** ×3 (lines 62, 148, 292): fragmented_beginning/sanctuary_to_storm#w1791, fragmented_beginning/sanctuary_to_storm#w1791occ2, fragmented_beginning/sanctuary_to_storm#w1791occ3
+- **Relief** ×1 (lines 64): fragmented_beginning/sanctuary_to_storm#w1961
+- **dragons** ×3 (lines 66, 180, 272): fragmented_beginning/sanctuary_to_storm#w12998, fragmented_beginning/sanctuary_to_storm#w12998occ2, fragmented_beginning/sanctuary_to_storm#w12998occ3
+- **Wisdom** ×1 (lines 66) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w6594
+- **knowing all answers** ×1 (lines 66): fragmented_beginning/sanctuary_to_storm#w2373
+- **knowing when to stop asking questions** ×1 (lines 66): fragmented_beginning/sanctuary_to_storm#w2373occ2
+- **start seeking solutions** ×1 (lines 66): fragmented_beginning/sanctuary_to_storm#w5243
+- **dragon** ×9 (lines 68, 178, 180, 182, 184, 188, 270, 272): fragmented_beginning/sanctuary_to_storm#w9129occ2, fragmented_beginning/sanctuary_to_storm#w9129occ4, fragmented_beginning/sanctuary_to_storm#w9129occ5, fragmented_beginning/sanctuary_to_storm#w9129occ6, fragmented_beginning/sanctuary_to_storm#w9129occ7, fragmented_beginning/sanctuary_to_storm#w9129occ8 …
+- **grandmother** ×1 (lines 70): fragmented_beginning/sanctuary_to_storm#w17172
+- **eastern kingdoms** ×1 (lines 70): fragmented_beginning/sanctuary_to_storm#w8015
+- **dragon-worship** ×1 (lines 70): fragmented_beginning/sanctuary_to_storm#w9129occ3
+- **west** ×1 (lines 70): fragmented_beginning/sanctuary_to_storm#w9386
+- **concordance** ×1 (lines 72): fragmented_beginning/sanctuary_to_storm#w19056
+- **Giant dialects** ×1 (lines 72): fragmented_beginning/sanctuary_to_storm#w1399occ11
+- **First Language** ×3 (lines 72, 78, 80) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w1678, fragmented_beginning/sanctuary_to_storm#w1678occ2, fragmented_beginning/sanctuary_to_storm#w1678occ3
+- **scrolls** ×1 (lines 74): fragmented_beginning/sanctuary_to_storm#w15227
+- **books** ×1 (lines 74): fragmented_beginning/sanctuary_to_storm#w8899
+- **recent transcriptions** ×1 (lines 74): fragmented_beginning/sanctuary_to_storm#w5071
+- **Highland Giants' wind-speech** ×1 (lines 76): fragmented_beginning/sanctuary_to_storm#w4023occ4
+- **Tidecallers' deep-tongue** ×1 (lines 76): fragmented_beginning/sanctuary_to_storm#w2692occ2
+- **strategy** ×1 (lines 84): fragmented_beginning/sanctuary_to_storm#w3504
+- **diagrams** ×1 (lines 84): fragmented_beginning/sanctuary_to_storm#w18977
+- **glowing fingers** ×1 (lines 84): fragmented_beginning/sanctuary_to_storm#w1837
+- **three-dimensional models** ×1 (lines 84): fragmented_beginning/sanctuary_to_storm#w696occ3
+- **slowly** ×1 (lines 84): fragmented_beginning/sanctuary_to_storm#w1122
+- **The Nephilim ritual** ×2 (lines 86, 304) [?]: fragmented_beginning/sanctuary_to_storm#w10occ41, fragmented_beginning/sanctuary_to_storm#w10occ111
+- **five essences** ×3 (lines 86, 96, 304): fragmented_beginning/sanctuary_to_storm#w1670, fragmented_beginning/sanctuary_to_storm#w1670occ2, fragmented_beginning/sanctuary_to_storm#w1670occ3
+- **the Volcanic Giants** ×1 (lines 94): fragmented_beginning/sanctuary_to_storm#w20occ103
+- **transformation** ×6 (lines 94, 178, 180, 206, 222, 242): fragmented_beginning/sanctuary_to_storm#w335, fragmented_beginning/sanctuary_to_storm#w335occ2, fragmented_beginning/sanctuary_to_storm#w335occ3, fragmented_beginning/sanctuary_to_storm#w335occ4, fragmented_beginning/sanctuary_to_storm#w335occ5, fragmented_beginning/sanctuary_to_storm#w335occ6
+- **Five tribes** ×1 (lines 96): fragmented_beginning/sanctuary_to_storm#w2023
+- **The Anunnaki** ×1 (lines 98) [also a Codex name: faction Anunnaki]: fragmented_beginning/sanctuary_to_storm#w10occ49
+- **the Giant tribes** ×2 (lines 100, 304): fragmented_beginning/sanctuary_to_storm#w20occ110, fragmented_beginning/sanctuary_to_storm#w20occ270
+- **walls of mistrust** ×1 (lines 100): fragmented_beginning/sanctuary_to_storm#w1114
+- **the city of Ironwater** ×1 (lines 108): fragmented_beginning/sanctuary_to_storm#w20occ119
+- **cook-fires** ×1 (lines 108): fragmented_beginning/sanctuary_to_storm#w19073
+- **forge-smoke** ×1 (lines 108): fragmented_beginning/sanctuary_to_storm#w4376
+- **dark columns** ×1 (lines 108): fragmented_beginning/sanctuary_to_storm#w1698occ2
+- **combat** ×5 (lines 108, 110, 116, 126, 286): fragmented_beginning/sanctuary_to_storm#w3380, fragmented_beginning/sanctuary_to_storm#w3380occ2, fragmented_beginning/sanctuary_to_storm#w3380occ3, fragmented_beginning/sanctuary_to_storm#w3380occ4, fragmented_beginning/sanctuary_to_storm#w3380occ5
+- **Magical discharge patterns** ×1 (lines 110): fragmented_beginning/sanctuary_to_storm#w6227
+- **The Null-Mages** ×2 (lines 112, 226): fragmented_beginning/sanctuary_to_storm#w10occ52, fragmented_beginning/sanctuary_to_storm#w10occ88
+- **Null-Mages** ×2 (lines 112, 226) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w15717, fragmented_beginning/sanctuary_to_storm#w15717occ12
+- **Mages** ×9 (lines 112, 134, 136, 142, 156, 168, 208, 214, 226) [capitalised mid-sentence, variant of mages]: fragmented_beginning/sanctuary_to_storm#w11274occ2, fragmented_beginning/sanctuary_to_storm#w11274occ3, fragmented_beginning/sanctuary_to_storm#w11274occ4, fragmented_beginning/sanctuary_to_storm#w11274occ5, fragmented_beginning/sanctuary_to_storm#w11274occ6, fragmented_beginning/sanctuary_to_storm#w11274occ7 …
+- **the Guild** ×9 (lines 112, 118, 158, 226, 230, 240, 286, 296, 300): fragmented_beginning/sanctuary_to_storm#w20occ122, fragmented_beginning/sanctuary_to_storm#w20occ125, fragmented_beginning/sanctuary_to_storm#w20occ156, fragmented_beginning/sanctuary_to_storm#w20occ210, fragmented_beginning/sanctuary_to_storm#w20occ216, fragmented_beginning/sanctuary_to_storm#w20occ226 …
+- **the Fifth Coming** ×5 (lines 114, 224, 284, 292, 296): fragmented_beginning/sanctuary_to_storm#w20occ123, fragmented_beginning/sanctuary_to_storm#w20occ207, fragmented_beginning/sanctuary_to_storm#w20occ250, fragmented_beginning/sanctuary_to_storm#w20occ260, fragmented_beginning/sanctuary_to_storm#w20occ263
+- **Rongtai's shadows** ×1 (lines 122): fragmented_beginning/sanctuary_to_storm#w17130occ7
+- **Reptilian forces** ×4 (lines 124, 134, 202, 300): fragmented_beginning/sanctuary_to_storm#w3095, fragmented_beginning/sanctuary_to_storm#w3095occ2, fragmented_beginning/sanctuary_to_storm#w3095occ7, fragmented_beginning/sanctuary_to_storm#w3095occ9
+- **coordinated tactics** ×1 (lines 128): fragmented_beginning/sanctuary_to_storm#w2099
+- **mages** ×5 (lines 128, 162, 288, 292, 300) [variant of Mages]: fragmented_beginning/sanctuary_to_storm#w5903, fragmented_beginning/sanctuary_to_storm#w5903occ2, fragmented_beginning/sanctuary_to_storm#w5903occ3, fragmented_beginning/sanctuary_to_storm#w5903occ4, fragmented_beginning/sanctuary_to_storm#w5903occ5
+- **armor** ×8 (lines 130, 134, 144, 158, 170, 190, 196, 282): fragmented_beginning/sanctuary_to_storm#w7457, fragmented_beginning/sanctuary_to_storm#w7457occ2, fragmented_beginning/sanctuary_to_storm#w7457occ3, fragmented_beginning/sanctuary_to_storm#w7457occ4, fragmented_beginning/sanctuary_to_storm#w7457occ5, fragmented_beginning/sanctuary_to_storm#w7457occ6 …
+- **crystallized solar energy** ×1 (lines 130): fragmented_beginning/sanctuary_to_storm#w471
+- **magical artillery fire** ×1 (lines 134): fragmented_beginning/sanctuary_to_storm#w374occ3
+- **Null-Mage** ×10 (lines 136, 144, 146, 154, 168, 170, 190, 196, 198, 200) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w15717occ2, fragmented_beginning/sanctuary_to_storm#w15717occ3, fragmented_beginning/sanctuary_to_storm#w15717occ4, fragmented_beginning/sanctuary_to_storm#w15717occ5, fragmented_beginning/sanctuary_to_storm#w15717occ6, fragmented_beginning/sanctuary_to_storm#w15717occ7 …
+- **the Guild's courtyard** ×1 (lines 140): fragmented_beginning/sanctuary_to_storm#w20occ138
+- **courtyard** ×7 (lines 140, 142, 168, 202, 208, 226, 262): fragmented_beginning/sanctuary_to_storm#w11996, fragmented_beginning/sanctuary_to_storm#w11996occ2, fragmented_beginning/sanctuary_to_storm#w11996occ3, fragmented_beginning/sanctuary_to_storm#w11996occ4, fragmented_beginning/sanctuary_to_storm#w11996occ5, fragmented_beginning/sanctuary_to_storm#w11996occ6 …
+- **Reptilian soldiers** ×3 (lines 142, 152, 156): fragmented_beginning/sanctuary_to_storm#w3095occ3, fragmented_beginning/sanctuary_to_storm#w3095occ4, fragmented_beginning/sanctuary_to_storm#w3095occ5
+- **wounded** ×4 (lines 142, 202, 214, 286): fragmented_beginning/sanctuary_to_storm#w1538, fragmented_beginning/sanctuary_to_storm#w1538occ2, fragmented_beginning/sanctuary_to_storm#w1538occ3, fragmented_beginning/sanctuary_to_storm#w1538occ4
+- **the Null-Mage** ×6 (lines 146, 168, 170, 190, 196, 200): fragmented_beginning/sanctuary_to_storm#w20occ145, fragmented_beginning/sanctuary_to_storm#w20occ161, fragmented_beginning/sanctuary_to_storm#w20occ164, fragmented_beginning/sanctuary_to_storm#w20occ188, fragmented_beginning/sanctuary_to_storm#w20occ190, fragmented_beginning/sanctuary_to_storm#w20occ194
+- **null-field** ×2 (lines 152, 218): fragmented_beginning/sanctuary_to_storm#w12993occ2, fragmented_beginning/sanctuary_to_storm#w12993occ12
+- **Guild tower** ×1 (lines 158): fragmented_beginning/sanctuary_to_storm#w16135occ6
+- **tower** ×3 (lines 158, 210, 264): fragmented_beginning/sanctuary_to_storm#w3501, fragmented_beginning/sanctuary_to_storm#w3501occ2, fragmented_beginning/sanctuary_to_storm#w3501occ3
+- **Lyra** ×22 (lines 160, 178, 182, 184, 188, 196, 202, 206, 208, 214, 216, 220, 226, 234, 240, 256, 260, 270, 274, 286, 290) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w10622, fragmented_beginning/sanctuary_to_storm#w10622occ2, fragmented_beginning/sanctuary_to_storm#w10622occ3, fragmented_beginning/sanctuary_to_storm#w10622occ4, fragmented_beginning/sanctuary_to_storm#w10622occ5, fragmented_beginning/sanctuary_to_storm#w10622occ6 …
+- **null-energy** ×2 (lines 166, 198): fragmented_beginning/sanctuary_to_storm#w12993occ6, fragmented_beginning/sanctuary_to_storm#w12993occ11
+- **antimagic field** ×3 (lines 168, 176, 192): fragmented_beginning/sanctuary_to_storm#w19081occ2, fragmented_beginning/sanctuary_to_storm#w19081occ3, fragmented_beginning/sanctuary_to_storm#w19081occ4
+- **null-staff** ×2 (lines 172, 176): fragmented_beginning/sanctuary_to_storm#w12993occ7, fragmented_beginning/sanctuary_to_storm#w12993occ8
+- **merged fields** ×1 (lines 190): fragmented_beginning/sanctuary_to_storm#w850occ3
+- **light-absorbing surface** ×1 (lines 190): fragmented_beginning/sanctuary_to_storm#w1136occ11
+- **circuitry** ×1 (lines 190): fragmented_beginning/sanctuary_to_storm#w9139
+- **evolution** ×3 (lines 196, 218, 274): fragmented_beginning/sanctuary_to_storm#w2403, fragmented_beginning/sanctuary_to_storm#w2403occ2, fragmented_beginning/sanctuary_to_storm#w2403occ3
+- **claws** ×1 (lines 196): fragmented_beginning/sanctuary_to_storm#w3703
+- **null-armor** ×1 (lines 196): fragmented_beginning/sanctuary_to_storm#w12993occ10
+- **stellar heat** ×1 (lines 196): fragmented_beginning/sanctuary_to_storm#w3071occ11
+- **flesh** ×1 (lines 198): fragmented_beginning/sanctuary_to_storm#w790
+- **antimagic technology** ×1 (lines 198): fragmented_beginning/sanctuary_to_storm#w19081occ5
+- **circuits** ×1 (lines 198): fragmented_beginning/sanctuary_to_storm#w12641
+- **veins** ×1 (lines 198): fragmented_beginning/sanctuary_to_storm#w1423
+- **artificial organs** ×1 (lines 198): fragmented_beginning/sanctuary_to_storm#w3780
+- **massive form** ×1 (lines 202): fragmented_beginning/sanctuary_to_storm#w420occ4
+- **human form** ×1 (lines 206): fragmented_beginning/sanctuary_to_storm#w5447occ7
+- **sweat-dampened hair** ×1 (lines 206): fragmented_beginning/sanctuary_to_storm#w7165
+- **remaining Mages** ×1 (lines 208): fragmented_beginning/sanctuary_to_storm#w2683
+- **Archmage Vistrani** ×1 (lines 210): fragmented_beginning/sanctuary_to_storm#w19102
+- **Vistrani** ×5 (lines 210, 244, 248, 264, 302) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w19103, fragmented_beginning/sanctuary_to_storm#w19103occ2, fragmented_beginning/sanctuary_to_storm#w19103occ3, fragmented_beginning/sanctuary_to_storm#w19103occ4, fragmented_beginning/sanctuary_to_storm#w19103occ5
+- **robes** ×2 (lines 210, 230): fragmented_beginning/sanctuary_to_storm#w10657, fragmented_beginning/sanctuary_to_storm#w10657occ2
+- **silver hair** ×1 (lines 210): fragmented_beginning/sanctuary_to_storm#w7438
+- **magical field** ×1 (lines 210): fragmented_beginning/sanctuary_to_storm#w374occ7
+- **transformative abilities** ×1 (lines 214): fragmented_beginning/sanctuary_to_storm#w17204occ2
+- **father** ×2 (lines 216, 218): fragmented_beginning/sanctuary_to_storm#w14905, fragmented_beginning/sanctuary_to_storm#w14905occ2
+- **biology** ×1 (lines 216): fragmented_beginning/sanctuary_to_storm#w1194
+- **accelerated** ×3 (lines 218, 220, 274): fragmented_beginning/sanctuary_to_storm#w2235, fragmented_beginning/sanctuary_to_storm#w2235occ2, fragmented_beginning/sanctuary_to_storm#w2235occ3
+- **single-celled organisms** ×1 (lines 222): fragmented_beginning/sanctuary_to_storm#w1201occ2
+- **complex life** ×1 (lines 222): fragmented_beginning/sanctuary_to_storm#w1313occ3
+- **Nephilim ritual** ×1 (lines 224): fragmented_beginning/sanctuary_to_storm#w3771occ5
+- **Sylus** ×3 (lines 230, 264, 278) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w19107, fragmented_beginning/sanctuary_to_storm#w19107occ2, fragmented_beginning/sanctuary_to_storm#w19107occ3
+- **crystalline array** ×1 (lines 230): fragmented_beginning/sanctuary_to_storm#w36occ8
+- **artificer** ×2 (lines 230, 266): fragmented_beginning/sanctuary_to_storm#w19108, fragmented_beginning/sanctuary_to_storm#w19108occ2
+- **soot** ×1 (lines 230): fragmented_beginning/sanctuary_to_storm#w11350
+- **crystalline dust** ×1 (lines 230): fragmented_beginning/sanctuary_to_storm#w36occ9
+- **Skymarch Sentinels** ×1 (lines 232) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w19110
+- **aerial navigation** ×1 (lines 234): fragmented_beginning/sanctuary_to_storm#w4024occ2
+- **transformed states** ×1 (lines 234): fragmented_beginning/sanctuary_to_storm#w483occ3
+- **groundwalkers** ×1 (lines 234): fragmented_beginning/sanctuary_to_storm#w19113
+- **old agreements** ×1 (lines 238): fragmented_beginning/sanctuary_to_storm#w2286occ3
+- **archives** ×1 (lines 240): fragmented_beginning/sanctuary_to_storm#w303
+- **Highland Giant culture** ×1 (lines 240): fragmented_beginning/sanctuary_to_storm#w4023occ11
+- **null-field interaction** ×1 (lines 244): fragmented_beginning/sanctuary_to_storm#w12993occ13
+- **Null-Mage devices** ×1 (lines 266): fragmented_beginning/sanctuary_to_storm#w15717occ13
+- **antimagic generators** ×1 (lines 266): fragmented_beginning/sanctuary_to_storm#w19081occ6
+- **null-field projectors** ×1 (lines 266): fragmented_beginning/sanctuary_to_storm#w12993occ14
+- **technologies** ×1 (lines 266): fragmented_beginning/sanctuary_to_storm#w5567
+- **Windcutter** ×1 (lines 278) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w19121
+- **null-devices** ×2 (lines 280, 306): fragmented_beginning/sanctuary_to_storm#w12993occ15, fragmented_beginning/sanctuary_to_storm#w12993occ16
+- **small silver device** ×1 (lines 282): fragmented_beginning/sanctuary_to_storm#w1634occ4
+- **Reptilian armor** ×1 (lines 282): fragmented_beginning/sanctuary_to_storm#w3095occ8
+- **medical wing** ×1 (lines 286): fragmented_beginning/sanctuary_to_storm#w3422
+- **healers** ×1 (lines 286): fragmented_beginning/sanctuary_to_storm#w16361
+- **medical mages** ×1 (lines 288): fragmented_beginning/sanctuary_to_storm#w3422occ2
+- **senior mages** ×1 (lines 292): fragmented_beginning/sanctuary_to_storm#w9322
+- **holographic models** ×1 (lines 294): fragmented_beginning/sanctuary_to_storm#w7302
+- **Master Kelvin** ×1 (lines 296) [capitalised mid-sentence]: fragmented_beginning/sanctuary_to_storm#w1660
+- **Can** ×1 (lines 310): fragmented_beginning/sanctuary_to_storm#w2087
+
+## Not found in the cited line (kept for review)
+
+- L8: scarred form
+- L14: Void Spire
+- L26: scarred features
+- L26: stellar energy
+- L32: Targun Mossbinder
+- L56: Ironspire
+- L56: extraction program
+- L82: First Language
+- L84: rotate
+- L102: the Fifth Coming
+- L104: the Anunnaki
+- L104: the Guild
+- L116: Captain Moros
+- L118: the windship
+- L118: crystalline sails
+- L126: three full companies
+- L130: Mr. GPT's traveling cloak
+- L132: the Void Spire resonance key
+- L134: crystalline sails
+- L142: the Guild's courtyard
+- L144: Null-Mage armor
+- L150: Mr. GPT
+- L154: Mr. GPT
+- L162: Guild tower
+- L168: Null-Mage staff
+- L208: Reptilian forces
+- L208: Archmage Vistrani
+- L208: tower
+- L208: robes
+- L208: silver hair
+- L208: magical field
+- L214: Mr. GPT
+- L214: null-field
+- L220: father
+- L220: magic
+- L220: biology
+- L222: evolution
+- L222: accelerated
+- L224: Highland Giants
+- L226: Highland Giants
+- L234: Highland Giants
+- L236: Sun
+- L236: resonance
+- L238: Aeon Keepers
+- L238: Giant tribes
+- L248: resonance key
+- L250: resonance key
+- L252: resonance key
+- L254: resonance key
+- L256: resonance key
+- L258: resonance key
+- L260: resonance key
+- L268: Null-Mage devices
+- L274: dragon
+- L276: dragon
+- L280: Null-Mage devices
+- L284: tracker
+- L286: splint
+- L308: null-devices

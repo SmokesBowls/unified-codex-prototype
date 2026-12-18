@@ -1,0 +1,638 @@
+---
+chapter_number: '038'
+chapter: light_resonance_and_the_function/luminaire_keeper
+index_kind: objects
+source: book_07_light_resonance_and_the_function/038_luminaire_keeper.md
+source_sha256: e02e6ba7da308f1c2d9f41783d0a2bacfc730f06b636856bb672f7a00035f545
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · light_resonance_and_the_function/luminaire_keeper
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Scorch** ×3 (lines 4, 10, 12) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w11870, light_resonance_and_the_function/luminaire_keeper#w11870occ2, light_resonance_and_the_function/luminaire_keeper#w11870occ3
+- **dunes** ×5 (lines 4, 8, 86, 92, 128): light_resonance_and_the_function/luminaire_keeper#w2229, light_resonance_and_the_function/luminaire_keeper#w2229occ2, light_resonance_and_the_function/luminaire_keeper#w2229occ3, light_resonance_and_the_function/luminaire_keeper#w2229occ4, light_resonance_and_the_function/luminaire_keeper#w2229occ5
+- **liquid** ×7 (lines 4, 38, 52, 63, 69, 73, 88): light_resonance_and_the_function/luminaire_keeper#w33, light_resonance_and_the_function/luminaire_keeper#w33occ2, light_resonance_and_the_function/luminaire_keeper#w33occ3, light_resonance_and_the_function/luminaire_keeper#w33occ4, light_resonance_and_the_function/luminaire_keeper#w33occ5, light_resonance_and_the_function/luminaire_keeper#w33occ6 …
+- **gold** ×7 (lines 4, 86, 92, 102, 104, 116, 128): light_resonance_and_the_function/luminaire_keeper#w7454, light_resonance_and_the_function/luminaire_keeper#w7454occ2, light_resonance_and_the_function/luminaire_keeper#w7454occ3, light_resonance_and_the_function/luminaire_keeper#w7454occ4, light_resonance_and_the_function/luminaire_keeper#w7454occ5, light_resonance_and_the_function/luminaire_keeper#w7454occ6 …
+- **air** ×10 (lines 4, 6, 10, 16, 20, 22, 24, 63, 118): light_resonance_and_the_function/luminaire_keeper#w1245, light_resonance_and_the_function/luminaire_keeper#w1245occ2, light_resonance_and_the_function/luminaire_keeper#w1245occ3, light_resonance_and_the_function/luminaire_keeper#w1245occ4, light_resonance_and_the_function/luminaire_keeper#w1245occ5, light_resonance_and_the_function/luminaire_keeper#w1245occ6 …
+- **Legionnaires** ×17 (lines 4, 6, 12, 16, 44, 57, 65, 82, 88, 90, 94, 96, 104, 106, 108, 120, 124) [capitalised mid-sentence, variant of legionnaires]: light_resonance_and_the_function/luminaire_keeper#w12416, light_resonance_and_the_function/luminaire_keeper#w12416occ2, light_resonance_and_the_function/luminaire_keeper#w12416occ3, light_resonance_and_the_function/luminaire_keeper#w12416occ4, light_resonance_and_the_function/luminaire_keeper#w12416occ5, light_resonance_and_the_function/luminaire_keeper#w12416occ6 …
+- **cloaks** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w12708
+- **boots** ×8 (lines 4, 16, 24, 32, 61, 84, 94, 104) [variant of Boots]: light_resonance_and_the_function/luminaire_keeper#w11037, light_resonance_and_the_function/luminaire_keeper#w11037occ2, light_resonance_and_the_function/luminaire_keeper#w11037occ3, light_resonance_and_the_function/luminaire_keeper#w11037occ4, light_resonance_and_the_function/luminaire_keeper#w11037occ5, light_resonance_and_the_function/luminaire_keeper#w11037occ6 …
+- **sand** ×13 (lines 4, 6, 8, 12, 16, 90, 94, 102, 120, 126) [variant of Sand]: light_resonance_and_the_function/luminaire_keeper#w1312, light_resonance_and_the_function/luminaire_keeper#w1312occ2, light_resonance_and_the_function/luminaire_keeper#w1312occ3, light_resonance_and_the_function/luminaire_keeper#w1312occ4, light_resonance_and_the_function/luminaire_keeper#w1312occ5, light_resonance_and_the_function/luminaire_keeper#w1312occ7 …
+- **Pack-lizards** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w10589
+- **Zaron’s hum** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w8917
+- **hum** ×4 (lines 4, 26, 32, 61): light_resonance_and_the_function/luminaire_keeper#w4495, light_resonance_and_the_function/luminaire_keeper#w4495occ2, light_resonance_and_the_function/luminaire_keeper#w4495occ3, light_resonance_and_the_function/luminaire_keeper#w4495occ4
+- **Geralt’s armor** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w6822
+- **Oreck** ×32 (lines 4, 8, 10, 12, 16, 20, 22, 24, 26, 38, 44, 52, 57, 63, 65, 69, 73, 76, 80, 82, 86, 88, 92, 94, 96, 98, 102, 124, 126) [capitalised mid-sentence, also a Codex name: character Oreck]: light_resonance_and_the_function/luminaire_keeper#w8879, light_resonance_and_the_function/luminaire_keeper#w8879occ2, light_resonance_and_the_function/luminaire_keeper#w8879occ3, light_resonance_and_the_function/luminaire_keeper#w8879occ4, light_resonance_and_the_function/luminaire_keeper#w8879occ5, light_resonance_and_the_function/luminaire_keeper#w8879occ6 …
+- **chroniton-flecked gaze** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w10964
+- **tremor** ×2 (lines 4, 20): light_resonance_and_the_function/luminaire_keeper#w2056, light_resonance_and_the_function/luminaire_keeper#w2056occ2
+- **vibration** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w1473
+- **skin** ×1 (lines 4): light_resonance_and_the_function/luminaire_keeper#w1045
+- **scales** ×12 (lines 4, 50, 52, 67, 69, 86, 96, 104, 110, 114): light_resonance_and_the_function/luminaire_keeper#w3225, light_resonance_and_the_function/luminaire_keeper#w3225occ2, light_resonance_and_the_function/luminaire_keeper#w3225occ3, light_resonance_and_the_function/luminaire_keeper#w3225occ4, light_resonance_and_the_function/luminaire_keeper#w3225occ5, light_resonance_and_the_function/luminaire_keeper#w3225occ6 …
+- **Ren** ×5 (lines 6, 12, 38, 63) [capitalised mid-sentence, also a Codex name: character Ren]: light_resonance_and_the_function/luminaire_keeper#w9001, light_resonance_and_the_function/luminaire_keeper#w9001occ2, light_resonance_and_the_function/luminaire_keeper#w9001occ3, light_resonance_and_the_function/luminaire_keeper#w9001occ4, light_resonance_and_the_function/luminaire_keeper#w9001occ5
+- **Flesh** ×3 (lines 6, 24, 86): light_resonance_and_the_function/luminaire_keeper#w12781, light_resonance_and_the_function/luminaire_keeper#w12781occ2, light_resonance_and_the_function/luminaire_keeper#w12781occ3
+- **beast** ×6 (lines 6, 12, 26, 96): light_resonance_and_the_function/luminaire_keeper#w11080, light_resonance_and_the_function/luminaire_keeper#w11080occ2, light_resonance_and_the_function/luminaire_keeper#w11080occ3, light_resonance_and_the_function/luminaire_keeper#w11080occ4, light_resonance_and_the_function/luminaire_keeper#w11080occ5, light_resonance_and_the_function/luminaire_keeper#w11080occ6
+- **scream** ×4 (lines 6, 8, 10): light_resonance_and_the_function/luminaire_keeper#w3638, light_resonance_and_the_function/luminaire_keeper#w3638occ2, light_resonance_and_the_function/luminaire_keeper#w3638occ3, light_resonance_and_the_function/luminaire_keeper#w3638occ4
+- **Legion** ×4 (lines 6, 108, 126, 128) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/luminaire_keeper#w10923, light_resonance_and_the_function/luminaire_keeper#w10923occ2, light_resonance_and_the_function/luminaire_keeper#w10923occ3, light_resonance_and_the_function/luminaire_keeper#w10923occ4
+- **Shields** ×6 (lines 6, 20, 52, 69, 108) [variant of shields]: light_resonance_and_the_function/luminaire_keeper#w12784, light_resonance_and_the_function/luminaire_keeper#w12784occ2, light_resonance_and_the_function/luminaire_keeper#w12784occ3, light_resonance_and_the_function/luminaire_keeper#w12784occ4, light_resonance_and_the_function/luminaire_keeper#w12784occ5, light_resonance_and_the_function/luminaire_keeper#w12784occ6
+- **flared** ×21 (lines 6, 8, 16, 20, 24, 26, 32, 52, 61, 69, 78, 80, 86, 94, 100, 106, 108, 112, 128): light_resonance_and_the_function/luminaire_keeper#w5076, light_resonance_and_the_function/luminaire_keeper#w5076occ2, light_resonance_and_the_function/luminaire_keeper#w5076occ3, light_resonance_and_the_function/luminaire_keeper#w5076occ4, light_resonance_and_the_function/luminaire_keeper#w5076occ5, light_resonance_and_the_function/luminaire_keeper#w5076occ6 …
+- **Geralt’s head** ×1 (lines 8): light_resonance_and_the_function/luminaire_keeper#w6822occ2
+- **Mika** ×32 (lines 8, 12, 16, 20, 22, 24, 26, 38, 50, 52, 54, 57, 63, 67, 69, 73, 76, 78, 80, 82, 84, 88, 90, 92, 96, 102, 124, 126) [capitalised mid-sentence, also a Codex name: character Mika]: light_resonance_and_the_function/luminaire_keeper#w7362, light_resonance_and_the_function/luminaire_keeper#w7362occ2, light_resonance_and_the_function/luminaire_keeper#w7362occ3, light_resonance_and_the_function/luminaire_keeper#w7362occ4, light_resonance_and_the_function/luminaire_keeper#w7362occ5, light_resonance_and_the_function/luminaire_keeper#w7362occ6 …
+- **chaos** ×3 (lines 8, 24, 124): light_resonance_and_the_function/luminaire_keeper#w67, light_resonance_and_the_function/luminaire_keeper#w67occ2, light_resonance_and_the_function/luminaire_keeper#w67occ3
+- **Dragonmail plates** ×1 (lines 8): light_resonance_and_the_function/luminaire_keeper#w12786
+- **Zaron’s spirit** ×6 (lines 8, 16, 22, 24, 52, 69): light_resonance_and_the_function/luminaire_keeper#w8917occ2, light_resonance_and_the_function/luminaire_keeper#w8917occ3, light_resonance_and_the_function/luminaire_keeper#w8917occ4, light_resonance_and_the_function/luminaire_keeper#w8917occ5, light_resonance_and_the_function/luminaire_keeper#w8917occ10, light_resonance_and_the_function/luminaire_keeper#w8917occ14
+- **Time** ×3 (lines 8, 78, 124): light_resonance_and_the_function/luminaire_keeper#w15, light_resonance_and_the_function/luminaire_keeper#w15occ2, light_resonance_and_the_function/luminaire_keeper#w15occ3
+- **Geralt** ×77 (lines 8, 10, 12, 16, 20, 22, 24, 26, 32, 38, 44, 50, 52, 54, 57, 61, 63, 65, 67, 69, 73, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 122, 124, 126, 128) [capitalised mid-sentence, also a Codex name: character Geralt]: light_resonance_and_the_function/luminaire_keeper#w6822occ3, light_resonance_and_the_function/luminaire_keeper#w6822occ4, light_resonance_and_the_function/luminaire_keeper#w6822occ5, light_resonance_and_the_function/luminaire_keeper#w6822occ6, light_resonance_and_the_function/luminaire_keeper#w6822occ7, light_resonance_and_the_function/luminaire_keeper#w6822occ8 …
+- **green arrows** ×1 (lines 8): light_resonance_and_the_function/luminaire_keeper#w1119
+- **arrows** ×6 (lines 8, 22, 44, 65, 94, 124) [variant of Arrows]: light_resonance_and_the_function/luminaire_keeper#w12134, light_resonance_and_the_function/luminaire_keeper#w12134occ2, light_resonance_and_the_function/luminaire_keeper#w12134occ3, light_resonance_and_the_function/luminaire_keeper#w12134occ4, light_resonance_and_the_function/luminaire_keeper#w12134occ5, light_resonance_and_the_function/luminaire_keeper#w12134occ6
+- **greaves** ×3 (lines 8, 16, 22): light_resonance_and_the_function/luminaire_keeper#w9287, light_resonance_and_the_function/luminaire_keeper#w9287occ2, light_resonance_and_the_function/luminaire_keeper#w9287occ3
+- **closed** ×2 (lines 8, 118): light_resonance_and_the_function/luminaire_keeper#w5535, light_resonance_and_the_function/luminaire_keeper#w5535occ2
+- **Dragan** ×7 (lines 8, 10, 12) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w12790, light_resonance_and_the_function/luminaire_keeper#w12790occ2, light_resonance_and_the_function/luminaire_keeper#w12790occ3, light_resonance_and_the_function/luminaire_keeper#w12790occ4, light_resonance_and_the_function/luminaire_keeper#w12790occ5, light_resonance_and_the_function/luminaire_keeper#w12790occ6 …
+- **breath** ×6 (lines 8, 20, 38, 76, 84, 124): light_resonance_and_the_function/luminaire_keeper#w2163, light_resonance_and_the_function/luminaire_keeper#w2163occ2, light_resonance_and_the_function/luminaire_keeper#w2163occ3, light_resonance_and_the_function/luminaire_keeper#w2163occ4, light_resonance_and_the_function/luminaire_keeper#w2163occ5, light_resonance_and_the_function/luminaire_keeper#w2163occ6
+- **form** ×5 (lines 10, 22, 50, 67, 124): light_resonance_and_the_function/luminaire_keeper#w25, light_resonance_and_the_function/luminaire_keeper#w25occ2, light_resonance_and_the_function/luminaire_keeper#w25occ3, light_resonance_and_the_function/luminaire_keeper#w25occ4, light_resonance_and_the_function/luminaire_keeper#w25occ5
+- **gauntleted fist** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w11472
+- **fist** ×5 (lines 10, 12, 22, 63, 114): light_resonance_and_the_function/luminaire_keeper#w623, light_resonance_and_the_function/luminaire_keeper#w623occ2, light_resonance_and_the_function/luminaire_keeper#w623occ3, light_resonance_and_the_function/luminaire_keeper#w623occ4, light_resonance_and_the_function/luminaire_keeper#w623occ5
+- **temporal energy** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w133
+- **cartilage ridge** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w7385
+- **skull** ×3 (lines 10, 32, 61): light_resonance_and_the_function/luminaire_keeper#w3343, light_resonance_and_the_function/luminaire_keeper#w3343occ2, light_resonance_and_the_function/luminaire_keeper#w3343occ3
+- **sonic blast** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w4541occ2
+- **blood** ×2 (lines 10, 122): light_resonance_and_the_function/luminaire_keeper#w3611, light_resonance_and_the_function/luminaire_keeper#w3611occ2
+- **organs** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w1039
+- **cleaver** ×6 (lines 10, 20, 24, 26, 92): light_resonance_and_the_function/luminaire_keeper#w12374, light_resonance_and_the_function/luminaire_keeper#w12374occ2, light_resonance_and_the_function/luminaire_keeper#w12374occ3, light_resonance_and_the_function/luminaire_keeper#w12374occ4, light_resonance_and_the_function/luminaire_keeper#w12374occ5, light_resonance_and_the_function/luminaire_keeper#w12374occ6
+- **obsidian edge** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w4603
+- **chroniton green** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w10964occ2
+- **tendon** ×2 (lines 10, 96): light_resonance_and_the_function/luminaire_keeper#w12796, light_resonance_and_the_function/luminaire_keeper#w12796occ2
+- **leg** ×3 (lines 10, 16, 82): light_resonance_and_the_function/luminaire_keeper#w4631, light_resonance_and_the_function/luminaire_keeper#w4631occ2, light_resonance_and_the_function/luminaire_keeper#w4631occ3
+- **hip** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w12375
+- **bellowed** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w4668
+- **southern reinforcements** ×1 (lines 10): light_resonance_and_the_function/luminaire_keeper#w3499
+- **southern Dregans** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w3499occ2
+- **sand-polished hides** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w1312occ6
+- **lead Dragan** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w2568
+- **territorial challenge cry** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w505
+- **northern Dregans** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w958occ2
+- **legionnaires** ×2 (lines 12, 24) [variant of Legionnaires]: light_resonance_and_the_function/luminaire_keeper#w11941, light_resonance_and_the_function/luminaire_keeper#w11941occ2
+- **bones** ×3 (lines 12, 54, 76): light_resonance_and_the_function/luminaire_keeper#w3286, light_resonance_and_the_function/luminaire_keeper#w3286occ2, light_resonance_and_the_function/luminaire_keeper#w3286occ3
+- **glass** ×6 (lines 12, 26, 88, 92, 108, 124): light_resonance_and_the_function/luminaire_keeper#w1227, light_resonance_and_the_function/luminaire_keeper#w1227occ2, light_resonance_and_the_function/luminaire_keeper#w1227occ3, light_resonance_and_the_function/luminaire_keeper#w1227occ4, light_resonance_and_the_function/luminaire_keeper#w1227occ5, light_resonance_and_the_function/luminaire_keeper#w1227occ6
+- **shields** ×5 (lines 12, 50, 67, 88, 94) [variant of Shields]: light_resonance_and_the_function/luminaire_keeper#w9578, light_resonance_and_the_function/luminaire_keeper#w9578occ2, light_resonance_and_the_function/luminaire_keeper#w9578occ3, light_resonance_and_the_function/luminaire_keeper#w9578occ4, light_resonance_and_the_function/luminaire_keeper#w9578occ5
+- **Lyra’s bio-scanner** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w10622
+- **bio-scanner** ×3 (lines 12, 24, 94): light_resonance_and_the_function/luminaire_keeper#w3034, light_resonance_and_the_function/luminaire_keeper#w3034occ2, light_resonance_and_the_function/luminaire_keeper#w3034occ4
+- **scanner** ×5 (lines 12, 24, 94, 98, 106): light_resonance_and_the_function/luminaire_keeper#w12575, light_resonance_and_the_function/luminaire_keeper#w12575occ2, light_resonance_and_the_function/luminaire_keeper#w12575occ3, light_resonance_and_the_function/luminaire_keeper#w12575occ4, light_resonance_and_the_function/luminaire_keeper#w12575occ5
+- **Pragmatism** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w12741
+- **victors** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w12805
+- **hunting grounds** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w9673
+- **groans** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w10891
+- **crimson dust** ×1 (lines 12): light_resonance_and_the_function/luminaire_keeper#w7797occ2
+- **Silence** ×13 (lines 12, 16, 22, 26, 32, 57, 61, 76, 88, 98, 104, 124, 128): light_resonance_and_the_function/luminaire_keeper#w663, light_resonance_and_the_function/luminaire_keeper#w663occ2, light_resonance_and_the_function/luminaire_keeper#w663occ3, light_resonance_and_the_function/luminaire_keeper#w663occ4, light_resonance_and_the_function/luminaire_keeper#w663occ5, light_resonance_and_the_function/luminaire_keeper#w663occ6 …
+- **shield** ×7 (lines 12, 26, 44, 65, 73, 96, 100): light_resonance_and_the_function/luminaire_keeper#w3634, light_resonance_and_the_function/luminaire_keeper#w3634occ4, light_resonance_and_the_function/luminaire_keeper#w3634occ5, light_resonance_and_the_function/luminaire_keeper#w3634occ6, light_resonance_and_the_function/luminaire_keeper#w3634occ7, light_resonance_and_the_function/luminaire_keeper#w3634occ8 …
+- **Lyra** ×29 (lines 12, 20, 22, 24, 26, 44, 50, 54, 65, 67, 69, 73, 78, 80, 82, 84, 88, 90, 94, 98, 100, 102, 106, 108) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w10622occ2, light_resonance_and_the_function/luminaire_keeper#w10622occ3, light_resonance_and_the_function/luminaire_keeper#w10622occ4, light_resonance_and_the_function/luminaire_keeper#w10622occ5, light_resonance_and_the_function/luminaire_keeper#w10622occ6, light_resonance_and_the_function/luminaire_keeper#w10622occ7 …
+- **Halvar** ×26 (lines 12, 20, 26, 44, 50, 52, 54, 65, 67, 69, 73, 78, 82, 88, 90, 94, 96, 100, 104, 108, 118, 124, 126) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w12427, light_resonance_and_the_function/luminaire_keeper#w12427occ2, light_resonance_and_the_function/luminaire_keeper#w12427occ3, light_resonance_and_the_function/luminaire_keeper#w12427occ4, light_resonance_and_the_function/luminaire_keeper#w12427occ5, light_resonance_and_the_function/luminaire_keeper#w12427occ6 …
+- **healer** ×4 (lines 12, 24, 54, 78): light_resonance_and_the_function/luminaire_keeper#w12756, light_resonance_and_the_function/luminaire_keeper#w12756occ2, light_resonance_and_the_function/luminaire_keeper#w12756occ3, light_resonance_and_the_function/luminaire_keeper#w12756occ4
+- **filaments** ×7 (lines 12, 22, 24, 26, 38, 63): light_resonance_and_the_function/luminaire_keeper#w10993, light_resonance_and_the_function/luminaire_keeper#w10993occ2, light_resonance_and_the_function/luminaire_keeper#w10993occ3, light_resonance_and_the_function/luminaire_keeper#w10993occ4, light_resonance_and_the_function/luminaire_keeper#w10993occ5, light_resonance_and_the_function/luminaire_keeper#w10993occ6 …
+- **cyan** ×3 (lines 12, 22, 24): light_resonance_and_the_function/luminaire_keeper#w12723, light_resonance_and_the_function/luminaire_keeper#w12723occ2, light_resonance_and_the_function/luminaire_keeper#w12723occ3
+- **shadows** ×3 (lines 12, 102, 120): light_resonance_and_the_function/luminaire_keeper#w2068, light_resonance_and_the_function/luminaire_keeper#w2068occ2, light_resonance_and_the_function/luminaire_keeper#w2068occ3
+- **Boots** ×3 (lines 16, 52, 69) [variant of boots]: light_resonance_and_the_function/luminaire_keeper#w12812, light_resonance_and_the_function/luminaire_keeper#w12812occ2, light_resonance_and_the_function/luminaire_keeper#w12812occ3
+- **gravelly earth** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w12813
+- **cracked hardpan** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w2010
+- **blinding white** ×3 (lines 16, 86, 116): light_resonance_and_the_function/luminaire_keeper#w4848occ2, light_resonance_and_the_function/luminaire_keeper#w4848occ4, light_resonance_and_the_function/luminaire_keeper#w4848occ5
+- **salt flats** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w11496
+- **cracked crusts** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w2010occ2
+- **water** ×20 (lines 16, 20, 22, 26, 50, 52, 54, 57, 61, 67, 69, 73, 76, 82) [variant of Water]: light_resonance_and_the_function/luminaire_keeper#w571, light_resonance_and_the_function/luminaire_keeper#w571occ2, light_resonance_and_the_function/luminaire_keeper#w571occ3, light_resonance_and_the_function/luminaire_keeper#w571occ4, light_resonance_and_the_function/luminaire_keeper#w571occ5, light_resonance_and_the_function/luminaire_keeper#w571occ6 …
+- **midday glare** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w9784
+- **dragonmail** ×6 (lines 16, 32, 61, 84, 96, 114): light_resonance_and_the_function/luminaire_keeper#w8801, light_resonance_and_the_function/luminaire_keeper#w8801occ2, light_resonance_and_the_function/luminaire_keeper#w8801occ3, light_resonance_and_the_function/luminaire_keeper#w8801occ4, light_resonance_and_the_function/luminaire_keeper#w8801occ5, light_resonance_and_the_function/luminaire_keeper#w8801occ6
+- **scaled greaves** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w3786occ2
+- **shield generators** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w3634occ2
+- **boot** ×4 (lines 16, 22, 38, 63): light_resonance_and_the_function/luminaire_keeper#w11002, light_resonance_and_the_function/luminaire_keeper#w11002occ2, light_resonance_and_the_function/luminaire_keeper#w11002occ3, light_resonance_and_the_function/luminaire_keeper#w11002occ4
+- **liquefied clay** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w5152
+- **solid ground** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w4777
+- **chroniton-enhanced strength** ×1 (lines 16): light_resonance_and_the_function/luminaire_keeper#w10964occ3
+- **throat** ×2 (lines 16, 26): light_resonance_and_the_function/luminaire_keeper#w6875, light_resonance_and_the_function/luminaire_keeper#w6875occ2
+- **warning** ×6 (lines 20, 44, 65, 92, 96, 102): light_resonance_and_the_function/luminaire_keeper#w1410, light_resonance_and_the_function/luminaire_keeper#w1410occ2, light_resonance_and_the_function/luminaire_keeper#w1410occ3, light_resonance_and_the_function/luminaire_keeper#w1410occ4, light_resonance_and_the_function/luminaire_keeper#w1410occ5, light_resonance_and_the_function/luminaire_keeper#w1410occ6
+- **rig** ×14 (lines 20, 24, 44, 50, 54, 65, 67, 69, 78, 82, 88, 102, 126) [variant of Rig]: light_resonance_and_the_function/luminaire_keeper#w12738, light_resonance_and_the_function/luminaire_keeper#w12738occ2, light_resonance_and_the_function/luminaire_keeper#w12738occ3, light_resonance_and_the_function/luminaire_keeper#w12738occ4, light_resonance_and_the_function/luminaire_keeper#w12738occ5, light_resonance_and_the_function/luminaire_keeper#w12738occ6 …
+- **Void** ×5 (lines 20, 22, 50, 61, 96) [capitalised mid-sentence, variant of void]: light_resonance_and_the_function/luminaire_keeper#w5570, light_resonance_and_the_function/luminaire_keeper#w5570occ2, light_resonance_and_the_function/luminaire_keeper#w5570occ3, light_resonance_and_the_function/luminaire_keeper#w5570occ4, light_resonance_and_the_function/luminaire_keeper#w5570occ5
+- **Spire** ×16 (lines 20, 22, 24, 26, 32, 50, 61, 67, 86, 90, 124, 128) [capitalised mid-sentence, variant of spire]: light_resonance_and_the_function/luminaire_keeper#w11128, light_resonance_and_the_function/luminaire_keeper#w11128occ2, light_resonance_and_the_function/luminaire_keeper#w11128occ3, light_resonance_and_the_function/luminaire_keeper#w11128occ4, light_resonance_and_the_function/luminaire_keeper#w11128occ5, light_resonance_and_the_function/luminaire_keeper#w11128occ6 …
+- **resonance** ×21 (lines 20, 24, 26, 32, 38, 44, 61, 63, 65, 78, 82, 86, 90, 98, 100, 110, 124, 128) [variant of Resonance]: light_resonance_and_the_function/luminaire_keeper#w496, light_resonance_and_the_function/luminaire_keeper#w496occ2, light_resonance_and_the_function/luminaire_keeper#w496occ3, light_resonance_and_the_function/luminaire_keeper#w496occ4, light_resonance_and_the_function/luminaire_keeper#w496occ5, light_resonance_and_the_function/luminaire_keeper#w496occ6 …
+- **decay** ×8 (lines 20, 24, 88, 100, 108, 126): light_resonance_and_the_function/luminaire_keeper#w11129, light_resonance_and_the_function/luminaire_keeper#w11129occ2, light_resonance_and_the_function/luminaire_keeper#w11129occ3, light_resonance_and_the_function/luminaire_keeper#w11129occ4, light_resonance_and_the_function/luminaire_keeper#w11129occ5, light_resonance_and_the_function/luminaire_keeper#w11129occ6 …
+- **threshold** ×2 (lines 20, 126): light_resonance_and_the_function/luminaire_keeper#w2052, light_resonance_and_the_function/luminaire_keeper#w2052occ2
+- **Luminaire** ×23 (lines 20, 22, 24, 26, 32, 50, 54, 57, 61, 67, 73, 78, 80, 82, 86, 124, 126) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w11797, light_resonance_and_the_function/luminaire_keeper#w11797occ2, light_resonance_and_the_function/luminaire_keeper#w11797occ3, light_resonance_and_the_function/luminaire_keeper#w11797occ4, light_resonance_and_the_function/luminaire_keeper#w11797occ5, light_resonance_and_the_function/luminaire_keeper#w11797occ6 …
+- **shock-lance** ×6 (lines 20, 26, 38, 52, 63, 73): light_resonance_and_the_function/luminaire_keeper#w482, light_resonance_and_the_function/luminaire_keeper#w482occ2, light_resonance_and_the_function/luminaire_keeper#w482occ3, light_resonance_and_the_function/luminaire_keeper#w482occ4, light_resonance_and_the_function/luminaire_keeper#w482occ5, light_resonance_and_the_function/luminaire_keeper#w482occ6
+- **lance** ×13 (lines 20, 26, 38, 52, 54, 63, 69, 73, 78, 92, 96, 100, 108): light_resonance_and_the_function/luminaire_keeper#w12600, light_resonance_and_the_function/luminaire_keeper#w12600occ2, light_resonance_and_the_function/luminaire_keeper#w12600occ3, light_resonance_and_the_function/luminaire_keeper#w12600occ4, light_resonance_and_the_function/luminaire_keeper#w12600occ5, light_resonance_and_the_function/luminaire_keeper#w12600occ6 …
+- **Water** ×6 (lines 22, 24, 38, 44, 63, 65) [variant of water]: light_resonance_and_the_function/luminaire_keeper#w208, light_resonance_and_the_function/luminaire_keeper#w208occ2, light_resonance_and_the_function/luminaire_keeper#w208occ3, light_resonance_and_the_function/luminaire_keeper#w208occ4, light_resonance_and_the_function/luminaire_keeper#w208occ5, light_resonance_and_the_function/luminaire_keeper#w208occ6
+- **walls** ×7 (lines 22, 32, 44, 61, 65, 78, 86): light_resonance_and_the_function/luminaire_keeper#w1114, light_resonance_and_the_function/luminaire_keeper#w1114occ2, light_resonance_and_the_function/luminaire_keeper#w1114occ3, light_resonance_and_the_function/luminaire_keeper#w1114occ4, light_resonance_and_the_function/luminaire_keeper#w1114occ5, light_resonance_and_the_function/luminaire_keeper#w1114occ6 …
+- **drip** ×4 (lines 22, 26, 32, 61): light_resonance_and_the_function/luminaire_keeper#w7417, light_resonance_and_the_function/luminaire_keeper#w7417occ2, light_resonance_and_the_function/luminaire_keeper#w7417occ3, light_resonance_and_the_function/luminaire_keeper#w7417occ4
+- **shadow** ×11 (lines 22, 38, 50, 52, 67, 69, 82, 84, 96, 110, 120): light_resonance_and_the_function/luminaire_keeper#w799, light_resonance_and_the_function/luminaire_keeper#w799occ2, light_resonance_and_the_function/luminaire_keeper#w799occ3, light_resonance_and_the_function/luminaire_keeper#w799occ4, light_resonance_and_the_function/luminaire_keeper#w799occ5, light_resonance_and_the_function/luminaire_keeper#w799occ6 …
+- **hand** ×6 (lines 22, 38, 63, 80, 88, 92): light_resonance_and_the_function/luminaire_keeper#w1919, light_resonance_and_the_function/luminaire_keeper#w1919occ2, light_resonance_and_the_function/luminaire_keeper#w1919occ3, light_resonance_and_the_function/luminaire_keeper#w1919occ4, light_resonance_and_the_function/luminaire_keeper#w1919occ5, light_resonance_and_the_function/luminaire_keeper#w1919occ6
+- **seconds** ×9 (lines 22, 24, 26, 38, 44, 63, 65, 122, 126): light_resonance_and_the_function/luminaire_keeper#w8417, light_resonance_and_the_function/luminaire_keeper#w8417occ2, light_resonance_and_the_function/luminaire_keeper#w8417occ3, light_resonance_and_the_function/luminaire_keeper#w8417occ4, light_resonance_and_the_function/luminaire_keeper#w8417occ5, light_resonance_and_the_function/luminaire_keeper#w8417occ6 …
+- **Resonance** ×7 (lines 22, 54, 69, 96, 100, 102, 106) [capitalised mid-sentence, variant of resonance]: light_resonance_and_the_function/luminaire_keeper#w6556, light_resonance_and_the_function/luminaire_keeper#w6556occ2, light_resonance_and_the_function/luminaire_keeper#w6556occ3, light_resonance_and_the_function/luminaire_keeper#w6556occ4, light_resonance_and_the_function/luminaire_keeper#w6556occ5, light_resonance_and_the_function/luminaire_keeper#w6556occ6 …
+- **voice** ×12 (lines 22, 24, 44, 54, 65, 73, 82, 88, 96, 102, 124, 128): light_resonance_and_the_function/luminaire_keeper#w1472, light_resonance_and_the_function/luminaire_keeper#w1472occ2, light_resonance_and_the_function/luminaire_keeper#w1472occ3, light_resonance_and_the_function/luminaire_keeper#w1472occ4, light_resonance_and_the_function/luminaire_keeper#w1472occ5, light_resonance_and_the_function/luminaire_keeper#w1472occ6 …
+- **core** ×7 (lines 22, 26, 57, 73, 80, 100, 102): light_resonance_and_the_function/luminaire_keeper#w104, light_resonance_and_the_function/luminaire_keeper#w104occ2, light_resonance_and_the_function/luminaire_keeper#w104occ3, light_resonance_and_the_function/luminaire_keeper#w104occ4, light_resonance_and_the_function/luminaire_keeper#w104occ5, light_resonance_and_the_function/luminaire_keeper#w104occ6 …
+- **violet corruption** ×6 (lines 22, 24, 26, 98, 124): light_resonance_and_the_function/luminaire_keeper#w7233, light_resonance_and_the_function/luminaire_keeper#w7233occ3, light_resonance_and_the_function/luminaire_keeper#w7233occ5, light_resonance_and_the_function/luminaire_keeper#w7233occ7, light_resonance_and_the_function/luminaire_keeper#w7233occ11, light_resonance_and_the_function/luminaire_keeper#w7233occ14
+- **Keeper** ×3 (lines 22, 100, 126) [capitalised mid-sentence, variant of keeper]: light_resonance_and_the_function/luminaire_keeper#w1052, light_resonance_and_the_function/luminaire_keeper#w1052occ3, light_resonance_and_the_function/luminaire_keeper#w1052occ4
+- **Anchor** ×8 (lines 22, 26, 84, 88, 92, 100, 108, 128) [variant of anchor]: light_resonance_and_the_function/luminaire_keeper#w11030, light_resonance_and_the_function/luminaire_keeper#w11030occ2, light_resonance_and_the_function/luminaire_keeper#w11030occ3, light_resonance_and_the_function/luminaire_keeper#w11030occ4, light_resonance_and_the_function/luminaire_keeper#w11030occ5, light_resonance_and_the_function/luminaire_keeper#w11030occ7 …
+- **arrow** ×5 (lines 24, 86, 96, 98, 106): light_resonance_and_the_function/luminaire_keeper#w12112, light_resonance_and_the_function/luminaire_keeper#w12112occ2, light_resonance_and_the_function/luminaire_keeper#w12112occ3, light_resonance_and_the_function/luminaire_keeper#w12112occ4, light_resonance_and_the_function/luminaire_keeper#w12112occ5
+- **blade** ×12 (lines 24, 26, 52, 69, 82, 94, 96, 98, 100, 104, 124, 126): light_resonance_and_the_function/luminaire_keeper#w4553, light_resonance_and_the_function/luminaire_keeper#w4553occ2, light_resonance_and_the_function/luminaire_keeper#w4553occ3, light_resonance_and_the_function/luminaire_keeper#w4553occ4, light_resonance_and_the_function/luminaire_keeper#w4553occ5, light_resonance_and_the_function/luminaire_keeper#w4553occ6 …
+- **storm** ×13 (lines 24, 52, 57, 69, 76, 80, 84, 88, 92, 122): light_resonance_and_the_function/luminaire_keeper#w4716, light_resonance_and_the_function/luminaire_keeper#w4716occ2, light_resonance_and_the_function/luminaire_keeper#w4716occ3, light_resonance_and_the_function/luminaire_keeper#w4716occ4, light_resonance_and_the_function/luminaire_keeper#w4716occ5, light_resonance_and_the_function/luminaire_keeper#w4716occ6 …
+- **shield wall** ×1 (lines 24): light_resonance_and_the_function/luminaire_keeper#w3634occ3
+- **fields** ×4 (lines 24, 50, 67, 124): light_resonance_and_the_function/luminaire_keeper#w3303, light_resonance_and_the_function/luminaire_keeper#w3303occ2, light_resonance_and_the_function/luminaire_keeper#w3303occ3, light_resonance_and_the_function/luminaire_keeper#w3303occ4
+- **dragon-armor** ×1 (lines 24): light_resonance_and_the_function/luminaire_keeper#w9129
+- **anchor** ×5 (lines 24, 76, 78, 102, 126) [variant of Anchor]: light_resonance_and_the_function/luminaire_keeper#w278, light_resonance_and_the_function/luminaire_keeper#w278occ2, light_resonance_and_the_function/luminaire_keeper#w278occ3, light_resonance_and_the_function/luminaire_keeper#w278occ4, light_resonance_and_the_function/luminaire_keeper#w278occ5
+- **The spire** ×4 (lines 24, 86, 102) [variant of the spire]: light_resonance_and_the_function/luminaire_keeper#w10occ36, light_resonance_and_the_function/luminaire_keeper#w10occ38, light_resonance_and_the_function/luminaire_keeper#w10occ85, light_resonance_and_the_function/luminaire_keeper#w10occ102
+- **spire** ×17 (lines 24, 26, 76, 86, 90, 92, 94, 98, 100, 102, 108, 124) [variant of Spire]: light_resonance_and_the_function/luminaire_keeper#w4655, light_resonance_and_the_function/luminaire_keeper#w4655occ2, light_resonance_and_the_function/luminaire_keeper#w4655occ3, light_resonance_and_the_function/luminaire_keeper#w4655occ4, light_resonance_and_the_function/luminaire_keeper#w4655occ5, light_resonance_and_the_function/luminaire_keeper#w4655occ6 …
+- **obsidian base** ×1 (lines 24): light_resonance_and_the_function/luminaire_keeper#w4603occ3
+- **helm** ×1 (lines 24): light_resonance_and_the_function/luminaire_keeper#w8927
+- **tilted** ×2 (lines 24, 118): light_resonance_and_the_function/luminaire_keeper#w2169, light_resonance_and_the_function/luminaire_keeper#w2169occ2
+- **dragon** ×9 (lines 24, 50, 52, 57, 69, 76, 94, 104, 122) [variant of Dragon]: light_resonance_and_the_function/luminaire_keeper#w9129occ2, light_resonance_and_the_function/luminaire_keeper#w9129occ3, light_resonance_and_the_function/luminaire_keeper#w9129occ4, light_resonance_and_the_function/luminaire_keeper#w9129occ5, light_resonance_and_the_function/luminaire_keeper#w9129occ7, light_resonance_and_the_function/luminaire_keeper#w9129occ8 …
+- **Sludge-drake Alpha** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w12856occ2
+- **carapace** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w12882
+- **Anunnaki implants** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w2976
+- **corrupted luminescence** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w4792occ2
+- **kinetic field** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w9908
+- **Chroniton sparks** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w11004occ2
+- **blades** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w5734
+- **chroniton blade** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w10964occ6
+- **Anunnaki implant grafted to its spine** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w2976occ2
+- **wiring** ×1 (lines 26): light_resonance_and_the_function/luminaire_keeper#w10883
+- **Stair** ×2 (lines 26, 32) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w12897, light_resonance_and_the_function/luminaire_keeper#w12897occ2
+- **whole** ×2 (lines 32, 128): light_resonance_and_the_function/luminaire_keeper#w2524, light_resonance_and_the_function/luminaire_keeper#w2524occ2
+- **fused basalt** ×2 (lines 32, 63): light_resonance_and_the_function/luminaire_keeper#w4842occ3, light_resonance_and_the_function/luminaire_keeper#w4842occ4
+- **desert wind** ×2 (lines 32, 90): light_resonance_and_the_function/luminaire_keeper#w1508occ4, light_resonance_and_the_function/luminaire_keeper#w1508occ5
+- **danced** ×2 (lines 32, 118): light_resonance_and_the_function/luminaire_keeper#w5920, light_resonance_and_the_function/luminaire_keeper#w5920occ2
+- **flicker** ×2 (lines 32, 120): light_resonance_and_the_function/luminaire_keeper#w2252, light_resonance_and_the_function/luminaire_keeper#w2252occ2
+- **Resonant Chamber - Cavern One** ×1 (lines 36) [emphasis]: light_resonance_and_the_function/luminaire_keeper#w11796
+- **dome** ×3 (lines 38, 63, 124): light_resonance_and_the_function/luminaire_keeper#w10372, light_resonance_and_the_function/luminaire_keeper#w10372occ2, light_resonance_and_the_function/luminaire_keeper#w10372occ3
+- **stalactites** ×3 (lines 38, 63) [variant of Stalactites]: light_resonance_and_the_function/luminaire_keeper#w12914, light_resonance_and_the_function/luminaire_keeper#w12914occ2, light_resonance_and_the_function/luminaire_keeper#w12914occ3
+- **chandeliers** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w12915, light_resonance_and_the_function/luminaire_keeper#w12915occ2
+- **crystalline filaments** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w36occ3, light_resonance_and_the_function/luminaire_keeper#w36occ4
+- **razor-edged mineral ridges** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w12819occ2, light_resonance_and_the_function/luminaire_keeper#w12819occ3
+- **mineral ridges** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w436occ2, light_resonance_and_the_function/luminaire_keeper#w436occ4
+- **amber** ×3 (lines 38, 63, 116): light_resonance_and_the_function/luminaire_keeper#w7781, light_resonance_and_the_function/luminaire_keeper#w7781occ2, light_resonance_and_the_function/luminaire_keeper#w7781occ3
+- **Harmonic pulses** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w6525, light_resonance_and_the_function/luminaire_keeper#w6525occ2
+- **power-cell** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w2566occ3, light_resonance_and_the_function/luminaire_keeper#w2566occ6
+- **Legs** ×2 (lines 38, 63): light_resonance_and_the_function/luminaire_keeper#w1182, light_resonance_and_the_function/luminaire_keeper#w1182occ2
+- **Basalt** ×2 (lines 44, 65): light_resonance_and_the_function/luminaire_keeper#w12929, light_resonance_and_the_function/luminaire_keeper#w12929occ2
+- **fossilized roots** ×2 (lines 44, 65): light_resonance_and_the_function/luminaire_keeper#w4482, light_resonance_and_the_function/luminaire_keeper#w4482occ2
+- **roots** ×12 (lines 44, 57, 65, 73, 76, 80, 84, 86): light_resonance_and_the_function/luminaire_keeper#w7780, light_resonance_and_the_function/luminaire_keeper#w7780occ2, light_resonance_and_the_function/luminaire_keeper#w7780occ3, light_resonance_and_the_function/luminaire_keeper#w7780occ4, light_resonance_and_the_function/luminaire_keeper#w7780occ5, light_resonance_and_the_function/luminaire_keeper#w7780occ6 …
+- **methane** ×1 (lines 44): light_resonance_and_the_function/luminaire_keeper#w12932
+- **Zaron’s resonance** ×3 (lines 44, 65, 100): light_resonance_and_the_function/luminaire_keeper#w8917occ9, light_resonance_and_the_function/luminaire_keeper#w8917occ13, light_resonance_and_the_function/luminaire_keeper#w8917occ22
+- **void** ×10 (lines 44, 57, 65, 76, 86, 96, 102, 106, 110, 116) [variant of Void]: light_resonance_and_the_function/luminaire_keeper#w1123, light_resonance_and_the_function/luminaire_keeper#w1123occ2, light_resonance_and_the_function/luminaire_keeper#w1123occ3, light_resonance_and_the_function/luminaire_keeper#w1123occ4, light_resonance_and_the_function/luminaire_keeper#w1123occ5, light_resonance_and_the_function/luminaire_keeper#w1123occ6 …
+- **Compasses** ×2 (lines 44, 65): light_resonance_and_the_function/luminaire_keeper#w12939, light_resonance_and_the_function/luminaire_keeper#w12939occ2
+- **Maps** ×2 (lines 44, 65): light_resonance_and_the_function/luminaire_keeper#w10196, light_resonance_and_the_function/luminaire_keeper#w10196occ2
+- **armored back** ×2 (lines 44, 65): light_resonance_and_the_function/luminaire_keeper#w9031occ3, light_resonance_and_the_function/luminaire_keeper#w9031occ4
+- **chroniton arrows** ×3 (lines 44, 65, 94): light_resonance_and_the_function/luminaire_keeper#w10964occ7, light_resonance_and_the_function/luminaire_keeper#w10964occ8, light_resonance_and_the_function/luminaire_keeper#w10964occ12
+- **Lucid Storm** ×2 (lines 50, 67) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w12944, light_resonance_and_the_function/luminaire_keeper#w12944occ2
+- **Static** ×3 (lines 50, 67, 94): light_resonance_and_the_function/luminaire_keeper#w10129, light_resonance_and_the_function/luminaire_keeper#w10129occ2, light_resonance_and_the_function/luminaire_keeper#w10129occ3
+- **medicae rig** ×3 (lines 50, 67, 78) [variant of Medicae Rig]: light_resonance_and_the_function/luminaire_keeper#w12949, light_resonance_and_the_function/luminaire_keeper#w12949occ2, light_resonance_and_the_function/luminaire_keeper#w12949occ3
+- **Bioluminescent horrors** ×2 (lines 50, 67): light_resonance_and_the_function/luminaire_keeper#w7375occ2, light_resonance_and_the_function/luminaire_keeper#w7375occ3
+- **eel-things** ×3 (lines 50, 54, 67): light_resonance_and_the_function/luminaire_keeper#w11776, light_resonance_and_the_function/luminaire_keeper#w11776occ3, light_resonance_and_the_function/luminaire_keeper#w11776occ4
+- **reflection** ×9 (lines 50, 52, 54, 67, 69, 73, 78, 84): light_resonance_and_the_function/luminaire_keeper#w4908, light_resonance_and_the_function/luminaire_keeper#w4908occ2, light_resonance_and_the_function/luminaire_keeper#w4908occ3, light_resonance_and_the_function/luminaire_keeper#w4908occ4, light_resonance_and_the_function/luminaire_keeper#w4908occ5, light_resonance_and_the_function/luminaire_keeper#w4908occ6 …
+- **Anunnaki sigils** ×2 (lines 50, 67): light_resonance_and_the_function/luminaire_keeper#w2976occ3, light_resonance_and_the_function/luminaire_keeper#w2976occ4
+- **skeletal husk** ×2 (lines 50, 67): light_resonance_and_the_function/luminaire_keeper#w1033, light_resonance_and_the_function/luminaire_keeper#w1033occ2
+- **Gear** ×4 (lines 52, 54, 69): light_resonance_and_the_function/luminaire_keeper#w12571, light_resonance_and_the_function/luminaire_keeper#w12571occ2, light_resonance_and_the_function/luminaire_keeper#w12571occ3, light_resonance_and_the_function/luminaire_keeper#w12571occ4
+- **eel-thing** ×2 (lines 52, 69): light_resonance_and_the_function/luminaire_keeper#w11776occ2, light_resonance_and_the_function/luminaire_keeper#w11776occ5
+- **Azure scales** ×2 (lines 52, 69): light_resonance_and_the_function/luminaire_keeper#w12530occ3, light_resonance_and_the_function/luminaire_keeper#w12530occ4
+- **reflections** ×2 (lines 52, 69): light_resonance_and_the_function/luminaire_keeper#w8029, light_resonance_and_the_function/luminaire_keeper#w8029occ2
+- **Zaren’s dragon-shadow** ×2 (lines 52, 69): light_resonance_and_the_function/luminaire_keeper#w12952occ2, light_resonance_and_the_function/luminaire_keeper#w12952occ4
+- **ASCEND OR ANCHOR.** ×2 (lines 56, 75) [all caps, emphasis]: light_resonance_and_the_function/luminaire_keeper#w12969, light_resonance_and_the_function/luminaire_keeper#w12969occ2
+- **the void** ×7 (lines 57, 76, 86, 96, 102, 110, 114): light_resonance_and_the_function/luminaire_keeper#w20occ138, light_resonance_and_the_function/luminaire_keeper#w20occ168, light_resonance_and_the_function/luminaire_keeper#w20occ195, light_resonance_and_the_function/luminaire_keeper#w20occ206, light_resonance_and_the_function/luminaire_keeper#w20occ214, light_resonance_and_the_function/luminaire_keeper#w20occ230 …
+- **gauntlet** ×8 (lines 57, 73, 80, 90, 100, 124, 126, 128): light_resonance_and_the_function/luminaire_keeper#w9843, light_resonance_and_the_function/luminaire_keeper#w9843occ2, light_resonance_and_the_function/luminaire_keeper#w9843occ3, light_resonance_and_the_function/luminaire_keeper#w9843occ4, light_resonance_and_the_function/luminaire_keeper#w9843occ5, light_resonance_and_the_function/luminaire_keeper#w9843occ6 …
+- **cavern** ×4 (lines 63, 73, 82, 86): light_resonance_and_the_function/luminaire_keeper#w7142, light_resonance_and_the_function/luminaire_keeper#w7142occ2, light_resonance_and_the_function/luminaire_keeper#w7142occ4, light_resonance_and_the_function/luminaire_keeper#w7142occ5
+- **Stalactites** ×1 (lines 63) [variant of stalactites]: light_resonance_and_the_function/luminaire_keeper#w12974
+- **methane warnings** ×1 (lines 65): light_resonance_and_the_function/luminaire_keeper#w12932occ2
+- **obsidian Spire** ×1 (lines 67): light_resonance_and_the_function/luminaire_keeper#w4603occ7
+- **dragon form** ×1 (lines 67): light_resonance_and_the_function/luminaire_keeper#w9129occ6
+- **Chroniton crystals** ×1 (lines 73) [variant of chroniton crystals]: light_resonance_and_the_function/luminaire_keeper#w11004occ3
+- **metal vines** ×2 (lines 73, 80): light_resonance_and_the_function/luminaire_keeper#w6899occ3, light_resonance_and_the_function/luminaire_keeper#w6899occ4
+- **pool** ×3 (lines 73, 80): light_resonance_and_the_function/luminaire_keeper#w562, light_resonance_and_the_function/luminaire_keeper#w562occ2, light_resonance_and_the_function/luminaire_keeper#w562occ3
+- **souls** ×3 (lines 76, 92, 126): light_resonance_and_the_function/luminaire_keeper#w12335, light_resonance_and_the_function/luminaire_keeper#w12335occ2, light_resonance_and_the_function/luminaire_keeper#w12335occ3
+- **the spire** ×8 (lines 76, 98, 100, 102, 108, 110, 126) [variant of The spire]: light_resonance_and_the_function/luminaire_keeper#w20occ170, light_resonance_and_the_function/luminaire_keeper#w20occ211, light_resonance_and_the_function/luminaire_keeper#w20occ212, light_resonance_and_the_function/luminaire_keeper#w20occ217, light_resonance_and_the_function/luminaire_keeper#w20occ227, light_resonance_and_the_function/luminaire_keeper#w20occ229 …
+- **Chroniton droplets** ×1 (lines 78): light_resonance_and_the_function/luminaire_keeper#w11004occ4
+- **stars** ×4 (lines 78, 104, 106, 116): light_resonance_and_the_function/luminaire_keeper#w1133, light_resonance_and_the_function/luminaire_keeper#w1133occ2, light_resonance_and_the_function/luminaire_keeper#w1133occ3, light_resonance_and_the_function/luminaire_keeper#w1133occ4
+- **cavern walls** ×1 (lines 78): light_resonance_and_the_function/luminaire_keeper#w7142occ3
+- **clawed hand** ×1 (lines 80): light_resonance_and_the_function/luminaire_keeper#w7172occ2
+- **root-mass** ×2 (lines 80, 86): light_resonance_and_the_function/luminaire_keeper#w2648occ2, light_resonance_and_the_function/luminaire_keeper#w2648occ4
+- **pulse** ×2 (lines 80, 126): light_resonance_and_the_function/luminaire_keeper#w1838, light_resonance_and_the_function/luminaire_keeper#w1838occ2
+- **Shieldbearers** ×1 (lines 82) [variant of shieldbearers]: light_resonance_and_the_function/luminaire_keeper#w12986
+- **cyclonic pattern** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w12987
+- **sparking lances** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w11782
+- **diagnostics** ×2 (lines 82, 126): light_resonance_and_the_function/luminaire_keeper#w12753, light_resonance_and_the_function/luminaire_keeper#w12753occ2
+- **chroniton crystals** ×1 (lines 82) [variant of Chroniton crystals]: light_resonance_and_the_function/luminaire_keeper#w10964occ9
+- **petrified root-island** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w11746occ3
+- **warrior’s leg** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w4326
+- **questing tendril** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w12990
+- **Zaron’s light** ×1 (lines 82): light_resonance_and_the_function/luminaire_keeper#w8917occ17
+- **fingers** ×2 (lines 84, 118): light_resonance_and_the_function/luminaire_keeper#w1757, light_resonance_and_the_function/luminaire_keeper#w1757occ2
+- **Medicae Rig** ×1 (lines 84) [capitalised mid-sentence, variant of medicae rig]: light_resonance_and_the_function/luminaire_keeper#w12729
+- **Rig** ×1 (lines 84) [capitalised mid-sentence, variant of rig]: light_resonance_and_the_function/luminaire_keeper#w12730
+- **scorched panel** ×1 (lines 84): light_resonance_and_the_function/luminaire_keeper#w11344
+- **Luminara** ×16 (lines 84, 86, 88, 90, 92, 100, 102, 108, 110, 124, 126, 128) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w12253, light_resonance_and_the_function/luminaire_keeper#w12253occ2, light_resonance_and_the_function/luminaire_keeper#w12253occ3, light_resonance_and_the_function/luminaire_keeper#w12253occ4, light_resonance_and_the_function/luminaire_keeper#w12253occ5, light_resonance_and_the_function/luminaire_keeper#w12253occ6 …
+- **lakebed** ×1 (lines 84): light_resonance_and_the_function/luminaire_keeper#w12997
+- **chroniton arrow** ×1 (lines 86): light_resonance_and_the_function/luminaire_keeper#w10964occ10
+- **Dragon scales** ×1 (lines 86): light_resonance_and_the_function/luminaire_keeper#w4535
+- **Earth’s Spire** ×1 (lines 86) [variant of Earth’s spire]: light_resonance_and_the_function/luminaire_keeper#w116
+- **obsidian glass** ×2 (lines 88, 108): light_resonance_and_the_function/luminaire_keeper#w4603occ8, light_resonance_and_the_function/luminaire_keeper#w4603occ10
+- **Chroniton sight** ×1 (lines 88): light_resonance_and_the_function/luminaire_keeper#w11004occ5
+- **Mars** ×4 (lines 88, 96, 108, 128) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w13002, light_resonance_and_the_function/luminaire_keeper#w13002occ4, light_resonance_and_the_function/luminaire_keeper#w13002occ7, light_resonance_and_the_function/luminaire_keeper#w13002occ10
+- **Dragon Nebula** ×4 (lines 88, 108, 122, 128) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w4535occ2, light_resonance_and_the_function/luminaire_keeper#w4535occ6, light_resonance_and_the_function/luminaire_keeper#w4535occ7, light_resonance_and_the_function/luminaire_keeper#w4535occ8
+- **crystalline key** ×1 (lines 90): light_resonance_and_the_function/luminaire_keeper#w36occ5
+- **Mars Spire** ×3 (lines 90, 124, 128) [capitalised mid-sentence, variant of Mars spire]: light_resonance_and_the_function/luminaire_keeper#w13002occ2, light_resonance_and_the_function/luminaire_keeper#w13002occ8, light_resonance_and_the_function/luminaire_keeper#w13002occ9
+- **fractal patterns** ×1 (lines 90): light_resonance_and_the_function/luminaire_keeper#w13006
+- **chroniton fluid** ×1 (lines 90): light_resonance_and_the_function/luminaire_keeper#w10964occ11
+- **Anunnaki signatures** ×2 (lines 90, 94): light_resonance_and_the_function/luminaire_keeper#w2976occ5, light_resonance_and_the_function/luminaire_keeper#w2976occ6
+- **Mars’ coordinates** ×1 (lines 92): light_resonance_and_the_function/luminaire_keeper#w13002occ3
+- **Zaron’s presence** ×1 (lines 92): light_resonance_and_the_function/luminaire_keeper#w8917occ20
+- **Dragon** ×3 (lines 92, 102) [capitalised mid-sentence, variant of dragon]: light_resonance_and_the_function/luminaire_keeper#w4535occ3, light_resonance_and_the_function/luminaire_keeper#w4535occ4, light_resonance_and_the_function/luminaire_keeper#w4535occ5
+- **keeper** ×2 (lines 92, 133) [variant of Keeper]: light_resonance_and_the_function/luminaire_keeper#w7237occ2, light_resonance_and_the_function/luminaire_keeper#w7237occ3
+- **transit signatures** ×1 (lines 92): light_resonance_and_the_function/luminaire_keeper#w5095
+- **weapons** ×2 (lines 92, 106): light_resonance_and_the_function/luminaire_keeper#w3042, light_resonance_and_the_function/luminaire_keeper#w3042occ2
+- **Earth’s spire** ×1 (lines 92) [variant of Earth’s Spire]: light_resonance_and_the_function/luminaire_keeper#w116occ2
+- **Judgment** ×2 (lines 92, 122): light_resonance_and_the_function/luminaire_keeper#w7296, light_resonance_and_the_function/luminaire_keeper#w7296occ2
+- **Silver light** ×2 (lines 94, 128): light_resonance_and_the_function/luminaire_keeper#w13011, light_resonance_and_the_function/luminaire_keeper#w13011occ2
+- **sigil** ×3 (lines 94, 96, 124): light_resonance_and_the_function/luminaire_keeper#w9241, light_resonance_and_the_function/luminaire_keeper#w9241occ2, light_resonance_and_the_function/luminaire_keeper#w9241occ3
+- **Anchor points** ×1 (lines 94): light_resonance_and_the_function/luminaire_keeper#w11030occ6
+- **Transit paths** ×1 (lines 94): light_resonance_and_the_function/luminaire_keeper#w13000occ3
+- **Formation Rho** ×1 (lines 94): light_resonance_and_the_function/luminaire_keeper#w13012
+- **knuckles** ×1 (lines 94): light_resonance_and_the_function/luminaire_keeper#w12672
+- **bandage** ×1 (lines 94): light_resonance_and_the_function/luminaire_keeper#w13014
+- **Ironspire** ×1 (lines 94) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w2635
+- **Sand** ×2 (lines 94, 98) [variant of sand]: light_resonance_and_the_function/luminaire_keeper#w2218, light_resonance_and_the_function/luminaire_keeper#w2218occ2
+- **Zaron’s ghost-shield** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w8917occ21
+- **Luminara’s voice** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w12253occ7
+- **Chroniton interference** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w11004occ6
+- **Anunnaki** ×1 (lines 96) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: light_resonance_and_the_function/luminaire_keeper#w2976occ7
+- **Wyrm-like** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w13018
+- **Keeper-eater** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w1052occ2
+- **Teamwork** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w13021
+- **Dragonwayne Nebula** ×1 (lines 96) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w13023
+- **Approval** ×1 (lines 96): light_resonance_and_the_function/luminaire_keeper#w13024
+- **Landing** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w7419
+- **Bone-jarring** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w13025
+- **rusted regolith** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w13026
+- **Mars spire** ×1 (lines 98) [variant of Mars Spire]: light_resonance_and_the_function/luminaire_keeper#w13002occ5
+- **shambling forms** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w13028
+- **dust-devils** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w2508occ6
+- **Luminara’s light** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w12253occ8
+- **Martian cold** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w13030
+- **Corruption resonance** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w13032
+- **sword** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w11229
+- **Dragonfire** ×2 (lines 98, 108) [variant of dragonfire]: light_resonance_and_the_function/luminaire_keeper#w13033, light_resonance_and_the_function/luminaire_keeper#w13033occ2
+- **Earth** ×2 (lines 98, 128) [capitalised mid-sentence, also a Codex name: location Earth]: light_resonance_and_the_function/luminaire_keeper#w116occ3, light_resonance_and_the_function/luminaire_keeper#w116occ5
+- **anchors** ×1 (lines 98) [variant of Anchors]: light_resonance_and_the_function/luminaire_keeper#w5124
+- **broken heartbeat** ×1 (lines 98): light_resonance_and_the_function/luminaire_keeper#w2530occ2
+- **Earth Prime Resonance Keeper** ×1 (lines 100) [emphasis]: light_resonance_and_the_function/luminaire_keeper#w116occ4
+- **Mika’s lance** ×2 (lines 100, 108): light_resonance_and_the_function/luminaire_keeper#w7362occ30, light_resonance_and_the_function/luminaire_keeper#w7362occ32
+- **comms** ×1 (lines 100): light_resonance_and_the_function/luminaire_keeper#w13035
+- **Geralt’s gauntlet** ×1 (lines 100): light_resonance_and_the_function/luminaire_keeper#w6822occ64
+- **violet decay** ×2 (lines 100, 126): light_resonance_and_the_function/luminaire_keeper#w7233occ12, light_resonance_and_the_function/luminaire_keeper#w7233occ15
+- **the Dragon Nebula** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w20occ213
+- **Aelxion’s spectral gaze** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w13038
+- **Draconic Warden of Breach** ×1 (lines 102) [emphasis]: light_resonance_and_the_function/luminaire_keeper#w8924
+- **Geralt’s key** ×2 (lines 102, 110): light_resonance_and_the_function/luminaire_keeper#w6822occ65, light_resonance_and_the_function/luminaire_keeper#w6822occ73
+- **Mars’ dissonance** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w13002occ6
+- **lattice** ×2 (lines 102, 126): light_resonance_and_the_function/luminaire_keeper#w406, light_resonance_and_the_function/luminaire_keeper#w406occ2
+- **Arrows** ×1 (lines 102) [variant of arrows]: light_resonance_and_the_function/luminaire_keeper#w13040
+- **Green light** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w2149occ3
+- **the fused sand** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w20occ216
+- **fracture** ×7 (lines 102, 108, 110, 124, 126, 128): light_resonance_and_the_function/luminaire_keeper#w4355, light_resonance_and_the_function/luminaire_keeper#w4355occ2, light_resonance_and_the_function/luminaire_keeper#w4355occ3, light_resonance_and_the_function/luminaire_keeper#w4355occ4, light_resonance_and_the_function/luminaire_keeper#w4355occ5, light_resonance_and_the_function/luminaire_keeper#w4355occ6 …
+- **Nyxthoria’s warning** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w13043
+- **Void flames** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w5570occ6
+- **The fracture** ×3 (lines 102, 124, 128): light_resonance_and_the_function/luminaire_keeper#w10occ104, light_resonance_and_the_function/luminaire_keeper#w10occ114, light_resonance_and_the_function/luminaire_keeper#w10occ119
+- **Keepers** ×1 (lines 102): light_resonance_and_the_function/luminaire_keeper#w46
+- **Anchors** ×2 (lines 102, 124) [variant of anchors]: light_resonance_and_the_function/luminaire_keeper#w13045, light_resonance_and_the_function/luminaire_keeper#w13045occ2
+- **Martian stars** ×1 (lines 104): light_resonance_and_the_function/luminaire_keeper#w13030occ2
+- **living eclipses** ×1 (lines 104) [emphasis]: light_resonance_and_the_function/luminaire_keeper#w470
+- **Deimos** ×1 (lines 104) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w13049
+- **Phobos** ×1 (lines 104) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w13050
+- **Vaelros** ×2 (lines 104, 110) [capitalised mid-sentence]: light_resonance_and_the_function/luminaire_keeper#w13052, light_resonance_and_the_function/luminaire_keeper#w13052occ2
+- **VALDRASIL units** ×1 (lines 104): light_resonance_and_the_function/luminaire_keeper#w13055
+- **Serpentine forms** ×1 (lines 104): light_resonance_and_the_function/luminaire_keeper#w13056
+- **VALDRASIL** ×7 (lines 104, 106, 108, 110, 116) [all caps]: light_resonance_and_the_function/luminaire_keeper#w13055occ2, light_resonance_and_the_function/luminaire_keeper#w13055occ3, light_resonance_and_the_function/luminaire_keeper#w13055occ4, light_resonance_and_the_function/luminaire_keeper#w13055occ5, light_resonance_and_the_function/luminaire_keeper#w13055occ6, light_resonance_and_the_function/luminaire_keeper#w13055occ8 …
+- **bronze dragon** ×2 (lines 104, 122): light_resonance_and_the_function/luminaire_keeper#w9135, light_resonance_and_the_function/luminaire_keeper#w9135occ2
+- **Entropy beams** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w13060
+- **Anunnaki dreadnoughts** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w2976occ8
+- **Temporal weapons** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w6535occ3
+- **probability cascades** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w85
+- **singularities** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w13077
+- **Bio-electric pulses** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w12752
+- **green and violet lightning** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w1119occ6
+- **neon auroras** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w13079
+- **Oreck’s arrow** ×1 (lines 106): light_resonance_and_the_function/luminaire_keeper#w8879occ31
+- **Rho formation** ×1 (lines 108): light_resonance_and_the_function/luminaire_keeper#w13013occ2
+- **bio-electric maw** ×1 (lines 108): light_resonance_and_the_function/luminaire_keeper#w3034occ5
+- **entropy** ×2 (lines 108, 124): light_resonance_and_the_function/luminaire_keeper#w5515, light_resonance_and_the_function/luminaire_keeper#w5515occ2
+- **Geralt’s symbiosis** ×1 (lines 108): light_resonance_and_the_function/luminaire_keeper#w6822occ72
+- **T’Zurakai’s sapphire gaze** ×1 (lines 108): light_resonance_and_the_function/luminaire_keeper#w12628
+- **Void-wyrm** ×1 (lines 110) [emphasis]: light_resonance_and_the_function/luminaire_keeper#w5570occ7
+- **anti-light scales** ×1 (lines 110): light_resonance_and_the_function/luminaire_keeper#w11760
+- **spire’s corruption** ×1 (lines 110): light_resonance_and_the_function/luminaire_keeper#w4655occ17
+- **VALDRASIL’s discord** ×1 (lines 110): light_resonance_and_the_function/luminaire_keeper#w13055occ7
+- **four figures** ×1 (lines 112): light_resonance_and_the_function/luminaire_keeper#w296
+- **primal lightning** ×1 (lines 114): light_resonance_and_the_function/luminaire_keeper#w6939occ2
+- **Eyes blazing crimson** ×1 (lines 114): light_resonance_and_the_function/luminaire_keeper#w9882
+- **cobalt** ×1 (lines 114): light_resonance_and_the_function/luminaire_keeper#w13105
+- **storm-fire** ×1 (lines 114): light_resonance_and_the_function/luminaire_keeper#w4716occ13
+- **void-wyrm’s descending snout** ×1 (lines 114): light_resonance_and_the_function/luminaire_keeper#w1123occ10
+- **Robes of solar fusion** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w9496
+- **mage’s garb** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w7414
+- **Battle-raiment** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w5563
+- **open palm** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w4455occ3
+- **feather** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w12449
+- **incandescent** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w12345
+- **phased VALDRASIL constructs** ×1 (lines 116): light_resonance_and_the_function/luminaire_keeper#w11741occ4
+- **Royalty incarnate** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w13113
+- **Armored** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w13114
+- **twilight silk** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w7891
+- **starlight plate** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w2749occ3
+- **Eyes** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w9882occ2
+- **Head** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w1184
+- **empty air** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w6677occ3
+- **spacetime** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w13116
+- **VALDRASIL phantoms** ×1 (lines 118): light_resonance_and_the_function/luminaire_keeper#w13055occ10
+- **war** ×3 (lines 118, 124): light_resonance_and_the_function/luminaire_keeper#w4695, light_resonance_and_the_function/luminaire_keeper#w4695occ2, light_resonance_and_the_function/luminaire_keeper#w4695occ3
+- **substance** ×1 (lines 120): light_resonance_and_the_function/luminaire_keeper#w1011
+- **edge of sight** ×1 (lines 120): light_resonance_and_the_function/luminaire_keeper#w561occ3
+- **crystalline soldiers** ×1 (lines 120): light_resonance_and_the_function/luminaire_keeper#w36occ8
+- **obsidian sand** ×1 (lines 120): light_resonance_and_the_function/luminaire_keeper#w4603occ11
+- **assault** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w1268
+- **Immediate threats** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w7842
+- **crimson warrior** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w7797occ7
+- **cosmic storm** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w58occ3
+- **dragonfire** ×1 (lines 122) [variant of Dragonfire]: light_resonance_and_the_function/luminaire_keeper#w13119
+- **Ancestors** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w13120
+- **Heirs** ×1 (lines 122): light_resonance_and_the_function/luminaire_keeper#w13121
+- **harmonic surge** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w112
+- **strangers** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w9776
+- **window** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w2983
+- **chroniton-infused blade** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w10964occ15
+- **fused glass ground** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w4842occ9
+- **Circuits** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w13122
+- **dragon-spire sigil** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w9129occ12
+- **green fire** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w1119occ8
+- **dormant pathways** ×1 (lines 124): light_resonance_and_the_function/luminaire_keeper#w7394occ2
+- **shieldbearers** ×2 (lines 124, 126) [variant of Shieldbearers]: light_resonance_and_the_function/luminaire_keeper#w13124, light_resonance_and_the_function/luminaire_keeper#w13124occ2
+- **core nexus** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w104occ8
+- **pulsing heart** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w2803occ5
+- **corrupted crystal** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w4792occ4
+- **spire’s base** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w4655occ19
+- **Lyra’s rig** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w10622occ31
+- **Harmonic dissonance** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w6525occ3
+- **true song** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w923
+- **Golden** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w6917
+- **release** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w1076
+- **chroniton stability** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w10964occ16
+- **white-hot** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w2131occ6
+- **corrupted energy tendrils** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w4792occ5
+- **instrument** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w2742
+- **purpose** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w292
+- **cleanse** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w10069
+- **home** ×1 (lines 126): light_resonance_and_the_function/luminaire_keeper#w2709
+- **Corruption** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w13032occ2
+- **Violet energy** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w7220occ3
+- **implosion** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w13129
+- **blinding gold** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w4848occ6
+- **Luminaire’s song** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w11797occ24
+- **triumphant** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w13130
+- **harmonious** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w6688
+- **sealed** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w5138
+- **Gleaming obsidian** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w13131
+- **weeping wounds** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w7063occ5
+- **cosmic battle** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w58occ4
+- **Martian dunes** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w13030occ3
+- **cooled** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w7051
+- **promise** ×1 (lines 128): light_resonance_and_the_function/luminaire_keeper#w2467
+
+## Not found in the cited line (kept for review)
+
+- L4: Private Ren
+- L4: helmet
+- L4: Corporal Vess
+- L4: ground
+- L4: superheated sand
+- L4: Dregans
+- L4: silhouettes
+- L4: wings
+- L4: faces
+- L4: eyes
+- L4: jaws
+- L4: sonic torment
+- L4: shields
+- L4: resonant annihilation
+- L4: Giantsbane
+- L14: 
+- L13: chroniton-enhanced strength
+- L16: shock-lance
+- L16: fatigue
+- L16: sweat
+- L16: hair
+- L16: neck
+- L16: grit-stained fatigues
+- L16: Breathing Pyramid
+- L16: volcanic rock
+- L16: sagging sandstone
+- L16: stagnant ponds
+- L16: alkali rims
+- L16: twin moons
+- L16: mosquitoes
+- L16: micro-pulses
+- L16: rig
+- L16: cleaver
+- L16: tremor
+- L16: sub-audible
+- L16: Void Spire
+- L16: dormant song
+- L16: column
+- L16: collapsed archway
+- L16: dark water
+- L16: armored palm
+- L16: scales
+- L16: stone
+- L16: resonance field
+- L16: dry volcanic stone
+- L16: humid decay
+- L16: threshold
+- L16: stairway
+- L16: chroniton arrows
+- L16: algae-slick walls
+- L16: drip
+- L16: condensation
+- L16: armored palm
+- L16: claw
+- L16: resonance fractures
+- L16: legionnaire
+- L16: wet stone
+- L16: hand
+- L16: micro-voids
+- L16: unstable
+- L16: corridor
+- L16: cavernous cistern
+- L16: black water
+- L16: Void Spire
+- L16: needle
+- L16: pure obsidian
+- L16: thunder
+- L16: crystalline core
+- L16: light
+- L16: veins
+- L16: deep violet corruption
+- L16: Queen’s touch
+- L16: Prime Keeper’s shard
+- L16: anchor point
+- L16: shapes
+- L16: pale
+- L16: multi-limbed
+- L16: dissonant light
+- L16: Guardians
+- L16: hungry things
+- L24: chroniton-tipped arrow
+- L25: injectors
+- L25: rig’s injectors
+- L25: Spire’s obsidian base
+- L25: Zaron’s spectral talons
+- L25: violet corruption
+- L25: calcified sediment
+- L26: basalt walls
+- L26: condensation
+- L26: fused basalt walls
+- L26: Spire’s ghost-light
+- L26: helmet
+- L26: pressure sickness
+- L26: Luminaire’s buried song
+- L26: ribcages
+- L26: inner ears
+- L26: shieldbearer
+- L26: tinnitus
+- L26: vertigo
+- L26: shaft
+- L26: dragonmail
+- L26: Zaron’s will
+- L26: sweat
+- L26: grime
+- L44: armor
+- L48: light
+- L48: obsidian Void Spire
+- L48: Lucid Storm
+- L48: energy
+- L48: vambrace
+- L48: shields
+- L48: medicae rig
+- L48: injectors
+- L48: bioluminescent horrors
+- L48: eel-things
+- L48: reflections
+- L48: Anunnaki sigils
+- L48: dragon form
+- L48: Luminaire
+- L48: light
+- L50: shock-lance
+- L50: eel-thing
+- L50: greave
+- L50: blade
+- L50: reflections
+- L50: dragon-shadow
+- L52: resonance
+- L52: rig
+- L52: bones
+- L52: Luminaire
+- L52: core
+- L52: roots
+- L54: shields
+- L54: shock-lance
+- L54: reflections
+- L54: core
+- L54: roots
+- L59: cracked sandstone stairs
+- L59: water
+- L59: condensation
+- L59: armor
+- L59: helmet
+- L59: shaft
+- L59: mineral tears
+- L59: sandstone
+- L59: Void Spire
+- L59: shaft walls
+- L59: Legionnaire Bren
+- L59: silt
+- L59: armor seals
+- L59: Luminaire
+- L59: song
+- L59: ribcages
+- L59: inner ears
+- L59: shieldbearer Kael
+- L59: helmet
+- L59: tinnitus
+- L59: vertigo
+- L59: shaft
+- L59: subsonic groan
+- L59: dragonmail
+- L59: resonance
+- L59: gravity
+- L63: vambrace
+- L65: chroniton crystals
+- L65: helmet
+- L69: shield
+- L69: medicae rig
+- L69: injectors
+- L69: vambrace
+- L71: Luminaire
+- L71: core
+- L71: knotted metal
+- L71: chroniton crystals
+- L71: helmet
+- L71: reflection
+- L71: roots
+- L71: metal vines
+- L71: shock-lance
+- L71: gauntlet
+- L75: dragon wings
+- L75: void
+- L75: breath
+- L75: roots
+- L82: Geralt’s boots
+- L82: lakebed
+- L82: dragonmail
+- L82: roots
+- L82: chroniton arrow
+- L82: root-mass
+- L82: dragon scales
+- L82: flesh
+- L82: Zaron’s roar
+- L82: walls
+- L82: Earth’s Spire
+- L84: chroniton arrow
+- L84: root-mass
+- L84: Luminaire
+- L84: obsidian glass
+- L84: liquid
+- L84: chroniton fluid
+- L84: chroniton sight
+- L84: Mars
+- L84: Dragon Nebula
+- L86: Zaron’s roar
+- L88: sigil
+- L88: spire
+- L88: transit paths
+- L88: dunes
+- L94: regolith
+- L94: Mars spire
+- L94: shambling forms
+- L94: dust-devils
+- L94: Luminara’s light
+- L94: Martian cold
+- L96: anchor
+- L100: the construct’s core
+- L100: Lyra’s rig
+- L100: Chroniton lattice
+- L100: Sector Gamma pattern
+- L102: Lyra’s rig
+- L104: chroniton signatures
+- L116: spacetime
+- L116: VALDRAS.IL phantoms
+- L116: Halvar
+- L116: crystalline soldiers
+- L116: obsidian sand
+- L118: Legionnaires
+- L124: Luminaire’s purification

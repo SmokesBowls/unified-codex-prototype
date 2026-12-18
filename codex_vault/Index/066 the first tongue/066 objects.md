@@ -1,0 +1,568 @@
+---
+chapter_number: '066'
+chapter: blood_and_legacy/the_first_tongue
+index_kind: objects
+source: book_11_blood_and_legacy/066_the_first_tongue.md
+source_sha256: bc2090957a3694bcb019a59a9b51915046226af581ab5cbc6c7e4a0ce6574953
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/the_first_tongue
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **First Tongue** ×18 (lines 4, 198, 246, 250, 260, 274, 278, 294, 296, 310, 314, 356, 358, 360, 390, 408, 416, 420) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w1678, blood_and_legacy/the_first_tongue#w1678occ4, blood_and_legacy/the_first_tongue#w1678occ5, blood_and_legacy/the_first_tongue#w1678occ6, blood_and_legacy/the_first_tongue#w1678occ7, blood_and_legacy/the_first_tongue#w1678occ8 …
+- **Ironspire** ×8 (lines 6, 8, 30, 50, 52, 68, 230) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w2635, blood_and_legacy/the_first_tongue#w2635occ2, blood_and_legacy/the_first_tongue#w2635occ3, blood_and_legacy/the_first_tongue#w2635occ4, blood_and_legacy/the_first_tongue#w2635occ5, blood_and_legacy/the_first_tongue#w2635occ6 …
+- **city** ×14 (lines 8, 10, 22, 26, 34, 44, 48, 52, 68, 72, 156, 180, 182): blood_and_legacy/the_first_tongue#w2632, blood_and_legacy/the_first_tongue#w2632occ2, blood_and_legacy/the_first_tongue#w2632occ3, blood_and_legacy/the_first_tongue#w2632occ4, blood_and_legacy/the_first_tongue#w2632occ5, blood_and_legacy/the_first_tongue#w2632occ7 …
+- **limitations** ×8 (lines 8, 178, 224, 232, 246, 252, 254, 294): blood_and_legacy/the_first_tongue#w6003, blood_and_legacy/the_first_tongue#w6003occ2, blood_and_legacy/the_first_tongue#w6003occ3, blood_and_legacy/the_first_tongue#w6003occ4, blood_and_legacy/the_first_tongue#w6003occ5, blood_and_legacy/the_first_tongue#w6003occ6 …
+- **the landscape around it** ×1 (lines 8): blood_and_legacy/the_first_tongue#w20occ3
+- **the rhythms of agricultural life** ×1 (lines 8): blood_and_legacy/the_first_tongue#w20occ4
+- **the gentle curves of hillside and valley** ×1 (lines 8): blood_and_legacy/the_first_tongue#w20occ5
+- **Keen** ×33 (lines 10, 34, 54, 72, 88, 90, 94, 98, 106, 110, 118, 128, 140, 146, 156, 176, 208, 212, 308, 320, 324, 340, 342, 352, 358, 366, 370, 378, 402, 404, 408, 410, 416) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w6613, blood_and_legacy/the_first_tongue#w6613occ2, blood_and_legacy/the_first_tongue#w6613occ3, blood_and_legacy/the_first_tongue#w6613occ4, blood_and_legacy/the_first_tongue#w6613occ5, blood_and_legacy/the_first_tongue#w6613occ6 …
+- **enhanced senses** ×4 (lines 10, 88, 156, 176): blood_and_legacy/the_first_tongue#w3189, blood_and_legacy/the_first_tongue#w3189occ5, blood_and_legacy/the_first_tongue#w3189occ6, blood_and_legacy/the_first_tongue#w3189occ7
+- **nature** ×24 (lines 10, 36, 66, 118, 130, 140, 150, 168, 182, 204, 212, 268, 284, 298, 302, 312, 324, 334, 350, 420, 422): blood_and_legacy/the_first_tongue#w922, blood_and_legacy/the_first_tongue#w922occ2, blood_and_legacy/the_first_tongue#w922occ3, blood_and_legacy/the_first_tongue#w922occ4, blood_and_legacy/the_first_tongue#w922occ5, blood_and_legacy/the_first_tongue#w922occ6 …
+- **towers** ×2 (lines 10, 20): blood_and_legacy/the_first_tongue#w7706, blood_and_legacy/the_first_tongue#w7706occ2
+- **sapphire energy lines** ×1 (lines 10): blood_and_legacy/the_first_tongue#w12341
+- **energy** ×4 (lines 10, 14, 34, 292): blood_and_legacy/the_first_tongue#w375, blood_and_legacy/the_first_tongue#w375occ2, blood_and_legacy/the_first_tongue#w375occ3, blood_and_legacy/the_first_tongue#w375occ6
+- **blood** ×8 (lines 10, 96, 110, 120, 148, 266, 274, 276): blood_and_legacy/the_first_tongue#w3611, blood_and_legacy/the_first_tongue#w3611occ2, blood_and_legacy/the_first_tongue#w3611occ3, blood_and_legacy/the_first_tongue#w3611occ4, blood_and_legacy/the_first_tongue#w3611occ5, blood_and_legacy/the_first_tongue#w3611occ6 …
+- **central spires** ×1 (lines 10): blood_and_legacy/the_first_tongue#w2636
+- **purposes** ×17 (lines 10, 44, 104, 148, 302, 304, 306, 314, 354, 366, 368, 404, 408, 410, 412, 416): blood_and_legacy/the_first_tongue#w1193, blood_and_legacy/the_first_tongue#w1193occ2, blood_and_legacy/the_first_tongue#w1193occ3, blood_and_legacy/the_first_tongue#w1193occ4, blood_and_legacy/the_first_tongue#w1193occ5, blood_and_legacy/the_first_tongue#w1193occ6 …
+- **ingenuity** ×2 (lines 12, 32): blood_and_legacy/the_first_tongue#w17953, blood_and_legacy/the_first_tongue#w17953occ2
+- **recognition** ×27 (lines 12, 26, 88, 128, 136, 168, 170, 190, 200, 214, 254, 264, 282, 302, 324, 338, 348, 350, 352, 362, 368, 372, 378, 382, 402, 404, 410): blood_and_legacy/the_first_tongue#w89, blood_and_legacy/the_first_tongue#w89occ2, blood_and_legacy/the_first_tongue#w89occ3, blood_and_legacy/the_first_tongue#w89occ4, blood_and_legacy/the_first_tongue#w89occ5, blood_and_legacy/the_first_tongue#w89occ6 …
+- **civic achievement** ×2 (lines 12, 28): blood_and_legacy/the_first_tongue#w17954, blood_and_legacy/the_first_tongue#w17954occ2
+- **surveillance networks** ×1 (lines 14): blood_and_legacy/the_first_tongue#w5027
+- **GPT's data fragments** ×1 (lines 14): blood_and_legacy/the_first_tongue#w17109
+- **fragments** ×5 (lines 14, 92, 166, 186, 220): blood_and_legacy/the_first_tongue#w1950, blood_and_legacy/the_first_tongue#w1950occ2, blood_and_legacy/the_first_tongue#w1950occ3, blood_and_legacy/the_first_tongue#w1950occ4, blood_and_legacy/the_first_tongue#w1950occ5
+- **sanitation drones** ×1 (lines 14): blood_and_legacy/the_first_tongue#w17957
+- **needle-projectiles** ×1 (lines 14): blood_and_legacy/the_first_tongue#w3481
+- **perception** ×10 (lines 16, 34, 72, 108, 230, 284, 292, 320, 376, 416): blood_and_legacy/the_first_tongue#w3112, blood_and_legacy/the_first_tongue#w3112occ2, blood_and_legacy/the_first_tongue#w3112occ3, blood_and_legacy/the_first_tongue#w3112occ4, blood_and_legacy/the_first_tongue#w3112occ5, blood_and_legacy/the_first_tongue#w3112occ6 …
+- **cosmic sight** ×1 (lines 16): blood_and_legacy/the_first_tongue#w58
+- **Falcon Ridge** ×2 (lines 16, 34) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w14716, blood_and_legacy/the_first_tongue#w14716occ2
+- **use** ×3 (lines 16, 294, 314): blood_and_legacy/the_first_tongue#w654, blood_and_legacy/the_first_tongue#w654occ2, blood_and_legacy/the_first_tongue#w654occ3
+- **[END EXPANSION]** ×11 (lines 18, 64, 78, 102, 124, 160, 202, 228, 280, 328, 392) [all caps]: blood_and_legacy/the_first_tongue#p10871occ2, blood_and_legacy/the_first_tongue#p10871occ4, blood_and_legacy/the_first_tongue#p10871occ6, blood_and_legacy/the_first_tongue#p10871occ8, blood_and_legacy/the_first_tongue#p10871occ10, blood_and_legacy/the_first_tongue#p10871occ12 …
+- **END EXPANSION** ×11 (lines 18, 64, 78, 102, 124, 160, 202, 228, 280, 328, 392) [all caps]: blood_and_legacy/the_first_tongue#w10872, blood_and_legacy/the_first_tongue#w10872occ2, blood_and_legacy/the_first_tongue#w10872occ3, blood_and_legacy/the_first_tongue#w10872occ4, blood_and_legacy/the_first_tongue#w10872occ5, blood_and_legacy/the_first_tongue#w10872occ6 …
+- **metals and alloys** ×1 (lines 20): blood_and_legacy/the_first_tongue#w10009
+- **technological capabilities** ×2 (lines 20, 50): blood_and_legacy/the_first_tongue#w3007, blood_and_legacy/the_first_tongue#w3007occ3
+- **capabilities** ×15 (lines 20, 24, 34, 50, 138, 184, 186, 204, 212, 262, 288, 304, 324, 356, 408): blood_and_legacy/the_first_tongue#w1740, blood_and_legacy/the_first_tongue#w1740occ2, blood_and_legacy/the_first_tongue#w1740occ3, blood_and_legacy/the_first_tongue#w1740occ4, blood_and_legacy/the_first_tongue#w1740occ5, blood_and_legacy/the_first_tongue#w1740occ6 …
+- **awakened** ×18 (lines 22, 34, 104, 140, 142, 146, 186, 206, 212, 296, 330, 332, 376, 390, 408, 410, 412): blood_and_legacy/the_first_tongue#w3114, blood_and_legacy/the_first_tongue#w3114occ3, blood_and_legacy/the_first_tongue#w3114occ4, blood_and_legacy/the_first_tongue#w3114occ5, blood_and_legacy/the_first_tongue#w3114occ6, blood_and_legacy/the_first_tongue#w3114occ7 …
+- **reality** ×14 (lines 22, 238, 244, 248, 256, 284, 286, 294, 296, 312, 322, 370, 416, 422): blood_and_legacy/the_first_tongue#w62, blood_and_legacy/the_first_tongue#w62occ2, blood_and_legacy/the_first_tongue#w62occ3, blood_and_legacy/the_first_tongue#w62occ4, blood_and_legacy/the_first_tongue#w62occ5, blood_and_legacy/the_first_tongue#w62occ6 …
+- **geometric precision** ×1 (lines 22): blood_and_legacy/the_first_tongue#w1175
+- **patterns** ×21 (lines 22, 40, 136, 138, 142, 150, 224, 240, 304, 312, 324, 342, 354, 366, 374, 382, 408, 410, 414, 416, 420): blood_and_legacy/the_first_tongue#w97, blood_and_legacy/the_first_tongue#w97occ3, blood_and_legacy/the_first_tongue#w97occ4, blood_and_legacy/the_first_tongue#w97occ5, blood_and_legacy/the_first_tongue#w97occ6, blood_and_legacy/the_first_tongue#w97occ7 …
+- **sacred architecture** ×1 (lines 22): blood_and_legacy/the_first_tongue#w2875
+- **principles** ×21 (lines 22, 32, 38, 40, 50, 68, 80, 136, 162, 178, 188, 226, 236, 248, 250, 286, 298, 302, 310, 314, 416): blood_and_legacy/the_first_tongue#w3863, blood_and_legacy/the_first_tongue#w3863occ2, blood_and_legacy/the_first_tongue#w3863occ3, blood_and_legacy/the_first_tongue#w3863occ4, blood_and_legacy/the_first_tongue#w3863occ5, blood_and_legacy/the_first_tongue#w3863occ6 …
+- **understanding** ×59 (lines 22, 24, 28, 32, 40, 42, 50, 52, 68, 86, 106, 128, 132, 134, 138, 144, 154, 162, 164, 168, 174, 184, 186, 190, 204, 212, 220, 234, 236, 246, 252, 258, 264, 270, 274, 282, 286, 288, 292, 294, 298, 304, 308, 310, 320, 334, 338, 340, 348, 354, 370, 380, 406, 410, 416): blood_and_legacy/the_first_tongue#w638, blood_and_legacy/the_first_tongue#w638occ2, blood_and_legacy/the_first_tongue#w638occ3, blood_and_legacy/the_first_tongue#w638occ4, blood_and_legacy/the_first_tongue#w638occ5, blood_and_legacy/the_first_tongue#w638occ6 …
+- **forces** ×34 (lines 22, 28, 32, 42, 50, 52, 68, 148, 168, 178, 248, 284, 286, 292, 296, 312, 314, 316, 338, 346, 352, 354, 356, 368, 370, 378, 380, 394, 402, 404, 408, 414, 416, 422): blood_and_legacy/the_first_tongue#w476, blood_and_legacy/the_first_tongue#w476occ2, blood_and_legacy/the_first_tongue#w476occ3, blood_and_legacy/the_first_tongue#w476occ4, blood_and_legacy/the_first_tongue#w476occ5, blood_and_legacy/the_first_tongue#w476occ6 …
+- **knowledge** ×44 (lines 22, 40, 42, 52, 58, 68, 74, 82, 106, 132, 134, 138, 144, 154, 158, 162, 164, 166, 178, 182, 184, 186, 200, 210, 216, 234, 254, 258, 266, 276, 288, 292, 308, 310, 330, 356, 360, 368, 390, 400, 420): blood_and_legacy/the_first_tongue#w270, blood_and_legacy/the_first_tongue#w270occ2, blood_and_legacy/the_first_tongue#w270occ3, blood_and_legacy/the_first_tongue#w270occ4, blood_and_legacy/the_first_tongue#w270occ5, blood_and_legacy/the_first_tongue#w270occ6 …
+- **structural mechanics** ×1 (lines 22): blood_and_legacy/the_first_tongue#w2653
+- **urban planning** ×2 (lines 22, 40): blood_and_legacy/the_first_tongue#w17961, blood_and_legacy/the_first_tongue#w17961occ2
+- **Isla** ×45 (lines 24, 52, 58, 76, 106, 120, 128, 130, 168, 186, 206, 212, 214, 218, 220, 230, 236, 240, 242, 248, 250, 256, 262, 268, 274, 288, 306, 320, 322, 326, 332, 338, 340, 356, 360, 362, 370, 376, 382, 390, 402, 408, 416, 420) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w17249, blood_and_legacy/the_first_tongue#w17249occ2, blood_and_legacy/the_first_tongue#w17249occ3, blood_and_legacy/the_first_tongue#w17249occ4, blood_and_legacy/the_first_tongue#w17249occ5, blood_and_legacy/the_first_tongue#w17249occ6 …
+- **they** ×43 (lines 24, 38, 44, 52, 56, 68, 72, 74, 82, 132, 138, 146, 172, 176, 182, 188, 196, 200, 206, 214, 220, 274, 300, 316, 346, 356, 366, 368, 370, 382, 388, 394, 402, 406, 418, 420) [variant of They]: blood_and_legacy/the_first_tongue#w139, blood_and_legacy/the_first_tongue#w139occ2, blood_and_legacy/the_first_tongue#w139occ3, blood_and_legacy/the_first_tongue#w139occ4, blood_and_legacy/the_first_tongue#w139occ5, blood_and_legacy/the_first_tongue#w139occ6 …
+- **offered** ×12 (lines 24, 44, 50, 66, 128, 168, 210, 248, 256, 308, 346, 356): blood_and_legacy/the_first_tongue#w2255, blood_and_legacy/the_first_tongue#w2255occ2, blood_and_legacy/the_first_tongue#w2255occ3, blood_and_legacy/the_first_tongue#w2255occ4, blood_and_legacy/the_first_tongue#w2255occ5, blood_and_legacy/the_first_tongue#w2255occ6 …
+- **scholar** ×8 (lines 24, 54, 56, 58, 106, 284, 298, 376): blood_and_legacy/the_first_tongue#w12528, blood_and_legacy/the_first_tongue#w12528occ2, blood_and_legacy/the_first_tongue#w12528occ3, blood_and_legacy/the_first_tongue#w12528occ4, blood_and_legacy/the_first_tongue#w12528occ6, blood_and_legacy/the_first_tongue#w12528occ7 …
+- **everything** ×10 (lines 24, 150, 232, 242, 248, 276, 312, 356, 364, 420): blood_and_legacy/the_first_tongue#w649, blood_and_legacy/the_first_tongue#w649occ2, blood_and_legacy/the_first_tongue#w649occ3, blood_and_legacy/the_first_tongue#w649occ4, blood_and_legacy/the_first_tongue#w649occ5, blood_and_legacy/the_first_tongue#w649occ6 …
+- **thought** ×9 (lines 24, 150, 172, 232, 242, 248, 294, 356, 364): blood_and_legacy/the_first_tongue#w23, blood_and_legacy/the_first_tongue#w23occ2, blood_and_legacy/the_first_tongue#w23occ3, blood_and_legacy/the_first_tongue#w23occ4, blood_and_legacy/the_first_tongue#w23occ5, blood_and_legacy/the_first_tongue#w23occ6 …
+- **old gods** ×1 (lines 24): blood_and_legacy/the_first_tongue#w2286
+- **boundaries** ×11 (lines 24, 138, 150, 190, 200, 236, 262, 270, 294, 320, 422): blood_and_legacy/the_first_tongue#w432, blood_and_legacy/the_first_tongue#w432occ2, blood_and_legacy/the_first_tongue#w432occ3, blood_and_legacy/the_first_tongue#w432occ4, blood_and_legacy/the_first_tongue#w432occ5, blood_and_legacy/the_first_tongue#w432occ6 …
+- **determination** ×3 (lines 24, 32, 368): blood_and_legacy/the_first_tongue#w735, blood_and_legacy/the_first_tongue#w735occ2, blood_and_legacy/the_first_tongue#w735occ3
+- **skill** ×2 (lines 24, 32): blood_and_legacy/the_first_tongue#w1987, blood_and_legacy/the_first_tongue#w1987occ2
+- **parents** ×2 (lines 26, 358): blood_and_legacy/the_first_tongue#w17283, blood_and_legacy/the_first_tongue#w17283occ2
+- **words** ×27 (lines 26, 32, 66, 184, 200, 224, 230, 234, 240, 246, 248, 254, 266, 278, 282, 286, 292, 298, 310, 314, 326, 354, 358, 386, 398): blood_and_legacy/the_first_tongue#w1130, blood_and_legacy/the_first_tongue#w1130occ2, blood_and_legacy/the_first_tongue#w1130occ3, blood_and_legacy/the_first_tongue#w1130occ4, blood_and_legacy/the_first_tongue#w1130occ5, blood_and_legacy/the_first_tongue#w1130occ6 …
+- **I** ×35 (lines 26, 48, 52, 106, 116, 126, 132, 144, 166, 170, 172, 188, 208, 214, 216, 244, 258, 308, 326, 348, 350, 352, 362, 372, 382) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w337, blood_and_legacy/the_first_tongue#w337occ2, blood_and_legacy/the_first_tongue#w337occ3, blood_and_legacy/the_first_tongue#w337occ4, blood_and_legacy/the_first_tongue#w337occ5, blood_and_legacy/the_first_tongue#w337occ6 …
+- **awakened consciousness** ×2 (lines 28, 352): blood_and_legacy/the_first_tongue#w3114occ2, blood_and_legacy/the_first_tongue#w3114occ15
+- **consciousness** ×30 (lines 28, 98, 118, 128, 140, 150, 186, 194, 200, 206, 210, 230, 260, 274, 282, 284, 294, 296, 298, 306, 308, 314, 316, 330, 332, 352, 356, 376, 406, 420): blood_and_legacy/the_first_tongue#w30, blood_and_legacy/the_first_tongue#w30occ2, blood_and_legacy/the_first_tongue#w30occ3, blood_and_legacy/the_first_tongue#w30occ4, blood_and_legacy/the_first_tongue#w30occ5, blood_and_legacy/the_first_tongue#w30occ6 …
+- **layers of meaning** ×1 (lines 28): blood_and_legacy/the_first_tongue#w1029
+- **significance** ×13 (lines 28, 38, 66, 86, 130, 146, 174, 186, 212, 220, 334, 376, 410): blood_and_legacy/the_first_tongue#w10878, blood_and_legacy/the_first_tongue#w10878occ2, blood_and_legacy/the_first_tongue#w10878occ3, blood_and_legacy/the_first_tongue#w10878occ4, blood_and_legacy/the_first_tongue#w10878occ5, blood_and_legacy/the_first_tongue#w10878occ6 …
+- **patterns and relationships** ×1 (lines 28): blood_and_legacy/the_first_tongue#w97occ2
+- **Captain Ulric** ×3 (lines 30, 388, 396) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w11015, blood_and_legacy/the_first_tongue#w11015occ2, blood_and_legacy/the_first_tongue#w11015occ3
+- **circumstances** ×17 (lines 30, 148, 210, 256, 266, 270, 338, 340, 342, 352, 356, 364, 380, 394, 402, 406, 416): blood_and_legacy/the_first_tongue#w3256, blood_and_legacy/the_first_tongue#w3256occ2, blood_and_legacy/the_first_tongue#w3256occ3, blood_and_legacy/the_first_tongue#w3256occ4, blood_and_legacy/the_first_tongue#w3256occ5, blood_and_legacy/the_first_tongue#w3256occ6 …
+- **brought** ×6 (lines 30, 166, 312, 350, 404, 414): blood_and_legacy/the_first_tongue#w1695, blood_and_legacy/the_first_tongue#w1695occ2, blood_and_legacy/the_first_tongue#w1695occ3, blood_and_legacy/the_first_tongue#w1695occ4, blood_and_legacy/the_first_tongue#w1695occ5, blood_and_legacy/the_first_tongue#w1695occ6
+- **together** ×13 (lines 30, 146, 148, 248, 286, 296, 312, 316, 350, 352, 380, 404, 414): blood_and_legacy/the_first_tongue#w1230, blood_and_legacy/the_first_tongue#w1230occ2, blood_and_legacy/the_first_tongue#w1230occ3, blood_and_legacy/the_first_tongue#w1230occ4, blood_and_legacy/the_first_tongue#w1230occ5, blood_and_legacy/the_first_tongue#w1230occ6 …
+- **need** ×10 (lines 30, 58, 200, 208, 308, 314, 326, 344, 416, 418): blood_and_legacy/the_first_tongue#w537, blood_and_legacy/the_first_tongue#w537occ2, blood_and_legacy/the_first_tongue#w537occ3, blood_and_legacy/the_first_tongue#w537occ4, blood_and_legacy/the_first_tongue#w537occ5, blood_and_legacy/the_first_tongue#w537occ6 …
+- **relationship** ×11 (lines 30, 68, 190, 238, 270, 286, 292, 294, 298, 316, 356): blood_and_legacy/the_first_tongue#w884, blood_and_legacy/the_first_tongue#w884occ2, blood_and_legacy/the_first_tongue#w884occ3, blood_and_legacy/the_first_tongue#w884occ4, blood_and_legacy/the_first_tongue#w884occ5, blood_and_legacy/the_first_tongue#w884occ6 …
+- **human capability** ×5 (lines 30, 232, 254, 294, 406): blood_and_legacy/the_first_tongue#w5447occ3, blood_and_legacy/the_first_tongue#w5447occ16, blood_and_legacy/the_first_tongue#w5447occ18, blood_and_legacy/the_first_tongue#w5447occ23, blood_and_legacy/the_first_tongue#w5447occ26
+- **capability** ×7 (lines 30, 128, 232, 254, 294, 314, 406): blood_and_legacy/the_first_tongue#w1971, blood_and_legacy/the_first_tongue#w1971occ2, blood_and_legacy/the_first_tongue#w1971occ3, blood_and_legacy/the_first_tongue#w1971occ4, blood_and_legacy/the_first_tongue#w1971occ5, blood_and_legacy/the_first_tongue#w1971occ6 …
+- **effect** ×5 (lines 32, 290, 292, 294, 416): blood_and_legacy/the_first_tongue#w6169, blood_and_legacy/the_first_tongue#w6169occ2, blood_and_legacy/the_first_tongue#w6169occ3, blood_and_legacy/the_first_tongue#w6169occ4, blood_and_legacy/the_first_tongue#w6169occ5
+- **wrongness** ×2 (lines 34, 178): blood_and_legacy/the_first_tongue#w2903, blood_and_legacy/the_first_tongue#w2903occ2
+- **spirit-walker's awareness** ×1 (lines 34): blood_and_legacy/the_first_tongue#w1803occ3
+- **awareness** ×25 (lines 34, 36, 42, 66, 68, 80, 104, 128, 134, 146, 206, 230, 304, 320, 330, 338, 342, 354, 356, 364, 366, 376, 402, 408, 416): blood_and_legacy/the_first_tongue#w83, blood_and_legacy/the_first_tongue#w83occ2, blood_and_legacy/the_first_tongue#w83occ3, blood_and_legacy/the_first_tongue#w83occ4, blood_and_legacy/the_first_tongue#w83occ5, blood_and_legacy/the_first_tongue#w83occ6 …
+- **abilities** ×14 (lines 36, 210, 212, 220, 232, 254, 256, 264, 282, 298, 312, 332, 410, 412): blood_and_legacy/the_first_tongue#w593, blood_and_legacy/the_first_tongue#w593occ2, blood_and_legacy/the_first_tongue#w593occ3, blood_and_legacy/the_first_tongue#w593occ4, blood_and_legacy/the_first_tongue#w593occ5, blood_and_legacy/the_first_tongue#w593occ6 …
+- **beautiful mask** ×2 (lines 36, 176): blood_and_legacy/the_first_tongue#w1056, blood_and_legacy/the_first_tongue#w1056occ3
+- **magnificent performance** ×1 (lines 36): blood_and_legacy/the_first_tongue#w1379occ2
+- **actors** ×1 (lines 36): blood_and_legacy/the_first_tongue#w8911
+- **power** ×8 (lines 36, 250, 262, 284, 286, 314, 332, 418): blood_and_legacy/the_first_tongue#w2566, blood_and_legacy/the_first_tongue#w2566occ2, blood_and_legacy/the_first_tongue#w2566occ3, blood_and_legacy/the_first_tongue#w2566occ4, blood_and_legacy/the_first_tongue#w2566occ5, blood_and_legacy/the_first_tongue#w2566occ6 …
+- **outer defenses** ×1 (lines 38): blood_and_legacy/the_first_tongue#w12468
+- **formal checkpoints** ×1 (lines 38): blood_and_legacy/the_first_tongue#w2980
+- **city proper** ×1 (lines 38): blood_and_legacy/the_first_tongue#w2632occ6
+- **guards** ×2 (lines 38, 54): blood_and_legacy/the_first_tongue#w3476, blood_and_legacy/the_first_tongue#w3476occ2
+- **equipment** ×1 (lines 38): blood_and_legacy/the_first_tongue#w7783
+- **magical enhancement** ×1 (lines 38): blood_and_legacy/the_first_tongue#w374occ2
+- **mechanical function** ×1 (lines 38): blood_and_legacy/the_first_tongue#w5604occ2
+- **enough** ×4 (lines 38, 94, 182, 312): blood_and_legacy/the_first_tongue#w370, blood_and_legacy/the_first_tongue#w370occ2, blood_and_legacy/the_first_tongue#w370occ3, blood_and_legacy/the_first_tongue#w370occ4
+- **sacred geometry** ×1 (lines 40): blood_and_legacy/the_first_tongue#w2875occ2
+- **practical urban planning** ×1 (lines 40): blood_and_legacy/the_first_tongue#w1487
+- **techniques** ×2 (lines 40, 296): blood_and_legacy/the_first_tongue#w488, blood_and_legacy/the_first_tongue#w488occ2
+- **resonance** ×4 (lines 40, 60, 290, 404): blood_and_legacy/the_first_tongue#w496, blood_and_legacy/the_first_tongue#w496occ2, blood_and_legacy/the_first_tongue#w496occ4, blood_and_legacy/the_first_tongue#w496occ5
+- **geometric relationships** ×2 (lines 40, 80): blood_and_legacy/the_first_tongue#w1175occ2, blood_and_legacy/the_first_tongue#w1175occ3
+- **air** ×4 (lines 42, 54, 238, 322): blood_and_legacy/the_first_tongue#w1245, blood_and_legacy/the_first_tongue#w1245occ2, blood_and_legacy/the_first_tongue#w1245occ3, blood_and_legacy/the_first_tongue#w1245occ4
+- **formal escort duties** ×1 (lines 44): blood_and_legacy/the_first_tongue#w2980occ2
+- **intention** ×6 (lines 44, 104, 238, 286, 294, 296): blood_and_legacy/the_first_tongue#w582, blood_and_legacy/the_first_tongue#w582occ2, blood_and_legacy/the_first_tongue#w582occ3, blood_and_legacy/the_first_tongue#w582occ4, blood_and_legacy/the_first_tongue#w582occ5, blood_and_legacy/the_first_tongue#w582occ6
+- **Ulric's Library Warning** ×1 (lines 46): blood_and_legacy/the_first_tongue#w17574occ4
+- **Enhanced Surveillance Themes** ×1 (lines 46) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w17714
+- **safer districts** ×1 (lines 48): blood_and_legacy/the_first_tongue#w4201
+- **dangers** ×1 (lines 50): blood_and_legacy/the_first_tongue#w17276
+- **urban crime** ×1 (lines 50): blood_and_legacy/the_first_tongue#w17961occ3
+- **social disorder** ×1 (lines 50): blood_and_legacy/the_first_tongue#w4434
+- **preparation** ×11 (lines 50, 66, 198, 258, 338, 344, 346, 362, 368, 370, 418): blood_and_legacy/the_first_tongue#w1576, blood_and_legacy/the_first_tongue#w1576occ2, blood_and_legacy/the_first_tongue#w1576occ3, blood_and_legacy/the_first_tongue#w1576occ4, blood_and_legacy/the_first_tongue#w1576occ5, blood_and_legacy/the_first_tongue#w1576occ6 …
+- **information** ×6 (lines 52, 56, 144, 162, 342, 390): blood_and_legacy/the_first_tongue#w1799, blood_and_legacy/the_first_tongue#w1799occ2, blood_and_legacy/the_first_tongue#w1799occ3, blood_and_legacy/the_first_tongue#w1799occ4, blood_and_legacy/the_first_tongue#w1799occ5, blood_and_legacy/the_first_tongue#w1799occ6
+- **understand** ×17 (lines 52, 68, 96, 148, 150, 178, 208, 236, 244, 260, 296, 302, 312, 354, 406, 408, 414): blood_and_legacy/the_first_tongue#w737, blood_and_legacy/the_first_tongue#w737occ2, blood_and_legacy/the_first_tongue#w737occ3, blood_and_legacy/the_first_tongue#w737occ4, blood_and_legacy/the_first_tongue#w737occ5, blood_and_legacy/the_first_tongue#w737occ6 …
+- **cosmic forces** ×15 (lines 52, 168, 312, 316, 338, 352, 356, 368, 370, 380, 394, 402, 408, 414, 416): blood_and_legacy/the_first_tongue#w58occ2, blood_and_legacy/the_first_tongue#w58occ9, blood_and_legacy/the_first_tongue#w58occ16, blood_and_legacy/the_first_tongue#w58occ17, blood_and_legacy/the_first_tongue#w58occ20, blood_and_legacy/the_first_tongue#w58occ24 …
+- **library** ×22 (lines 52, 66, 76, 82, 92, 106, 118, 140, 146, 158, 162, 164, 178, 216, 220, 314, 320, 388, 394, 396, 398, 420): blood_and_legacy/the_first_tongue#w262, blood_and_legacy/the_first_tongue#w262occ3, blood_and_legacy/the_first_tongue#w262occ4, blood_and_legacy/the_first_tongue#w262occ5, blood_and_legacy/the_first_tongue#w262occ6, blood_and_legacy/the_first_tongue#w262occ7 …
+- **possibility** ×5 (lines 52, 90, 166, 276, 292): blood_and_legacy/the_first_tongue#w2419, blood_and_legacy/the_first_tongue#w2419occ2, blood_and_legacy/the_first_tongue#w2419occ3, blood_and_legacy/the_first_tongue#w2419occ4, blood_and_legacy/the_first_tongue#w2419occ5
+- **collection** ×7 (lines 52, 162, 166, 176, 182, 186, 296): blood_and_legacy/the_first_tongue#w1805, blood_and_legacy/the_first_tongue#w1805occ2, blood_and_legacy/the_first_tongue#w1805occ3, blood_and_legacy/the_first_tongue#w1805occ4, blood_and_legacy/the_first_tongue#w1805occ5, blood_and_legacy/the_first_tongue#w1805occ6 …
+- **historical texts** ×2 (lines 52, 164): blood_and_legacy/the_first_tongue#w6188, blood_and_legacy/the_first_tongue#w6188occ6
+- **texts** ×5 (lines 52, 74, 154, 158, 164): blood_and_legacy/the_first_tongue#w10252, blood_and_legacy/the_first_tongue#w10252occ2, blood_and_legacy/the_first_tongue#w10252occ3, blood_and_legacy/the_first_tongue#w10252occ4, blood_and_legacy/the_first_tongue#w10252occ5
+- **capital** ×1 (lines 52): blood_and_legacy/the_first_tongue#w17977
+- **always** ×4 (lines 56, 172, 314): blood_and_legacy/the_first_tongue#w366, blood_and_legacy/the_first_tongue#w366occ2, blood_and_legacy/the_first_tongue#w366occ3, blood_and_legacy/the_first_tongue#w366occ4
+- **dangerous** ×2 (lines 58, 310): blood_and_legacy/the_first_tongue#w910, blood_and_legacy/the_first_tongue#w910occ2
+- **The library** ×6 (lines 60, 76, 158, 162, 388, 420): blood_and_legacy/the_first_tongue#w10occ13, blood_and_legacy/the_first_tongue#w10occ17, blood_and_legacy/the_first_tongue#w10occ35, blood_and_legacy/the_first_tongue#w10occ36, blood_and_legacy/the_first_tongue#w10occ92, blood_and_legacy/the_first_tongue#w10occ104
+- **library doors** ×1 (lines 60): blood_and_legacy/the_first_tongue#w262occ2
+- **7Hz vibration** ×1 (lines 60): blood_and_legacy/the_first_tongue#w17982
+- **anxiety frequency** ×1 (lines 60): blood_and_legacy/the_first_tongue#w7921
+- **interrogation manuals** ×1 (lines 60): blood_and_legacy/the_first_tongue#w17616
+- **molars** ×1 (lines 60): blood_and_legacy/the_first_tongue#w16475
+- **materials** ×7 (lines 66, 168, 170, 172, 174, 210, 220): blood_and_legacy/the_first_tongue#w3174, blood_and_legacy/the_first_tongue#w3174occ2, blood_and_legacy/the_first_tongue#w3174occ3, blood_and_legacy/the_first_tongue#w3174occ4, blood_and_legacy/the_first_tongue#w3174occ5, blood_and_legacy/the_first_tongue#w3174occ6 …
+- **intentions** ×2 (lines 66, 178): blood_and_legacy/the_first_tongue#w733, blood_and_legacy/the_first_tongue#w733occ2
+- **Grand Library** ×4 (lines 68, 72, 154, 230) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w4896, blood_and_legacy/the_first_tongue#w4896occ2, blood_and_legacy/the_first_tongue#w4896occ3, blood_and_legacy/the_first_tongue#w4896occ4
+- **central district** ×1 (lines 68): blood_and_legacy/the_first_tongue#w2636occ2
+- **temple** ×1 (lines 68): blood_and_legacy/the_first_tongue#w9070
+- **preservation** ×5 (lines 68, 162, 174, 182, 186): blood_and_legacy/the_first_tongue#w4387, blood_and_legacy/the_first_tongue#w4387occ2, blood_and_legacy/the_first_tongue#w4387occ3, blood_and_legacy/the_first_tongue#w4387occ4, blood_and_legacy/the_first_tongue#w4387occ5
+- **dissemination** ×1 (lines 68): blood_and_legacy/the_first_tongue#w17987
+- **They** ×9 (lines 68, 188, 216, 300, 304, 362, 366) [variant of they]: blood_and_legacy/the_first_tongue#w257, blood_and_legacy/the_first_tongue#w257occ2, blood_and_legacy/the_first_tongue#w257occ3, blood_and_legacy/the_first_tongue#w257occ4, blood_and_legacy/the_first_tongue#w257occ5, blood_and_legacy/the_first_tongue#w257occ6 …
+- **Library Architecture Analysis** ×1 (lines 70) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w8886occ3
+- **energy-siphoning infrastructure** ×1 (lines 72): blood_and_legacy/the_first_tongue#w375occ4
+- **accessible knowledge** ×1 (lines 74): blood_and_legacy/the_first_tongue#w2775
+- **Pre-Imperial Hydrology** ×1 (lines 74) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w10225
+- **State-Approved Agricultural Techniques** ×1 (lines 74) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w9839
+- **scholar's eye** ×1 (lines 76): blood_and_legacy/the_first_tongue#w12528occ5
+- **cosmic awareness** ×4 (lines 80, 104, 330, 376): blood_and_legacy/the_first_tongue#w58occ3, blood_and_legacy/the_first_tongue#w58occ6, blood_and_legacy/the_first_tongue#w58occ18, blood_and_legacy/the_first_tongue#w58occ31
+- **the library's main entrance** ×2 (lines 82, 146): blood_and_legacy/the_first_tongue#w20occ82, blood_and_legacy/the_first_tongue#w20occ131
+- **presence** ×7 (lines 82, 86, 104, 146, 150, 314, 322): blood_and_legacy/the_first_tongue#w863, blood_and_legacy/the_first_tongue#w863occ2, blood_and_legacy/the_first_tongue#w863occ3, blood_and_legacy/the_first_tongue#w863occ4, blood_and_legacy/the_first_tongue#w863occ5, blood_and_legacy/the_first_tongue#w863occ6 …
+- **Lyra** ×32 (lines 82, 106, 112, 118, 128, 130, 134, 144, 146, 148, 164, 172, 180, 214, 216, 334, 338, 342, 344, 348, 352, 354, 356, 372, 374, 378, 398, 404, 410) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w10622, blood_and_legacy/the_first_tongue#w10622occ2, blood_and_legacy/the_first_tongue#w10622occ3, blood_and_legacy/the_first_tongue#w10622occ4, blood_and_legacy/the_first_tongue#w10622occ5, blood_and_legacy/the_first_tongue#w10622occ6 …
+- **sharing** ×5 (lines 82, 112, 166, 216, 310): blood_and_legacy/the_first_tongue#w1100, blood_and_legacy/the_first_tongue#w1100occ2, blood_and_legacy/the_first_tongue#w1100occ3, blood_and_legacy/the_first_tongue#w1100occ4, blood_and_legacy/the_first_tongue#w1100occ5
+- **an object** ×1 (lines 86): blood_and_legacy/the_first_tongue#w1138occ2
+- **sphere** ×21 (lines 88, 90, 92, 96, 108, 112, 126, 128, 140, 144, 146, 148, 150, 354, 372, 378, 398, 400, 404, 410): blood_and_legacy/the_first_tongue#w8647, blood_and_legacy/the_first_tongue#w8647occ2, blood_and_legacy/the_first_tongue#w8647occ3, blood_and_legacy/the_first_tongue#w8647occ4, blood_and_legacy/the_first_tongue#w8647occ5, blood_and_legacy/the_first_tongue#w8647occ6 …
+- **a crystal formation** ×1 (lines 88): blood_and_legacy/the_first_tongue#w27occ19
+- **natural wonder** ×1 (lines 88): blood_and_legacy/the_first_tongue#w1888occ2
+- **purpose** ×12 (lines 88, 142, 148, 150, 168, 204, 212, 238, 298, 374, 382, 420): blood_and_legacy/the_first_tongue#w292, blood_and_legacy/the_first_tongue#w292occ2, blood_and_legacy/the_first_tongue#w292occ3, blood_and_legacy/the_first_tongue#w292occ4, blood_and_legacy/the_first_tongue#w292occ5, blood_and_legacy/the_first_tongue#w292occ6 …
+- **moment** ×7 (lines 88, 148, 194, 282, 300, 320, 404): blood_and_legacy/the_first_tongue#w573, blood_and_legacy/the_first_tongue#w573occ2, blood_and_legacy/the_first_tongue#w573occ3, blood_and_legacy/the_first_tongue#w573occ4, blood_and_legacy/the_first_tongue#w573occ5, blood_and_legacy/the_first_tongue#w573occ6 …
+- **nervous system** ×2 (lines 88, 226): blood_and_legacy/the_first_tongue#w1575, blood_and_legacy/the_first_tongue#w1575occ2
+- **will** ×8 (lines 90, 142, 254, 264, 286, 348, 352): blood_and_legacy/the_first_tongue#w872, blood_and_legacy/the_first_tongue#w872occ2, blood_and_legacy/the_first_tongue#w872occ3, blood_and_legacy/the_first_tongue#w872occ4, blood_and_legacy/the_first_tongue#w872occ5, blood_and_legacy/the_first_tongue#w872occ6 …
+- **a semi-transparent appendage** ×1 (lines 92): blood_and_legacy/the_first_tongue#w27occ21
+- **holographic fragments** ×1 (lines 92): blood_and_legacy/the_first_tongue#w7302
+- **light** ×9 (lines 98, 204, 234, 284, 288, 292, 298, 314) [variant of Light]: blood_and_legacy/the_first_tongue#w1136, blood_and_legacy/the_first_tongue#w1136occ2, blood_and_legacy/the_first_tongue#w1136occ3, blood_and_legacy/the_first_tongue#w1136occ4, blood_and_legacy/the_first_tongue#w1136occ5, blood_and_legacy/the_first_tongue#w1136occ6 …
+- **sacrifice** ×2 (lines 100, 300): blood_and_legacy/the_first_tongue#w2895, blood_and_legacy/the_first_tongue#w2895occ2
+- **love** ×4 (lines 106, 300, 304, 350): blood_and_legacy/the_first_tongue#w6068, blood_and_legacy/the_first_tongue#w6068occ2, blood_and_legacy/the_first_tongue#w6068occ3, blood_and_legacy/the_first_tongue#w6068occ4
+- **learning** ×5 (lines 106, 142, 156, 244, 294): blood_and_legacy/the_first_tongue#w1581, blood_and_legacy/the_first_tongue#w1581occ2, blood_and_legacy/the_first_tongue#w1581occ3, blood_and_legacy/the_first_tongue#w1581occ4, blood_and_legacy/the_first_tongue#w1581occ5
+- **Papa** ×6 (lines 106, 116, 136, 144, 166, 348) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w18011, blood_and_legacy/the_first_tongue#w18011occ2, blood_and_legacy/the_first_tongue#w18011occ3, blood_and_legacy/the_first_tongue#w18011occ4, blood_and_legacy/the_first_tongue#w18011occ5, blood_and_legacy/the_first_tongue#w18011occ6
+- **call** ×4 (lines 110, 266, 276, 286): blood_and_legacy/the_first_tongue#w822, blood_and_legacy/the_first_tongue#w822occ2, blood_and_legacy/the_first_tongue#w822occ3, blood_and_legacy/the_first_tongue#w822occ4
+- **Echo Temple** ×4 (lines 114, 116, 118, 130) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w9131, blood_and_legacy/the_first_tongue#w9131occ2, blood_and_legacy/the_first_tongue#w9131occ3, blood_and_legacy/the_first_tongue#w9131occ4
+- **ruins** ×1 (lines 116): blood_and_legacy/the_first_tongue#w1110
+- **exploration** ×8 (lines 116, 130, 216, 296, 312, 350, 412, 422): blood_and_legacy/the_first_tongue#w2450, blood_and_legacy/the_first_tongue#w2450occ2, blood_and_legacy/the_first_tongue#w2450occ3, blood_and_legacy/the_first_tongue#w2450occ4, blood_and_legacy/the_first_tongue#w2450occ5, blood_and_legacy/the_first_tongue#w2450occ6 …
+- **carved library steps** ×1 (lines 118): blood_and_legacy/the_first_tongue#w443
+- **artifacts** ×6 (lines 118, 172, 180, 184, 204, 220): blood_and_legacy/the_first_tongue#w9177, blood_and_legacy/the_first_tongue#w9177occ2, blood_and_legacy/the_first_tongue#w9177occ3, blood_and_legacy/the_first_tongue#w9177occ4, blood_and_legacy/the_first_tongue#w9177occ5, blood_and_legacy/the_first_tongue#w9177occ6
+- **truth** ×3 (lines 120, 268, 270): blood_and_legacy/the_first_tongue#w1598, blood_and_legacy/the_first_tongue#w1598occ2, blood_and_legacy/the_first_tongue#w1598occ3
+- **tongue** ×4 (lines 120, 224, 254, 424): blood_and_legacy/the_first_tongue#w6956occ2, blood_and_legacy/the_first_tongue#w6956occ3, blood_and_legacy/the_first_tongue#w6956occ4, blood_and_legacy/the_first_tongue#w6956occ5
+- **barriers** ×2 (lines 128, 296): blood_and_legacy/the_first_tongue#w3608, blood_and_legacy/the_first_tongue#w3608occ2
+- **importance** ×2 (lines 132, 310): blood_and_legacy/the_first_tongue#w10219, blood_and_legacy/the_first_tongue#w10219occ2
+- **conventional understanding** ×5 (lines 134, 186, 292, 294, 416): blood_and_legacy/the_first_tongue#w5174occ4, blood_and_legacy/the_first_tongue#w5174occ8, blood_and_legacy/the_first_tongue#w5174occ12, blood_and_legacy/the_first_tongue#w5174occ13, blood_and_legacy/the_first_tongue#w5174occ14
+- **development** ×25 (lines 134, 142, 174, 180, 186, 190, 254, 264, 302, 304, 306, 316, 360, 364, 368, 374, 380, 404, 406, 408, 410, 414, 420, 422): blood_and_legacy/the_first_tongue#w2794, blood_and_legacy/the_first_tongue#w2794occ2, blood_and_legacy/the_first_tongue#w2794occ3, blood_and_legacy/the_first_tongue#w2794occ4, blood_and_legacy/the_first_tongue#w2794occ5, blood_and_legacy/the_first_tongue#w2794occ6 …
+- **First Kingdom** ×1 (lines 136) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w1678occ2
+- **design** ×3 (lines 138, 154, 188): blood_and_legacy/the_first_tongue#w1897, blood_and_legacy/the_first_tongue#w1897occ2, blood_and_legacy/the_first_tongue#w1897occ3
+- **ancient channels** ×1 (lines 138): blood_and_legacy/the_first_tongue#w821
+- **revelation** ×5 (lines 142, 154, 208, 294, 338): blood_and_legacy/the_first_tongue#w1250, blood_and_legacy/the_first_tongue#w1250occ2, blood_and_legacy/the_first_tongue#w1250occ3, blood_and_legacy/the_first_tongue#w1250occ4, blood_and_legacy/the_first_tongue#w1250occ5
+- **larger patterns** ×4 (lines 142, 312, 342, 374): blood_and_legacy/the_first_tongue#w1452, blood_and_legacy/the_first_tongue#w1452occ3, blood_and_legacy/the_first_tongue#w1452occ5, blood_and_legacy/the_first_tongue#w1452occ6
+- **pouch** ×2 (lines 144, 146): blood_and_legacy/the_first_tongue#w11865, blood_and_legacy/the_first_tongue#w11865occ2
+- **treasure** ×2 (lines 144, 352): blood_and_legacy/the_first_tongue#w17291, blood_and_legacy/the_first_tongue#w17291occ2
+- **share** ×3 (lines 144, 306, 316): blood_and_legacy/the_first_tongue#w4030, blood_and_legacy/the_first_tongue#w4030occ2, blood_and_legacy/the_first_tongue#w4030occ3
+- **prepared** ×9 (lines 148, 200, 232, 234, 300, 350, 360, 414, 418): blood_and_legacy/the_first_tongue#w1773, blood_and_legacy/the_first_tongue#w1773occ2, blood_and_legacy/the_first_tongue#w1773occ3, blood_and_legacy/the_first_tongue#w1773occ4, blood_and_legacy/the_first_tongue#w1773occ5, blood_and_legacy/the_first_tongue#w1773occ6 …
+- **comprehension** ×5 (lines 148, 246, 298, 342, 382): blood_and_legacy/the_first_tongue#w2935, blood_and_legacy/the_first_tongue#w2935occ2, blood_and_legacy/the_first_tongue#w2935occ3, blood_and_legacy/the_first_tongue#w2935occ4, blood_and_legacy/the_first_tongue#w2935occ5
+- **place** ×3 (lines 148, 162, 312): blood_and_legacy/the_first_tongue#w2711, blood_and_legacy/the_first_tongue#w2711occ2, blood_and_legacy/the_first_tongue#w2711occ5
+- **knew** ×7 (lines 150, 266, 300, 358, 362, 366): blood_and_legacy/the_first_tongue#w2776, blood_and_legacy/the_first_tongue#w2776occ2, blood_and_legacy/the_first_tongue#w2776occ3, blood_and_legacy/the_first_tongue#w2776occ4, blood_and_legacy/the_first_tongue#w2776occ5, blood_and_legacy/the_first_tongue#w2776occ6 …
+- **crystal sphere** ×6 (lines 150, 354, 378, 398, 400, 410): blood_and_legacy/the_first_tongue#w1113occ2, blood_and_legacy/the_first_tongue#w1113occ3, blood_and_legacy/the_first_tongue#w1113occ5, blood_and_legacy/the_first_tongue#w1113occ6, blood_and_legacy/the_first_tongue#w1113occ7, blood_and_legacy/the_first_tongue#w1113occ8
+- **encompassed** ×6 (lines 150, 298, 306, 408, 410, 420): blood_and_legacy/the_first_tongue#w5129, blood_and_legacy/the_first_tongue#w5129occ2, blood_and_legacy/the_first_tongue#w5129occ3, blood_and_legacy/the_first_tongue#w5129occ4, blood_and_legacy/the_first_tongue#w5129occ5, blood_and_legacy/the_first_tongue#w5129occ6
+- **existence** ×6 (lines 150, 262, 286, 304, 316): blood_and_legacy/the_first_tongue#w377, blood_and_legacy/the_first_tongue#w377occ2, blood_and_legacy/the_first_tongue#w377occ3, blood_and_legacy/the_first_tongue#w377occ4, blood_and_legacy/the_first_tongue#w377occ5, blood_and_legacy/the_first_tongue#w377occ6
+- **conventional architecture** ×1 (lines 154): blood_and_legacy/the_first_tongue#w5174occ6
+- **central hall** ×1 (lines 154): blood_and_legacy/the_first_tongue#w2636occ3
+- **walls** ×1 (lines 154): blood_and_legacy/the_first_tongue#w1114
+- **documents** ×3 (lines 154, 180, 388): blood_and_legacy/the_first_tongue#w18043, blood_and_legacy/the_first_tongue#w18043occ2, blood_and_legacy/the_first_tongue#w18043occ3
+- **wisdom** ×9 (lines 154, 164, 184, 264, 270, 276, 300, 310, 412): blood_and_legacy/the_first_tongue#w3432, blood_and_legacy/the_first_tongue#w3432occ2, blood_and_legacy/the_first_tongue#w3432occ3, blood_and_legacy/the_first_tongue#w3432occ4, blood_and_legacy/the_first_tongue#w3432occ5, blood_and_legacy/the_first_tongue#w3432occ6 …
+- **generations** ×2 (lines 154, 270): blood_and_legacy/the_first_tongue#w2701, blood_and_legacy/the_first_tongue#w2701occ2
+- **human intellectual achievement** ×1 (lines 154): blood_and_legacy/the_first_tongue#w5447occ9
+- **shelves** ×1 (lines 156): blood_and_legacy/the_first_tongue#w4995
+- **warning frequencies** ×1 (lines 156): blood_and_legacy/the_first_tongue#w1410occ4
+- **visitors** ×2 (lines 158, 166): blood_and_legacy/the_first_tongue#w7471, blood_and_legacy/the_first_tongue#w7471occ2
+- **third level** ×1 (lines 164): blood_and_legacy/the_first_tongue#w2781
+- **basement archives** ×4 (lines 166, 176, 230, 356): blood_and_legacy/the_first_tongue#w18050, blood_and_legacy/the_first_tongue#w18050occ2, blood_and_legacy/the_first_tongue#w18050occ3, blood_and_legacy/the_first_tongue#w18050occ4
+- **archives** ×5 (lines 166, 176, 230, 336, 356): blood_and_legacy/the_first_tongue#w303, blood_and_legacy/the_first_tongue#w303occ2, blood_and_legacy/the_first_tongue#w303occ3, blood_and_legacy/the_first_tongue#w303occ4, blood_and_legacy/the_first_tongue#w303occ5
+- **fascinating fragments** ×1 (lines 166): blood_and_legacy/the_first_tongue#w14042
+- **tablets** ×10 (lines 166, 168, 186, 190, 194, 220, 296, 308, 312, 356): blood_and_legacy/the_first_tongue#w9500, blood_and_legacy/the_first_tongue#w9500occ2, blood_and_legacy/the_first_tongue#w9500occ3, blood_and_legacy/the_first_tongue#w9500occ4, blood_and_legacy/the_first_tongue#w9500occ5, blood_and_legacy/the_first_tongue#w9500occ6 …
+- **symbols** ×12 (lines 166, 168, 170, 174, 190, 196, 204, 206, 266, 276, 288, 290): blood_and_legacy/the_first_tongue#w6460, blood_and_legacy/the_first_tongue#w6460occ2, blood_and_legacy/the_first_tongue#w6460occ3, blood_and_legacy/the_first_tongue#w6460occ4, blood_and_legacy/the_first_tongue#w6460occ5, blood_and_legacy/the_first_tongue#w6460occ6 …
+- **nobody could read** ×1 (lines 166): blood_and_legacy/the_first_tongue#w9987
+- **Unreadable symbols** ×2 (lines 168, 170): blood_and_legacy/the_first_tongue#w18052, blood_and_legacy/the_first_tongue#w18052occ2
+- **ancient tablets** ×5 (lines 168, 190, 296, 312, 356): blood_and_legacy/the_first_tongue#w821occ2, blood_and_legacy/the_first_tongue#w821occ3, blood_and_legacy/the_first_tongue#w821occ9, blood_and_legacy/the_first_tongue#w821occ12, blood_and_legacy/the_first_tongue#w821occ15
+- **find** ×6 (lines 168, 182, 266, 308, 316, 382): blood_and_legacy/the_first_tongue#w981, blood_and_legacy/the_first_tongue#w981occ2, blood_and_legacy/the_first_tongue#w981occ3, blood_and_legacy/the_first_tongue#w981occ4, blood_and_legacy/the_first_tongue#w981occ5, blood_and_legacy/the_first_tongue#w981occ6
+- **communication** ×7 (lines 174, 188, 190, 222, 240, 248, 296): blood_and_legacy/the_first_tongue#w996, blood_and_legacy/the_first_tongue#w996occ2, blood_and_legacy/the_first_tongue#w996occ3, blood_and_legacy/the_first_tongue#w996occ4, blood_and_legacy/the_first_tongue#w996occ5, blood_and_legacy/the_first_tongue#w996occ6 …
+- **knowledge preservation** ×1 (lines 174): blood_and_legacy/the_first_tongue#w270occ22
+- **linguistic development** ×1 (lines 174): blood_and_legacy/the_first_tongue#w3867
+- **written expression** ×1 (lines 174): blood_and_legacy/the_first_tongue#w2322
+- **Unverified Historical Fragments** ×2 (lines 176, 180): blood_and_legacy/the_first_tongue#w18056, blood_and_legacy/the_first_tongue#w18056occ2
+- **displacement** ×1 (lines 176): blood_and_legacy/the_first_tongue#w5580
+- **physical navigation** ×1 (lines 176): blood_and_legacy/the_first_tongue#w192occ2
+- **library's complex architecture** ×1 (lines 176): blood_and_legacy/the_first_tongue#w262occ14
+- **hidden policies** ×1 (lines 178): blood_and_legacy/the_first_tongue#w2715occ3
+- **bureaucratic limitations** ×1 (lines 178): blood_and_legacy/the_first_tongue#w9709
+- **institutional complexity** ×1 (lines 178): blood_and_legacy/the_first_tongue#w6631occ3
+- **chamber** ×1 (lines 180): blood_and_legacy/the_first_tongue#w2662
+- **construction projects** ×1 (lines 182): blood_and_legacy/the_first_tongue#w2668occ5
+- **discoveries** ×2 (lines 182, 310): blood_and_legacy/the_first_tongue#w5986, blood_and_legacy/the_first_tongue#w5986occ2
+- **throat** ×2 (lines 194, 224): blood_and_legacy/the_first_tongue#w6875, blood_and_legacy/the_first_tongue#w6875occ2
+- **fire** ×9 (lines 194, 232, 258, 260, 286, 292, 298, 314): blood_and_legacy/the_first_tongue#w3135, blood_and_legacy/the_first_tongue#w3135occ2, blood_and_legacy/the_first_tongue#w3135occ3, blood_and_legacy/the_first_tongue#w3135occ4, blood_and_legacy/the_first_tongue#w3135occ5, blood_and_legacy/the_first_tongue#w3135occ6 …
+- **awakening** ×19 (lines 196, 204, 210, 222, 302, 306, 316, 326, 334, 356, 364, 370, 374, 404, 406, 414, 418, 420): blood_and_legacy/the_first_tongue#w6039, blood_and_legacy/the_first_tongue#w6039occ2, blood_and_legacy/the_first_tongue#w6039occ3, blood_and_legacy/the_first_tongue#w6039occ4, blood_and_legacy/the_first_tongue#w6039occ5, blood_and_legacy/the_first_tongue#w6039occ6 …
+- **neural pathways** ×2 (lines 196, 226): blood_and_legacy/the_first_tongue#w1037, blood_and_legacy/the_first_tongue#w1037occ2
+- **Elderan** ×10 (lines 200, 232, 238, 254, 264, 266, 276, 300, 302, 360) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w18060, blood_and_legacy/the_first_tongue#w18060occ2, blood_and_legacy/the_first_tongue#w18060occ3, blood_and_legacy/the_first_tongue#w18060occ4, blood_and_legacy/the_first_tongue#w18060occ5, blood_and_legacy/the_first_tongue#w18060occ6 …
+- **Mara** ×11 (lines 200, 232, 234, 236, 246, 260, 264, 270, 300, 302, 360) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w17530, blood_and_legacy/the_first_tongue#w17530occ2, blood_and_legacy/the_first_tongue#w17530occ3, blood_and_legacy/the_first_tongue#w17530occ4, blood_and_legacy/the_first_tongue#w17530occ5, blood_and_legacy/the_first_tongue#w17530occ6 …
+- **reshape** ×5 (lines 204, 222, 304, 316, 422): blood_and_legacy/the_first_tongue#w2954, blood_and_legacy/the_first_tongue#w2954occ2, blood_and_legacy/the_first_tongue#w2954occ3, blood_and_legacy/the_first_tongue#w2954occ4, blood_and_legacy/the_first_tongue#w2954occ5
+- **true scope** ×3 (lines 210, 296, 346): blood_and_legacy/the_first_tongue#w923occ8, blood_and_legacy/the_first_tongue#w923occ9, blood_and_legacy/the_first_tongue#w923occ11
+- **manifestation** ×6 (lines 210, 286, 292, 294, 296, 356): blood_and_legacy/the_first_tongue#w751, blood_and_legacy/the_first_tongue#w751occ2, blood_and_legacy/the_first_tongue#w751occ3, blood_and_legacy/the_first_tongue#w751occ4, blood_and_legacy/the_first_tongue#w751occ5, blood_and_legacy/the_first_tongue#w751occ6
+- **friend** ×9 (lines 212, 306, 316, 320, 324, 330, 342, 356, 358): blood_and_legacy/the_first_tongue#w5901, blood_and_legacy/the_first_tongue#w5901occ2, blood_and_legacy/the_first_tongue#w5901occ3, blood_and_legacy/the_first_tongue#w5901occ4, blood_and_legacy/the_first_tongue#w5901occ5, blood_and_legacy/the_first_tongue#w5901occ6 …
+- **transformation** ×12 (lines 212, 226, 256, 278, 286, 288, 306, 326, 334, 342, 414, 418): blood_and_legacy/the_first_tongue#w335, blood_and_legacy/the_first_tongue#w335occ2, blood_and_legacy/the_first_tongue#w335occ3, blood_and_legacy/the_first_tongue#w335occ4, blood_and_legacy/the_first_tongue#w335occ5, blood_and_legacy/the_first_tongue#w335occ6 …
+- **fundamental nature** ×4 (lines 212, 284, 312, 422): blood_and_legacy/the_first_tongue#w755occ2, blood_and_legacy/the_first_tongue#w755occ6, blood_and_legacy/the_first_tongue#w755occ10, blood_and_legacy/the_first_tongue#w755occ14
+- **upper levels** ×2 (lines 214, 220): blood_and_legacy/the_first_tongue#w2535, blood_and_legacy/the_first_tongue#w2535occ2
+- **social sensitivity** ×2 (lines 216, 342): blood_and_legacy/the_first_tongue#w4434occ7, blood_and_legacy/the_first_tongue#w4434occ9
+- **continue** ×3 (lines 216, 308, 312): blood_and_legacy/the_first_tongue#w3681, blood_and_legacy/the_first_tongue#w3681occ2, blood_and_legacy/the_first_tongue#w3681occ3
+- **star charts** ×1 (lines 216): blood_and_legacy/the_first_tongue#w3013
+- **symbol** ×2 (lines 222, 296): blood_and_legacy/the_first_tongue#w5365, blood_and_legacy/the_first_tongue#w5365occ2
+- **the tablet** ×4 (lines 222, 224, 274, 288) [variant of The tablet]: blood_and_legacy/the_first_tongue#w20occ208, blood_and_legacy/the_first_tongue#w20occ210, blood_and_legacy/the_first_tongue#w20occ261, blood_and_legacy/the_first_tongue#w20occ279
+- **tablet** ×7 (lines 222, 224, 274, 284, 288, 290): blood_and_legacy/the_first_tongue#w9523, blood_and_legacy/the_first_tongue#w9523occ2, blood_and_legacy/the_first_tongue#w9523occ3, blood_and_legacy/the_first_tongue#w9523occ4, blood_and_legacy/the_first_tongue#w9523occ5, blood_and_legacy/the_first_tongue#w9523occ6 …
+- **vocal cords** ×1 (lines 224): blood_and_legacy/the_first_tongue#w4771occ2
+- **ancient words** ×3 (lines 230, 310, 314): blood_and_legacy/the_first_tongue#w821occ6, blood_and_legacy/the_first_tongue#w821occ11, blood_and_legacy/the_first_tongue#w821occ13
+- **ability** ×5 (lines 230, 262, 286, 310, 348): blood_and_legacy/the_first_tongue#w825, blood_and_legacy/the_first_tongue#w825occ2, blood_and_legacy/the_first_tongue#w825occ3, blood_and_legacy/the_first_tongue#w825occ4, blood_and_legacy/the_first_tongue#w825occ5
+- **farmers** ×3 (lines 230, 304, 366): blood_and_legacy/the_first_tongue#w6752, blood_and_legacy/the_first_tongue#w6752occ2, blood_and_legacy/the_first_tongue#w6752occ3
+- **herbs** ×1 (lines 232): blood_and_legacy/the_first_tongue#w13915
+- **illumination** ×4 (lines 232, 236, 292): blood_and_legacy/the_first_tongue#w5909, blood_and_legacy/the_first_tongue#w5909occ2, blood_and_legacy/the_first_tongue#w5909occ3, blood_and_legacy/the_first_tongue#w5909occ4
+- **candle** ×3 (lines 234, 236, 240): blood_and_legacy/the_first_tongue#w6151, blood_and_legacy/the_first_tongue#w6151occ2, blood_and_legacy/the_first_tongue#w6151occ3
+- **world** ×6 (lines 236, 242, 246, 304, 312, 422): blood_and_legacy/the_first_tongue#w510, blood_and_legacy/the_first_tongue#w510occ2, blood_and_legacy/the_first_tongue#w510occ3, blood_and_legacy/the_first_tongue#w510occ4, blood_and_legacy/the_first_tongue#w510occ5, blood_and_legacy/the_first_tongue#w510occ6
+- **assumption** ×2 (lines 238, 294): blood_and_legacy/the_first_tongue#w6512, blood_and_legacy/the_first_tongue#w6512occ2
+- **conscious intention** ×3 (lines 238, 286, 296): blood_and_legacy/the_first_tongue#w2317occ7, blood_and_legacy/the_first_tongue#w2317occ8, blood_and_legacy/the_first_tongue#w2317occ9
+- **combustion** ×2 (lines 240, 286): blood_and_legacy/the_first_tongue#w15644, blood_and_legacy/the_first_tongue#w15644occ2
+- **cosmic timing** ×1 (lines 254): blood_and_legacy/the_first_tongue#w58occ11
+- **timing** ×2 (lines 254, 264): blood_and_legacy/the_first_tongue#w750, blood_and_legacy/the_first_tongue#w750occ2
+- **normal human capability** ×2 (lines 254, 406): blood_and_legacy/the_first_tongue#w5638occ15, blood_and_legacy/the_first_tongue#w5638occ24
+- **ordinary human speech** ×1 (lines 256): blood_and_legacy/the_first_tongue#w5760occ2
+- **vocalization** ×1 (lines 256): blood_and_legacy/the_first_tongue#w2203
+- **dance** ×1 (lines 258): blood_and_legacy/the_first_tongue#w4836
+- **possibilities** ×2 (lines 258, 298): blood_and_legacy/the_first_tongue#w6041, blood_and_legacy/the_first_tongue#w6041occ2
+- **creation** ×3 (lines 260, 262, 298): blood_and_legacy/the_first_tongue#w924, blood_and_legacy/the_first_tongue#w924occ2, blood_and_legacy/the_first_tongue#w924occ3
+- **divinity** ×1 (lines 262): blood_and_legacy/the_first_tongue#w16541
+- **mortal existence** ×1 (lines 262): blood_and_legacy/the_first_tongue#w3011
+- **place of ancient knowledge** ×2 (lines 266, 276): blood_and_legacy/the_first_tongue#w2711occ3, blood_and_legacy/the_first_tongue#w2711occ4
+- **ancient knowledge** ×4 (lines 266, 276, 308, 420): blood_and_legacy/the_first_tongue#w821occ7, blood_and_legacy/the_first_tongue#w821occ8, blood_and_legacy/the_first_tongue#w821occ10, blood_and_legacy/the_first_tongue#w821occ17
+- **old symbols** ×1 (lines 266): blood_and_legacy/the_first_tongue#w2286occ9
+- **ancestors** ×1 (lines 266): blood_and_legacy/the_first_tongue#w2324
+- **story** ×1 (lines 268): blood_and_legacy/the_first_tongue#w1966
+- **narrative** ×1 (lines 270): blood_and_legacy/the_first_tongue#w4008
+- **fact** ×1 (lines 270): blood_and_legacy/the_first_tongue#w4411
+- **cosmic understanding** ×1 (lines 270): blood_and_legacy/the_first_tongue#w58occ12
+- **cultural boundaries** ×1 (lines 270): blood_and_legacy/the_first_tongue#w3982
+- **Memory Integration** ×1 (lines 272) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w5210
+- **Physical Transformation** ×1 (lines 272) [capitalised mid-sentence]: blood_and_legacy/the_first_tongue#w344occ2
+- **tears** ×2 (lines 274): blood_and_legacy/the_first_tongue#w6463, blood_and_legacy/the_first_tongue#w6463occ2
+- **tear ducts** ×1 (lines 274): blood_and_legacy/the_first_tongue#w1021occ2
+- **neurological changes** ×1 (lines 274): blood_and_legacy/the_first_tongue#w18081
+- **ancestral wisdom** ×1 (lines 276): blood_and_legacy/the_first_tongue#w2287
+- **skeleton** ×1 (lines 278): blood_and_legacy/the_first_tongue#w1188
+- **calcium deposits** ×1 (lines 278): blood_and_legacy/the_first_tongue#w16971
+- **resonance chambers** ×1 (lines 278): blood_and_legacy/the_first_tongue#w496occ3
+- **skull** ×1 (lines 278): blood_and_legacy/the_first_tongue#w3343
+- **ribcage** ×1 (lines 278): blood_and_legacy/the_first_tongue#w11932
+- **vocal modifications** ×1 (lines 278): blood_and_legacy/the_first_tongue#w4771occ3
+- **physiological adaptations** ×1 (lines 278): blood_and_legacy/the_first_tongue#w4731occ2
+- **modern humanity** ×1 (lines 278): blood_and_legacy/the_first_tongue#w17589occ3
+- **The tablet** ×2 (lines 284, 288) [variant of the tablet]: blood_and_legacy/the_first_tongue#w10occ68, blood_and_legacy/the_first_tongue#w10occ70
+- **golden light** ×2 (lines 284, 288): blood_and_legacy/the_first_tongue#w3008, blood_and_legacy/the_first_tongue#w3008occ2
+- **dimensions** ×1 (lines 284): blood_and_legacy/the_first_tongue#w250
+- **first spell** ×2 (lines 284, 292): blood_and_legacy/the_first_tongue#w70occ5, blood_and_legacy/the_first_tongue#w70occ6
+- **connected** ×7 (lines 286, 312, 354, 366, 370, 394, 416): blood_and_legacy/the_first_tongue#w1007, blood_and_legacy/the_first_tongue#w1007occ2, blood_and_legacy/the_first_tongue#w1007occ3, blood_and_legacy/the_first_tongue#w1007occ4, blood_and_legacy/the_first_tongue#w1007occ5, blood_and_legacy/the_first_tongue#w1007occ6 …
+- **energy transformation** ×1 (lines 286): blood_and_legacy/the_first_tongue#w375occ5
+- **physical manifestation** ×2 (lines 286, 296): blood_and_legacy/the_first_tongue#w192occ7, blood_and_legacy/the_first_tongue#w192occ9
+- **spoken word** ×1 (lines 286): blood_and_legacy/the_first_tongue#w2224
+- **fundamental structures** ×1 (lines 286): blood_and_legacy/the_first_tongue#w755occ7
+- **her transformation** ×1 (lines 288): blood_and_legacy/the_first_tongue#w109occ183
+- **Her hands** ×1 (lines 290): blood_and_legacy/the_first_tongue#w74occ15
+- **another tablet** ×1 (lines 290): blood_and_legacy/the_first_tongue#w1484
+- **combination of sounds and meanings** ×1 (lines 290): blood_and_legacy/the_first_tongue#w5421
+- **Light** ×1 (lines 292) [variant of light]: blood_and_legacy/the_first_tongue#w6849
+- **golden fire** ×1 (lines 292): blood_and_legacy/the_first_tongue#w3008occ3
+- **pure illumination** ×1 (lines 292): blood_and_legacy/the_first_tongue#w39
+- **radiance** ×1 (lines 292): blood_and_legacy/the_first_tongue#w1728
+- **source** ×1 (lines 292): blood_and_legacy/the_first_tongue#w1477
+- **fuel** ×1 (lines 292): blood_and_legacy/the_first_tongue#w5610
+- **fundamental forces** ×2 (lines 292, 296): blood_and_legacy/the_first_tongue#w755occ8, blood_and_legacy/the_first_tongue#w755occ9
+- **creating light** ×1 (lines 292): blood_and_legacy/the_first_tongue#w588occ2
+- **successful application** ×2 (lines 294, 298): blood_and_legacy/the_first_tongue#w1467occ2, blood_and_legacy/the_first_tongue#w1467occ3
+- **physical effect** ×1 (lines 294): blood_and_legacy/the_first_tongue#w192occ8
+- **name** ×1 (lines 296): blood_and_legacy/the_first_tongue#w969
+- **spells** ×1 (lines 296): blood_and_legacy/the_first_tongue#w18086
+- **complete system** ×1 (lines 296): blood_and_legacy/the_first_tongue#w2639occ3
+- **way of speaking** ×1 (lines 296): blood_and_legacy/the_first_tongue#w1104occ5
+- **learned** ×5 (lines 298, 306, 312, 316, 420): blood_and_legacy/the_first_tongue#w2134, blood_and_legacy/the_first_tongue#w2134occ2, blood_and_legacy/the_first_tongue#w2134occ3, blood_and_legacy/the_first_tongue#w2134occ4, blood_and_legacy/the_first_tongue#w2134occ5
+- **call fire** ×1 (lines 298): blood_and_legacy/the_first_tongue#w822occ5
+- **summon light** ×1 (lines 298): blood_and_legacy/the_first_tongue#w4678
+- **create small breezes** ×1 (lines 298): blood_and_legacy/the_first_tongue#w708occ3
+- **breathing** ×1 (lines 298): blood_and_legacy/the_first_tongue#w587
+- **specific abilities** ×1 (lines 298): blood_and_legacy/the_first_tongue#w1206occ3
+- **previous identity** ×1 (lines 298): blood_and_legacy/the_first_tongue#w6268occ7
+- **orphaned child** ×1 (lines 304): blood_and_legacy/the_first_tongue#w16099
+- **cosmic agents** ×1 (lines 304): blood_and_legacy/the_first_tongue#w58occ13
+- **mission** ×1 (lines 304): blood_and_legacy/the_first_tongue#w1106
+- **responsibilities** ×4 (lines 304, 396, 406, 418): blood_and_legacy/the_first_tongue#w6665, blood_and_legacy/the_first_tongue#w6665occ2, blood_and_legacy/the_first_tongue#w6665occ3, blood_and_legacy/the_first_tongue#w6665occ4
+- **human magical understanding** ×1 (lines 304): blood_and_legacy/the_first_tongue#w5447occ24
+- **care** ×5 (lines 304, 352, 354, 378): blood_and_legacy/the_first_tongue#w3423, blood_and_legacy/the_first_tongue#w3423occ2, blood_and_legacy/the_first_tongue#w3423occ3, blood_and_legacy/the_first_tongue#w3423occ4, blood_and_legacy/the_first_tongue#w3423occ5
+- **scales** ×3 (lines 304, 366, 382): blood_and_legacy/the_first_tongue#w3225, blood_and_legacy/the_first_tongue#w3225occ2, blood_and_legacy/the_first_tongue#w3225occ3
+- **individual relationships** ×1 (lines 304): blood_and_legacy/the_first_tongue#w1336occ3
+- **family bonds** ×1 (lines 304): blood_and_legacy/the_first_tongue#w6694occ4
+- **immediate intensity** ×1 (lines 306): blood_and_legacy/the_first_tongue#w888occ7
+- **normal consciousness** ×1 (lines 306): blood_and_legacy/the_first_tongue#w5638occ19
+- **experienced** ×1 (lines 306): blood_and_legacy/the_first_tongue#w396
+- **companion** ×1 (lines 306): blood_and_legacy/the_first_tongue#w3618
+- **personal achievement** ×1 (lines 306): blood_and_legacy/the_first_tongue#w2107occ6
+- **individual development** ×2 (lines 306, 410): blood_and_legacy/the_first_tongue#w1336occ4, blood_and_legacy/the_first_tongue#w1336occ11
+- **larger pattern** ×1 (lines 306): blood_and_legacy/the_first_tongue#w1452occ2
+- **cosmic purposes** ×2 (lines 306, 404): blood_and_legacy/the_first_tongue#w58occ14, blood_and_legacy/the_first_tongue#w58occ35
+- **coordination** ×1 (lines 306): blood_and_legacy/the_first_tongue#w1551
+- **mutual support** ×1 (lines 306): blood_and_legacy/the_first_tongue#w4215
+- **successful fulfillment** ×3 (lines 306, 410, 420): blood_and_legacy/the_first_tongue#w1467occ4, blood_and_legacy/the_first_tongue#w1467occ5, blood_and_legacy/the_first_tongue#w1467occ6
+- **unlocked** ×1 (lines 308): blood_and_legacy/the_first_tongue#w9598
+- **depths** ×1 (lines 308): blood_and_legacy/the_first_tongue#w1088
+- **gained** ×1 (lines 310): blood_and_legacy/the_first_tongue#w5030
+- **quickly** ×1 (lines 310): blood_and_legacy/the_first_tongue#w4102
+- **ignorance** ×1 (lines 310): blood_and_legacy/the_first_tongue#w4427
+- **intellectual understanding** ×1 (lines 310): blood_and_legacy/the_first_tongue#w6462occ6
+- **spiritual maturity** ×1 (lines 310): blood_and_legacy/the_first_tongue#w10617occ2
+- **pronounce** ×1 (lines 310): blood_and_legacy/the_first_tongue#w18088
+- **apply** ×1 (lines 310): blood_and_legacy/the_first_tongue#w79
+- **cosmic harmony** ×1 (lines 310): blood_and_legacy/the_first_tongue#w58occ15
+- **individual desires** ×1 (lines 310): blood_and_legacy/the_first_tongue#w1336occ5
+- **return** ×1 (lines 312): blood_and_legacy/the_first_tongue#w3975
+- **awakening powers** ×1 (lines 312): blood_and_legacy/the_first_tongue#w6039occ7
+- **Keen's mysterious abilities** ×1 (lines 312): blood_and_legacy/the_first_tongue#w6613occ20
+- **reshaping** ×2 (lines 312, 370): blood_and_legacy/the_first_tongue#w2538, blood_and_legacy/the_first_tongue#w2538occ2
+- **main level** ×1 (lines 314): blood_and_legacy/the_first_tongue#w7435occ3
+- **settling** ×1 (lines 314): blood_and_legacy/the_first_tongue#w158
+- **new language** ×1 (lines 314): blood_and_legacy/the_first_tongue#w523occ3
+- **primal forces** ×1 (lines 314): blood_and_legacy/the_first_tongue#w6939
+- **responsibility** ×2 (lines 314, 412): blood_and_legacy/the_first_tongue#w295, blood_and_legacy/the_first_tongue#w295occ2
+- **obligation** ×1 (lines 314): blood_and_legacy/the_first_tongue#w11184
+- **individual achievement** ×2 (lines 314, 406): blood_and_legacy/the_first_tongue#w1336occ6, blood_and_legacy/the_first_tongue#w1336occ10
+- **personal advancement** ×1 (lines 314): blood_and_legacy/the_first_tongue#w2107occ7
+- **whatever was coming** ×1 (lines 316): blood_and_legacy/the_first_tongue#w1836
+- **transformations** ×2 (lines 316, 330): blood_and_legacy/the_first_tongue#w6133, blood_and_legacy/the_first_tongue#w6133occ2
+- **galaxy** ×2 (lines 316, 420): blood_and_legacy/the_first_tongue#w5508, blood_and_legacy/the_first_tongue#w5508occ2
+- **main level of the library** ×1 (lines 320): blood_and_legacy/the_first_tongue#w7435occ4
+- **shadow** ×1 (lines 322): blood_and_legacy/the_first_tongue#w799
+- **library's lighting** ×1 (lines 322): blood_and_legacy/the_first_tongue#w262occ20
+- **energy signature** ×1 (lines 324): blood_and_legacy/the_first_tongue#w375occ7
+- **library's stones** ×1 (lines 326): blood_and_legacy/the_first_tongue#w262occ21
+- **skills** ×1 (lines 330): blood_and_legacy/the_first_tongue#w1844
+- **core structures** ×1 (lines 332): blood_and_legacy/the_first_tongue#w104
+- **magical awakening** ×1 (lines 334): blood_and_legacy/the_first_tongue#w374occ5
+- **cosmic transformation** ×3 (lines 334, 342, 418): blood_and_legacy/the_first_tongue#w58occ19, blood_and_legacy/the_first_tongue#w58occ22, blood_and_legacy/the_first_tongue#w58occ45
+- **academic achievement** ×1 (lines 336): blood_and_legacy/the_first_tongue#w17646occ9
+- **social and cosmic challenges** ×1 (lines 340): blood_and_legacy/the_first_tongue#w4434occ8
+- **academic matters** ×1 (lines 344): blood_and_legacy/the_first_tongue#w17646occ10
+- **historical interpretations** ×1 (lines 344): blood_and_legacy/the_first_tongue#w6188occ8
+- **historical matters** ×1 (lines 346): blood_and_legacy/the_first_tongue#w6188occ9
+- **cosmic epochs** ×1 (lines 346): blood_and_legacy/the_first_tongue#w58occ23
+- **privacy** ×1 (lines 346): blood_and_legacy/the_first_tongue#w13868
+- **social courtesy** ×1 (lines 346): blood_and_legacy/the_first_tongue#w4434occ10
+- **dinner** ×1 (lines 348): blood_and_legacy/the_first_tongue#w18092
+- **paths** ×1 (lines 352): blood_and_legacy/the_first_tongue#w917
+- **family heirloom** ×2 (lines 354, 400): blood_and_legacy/the_first_tongue#w6694occ5, blood_and_legacy/the_first_tongue#w6694occ7
+- **crystal artifact** ×1 (lines 374): blood_and_legacy/the_first_tongue#w1113occ4
+- **the library's entrance** ×1 (lines 394): blood_and_legacy/the_first_tongue#w20occ367
+- **an old crystal sphere** ×1 (lines 398): blood_and_legacy/the_first_tongue#w1138occ7
+- **The crystal sphere** ×1 (lines 410): blood_and_legacy/the_first_tongue#w10occ99
+- **end of chapter 066-the first tongue** ×1 (lines 424) [?]: blood_and_legacy/the_first_tongue#w1091
+
+## Not found in the cited line (kept for review)
+
+- L24: observation
+- L23: technological progress
+- L42: sacred geometry
+- L42: harmonic resonance
+- L42: geometric relationships
+- L48: formal escort duties
+- L54: scholar's satchel
+- L56: scholar's satchel
+- L58: scholar's satch,el
+- L62: redacted lists
+- L64: Grand Library
+- L66: Grand Library
+- L78: Library Architecture Analysis
+- L94: a tunic
+- L96: a cosmic artifact
+- L98: a sixth birthday memory
+- L100: a voice
+- L102: a cosmic awareness
+- L106: a library
+- L108: a sphere
+- L110: a blood
+- L110: a soul
+- L110: an essence
+- L112: a grip
+- L112: a possession
+- L114: a Echo Temple
+- L116: an expedition
+- L116: a family
+- L116: a site
+- L116: a excavation
+- L116: a footage
+- L116: archaeologists
+- L116: artifacts
+- L116: a chronology
+- L120: a molar
+- L122: a pain
+- L122: a blood
+- L122: a tongue
+- L124: a civilization
+- L124: an official timeline
+- L132: Echo Temple
+- L134: Echo Temple
+- L142: pouch
+- L156: organization
+- L156: efficiency
+- L156: manipulation
+- L156: popular works
+- L156: eye level
+- L156: well-lit
+- L138: controversial texts
+- L156: shadows
+- L156: poor lighting
+- L156: examination
+- L158: discovery
+- L160: scale
+- L160: collection
+- L160: organization
+- L160: accessibility
+- L160: principles
+- L160: priorities
+- L160: preservation
+- L160: information
+- L160: living repository
+- L160: stored
+- L160: engaged with
+- L160: connections
+- L160: relationships
+- L160: understanding
+- L160: exploration
+- L160: systematic investigation
+- L160: analysis
+- L162: Lyra
+- L162: guide
+- L162: maze
+- L162: accumulated wisdom
+- L162: confident familiarity
+- L162: years
+- L162: resources
+- L162: layout
+- L162: specific direction
+- L162: immediate needs
+- L170: ancient tablets
+- L170: cosmic forces
+- L170: understanding
+- L170: nature
+- L170: purpose
+- L172: Unreadable symbols
+- L172: ancient tablets
+- L172: cosmic forces
+- L172: understanding
+- L172: nature
+- L172: purpose
+- L180: construction projects
+- L182: excavation projects
+- L182: city's development
+- L184: ancient artifacts
+- L188: tablets
+- L196: tablets
+- L210: ancient languages
+- L230: candle
+- L238: candle
+- L242: candle
+- L244: candle
+- L246: candle
+- L248: First Tongue
+- L252: First Tongue
+- L288: fragments
+- L290: words
+- L294: using magic
+- L294: cause
+- L302: intensity
+- L302: normal consciousness
+- L302: share
+- L302: learned
+- L302: experienced
+- L302: friend
+- L302: companion
+- L302: transformation
+- L302: personal achievement
+- L302: individual development
+- L302: larger pattern
+- L302: encompassed
+- L302: cosmic purposes
+- L302: coordination
+- L302: mutual support
+- L302: successful fulfillment
+- L304: Elderan
+- L304: Mara
+- L304: adopted
+- L308: place
+- L308: explore
+- L314: climb
+- L316: their existence
+- L322: The awakening
+- L322: Sundrift
+- L324: Isla
+- L326: archives
+- L334: scholarly secrets
+- L334: archives
+- L336: Lyra
+- L338: magical awakening
+- L338: cosmic transformation
+- L338: academic matters
+- L338: historical interpretations
+- L342: academic matters
+- L344: Keen
+- L344: social courtesy
+- L348: treasure
+- L350: Lyra
+- L348: treasure
+- L362: First Tongue
+- L364: First Tongue
+- L366: First Tongue
+- L370: crystal artifact
+- L372: crystal sphere
+- L376: crystal artifact
+- L382: cosmic forces
+- L386: censorship systems
+- L386: scroll-catchers
+- L386: proximity alarms
+- L386: magical signatures
+- L394: the library environment
+- L400: an old crystal sphere
+- L404: a crystal sphere
+- L404: the crystal sphere
+- L410: a crystal sphere

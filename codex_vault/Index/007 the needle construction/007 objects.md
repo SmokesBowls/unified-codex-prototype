@@ -1,0 +1,251 @@
+---
+chapter_number: '007'
+chapter: age_of_servitude/the_needle_construction
+index_kind: objects
+source: book_02_age_of_servitude/007_the_needle_construction.md
+source_sha256: ae4ce485d62479c62fefc202d75047e44e208267b4414ef0ac3b67fccbab374a
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · age_of_servitude/the_needle_construction
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **needle** ×3 (lines 6, 217, 293) [variant of Needle]: L6, L217, age_of_servitude/the_needle_construction#w3481occ2
+- **scene meta** ×4 (lines 8, 61, 219, 260): L8, L61, L219, L260
+- **Overseer Marduk** ×6 (lines 11, 12, 17, 135, 222, 228) [capitalised mid-sentence]: L11, L12, age_of_servitude/the_needle_construction#w3087, age_of_servitude/the_needle_construction#w3087occ2, L222, age_of_servitude/the_needle_construction#w3087occ4
+- **Marduk** ×15 (lines 11, 12, 17, 27, 35, 47, 51, 113, 135, 222, 223, 228, 238, 242, 248) [capitalised mid-sentence]: L11, L12, age_of_servitude/the_needle_construction#w305, age_of_servitude/the_needle_construction#w305occ2, age_of_servitude/the_needle_construction#w305occ3, age_of_servitude/the_needle_construction#w305occ4 …
+- **Tactical Consciousness** ×2 (lines 11, 222) [capitalised mid-sentence, variant of tactical consciousness]: L11, L222
+- **Consciousness** ×5 (lines 11, 137, 171, 222, 285) [capitalised mid-sentence, variant of consciousness]: L11, age_of_servitude/the_needle_construction#w596, age_of_servitude/the_needle_construction#w596occ2, L222, age_of_servitude/the_needle_construction#w596occ3
+- **Needle** ×16 (lines 12, 15, 27, 31, 37, 47, 65, 66, 75, 159, 220, 226, 242, 248, 271, 279) [capitalised mid-sentence, variant of needle]: L12, age_of_servitude/the_needle_construction#w3448, age_of_servitude/the_needle_construction#w3448occ2, age_of_servitude/the_needle_construction#w3448occ3, age_of_servitude/the_needle_construction#w3448occ4, age_of_servitude/the_needle_construction#w3448occ5 …
+- **construction** ×22 (lines 12, 21, 27, 41, 45, 47, 64, 73, 75, 103, 111, 113, 125, 159, 173, 179, 191, 228, 248, 250, 264, 293): L12, age_of_servitude/the_needle_construction#w2668occ2, age_of_servitude/the_needle_construction#w2668occ3, age_of_servitude/the_needle_construction#w2668occ4, age_of_servitude/the_needle_construction#w2668occ5, age_of_servitude/the_needle_construction#w2668occ6 …
+- **Reptilian** ×16 (lines 12, 19, 45, 47, 64, 65, 73, 111, 141, 167, 171, 223, 234, 236, 244, 246) [capitalised mid-sentence]: L12, age_of_servitude/the_needle_construction#w3095, age_of_servitude/the_needle_construction#w3095occ2, age_of_servitude/the_needle_construction#w3095occ3, L64, L65 …
+- **cutscene** ×6 (lines 14, 15, 225, 226, 266, 267): age_of_servitude/the_needle_construction#w2827, age_of_servitude/the_needle_construction#w2827occ2, age_of_servitude/the_needle_construction#w2827occ3, age_of_servitude/the_needle_construction#w2827occ4, age_of_servitude/the_needle_construction#w2827occ5, age_of_servitude/the_needle_construction#w2827occ6
+- **Anunnaki** ×19 (lines 15, 43, 51, 65, 79, 105, 107, 119, 137, 141, 145, 167, 185, 191, 205, 211, 240, 242, 252) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: age_of_servitude/the_needle_construction#w2976, age_of_servitude/the_needle_construction#w2976occ2, age_of_servitude/the_needle_construction#w2976occ3, L65, age_of_servitude/the_needle_construction#w2976occ5, age_of_servitude/the_needle_construction#w2976occ7 …
+- **manufacturing complex** ×3 (lines 19, 49, 113): age_of_servitude/the_needle_construction#w3090, age_of_servitude/the_needle_construction#w3090occ2, age_of_servitude/the_needle_construction#w3090occ3
+- **Igigi** ×22 (lines 19, 47, 49, 64, 65, 73, 89, 97, 99, 107, 119, 121, 167, 193, 199, 223, 234, 236, 263, 264, 267) [capitalised mid-sentence]: age_of_servitude/the_needle_construction#w3093, age_of_servitude/the_needle_construction#w3093occ2, age_of_servitude/the_needle_construction#w3093occ3, L64, L65, age_of_servitude/the_needle_construction#w3093occ4 …
+- **consciousness** ×27 (lines 25, 35, 41, 49, 71, 73, 83, 97, 103, 111, 131, 133, 141, 145, 167, 183, 191, 195, 199, 205, 240, 244, 264, 277) [variant of Consciousness]: age_of_servitude/the_needle_construction#w30, age_of_servitude/the_needle_construction#w30occ2, age_of_servitude/the_needle_construction#w30occ3, age_of_servitude/the_needle_construction#w30occ4, age_of_servitude/the_needle_construction#w30occ5, age_of_servitude/the_needle_construction#w30occ6 …
+- **crystalline tower** ×2 (lines 27, 271): age_of_servitude/the_needle_construction#w36, age_of_servitude/the_needle_construction#w36occ5
+- **vrill-energy** ×2 (lines 27, 89): age_of_servitude/the_needle_construction#w92occ2, age_of_servitude/the_needle_construction#w92occ5
+- **stone-entities** ×6 (lines 31, 71, 83, 95, 109, 234) [variant of Stone-entities]: age_of_servitude/the_needle_construction#w340, age_of_servitude/the_needle_construction#w340occ3, age_of_servitude/the_needle_construction#w340occ4, age_of_servitude/the_needle_construction#w340occ6, age_of_servitude/the_needle_construction#w340occ8, age_of_servitude/the_needle_construction#w340occ17
+- **tactical consciousness** ×4 (lines 35, 49, 111, 133) [variant of Tactical Consciousness]: age_of_servitude/the_needle_construction#w2992, age_of_servitude/the_needle_construction#w2992occ2, age_of_servitude/the_needle_construction#w2992occ3, age_of_servitude/the_needle_construction#w2992occ4
+- **indigenous biologicals** ×9 (lines 41, 53, 79, 145, 230, 242, 244, 246, 252) [variant of Indigenous biologicals]: age_of_servitude/the_needle_construction#w3065occ3, age_of_servitude/the_needle_construction#w3065occ7, age_of_servitude/the_needle_construction#w3065occ8, age_of_servitude/the_needle_construction#w3065occ10, age_of_servitude/the_needle_construction#w3065occ12, age_of_servitude/the_needle_construction#w3065occ15 …
+- **patterns** ×9 (lines 41, 73, 85, 95, 117, 171, 271, 279): age_of_servitude/the_needle_construction#w97, age_of_servitude/the_needle_construction#w97occ2, age_of_servitude/the_needle_construction#w97occ3, age_of_servitude/the_needle_construction#w97occ4, age_of_servitude/the_needle_construction#w97occ5, age_of_servitude/the_needle_construction#w97occ6 …
+- **operational parameters** ×2 (lines 43, 248): age_of_servitude/the_needle_construction#w3212, age_of_servitude/the_needle_construction#w3212occ2
+- **resistance** ×10 (lines 45, 141, 153, 217, 223, 224, 226, 265, 285, 287) [variant of Resistance]: age_of_servitude/the_needle_construction#w1246, age_of_servitude/the_needle_construction#w1246occ2, L153, L217, L223, L224 …
+- **work** ×9 (lines 47, 49, 87, 131, 159, 167, 205, 269, 287): age_of_servitude/the_needle_construction#w371, age_of_servitude/the_needle_construction#w371occ2, age_of_servitude/the_needle_construction#w371occ3, age_of_servitude/the_needle_construction#w371occ4, L159, age_of_servitude/the_needle_construction#w371occ5 …
+- **mountain** ×14 (lines 59, 65, 69, 71, 81, 83, 89, 91, 99, 117, 179, 271, 289): L59, L65, age_of_servitude/the_needle_construction#w717, age_of_servitude/the_needle_construction#w717occ2, age_of_servitude/the_needle_construction#w717occ3, age_of_servitude/the_needle_construction#w717occ4 …
+- **Northern Nexus Site (Tidecaller Mountain)** ×2 (lines 62, 261) [capitalised mid-sentence]: L62, L261
+- **Tidecaller** ×4 (lines 62, 160, 261, 271) [capitalised mid-sentence]: L62, L160, L261, age_of_servitude/the_needle_construction#w2699
+- **Pazuzu** ×20 (lines 64, 69, 75, 89, 93, 95, 99, 101, 107, 109, 117, 141, 158, 179, 183, 187, 191, 199, 205, 209) [capitalised mid-sentence]: L64, age_of_servitude/the_needle_construction#w3236, age_of_servitude/the_needle_construction#w3236occ2, age_of_servitude/the_needle_construction#w3236occ3, age_of_servitude/the_needle_construction#w3236occ4, age_of_servitude/the_needle_construction#w3236occ5 …
+- **Ishara** ×5 (lines 64, 73, 85, 158, 181) [capitalised mid-sentence]: L64, age_of_servitude/the_needle_construction#w3253, age_of_servitude/the_needle_construction#w3253occ2, L158, age_of_servitude/the_needle_construction#w3253occ3
+- **Torhh** ×11 (lines 64, 263, 264, 267, 269, 275, 277, 279, 281, 283, 289) [capitalised mid-sentence]: L64, L263, L264, age_of_servitude/the_needle_construction#w1711, age_of_servitude/the_needle_construction#w1711occ2, age_of_servitude/the_needle_construction#w1711occ3 …
+- **Nephoretti** ×4 (lines 64, 65, 223) [capitalised mid-sentence]: L64, L65, L65, L223
+- **Giants** ×18 (lines 65, 97, 117, 121, 131, 137, 141, 158, 159, 163, 167, 169, 171, 173, 179, 277) [capitalised mid-sentence]: L65, age_of_servitude/the_needle_construction#w1378, age_of_servitude/the_needle_construction#w1378occ2, age_of_servitude/the_needle_construction#w1378occ3, age_of_servitude/the_needle_construction#w1378occ4, age_of_servitude/the_needle_construction#w1378occ5 …
+- **jade-green** ×2 (lines 65, 127): L65, age_of_servitude/the_needle_construction#w1384occ2
+- **Giant** ×14 (lines 65, 91, 93, 127, 129, 158, 159, 191, 193, 195, 203, 205, 223, 269) [capitalised mid-sentence]: L65, age_of_servitude/the_needle_construction#w1399, age_of_servitude/the_needle_construction#w1399occ2, age_of_servitude/the_needle_construction#w1399occ4, age_of_servitude/the_needle_construction#w1399occ5, L158 …
+- **presentation: undecided** ×2 (lines 67, 161): age_of_servitude/the_needle_construction#w2463occ2, age_of_servitude/the_needle_construction#w2463occ3
+- **base** ×2 (lines 69, 279): age_of_servitude/the_needle_construction#w2480, age_of_servitude/the_needle_construction#w2480occ2
+- **touch** ×16 (lines 71, 77, 79, 83, 89, 97, 99, 101, 167, 171, 191, 205, 240, 275, 279, 281): age_of_servitude/the_needle_construction#w597, age_of_servitude/the_needle_construction#w597occ2, age_of_servitude/the_needle_construction#w597occ3, age_of_servitude/the_needle_construction#w597occ4, age_of_servitude/the_needle_construction#w597occ5, age_of_servitude/the_needle_construction#w597occ6 …
+- **programmed** ×3 (lines 73, 127, 275): age_of_servitude/the_needle_construction#w3360, age_of_servitude/the_needle_construction#w3360occ2, age_of_servitude/the_needle_construction#w3360occ3
+- **bedrock** ×3 (lines 75, 89, 121): age_of_servitude/the_needle_construction#w350, age_of_servitude/the_needle_construction#w350occ2, age_of_servitude/the_needle_construction#w350occ3
+- **consciousness-touch** ×5 (lines 77, 89, 99, 275, 279): age_of_servitude/the_needle_construction#w30occ9, age_of_servitude/the_needle_construction#w30occ12, age_of_servitude/the_needle_construction#w30occ15, age_of_servitude/the_needle_construction#w30occ34, age_of_servitude/the_needle_construction#w30occ37
+- **Anunnaki directives** ×1 (lines 77): age_of_servitude/the_needle_construction#w2976occ4
+- **building** ×3 (lines 77, 129, 273): age_of_servitude/the_needle_construction#w899, age_of_servitude/the_needle_construction#w899occ2, age_of_servitude/the_needle_construction#w899occ3
+- **awareness** ×4 (lines 83, 99, 205, 281): age_of_servitude/the_needle_construction#w83, age_of_servitude/the_needle_construction#w83occ2, age_of_servitude/the_needle_construction#w83occ3, age_of_servitude/the_needle_construction#w83occ4
+- **invaders** ×5 (lines 83, 264, 271, 275, 287): age_of_servitude/the_needle_construction#w3562, L264, age_of_servitude/the_needle_construction#w3562occ2, age_of_servitude/the_needle_construction#w3562occ3, age_of_servitude/the_needle_construction#w3562occ4
+- **consciousness-command** ×1 (lines 87): age_of_servitude/the_needle_construction#w30occ11
+- **jade-green stone-flesh** ×1 (lines 93): age_of_servitude/the_needle_construction#w1384
+- **stone-flesh** ×6 (lines 93, 129, 137, 179, 191, 195): age_of_servitude/the_needle_construction#w340occ5, age_of_servitude/the_needle_construction#w340occ11, age_of_servitude/the_needle_construction#w340occ12, age_of_servitude/the_needle_construction#w340occ13, age_of_servitude/the_needle_construction#w340occ15, age_of_servitude/the_needle_construction#w340occ16
+- **eyes** ×2 (lines 93, 97): age_of_servitude/the_needle_construction#w1180, age_of_servitude/the_needle_construction#w1180occ2
+- **ocean depths** ×1 (lines 93): age_of_servitude/the_needle_construction#w1255
+- **consciousness-density** ×1 (lines 93): age_of_servitude/the_needle_construction#w30occ13
+- **excavation site** ×3 (lines 93, 109, 131): age_of_servitude/the_needle_construction#w3551occ3, age_of_servitude/the_needle_construction#w3551occ5, age_of_servitude/the_needle_construction#w3551occ8
+- **green and blue** ×1 (lines 95): age_of_servitude/the_needle_construction#w1119occ3
+- **texture** ×1 (lines 95): age_of_servitude/the_needle_construction#w1510
+- **living coral** ×1 (lines 95): age_of_servitude/the_needle_construction#w470occ2
+- **deep-sea minerals** ×1 (lines 95): age_of_servitude/the_needle_construction#w494
+- **luminescent beings** ×7 (lines 95, 99, 117, 139, 179, 234, 277) [variant of Luminescent beings]: age_of_servitude/the_needle_construction#w3050occ2, age_of_servitude/the_needle_construction#w3050occ3, age_of_servitude/the_needle_construction#w3050occ5, age_of_servitude/the_needle_construction#w3050occ6, age_of_servitude/the_needle_construction#w3050occ7, age_of_servitude/the_needle_construction#w3050occ8 …
+- **beings** ×12 (lines 95, 99, 117, 139, 179, 211, 234, 240, 275, 277, 287, 289): age_of_servitude/the_needle_construction#w325, age_of_servitude/the_needle_construction#w325occ2, age_of_servitude/the_needle_construction#w325occ3, age_of_servitude/the_needle_construction#w325occ4, age_of_servitude/the_needle_construction#w325occ5, age_of_servitude/the_needle_construction#w325occ6 …
+- **bio-lumuminescent skin** ×1 (lines 95): age_of_servitude/the_needle_construction#w3034
+- **excavation perimeter** ×2 (lines 97, 127): age_of_servitude/the_needle_construction#w3551occ4, age_of_servitude/the_needle_construction#w3551occ7
+- **creatures** ×4 (lines 99, 129, 269, 273): age_of_servitude/the_needle_construction#w1436, age_of_servitude/the_needle_construction#w1436occ2, age_of_servitude/the_needle_construction#w1436occ3, age_of_servitude/the_needle_construction#w1436occ4
+- **Anunnaki consciousness-commands** ×2 (lines 103, 145): age_of_servitude/the_needle_construction#w2976occ6, age_of_servitude/the_needle_construction#w2976occ12
+- **commands** ×6 (lines 103, 119, 145, 183, 277, 285): age_of_servitude/the_needle_construction#w3314, age_of_servitude/the_needle_construction#w3314occ2, age_of_servitude/the_needle_construction#w3314occ3, age_of_servitude/the_needle_construction#w3314occ4, age_of_servitude/the_needle_construction#w3314occ5, age_of_servitude/the_needle_construction#w3314occ6
+- **Reptilian guards** ×1 (lines 105): age_of_servitude/the_needle_construction#w3095occ5
+- **crystalline spears** ×1 (lines 105): age_of_servitude/the_needle_construction#w36occ2
+- **genesis chambers** ×1 (lines 105): age_of_servitude/the_needle_construction#w3096
+- **Reptilians** ×9 (lines 107, 123, 137, 158, 159, 169, 173, 179, 203) [capitalised mid-sentence]: age_of_servitude/the_needle_construction#w3366, age_of_servitude/the_needle_construction#w3366occ2, age_of_servitude/the_needle_construction#w3366occ3, L158, L159, age_of_servitude/the_needle_construction#w3366occ4 …
+- **luminescent being** ×1 (lines 109): age_of_servitude/the_needle_construction#w3050occ4
+- **Giant cluster** ×1 (lines 109): age_of_servitude/the_needle_construction#w1399occ3
+- **rumbling harmonics** ×1 (lines 109): age_of_servitude/the_needle_construction#w2344
+- **Indigenous biologicals** ×3 (lines 111, 113, 234) [variant of indigenous biologicals]: age_of_servitude/the_needle_construction#w3005occ4, age_of_servitude/the_needle_construction#w3005occ5, age_of_servitude/the_needle_construction#w3005occ7
+- **consciousness-crafting traditions** ×1 (lines 117): age_of_servitude/the_needle_construction#w30occ18
+- **sand** ×5 (lines 117, 167, 179, 191, 203): age_of_servitude/the_needle_construction#w1312, age_of_servitude/the_needle_construction#w1312occ2, age_of_servitude/the_needle_construction#w1312occ3, age_of_servitude/the_needle_construction#w1312occ4, age_of_servitude/the_needle_construction#w1312occ5
+- **vrill-flows** ×2 (lines 121, 271): age_of_servitude/the_needle_construction#w92occ6, age_of_servitude/the_needle_construction#w92occ8
+- **construction site** ×1 (lines 121): age_of_servitude/the_needle_construction#w2668occ12
+- **position** ×2 (lines 121, 279): age_of_servitude/the_needle_construction#w274, age_of_servitude/the_needle_construction#w274occ2
+- **workers** ×6 (lines 121, 167, 193, 264, 287, 289): age_of_servitude/the_needle_construction#w3305, age_of_servitude/the_needle_construction#w3305occ2, age_of_servitude/the_needle_construction#w3305occ3, L264, age_of_servitude/the_needle_construction#w3305occ4, age_of_servitude/the_needle_construction#w3305occ5
+- **living barriers** ×1 (lines 121): age_of_servitude/the_needle_construction#w470occ3
+- **Day 47** ×1 (lines 125) [capitalised mid-sentence]: age_of_servitude/the_needle_construction#w1841occ3
+- **Reptilian guard** ×1 (lines 127): age_of_servitude/the_needle_construction#w3095occ7
+- **crystalline spear** ×1 (lines 127): age_of_servitude/the_needle_construction#w36occ3
+- **weapon** ×1 (lines 129): age_of_servitude/the_needle_construction#w3144
+- **rumbling vocalization** ×1 (lines 129): age_of_servitude/the_needle_construction#w2344occ2
+- **violence** ×5 (lines 129, 131, 141, 177, 275): age_of_servitude/the_needle_construction#w3107, age_of_servitude/the_needle_construction#w3107occ2, age_of_servitude/the_needle_construction#w3107occ3, age_of_servitude/the_needle_construction#w3107occ4, age_of_servitude/the_needle_construction#w3107occ5
+- **home** ×2 (lines 129, 201): age_of_servitude/the_needle_construction#w2709, age_of_servitude/the_needle_construction#w2709occ2
+- **mathematical consciousness** ×2 (lines 141, 199): age_of_servitude/the_needle_construction#w590occ3, age_of_servitude/the_needle_construction#w590occ5
+- **Resistance** ×1 (lines 147) [variant of resistance]: age_of_servitude/the_needle_construction#w3644
+- **scene 007.3 — desert giant armed resistance** ×1 (lines 153): L153
+- **desert** ×8 (lines 153, 159, 163, 167, 169, 173, 191, 205): L153, L159, age_of_servitude/the_needle_construction#w1508, age_of_servitude/the_needle_construction#w1508occ2, age_of_servitude/the_needle_construction#w1508occ3, age_of_servitude/the_needle_construction#w1508occ4 …
+- **scene meta:** ×1 (lines 155): L155
+- **location: Southern Nexus Site (Desert Pyramid Complex)** ×1 (lines 156): L156
+- **time: year 7, month 9, day 22** ×1 (lines 157): L157
+- **participants: Desert Giants, Reptilians, Overseer Enlil, Pazuzu, Ishara, ancient sandstone Giant** ×1 (lines 158): L158
+- **Overseer Enlil** ×3 (lines 158, 159, 175) [capitalised mid-sentence]: L158, L159, age_of_servitude/the_needle_construction#w3087occ3
+- **focus: Burnt-red desert Giants resist Needle construction, killing forty Reptilians; Overseer Enlil deploys three hundred additional warriors, and an ancient sandstone Giant dies destroying foundation work.** ×1 (lines 159): L159
+- **continuity: 2 years, 5 months, 19 days after the first blood at Tidecaller Mountain in scene 007.2** ×1 (lines 160): L160
+- **burnt-red Giants** ×1 (lines 163): age_of_servitude/the_needle_construction#w1385
+- **Stone fists** ×1 (lines 171): age_of_servitude/the_needle_construction#w2395occ2
+- **massive explosion of sand** ×1 (lines 191): age_of_servitude/the_needle_construction#w420occ6
+- **Needle's partially-constructed foundation** ×1 (lines 193): age_of_servitude/the_needle_construction#w3448occ7
+- **Reptilian warriors** ×1 (lines 195): age_of_servitude/the_needle_construction#w3095occ11
+- **Needle foundation** ×1 (lines 203): age_of_servitude/the_needle_construction#w3448occ8
+- **ocean floor** ×1 (lines 205): age_of_servitude/the_needle_construction#w1255occ4
+- **consciousness-communion techniques** ×1 (lines 205): age_of_servitude/the_needle_construction#w30occ29
+- **Year 10, Month 6, Day 15** ×1 (lines 215) [variant of year 10, month 6, day 15]: age_of_servitude/the_needle_construction#w2972occ4
+- **scene 007.4** ×2 (lines 217, 265): L217, L265
+- **Crimson Citadel Command / All Needle Sites** ×1 (lines 220) [capitalised mid-sentence]: L220
+- **year 10, month 6, day 15** ×1 (lines 221) [variant of Year 10, Month 6, Day 15]: L221
+- **Needle sites** ×2 (lines 223, 230): L223, age_of_servitude/the_needle_construction#w3448occ10
+- **desert armed resistance** ×1 (lines 224): L224
+- **Mid-occupation command assessment of global Needle resistance** ×1 (lines 226): age_of_servitude/the_needle_construction#w3723
+- **Casualty report** ×1 (lines 232): age_of_servitude/the_needle_construction#w3734
+- **Indigenous capability assessment revision** ×1 (lines 238): age_of_servitude/the_needle_construction#w3005occ8
+- **Stone-entities** ×1 (lines 240) [variant of stone-entities]: age_of_servitude/the_needle_construction#w2395occ3
+- **geomantic techniques** ×1 (lines 240): age_of_servitude/the_needle_construction#w118
+- **foundation stability** ×1 (lines 240): age_of_servitude/the_needle_construction#w1992occ7
+- **physical resilience** ×1 (lines 240): age_of_servitude/the_needle_construction#w192occ2
+- **Luminescent beings** ×1 (lines 240) [variant of luminescent beings]: age_of_servitude/the_needle_construction#w3751
+- **consciousness-crafting abilities** ×1 (lines 240): age_of_servitude/the_needle_construction#w30occ31
+- **connection** ×2 (lines 240, 283): age_of_servitude/the_needle_construction#w302, age_of_servitude/the_needle_construction#w302occ2
+- **pre-Anunnaki traditions** ×1 (lines 240): age_of_servitude/the_needle_construction#w3045
+- **Year 15, Month 3, Day 7** ×1 (lines 256) [variant of year 15, month 3, day 7]: age_of_servitude/the_needle_construction#w2972occ5
+- **scene 007.5** ×1 (lines 258): L258
+- **year 15, month 3, day 7** ×1 (lines 262) [variant of Year 15, Month 3, Day 7]: L262
+- **elder Igigi worker** ×2 (lines 263, 264): L263, L264
+- **Tidecallers** ×2 (lines 263, 289) [capitalised mid-sentence]: L263, age_of_servitude/the_needle_construction#w2692
+- **night construction** ×1 (lines 264): L264
+- **helplessness** ×2 (lines 264, 285): L264, age_of_servitude/the_needle_construction#w3799
+- **fellow prisoners** ×3 (lines 264, 267, 291): L264, age_of_servitude/the_needle_construction#w3779, age_of_servitude/the_needle_construction#w3779occ2
+- **Queen Eduhauana** ×1 (lines 265) [capitalised mid-sentence]: L265
+- **chapter** ×2 (lines 265, 293): L265, age_of_servitude/the_needle_construction#w1092occ2
+- **jade-green Giant** ×1 (lines 269): age_of_servitude/the_needle_construction#w1384occ3
+- **artificial lights** ×1 (lines 269): age_of_servitude/the_needle_construction#w3780
+- **consciousness-patterns** ×1 (lines 271): age_of_servitude/the_needle_construction#w30occ33
+- **geometric patterns** ×1 (lines 271): age_of_servitude/the_needle_construction#w1175
+- **golden-skinned beings** ×1 (lines 275): age_of_servitude/the_needle_construction#w3008
+- **reality** ×1 (lines 275): age_of_servitude/the_needle_construction#w62
+- **scaled warriors** ×2 (lines 275, 289): age_of_servitude/the_needle_construction#w3786, age_of_servitude/the_needle_construction#w3786occ2
+- **elongated ones** ×1 (lines 277): age_of_servitude/the_needle_construction#w3237occ3
+- **body language** ×1 (lines 277): age_of_servitude/the_needle_construction#w565
+- **bioluminescent skin** ×1 (lines 277): age_of_servitude/the_needle_construction#w1720occ2
+- **invisible commands** ×1 (lines 277): age_of_servitude/the_needle_construction#w2263
+- **resigned obedience** ×1 (lines 277): age_of_servitude/the_needle_construction#w3788
+- **rest period** ×1 (lines 279): age_of_servitude/the_needle_construction#w3791
+- **shadows** ×1 (lines 279): age_of_servitude/the_needle_construction#w2068
+- **elongated being** ×2 (lines 281, 287): age_of_servitude/the_needle_construction#w3237occ4, age_of_servitude/the_needle_construction#w3237occ5
+- **contact** ×1 (lines 283): age_of_servitude/the_needle_construction#w2055
+- **moment** ×2 (lines 283): age_of_servitude/the_needle_construction#w573, age_of_servitude/the_needle_construction#w573occ2
+- **external force** ×1 (lines 283): age_of_servitude/the_needle_construction#w2117
+- **Sorrow** ×1 (lines 285): age_of_servitude/the_needle_construction#w3796
+- **Guilt** ×1 (lines 285): age_of_servitude/the_needle_construction#w3797
+- **Mathematical certainty** ×1 (lines 285): age_of_servitude/the_needle_construction#w3798
+- **impression** ×1 (lines 287): age_of_servitude/the_needle_construction#w869
+- **understanding** ×1 (lines 287): age_of_servitude/the_needle_construction#w638
+- **terrible beauty** ×1 (lines 287): age_of_servitude/the_needle_construction#w2697occ3
+- **absolute authority** ×1 (lines 287): age_of_servitude/the_needle_construction#w972occ5
+- **harmonic** ×1 (lines 289): age_of_servitude/the_needle_construction#w112
+- **recognition** ×1 (lines 289): age_of_servitude/the_needle_construction#w89
+- **enemies** ×1 (lines 289): age_of_servitude/the_needle_construction#w3804
+- **golden beings** ×1 (lines 289): age_of_servitude/the_needle_construction#w3008occ2
+- **threats** ×1 (lines 289): age_of_servitude/the_needle_construction#w3359
+
+## Not found in the cited line (kept for review)
+
+- L1: Year 5, Month 2, Day 8
+- L2: scene 007.1 — needle site targeting
+- L3: scene meta:
+- L4: location: Crimson Citadel Command
+- L5: time: year 5, month 2, day 8
+- L6: participants: Overseer Marduk, Tactical Consciousness
+- L7: focus: Overseer Marduk targets seven natural vrill-nexus points for Needle construction despite indigenous proximity, authorizing Reptilian perimeter enforcement for site preparation.
+- L8: continuity: 2 years, 7 months, 36 days after the birth of Layla in scene 006.5
+- L9: presentation: cutscene
+- L10: cutscene purpose: Anunnaki command directive selecting the seven Needle convergence sites
+- L11: Overseer Marduk stood before the planetary projection and felt satisfaction in numbers well calculated.
+- L12: The manufacturing complex had exceeded production quotas. The Igigi population had expanded to three thousand through aggressive breeding programs. The Reptilian forces now numbered eight thousand, with new generations maturing at accelerated rates. Infrastructure was stable. Supply chains were efficient. Everything proceeding according to the Queen's directives.
+- L13: Now came the critical phase: network construction.
+- L14: Display convergence points," he commanded.
+- L15: The projection shifted, seven locations illuminating across the planetary surface like stars against the blue-green backdrop. Each marked a natural vrill-nexus—places where the planet's consciousness-currents concentrated, where energy flowed with unusual intensity, where infrastructure could tap directly into planetary power.
+- L16: Three sites clustered on the northern continent. Four spread across the southern landmass. Each would require a Needle—a crystalline tower designed to channel vrill-energy, create communication networks, and eventually serve purposes that Marduk himself wasn't fully briefed on. His role was construction, not strategy.
+- L17: Indigenous biological proximity analysis," he continued.
+- L18: Red zones appeared around each convergence point—areas where the massive stone-entities and their luminescent companions had established territorial presence. Every single Needle site fell within or adjacent to indigenous population centers.
+- L19: That complicated matters.
+- L20: Containment recommendations?" Marduk asked the tactical consciousness.
+- L21: Option One: Complete avoidance. Relocate Needle sites to areas lacking indigenous presence. Estimated efficiency loss: forty-three percent due to suboptimal vrill-convergence. Construction timeline extended by estimated sixty solar cycles.
+- L22: Unacceptable. They had one hundred cycles total before orbital mechanics forced departure.
+- L23: Option Two: Diplomatic engagement. Establish communication protocols with indigenous biologicals. Negotiate construction access. Estimated timeline: unpredictable. Indigenous consciousness-patterns suggest limited capacity for abstract negotiation.
+- L24: Also unacceptable. Negotiation implied equality, which was philosophically incompatible with Anunnaki operational parameters.
+- L25: Option Three: Proceed with construction. Deploy Reptilian security forces for perimeter establishment. Contain indigenous interference if it occurs. Estimated timeline: within acceptable parameters. Estimated indigenous resistance: moderate probability, manageable threat level.
+- L26: Implement Option Three," Marduk decided without hesitation. "Assign Igigi construction crews to each site. Deploy Reptilian security details. Commence Needle foundation work immediately.
+- L27: The tactical consciousness pulsed acknowledgment, and across the manufacturing complex, work assignments began filtering through consciousness-channels to the Igigi population.
+- L28: Marduk did not consider that he was ordering his slave workforce to build structures on land that others already occupied. Did not reflect that from the indigenous perspective, this would appear as invasion rather than infrastructure development. Why would he? The mathematics of power were absolute, and power gave the Anunnaki every right to reshape this world according to their purposes.
+- L29: The indigenous biologicals would adapt. Or they would be removed.
+- L30: 
+- L31: Year 5, Month 4, Day 3
+- L32: scene 007.2 — first blood at tidecaller mountain
+- L33: scene meta:
+- L34: location: Northern Nexus Site (Tidecaller Mountain)
+- L35: time: year 5, month 4, day 3
+- L36: participants: Pazuzu, Ishara, Igigi construction crew, Reptilian guards, Torhh, Nephoretti
+- L37: focus: Igigi excavate the sacred mountain under Anunnaki control while Giants and Nephoretti repeatedly attempt non-violent interference and communication; a Reptilian attacks a jade-green Giant, escalation follows, and three Nephoretti become the first indigenous casualties of the Needle project.
+- L38: continuity: 1 month, 35 days after the Needle site targeting in scene 007.1
+- L39: presentation: undecided
+- L40: Pazuzu stood at the base of the mountain and felt the vrill-signature pulsing through stone like a heartbeat.
+- L41: This place was sacred—he could sense it even through the dulled consciousness-touch that slavery had imposed on his people. The mountain itself seemed aware, its geological consciousness ancient and vast. And somewhere within its depths, he could feel presences. The stone-entities. Hundreds of them, their massive forms integrated into the mountain's structure like living architecture.
+- L42: We're supposed to build... here?" Ishara asked, her bioluminescent patterns flickering with confusion. She stood beside him, one of forty Igigi assigned to this construction crew. Behind them, two hundred Reptilian guards maintained perimeter positions, their consciousness simple and absolute in its programmed obedience.
+- L79: consciousness-touch
+- L85: consciousness-command
+- L95: Giants
+- L99: luminescent being
+- L101: consciousness-touch
+- L107: Reptilian guards
+- L115: excavation
+- L121: excavation
+- L143: Pazuzu
+- L149: 
+- L151: Year 7, Month 9, Day 2.
+- L165: burnt-red Giants
+- L169: stone fists
+- L185: Ishara
+- L187: mathematical mind
+- L189: mathematical mind
+- L197: Pazuzu
+- L207: Pazuzu
+- L211: Pazuzu
+- L213: 
+- L230: Reptilian
+- L230: Igigi
+- L230: Giant
+- L230: Nephoretti
+- L236: indigenous biologicals
+- L250: Needle construction
+- L254: 
+- L271: the Needle
+- L2385: refuse
+- L291: elongated workers

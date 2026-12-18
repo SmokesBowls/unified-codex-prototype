@@ -8,6 +8,10 @@ Input is a compiled export (compile_vault). An environment record becomes a scen
 Records without structures are skipped (reported). Nothing here admits or mints anything: entity ids are
 derived from record refs and stay provisional until EngAInOS mints world ids.
 
+Cast scenes (one per chapter, from a chapter run's cast.json): every cast character except the player stands in a
+row as a capsule (the host's procedural_capsule: no sprite needed), linked to its record; the floor copies the ground
+structure of a named environment. Scene id `scene.codex_cast_<chapter>`.
+
 Outputs, all in out_dir:
   scenes/<scene_id>.json   scene doc for EngAIn /scene/load (scene_id, segments, entities with authored positions)
   scene_index.json         scene library index ({"scenes": [{id, name, file}]}) for EngAIn clients
@@ -71,7 +75,65 @@ def _sprite_frames(png: str) -> dict:
     return {"frames": len(frames), "frame_w": f["w"], "frame_h": f["h"]}
 
 
-def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str) -> dict:
+CAST_SPACING = 2.0   # metres between capsules in a cast row
+
+
+def cast_scene(label: str, refs: list[str], R: dict, player_id: str, player: dict, ground_from: str | None,
+               packs: dict, temporary: set, kit: str, errors: list, entities: dict) -> dict | None:
+    """A chapter's cast as a scene doc: one capsule per character record, the player in front."""
+    where = f"cast {label}"
+    people = []
+    for ref in refs:
+        r = R.get(ref)
+        if not r or r["category"] != "character":
+            errors.append(f"{where}: {ref} is not a character record")
+        elif ref != player["record_ref"]:
+            people.append(r)
+    sid = f"{SCENE_PREFIX}cast_{_slug(label)}"
+    width = max(10.0, CAST_SPACING * (len(people) + 1))
+    extent = [width, 10.0]
+    doc_entities = []
+    if ground_from:
+        env = R.get(ground_from) or {}
+        g = next((s for s in (env.get("properties") or {}).get("structures") or [] if s.get("kind") == "ground"), None)
+        if not g:
+            errors.append(f"{where}: {ground_from} has no ground structure to copy")
+        else:
+            tex = _resolve(g.get("asset"), packs, f"{where}: ground from {ground_from}", errors)
+            if tex:
+                eid = f"{_slug(sid[len(SCENE_PREFIX):])}__ground"
+                doc_entities.append({"entity_id": eid, "name": "ground", "type": "ground", "at": [0.0, 0.0]})
+                entities[eid] = {"mode": "scene", "path": f"{kit}/codex_piece.tscn",
+                                 "codex": {"record_ref": ground_from, "structure": g["id"], "kind": "ground",
+                                           "texture": tex, "asset": g["asset"],
+                                           "temporary": g["asset"].split(":", 1)[0] in temporary,
+                                           "region": g.get("region"), "size": extent, "tile": g.get("tile"),
+                                           "solid": g.get("solid", True)}}
+    for i, r in enumerate(people):
+        x = (i - (len(people) - 1) / 2) * CAST_SPACING
+        eid = f"{_slug(sid[len(SCENE_PREFIX):])}__{_slug(r['record_ref'].rsplit('.', 1)[-1])}"
+        doc_entities.append({"entity_id": eid, "name": r["title"], "type": "character", "at": [x, -2.0],
+                             "codex_record_ref": r["record_ref"]})
+        entities[eid] = {"mode": "procedural_capsule",
+                         "codex": {"record_ref": r["record_ref"], "kind": "character",
+                                   "profile": "profile" in r["properties"]}}
+    doc_entities.append({"entity_id": player_id, "name": player["title"], "type": "player", "at": [0.0, 3.0]})
+    return {
+        "scene_id": sid, "@id": sid, "title": f"Cast \u00b7 ch{label}",
+        "segments": [{"id": f"{sid}.seg_0", "type": "environment",
+                      "text": f"Chapter {label} cast: " + ", ".join(r["title"] for r in people), "evidence": []}],
+        "entities": [{"entity_id": d["entity_id"], "id": d["entity_id"], "name": d["name"], "type": d["type"],
+                      "position": {"x": d["at"][0], "y": d["at"][1], "z": 0.0},
+                      **({"codex_record_ref": d["codex_record_ref"]} if "codex_record_ref" in d else {})}
+                     for d in doc_entities],
+        "codex": {"cast_chapter": label, "cast": [r["record_ref"] for r in people], "extent": extent,
+                  "export_sha256": None},
+    }
+
+
+def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str, casts: list[dict] | None = None,
+                cast_ground_from: str | None = None) -> dict:
+    """casts: [{"label": "036", "cast": [{"record_ref": ...}, ...]}] (chapter_run.py cast.json files)."""
     packs = export.get("asset_packs") or {}
     temporary = set(export.get("temporary_asset_packs") or ())
     R = {r["record_ref"]: r for r in export["records"]}
@@ -149,6 +211,12 @@ def emit_scenes(export: dict, player_ref: str, kit: str, out_dir: str) -> dict:
             "codex": {"record_ref": ref, "location": p.get("location"), "extent": p.get("extent"),
                       "export_sha256": export.get("content_sha256")},
         }
+        scenes.append(doc)
+
+    for c in casts or []:
+        doc = cast_scene(str(c["label"]), [m["record_ref"] for m in c.get("cast", [])], R, player_id, player,
+                         cast_ground_from, packs, temporary, kit, errors, entities)
+        doc["codex"]["export_sha256"] = export.get("content_sha256")
         scenes.append(doc)
 
     if errors:

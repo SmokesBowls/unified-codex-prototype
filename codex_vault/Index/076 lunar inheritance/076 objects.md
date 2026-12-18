@@ -1,0 +1,185 @@
+---
+chapter_number: '076'
+chapter: lessons_of_inheritance/lunar_inheritance
+index_kind: objects
+source: book_14_lessons_of_inheritance/076_lunar_inheritance.md
+source_sha256: 1421a58ece6f8684bf4dccf1846aab708989bf3be2bae849d3502a926f32494f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · lessons_of_inheritance/lunar_inheritance
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Foundation Chamber** ×7 (lines 6, 30, 82, 110, 134, 138, 152) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w2805, lessons_of_inheritance/lunar_inheritance#w2805occ2, lessons_of_inheritance/lunar_inheritance#w2805occ3, lessons_of_inheritance/lunar_inheritance#w2805occ4, lessons_of_inheritance/lunar_inheritance#w2805occ5, lessons_of_inheritance/lunar_inheritance#w2805occ6 …
+- **living stone walls** ×3 (lines 6, 30, 134): lessons_of_inheritance/lunar_inheritance#w470, lessons_of_inheritance/lunar_inheritance#w470occ3, lessons_of_inheritance/lunar_inheritance#w470occ9
+- **focusing crystal** ×1 (lines 6): lessons_of_inheritance/lunar_inheritance#w5123
+- **consciousness** ×53 (lines 6, 8, 14, 18, 20, 24, 26, 34, 36, 42, 44, 48, 52, 56, 58, 60, 66, 72, 76, 78, 86, 88, 90, 94, 96, 98, 102, 104, 106, 108, 112, 114, 120, 128, 130, 134, 138, 140, 142, 146, 150, 152, 156): lessons_of_inheritance/lunar_inheritance#w30, lessons_of_inheritance/lunar_inheritance#w30occ2, lessons_of_inheritance/lunar_inheritance#w30occ3, lessons_of_inheritance/lunar_inheritance#w30occ4, lessons_of_inheritance/lunar_inheritance#w30occ5, lessons_of_inheritance/lunar_inheritance#w30occ6 …
+- **connection** ×16 (lines 6, 90, 94, 104, 106, 114, 130, 132, 134, 140, 144, 146, 150, 152, 156): lessons_of_inheritance/lunar_inheritance#w302, lessons_of_inheritance/lunar_inheritance#w302occ2, lessons_of_inheritance/lunar_inheritance#w302occ3, lessons_of_inheritance/lunar_inheritance#w302occ4, lessons_of_inheritance/lunar_inheritance#w302occ5, lessons_of_inheritance/lunar_inheritance#w302occ6 …
+- **awareness** ×18 (lines 6, 8, 24, 34, 36, 40, 48, 58, 72, 90, 96, 104, 108, 112, 120, 132, 146): lessons_of_inheritance/lunar_inheritance#w83, lessons_of_inheritance/lunar_inheritance#w83occ2, lessons_of_inheritance/lunar_inheritance#w83occ3, lessons_of_inheritance/lunar_inheritance#w83occ4, lessons_of_inheritance/lunar_inheritance#w83occ5, lessons_of_inheritance/lunar_inheritance#w83occ6 …
+- **earth magic** ×5 (lines 6, 32, 34, 46, 104) [variant of Earth magic]: lessons_of_inheritance/lunar_inheritance#w1717, lessons_of_inheritance/lunar_inheritance#w1717occ2, lessons_of_inheritance/lunar_inheritance#w1717occ3, lessons_of_inheritance/lunar_inheritance#w1717occ4, lessons_of_inheritance/lunar_inheritance#w1717occ5
+- **forces** ×20 (lines 6, 18, 22, 26, 28, 32, 36, 38, 40, 70, 74, 78, 116, 118, 124, 132, 140, 146, 150): lessons_of_inheritance/lunar_inheritance#w476, lessons_of_inheritance/lunar_inheritance#w476occ2, lessons_of_inheritance/lunar_inheritance#w476occ3, lessons_of_inheritance/lunar_inheritance#w476occ4, lessons_of_inheritance/lunar_inheritance#w476occ5, lessons_of_inheritance/lunar_inheritance#w476occ6 …
+- **Moon** ×29 (lines 8, 20, 24, 28, 32, 34, 36, 42, 66, 72, 74, 82, 86, 88, 90, 98, 106, 112, 116, 118, 124, 128, 130, 138, 144, 150, 156) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w16116, lessons_of_inheritance/lunar_inheritance#w16116occ2, lessons_of_inheritance/lunar_inheritance#w16116occ4, lessons_of_inheritance/lunar_inheritance#w16116occ7, lessons_of_inheritance/lunar_inheritance#w16116occ8, lessons_of_inheritance/lunar_inheritance#w16116occ9 …
+- **way** ×2 (lines 8, 60): lessons_of_inheritance/lunar_inheritance#w1104, lessons_of_inheritance/lunar_inheritance#w1104occ2
+- **lunar inheritance** ×3 (lines 10, 134, 160): lessons_of_inheritance/lunar_inheritance#w16105occ4, lessons_of_inheritance/lunar_inheritance#w16105occ27, lessons_of_inheritance/lunar_inheritance#w16105occ28
+- **inheritance** ×10 (lines 10, 20, 22, 84, 106, 134, 142, 148, 154, 160): lessons_of_inheritance/lunar_inheritance#w16227occ2, lessons_of_inheritance/lunar_inheritance#w16227occ3, lessons_of_inheritance/lunar_inheritance#w16227occ4, lessons_of_inheritance/lunar_inheritance#w16227occ5, lessons_of_inheritance/lunar_inheritance#w16227occ6, lessons_of_inheritance/lunar_inheritance#w16227occ7 …
+- **Green Mika** ×4 (lines 12, 34, 134) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w2149, lessons_of_inheritance/lunar_inheritance#w2149occ2, lessons_of_inheritance/lunar_inheritance#w2149occ3, lessons_of_inheritance/lunar_inheritance#w2149occ4
+- **matter** ×4 (lines 12, 14, 48, 50): lessons_of_inheritance/lunar_inheritance#w1042, lessons_of_inheritance/lunar_inheritance#w1042occ2, lessons_of_inheritance/lunar_inheritance#w1042occ3, lessons_of_inheritance/lunar_inheritance#w1042occ4
+- **moonlight** ×5 (lines 12, 44, 58, 88, 96): lessons_of_inheritance/lunar_inheritance#w12721, lessons_of_inheritance/lunar_inheritance#w12721occ2, lessons_of_inheritance/lunar_inheritance#w12721occ4, lessons_of_inheritance/lunar_inheritance#w12721occ5, lessons_of_inheritance/lunar_inheritance#w12721occ6
+- **Silver Mika** ×30 (lines 14, 20, 22, 26, 28, 30, 32, 38, 42, 44, 46, 50, 54, 58, 62, 64, 66, 70, 72, 74, 78, 82, 84, 88, 92, 106, 110, 116, 124, 134) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w13011, lessons_of_inheritance/lunar_inheritance#w13011occ3, lessons_of_inheritance/lunar_inheritance#w13011occ4, lessons_of_inheritance/lunar_inheritance#w13011occ5, lessons_of_inheritance/lunar_inheritance#w13011occ6, lessons_of_inheritance/lunar_inheritance#w13011occ7 …
+- **Guardian** ×3 (lines 14, 124, 146) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w9134, lessons_of_inheritance/lunar_inheritance#w9134occ2, lessons_of_inheritance/lunar_inheritance#w9134occ3
+- **bridge** ×12 (lines 14, 20, 46, 66, 72, 80, 88, 94, 126, 142, 152, 158): lessons_of_inheritance/lunar_inheritance#w283, lessons_of_inheritance/lunar_inheritance#w283occ2, lessons_of_inheritance/lunar_inheritance#w283occ3, lessons_of_inheritance/lunar_inheritance#w283occ5, lessons_of_inheritance/lunar_inheritance#w283occ6, lessons_of_inheritance/lunar_inheritance#w283occ7 …
+- **Silver hair** ×1 (lines 16): lessons_of_inheritance/lunar_inheritance#w13011occ2
+- **light** ×8 (lines 16, 30, 38, 42, 66, 106, 124): lessons_of_inheritance/lunar_inheritance#w1136, lessons_of_inheritance/lunar_inheritance#w1136occ2, lessons_of_inheritance/lunar_inheritance#w1136occ3, lessons_of_inheritance/lunar_inheritance#w1136occ4, lessons_of_inheritance/lunar_inheritance#w1136occ5, lessons_of_inheritance/lunar_inheritance#w1136occ6 …
+- **eyes** ×1 (lines 16): lessons_of_inheritance/lunar_inheritance#w1180
+- **planetary consciousness** ×8 (lines 20, 78, 94, 104, 106, 112, 114): lessons_of_inheritance/lunar_inheritance#w103occ3, lessons_of_inheritance/lunar_inheritance#w103occ8, lessons_of_inheritance/lunar_inheritance#w103occ9, lessons_of_inheritance/lunar_inheritance#w103occ10, lessons_of_inheritance/lunar_inheritance#w103occ11, lessons_of_inheritance/lunar_inheritance#w103occ12 …
+- **Moon Kingdom** ×7 (lines 22, 26, 28, 38, 40, 60, 114) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w16116occ3, lessons_of_inheritance/lunar_inheritance#w16116occ5, lessons_of_inheritance/lunar_inheritance#w16116occ6, lessons_of_inheritance/lunar_inheritance#w16116occ11, lessons_of_inheritance/lunar_inheritance#w16116occ12, lessons_of_inheritance/lunar_inheritance#w16116occ14 …
+- **civilization** ×8 (lines 22, 26, 28, 38, 40, 60, 64, 114): lessons_of_inheritance/lunar_inheritance#w709, lessons_of_inheritance/lunar_inheritance#w709occ2, lessons_of_inheritance/lunar_inheritance#w709occ3, lessons_of_inheritance/lunar_inheritance#w709occ4, lessons_of_inheritance/lunar_inheritance#w709occ5, lessons_of_inheritance/lunar_inheritance#w709occ6 …
+- **lunar surface** ×3 (lines 24, 26, 88): lessons_of_inheritance/lunar_inheritance#w16105occ5, lessons_of_inheritance/lunar_inheritance#w16105occ6, lessons_of_inheritance/lunar_inheritance#w16105occ18
+- **surface** ×5 (lines 24, 26, 88, 128, 150): lessons_of_inheritance/lunar_inheritance#w398, lessons_of_inheritance/lunar_inheritance#w398occ2, lessons_of_inheritance/lunar_inheritance#w398occ3, lessons_of_inheritance/lunar_inheritance#w398occ4, lessons_of_inheritance/lunar_inheritance#w398occ5
+- **planetary intelligence** ×4 (lines 24, 48, 72, 150): lessons_of_inheritance/lunar_inheritance#w103occ4, lessons_of_inheritance/lunar_inheritance#w103occ6, lessons_of_inheritance/lunar_inheritance#w103occ7, lessons_of_inheritance/lunar_inheritance#w103occ18
+- **cosmic forces** ×4 (lines 26, 78, 116, 150): lessons_of_inheritance/lunar_inheritance#w58occ3, lessons_of_inheritance/lunar_inheritance#w58occ21, lessons_of_inheritance/lunar_inheritance#w58occ35, lessons_of_inheritance/lunar_inheritance#w58occ53
+- **Stars** ×1 (lines 30): lessons_of_inheritance/lunar_inheritance#w5928
+- **threads of light** ×2 (lines 30, 66): lessons_of_inheritance/lunar_inheritance#w5093, lessons_of_inheritance/lunar_inheritance#w5093occ2
+- **lunar abilities** ×3 (lines 32, 46, 104): lessons_of_inheritance/lunar_inheritance#w16105occ7, lessons_of_inheritance/lunar_inheritance#w16105occ10, lessons_of_inheritance/lunar_inheritance#w16105occ24
+- **lunar magic** ×6 (lines 34, 48, 56, 60, 88, 120): lessons_of_inheritance/lunar_inheritance#w16105occ8, lessons_of_inheritance/lunar_inheritance#w16105occ12, lessons_of_inheritance/lunar_inheritance#w16105occ13, lessons_of_inheritance/lunar_inheritance#w16105occ14, lessons_of_inheritance/lunar_inheritance#w16105occ17, lessons_of_inheritance/lunar_inheritance#w16105occ26
+- **Lunar tides** ×1 (lines 36): lessons_of_inheritance/lunar_inheritance#w15279occ2
+- **energy** ×3 (lines 36, 48): lessons_of_inheritance/lunar_inheritance#w375, lessons_of_inheritance/lunar_inheritance#w375occ2, lessons_of_inheritance/lunar_inheritance#w375occ3
+- **cosmic display** ×2 (lines 38, 62): lessons_of_inheritance/lunar_inheritance#w58occ8, lessons_of_inheritance/lunar_inheritance#w58occ14
+- **destruction** ×5 (lines 40, 62, 70, 86, 114): lessons_of_inheritance/lunar_inheritance#w553, lessons_of_inheritance/lunar_inheritance#w553occ2, lessons_of_inheritance/lunar_inheritance#w553occ3, lessons_of_inheritance/lunar_inheritance#w553occ4, lessons_of_inheritance/lunar_inheritance#w553occ5
+- **cosmic communication network** ×1 (lines 40): lessons_of_inheritance/lunar_inheritance#w58occ10
+- **communication** ×8 (lines 40, 42, 56, 78, 96, 98, 106, 126): lessons_of_inheritance/lunar_inheritance#w996, lessons_of_inheritance/lunar_inheritance#w996occ2, lessons_of_inheritance/lunar_inheritance#w996occ4, lessons_of_inheritance/lunar_inheritance#w996occ5, lessons_of_inheritance/lunar_inheritance#w996occ6, lessons_of_inheritance/lunar_inheritance#w996occ7 …
+- **isolation** ×9 (lines 40, 100, 112, 114, 118, 128, 132, 140, 152): lessons_of_inheritance/lunar_inheritance#w4161, lessons_of_inheritance/lunar_inheritance#w4161occ2, lessons_of_inheritance/lunar_inheritance#w4161occ3, lessons_of_inheritance/lunar_inheritance#w4161occ4, lessons_of_inheritance/lunar_inheritance#w4161occ5, lessons_of_inheritance/lunar_inheritance#w4161occ6 …
+- **Moonlight manipulation** ×1 (lines 42): lessons_of_inheritance/lunar_inheritance#w18512
+- **silver radiance** ×1 (lines 42): lessons_of_inheritance/lunar_inheritance#w7438occ2
+- **gravitational field** ×1 (lines 42): lessons_of_inheritance/lunar_inheritance#w4124occ3
+- **carrier wave** ×2 (lines 42): lessons_of_inheritance/lunar_inheritance#w13975, lessons_of_inheritance/lunar_inheritance#w13975occ2
+- **lunar resonance** ×1 (lines 42): lessons_of_inheritance/lunar_inheritance#w16105occ9
+- **weapons** ×4 (lines 44, 50, 52, 56): lessons_of_inheritance/lunar_inheritance#w3042, lessons_of_inheritance/lunar_inheritance#w3042occ2, lessons_of_inheritance/lunar_inheritance#w3042occ3, lessons_of_inheritance/lunar_inheritance#w3042occ4
+- **bridges** ×6 (lines 44, 58, 116, 120, 134, 140): lessons_of_inheritance/lunar_inheritance#w1611, lessons_of_inheritance/lunar_inheritance#w1611occ2, lessons_of_inheritance/lunar_inheritance#w1611occ3, lessons_of_inheritance/lunar_inheritance#w1611occ4, lessons_of_inheritance/lunar_inheritance#w1611occ5, lessons_of_inheritance/lunar_inheritance#w1611occ6
+- **communication channels** ×2 (lines 44, 146): lessons_of_inheritance/lunar_inheritance#w996occ3, lessons_of_inheritance/lunar_inheritance#w996occ10
+- **physical realm** ×1 (lines 46): lessons_of_inheritance/lunar_inheritance#w192
+- **lunar heritage** ×1 (lines 46): lessons_of_inheritance/lunar_inheritance#w16105occ11
+- **spiritual realm** ×1 (lines 46): lessons_of_inheritance/lunar_inheritance#w10617
+- **Earth magic** ×1 (lines 48) [variant of earth magic]: lessons_of_inheritance/lunar_inheritance#w116occ10
+- **physical world** ×1 (lines 48): lessons_of_inheritance/lunar_inheritance#w192occ2
+- **capabilities** ×2 (lines 48, 64): lessons_of_inheritance/lunar_inheritance#w1740, lessons_of_inheritance/lunar_inheritance#w1740occ2
+- **spiritual** ×4 (lines 48, 52, 58, 108): lessons_of_inheritance/lunar_inheritance#w10617occ2, lessons_of_inheritance/lunar_inheritance#w10617occ4, lessons_of_inheritance/lunar_inheritance#w10617occ5, lessons_of_inheritance/lunar_inheritance#w10617occ6
+- **individual consciousness** ×1 (lines 48): lessons_of_inheritance/lunar_inheritance#w1336
+- **cosmic awareness** ×1 (lines 48): lessons_of_inheritance/lunar_inheritance#w58occ13
+- **Moonlight blades** ×1 (lines 50): lessons_of_inheritance/lunar_inheritance#w18512occ2
+- **spiritual intention** ×1 (lines 50): lessons_of_inheritance/lunar_inheritance#w10617occ3
+- **physical matter** ×1 (lines 50): lessons_of_inheritance/lunar_inheritance#w192occ4
+- **moonlight blade** ×1 (lines 52): lessons_of_inheritance/lunar_inheritance#w12721occ3
+- **body** ×1 (lines 52): lessons_of_inheritance/lunar_inheritance#w565
+- **soul** ×1 (lines 52): lessons_of_inheritance/lunar_inheritance#w4523
+- **psychic trauma** ×1 (lines 52): lessons_of_inheritance/lunar_inheritance#w4646occ3
+- **combat applications** ×1 (lines 54): lessons_of_inheritance/lunar_inheritance#w3380
+- **tools** ×1 (lines 56): lessons_of_inheritance/lunar_inheritance#w2862
+- **bridge-building** ×1 (lines 56): lessons_of_inheritance/lunar_inheritance#w283occ4
+- **cooperation** ×5 (lines 56, 80, 106, 128, 140): lessons_of_inheritance/lunar_inheritance#w931, lessons_of_inheritance/lunar_inheritance#w931occ2, lessons_of_inheritance/lunar_inheritance#w931occ3, lessons_of_inheritance/lunar_inheritance#w931occ4, lessons_of_inheritance/lunar_inheritance#w931occ5
+- **constructs** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w3399
+- **pure moonlight** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w39
+- **translation interfaces** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w2301
+- **physical reality** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w192occ6
+- **individual scales** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w1336occ2
+- **collective intelligences** ×1 (lines 58): lessons_of_inheritance/lunar_inheritance#w405
+- **translation service** ×1 (lines 60): lessons_of_inheritance/lunar_inheritance#w2301occ2
+- **galaxy** ×8 (lines 60, 80, 106, 118, 128, 140, 152, 156): lessons_of_inheritance/lunar_inheritance#w5508, lessons_of_inheritance/lunar_inheritance#w5508occ2, lessons_of_inheritance/lunar_inheritance#w5508occ3, lessons_of_inheritance/lunar_inheritance#w5508occ4, lessons_of_inheritance/lunar_inheritance#w5508occ5, lessons_of_inheritance/lunar_inheritance#w5508occ6 …
+- **galactic community** ×5 (lines 62, 72, 100, 126, 142): lessons_of_inheritance/lunar_inheritance#w3018, lessons_of_inheritance/lunar_inheritance#w3018occ2, lessons_of_inheritance/lunar_inheritance#w3018occ3, lessons_of_inheritance/lunar_inheritance#w3018occ5, lessons_of_inheritance/lunar_inheritance#w3018occ7
+- **quantum beacon network** ×8 (lines 64, 66, 82, 118, 126, 132, 140, 150): lessons_of_inheritance/lunar_inheritance#w150, lessons_of_inheritance/lunar_inheritance#w150occ2, lessons_of_inheritance/lunar_inheritance#w150occ4, lessons_of_inheritance/lunar_inheritance#w150occ5, lessons_of_inheritance/lunar_inheritance#w150occ6, lessons_of_inheritance/lunar_inheritance#w150occ7 …
+- **star system** ×2 (lines 64, 72): lessons_of_inheritance/lunar_inheritance#w3013occ5, lessons_of_inheritance/lunar_inheritance#w3013occ7
+- **perspective** ×3 (lines 64, 66, 114): lessons_of_inheritance/lunar_inheritance#w2264, lessons_of_inheritance/lunar_inheritance#w2264occ2, lessons_of_inheritance/lunar_inheritance#w2264occ3
+- **collective understanding** ×2 (lines 64, 66): lessons_of_inheritance/lunar_inheritance#w405occ2, lessons_of_inheritance/lunar_inheritance#w405occ3
+- **individual nature** ×1 (lines 64): lessons_of_inheritance/lunar_inheritance#w1336occ3
+- **holographic displays** ×1 (lines 66): lessons_of_inheritance/lunar_inheritance#w7302
+- **network maps** ×1 (lines 68): lessons_of_inheritance/lunar_inheritance#w2800occ8
+- **cosmic community** ×8 (lines 68, 114, 118, 128, 132, 140, 152, 156): lessons_of_inheritance/lunar_inheritance#w58occ15, lessons_of_inheritance/lunar_inheritance#w58occ33, lessons_of_inheritance/lunar_inheritance#w58occ36, lessons_of_inheritance/lunar_inheritance#w58occ41, lessons_of_inheritance/lunar_inheritance#w58occ44, lessons_of_inheritance/lunar_inheritance#w58occ49 …
+- **holographic display** ×1 (lines 70): lessons_of_inheritance/lunar_inheritance#w7302occ2
+- **cosmic network** ×1 (lines 72): lessons_of_inheritance/lunar_inheritance#w58occ17
+- **quantum threads** ×1 (lines 74): lessons_of_inheritance/lunar_inheritance#w150occ3
+- **cosmic responsibility** ×1 (lines 76): lessons_of_inheritance/lunar_inheritance#w58occ19
+- **cosmic order** ×1 (lines 78): lessons_of_inheritance/lunar_inheritance#w58occ20
+- **stellar fire** ×2 (lines 78, 98): lessons_of_inheritance/lunar_inheritance#w3071occ3, lessons_of_inheritance/lunar_inheritance#w3071occ4
+- **lunar wisdom** ×2 (lines 78, 98): lessons_of_inheritance/lunar_inheritance#w16105occ15, lessons_of_inheritance/lunar_inheritance#w16105occ23
+- **cosmic observatory** ×2 (lines 82, 110): lessons_of_inheritance/lunar_inheritance#w58occ22, lessons_of_inheritance/lunar_inheritance#w58occ31
+- **simulation** ×1 (lines 84): lessons_of_inheritance/lunar_inheritance#w16243
+- **Moon's surviving consciousness** ×1 (lines 86): lessons_of_inheritance/lunar_inheritance#w16116occ19
+- **lunar intelligence** ×2 (lines 86, 94): lessons_of_inheritance/lunar_inheritance#w16105occ16, lessons_of_inheritance/lunar_inheritance#w16105occ21
+- **lunar consciousness** ×2 (lines 90, 96): lessons_of_inheritance/lunar_inheritance#w16105occ19, lessons_of_inheritance/lunar_inheritance#w16105occ22
+- **cosmic healing** ×3 (lines 92, 136, 158): lessons_of_inheritance/lunar_inheritance#w58occ23, lessons_of_inheritance/lunar_inheritance#w58occ45, lessons_of_inheritance/lunar_inheritance#w58occ57
+- **healing** ×6 (lines 92, 98, 136, 146, 154, 158): lessons_of_inheritance/lunar_inheritance#w417, lessons_of_inheritance/lunar_inheritance#w417occ2, lessons_of_inheritance/lunar_inheritance#w417occ3, lessons_of_inheritance/lunar_inheritance#w417occ4, lessons_of_inheritance/lunar_inheritance#w417occ5, lessons_of_inheritance/lunar_inheritance#w417occ6
+- **Earth's planetary consciousness** ×4 (lines 94, 104, 112, 114): lessons_of_inheritance/lunar_inheritance#w116occ14, lessons_of_inheritance/lunar_inheritance#w116occ15, lessons_of_inheritance/lunar_inheritance#w116occ17, lessons_of_inheritance/lunar_inheritance#w116occ18
+- **gravity wells** ×1 (lines 102): lessons_of_inheritance/lunar_inheritance#w1274
+- **Moon's intelligence** ×2 (lines 104, 114): lessons_of_inheritance/lunar_inheritance#w16116occ25, lessons_of_inheritance/lunar_inheritance#w16116occ29
+- **geological patience** ×1 (lines 104): lessons_of_inheritance/lunar_inheritance#w475occ4
+- **lunar awareness** ×1 (lines 104): lessons_of_inheritance/lunar_inheritance#w16105occ25
+- **tidal rhythms** ×1 (lines 104): lessons_of_inheritance/lunar_inheritance#w231occ3
+- **cosmic cycles** ×2 (lines 104, 124): lessons_of_inheritance/lunar_inheritance#w58occ27, lessons_of_inheritance/lunar_inheritance#w58occ39
+- **Earth-Moon Bridge** ×7 (lines 106, 118, 124, 130, 144, 150, 156) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w116occ16, lessons_of_inheritance/lunar_inheritance#w116occ20, lessons_of_inheritance/lunar_inheritance#w116occ21, lessons_of_inheritance/lunar_inheritance#w116occ23, lessons_of_inheritance/lunar_inheritance#w116occ25, lessons_of_inheritance/lunar_inheritance#w116occ27 …
+- **planetary wisdom** ×2 (lines 108, 116): lessons_of_inheritance/lunar_inheritance#w103occ13, lessons_of_inheritance/lunar_inheritance#w103occ17
+- **stellar intelligence** ×1 (lines 108): lessons_of_inheritance/lunar_inheritance#w3071occ5
+- **space between trials** ×1 (lines 110): lessons_of_inheritance/lunar_inheritance#w190occ5
+- **solar system** ×1 (lines 112): lessons_of_inheritance/lunar_inheritance#w3083
+- **Viên** ×3 (lines 120, 138, 146) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w5454, lessons_of_inheritance/lunar_inheritance#w5454occ2, lessons_of_inheritance/lunar_inheritance#w5454occ3
+- **cosmic training** ×1 (lines 120): lessons_of_inheritance/lunar_inheritance#w58occ37
+- **temporal abilities** ×2 (lines 120, 138): lessons_of_inheritance/lunar_inheritance#w133, lessons_of_inheritance/lunar_inheritance#w133occ2
+- **cosmic roles** ×1 (lines 122): lessons_of_inheritance/lunar_inheritance#w58occ38
+- **Queen** ×2 (lines 124, 146) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w2978, lessons_of_inheritance/lunar_inheritance#w2978occ2
+- **Temporal Anchor** ×1 (lines 124) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w6535
+- **cosmic diplomacy** ×1 (lines 126): lessons_of_inheritance/lunar_inheritance#w58occ40
+- **inter-dimensional bridge-building** ×1 (lines 126): lessons_of_inheritance/lunar_inheritance#w4454
+- **cosmic connections** ×1 (lines 130): lessons_of_inheritance/lunar_inheritance#w58occ42
+- **galactic order** ×1 (lines 130): lessons_of_inheritance/lunar_inheritance#w3018occ6
+- **cosmic conflicts** ×1 (lines 132): lessons_of_inheritance/lunar_inheritance#w58occ43
+- **crystalline depths** ×1 (lines 134): lessons_of_inheritance/lunar_inheritance#w36occ2
+- **earth magic training** ×1 (lines 134): lessons_of_inheritance/lunar_inheritance#w1717occ7
+- **real work** ×3 (lines 136, 148, 158): lessons_of_inheritance/lunar_inheritance#w2053occ3, lessons_of_inheritance/lunar_inheritance#w2053occ4, lessons_of_inheritance/lunar_inheritance#w2053occ5
+- **Tran** ×1 (lines 138) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w5453
+- **network coordination** ×1 (lines 138): lessons_of_inheritance/lunar_inheritance#w2800occ16
+- **Thang** ×1 (lines 138) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w17125
+- **stellar heritage** ×1 (lines 138): lessons_of_inheritance/lunar_inheritance#w3071occ6
+- **Rongtai** ×1 (lines 138) [capitalised mid-sentence]: lessons_of_inheritance/lunar_inheritance#w17130
+- **cosmic shadow mastery** ×1 (lines 138): lessons_of_inheritance/lunar_inheritance#w58occ47
+- **cosmic puzzle** ×1 (lines 138): lessons_of_inheritance/lunar_inheritance#w58occ48
+- **starlight** ×1 (lines 142): lessons_of_inheritance/lunar_inheritance#w2749
+- **crystalline roof** ×1 (lines 142): lessons_of_inheritance/lunar_inheritance#w36occ3
+- **cosmic inheritance** ×2 (lines 142, 148): lessons_of_inheritance/lunar_inheritance#w58occ50, lessons_of_inheritance/lunar_inheritance#w58occ52
+- **cosmic connection** ×1 (lines 144): lessons_of_inheritance/lunar_inheritance#w58occ51
+- **reunification** ×1 (lines 146): lessons_of_inheritance/lunar_inheritance#w18526
+- **resistance movements** ×1 (lines 146): lessons_of_inheritance/lunar_inheritance#w1246occ3
+- **Moon's consciousness** ×1 (lines 150): lessons_of_inheritance/lunar_inheritance#w16116occ38
+- **cosmic winds** ×1 (lines 156): lessons_of_inheritance/lunar_inheritance#w58occ55
+
+## Not found in the cited line (kept for review)
+
+- L10: Foundation Chamber
+- L12: glowing walls
+- L18: lunar inheritance
+- L40: artificial wound
+- L52: moonlight blades
+- L52: spiritual dimension
+- L52: physical realm
+- L60: cooperation
+- L62: Moon Kingdom
+- L70: quantum threads
+- L80: cosmic responsibility
+- L84: quantum beacon network
+- L92: lunar consciousness
+- L94: cosmic space
+- L108: Earth's planetary consciousness
+- L108: Moon's awareness
+- L116: Earth-Moon Bridge
+- L116: quantum beacon network
+- L120: Temporal Anchor
+- L134: cosmic connections
+- L138: Earth-Moon Bridge
+- L140: cosmic connections
+- L142: Earth-Moon Bridge
+- L152: Earth-Moon Bridge
+- L152: quantum beacon network
+- L158: Earth-Moon Bridge

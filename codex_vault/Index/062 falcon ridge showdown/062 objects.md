@@ -1,0 +1,285 @@
+---
+chapter_number: '062'
+chapter: blood_and_legacy/falcon_ridge_showdown
+index_kind: objects
+source: book_11_blood_and_legacy/062_falcon_ridge_showdown.md
+source_sha256: 00b03282837d1e3732e20c1529b7651876a5de4c48a98a152d954d4603da3211
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/falcon_ridge_showdown
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Falcon Ridge** ×5 (lines 4, 26, 40, 218, 282) [capitalised mid-sentence]: blood_and_legacy/falcon_ridge_showdown#w14716, blood_and_legacy/falcon_ridge_showdown#w14716occ2, blood_and_legacy/falcon_ridge_showdown#w14716occ3, blood_and_legacy/falcon_ridge_showdown#w14716occ4, blood_and_legacy/falcon_ridge_showdown#w14716occ5
+- **Sundrift Valley** ×1 (lines 4) [capitalised mid-sentence]: blood_and_legacy/falcon_ridge_showdown#w11361
+- **shadow** ×6 (lines 4, 42, 132, 216, 270, 278): blood_and_legacy/falcon_ridge_showdown#w799, blood_and_legacy/falcon_ridge_showdown#w799occ2, blood_and_legacy/falcon_ridge_showdown#w799occ3, blood_and_legacy/falcon_ridge_showdown#w799occ4, blood_and_legacy/falcon_ridge_showdown#w799occ5, blood_and_legacy/falcon_ridge_showdown#w799occ6
+- **Earth** ×6 (lines 4, 248, 250, 252, 282, 286) [capitalised mid-sentence, also a Codex name: location Earth]: blood_and_legacy/falcon_ridge_showdown#w116, blood_and_legacy/falcon_ridge_showdown#w116occ2, blood_and_legacy/falcon_ridge_showdown#w116occ3, blood_and_legacy/falcon_ridge_showdown#w116occ4, blood_and_legacy/falcon_ridge_showdown#w116occ5, blood_and_legacy/falcon_ridge_showdown#w116occ6
+- **rocky outcropping** ×2 (lines 4, 26): blood_and_legacy/falcon_ridge_showdown#w10361, blood_and_legacy/falcon_ridge_showdown#w10361occ2
+- **Sundrift** ×5 (lines 6, 12, 64, 228, 254) [capitalised mid-sentence]: blood_and_legacy/falcon_ridge_showdown#w11361occ2, blood_and_legacy/falcon_ridge_showdown#w11361occ3, blood_and_legacy/falcon_ridge_showdown#w11361occ4, blood_and_legacy/falcon_ridge_showdown#w11361occ5, blood_and_legacy/falcon_ridge_showdown#w11361occ6
+- **ceremonial ground** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w7458
+- **ground** ×3 (lines 6, 28, 134): blood_and_legacy/falcon_ridge_showdown#w196, blood_and_legacy/falcon_ridge_showdown#w196occ2, blood_and_legacy/falcon_ridge_showdown#w196occ3
+- **defensible position** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w5337
+- **Ancient stone formations** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w3709
+- **natural amphitheaters** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w1888
+- **community celebrations** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w1967
+- **barriers** ×2 (lines 6, 94): blood_and_legacy/falcon_ridge_showdown#w3608, blood_and_legacy/falcon_ridge_showdown#w3608occ2
+- **fighting positions** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w1217
+- **Caves** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w17424
+- **picnic supplies** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w17425
+- **festival decorations** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w17426
+- **refuges** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w5976
+- **wounded** ×5 (lines 6, 14, 20, 102, 232): blood_and_legacy/falcon_ridge_showdown#w1538, blood_and_legacy/falcon_ridge_showdown#w1538occ2, blood_and_legacy/falcon_ridge_showdown#w1538occ3, blood_and_legacy/falcon_ridge_showdown#w1538occ4, blood_and_legacy/falcon_ridge_showdown#w1538occ5
+- **vulnerable members** ×1 (lines 6): blood_and_legacy/falcon_ridge_showdown#w1730
+- **weathered face** ×2 (lines 8, 220): blood_and_legacy/falcon_ridge_showdown#w1396, blood_and_legacy/falcon_ridge_showdown#w1396occ3
+- **voice** ×19 (lines 8, 10, 44, 82, 86, 94, 98, 106, 108, 124, 136, 148, 164, 172, 200, 228, 240, 248, 268): blood_and_legacy/falcon_ridge_showdown#w1472, blood_and_legacy/falcon_ridge_showdown#w1472occ2, blood_and_legacy/falcon_ridge_showdown#w1472occ3, blood_and_legacy/falcon_ridge_showdown#w1472occ4, blood_and_legacy/falcon_ridge_showdown#w1472occ5, blood_and_legacy/falcon_ridge_showdown#w1472occ6 …
+- **defensive preparations** ×2 (lines 8, 28): blood_and_legacy/falcon_ridge_showdown#w2081, blood_and_legacy/falcon_ridge_showdown#w2081occ3
+- **chaos** ×4 (lines 10, 22, 94, 202): blood_and_legacy/falcon_ridge_showdown#w67, blood_and_legacy/falcon_ridge_showdown#w67occ2, blood_and_legacy/falcon_ridge_showdown#w67occ3, blood_and_legacy/falcon_ridge_showdown#w67occ4
+- **weapon** ×5 (lines 10, 18, 68, 76, 266): blood_and_legacy/falcon_ridge_showdown#w3144, blood_and_legacy/falcon_ridge_showdown#w3144occ2, blood_and_legacy/falcon_ridge_showdown#w3144occ3, blood_and_legacy/falcon_ridge_showdown#w3144occ4, blood_and_legacy/falcon_ridge_showdown#w3144occ5
+- **weapons** ×4 (lines 12, 42, 174): blood_and_legacy/falcon_ridge_showdown#w3042, blood_and_legacy/falcon_ridge_showdown#w3042occ2, blood_and_legacy/falcon_ridge_showdown#w3042occ3, blood_and_legacy/falcon_ridge_showdown#w3042occ4
+- **farming tools** ×1 (lines 12): blood_and_legacy/falcon_ridge_showdown#w17202
+- **household implements** ×1 (lines 12): blood_and_legacy/falcon_ridge_showdown#w17429
+- **instruments of war** ×1 (lines 12): blood_and_legacy/falcon_ridge_showdown#w4513
+- **war** ×4 (lines 12, 66, 224, 282): blood_and_legacy/falcon_ridge_showdown#w4695, blood_and_legacy/falcon_ridge_showdown#w4695occ2, blood_and_legacy/falcon_ridge_showdown#w4695occ3, blood_and_legacy/falcon_ridge_showdown#w4695occ4
+- **forge hammer** ×1 (lines 12): blood_and_legacy/falcon_ridge_showdown#w4376
+- **runic heat** ×1 (lines 12): blood_and_legacy/falcon_ridge_showdown#w17209
+- **power** ×30 (lines 12, 16, 28, 30, 32, 38, 42, 52, 54, 70, 80, 84, 110, 122, 128, 140, 152, 222, 236, 244, 246, 256, 264, 274, 276, 286, 288): blood_and_legacy/falcon_ridge_showdown#w2566, blood_and_legacy/falcon_ridge_showdown#w2566occ2, blood_and_legacy/falcon_ridge_showdown#w2566occ3, blood_and_legacy/falcon_ridge_showdown#w2566occ4, blood_and_legacy/falcon_ridge_showdown#w2566occ5, blood_and_legacy/falcon_ridge_showdown#w2566occ6 …
+- **herbs** ×1 (lines 14): blood_and_legacy/falcon_ridge_showdown#w13915
+- **salves** ×1 (lines 14): blood_and_legacy/falcon_ridge_showdown#w17182
+- **defensive perimeter** ×1 (lines 16): blood_and_legacy/falcon_ridge_showdown#w2081occ2
+- **farming scythe** ×1 (lines 16): blood_and_legacy/falcon_ridge_showdown#w17202occ2
+- **scythe** ×8 (lines 16, 52, 54, 62, 68, 74, 84, 266) [variant of Scythe]: blood_and_legacy/falcon_ridge_showdown#w17161, blood_and_legacy/falcon_ridge_showdown#w17161occ2, blood_and_legacy/falcon_ridge_showdown#w17161occ3, blood_and_legacy/falcon_ridge_showdown#w17161occ4, blood_and_legacy/falcon_ridge_showdown#w17161occ5, blood_and_legacy/falcon_ridge_showdown#w17161occ6 …
+- **hands** ×8 (lines 16, 68, 112, 152, 158, 168, 192, 266): blood_and_legacy/falcon_ridge_showdown#w570, blood_and_legacy/falcon_ridge_showdown#w570occ2, blood_and_legacy/falcon_ridge_showdown#w570occ3, blood_and_legacy/falcon_ridge_showdown#w570occ4, blood_and_legacy/falcon_ridge_showdown#w570occ5, blood_and_legacy/falcon_ridge_showdown#w570occ6 …
+- **mark** ×7 (lines 18, 72, 184, 206, 216, 270, 272): blood_and_legacy/falcon_ridge_showdown#w1075, blood_and_legacy/falcon_ridge_showdown#w1075occ2, blood_and_legacy/falcon_ridge_showdown#w1075occ3, blood_and_legacy/falcon_ridge_showdown#w1075occ4, blood_and_legacy/falcon_ridge_showdown#w1075occ5, blood_and_legacy/falcon_ridge_showdown#w1075occ6 …
+- **his blood** ×5 (lines 18, 30, 52, 246, 260): blood_and_legacy/falcon_ridge_showdown#w136occ7, blood_and_legacy/falcon_ridge_showdown#w136occ11, blood_and_legacy/falcon_ridge_showdown#w136occ17, blood_and_legacy/falcon_ridge_showdown#w136occ88, blood_and_legacy/falcon_ridge_showdown#w136occ93
+- **blood** ×16 (lines 18, 24, 30, 44, 52, 68, 72, 96, 162, 190, 210, 246, 260, 266, 272): blood_and_legacy/falcon_ridge_showdown#w3611, blood_and_legacy/falcon_ridge_showdown#w3611occ2, blood_and_legacy/falcon_ridge_showdown#w3611occ3, blood_and_legacy/falcon_ridge_showdown#w3611occ4, blood_and_legacy/falcon_ridge_showdown#w3611occ5, blood_and_legacy/falcon_ridge_showdown#w3611occ6 …
+- **patterns** ×9 (lines 18, 32, 48, 88, 122, 184, 256, 266, 276): blood_and_legacy/falcon_ridge_showdown#w97, blood_and_legacy/falcon_ridge_showdown#w97occ2, blood_and_legacy/falcon_ridge_showdown#w97occ3, blood_and_legacy/falcon_ridge_showdown#w97occ4, blood_and_legacy/falcon_ridge_showdown#w97occ5, blood_and_legacy/falcon_ridge_showdown#w97occ6 …
+- **supernatural perception** ×1 (lines 20): blood_and_legacy/falcon_ridge_showdown#w8352
+- **crisis** ×6 (lines 20, 208, 218, 250, 264): blood_and_legacy/falcon_ridge_showdown#w5423, blood_and_legacy/falcon_ridge_showdown#w5423occ2, blood_and_legacy/falcon_ridge_showdown#w5423occ3, blood_and_legacy/falcon_ridge_showdown#w5423occ4, blood_and_legacy/falcon_ridge_showdown#w5423occ5, blood_and_legacy/falcon_ridge_showdown#w5423occ6
+- **twilight realm** ×2 (lines 20, 86): blood_and_legacy/falcon_ridge_showdown#w7891occ2, blood_and_legacy/falcon_ridge_showdown#w7891occ3
+- **physical** ×13 (lines 20, 38, 42, 48, 54, 58, 112, 130, 140, 142, 158, 266): blood_and_legacy/falcon_ridge_showdown#w192, blood_and_legacy/falcon_ridge_showdown#w192occ2, blood_and_legacy/falcon_ridge_showdown#w192occ3, blood_and_legacy/falcon_ridge_showdown#w192occ4, blood_and_legacy/falcon_ridge_showdown#w192occ5, blood_and_legacy/falcon_ridge_showdown#w192occ6 …
+- **spiritual reality** ×1 (lines 20): blood_and_legacy/falcon_ridge_showdown#w10617
+- **reality** ×14 (lines 20, 44, 48, 62, 92, 108, 114, 130, 192, 212, 216, 228, 274, 288): blood_and_legacy/falcon_ridge_showdown#w62, blood_and_legacy/falcon_ridge_showdown#w62occ2, blood_and_legacy/falcon_ridge_showdown#w62occ3, blood_and_legacy/falcon_ridge_showdown#w62occ4, blood_and_legacy/falcon_ridge_showdown#w62occ5, blood_and_legacy/falcon_ridge_showdown#w62occ6 …
+- **connection** ×5 (lines 20, 36, 202, 210, 214): blood_and_legacy/falcon_ridge_showdown#w302, blood_and_legacy/falcon_ridge_showdown#w302occ2, blood_and_legacy/falcon_ridge_showdown#w302occ3, blood_and_legacy/falcon_ridge_showdown#w302occ4, blood_and_legacy/falcon_ridge_showdown#w302occ5
+- **supernatural awareness** ×1 (lines 22): blood_and_legacy/falcon_ridge_showdown#w8352occ2
+- **connections** ×5 (lines 22, 100, 238, 264, 270): blood_and_legacy/falcon_ridge_showdown#w7968, blood_and_legacy/falcon_ridge_showdown#w7968occ2, blood_and_legacy/falcon_ridge_showdown#w7968occ3, blood_and_legacy/falcon_ridge_showdown#w7968occ4, blood_and_legacy/falcon_ridge_showdown#w7968occ5
+- **living things** ×3 (lines 22, 100, 224): blood_and_legacy/falcon_ridge_showdown#w470, blood_and_legacy/falcon_ridge_showdown#w470occ3, blood_and_legacy/falcon_ridge_showdown#w470occ7
+- **wounds** ×4 (lines 24, 152, 158, 162): blood_and_legacy/falcon_ridge_showdown#w3672, blood_and_legacy/falcon_ridge_showdown#w3672occ2, blood_and_legacy/falcon_ridge_showdown#w3672occ3, blood_and_legacy/falcon_ridge_showdown#w3672occ4
+- **suffering** ×2 (lines 24, 158): blood_and_legacy/falcon_ridge_showdown#w3645, blood_and_legacy/falcon_ridge_showdown#w3645occ2
+- **powers** ×5 (lines 24, 224, 228, 236, 260): blood_and_legacy/falcon_ridge_showdown#w6164, blood_and_legacy/falcon_ridge_showdown#w6164occ2, blood_and_legacy/falcon_ridge_showdown#w6164occ3, blood_and_legacy/falcon_ridge_showdown#w6164occ4, blood_and_legacy/falcon_ridge_showdown#w6164occ5
+- **assault** ×8 (lines 26, 48, 52, 70, 86, 116, 122, 130): blood_and_legacy/falcon_ridge_showdown#w1268, blood_and_legacy/falcon_ridge_showdown#w1268occ2, blood_and_legacy/falcon_ridge_showdown#w1268occ3, blood_and_legacy/falcon_ridge_showdown#w1268occ4, blood_and_legacy/falcon_ridge_showdown#w1268occ5, blood_and_legacy/falcon_ridge_showdown#w1268occ6 …
+- **full darkness** ×1 (lines 26): blood_and_legacy/falcon_ridge_showdown#w1819
+- **darkness** ×4 (lines 26, 132, 276): blood_and_legacy/falcon_ridge_showdown#w1694, blood_and_legacy/falcon_ridge_showdown#w1694occ2, blood_and_legacy/falcon_ridge_showdown#w1694occ3, blood_and_legacy/falcon_ridge_showdown#w1694occ4
+- **natural formation** ×1 (lines 26): blood_and_legacy/falcon_ridge_showdown#w1888occ2
+- **foundations** ×4 (lines 26, 34, 44, 288): blood_and_legacy/falcon_ridge_showdown#w2611, blood_and_legacy/falcon_ridge_showdown#w2611occ2, blood_and_legacy/falcon_ridge_showdown#w2611occ3, blood_and_legacy/falcon_ridge_showdown#w2611occ4
+- **systems** ×1 (lines 26): blood_and_legacy/falcon_ridge_showdown#w2649
+- **networks** ×4 (lines 26, 38, 140, 264): blood_and_legacy/falcon_ridge_showdown#w37, blood_and_legacy/falcon_ridge_showdown#w37occ2, blood_and_legacy/falcon_ridge_showdown#w37occ3, blood_and_legacy/falcon_ridge_showdown#w37occ4
+- **dormant** ×1 (lines 26): blood_and_legacy/falcon_ridge_showdown#w7394
+- **cosmic forces** ×2 (lines 26, 250): blood_and_legacy/falcon_ridge_showdown#w58occ2, blood_and_legacy/falcon_ridge_showdown#w58occ18
+- **forces** ×12 (lines 26, 56, 92, 112, 128, 138, 168, 174, 250, 278, 282, 288): blood_and_legacy/falcon_ridge_showdown#w476, blood_and_legacy/falcon_ridge_showdown#w476occ2, blood_and_legacy/falcon_ridge_showdown#w476occ3, blood_and_legacy/falcon_ridge_showdown#w476occ4, blood_and_legacy/falcon_ridge_showdown#w476occ5, blood_and_legacy/falcon_ridge_showdown#w476occ6 …
+- **trembling** ×3 (lines 28, 32, 106): blood_and_legacy/falcon_ridge_showdown#w1957, blood_and_legacy/falcon_ridge_showdown#w1957occ2, blood_and_legacy/falcon_ridge_showdown#w1957occ3
+- **geological activity** ×1 (lines 28): blood_and_legacy/falcon_ridge_showdown#w475
+- **rhythmic** ×1 (lines 28): blood_and_legacy/falcon_ridge_showdown#w6900
+- **purposeful** ×1 (lines 28): blood_and_legacy/falcon_ridge_showdown#w4945
+- **immense size** ×1 (lines 28): blood_and_legacy/falcon_ridge_showdown#w4882
+- **steady determination** ×1 (lines 28): blood_and_legacy/falcon_ridge_showdown#w348occ2
+- **determination** ×8 (lines 28, 52, 56, 208, 228, 234, 236, 284): blood_and_legacy/falcon_ridge_showdown#w735, blood_and_legacy/falcon_ridge_showdown#w735occ2, blood_and_legacy/falcon_ridge_showdown#w735occ3, blood_and_legacy/falcon_ridge_showdown#w735occ4, blood_and_legacy/falcon_ridge_showdown#w735occ5, blood_and_legacy/falcon_ridge_showdown#w735occ6 …
+- **force** ×10 (lines 28, 38, 42, 48, 78, 116, 122, 130, 140, 156): blood_and_legacy/falcon_ridge_showdown#w620, blood_and_legacy/falcon_ridge_showdown#w620occ2, blood_and_legacy/falcon_ridge_showdown#w620occ3, blood_and_legacy/falcon_ridge_showdown#w620occ4, blood_and_legacy/falcon_ridge_showdown#w620occ5, blood_and_legacy/falcon_ridge_showdown#w620occ6 …
+- **his side** ×1 (lines 30): blood_and_legacy/falcon_ridge_showdown#w136occ10
+- **the pulse of power** ×1 (lines 30): blood_and_legacy/falcon_ridge_showdown#w20occ48
+- **knowledge** ×13 (lines 30, 34, 38, 64, 104, 136, 140, 174, 192, 236, 246, 262, 272): blood_and_legacy/falcon_ridge_showdown#w270, blood_and_legacy/falcon_ridge_showdown#w270occ2, blood_and_legacy/falcon_ridge_showdown#w270occ3, blood_and_legacy/falcon_ridge_showdown#w270occ4, blood_and_legacy/falcon_ridge_showdown#w270occ5, blood_and_legacy/falcon_ridge_showdown#w270occ6 …
+- **the solid stone of the ridge** ×2 (lines 32, 122): blood_and_legacy/falcon_ridge_showdown#w20occ50, blood_and_legacy/falcon_ridge_showdown#w20occ162
+- **the cracks** ×1 (lines 32): blood_and_legacy/falcon_ridge_showdown#w20occ54
+- **runestones** ×10 (lines 34, 38, 40, 42, 86, 130, 140, 174, 180, 218): blood_and_legacy/falcon_ridge_showdown#w17434, blood_and_legacy/falcon_ridge_showdown#w17434occ2, blood_and_legacy/falcon_ridge_showdown#w17434occ3, blood_and_legacy/falcon_ridge_showdown#w17434occ4, blood_and_legacy/falcon_ridge_showdown#w17434occ5, blood_and_legacy/falcon_ridge_showdown#w17434occ6 …
+- **dimensions** ×8 (lines 38, 58, 68, 90, 134, 138, 264, 276): blood_and_legacy/falcon_ridge_showdown#w250, blood_and_legacy/falcon_ridge_showdown#w250occ2, blood_and_legacy/falcon_ridge_showdown#w250occ3, blood_and_legacy/falcon_ridge_showdown#w250occ4, blood_and_legacy/falcon_ridge_showdown#w250occ5, blood_and_legacy/falcon_ridge_showdown#w250occ6 …
+- **space-time** ×2 (lines 38, 204): blood_and_legacy/falcon_ridge_showdown#w190, blood_and_legacy/falcon_ridge_showdown#w190occ3
+- **time** ×7 (lines 38, 172, 174, 190, 204, 216, 278): blood_and_legacy/falcon_ridge_showdown#w328, blood_and_legacy/falcon_ridge_showdown#w328occ2, blood_and_legacy/falcon_ridge_showdown#w328occ3, blood_and_legacy/falcon_ridge_showdown#w328occ4, blood_and_legacy/falcon_ridge_showdown#w328occ5, blood_and_legacy/falcon_ridge_showdown#w328occ6 …
+- **maelstrom** ×2 (lines 40, 194): blood_and_legacy/falcon_ridge_showdown#w5765, blood_and_legacy/falcon_ridge_showdown#w5765occ2
+- **phantoms** ×5 (lines 42, 56, 66, 86, 174): blood_and_legacy/falcon_ridge_showdown#w10493, blood_and_legacy/falcon_ridge_showdown#w10493occ2, blood_and_legacy/falcon_ridge_showdown#w10493occ3, blood_and_legacy/falcon_ridge_showdown#w10493occ4, blood_and_legacy/falcon_ridge_showdown#w10493occ5
+- **warriors** ×6 (lines 42, 54, 128, 134, 138, 236): blood_and_legacy/falcon_ridge_showdown#w3368, blood_and_legacy/falcon_ridge_showdown#w3368occ2, blood_and_legacy/falcon_ridge_showdown#w3368occ3, blood_and_legacy/falcon_ridge_showdown#w3368occ4, blood_and_legacy/falcon_ridge_showdown#w3368occ5, blood_and_legacy/falcon_ridge_showdown#w3368occ6
+- **past** ×4 (lines 42, 72, 190, 268): blood_and_legacy/falcon_ridge_showdown#w2282, blood_and_legacy/falcon_ridge_showdown#w2282occ2, blood_and_legacy/falcon_ridge_showdown#w2282occ3, blood_and_legacy/falcon_ridge_showdown#w2282occ4
+- **Herald** ×20 (lines 44, 52, 116, 122, 126, 130, 134, 140, 142, 144, 146, 150, 156, 158, 160, 162, 164, 170, 174, 178) [capitalised mid-sentence]: blood_and_legacy/falcon_ridge_showdown#w15460, blood_and_legacy/falcon_ridge_showdown#w15460occ2, blood_and_legacy/falcon_ridge_showdown#w15460occ3, blood_and_legacy/falcon_ridge_showdown#w15460occ4, blood_and_legacy/falcon_ridge_showdown#w15460occ5, blood_and_legacy/falcon_ridge_showdown#w15460occ6 …
+- **bones** ×3 (lines 44, 152, 262): blood_and_legacy/falcon_ridge_showdown#w3286, blood_and_legacy/falcon_ridge_showdown#w3286occ2, blood_and_legacy/falcon_ridge_showdown#w3286occ3
+- **word** ×4 (lines 46, 50, 112, 186): blood_and_legacy/falcon_ridge_showdown#w2569, blood_and_legacy/falcon_ridge_showdown#w2569occ2, blood_and_legacy/falcon_ridge_showdown#w2569occ3, blood_and_legacy/falcon_ridge_showdown#w2569occ4
+- **consciousness** ×24 (lines 48, 72, 76, 78, 88, 102, 150, 152, 160, 166, 176, 178, 188, 192, 194, 204, 208, 242, 272, 278, 280, 282, 284, 286): blood_and_legacy/falcon_ridge_showdown#w30, blood_and_legacy/falcon_ridge_showdown#w30occ2, blood_and_legacy/falcon_ridge_showdown#w30occ3, blood_and_legacy/falcon_ridge_showdown#w30occ4, blood_and_legacy/falcon_ridge_showdown#w30occ5, blood_and_legacy/falcon_ridge_showdown#w30occ6 …
+- **crimson fire** ×4 (lines 52, 76, 152, 184): blood_and_legacy/falcon_ridge_showdown#w7797, blood_and_legacy/falcon_ridge_showdown#w7797occ2, blood_and_legacy/falcon_ridge_showdown#w7797occ4, blood_and_legacy/falcon_ridge_showdown#w7797occ5
+- **words** ×17 (lines 52, 76, 90, 96, 102, 104, 108, 112, 114, 192, 212, 246, 250, 258, 274): blood_and_legacy/falcon_ridge_showdown#w1130, blood_and_legacy/falcon_ridge_showdown#w1130occ2, blood_and_legacy/falcon_ridge_showdown#w1130occ3, blood_and_legacy/falcon_ridge_showdown#w1130occ4, blood_and_legacy/falcon_ridge_showdown#w1130occ5, blood_and_legacy/falcon_ridge_showdown#w1130occ6 …
+- **phantom** ×11 (lines 54, 58, 62, 80, 82, 84, 92, 94, 128, 134): blood_and_legacy/falcon_ridge_showdown#w11750, blood_and_legacy/falcon_ridge_showdown#w11750occ2, blood_and_legacy/falcon_ridge_showdown#w11750occ4, blood_and_legacy/falcon_ridge_showdown#w11750occ7, blood_and_legacy/falcon_ridge_showdown#w11750occ8, blood_and_legacy/falcon_ridge_showdown#w11750occ9 …
+- **awakening** ×8 (lines 54, 114, 176, 224, 238, 242, 282, 284): blood_and_legacy/falcon_ridge_showdown#w6039, blood_and_legacy/falcon_ridge_showdown#w6039occ2, blood_and_legacy/falcon_ridge_showdown#w6039occ3, blood_and_legacy/falcon_ridge_showdown#w6039occ4, blood_and_legacy/falcon_ridge_showdown#w6039occ5, blood_and_legacy/falcon_ridge_showdown#w6039occ6 …
+- **enemies** ×4 (lines 56, 224, 244, 258): blood_and_legacy/falcon_ridge_showdown#w3804, blood_and_legacy/falcon_ridge_showdown#w3804occ2, blood_and_legacy/falcon_ridge_showdown#w3804occ3, blood_and_legacy/falcon_ridge_showdown#w3804occ4
+- **memories** ×12 (lines 58, 62, 64, 68, 82, 86, 88, 94, 114, 242, 276, 278): blood_and_legacy/falcon_ridge_showdown#w542, blood_and_legacy/falcon_ridge_showdown#w542occ2, blood_and_legacy/falcon_ridge_showdown#w542occ3, blood_and_legacy/falcon_ridge_showdown#w542occ4, blood_and_legacy/falcon_ridge_showdown#w542occ5, blood_and_legacy/falcon_ridge_showdown#w542occ6 …
+- **battles** ×5 (lines 58, 68, 138, 244, 276): blood_and_legacy/falcon_ridge_showdown#w9733, blood_and_legacy/falcon_ridge_showdown#w9733occ2, blood_and_legacy/falcon_ridge_showdown#w9733occ3, blood_and_legacy/falcon_ridge_showdown#w9733occ4, blood_and_legacy/falcon_ridge_showdown#w9733occ5
+- **phantom's strike** ×1 (lines 60): blood_and_legacy/falcon_ridge_showdown#w11750occ3
+- **present** ×4 (lines 62, 72, 190, 214): blood_and_legacy/falcon_ridge_showdown#w681, blood_and_legacy/falcon_ridge_showdown#w681occ2, blood_and_legacy/falcon_ridge_showdown#w681occ3, blood_and_legacy/falcon_ridge_showdown#w681occ4
+- **ozone-sharp air** ×1 (lines 62): blood_and_legacy/falcon_ridge_showdown#w9894
+- **star-metal armor** ×3 (lines 62, 80, 164): blood_and_legacy/falcon_ridge_showdown#w3013occ2, blood_and_legacy/falcon_ridge_showdown#w3013occ3, blood_and_legacy/falcon_ridge_showdown#w3013occ7
+- **Scythe** ×3 (lines 62, 76, 82) [capitalised mid-sentence, variant of scythe]: blood_and_legacy/falcon_ridge_showdown#w17461, blood_and_legacy/falcon_ridge_showdown#w17461occ2, blood_and_legacy/falcon_ridge_showdown#w17461occ3
+- **civilizations** ×4 (lines 64, 174, 250, 278): blood_and_legacy/falcon_ridge_showdown#w2989, blood_and_legacy/falcon_ridge_showdown#w2989occ2, blood_and_legacy/falcon_ridge_showdown#w2989occ3, blood_and_legacy/falcon_ridge_showdown#w2989occ4
+- **strategies** ×2 (lines 68, 282): blood_and_legacy/falcon_ridge_showdown#w6310, blood_and_legacy/falcon_ridge_showdown#w6310occ2
+- **vision** ×5 (lines 70, 144, 152, 204, 214): blood_and_legacy/falcon_ridge_showdown#w2717, blood_and_legacy/falcon_ridge_showdown#w2717occ2, blood_and_legacy/falcon_ridge_showdown#w2717occ3, blood_and_legacy/falcon_ridge_showdown#w2717occ4, blood_and_legacy/falcon_ridge_showdown#w2717occ5
+- **sky-ships** ×1 (lines 70): blood_and_legacy/falcon_ridge_showdown#w445occ2
+- **burning** ×2 (lines 70, 184): blood_and_legacy/falcon_ridge_showdown#w4858, blood_and_legacy/falcon_ridge_showdown#w4858occ2
+- **love** ×2 (lines 70, 288): blood_and_legacy/falcon_ridge_showdown#w6068, blood_and_legacy/falcon_ridge_showdown#w6068occ2
+- **strength** ×6 (lines 70, 134, 140, 256, 286, 288): blood_and_legacy/falcon_ridge_showdown#w167, blood_and_legacy/falcon_ridge_showdown#w167occ2, blood_and_legacy/falcon_ridge_showdown#w167occ3, blood_and_legacy/falcon_ridge_showdown#w167occ4, blood_and_legacy/falcon_ridge_showdown#w167occ5, blood_and_legacy/falcon_ridge_showdown#w167occ6
+- **phantom's claws** ×1 (lines 72): blood_and_legacy/falcon_ridge_showdown#w11750occ5
+- **phantom ichor** ×1 (lines 72): blood_and_legacy/falcon_ridge_showdown#w11750occ6
+- **free** ×3 (lines 78, 248, 288): blood_and_legacy/falcon_ridge_showdown#w3903, blood_and_legacy/falcon_ridge_showdown#w3903occ2, blood_and_legacy/falcon_ridge_showdown#w3903occ3
+- **larger** ×3 (lines 80, 214, 238): blood_and_legacy/falcon_ridge_showdown#w1452, blood_and_legacy/falcon_ridge_showdown#w1452occ2, blood_and_legacy/falcon_ridge_showdown#w1452occ3
+- **magic** ×6 (lines 86, 134, 234, 236, 268): blood_and_legacy/falcon_ridge_showdown#w288, blood_and_legacy/falcon_ridge_showdown#w288occ2, blood_and_legacy/falcon_ridge_showdown#w288occ3, blood_and_legacy/falcon_ridge_showdown#w288occ4, blood_and_legacy/falcon_ridge_showdown#w288occ5, blood_and_legacy/falcon_ridge_showdown#w288occ6
+- **chain** ×1 (lines 88): blood_and_legacy/falcon_ridge_showdown#w5029
+- **individuals** ×5 (lines 90, 180, 214, 280, 288): blood_and_legacy/falcon_ridge_showdown#w1785, blood_and_legacy/falcon_ridge_showdown#w1785occ2, blood_and_legacy/falcon_ridge_showdown#w1785occ3, blood_and_legacy/falcon_ridge_showdown#w1785occ4, blood_and_legacy/falcon_ridge_showdown#w1785occ5
+- **responsibility** ×5 (lines 96, 100, 188, 264, 270): blood_and_legacy/falcon_ridge_showdown#w295, blood_and_legacy/falcon_ridge_showdown#w295occ2, blood_and_legacy/falcon_ridge_showdown#w295occ3, blood_and_legacy/falcon_ridge_showdown#w295occ4, blood_and_legacy/falcon_ridge_showdown#w295occ5
+- **cosmic responsibility** ×2 (lines 100, 270): blood_and_legacy/falcon_ridge_showdown#w58occ7, blood_and_legacy/falcon_ridge_showdown#w58occ20
+- **trust** ×2 (lines 100, 188): blood_and_legacy/falcon_ridge_showdown#w1582, blood_and_legacy/falcon_ridge_showdown#w1582occ2
+- **tome** ×6 (lines 102, 104, 112, 192, 212, 274): blood_and_legacy/falcon_ridge_showdown#w14761, blood_and_legacy/falcon_ridge_showdown#w14761occ2, blood_and_legacy/falcon_ridge_showdown#w14761occ3, blood_and_legacy/falcon_ridge_showdown#w14761occ4, blood_and_legacy/falcon_ridge_showdown#w14761occ5, blood_and_legacy/falcon_ridge_showdown#w14761occ6
+- **pages** ×4 (lines 102, 112, 192, 274): blood_and_legacy/falcon_ridge_showdown#w8825, blood_and_legacy/falcon_ridge_showdown#w8825occ2, blood_and_legacy/falcon_ridge_showdown#w8825occ3, blood_and_legacy/falcon_ridge_showdown#w8825occ4
+- **languages** ×3 (lines 102, 274, 278): blood_and_legacy/falcon_ridge_showdown#w6056, blood_and_legacy/falcon_ridge_showdown#w6056occ2, blood_and_legacy/falcon_ridge_showdown#w6056occ3
+- **the tome** ×2 (lines 104, 112): blood_and_legacy/falcon_ridge_showdown#w20occ143, blood_and_legacy/falcon_ridge_showdown#w20occ148
+- **cosmologies** ×2 (lines 112, 274): blood_and_legacy/falcon_ridge_showdown#w17481, blood_and_legacy/falcon_ridge_showdown#w17481occ2
+- **conflicts** ×3 (lines 112, 138, 274): blood_and_legacy/falcon_ridge_showdown#w2637, blood_and_legacy/falcon_ridge_showdown#w2637occ2, blood_and_legacy/falcon_ridge_showdown#w2637occ3
+- **eons** ×7 (lines 112, 136, 146, 176, 214, 270, 274): blood_and_legacy/falcon_ridge_showdown#w3137, blood_and_legacy/falcon_ridge_showdown#w3137occ2, blood_and_legacy/falcon_ridge_showdown#w3137occ3, blood_and_legacy/falcon_ridge_showdown#w3137occ4, blood_and_legacy/falcon_ridge_showdown#w3137occ5, blood_and_legacy/falcon_ridge_showdown#w3137occ6 …
+- **flames** ×7 (lines 120, 126, 128, 216, 222, 256, 276): blood_and_legacy/falcon_ridge_showdown#w11751, blood_and_legacy/falcon_ridge_showdown#w11751occ2, blood_and_legacy/falcon_ridge_showdown#w11751occ3, blood_and_legacy/falcon_ridge_showdown#w11751occ4, blood_and_legacy/falcon_ridge_showdown#w11751occ5, blood_and_legacy/falcon_ridge_showdown#w11751occ6 …
+- **solar fire** ×2 (lines 120, 216): blood_and_legacy/falcon_ridge_showdown#w3083, blood_and_legacy/falcon_ridge_showdown#w3083occ3
+- **heart** ×5 (lines 120, 184, 198, 216): blood_and_legacy/falcon_ridge_showdown#w1922, blood_and_legacy/falcon_ridge_showdown#w1922occ2, blood_and_legacy/falcon_ridge_showdown#w1922occ3, blood_and_legacy/falcon_ridge_showdown#w1922occ4, blood_and_legacy/falcon_ridge_showdown#w1922occ5
+- **enemy** ×4 (lines 122, 134, 210, 236): blood_and_legacy/falcon_ridge_showdown#w4113, blood_and_legacy/falcon_ridge_showdown#w4113occ2, blood_and_legacy/falcon_ridge_showdown#w4113occ3, blood_and_legacy/falcon_ridge_showdown#w4113occ4
+- **bronze skin** ×1 (lines 122): blood_and_legacy/falcon_ridge_showdown#w9135
+- **skin** ×3 (lines 122, 222, 272): blood_and_legacy/falcon_ridge_showdown#w1045, blood_and_legacy/falcon_ridge_showdown#w1045occ2, blood_and_legacy/falcon_ridge_showdown#w1045occ3
+- **golden eyes** ×1 (lines 122): blood_and_legacy/falcon_ridge_showdown#w3008
+- **eyes** ×5 (lines 122, 226, 232, 238, 262): blood_and_legacy/falcon_ridge_showdown#w1180, blood_and_legacy/falcon_ridge_showdown#w1180occ2, blood_and_legacy/falcon_ridge_showdown#w1180occ3, blood_and_legacy/falcon_ridge_showdown#w1180occ4, blood_and_legacy/falcon_ridge_showdown#w1180occ5
+- **the eternal flame** ×1 (lines 124): blood_and_legacy/falcon_ridge_showdown#w20occ169
+- **the Phoenix Host** ×1 (lines 126): blood_and_legacy/falcon_ridge_showdown#w20occ170
+- **shadows** ×3 (lines 132, 136, 224): blood_and_legacy/falcon_ridge_showdown#w2068, blood_and_legacy/falcon_ridge_showdown#w2068occ2, blood_and_legacy/falcon_ridge_showdown#w2068occ3
+- **realms** ×2 (lines 132, 270): blood_and_legacy/falcon_ridge_showdown#w284, blood_and_legacy/falcon_ridge_showdown#w284occ2
+- **Shadow-tendrils** ×1 (lines 134): blood_and_legacy/falcon_ridge_showdown#w4417
+- **harmony** ×3 (lines 138, 202, 270): blood_and_legacy/falcon_ridge_showdown#w720, blood_and_legacy/falcon_ridge_showdown#w720occ2, blood_and_legacy/falcon_ridge_showdown#w720occ3
+- **presence** ×2 (lines 142, 200): blood_and_legacy/falcon_ridge_showdown#w863, blood_and_legacy/falcon_ridge_showdown#w863occ2
+- **worlds** ×5 (lines 166, 216, 242, 264, 278): blood_and_legacy/falcon_ridge_showdown#w3155, blood_and_legacy/falcon_ridge_showdown#w3155occ2, blood_and_legacy/falcon_ridge_showdown#w3155occ3, blood_and_legacy/falcon_ridge_showdown#w3155occ4, blood_and_legacy/falcon_ridge_showdown#w3155occ5
+- **tools of memory** ×2 (lines 174, 218): blood_and_legacy/falcon_ridge_showdown#w2862occ3, blood_and_legacy/falcon_ridge_showdown#w2862occ4
+- **dormant potential** ×1 (lines 176): blood_and_legacy/falcon_ridge_showdown#w7394occ2
+- **mortal consciousness** ×1 (lines 178): blood_and_legacy/falcon_ridge_showdown#w3011occ5
+- **marks** ×3 (lines 182, 194, 264): blood_and_legacy/falcon_ridge_showdown#w6902, blood_and_legacy/falcon_ridge_showdown#w6902occ2, blood_and_legacy/falcon_ridge_showdown#w6902occ3
+- **atoms** ×1 (lines 182): blood_and_legacy/falcon_ridge_showdown#w10466
+- **branding iron** ×1 (lines 184): blood_and_legacy/falcon_ridge_showdown#w6832
+- **Scythe-Bearer's sigil** ×1 (lines 184): blood_and_legacy/falcon_ridge_showdown#w17461occ4
+- **sternum** ×1 (lines 184): blood_and_legacy/falcon_ridge_showdown#w15087
+- **starshine** ×1 (lines 188): blood_and_legacy/falcon_ridge_showdown#w1721
+- **frozen lightning** ×1 (lines 188): blood_and_legacy/falcon_ridge_showdown#w1921
+- **silver threads** ×1 (lines 188): blood_and_legacy/falcon_ridge_showdown#w7438
+- **veins** ×2 (lines 190, 266): blood_and_legacy/falcon_ridge_showdown#w1423, blood_and_legacy/falcon_ridge_showdown#w1423occ2
+- **molten ruby** ×1 (lines 190): blood_and_legacy/falcon_ridge_showdown#w1681
+- **genetic code** ×1 (lines 190): blood_and_legacy/falcon_ridge_showdown#w3014
+- **temporal awareness** ×1 (lines 190): blood_and_legacy/falcon_ridge_showdown#w133
+- **cosmic radio** ×1 (lines 190): blood_and_legacy/falcon_ridge_showdown#w58occ12
+- **frequency** ×1 (lines 190): blood_and_legacy/falcon_ridge_showdown#w1015
+- **future** ×4 (lines 190, 264, 268, 286): blood_and_legacy/falcon_ridge_showdown#w2638, blood_and_legacy/falcon_ridge_showdown#w2638occ2, blood_and_legacy/falcon_ridge_showdown#w2638occ3, blood_and_legacy/falcon_ridge_showdown#w2638occ5
+- **optic nerves** ×1 (lines 192): blood_and_legacy/falcon_ridge_showdown#w7986
+- **brain** ×1 (lines 192): blood_and_legacy/falcon_ridge_showdown#w7988
+- **First Tongue** ×1 (lines 192) [capitalised mid-sentence]: blood_and_legacy/falcon_ridge_showdown#w1678
+- **vocal cords** ×1 (lines 192): blood_and_legacy/falcon_ridge_showdown#w4771
+- **sounds** ×1 (lines 192): blood_and_legacy/falcon_ridge_showdown#w1704
+- **cosmic networking protocols** ×1 (lines 194): blood_and_legacy/falcon_ridge_showdown#w58occ13
+- **gestalt** ×1 (lines 194): blood_and_legacy/falcon_ridge_showdown#w17501
+- **skulls** ×1 (lines 194): blood_and_legacy/falcon_ridge_showdown#w3656
+- **thoughts** ×3 (lines 194, 198, 214): blood_and_legacy/falcon_ridge_showdown#w110, blood_and_legacy/falcon_ridge_showdown#w110occ2, blood_and_legacy/falcon_ridge_showdown#w110occ3
+- **farmer pragmatism** ×1 (lines 198): blood_and_legacy/falcon_ridge_showdown#w8610occ4
+- **cosmic awareness** ×1 (lines 198): blood_and_legacy/falcon_ridge_showdown#w58occ14
+- **temporal perception** ×1 (lines 198): blood_and_legacy/falcon_ridge_showdown#w133occ2
+- **linguistic restructuring** ×1 (lines 198): blood_and_legacy/falcon_ridge_showdown#w3867
+- **ocean** ×1 (lines 200): blood_and_legacy/falcon_ridge_showdown#w1255
+- **unity** ×2 (lines 200, 204): blood_and_legacy/falcon_ridge_showdown#w2431, blood_and_legacy/falcon_ridge_showdown#w2431occ2
+- **individuality** ×1 (lines 202): blood_and_legacy/falcon_ridge_showdown#w6713
+- **nexus point** ×1 (lines 204): blood_and_legacy/falcon_ridge_showdown#w3496
+- **facets** ×1 (lines 204): blood_and_legacy/falcon_ridge_showdown#w15586
+- **incarnate** ×2 (lines 204, 280): blood_and_legacy/falcon_ridge_showdown#w10272, blood_and_legacy/falcon_ridge_showdown#w10272occ2
+- **control** ×4 (lines 210, 222, 244, 258): blood_and_legacy/falcon_ridge_showdown#w687, blood_and_legacy/falcon_ridge_showdown#w687occ2, blood_and_legacy/falcon_ridge_showdown#w687occ3, blood_and_legacy/falcon_ridge_showdown#w687occ4
+- **hierarchy** ×1 (lines 210): blood_and_legacy/falcon_ridge_showdown#w4505
+- **growth** ×1 (lines 210): blood_and_legacy/falcon_ridge_showdown#w1997
+- **conscious thoughts** ×1 (lines 214): blood_and_legacy/falcon_ridge_showdown#w2317occ2
+- **careful planning** ×1 (lines 214): blood_and_legacy/falcon_ridge_showdown#w1580
+- **Thang's sigil** ×1 (lines 216): blood_and_legacy/falcon_ridge_showdown#w17125occ6
+- **instruments of suppression** ×1 (lines 218): blood_and_legacy/falcon_ridge_showdown#w4513occ3
+- **dark eyes** ×2 (lines 226, 262): blood_and_legacy/falcon_ridge_showdown#w1698, blood_and_legacy/falcon_ridge_showdown#w1698occ2
+- **faces** ×2 (lines 226, 276): blood_and_legacy/falcon_ridge_showdown#w773, blood_and_legacy/falcon_ridge_showdown#w773occ2
+- **seeds** ×2 (lines 226): blood_and_legacy/falcon_ridge_showdown#w760, blood_and_legacy/falcon_ridge_showdown#w760occ2
+- **bow** ×1 (lines 228): blood_and_legacy/falcon_ridge_showdown#w10624
+- **arrows** ×1 (lines 228): blood_and_legacy/falcon_ridge_showdown#w12134
+- **courage** ×2 (lines 234, 252) [variant of Courage]: blood_and_legacy/falcon_ridge_showdown#w1085, blood_and_legacy/falcon_ridge_showdown#w1085occ2
+- **Courage** ×1 (lines 236) [variant of courage]: blood_and_legacy/falcon_ridge_showdown#w10084
+- **numbers** ×1 (lines 236): blood_and_legacy/falcon_ridge_showdown#w3427
+- **cosmic cycles** ×1 (lines 240): blood_and_legacy/falcon_ridge_showdown#w58occ17
+- **training** ×2 (lines 244, 256): blood_and_legacy/falcon_ridge_showdown#w3387, blood_and_legacy/falcon_ridge_showdown#w3387occ2
+- **written language** ×1 (lines 248): blood_and_legacy/falcon_ridge_showdown#w2322
+- **the survivors** ×1 (lines 252): blood_and_legacy/falcon_ridge_showdown#w20occ289
+- **places of power** ×1 (lines 256): blood_and_legacy/falcon_ridge_showdown#w951
+- **Ancient sites** ×1 (lines 256) [variant of ancient sites]: blood_and_legacy/falcon_ridge_showdown#w3709occ4
+- **places** ×3 (lines 258, 262, 276): blood_and_legacy/falcon_ridge_showdown#w951occ2, blood_and_legacy/falcon_ridge_showdown#w951occ3, blood_and_legacy/falcon_ridge_showdown#w951occ4
+- **ancient sites** ×1 (lines 260) [variant of Ancient sites]: blood_and_legacy/falcon_ridge_showdown#w821occ8
+- **forgotten powers** ×1 (lines 260): blood_and_legacy/falcon_ridge_showdown#w2318occ2
+- **creatures** ×1 (lines 266): blood_and_legacy/falcon_ridge_showdown#w1436
+- **grandfather** ×1 (lines 268): blood_and_legacy/falcon_ridge_showdown#w17516
+- **stories** ×1 (lines 268): blood_and_legacy/falcon_ridge_showdown#w8758
+- **time before** ×1 (lines 268): blood_and_legacy/falcon_ridge_showdown#w328occ7
+- **silver light** ×1 (lines 270): blood_and_legacy/falcon_ridge_showdown#w7438occ3
+- **celestial bodies** ×1 (lines 270): blood_and_legacy/falcon_ridge_showdown#w4302
+- **healing traditions** ×1 (lines 272): blood_and_legacy/falcon_ridge_showdown#w417occ9
+- **causes** ×1 (lines 276): blood_and_legacy/falcon_ridge_showdown#w17518
+- **galaxy** ×2 (lines 280, 286): blood_and_legacy/falcon_ridge_showdown#w5508, blood_and_legacy/falcon_ridge_showdown#w5508occ2
+- **battle of Falcon Ridge** ×1 (lines 282): blood_and_legacy/falcon_ridge_showdown#w5483occ8
+- **future of consciousness** ×1 (lines 282): blood_and_legacy/falcon_ridge_showdown#w2638occ4
+- **cosmic challenges** ×1 (lines 284): blood_and_legacy/falcon_ridge_showdown#w58occ22
+- **cosmic capabilities** ×1 (lines 284): blood_and_legacy/falcon_ridge_showdown#w58occ23
+- **magical awakening** ×1 (lines 284): blood_and_legacy/falcon_ridge_showdown#w374occ2
+- **Six champions** ×1 (lines 286): blood_and_legacy/falcon_ridge_showdown#w6475
+- **stars** ×1 (lines 288): blood_and_legacy/falcon_ridge_showdown#w1133
+- **cosmic game** ×1 (lines 290): blood_and_legacy/falcon_ridge_showdown#w58occ24
+- **Earth's players** ×1 (lines 290): blood_and_legacy/falcon_ridge_showdown#w116occ7
+- **table** ×1 (lines 290): blood_and_legacy/falcon_ridge_showdown#w10197
+- **galaxies** ×1 (lines 290): blood_and_legacy/falcon_ridge_showdown#w10920
+
+## Not found in the cited line (kept for review)
+
+- L8: rocky outcropping
+- L8: gathering place
+- L8: festivals
+- L8: ceremonies
+- L8: fortress
+- L8: siege
+- L10: defensive preparations
+- L12: ceremonial ground
+- L12: defensible position
+- L18: farming scythe
+- L22: coordination
+- L23: defense
+- L26: defensive preparations
+- L28: assault
+- L28: full darkness
+- L32: the solid, solid stone of the ridge
+- L64: scythe
+- L66: scythe
+- L90: crown of crystallized starlight
+- L96: crown of crystallized starlight
+- L102: the tome
+- L110: the tome
+- L134: runestones
+- L138: runestones
+- L148: Herald
+- L152: Herald
+- L154: Herald
+- L166: Herald
+- L168: Herald
+- L172: Herald
+- L196: thoughts
+- L206: crisis
+- L226: ancient enemies
+- L230: twin blades
+- L280: battle of Falcon Ridge
+- L280: war
+- L280: forces
+- L280: Earth
+- L280: magical development
+
+> Output cut off at the token cap for lines 30–58: objects late in those lines may be missing.

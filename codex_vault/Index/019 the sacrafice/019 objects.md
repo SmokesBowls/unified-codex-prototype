@@ -1,0 +1,285 @@
+---
+chapter_number: '019'
+chapter: sage_saga/the_sacrafice
+index_kind: objects
+source: book_04_sage_saga/019_the_sacrafice.md
+source_sha256: 7bf24c97531a67ee6c97d2eac93d5eb9f356a089bfd61a94a015a96c8fa2a9d2
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/the_sacrafice
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene** ×7 (lines 6, 8, 13, 74, 102, 124, 131): L6, L8, L13, L74, L102, L124 …
+- **location** ×2 (lines 9, 127): L9, L127
+- **Torrhen** ×33 (lines 9, 11, 12, 15, 21, 25, 29, 31, 34, 37, 39, 40, 43, 45, 47, 50, 53, 55, 56, 59, 72, 73, 74, 76, 82, 87, 100, 101, 108, 116, 129, 130, 149) [capitalised mid-sentence]: L9, L11, L12, sage_saga/the_sacrafice#w5046, sage_saga/the_sacrafice#w5046occ2, sage_saga/the_sacrafice#w5046occ3 …
+- **time** ×6 (lines 10, 43, 56, 128, 157, 161): L10, sage_saga/the_sacrafice#w328, sage_saga/the_sacrafice#w328occ2, L128, sage_saga/the_sacrafice#w328occ3, sage_saga/the_sacrafice#w328occ4
+- **Nibiru** ×7 (lines 10, 12, 15, 18, 20, 22, 23) [capitalised mid-sentence]: L10, L12, sage_saga/the_sacrafice#w4120, sage_saga/the_sacrafice#w4120occ2, sage_saga/the_sacrafice#w4120occ3, sage_saga/the_sacrafice#w4120occ4 …
+- **participants** ×2 (lines 11, 129): L11, L129
+- **Zephyr** ×28 (lines 11, 12, 18, 20, 23, 26, 29, 32, 36, 40, 42, 46, 49, 53, 54, 56, 58, 72, 73, 76, 80, 82, 85, 100, 108, 112, 129) [capitalised mid-sentence]: L11, L12, L12, sage_saga/the_sacrafice#w5480, sage_saga/the_sacrafice#w5480occ2, sage_saga/the_sacrafice#w5480occ3 …
+- **flood** ×16 (lines 12, 15, 23, 43, 48, 61, 71, 84, 99, 101, 102, 104, 108, 128, 131, 139): L12, sage_saga/the_sacrafice#w2278, sage_saga/the_sacrafice#w2278occ2, sage_saga/the_sacrafice#w2278occ3, sage_saga/the_sacrafice#w2278occ4, sage_saga/the_sacrafice#w2278occ5 …
+- **sacrifice** ×6 (lines 12, 15, 49, 117, 151, 161): L12, sage_saga/the_sacrafice#w2895, sage_saga/the_sacrafice#w2895occ2, sage_saga/the_sacrafice#w2895occ3, sage_saga/the_sacrafice#w2895occ4, sage_saga/the_sacrafice#w2895occ5
+- **magic** ×7 (lines 12, 15, 37, 46, 55, 83, 147): L12, sage_saga/the_sacrafice#w288, sage_saga/the_sacrafice#w288occ2, sage_saga/the_sacrafice#w288occ3, sage_saga/the_sacrafice#w288occ4, sage_saga/the_sacrafice#w288occ5 …
+- **teaching** ×5 (lines 13, 46, 118, 133, 151): L13, sage_saga/the_sacrafice#w2026, sage_saga/the_sacrafice#w2026occ2, sage_saga/the_sacrafice#w2026occ3, sage_saga/the_sacrafice#w2026occ4
+- **presentation** ×2 (lines 14, 132): sage_saga/the_sacrafice#w2463, sage_saga/the_sacrafice#w2463occ4
+- **cutscene** ×6 (lines 14, 15, 75, 103, 132, 133): sage_saga/the_sacrafice#w2827, sage_saga/the_sacrafice#w2827occ2, sage_saga/the_sacrafice#w2827occ3, sage_saga/the_sacrafice#w2827occ5, sage_saga/the_sacrafice#w2827occ7, sage_saga/the_sacrafice#w2827occ8
+- **purpose** ×5 (lines 15, 76, 104, 133, 143): sage_saga/the_sacrafice#w292, sage_saga/the_sacrafice#w292occ2, sage_saga/the_sacrafice#w292occ3, sage_saga/the_sacrafice#w292occ4, sage_saga/the_sacrafice#w292occ5
+- **world** ×14 (lines 15, 18, 20, 23, 24, 46, 56, 85, 108, 111, 118, 139, 159): sage_saga/the_sacrafice#w510, sage_saga/the_sacrafice#w510occ2, sage_saga/the_sacrafice#w510occ3, sage_saga/the_sacrafice#w510occ4, sage_saga/the_sacrafice#w510occ5, sage_saga/the_sacrafice#w510occ6 …
+- **cosmic violence** ×1 (lines 17): sage_saga/the_sacrafice#w58
+- **mathematical consciousness** ×3 (lines 18, 32, 80): sage_saga/the_sacrafice#w590, sage_saga/the_sacrafice#w590occ7, sage_saga/the_sacrafice#w590occ18
+- **consciousness** ×41 (lines 18, 22, 27, 32, 33, 37, 40, 41, 43, 45, 46, 47, 49, 50, 53, 55, 56, 57, 72, 73, 80, 82, 84, 85, 86, 87, 100, 108, 109, 111, 112, 113, 114, 115, 143, 147, 153, 157): sage_saga/the_sacrafice#w30, sage_saga/the_sacrafice#w30occ2, sage_saga/the_sacrafice#w30occ3, sage_saga/the_sacrafice#w30occ6, sage_saga/the_sacrafice#w30occ7, sage_saga/the_sacrafice#w30occ8 …
+- **probability matrices** ×5 (lines 18, 28, 40, 49, 112): sage_saga/the_sacrafice#w85, sage_saga/the_sacrafice#w85occ2, sage_saga/the_sacrafice#w85occ4, sage_saga/the_sacrafice#w85occ5, sage_saga/the_sacrafice#w85occ7
+- **outcomes** ×4 (lines 18, 20, 32, 40): sage_saga/the_sacrafice#w5433, sage_saga/the_sacrafice#w5433occ2, sage_saga/the_sacrafice#w5433occ3, sage_saga/the_sacrafice#w5433occ4
+- **calculated** ×2 (lines 18, 167): sage_saga/the_sacrafice#w748, sage_saga/the_sacrafice#w748occ2
+- **celestial mechanics** ×1 (lines 19): sage_saga/the_sacrafice#w4302
+- **forces** ×18 (lines 20, 24, 27, 28, 34, 37, 41, 43, 45, 47, 53, 55, 56, 57, 87, 149): sage_saga/the_sacrafice#w476, sage_saga/the_sacrafice#w476occ2, sage_saga/the_sacrafice#w476occ3, sage_saga/the_sacrafice#w476occ4, sage_saga/the_sacrafice#w476occ5, sage_saga/the_sacrafice#w476occ6 …
+- **awareness** ×7 (lines 20, 28, 32, 43, 83, 109, 147): sage_saga/the_sacrafice#w83, sage_saga/the_sacrafice#w83occ2, sage_saga/the_sacrafice#w83occ3, sage_saga/the_sacrafice#w83occ4, sage_saga/the_sacrafice#w83occ5, sage_saga/the_sacrafice#w83occ6 …
+- **mathematics** ×3 (lines 20, 147, 167) [variant of Mathematics]: sage_saga/the_sacrafice#w2474, sage_saga/the_sacrafice#w2474occ3, sage_saga/the_sacrafice#w2474occ5
+- **cave** ×4 (lines 21, 24, 35, 52): sage_saga/the_sacrafice#w4922, sage_saga/the_sacrafice#w4922occ2, sage_saga/the_sacrafice#w4922occ3, sage_saga/the_sacrafice#w4922occ6
+- **massive form** ×3 (lines 21, 50, 56): sage_saga/the_sacrafice#w420, sage_saga/the_sacrafice#w420occ3, sage_saga/the_sacrafice#w420occ4
+- **aurora** ×2 (lines 21, 24): sage_saga/the_sacrafice#w5961, sage_saga/the_sacrafice#w5961occ2
+- **planet** ×6 (lines 21, 24, 44, 73, 81, 108): sage_saga/the_sacrafice#w268, sage_saga/the_sacrafice#w268occ2, sage_saga/the_sacrafice#w268occ3, L73, sage_saga/the_sacrafice#w268occ4, sage_saga/the_sacrafice#w268occ5
+- **ice** ×8 (lines 22, 24, 30, 44, 48, 57, 81): sage_saga/the_sacrafice#w1030, sage_saga/the_sacrafice#w1030occ2, sage_saga/the_sacrafice#w1030occ3, sage_saga/the_sacrafice#w1030occ4, sage_saga/the_sacrafice#w1030occ6, sage_saga/the_sacrafice#w1030occ7 …
+- **crystalline matrices** ×2 (lines 22, 55): sage_saga/the_sacrafice#w36, sage_saga/the_sacrafice#w36occ3
+- **mountain** ×4 (lines 22, 24, 30): sage_saga/the_sacrafice#w717, sage_saga/the_sacrafice#w717occ2, sage_saga/the_sacrafice#w717occ3, sage_saga/the_sacrafice#w717occ4
+- **frozen ocean** ×1 (lines 22): sage_saga/the_sacrafice#w1921
+- **returning** ×2 (lines 22, 165): sage_saga/the_sacrafice#w5431, sage_saga/the_sacrafice#w5431occ2
+- **Global flood** ×1 (lines 23): sage_saga/the_sacrafice#w6030
+- **mathematical mind** ×4 (lines 23, 40, 49, 112): sage_saga/the_sacrafice#w590occ2, sage_saga/the_sacrafice#w590occ12, sage_saga/the_sacrafice#w590occ14, sage_saga/the_sacrafice#w590occ23
+- **destruction** ×3 (lines 23, 30, 32): sage_saga/the_sacrafice#w553, sage_saga/the_sacrafice#w553occ2, sage_saga/the_sacrafice#w553occ3
+- **calculations** ×5 (lines 23, 29, 36, 49, 84): sage_saga/the_sacrafice#w800, sage_saga/the_sacrafice#w800occ2, sage_saga/the_sacrafice#w800occ3, sage_saga/the_sacrafice#w800occ4, sage_saga/the_sacrafice#w800occ5
+- **mathematical models** ×1 (lines 23): sage_saga/the_sacrafice#w590occ3
+- **continental structures** ×1 (lines 23): sage_saga/the_sacrafice#w217
+- **landmasses** ×1 (lines 23): sage_saga/the_sacrafice#w421
+- **seismic activity** ×1 (lines 23): sage_saga/the_sacrafice#w2075occ2
+- **frozen world** ×1 (lines 24): sage_saga/the_sacrafice#w1921occ2
+- **transformation** ×15 (lines 24, 26, 28, 34, 48, 56, 58, 67, 73, 76, 84, 114, 139, 151, 167): sage_saga/the_sacrafice#w335, sage_saga/the_sacrafice#w335occ2, sage_saga/the_sacrafice#w335occ3, sage_saga/the_sacrafice#w335occ4, sage_saga/the_sacrafice#w335occ5, sage_saga/the_sacrafice#w335occ6 …
+- **geological** ×6 (lines 24, 35, 43, 44, 85, 157): sage_saga/the_sacrafice#w475, sage_saga/the_sacrafice#w475occ3, sage_saga/the_sacrafice#w475occ5, sage_saga/the_sacrafice#w475occ6, sage_saga/the_sacrafice#w475occ8, sage_saga/the_sacrafice#w475occ9
+- **refuge** ×1 (lines 25): sage_saga/the_sacrafice#w5321
+- **mathematical certainty** ×3 (lines 26, 36, 42): sage_saga/the_sacrafice#w590occ4, sage_saga/the_sacrafice#w590occ10, sage_saga/the_sacrafice#w590occ13
+- **mathematical precision** ×7 (lines 27, 35, 52, 58, 86, 118, 147): sage_saga/the_sacrafice#w590occ5, sage_saga/the_sacrafice#w590occ9, sage_saga/the_sacrafice#w590occ15, sage_saga/the_sacrafice#w590occ17, sage_saga/the_sacrafice#w590occ21, sage_saga/the_sacrafice#w590occ25 …
+- **precision** ×8 (lines 27, 35, 50, 52, 58, 86, 118, 147): sage_saga/the_sacrafice#w153, sage_saga/the_sacrafice#w153occ2, sage_saga/the_sacrafice#w153occ3, sage_saga/the_sacrafice#w153occ4, sage_saga/the_sacrafice#w153occ5, sage_saga/the_sacrafice#w153occ6 …
+- **mystical intuition** ×7 (lines 27, 35, 52, 83, 87, 118, 147): sage_saga/the_sacrafice#w5912, sage_saga/the_sacrafice#w5912occ2, sage_saga/the_sacrafice#w5912occ3, sage_saga/the_sacrafice#w5912occ4, sage_saga/the_sacrafice#w5912occ5, sage_saga/the_sacrafice#w5912occ6 …
+- **limitations** ×7 (lines 27, 34, 47, 111, 118, 143, 159): sage_saga/the_sacrafice#w6003, sage_saga/the_sacrafice#w6003occ2, sage_saga/the_sacrafice#w6003occ3, sage_saga/the_sacrafice#w6003occ4, sage_saga/the_sacrafice#w6003occ5, sage_saga/the_sacrafice#w6003occ6 …
+- **Deep Tongue harmonics** ×2 (lines 27, 149): sage_saga/the_sacrafice#w4156, sage_saga/the_sacrafice#w4156occ8
+- **sonic resonance** ×1 (lines 27): sage_saga/the_sacrafice#w4541
+- **consciousness-extension techniques** ×1 (lines 27): sage_saga/the_sacrafice#w30occ4
+- **magical-mathematical protocol** ×2 (lines 28, 33): sage_saga/the_sacrafice#w374occ2, sage_saga/the_sacrafice#w374occ3
+- **consciousness-extension** ×3 (lines 28, 41, 149): sage_saga/the_sacrafice#w30occ5, sage_saga/the_sacrafice#w30occ10, sage_saga/the_sacrafice#w30occ42
+- **geological forces** ×2 (lines 28, 41): sage_saga/the_sacrafice#w475occ2, sage_saga/the_sacrafice#w475occ4
+- **energy requirements** ×2 (lines 28, 33): sage_saga/the_sacrafice#w375, sage_saga/the_sacrafice#w375occ2
+- **risk of permanent dissolution** ×1 (lines 28): sage_saga/the_sacrafice#w914
+- **tremor** ×5 (lines 30, 35, 44, 48, 53): sage_saga/the_sacrafice#w2056, sage_saga/the_sacrafice#w2056occ2, sage_saga/the_sacrafice#w2056occ3, sage_saga/the_sacrafice#w2056occ4, sage_saga/the_sacrafice#w2056occ5
+- **tectonic plates** ×1 (lines 30): sage_saga/the_sacrafice#w431
+- **renewal** ×1 (lines 30): sage_saga/the_sacrafice#w6045
+- **crystalline harmonics** ×1 (lines 30): sage_saga/the_sacrafice#w36occ2
+- **frozen water** ×1 (lines 30): sage_saga/the_sacrafice#w1921occ3
+- **water** ×11 (lines 30, 33, 43, 48, 55, 59, 73, 81, 83, 84, 116): sage_saga/the_sacrafice#w571, sage_saga/the_sacrafice#w571occ2, sage_saga/the_sacrafice#w571occ3, sage_saga/the_sacrafice#w571occ5, sage_saga/the_sacrafice#w571occ6, sage_saga/the_sacrafice#w571occ7 …
+- **probability branches** ×1 (lines 32): sage_saga/the_sacrafice#w85occ3
+- **individual limitations** ×3 (lines 34, 47, 111): sage_saga/the_sacrafice#w1336occ2, sage_saga/the_sacrafice#w1336occ5, sage_saga/the_sacrafice#w1336occ10
+- **ice formations** ×1 (lines 35): sage_saga/the_sacrafice#w1030occ5
+- **magical structures** ×1 (lines 35): sage_saga/the_sacrafice#w374occ4
+- **massive hands** ×1 (lines 37): sage_saga/the_sacrafice#w420occ2
+- **bio-luminescent patterns** ×1 (lines 37): sage_saga/the_sacrafice#w3034occ3
+- **deep magic** ×1 (lines 37): sage_saga/the_sacrafice#w494occ2
+- **Deep Tongue** ×8 (lines 39, 50, 55, 81, 87, 101, 111, 159) [capitalised mid-sentence]: sage_saga/the_sacrafice#w4156occ2, sage_saga/the_sacrafice#w4156occ3, sage_saga/the_sacrafice#w4156occ4, sage_saga/the_sacrafice#w4156occ5, sage_saga/the_sacrafice#w4156occ6, L101 …
+- **cave walls** ×1 (lines 39): sage_saga/the_sacrafice#w4922occ4
+- **friend** ×6 (lines 39, 49, 54, 55, 85, 143): sage_saga/the_sacrafice#w5901, sage_saga/the_sacrafice#w5901occ2, sage_saga/the_sacrafice#w5901occ3, sage_saga/the_sacrafice#w5901occ4, sage_saga/the_sacrafice#w5901occ5, sage_saga/the_sacrafice#w5901occ6
+- **future** ×3 (lines 40, 120, 133): sage_saga/the_sacrafice#w2638, sage_saga/the_sacrafice#w2638occ2, sage_saga/the_sacrafice#w2638occ3
+- **individual identity** ×4 (lines 41, 83, 87, 147): sage_saga/the_sacrafice#w1336occ4, sage_saga/the_sacrafice#w1336occ8, sage_saga/the_sacrafice#w1336occ9, sage_saga/the_sacrafice#w1336occ12
+- **transform** ×3 (lines 41, 130, 165): sage_saga/the_sacrafice#w2044, L130, sage_saga/the_sacrafice#w2044occ2
+- **protective matrix** ×1 (lines 41): sage_saga/the_sacrafice#w6053
+- **ancient eyes** ×2 (lines 43, 56): sage_saga/the_sacrafice#w821occ2, sage_saga/the_sacrafice#w821occ3
+- **eyes** ×4 (lines 43, 56, 112): sage_saga/the_sacrafice#w1180, sage_saga/the_sacrafice#w1180occ2, sage_saga/the_sacrafice#w1180occ3, sage_saga/the_sacrafice#w1180occ4
+- **storm** ×6 (lines 43, 55, 59, 73, 81, 83): sage_saga/the_sacrafice#w4716, sage_saga/the_sacrafice#w4716occ3, sage_saga/the_sacrafice#w4716occ4, L73, sage_saga/the_sacrafice#w4716occ5, sage_saga/the_sacrafice#w4716occ6
+- **cave ceiling** ×1 (lines 44): sage_saga/the_sacrafice#w4922occ5
+- **distant thunder** ×1 (lines 44): sage_saga/the_sacrafice#w1707
+- **winter's long dream** ×1 (lines 44): sage_saga/the_sacrafice#w5333occ3
+- **students** ×3 (lines 45, 129, 159) [variant of Students]: sage_saga/the_sacrafice#w6000, L129, sage_saga/the_sacrafice#w6000occ3
+- **planetary consciousness** ×2 (lines 46, 72): sage_saga/the_sacrafice#w103, L72
+- **water's memory** ×1 (lines 47): sage_saga/the_sacrafice#w571occ4
+- **stone's patience** ×1 (lines 47): sage_saga/the_sacrafice#w340occ3
+- **storm's wild wisdom** ×1 (lines 47): sage_saga/the_sacrafice#w4716occ2
+- **rushing water** ×1 (lines 48): sage_saga/the_sacrafice#w6060
+- **vast masses of ice** ×1 (lines 48): sage_saga/the_sacrafice#w2181occ2
+- **return to liquid state** ×1 (lines 48): sage_saga/the_sacrafice#w3975
+- **great flood** ×1 (lines 48): sage_saga/the_sacrafice#w261occ2
+- **coherence** ×1 (lines 49): sage_saga/the_sacrafice#w5199
+- **Mathematics** ×1 (lines 50) [variant of mathematics]: sage_saga/the_sacrafice#w3456
+- **definition** ×1 (lines 50): sage_saga/the_sacrafice#w5225
+- **boundaries** ×7 (lines 50, 53, 57, 115, 118, 147): sage_saga/the_sacrafice#w432, sage_saga/the_sacrafice#w432occ2, sage_saga/the_sacrafice#w432occ3, sage_saga/the_sacrafice#w432occ4, sage_saga/the_sacrafice#w432occ5, sage_saga/the_sacrafice#w432occ6 …
+- **self and other** ×1 (lines 50): sage_saga/the_sacrafice#w994
+- **infinite expansion** ×1 (lines 50): sage_saga/the_sacrafice#w1203
+- **complete dissolution of boundaries** ×1 (lines 50): sage_saga/the_sacrafice#w2639occ2
+- **everywhere and nowhere simultaneously** ×1 (lines 50): sage_saga/the_sacrafice#w1200
+- **bridge** ×1 (lines 52): sage_saga/the_sacrafice#w283
+- **stone singing** ×1 (lines 53): sage_saga/the_sacrafice#w340occ4
+- **harmonic frequencies** ×4 (lines 53, 84, 87, 111): sage_saga/the_sacrafice#w112occ2, sage_saga/the_sacrafice#w112occ3, sage_saga/the_sacrafice#w112occ4, sage_saga/the_sacrafice#w112occ5
+- **geological structures** ×1 (lines 53): sage_saga/the_sacrafice#w475occ7
+- **mountain ranges** ×1 (lines 53): sage_saga/the_sacrafice#w717occ5
+- **continents** ×4 (lines 53, 73, 85, 139): sage_saga/the_sacrafice#w568, L73, sage_saga/the_sacrafice#w568occ2, sage_saga/the_sacrafice#w568occ3
+- **loneliness** ×1 (lines 54): sage_saga/the_sacrafice#w5753
+- **quantum potential** ×1 (lines 55): sage_saga/the_sacrafice#w150
+- **molecules** ×2 (lines 55, 84): sage_saga/the_sacrafice#w5859, sage_saga/the_sacrafice#w5859occ2
+- **presence** ×8 (lines 55, 100, 101, 116, 129, 130, 149, 163): sage_saga/the_sacrafice#w863, L100, L101, sage_saga/the_sacrafice#w863occ2, L129, L130 …
+- **calculation** ×4 (lines 55, 58, 147, 153): sage_saga/the_sacrafice#w3464, sage_saga/the_sacrafice#w3464occ2, sage_saga/the_sacrafice#w3464occ3, sage_saga/the_sacrafice#w3464occ4
+- **fundamental forces** ×1 (lines 56): sage_saga/the_sacrafice#w755occ2
+- **mathematical refugee** ×1 (lines 56): sage_saga/the_sacrafice#w590occ16
+- **scene 019.2 — the transformation: birth of the sage** ×1 (lines 67): L67
+- **scene meta:** ×2 (lines 69, 97): L69, L97
+- **location: Transformed Sol-3 Surface / Planetary Matrix** ×1 (lines 70): L70
+- **time: approximately year 14,017, during the global flood** ×1 (lines 71): L71
+- **participants: Zephyr (becoming the Sage), Torrhen (dissolving into planetary consciousness)** ×1 (lines 72): L72
+- **Sage** ×18 (lines 72, 73, 76, 89, 100, 101, 104, 115, 116, 119, 129, 130, 133, 141, 153, 163) [capitalised mid-sentence]: L72, L73, sage_saga/the_sacrafice#w5627, sage_saga/the_sacrafice#w5627occ2, L100, L101 …
+- **focus: As massive global floods submerge continents and reshape the planet, Torrhen's consciousness merges permanently with water, stone, and storm; Zephyr survives the cataclysm by flowing with the transformation, transforming his grief into cosmic wisdom to become the Sage.** ×1 (lines 73): L73
+- **continuity: Immediately follows Torrhen's choice in scene 019.1** ×1 (lines 74): L74
+- **presentation: playable-cutscene** ×2 (lines 75, 103): sage_saga/the_sacrafice#w2463occ2, sage_saga/the_sacrafice#w2463occ3
+- **cutscene purpose: The global cataclysm, Torrhen's merge into the planetary matrix, and Zephyr's transformation into the Sage.** ×1 (lines 76): sage_saga/the_sacrafice#w2827occ4
+- **THE TRANSFORMATION** ×1 (lines 78) [all caps]: sage_saga/the_sacrafice#w5472
+- **What followed was beyond description in any language Zephyr's mathematical consciousness could access.** ×1 (lines 80): sage_saga/the_sacrafice#w411occ3
+- **Water—vast, impossible quantities of water—roared down from the mountains as millennia of accumulated ice remembered its liquid nature all at once.** ×1 (lines 81): sage_saga/the_sacrafice#w208
+- **But threaded through that apocalyptic symphony, Zephyr could hear something else: Torrhen's consciousness expanding, dissolving, becoming something unprecedented in the history of existence itself.** ×1 (lines 82): sage_saga/the_sacrafice#w285occ7
+- **The Giant's individual identity was scattering like seeds on storm wind, each fragment carrying the complete synthesis of mathematical magic and mystical intuition they had developed together. His awareness was merging with the water itself, with the stone it carved, with the lightning that danced between raindrops, with the very quantum foam that underlay physical reality.** ×1 (lines 83): sage_saga/the_sacrafice#w10occ27
+- **wind** ×2 (lines 83, 163): sage_saga/the_sacrafice#w579, sage_saga/the_sacrafice#w579occ3
+- **quantum foam** ×4 (lines 83, 109, 130, 149): sage_saga/the_sacrafice#w150occ2, sage_saga/the_sacrafice#w150occ3, L130, sage_saga/the_sacrafice#w150occ6
+- **Zephyr's magical-mathematical protocols kept him alive through the initial hours of transformation—consciousness-extension techniques allowing him to flow with the flood rather than being destroyed by it, harmonic frequencies creating temporary shelters in the spaces between water molecules, probability calculations guiding him toward the increasingly rare pockets of survivable space.** ×1 (lines 84): sage_saga/the_sacrafice#w5480occ19
+- **But survival was not mere existence. As the world remade itself around him, as continents sank and new ones rose, as the entire biosphere reorganized according to patterns that existed beyond geological precedent, Zephyr felt his own consciousness changing in response to the loss of the only friend he had ever known.** ×1 (lines 85): sage_saga/the_sacrafice#w285occ8
+- **The mathematical precision that had defined his existence for centuries began expanding, incorporating variables that couldn't be quantified: grief, love, the weight of promises made to the dying, the responsibility of carrying forward knowledge that no single consciousness should have to bear alone.** ×1 (lines 86): sage_saga/the_sacrafice#w10occ28
+- **The mystical intuition that Torrhen had taught him began deepening, no longer requiring conscious effort to access the harmonic frequencies that connected all existence. The Deep Tongue flowed from him now like breathing, like heartbeat, like the natural expression of consciousness that had learned to recognize itself in forces larger than individual identity.** ×1 (lines 87): sage_saga/the_sacrafice#w10occ29
+- **He was becoming something new. Something that had never existed.** ×1 (lines 88): sage_saga/the_sacrafice#w3138occ3
+- **He was becoming the Sage.** ×1 (lines 89): sage_saga/the_sacrafice#w3138occ4
+- **approximately Year 14,017** ×1 (lines 93): sage_saga/the_sacrafice#w210
+- **scene 019.3 — the first student** ×1 (lines 95): L95
+- **location: Island Mountain Peak** ×1 (lines 98): L98
+- **time: seven days after the flood begins** ×1 (lines 99): L99
+- **participants: The Sage (Zephyr), first student (telepathic consciousness contact), Torrhen (planetary presence)** ×1 (lines 100): L100
+- **The Sage** ×5 (lines 100, 104, 119, 129, 163) [capitalised mid-sentence]: L100, sage_saga/the_sacrafice#w10occ31, sage_saga/the_sacrafice#w10occ40, L129, sage_saga/the_sacrafice#w10occ50
+- **focus: Seven days after the flood begins, the Sage sits on an island peak and receives his first telepathic Deep Tongue contact from a surviving student seeking guidance; the Sage accepts his role, supported by Torrhen's enduring presence in the matrix.** ×1 (lines 101): L101
+- **continuity: 7 days after the flood in scene 019.2** ×1 (lines 102): L102
+- **cutscene purpose: The Sage's first telepathic contact with a surviving student post-flood.** ×1 (lines 104): sage_saga/the_sacrafice#w2827occ6
+- **THE FIRST STUDENT** ×1 (lines 106) [all caps]: sage_saga/the_sacrafice#w5472occ2
+- **Seven days after the flood began, Zephyr found himself on what had once been a mountaintop but was now an island in a sea that stretched to every horizon. The world had been utterly transformed—not just geographically, but energetically. The magical-mathematical synthesis he and Torrhen had developed was now woven into the planet's fundamental structure, accessible to any consciousness capable of learning to listen deeply enough.** ×1 (lines 108): sage_saga/the_sacrafice#w2021
+- **magical-mathematical synthesis** ×3 (lines 108, 112, 139): sage_saga/the_sacrafice#w374occ7, sage_saga/the_sacrafice#w374occ8, sage_saga/the_sacrafice#w374occ10
+- **He was sitting in meditation, his awareness extended through the quantum foam that connected all existence, when he felt the first tentative touch of another consciousness seeking contact.** ×1 (lines 109): sage_saga/the_sacrafice#w3138occ5
+- **breakthrough** ×3 (lines 112, 145, 157): sage_saga/the_sacrafice#w1895, sage_saga/the_sacrafice#w1895occ2, sage_saga/the_sacrafice#w1895occ3
+- **new forms of existence** ×2 (lines 112, 118): sage_saga/the_sacrafice#w523occ5, sage_saga/the_sacrafice#w523occ6
+- **quantum channels** ×1 (lines 113): sage_saga/the_sacrafice#w150occ4
+- **magical abilities** ×1 (lines 114): sage_saga/the_sacrafice#w374occ9
+- **wind and water** ×1 (lines 116): sage_saga/the_sacrafice#w579occ2
+- **harmonic patterns** ×1 (lines 116): sage_saga/the_sacrafice#w112occ6
+- **friendship** ×2 (lines 116, 151): sage_saga/the_sacrafice#w4377, sage_saga/the_sacrafice#w4377occ2
+- **first act of freedom** ×3 (lines 117, 155, 165): sage_saga/the_sacrafice#w70occ9, sage_saga/the_sacrafice#w70occ10, sage_saga/the_sacrafice#w70occ12
+- **mathematics of liberation** ×2 (lines 117, 155): sage_saga/the_sacrafice#w2474occ2, sage_saga/the_sacrafice#w2474occ4
+- **consciousness-forms** ×1 (lines 118): sage_saga/the_sacrafice#w30occ37
+- **epilogue** ×1 (lines 124) [variant of EPILOGUE]: L124
+- **eternal teacher** ×1 (lines 124): L124
+- **scene meta** ×1 (lines 126): L126
+- **Hidden Sanctuary** ×1 (lines 127) [capitalised mid-sentence, variant of hidden sanctuary]: L127
+- **generations of magical students** ×1 (lines 129): L129
+- **matrix presence** ×1 (lines 129): L129
+- **generations of mages** ×1 (lines 130): L130
+- **hidden sanctuary** ×2 (lines 130, 153) [variant of Hidden Sanctuary]: L130, sage_saga/the_sacrafice#w2715
+- **sanctuary** ×3 (lines 130, 153, 163): L130, sage_saga/the_sacrafice#w4884, sage_saga/the_sacrafice#w4884occ2
+- **future return** ×1 (lines 130): L130
+- **tyranny** ×2 (lines 130, 165): L130, sage_saga/the_sacrafice#w1283
+- **Summary montage** ×1 (lines 131): L131
+- **post-flood span** ×1 (lines 131): L131
+- **generations** ×2 (lines 133, 145): sage_saga/the_sacrafice#w2701, sage_saga/the_sacrafice#w2701occ2
+- **EPILOGUE** ×1 (lines 135) [all caps, variant of epilogue]: sage_saga/the_sacrafice#w6099
+- **THE ETERNAL TEACHER** ×1 (lines 135) [all caps]: sage_saga/the_sacrafice#w5472occ3
+- **Millennia** ×1 (lines 137): sage_saga/the_sacrafice#w2250
+- **new patterns** ×1 (lines 139): sage_saga/the_sacrafice#w523occ7
+- **new continents** ×1 (lines 139): sage_saga/the_sacrafice#w523occ8
+- **new forms of life** ×1 (lines 139): sage_saga/the_sacrafice#w523occ9
+- **Students** ×1 (lines 145) [variant of students]: sage_saga/the_sacrafice#w1976
+- **magical-mathematical techniques** ×1 (lines 145): sage_saga/the_sacrafice#w374occ11
+- **patient instruction** ×1 (lines 145): sage_saga/the_sacrafice#w145
+- **teachers** ×3 (lines 145, 159): sage_saga/the_sacrafice#w1989, sage_saga/the_sacrafice#w1989occ2, sage_saga/the_sacrafice#w1989occ3
+- **consciousness-crafters** ×1 (lines 145): sage_saga/the_sacrafice#w30occ39
+- **principles** ×1 (lines 147): sage_saga/the_sacrafice#w3863
+- **Reality** ×1 (lines 147): sage_saga/the_sacrafice#w1157
+- **harmonic structure** ×1 (lines 147): sage_saga/the_sacrafice#w112occ7
+- **logic** ×1 (lines 147): sage_saga/the_sacrafice#w929
+- **mystery** ×1 (lines 147): sage_saga/the_sacrafice#w5846
+- **creativity** ×1 (lines 147): sage_saga/the_sacrafice#w5914
+- **universal connection** ×1 (lines 147): sage_saga/the_sacrafice#w6105
+- **magical working** ×1 (lines 149): sage_saga/the_sacrafice#w374occ12
+- **crystalline formations** ×1 (lines 153): sage_saga/the_sacrafice#w36occ4
+- **mathematical equations** ×1 (lines 153): sage_saga/the_sacrafice#w590occ29
+- **patterns of beauty** ×1 (lines 153): sage_saga/the_sacrafice#w97occ6
+- **probability space** ×1 (lines 157): sage_saga/the_sacrafice#w85occ8
+- **new stirrings** ×1 (lines 157): sage_saga/the_sacrafice#w523occ11
+- **new questions** ×1 (lines 157): sage_saga/the_sacrafice#w523occ12
+- **new consciousness-forms** ×1 (lines 157): sage_saga/the_sacrafice#w523occ13
+- **threshold** ×1 (lines 157): sage_saga/the_sacrafice#w2052
+- **New teachers** ×1 (lines 159): sage_saga/the_sacrafice#w5887occ2
+- **students' students** ×1 (lines 159): sage_saga/the_sacrafice#w6000occ2
+- **third generation of synthesis** ×1 (lines 159): sage_saga/the_sacrafice#w2781occ2
+- **equation** ×1 (lines 161): sage_saga/the_sacrafice#w4241
+- **Love** ×1 (lines 161): sage_saga/the_sacrafice#w3442
+- **revolution** ×1 (lines 161): sage_saga/the_sacrafice#w6011
+- **Torrhen's presence** ×1 (lines 163): sage_saga/the_sacrafice#w5046occ24
+- **final lessons** ×1 (lines 163): sage_saga/the_sacrafice#w1046
+- **running from tyranny** ×1 (lines 165): sage_saga/the_sacrafice#w1424
+- **second act** ×1 (lines 165): sage_saga/the_sacrafice#w1449occ2
+- **universe** ×1 (lines 167): sage_saga/the_sacrafice#w3472
+
+## Not found in the cited line (kept for review)
+
+- L20: gravitational anomalies
+- L20: probability matrices
+- L20: orbital mechanics
+- L20: shadow-world
+- L21: tidal forces
+- L21: gravitational influence
+- L21: world's stability
+- L21: removal
+- L21: seismic events
+- L21: atmospheric disruptions
+- L21: oceanic displacement
+- L21: biosphere collapse
+- L22: glaciers
+- L24: magnetic field fluctuations
+- L24: planet's core
+- L24: gravitational stresses
+- L25: survival
+- L26: continental structures
+- L26: landmasses
+- L26: submerged
+- L26: new ones
+- L26: seismic activity
+- L29: probability matrices
+- L31: transformation
+- L34: magical-mathematical protocol
+- L34: consciousness-forms
+- L45: planetary consciousness
+- L45: magic
+- L45: world's fundamental structure
+- L46: water's memory
+- L46: stone's patience
+- L46: storm's wild wisdom
+- L53: Deep Tongue
+- L72: participants: Zephyr (becoming the Sage), Tor
+- L91: 
+- L113: mathematical mind
+- L114: magical-mathematical synthesis
+- L115: magical-mathematical synthesis
+- L119: smile
+- L127: Transforming World
+- L143: mathematical precision
+- L143: mystical intuition
+- L143: harmonic structure
+- L143: logic
+- L143: mystery
+- L143: calculation
+- L143: creativity
+- L143: individual identity
+- L143: universal connection
+- L143: magic
+- L143: mathematics
+- L147: students

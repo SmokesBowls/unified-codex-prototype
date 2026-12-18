@@ -1,0 +1,192 @@
+---
+chapter_number: '088'
+chapter: ancestral_debt/shadows_of_umbrageous_fixed
+index_kind: objects
+source: book_17_ancestral_debt/088_shadows_of_umbrageous_fixed.md
+source_sha256: fb8b9b6b8ec72c5dcc68f9cf03c449c16d69362b198cf9c424950b60601cde14
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · ancestral_debt/shadows_of_umbrageous_fixed
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The Seed Jump** ×2 (lines 4, 48): ancestral_debt/shadows_of_umbrageous_fixed#w10, ancestral_debt/shadows_of_umbrageous_fixed#w10occ8
+- **Seed Jump** ×7 (lines 4, 20, 26, 48, 64, 166, 186) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w12255, ancestral_debt/shadows_of_umbrageous_fixed#w12255occ2, ancestral_debt/shadows_of_umbrageous_fixed#w12255occ3, ancestral_debt/shadows_of_umbrageous_fixed#w12255occ4, ancestral_debt/shadows_of_umbrageous_fixed#w12255occ5, ancestral_debt/shadows_of_umbrageous_fixed#w12255occ6 …
+- **Viên** ×45 (lines 6, 10, 20, 24, 28, 38, 42, 50, 54, 62, 64, 70, 74, 76, 78, 80, 82, 84, 86, 94, 100, 108, 110, 114, 116, 118, 122, 126, 128, 134, 136, 138, 148, 152, 156, 162, 166, 168, 176, 180, 186, 192, 196, 206) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w5454, ancestral_debt/shadows_of_umbrageous_fixed#w5454occ2, ancestral_debt/shadows_of_umbrageous_fixed#w5454occ3, ancestral_debt/shadows_of_umbrageous_fixed#w5454occ4, ancestral_debt/shadows_of_umbrageous_fixed#w5454occ5, ancestral_debt/shadows_of_umbrageous_fixed#w5454occ6 …
+- **Xytheria** ×2 (lines 6, 194) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w15268, ancestral_debt/shadows_of_umbrageous_fixed#w15268occ2
+- **Pyroclast** ×2 (lines 6, 136) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w15266, ancestral_debt/shadows_of_umbrageous_fixed#w15266occ2
+- **space-time** ×1 (lines 8): ancestral_debt/shadows_of_umbrageous_fixed#w190
+- **consciousness** ×6 (lines 8, 14, 26, 174, 218, 220): ancestral_debt/shadows_of_umbrageous_fixed#w30, ancestral_debt/shadows_of_umbrageous_fixed#w30occ2, ancestral_debt/shadows_of_umbrageous_fixed#w30occ3, ancestral_debt/shadows_of_umbrageous_fixed#w30occ4, ancestral_debt/shadows_of_umbrageous_fixed#w30occ5, ancestral_debt/shadows_of_umbrageous_fixed#w30occ6
+- **shards** ×1 (lines 8): ancestral_debt/shadows_of_umbrageous_fixed#w4846
+- **Void Spire** ×8 (lines 8, 48, 80, 108, 128, 168, 206, 212) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w5570, ancestral_debt/shadows_of_umbrageous_fixed#w5570occ2, ancestral_debt/shadows_of_umbrageous_fixed#w5570occ4, ancestral_debt/shadows_of_umbrageous_fixed#w5570occ6, ancestral_debt/shadows_of_umbrageous_fixed#w5570occ8, ancestral_debt/shadows_of_umbrageous_fixed#w5570occ9 …
+- **energy** ×4 (lines 8, 50, 100, 212): ancestral_debt/shadows_of_umbrageous_fixed#w375, ancestral_debt/shadows_of_umbrageous_fixed#w375occ2, ancestral_debt/shadows_of_umbrageous_fixed#w375occ3, ancestral_debt/shadows_of_umbrageous_fixed#w375occ4
+- **Umbrageous** ×4 (lines 8, 12, 36, 228) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w15267, ancestral_debt/shadows_of_umbrageous_fixed#w15267occ2, ancestral_debt/shadows_of_umbrageous_fixed#w15267occ3, ancestral_debt/shadows_of_umbrageous_fixed#w15267occ4
+- **temporal patterns** ×4 (lines 12, 30, 110, 116) [variant of Temporal patterns]: ancestral_debt/shadows_of_umbrageous_fixed#w133, ancestral_debt/shadows_of_umbrageous_fixed#w133occ2, ancestral_debt/shadows_of_umbrageous_fixed#w133occ4, ancestral_debt/shadows_of_umbrageous_fixed#w133occ5
+- **patterns** ×11 (lines 12, 30, 46, 54, 56, 100, 110, 116, 144, 146, 152): ancestral_debt/shadows_of_umbrageous_fixed#w97, ancestral_debt/shadows_of_umbrageous_fixed#w97occ2, ancestral_debt/shadows_of_umbrageous_fixed#w97occ3, ancestral_debt/shadows_of_umbrageous_fixed#w97occ4, ancestral_debt/shadows_of_umbrageous_fixed#w97occ5, ancestral_debt/shadows_of_umbrageous_fixed#w97occ6 …
+- **vision** ×7 (lines 12, 20, 26, 30, 156, 186, 198): ancestral_debt/shadows_of_umbrageous_fixed#w2717, ancestral_debt/shadows_of_umbrageous_fixed#w2717occ2, ancestral_debt/shadows_of_umbrageous_fixed#w2717occ3, ancestral_debt/shadows_of_umbrageous_fixed#w2717occ4, ancestral_debt/shadows_of_umbrageous_fixed#w2717occ5, ancestral_debt/shadows_of_umbrageous_fixed#w2717occ6 …
+- **Blood** ×3 (lines 14, 88, 108) [capitalised mid-sentence, variant of blood]: ancestral_debt/shadows_of_umbrageous_fixed#w7258, ancestral_debt/shadows_of_umbrageous_fixed#w7258occ2, ancestral_debt/shadows_of_umbrageous_fixed#w7258occ3
+- **blood** ×10 (lines 14, 30, 108, 156, 186, 198, 208) [variant of Blood]: ancestral_debt/shadows_of_umbrageous_fixed#w3611, ancestral_debt/shadows_of_umbrageous_fixed#w3611occ2, ancestral_debt/shadows_of_umbrageous_fixed#w3611occ3, ancestral_debt/shadows_of_umbrageous_fixed#w3611occ4, ancestral_debt/shadows_of_umbrageous_fixed#w3611occ6, ancestral_debt/shadows_of_umbrageous_fixed#w3611occ7 …
+- **Draco blood** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w16017
+- **ancient** ×2 (lines 14, 186): ancestral_debt/shadows_of_umbrageous_fixed#w821, ancestral_debt/shadows_of_umbrageous_fixed#w821occ2
+- **terrible** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w2697
+- **body** ×3 (lines 14, 228): ancestral_debt/shadows_of_umbrageous_fixed#w565, ancestral_debt/shadows_of_umbrageous_fixed#w565occ2, ancestral_debt/shadows_of_umbrageous_fixed#w565occ3
+- **darkness** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w1694
+- **rose** ×5 (lines 14, 34, 42, 198, 212): ancestral_debt/shadows_of_umbrageous_fixed#w422, ancestral_debt/shadows_of_umbrageous_fixed#w422occ2, ancestral_debt/shadows_of_umbrageous_fixed#w422occ3, ancestral_debt/shadows_of_umbrageous_fixed#w422occ4, ancestral_debt/shadows_of_umbrageous_fixed#w422occ5
+- **tendrils** ×2 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w7987, ancestral_debt/shadows_of_umbrageous_fixed#w7987occ2
+- **malevolent intelligence** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w6994
+- **grotesque shape** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w4528
+- **host** ×1 (lines 14) [also a Codex name: character Geralt]: ancestral_debt/shadows_of_umbrageous_fixed#w7909
+- **puppet** ×1 (lines 14): ancestral_debt/shadows_of_umbrageous_fixed#w8088
+- **trapped** ×2 (lines 14, 30): ancestral_debt/shadows_of_umbrageous_fixed#w3800, ancestral_debt/shadows_of_umbrageous_fixed#w3800occ2
+- **aware** ×2 (lines 14, 70): ancestral_debt/shadows_of_umbrageous_fixed#w1827, ancestral_debt/shadows_of_umbrageous_fixed#w1827occ2
+- **mind** ×6 (lines 16, 26, 42, 156, 186, 198): ancestral_debt/shadows_of_umbrageous_fixed#w1750, ancestral_debt/shadows_of_umbrageous_fixed#w1750occ2, ancestral_debt/shadows_of_umbrageous_fixed#w1750occ3, ancestral_debt/shadows_of_umbrageous_fixed#w1750occ4, ancestral_debt/shadows_of_umbrageous_fixed#w1750occ5, ancestral_debt/shadows_of_umbrageous_fixed#w1750occ6
+- **blood creature** ×1 (lines 18): ancestral_debt/shadows_of_umbrageous_fixed#w3611occ5
+- **face** ×2 (lines 18, 188): ancestral_debt/shadows_of_umbrageous_fixed#w625, ancestral_debt/shadows_of_umbrageous_fixed#w625occ2
+- **features** ×1 (lines 18): ancestral_debt/shadows_of_umbrageous_fixed#w3133
+- **crimson plasma** ×1 (lines 18): ancestral_debt/shadows_of_umbrageous_fixed#w7797
+- **surroundings** ×2 (lines 22, 32): ancestral_debt/shadows_of_umbrageous_fixed#w9380, ancestral_debt/shadows_of_umbrageous_fixed#w9380occ2
+- **vast plain** ×1 (lines 34): ancestral_debt/shadows_of_umbrageous_fixed#w2181
+- **fine, gray ash** ×1 (lines 34): ancestral_debt/shadows_of_umbrageous_fixed#w1758
+- **ash** ×21 (lines 34, 36, 42, 46, 50, 54, 62, 66, 70, 74, 82, 90, 92, 100, 120, 130, 140, 144, 204) [variant of Ash]: ancestral_debt/shadows_of_umbrageous_fixed#w447, ancestral_debt/shadows_of_umbrageous_fixed#w447occ2, ancestral_debt/shadows_of_umbrageous_fixed#w447occ3, ancestral_debt/shadows_of_umbrageous_fixed#w447occ4, ancestral_debt/shadows_of_umbrageous_fixed#w447occ5, ancestral_debt/shadows_of_umbrageous_fixed#w447occ6 …
+- **horizon** ×2 (lines 34, 62): ancestral_debt/shadows_of_umbrageous_fixed#w1613, ancestral_debt/shadows_of_umbrageous_fixed#w1613occ2
+- **Dark, jagged mountains** ×1 (lines 34): ancestral_debt/shadows_of_umbrageous_fixed#w5250
+- **mountains** ×2 (lines 34, 130) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w2184, ancestral_debt/shadows_of_umbrageous_fixed#w2184occ2
+- **peaks** ×1 (lines 34): ancestral_debt/shadows_of_umbrageous_fixed#w2577
+- **low-hanging clouds** ×1 (lines 34): ancestral_debt/shadows_of_umbrageous_fixed#w1365
+- **Aetheric Coil** ×3 (lines 36, 40, 136) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w15314, ancestral_debt/shadows_of_umbrageous_fixed#w15314occ2, ancestral_debt/shadows_of_umbrageous_fixed#w15314occ3
+- **Ashfall Plains** ×4 (lines 36, 38, 146, 184) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w19165, ancestral_debt/shadows_of_umbrageous_fixed#w19165occ2, ancestral_debt/shadows_of_umbrageous_fixed#w19165occ3, ancestral_debt/shadows_of_umbrageous_fixed#w19165occ4
+- **homeland** ×2 (lines 40, 206): ancestral_debt/shadows_of_umbrageous_fixed#w13875, ancestral_debt/shadows_of_umbrageous_fixed#w13875occ2
+- **bloodline** ×3 (lines 40, 86, 186) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w5452, ancestral_debt/shadows_of_umbrageous_fixed#w5452occ2, ancestral_debt/shadows_of_umbrageous_fixed#w5452occ3
+- **howl** ×1 (lines 46): ancestral_debt/shadows_of_umbrageous_fixed#w5732
+- **weapon** ×1 (lines 48): ancestral_debt/shadows_of_umbrageous_fixed#w3144
+- **dormant Void Spire** ×6 (lines 48, 80, 128, 168, 206, 212): ancestral_debt/shadows_of_umbrageous_fixed#w7394, ancestral_debt/shadows_of_umbrageous_fixed#w7394occ2, ancestral_debt/shadows_of_umbrageous_fixed#w7394occ3, ancestral_debt/shadows_of_umbrageous_fixed#w7394occ5, ancestral_debt/shadows_of_umbrageous_fixed#w7394occ6, ancestral_debt/shadows_of_umbrageous_fixed#w7394occ7
+- **formation** ×3 (lines 50, 64, 70): ancestral_debt/shadows_of_umbrageous_fixed#w152, ancestral_debt/shadows_of_umbrageous_fixed#w152occ2, ancestral_debt/shadows_of_umbrageous_fixed#w152occ3
+- **crystalline structures** ×1 (lines 50): ancestral_debt/shadows_of_umbrageous_fixed#w36
+- **familiar energy** ×1 (lines 50): ancestral_debt/shadows_of_umbrageous_fixed#w2932
+- **obsidian glass** ×2 (lines 54, 112) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w4603, ancestral_debt/shadows_of_umbrageous_fixed#w4603occ4
+- **Temporal patterns** ×1 (lines 56) [variant of temporal patterns]: ancestral_debt/shadows_of_umbrageous_fixed#w6535
+- **obsidian fragment** ×3 (lines 62, 100, 152): ancestral_debt/shadows_of_umbrageous_fixed#w4603occ2, ancestral_debt/shadows_of_umbrageous_fixed#w4603occ3, ancestral_debt/shadows_of_umbrageous_fixed#w4603occ5
+- **petrified trees** ×1 (lines 64): ancestral_debt/shadows_of_umbrageous_fixed#w11746
+- **petrified forest** ×2 (lines 66, 94): ancestral_debt/shadows_of_umbrageous_fixed#w11746occ2, ancestral_debt/shadows_of_umbrageous_fixed#w11746occ3
+- **twilight sky** ×2 (lines 66, 206): ancestral_debt/shadows_of_umbrageous_fixed#w7891occ2, ancestral_debt/shadows_of_umbrageous_fixed#w7891occ6
+- **harmonic overtones** ×1 (lines 68) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w112
+- **calcified filaments** ×1 (lines 70) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w4408
+- **Draco essence** ×2 (lines 74, 86) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w16017occ2, ancestral_debt/shadows_of_umbrageous_fixed#w16017occ3
+- **Temporal echo** ×1 (lines 74) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w6535occ2
+- **Void-touched** ×1 (lines 74) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w5570occ3
+- **spine** ×1 (lines 76) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w7819
+- **Ash** ×2 (lines 88, 164) [capitalised mid-sentence, ?, variant of ash]: ancestral_debt/shadows_of_umbrageous_fixed#w4450, ancestral_debt/shadows_of_umbrageous_fixed#w4450occ2
+- **sanctuary** ×6 (lines 88, 104, 146, 148, 188, 204): ancestral_debt/shadows_of_umbrageous_fixed#w4884, ancestral_debt/shadows_of_umbrageous_fixed#w4884occ2, ancestral_debt/shadows_of_umbrageous_fixed#w4884occ3, ancestral_debt/shadows_of_umbrageous_fixed#w4884occ4, ancestral_debt/shadows_of_umbrageous_fixed#w4884occ5, ancestral_debt/shadows_of_umbrageous_fixed#w4884occ6
+- **Umbral Stalkers** ×4 (lines 92, 104, 140, 184) [capitalised mid-sentence, ?]: ancestral_debt/shadows_of_umbrageous_fixed#w17126, ancestral_debt/shadows_of_umbrageous_fixed#w17126occ2, ancestral_debt/shadows_of_umbrageous_fixed#w17126occ3, ancestral_debt/shadows_of_umbrageous_fixed#w17126occ4
+- **petrified wood** ×2 (lines 96, 162) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w11746occ4, ancestral_debt/shadows_of_umbrageous_fixed#w11746occ5
+- **Entropy markers** ×1 (lines 98) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w13060
+- **stone** ×1 (lines 100) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w340
+- **geometric designs** ×1 (lines 100) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w1175
+- **ember-blood** ×1 (lines 108) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w5575
+- **sun** ×4 (lines 112, 122, 124, 126) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w797, ancestral_debt/shadows_of_umbrageous_fixed#w797occ2, ancestral_debt/shadows_of_umbrageous_fixed#w797occ3, ancestral_debt/shadows_of_umbrageous_fixed#w797occ4
+- **tailsman of bone** ×1 (lines 114) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w19183
+- **gravitons** ×2 (lines 120, 124) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w19185, ancestral_debt/shadows_of_umbrageous_fixed#w19185occ2
+- **Marduk** ×1 (lines 124) [capitalised mid-sentence, ?]: ancestral_debt/shadows_of_umbrageous_fixed#w305
+- **Tiamat** ×1 (lines 124) [capitalised mid-sentence, ?]: ancestral_debt/shadows_of_umbrageous_fixed#w308
+- **City of Echoes** ×7 (lines 130, 138, 146, 152, 168, 184, 206) [?]: ancestral_debt/shadows_of_umbrageous_fixed#w15999, ancestral_debt/shadows_of_umbrageous_fixed#w15999occ2, ancestral_debt/shadows_of_umbrageous_fixed#w15999occ3, ancestral_debt/shadows_of_umbrageous_fixed#w15999occ4, ancestral_debt/shadows_of_umbrageous_fixed#w15999occ5, ancestral_debt/shadows_of_umbrageous_fixed#w15999occ6 …
+- **Observer** ×6 (lines 130, 132, 172, 180, 206, 220) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w5872, ancestral_debt/shadows_of_umbrageous_fixed#w5872occ2, ancestral_debt/shadows_of_umbrageous_fixed#w5872occ3, ancestral_debt/shadows_of_umbrageous_fixed#w5872occ4, ancestral_debt/shadows_of_umbrageous_fixed#w5872occ5, ancestral_debt/shadows_of_umbrageous_fixed#w5872occ6
+- **Lentharis** ×8 (lines 130, 134, 172, 174, 178, 182) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w15318, ancestral_debt/shadows_of_umbrageous_fixed#w15318occ2, ancestral_debt/shadows_of_umbrageous_fixed#w15318occ3, ancestral_debt/shadows_of_umbrageous_fixed#w15318occ4, ancestral_debt/shadows_of_umbrageous_fixed#w15318occ5, ancestral_debt/shadows_of_umbrageous_fixed#w15318occ6 …
+- **ash-light** ×1 (lines 144): ancestral_debt/shadows_of_umbrageous_fixed#w447occ19
+- **containers** ×2 (lines 162, 164): ancestral_debt/shadows_of_umbrageous_fixed#w10777, ancestral_debt/shadows_of_umbrageous_fixed#w10777occ2
+- **container** ×1 (lines 166): ancestral_debt/shadows_of_umbrageous_fixed#w19193
+- **star chart** ×1 (lines 176): ancestral_debt/shadows_of_umbrageous_fixed#w3013
+- **obsidian shard** ×2 (lines 188, 202): ancestral_debt/shadows_of_umbrageous_fixed#w4603occ6, ancestral_debt/shadows_of_umbrageous_fixed#w4603occ7
+- **glowing eyes** ×1 (lines 204): ancestral_debt/shadows_of_umbrageous_fixed#w1837occ2
+- **protected clearing** ×1 (lines 204): ancestral_debt/shadows_of_umbrageous_fixed#w5063
+- **blanket of gray** ×1 (lines 204): ancestral_debt/shadows_of_umbrageous_fixed#w11604
+- **memory of fire** ×1 (lines 204): ancestral_debt/shadows_of_umbrageous_fixed#w768occ4
+- **fractured Observer** ×1 (lines 206): ancestral_debt/shadows_of_umbrageous_fixed#w2541occ3
+- **applicator threat** ×1 (lines 206): ancestral_debt/shadows_of_umbrageous_fixed#w10896
+- **ancestral homeland** ×1 (lines 206): ancestral_debt/shadows_of_umbrageous_fixed#w2287
+- **Void Needle network** ×1 (lines 206): ancestral_debt/shadows_of_umbrageous_fixed#w5570occ11
+- **red curse** ×1 (lines 208): ancestral_debt/shadows_of_umbrageous_fixed#w794
+- **Anunnaki Stronghold** ×1 (lines 210) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w2976occ2
+- **Orbiting Zar’Vokh** ×1 (lines 210) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w19203
+- **artificial eclipse** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w3780
+- **twin moons** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w7719
+- **Anunnaki command nexus** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w2976occ3
+- **Geometric towers** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w17669
+- **bone-white obelisks** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w1282occ4
+- **scorched crust** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w11344
+- **once-living world** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w351occ2
+- **restored energy** ×1 (lines 212): ancestral_debt/shadows_of_umbrageous_fixed#w8212
+- **central spire** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w2636
+- **Spire-9 Echo Prime** ×1 (lines 214) [capitalised mid-sentence]: ancestral_debt/shadows_of_umbrageous_fixed#w11128occ9
+- **neural lattice** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w1037
+- **obsidian and gold-threaded psion mesh** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w4603occ8
+- **Void Spire core** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w5570occ13
+- **veins of liquid silver** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w1423occ2
+- **reverse lightning** ×1 (lines 214): ancestral_debt/shadows_of_umbrageous_fixed#w3336
+- **synthetic modulation** ×1 (lines 216): ancestral_debt/shadows_of_umbrageous_fixed#w9318
+- **subordinate** ×1 (lines 218): ancestral_debt/shadows_of_umbrageous_fixed#w9055
+- **half-flesh** ×1 (lines 218): ancestral_debt/shadows_of_umbrageous_fixed#w1208occ3
+- **half-drone** ×1 (lines 218): ancestral_debt/shadows_of_umbrageous_fixed#w1208occ4
+- **stasis pods** ×1 (lines 220): ancestral_debt/shadows_of_umbrageous_fixed#w388
+- **bronze sinew** ×1 (lines 220): ancestral_debt/shadows_of_umbrageous_fixed#w9135
+- **blackened glass** ×1 (lines 220): ancestral_debt/shadows_of_umbrageous_fixed#w6858
+- **hybrid consciousness** ×1 (lines 220): ancestral_debt/shadows_of_umbrageous_fixed#w5838
+- **archived Observer matrix** ×1 (lines 220): ancestral_debt/shadows_of_umbrageous_fixed#w19209
+- **sync sequence** ×1 (lines 222): ancestral_debt/shadows_of_umbrageous_fixed#w10921
+- **legions of engineered troops** ×1 (lines 224): ancestral_debt/shadows_of_umbrageous_fixed#w4730
+- **bipedal constructs** ×1 (lines 224): ancestral_debt/shadows_of_umbrageous_fixed#w1469
+- **mind-synced pilots** ×1 (lines 224): ancestral_debt/shadows_of_umbrageous_fixed#w1750occ7
+- **memoryless clones** ×1 (lines 224): ancestral_debt/shadows_of_umbrageous_fixed#w19212
+- **darkwave lances** ×1 (lines 224): ancestral_debt/shadows_of_umbrageous_fixed#w19214
+- **orbiting fleet** ×1 (lines 226): ancestral_debt/shadows_of_umbrageous_fixed#w7899
+- **sacred geometry** ×1 (lines 226): ancestral_debt/shadows_of_umbrageous_fixed#w2875
+- **tactical officer** ×1 (lines 228): ancestral_debt/shadows_of_umbrageous_fixed#w2992
+- **bio-resonant plating** ×1 (lines 228): ancestral_debt/shadows_of_umbrageous_fixed#w3034
+- **Seed Jump echoes** ×1 (lines 228): ancestral_debt/shadows_of_umbrageous_fixed#w12255occ8
+- **Zaryonic strain** ×1 (lines 230): ancestral_debt/shadows_of_umbrageous_fixed#w11535occ2
+
+## Not found in the cited line (kept for review)
+
+- L12: emergency protocol
+- L22: solid ground
+- L24: breath
+- L28: mind
+- L38: homeland
+- L44: landscape
+- L50: pulse
+- L52: obsidian glass
+- L60: spiritual state
+- L72: ash | ?
+- L78: ash | ?
+- L80: ash | ?
+- L84: ash | ?
+- L102: obsidian fragment | ?
+- L104: ash | ?
+- L106: ash | ?
+- L114: bone fragment | ?
+- L118: ash | ?
+- L122: ash | ?
+- L126: ash | ?
+- L128: ash | ?
+- L132: ash | ?
+- L138: Aetheric Coil
+- L142: Umbral Stalkers
+- L150: obsidian fragment
+- L154: Seed Jump
+- L156: Seed Jump
+- L158: Seed Jump
+- L160: Seed Jump
+- L170: Void Spire
+- L178: star chart
+- L182: Observer
+- L186: Ashfall Plains
+- L190: obsidian shard
+- L192: obsidian shard
+- L194: obsidian shard
+- L196: obsidian shard
+- L198: obsidian shard
+- L200: obsidian shard

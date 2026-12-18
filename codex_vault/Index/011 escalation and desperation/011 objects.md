@@ -1,0 +1,294 @@
+---
+chapter_number: '011'
+chapter: the_reckoning/escalation_and_desperation
+index_kind: objects
+source: book_03_the_reckoning/011_escalation_and_desperation.md
+source_sha256: 332664c4b6c2f8c38833f53f42518fffa970c77e904654645d74b59a01b22bd3
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_reckoning/escalation_and_desperation
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Addendum** ×3 (lines 4, 47, 96): the_reckoning/escalation_and_desperation#w4697, the_reckoning/escalation_and_desperation#w4697occ2, the_reckoning/escalation_and_desperation#w4697occ3
+- **scene meta** ×2 (lines 10, 102): L10, L102
+- **location** ×2 (lines 11, 103): L11, L103
+- **time** ×5 (lines 12, 19, 55, 70, 104): L12, the_reckoning/escalation_and_desperation#w328, L55, the_reckoning/escalation_and_desperation#w328occ2, L104
+- **participants** ×2 (lines 13, 105): L13, L105
+- **Consciousness** ×2 (lines 13, 129) [capitalised mid-sentence, variant of consciousness]: L13, the_reckoning/escalation_and_desperation#w596
+- **Dregans** ×14 (lines 13, 14, 21, 29, 35, 39, 43, 56, 57, 74, 82, 90, 113, 121) [capitalised mid-sentence]: L13, L14, the_reckoning/escalation_and_desperation#w4466, the_reckoning/escalation_and_desperation#w4466occ2, the_reckoning/escalation_and_desperation#w4466occ3, the_reckoning/escalation_and_desperation#w4466occ4 …
+- **focus** ×2 (lines 14, 106): L14, L106
+- **cosmic Dragon species** ×2 (lines 14, 23): L14, the_reckoning/escalation_and_desperation#w58
+- **Dragon-adjacent** ×2 (lines 14, 23): L14, the_reckoning/escalation_and_desperation#w4535occ2
+- **consciousness** ×7 (lines 14, 23, 27, 78, 115, 121, 133) [variant of Consciousness]: L14, the_reckoning/escalation_and_desperation#w30, the_reckoning/escalation_and_desperation#w30occ2, the_reckoning/escalation_and_desperation#w30occ4, the_reckoning/escalation_and_desperation#w30occ6, the_reckoning/escalation_and_desperation#w30occ8 …
+- **earthbound** ×2 (lines 14, 23): L14, the_reckoning/escalation_and_desperation#w4746
+- **the desert** ×4 (lines 14, 17, 43, 74): L14, the_reckoning/escalation_and_desperation#w20occ2, the_reckoning/escalation_and_desperation#w20occ34, the_reckoning/escalation_and_desperation#w20occ60
+- **rage** ×6 (lines 14, 21, 25, 37, 74, 121): L14, the_reckoning/escalation_and_desperation#w3706, the_reckoning/escalation_and_desperation#w3706occ2, the_reckoning/escalation_and_desperation#w3706occ4, the_reckoning/escalation_and_desperation#w3706occ5, the_reckoning/escalation_and_desperation#w3706occ6
+- **continuity** ×2 (lines 15, 107): L15, L107
+- **presentation** ×2 (lines 16, 108): the_reckoning/escalation_and_desperation#w2463, the_reckoning/escalation_and_desperation#w2463occ3
+- **cutscene purpose** ×2 (lines 17, 109): the_reckoning/escalation_and_desperation#w2827occ2, the_reckoning/escalation_and_desperation#w2827occ6
+- **genesis chambers** ×2 (lines 17, 39): the_reckoning/escalation_and_desperation#w3096, the_reckoning/escalation_and_desperation#w3096occ2
+- **sensation** ×2 (lines 19, 121): the_reckoning/escalation_and_desperation#w339, the_reckoning/escalation_and_desperation#w339occ2
+- **response** ×3 (lines 19, 78, 121): the_reckoning/escalation_and_desperation#w581, the_reckoning/escalation_and_desperation#w581occ2, the_reckoning/escalation_and_desperation#w581occ3
+- **contained cascade failure** ×1 (lines 19) [?]: the_reckoning/escalation_and_desperation#w2655
+- **the Brajor** ×4 (lines 21, 111, 127, 133) [variant of The Brajor]: the_reckoning/escalation_and_desperation#w20occ7, the_reckoning/escalation_and_desperation#w20occ94, the_reckoning/escalation_and_desperation#w20occ133, the_reckoning/escalation_and_desperation#w20occ152
+- **Brajor** ×13 (lines 21, 86, 106, 109, 111, 117, 127, 133, 145, 151) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w4467, the_reckoning/escalation_and_desperation#w4467occ2, L106, L106, the_reckoning/escalation_and_desperation#w4467occ3, the_reckoning/escalation_and_desperation#w4467occ4 …
+- **design** ×2 (lines 21, 117): the_reckoning/escalation_and_desperation#w1897, the_reckoning/escalation_and_desperation#w1897occ2
+- **Failed Dragons** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4724
+- **Anunnaki archives** ×1 (lines 23): the_reckoning/escalation_and_desperation#w2976
+- **physiological templates** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4731
+- **data** ×5 (lines 23, 27, 35, 41, 123): the_reckoning/escalation_and_desperation#w1804, the_reckoning/escalation_and_desperation#w1804occ2, the_reckoning/escalation_and_desperation#w1804occ3, the_reckoning/escalation_and_desperation#w1804occ4, the_reckoning/escalation_and_desperation#w1804occ7
+- **dozen purged worlds** ×1 (lines 23): the_reckoning/escalation_and_desperation#w1479
+- **proud** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4609
+- **ancient** ×5 (lines 23, 68, 76, 117, 129): the_reckoning/escalation_and_desperation#w821, the_reckoning/escalation_and_desperation#w821occ2, the_reckoning/escalation_and_desperation#w821occ3, the_reckoning/escalation_and_desperation#w821occ6, the_reckoning/escalation_and_desperation#w821occ7
+- **vast** ×4 (lines 23, 68, 78, 145): the_reckoning/escalation_and_desperation#w2181, the_reckoning/escalation_and_desperation#w2181occ2, the_reckoning/escalation_and_desperation#w2181occ3, the_reckoning/escalation_and_desperation#w2181occ4
+- **physical shell** ×1 (lines 23): the_reckoning/escalation_and_desperation#w192
+- **mockery of that heritage** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4738
+- **soul of a storm** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4523
+- **body of earth and stone** ×1 (lines 23): the_reckoning/escalation_and_desperation#w565
+- **Wings** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4741
+- **beautiful and intricate** ×1 (lines 23): the_reckoning/escalation_and_desperation#w1056
+- **frames too dense and heavy for flight** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4744
+- **creatures of air and fire** ×1 (lines 23): the_reckoning/escalation_and_desperation#w1436occ2
+- **crawl** ×1 (lines 23): the_reckoning/escalation_and_desperation#w4748
+- **intelligence** ×2 (lines 25, 74): the_reckoning/escalation_and_desperation#w2173, the_reckoning/escalation_and_desperation#w2173occ2
+- **curse** ×1 (lines 25): the_reckoning/escalation_and_desperation#w4749
+- **degradation** ×1 (lines 25): the_reckoning/escalation_and_desperation#w3202
+- **understanding** ×1 (lines 25): the_reckoning/escalation_and_desperation#w638
+- **magnificent beings** ×1 (lines 25): the_reckoning/escalation_and_desperation#w1379
+- **become** ×2 (lines 25, 92): the_reckoning/escalation_and_desperation#w363, the_reckoning/escalation_and_desperation#w363occ2
+- **Behavioral assessment** ×1 (lines 27): the_reckoning/escalation_and_desperation#w4751
+- **Aggression levels** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4753
+- **maximum** ×2 (lines 29): the_reckoning/escalation_and_desperation#w2311, the_reckoning/escalation_and_desperation#w2311occ2
+- **safe parameters** ×1 (lines 29): the_reckoning/escalation_and_desperation#w2408
+- **intra-legion cooperation** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4754
+- **cooperation** ×2 (lines 29, 57) [variant of Cooperation]: the_reckoning/escalation_and_desperation#w931, L57
+- **Obedience** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4504
+- **consciousness-commands** ×1 (lines 29): the_reckoning/escalation_and_desperation#w30occ3
+- **sporadic and conditional** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4756
+- **parse commands** ×1 (lines 29): the_reckoning/escalation_and_desperation#w2066
+- **alignment** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4758
+- **rage-based objectives** ×1 (lines 29): the_reckoning/escalation_and_desperation#w3706occ3
+- **Cooperation** ×1 (lines 29) [variant of cooperation]: the_reckoning/escalation_and_desperation#w2855
+- **other units** ×1 (lines 29): the_reckoning/escalation_and_desperation#w199
+- **comrades** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4759
+- **mirrors** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4760
+- **flawed existence** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4761
+- **Self-preservation instinct** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4762
+- **critically degraded** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4763
+- **preference** ×1 (lines 29): the_reckoning/escalation_and_desperation#w2557
+- **mutually assured destruction** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4764
+- **inflict maximum harm** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4767
+- **target** ×1 (lines 29): the_reckoning/escalation_and_desperation#w4768
+- **Combat effectiveness** ×1 (lines 31): the_reckoning/escalation_and_desperation#w4769
+- **desert Giant defenses** ×1 (lines 31): the_reckoning/escalation_and_desperation#w1508occ2
+- **vocal sonic disruption** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4771
+- **crystalline-polymer matrices** ×1 (lines 33): the_reckoning/escalation_and_desperation#w36
+- **precise composition** ×1 (lines 33): the_reckoning/escalation_and_desperation#w699
+- **Giant stone-flesh** ×2 (lines 33, 57): the_reckoning/escalation_and_desperation#w1399occ2, L57
+- **Sustained exposure** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4775
+- **catastrophic harmonic resonance** ×1 (lines 33): the_reckoning/escalation_and_desperation#w2478
+- **harmonic** ×3 (lines 33, 117, 131): the_reckoning/escalation_and_desperation#w112, the_reckoning/escalation_and_desperation#w112occ2, the_reckoning/escalation_and_desperation#w112occ3
+- **solid matter** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4777
+- **inert glass dust** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4778
+- **tail-manipulators** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4779
+- **fine motor skills** ×1 (lines 33): the_reckoning/escalation_and_desperation#w1758
+- **tool-use sophistication** ×1 (lines 33): the_reckoning/escalation_and_desperation#w3145
+- **sentient species** ×1 (lines 33): the_reckoning/escalation_and_desperation#w508
+- **wield** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4782
+- **crafted weapons** ×1 (lines 33): the_reckoning/escalation_and_desperation#w759
+- **execute** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4001
+- **complex siege engineering** ×1 (lines 33): the_reckoning/escalation_and_desperation#w1313occ2
+- **physical strength** ×1 (lines 33): the_reckoning/escalation_and_desperation#w192occ2
+- **strength** ×2 (lines 33, 139): the_reckoning/escalation_and_desperation#w167, the_reckoning/escalation_and_desperation#w167occ2
+- **smaller in stature** ×1 (lines 33): the_reckoning/escalation_and_desperation#w1430
+- **hyper-dense** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4785
+- **comparable** ×1 (lines 33): the_reckoning/escalation_and_desperation#w4786
+- **largest Giants** ×1 (lines 33): the_reckoning/escalation_and_desperation#w1422
+- **Their forms** ×2 (lines 39, 113): the_reckoning/escalation_and_desperation#w293occ6, the_reckoning/escalation_and_desperation#w293occ10
+- **vocalized** ×1 (lines 39): the_reckoning/escalation_and_desperation#w4807
+- **scream** ×5 (lines 39, 51, 62, 72, 82): the_reckoning/escalation_and_desperation#w3638, L51, the_reckoning/escalation_and_desperation#w3638occ2, the_reckoning/escalation_and_desperation#w3638occ3, the_reckoning/escalation_and_desperation#w3638occ4
+- **existential fury** ×1 (lines 39): the_reckoning/escalation_and_desperation#w4808
+- **sound wave** ×1 (lines 39): the_reckoning/escalation_and_desperation#w567
+- **chamber walls** ×1 (lines 39): the_reckoning/escalation_and_desperation#w2662
+- **reinforced Adamantine supports** ×1 (lines 39): the_reckoning/escalation_and_desperation#w4810
+- **spider-webbed** ×1 (lines 39): the_reckoning/escalation_and_desperation#w630
+- **fractures** ×2 (lines 39, 57): the_reckoning/escalation_and_desperation#w4814, L57
+- **The frequency** ×2 (lines 39, 64): the_reckoning/escalation_and_desperation#w10occ14, the_reckoning/escalation_and_desperation#w10occ18
+- **frequency** ×3 (lines 39, 64): the_reckoning/escalation_and_desperation#w1015, the_reckoning/escalation_and_desperation#w1015occ2, the_reckoning/escalation_and_desperation#w1015occ3
+- **physical force** ×1 (lines 39): the_reckoning/escalation_and_desperation#w192occ3
+- **resonant frequency** ×1 (lines 39): the_reckoning/escalation_and_desperation#w1409
+- **shatter** ×3 (lines 39, 80, 151): the_reckoning/escalation_and_desperation#w2949, the_reckoning/escalation_and_desperation#w2949occ2, the_reckoning/escalation_and_desperation#w2949occ3
+- **The Scream That Shatters Stone** ×1 (lines 47) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w10occ16
+- **Year 10,547, Month 8, Day 19** ×1 (lines 49): the_reckoning/escalation_and_desperation#w2972occ2
+- **scene 011.2 — the scream that shatters stone: assault on the oasis clans** ×1 (lines 51): L51
+- **scene meta:** ×1 (lines 53): L53
+- **location: Sun-Scorched Dunes & Grand Oasis Chamber (Desert Pyramid Complex)** ×1 (lines 54): L54
+- **participants: Saresh of the Oasis Clans, Desert Giants, Dregans** ×1 (lines 56): L56
+- **focus: Dregans assault the Oasis Clans with sonic resonance that fractures Giant stone-flesh and turns their sanctuary against them; Saresh retreats into the Grand Oasis Chamber, recognizes the Anunnaki's coordinated multi-front strategy, and accepts that survival now requires renewed cooperation between the divided Giant tribes.** ×1 (lines 57): L57
+- **the Grand Oasis Chamber** ×2 (lines 57, 78): L57, the_reckoning/escalation_and_desperation#w20occ70
+- **continuity: 2 months, 16 days after the Dregan authorization in scene 011.1** ×1 (lines 58): L58
+- **presentation: playable-cutscene** ×1 (lines 59): the_reckoning/escalation_and_desperation#w2463occ2
+- **playable-cutscene** ×2 (lines 59, 108): the_reckoning/escalation_and_desperation#w4828, the_reckoning/escalation_and_desperation#w4828occ2
+- **cutscene purpose: The Dregan sonic assault on the Oasis Clans and Saresh's realization of the multi-front Anunnaki strategy** ×1 (lines 60): the_reckoning/escalation_and_desperation#w2827occ4
+- **sonic assault on the Oasis Clans** ×2 (lines 60, 107): the_reckoning/escalation_and_desperation#w4541occ3, L107
+- **the marrow of its stone** ×1 (lines 62): the_reckoning/escalation_and_desperation#w20occ41
+- **light** ×4 (lines 64, 68, 113, 115): the_reckoning/escalation_and_desperation#w1136, the_reckoning/escalation_and_desperation#w1136occ2, the_reckoning/escalation_and_desperation#w1136occ3, the_reckoning/escalation_and_desperation#w1136occ4
+- **The creature** ×1 (lines 68): the_reckoning/escalation_and_desperation#w10occ20
+- **the earth** ×2 (lines 68, 76) [also a Codex name: location Earth]: the_reckoning/escalation_and_desperation#w20occ54, the_reckoning/escalation_and_desperation#w20occ63
+- **The Dregan’s tail** ×1 (lines 70): the_reckoning/escalation_and_desperation#w10occ21
+- **chamber** ×3 (lines 78, 88, 90): the_reckoning/escalation_and_desperation#w2662occ2, the_reckoning/escalation_and_desperation#w2662occ3, the_reckoning/escalation_and_desperation#w2662occ4
+- **The enemy** ×1 (lines 82): the_reckoning/escalation_and_desperation#w10occ26
+- **The other tribes** ×2 (lines 84, 137): the_reckoning/escalation_and_desperation#w10occ28, the_reckoning/escalation_and_desperation#w10occ47
+- **The Tidecallers** ×2 (lines 84, 149) [variant of the Tidecallers]: the_reckoning/escalation_and_desperation#w10occ29, the_reckoning/escalation_and_desperation#w10occ55
+- **The Ash Giants** ×2 (lines 86, 137): the_reckoning/escalation_and_desperation#w10occ31, the_reckoning/escalation_and_desperation#w10occ48
+- **the Tidecallers** ×3 (lines 86, 129, 137) [variant of The Tidecallers]: the_reckoning/escalation_and_desperation#w20occ81, the_reckoning/escalation_and_desperation#w20occ147, the_reckoning/escalation_and_desperation#w20occ156
+- **The Brajor** ×3 (lines 86, 117, 151) [variant of the Brajor]: the_reckoning/escalation_and_desperation#w10occ32, the_reckoning/escalation_and_desperation#w10occ43, the_reckoning/escalation_and_desperation#w10occ56
+- **golden ones** ×2 (lines 86, 117): the_reckoning/escalation_and_desperation#w3008, the_reckoning/escalation_and_desperation#w3008occ2
+- **uniting** ×2 (lines 88, 139): the_reckoning/escalation_and_desperation#w4927, the_reckoning/escalation_and_desperation#w4927occ2
+- **Sundering** ×4 (lines 88, 106, 109, 143) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w3810, L106, the_reckoning/escalation_and_desperation#w3810occ2, the_reckoning/escalation_and_desperation#w3810occ3
+- **large crystal formation** ×1 (lines 90): the_reckoning/escalation_and_desperation#w2123
+- **The choice** ×3 (lines 90, 147): the_reckoning/escalation_and_desperation#w10occ38, the_reckoning/escalation_and_desperation#w10occ40, the_reckoning/escalation_and_desperation#w10occ54
+- **The Broken Compass** ×1 (lines 96) [capitalised mid-sentence, variant of the broken compass]: the_reckoning/escalation_and_desperation#w10occ41
+- **Year 10,548** ×1 (lines 98): the_reckoning/escalation_and_desperation#w2972occ3
+- **Month 2** ×1 (lines 98) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w2974occ3
+- **Day 7** ×1 (lines 98) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w1841occ3
+- **scene 011.3** ×1 (lines 100): L100
+- **the broken compass** ×1 (lines 100) [variant of The Broken Compass]: L100
+- **alliance with the brajor** ×1 (lines 100): L100
+- **The Cradle of Tides** ×1 (lines 103): L103
+- **Ison Reef** ×3 (lines 103, 111, 145) [capitalised mid-sentence]: L103, the_reckoning/escalation_and_desperation#w4940, the_reckoning/escalation_and_desperation#w4940occ2
+- **Abyssal Grotto** ×3 (lines 103, 121, 129) [capitalised mid-sentence]: L103, the_reckoning/escalation_and_desperation#w4967, the_reckoning/escalation_and_desperation#w4967occ2
+- **Torhh** ×12 (lines 105, 106, 111, 117, 119, 125, 129, 131, 135, 139, 143) [capitalised mid-sentence]: L105, L106, L106, the_reckoning/escalation_and_desperation#w1711occ2, the_reckoning/escalation_and_desperation#w1711occ3, the_reckoning/escalation_and_desperation#w1711occ4 …
+- **Pazuzu** ×8 (lines 105, 106, 115, 123, 133, 137, 141, 151) [capitalised mid-sentence]: L105, L106, the_reckoning/escalation_and_desperation#w3236, the_reckoning/escalation_and_desperation#w3236occ2, the_reckoning/escalation_and_desperation#w3236occ3, the_reckoning/escalation_and_desperation#w3236occ4 …
+- **Brajor scout** ×1 (lines 105): L105
+- **scout** ×4 (lines 105, 106, 127, 145): L105, L106, the_reckoning/escalation_and_desperation#w4991, the_reckoning/escalation_and_desperation#w4991occ2
+- **Brajor pod** ×1 (lines 105): L105
+- **drifting Brajor** ×1 (lines 106): L106
+- **Anunnaki's failed creations** ×1 (lines 106): L106
+- **the Sundering** ×3 (lines 106, 109, 143): L106, the_reckoning/escalation_and_desperation#w20occ89, the_reckoning/escalation_and_desperation#w20occ169
+- **scene 011.2** ×1 (lines 107): L107
+- **chapter 012** ×1 (lines 107): L107
+- **Discovery of the glitched Brajor programming** ×1 (lines 109): the_reckoning/escalation_and_desperation#w4935
+- **Torhh's decision** ×1 (lines 109): the_reckoning/escalation_and_desperation#w1711
+- **heal the Sundering** ×1 (lines 109): the_reckoning/escalation_and_desperation#w3673
+- **ancient beyond measure** ×1 (lines 111): the_reckoning/escalation_and_desperation#w821occ4
+- **living relic** ×1 (lines 111): the_reckoning/escalation_and_desperation#w470occ3
+- **Ages of the Garden** ×1 (lines 111): the_reckoning/escalation_and_desperation#w4939
+- **the First Coming** ×3 (lines 111, 125, 141): the_reckoning/escalation_and_desperation#w20occ93, the_reckoning/escalation_and_desperation#w20occ132, the_reckoning/escalation_and_desperation#w20occ164
+- **First Coming** ×3 (lines 111, 125, 141) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w1678, the_reckoning/escalation_and_desperation#w1678occ2, the_reckoning/escalation_and_desperation#w1678occ3
+- **the Ison Reef** ×2 (lines 111, 145): the_reckoning/escalation_and_desperation#w20occ96, the_reckoning/escalation_and_desperation#w20occ174
+- **Anunnaki manufacture** ×1 (lines 113): the_reckoning/escalation_and_desperation#w2976occ6
+- **too-perfect symmetry** ×1 (lines 113): the_reckoning/escalation_and_desperation#w2041occ2
+- **consciousness-signatures** ×1 (lines 113): the_reckoning/escalation_and_desperation#w30occ5
+- **artificial genesis** ×1 (lines 113): the_reckoning/escalation_and_desperation#w3780
+- **purposeful, un-natural grace** ×1 (lines 113): the_reckoning/escalation_and_desperation#w4945
+- **pale skin** ×1 (lines 113): the_reckoning/escalation_and_desperation#w4951
+- **dappled light** ×1 (lines 113): the_reckoning/escalation_and_desperation#w4952
+- **multifaceted eyes** ×1 (lines 115): the_reckoning/escalation_and_desperation#w4957
+- **data streams** ×1 (lines 115): the_reckoning/escalation_and_desperation#w1804occ5
+- **ancient Igigi** ×1 (lines 115): the_reckoning/escalation_and_desperation#w821occ5
+- **creature-craft** ×1 (lines 117): the_reckoning/escalation_and_desperation#w563occ2
+- **emergent autonomy** ×1 (lines 117): the_reckoning/escalation_and_desperation#w4963
+- **consciousness-touch** ×1 (lines 119): the_reckoning/escalation_and_desperation#w30occ7
+- **open-palmed gesture** ×1 (lines 119): the_reckoning/escalation_and_desperation#w4455occ2
+- **reciprocal curiosity** ×1 (lines 121): the_reckoning/escalation_and_desperation#w4965
+- **data-packet** ×1 (lines 121): the_reckoning/escalation_and_desperation#w1804occ6
+- **plankton-rich water** ×1 (lines 121): the_reckoning/escalation_and_desperation#w4969
+- **successful hunt** ×1 (lines 121): the_reckoning/escalation_and_desperation#w1467
+- **mathematical mind** ×1 (lines 123): the_reckoning/escalation_and_desperation#w590
+- **patterns** ×2 (lines 123, 133): the_reckoning/escalation_and_desperation#w97, the_reckoning/escalation_and_desperation#w97occ2
+- **sensory data** ×1 (lines 123): the_reckoning/escalation_and_desperation#w1038
+- **psychological pressure asset** ×1 (lines 123): the_reckoning/escalation_and_desperation#w3809occ2
+- **Anunnaki's reach** ×1 (lines 123): the_reckoning/escalation_and_desperation#w2976occ8
+- **Korin Pearlwalker** ×1 (lines 127) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w4993
+- **impressions** ×1 (lines 129): the_reckoning/escalation_and_desperation#w891
+- **underwater caves** ×1 (lines 129): the_reckoning/escalation_and_desperation#w4998
+- **Saltspire Lighthouse** ×1 (lines 129) [capitalised mid-sentence]: the_reckoning/escalation_and_desperation#w5000
+- **The Queen's logic** ×1 (lines 133): the_reckoning/escalation_and_desperation#w10occ46
+- **A tool** ×1 (lines 133): the_reckoning/escalation_and_desperation#w233occ3
+- **A place** ×1 (lines 135): the_reckoning/escalation_and_desperation#w233occ4
+- **the desperate resistance** ×1 (lines 135): the_reckoning/escalation_and_desperation#w20occ155
+- **The desert clans** ×1 (lines 137): the_reckoning/escalation_and_desperation#w10occ49
+- **hoarding** ×2 (lines 137, 139): the_reckoning/escalation_and_desperation#w5016, the_reckoning/escalation_and_desperation#w5016occ2
+- **a potential weapon** ×1 (lines 137): the_reckoning/escalation_and_desperation#w27occ92
+- **war** ×1 (lines 137): the_reckoning/escalation_and_desperation#w4695
+- **a bridge** ×1 (lines 139): the_reckoning/escalation_and_desperation#w27occ93
+- **a wall** ×1 (lines 139): the_reckoning/escalation_and_desperation#w27occ94
+- **the Crucible of the Anunnaki** ×1 (lines 139): the_reckoning/escalation_and_desperation#w20occ157
+- **the mountains** ×1 (lines 139): the_reckoning/escalation_and_desperation#w20occ159
+- **the deserts** ×1 (lines 139): the_reckoning/escalation_and_desperation#w20occ160
+- **bioluminescence** ×1 (lines 141): the_reckoning/escalation_and_desperation#w1655
+- **ancient calculations** ×1 (lines 141): the_reckoning/escalation_and_desperation#w821occ8
+- **the Second Coming** ×1 (lines 141): the_reckoning/escalation_and_desperation#w20occ165
+- **blood of our kin** ×1 (lines 141): the_reckoning/escalation_and_desperation#w3611
+- **The Brajor scout** ×1 (lines 145): the_reckoning/escalation_and_desperation#w10occ50
+- **the Brajor's innate connection to the water** ×1 (lines 145): the_reckoning/escalation_and_desperation#w20occ171
+- **Tidal Hunter instincts** ×1 (lines 145): the_reckoning/escalation_and_desperation#w4164
+- **vibrations** ×1 (lines 145): the_reckoning/escalation_and_desperation#w195
+- **the aquatic network** ×1 (lines 145): the_reckoning/escalation_and_desperation#w20occ173
+- **the Hallowmist mists** ×1 (lines 145): the_reckoning/escalation_and_desperation#w20occ175
+- **a whisper** ×1 (lines 145): the_reckoning/escalation_and_desperation#w27occ98
+- **Anunnaki surveillance** ×1 (lines 145): the_reckoning/escalation_and_desperation#w2976occ10
+- **The makers' command** ×1 (lines 147): the_reckoning/escalation_and_desperation#w10occ51
+- **a chain** ×1 (lines 147): the_reckoning/escalation_and_desperation#w27occ99
+- **The will to be free** ×1 (lines 147): the_reckoning/escalation_and_desperation#w10occ52
+- **the tide** ×1 (lines 147): the_reckoning/escalation_and_desperation#w20occ177
+- **The stone-kin** ×1 (lines 147): the_reckoning/escalation_and_desperation#w10occ53
+- **shelter** ×1 (lines 147): the_reckoning/escalation_and_desperation#w1734
+- **unexpected allies** ×1 (lines 149): the_reckoning/escalation_and_desperation#w403
+- **skirmishers** ×1 (lines 149): the_reckoning/escalation_and_desperation#w5031
+- **hidden paths of the reef** ×1 (lines 149): the_reckoning/escalation_and_desperation#w2715occ2
+- **the Queen's wrath** ×1 (lines 151): the_reckoning/escalation_and_desperation#w20occ183
+- **the skepticism of the other Giant tribes** ×1 (lines 151): the_reckoning/escalation_and_desperation#w20occ184
+- **terrifying, desperate measures** ×1 (lines 151): the_reckoning/escalation_and_desperation#w4868occ2
+- **the summoning of the Nephilim** ×1 (lines 151): the_reckoning/escalation_and_desperation#w20occ187
+- **a chance for unity** ×1 (lines 151): the_reckoning/escalation_and_desperation#w27occ101
+- **trust** ×1 (lines 151): the_reckoning/escalation_and_desperation#w1582
+- **end of chapter 011-escalation and desperation** ×1 (lines 153): the_reckoning/escalation_and_desperation#w1091occ2
+
+## Not found in the cited line (kept for review)
+
+- L35: authorization
+- L35: desert deployment
+- L35: target
+- L35: oasis clans
+- L35: southern expanse
+- L35: minimal oversight protocols
+- L35: leashing
+- L35: rage
+- L35: autonomy
+- L35: chaotic
+- L35: purpose
+- L35: demonstrate
+- L35: mistakes
+- L35: break them
+- L39: demand
+- L45: 
+- L55: time: year 10,543, month 8, day 19
+- L66: the thought
+- L72: the sandstone monolith
+- L80: the kha-touch
+- L88: the Ash Giants
+- L88: the Brajor
+- L88: the golden ones
+- L92: pride
+- L94: 
+- L113: Ison Reef
+- L113: deep channels
+- L115: psychic violence
+- L115: Dregans
+- L115: Gruulith
+- L117: stone
+- L123: Saltspire Lighthouse
+- L125: continental shelves
+- L131: Sundering
+- L143: coordination
+- L145: a pod
+- L147: a storm
+- L149: the Cradle of Tides

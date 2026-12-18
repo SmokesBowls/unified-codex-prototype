@@ -1,0 +1,476 @@
+---
+chapter_number: '021'
+chapter: sage_saga/the_first_lesson
+index_kind: objects
+source: book_04_sage_saga/021_the_first_lesson.md
+source_sha256: 371cd67280af372e019e1196c6e87ff656e7bd0c32d9c36b8555c6875a7ed4b8
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/the_first_lesson
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene meta** ×4 (lines 8, 92, 138, 227): L8, L92, L138, L227
+- **location: Crystalline Sanctuary** ×2 (lines 9, 93): sage_saga/the_first_lesson#w5048, sage_saga/the_first_lesson#w5048occ3
+- **partnership** ×16 (lines 10, 12, 13, 17, 19, 24, 36, 77, 104, 121, 163, 238, 240, 248, 251, 257): sage_saga/the_first_lesson#w3560, sage_saga/the_first_lesson#w3560occ2, sage_saga/the_first_lesson#w3560occ3, sage_saga/the_first_lesson#w3560occ4, sage_saga/the_first_lesson#w3560occ5, sage_saga/the_first_lesson#w3560occ6 …
+- **participants: The Sage** ×4 (lines 11, 95, 141, 230): sage_saga/the_first_lesson#w6117, sage_saga/the_first_lesson#w6117occ3, sage_saga/the_first_lesson#w6117occ6, sage_saga/the_first_lesson#w6117occ9
+- **The Sage** ×17 (lines 11, 18, 23, 31, 49, 53, 58, 75, 95, 104, 141, 150, 185, 194, 230, 238, 257) [capitalised mid-sentence, variant of the Sage]: sage_saga/the_first_lesson#w10, sage_saga/the_first_lesson#w10occ2, sage_saga/the_first_lesson#w10occ7, sage_saga/the_first_lesson#w10occ11, sage_saga/the_first_lesson#w10occ15, sage_saga/the_first_lesson#w10occ16 …
+- **Sage** ×60 (lines 11, 12, 15, 18, 20, 23, 26, 27, 28, 31, 34, 36, 49, 50, 53, 58, 60, 62, 64, 65, 68, 71, 75, 77, 81, 95, 104, 113, 117, 118, 122, 126, 128, 141, 142, 149, 150, 158, 161, 165, 171, 185, 194, 196, 201, 204, 211, 214, 216, 230, 231, 238, 243, 246, 249, 252, 254, 257, 259) [capitalised mid-sentence]: sage_saga/the_first_lesson#w5627, sage_saga/the_first_lesson#w5627occ2, sage_saga/the_first_lesson#w5627occ3, sage_saga/the_first_lesson#w5627occ4, sage_saga/the_first_lesson#w5627occ5, sage_saga/the_first_lesson#w5627occ6 …
+- **Torrhen** ×56 (lines 11, 12, 15, 19, 20, 22, 24, 26, 33, 35, 38, 49, 53, 58, 60, 63, 64, 67, 69, 72, 76, 79, 82, 95, 105, 106, 116, 117, 123, 127, 141, 142, 149, 151, 152, 159, 162, 167, 172, 185, 202, 205, 212, 214, 215, 230, 231, 238, 240, 244, 247, 250, 253, 255, 257, 260) [capitalised mid-sentence]: sage_saga/the_first_lesson#w5046, sage_saga/the_first_lesson#w5046occ2, sage_saga/the_first_lesson#w5046occ3, sage_saga/the_first_lesson#w5046occ5, sage_saga/the_first_lesson#w5046occ6, sage_saga/the_first_lesson#w5046occ7 …
+- **the Sage** ×43 (lines 12, 15, 20, 26, 27, 28, 34, 36, 50, 60, 62, 64, 65, 68, 71, 77, 81, 113, 117, 118, 122, 126, 128, 142, 149, 158, 161, 165, 171, 196, 201, 204, 211, 214, 216, 231, 243, 246, 249, 252, 254, 259) [variant of The Sage]: sage_saga/the_first_lesson#w20occ2, sage_saga/the_first_lesson#w20occ4, sage_saga/the_first_lesson#w20occ7, sage_saga/the_first_lesson#w20occ13, sage_saga/the_first_lesson#w20occ22, sage_saga/the_first_lesson#w20occ24 …
+- **First Tongue** ×28 (lines 12, 15, 22, 27, 35, 48, 50, 58, 60, 67, 80, 96, 99, 103, 113, 124, 125, 128, 142, 145, 194, 198, 234, 238, 239, 262, 267) [capitalised mid-sentence]: sage_saga/the_first_lesson#w1678, sage_saga/the_first_lesson#w1678occ2, sage_saga/the_first_lesson#w1678occ3, sage_saga/the_first_lesson#w1678occ4, sage_saga/the_first_lesson#w1678occ5, sage_saga/the_first_lesson#w1678occ7 …
+- **reality** ×51 (lines 12, 19, 22, 27, 30, 33, 35, 36, 50, 57, 58, 63, 67, 71, 74, 78, 107, 110, 114, 118, 121, 130, 151, 152, 159, 160, 165, 169, 199, 210, 231, 234, 238, 239, 240, 241, 242, 244, 245, 246, 253, 259, 263, 266) [variant of Reality]: sage_saga/the_first_lesson#w62, sage_saga/the_first_lesson#w62occ2, sage_saga/the_first_lesson#w62occ3, sage_saga/the_first_lesson#w62occ4, sage_saga/the_first_lesson#w62occ5, sage_saga/the_first_lesson#w62occ6 …
+- **ahhhh** ×6 (lines 12, 28, 59, 63, 118, 120): sage_saga/the_first_lesson#w6450, sage_saga/the_first_lesson#w6450occ2, sage_saga/the_first_lesson#w6450occ3, sage_saga/the_first_lesson#w6450occ4, sage_saga/the_first_lesson#w6450occ5, sage_saga/the_first_lesson#w6450occ6
+- **ohhhh** ×5 (lines 12, 30, 59, 63, 120): sage_saga/the_first_lesson#w6451, sage_saga/the_first_lesson#w6451occ2, sage_saga/the_first_lesson#w6451occ3, sage_saga/the_first_lesson#w6451occ4, sage_saga/the_first_lesson#w6451occ5
+- **uhhhhh** ×3 (lines 12, 32, 63): sage_saga/the_first_lesson#w6452, sage_saga/the_first_lesson#w6452occ2, sage_saga/the_first_lesson#w6452occ3
+- **awareness** ×74 (lines 12, 19, 20, 21, 23, 26, 28, 29, 30, 32, 33, 35, 36, 38, 57, 59, 65, 69, 70, 74, 75, 77, 103, 105, 107, 108, 109, 110, 113, 114, 116, 118, 120, 121, 122, 126, 129, 151, 154, 156, 158, 159, 160, 161, 163, 165, 169, 171, 195, 197, 198, 199, 207, 210, 212, 213, 218, 239, 240, 242, 246, 247, 249, 255, 256, 258, 259, 261, 262, 264, 267): sage_saga/the_first_lesson#w83, sage_saga/the_first_lesson#w83occ2, sage_saga/the_first_lesson#w83occ3, sage_saga/the_first_lesson#w83occ4, sage_saga/the_first_lesson#w83occ5, sage_saga/the_first_lesson#w83occ6 …
+- **harmony** ×8 (lines 12, 35, 106, 113, 165, 198, 205, 210): sage_saga/the_first_lesson#w720, sage_saga/the_first_lesson#w720occ2, sage_saga/the_first_lesson#w720occ3, sage_saga/the_first_lesson#w720occ4, sage_saga/the_first_lesson#w720occ5, sage_saga/the_first_lesson#w720occ6 …
+- **presentation: cutscene** ×6 (lines 14, 52, 98, 144, 188, 233): sage_saga/the_first_lesson#w2463, sage_saga/the_first_lesson#w2463occ2, sage_saga/the_first_lesson#w2463occ3, sage_saga/the_first_lesson#w2463occ4, sage_saga/the_first_lesson#w2463occ5, sage_saga/the_first_lesson#w2463occ6
+- **cutscene** ×9 (lines 14, 15, 52, 98, 144, 145, 188, 233, 234): sage_saga/the_first_lesson#w2827, sage_saga/the_first_lesson#w2827occ2, sage_saga/the_first_lesson#w2827occ3, sage_saga/the_first_lesson#w2827occ5, sage_saga/the_first_lesson#w2827occ7, sage_saga/the_first_lesson#w2827occ8 …
+- **frequencies** ×30 (lines 15, 22, 26, 29, 31, 33, 50, 57, 58, 60, 65, 67, 75, 76, 107, 108, 111, 116, 117, 122, 127, 145, 155, 157, 162, 163, 195, 207, 211, 255): sage_saga/the_first_lesson#w113, sage_saga/the_first_lesson#w113occ2, sage_saga/the_first_lesson#w113occ3, sage_saga/the_first_lesson#w113occ4, sage_saga/the_first_lesson#w113occ5, sage_saga/the_first_lesson#w113occ6 …
+- **harmonic recognition** ×2 (lines 15, 196): sage_saga/the_first_lesson#w112occ2, sage_saga/the_first_lesson#w112occ46
+- **recognition** ×41 (lines 15, 28, 30, 34, 36, 37, 61, 63, 65, 66, 73, 74, 76, 77, 79, 118, 120, 149, 154, 161, 162, 163, 164, 166, 167, 168, 195, 196, 209, 218, 240, 249, 253, 256, 266): sage_saga/the_first_lesson#w89, sage_saga/the_first_lesson#w89occ2, sage_saga/the_first_lesson#w89occ3, sage_saga/the_first_lesson#w89occ4, sage_saga/the_first_lesson#w89occ5, sage_saga/the_first_lesson#w89occ6 …
+- **Torrhen's massive form** ×1 (lines 18): sage_saga/the_first_lesson#w5046occ4
+- **sanctuary** ×13 (lines 18, 38, 57, 64, 73, 83, 104, 107, 128, 166, 167, 248, 261): sage_saga/the_first_lesson#w4884, sage_saga/the_first_lesson#w4884occ2, sage_saga/the_first_lesson#w4884occ3, sage_saga/the_first_lesson#w4884occ4, sage_saga/the_first_lesson#w4884occ5, sage_saga/the_first_lesson#w4884occ6 …
+- **consciousness** ×156 (lines 18, 19, 21, 22, 23, 27, 29, 30, 32, 33, 35, 36, 37, 38, 53, 57, 58, 59, 60, 63, 65, 66, 68, 70, 71, 73, 75, 77, 78, 79, 80, 83, 103, 104, 105, 107, 108, 109, 110, 112, 113, 114, 115, 117, 118, 120, 122, 124, 125, 126, 127, 128, 129, 149, 150, 151, 152, 153, 154, 155, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 193, 194, 195, 196, 197, 198, 199, 202, 203, 204, 207, 208, 209, 210, 213, 214, 215, 218, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 252, 253, 255, 256, 258, 259, 260, 261, 262, 264, 266, 267, 269) [variant of Consciousness]: sage_saga/the_first_lesson#w30, sage_saga/the_first_lesson#w30occ2, sage_saga/the_first_lesson#w30occ3, sage_saga/the_first_lesson#w30occ4, sage_saga/the_first_lesson#w30occ5, sage_saga/the_first_lesson#w30occ7 …
+- **individual** ×62 (lines 18, 21, 26, 30, 36, 64, 69, 70, 76, 79, 103, 104, 105, 109, 112, 113, 115, 117, 118, 120, 122, 123, 125, 126, 153, 159, 162, 165, 167, 168, 194, 195, 197, 201, 202, 204, 207, 208, 209, 211, 213, 218, 238, 239, 241, 242, 243, 250, 251, 253, 259, 263, 267, 269): sage_saga/the_first_lesson#w1336, sage_saga/the_first_lesson#w1336occ2, sage_saga/the_first_lesson#w1336occ3, sage_saga/the_first_lesson#w1336occ4, sage_saga/the_first_lesson#w1336occ6, sage_saga/the_first_lesson#w1336occ7 …
+- **identity** ×30 (lines 18, 21, 26, 30, 36, 71, 79, 107, 109, 123, 154, 161, 162, 167, 194, 202, 212, 217, 218, 238, 250, 251, 254, 255, 256, 258, 259, 260): sage_saga/the_first_lesson#w986, sage_saga/the_first_lesson#w986occ2, sage_saga/the_first_lesson#w986occ3, sage_saga/the_first_lesson#w986occ4, sage_saga/the_first_lesson#w986occ5, sage_saga/the_first_lesson#w986occ6 …
+- **mathematical mind** ×7 (lines 18, 23, 29, 37, 68, 78, 161): sage_saga/the_first_lesson#w590, sage_saga/the_first_lesson#w590occ2, sage_saga/the_first_lesson#w590occ5, sage_saga/the_first_lesson#w590occ7, sage_saga/the_first_lesson#w590occ9, sage_saga/the_first_lesson#w590occ11 …
+- **mind** ×8 (lines 18, 23, 29, 37, 68, 71, 78, 161): sage_saga/the_first_lesson#w1750, sage_saga/the_first_lesson#w1750occ2, sage_saga/the_first_lesson#w1750occ3, sage_saga/the_first_lesson#w1750occ4, sage_saga/the_first_lesson#w1750occ5, sage_saga/the_first_lesson#w1750occ6 …
+- **probability** ×13 (lines 18, 68, 72, 108, 110, 114, 118, 128, 150, 206, 238, 246, 264): sage_saga/the_first_lesson#w85, sage_saga/the_first_lesson#w85occ7, sage_saga/the_first_lesson#w85occ8, sage_saga/the_first_lesson#w85occ11, sage_saga/the_first_lesson#w85occ12, sage_saga/the_first_lesson#w85occ13 …
+- **presence** ×10 (lines 19, 28, 123, 167, 202, 207, 212, 240, 250, 260): sage_saga/the_first_lesson#w863, sage_saga/the_first_lesson#w863occ2, sage_saga/the_first_lesson#w863occ3, sage_saga/the_first_lesson#w863occ4, sage_saga/the_first_lesson#w863occ5, sage_saga/the_first_lesson#w863occ6 …
+- **forces** ×13 (lines 19, 35, 67, 70, 78, 79, 121, 154, 156, 161, 162, 259): sage_saga/the_first_lesson#w476, sage_saga/the_first_lesson#w476occ2, sage_saga/the_first_lesson#w476occ3, sage_saga/the_first_lesson#w476occ4, sage_saga/the_first_lesson#w476occ5, sage_saga/the_first_lesson#w476occ6 …
+- **harmonics** ×6 (lines 21, 69, 123, 130, 218, 262): sage_saga/the_first_lesson#w998, sage_saga/the_first_lesson#w998occ2, sage_saga/the_first_lesson#w998occ3, sage_saga/the_first_lesson#w998occ4, sage_saga/the_first_lesson#w998occ5, sage_saga/the_first_lesson#w998occ6
+- **probability space** ×2 (lines 21, 239): sage_saga/the_first_lesson#w85occ2, sage_saga/the_first_lesson#w85occ22
+- **quantum channels** ×1 (lines 21): sage_saga/the_first_lesson#w150
+- **universal** ×15 (lines 21, 30, 79, 105, 113, 120, 121, 125, 168, 204, 207, 245, 250, 255, 269): sage_saga/the_first_lesson#w6105, sage_saga/the_first_lesson#w6105occ2, sage_saga/the_first_lesson#w6105occ6, sage_saga/the_first_lesson#w6105occ7, sage_saga/the_first_lesson#w6105occ8, sage_saga/the_first_lesson#w6105occ9 …
+- **The First Tongue** ×6 (lines 22, 27, 35, 173, 262, 267): sage_saga/the_first_lesson#w10occ4, sage_saga/the_first_lesson#w10occ9, sage_saga/the_first_lesson#w10occ12, sage_saga/the_first_lesson#w10occ54, sage_saga/the_first_lesson#w10occ86, sage_saga/the_first_lesson#w10occ94
+- **harmonic frequencies** ×8 (lines 22, 31, 50, 57, 107, 111, 127, 195): sage_saga/the_first_lesson#w112occ3, sage_saga/the_first_lesson#w112occ7, sage_saga/the_first_lesson#w112occ9, sage_saga/the_first_lesson#w112occ10, sage_saga/the_first_lesson#w112occ23, sage_saga/the_first_lesson#w112occ25 …
+- **existence** ×33 (lines 23, 25, 28, 30, 35, 63, 66, 67, 71, 75, 77, 78, 110, 118, 121, 122, 130, 159, 161, 171, 173, 199, 207, 210, 218, 238, 240, 242, 245, 246, 262, 264): sage_saga/the_first_lesson#w377, sage_saga/the_first_lesson#w377occ2, sage_saga/the_first_lesson#w377occ3, sage_saga/the_first_lesson#w377occ4, sage_saga/the_first_lesson#w377occ5, sage_saga/the_first_lesson#w377occ6 …
+- **synthesis** ×51 (lines 24, 60, 61, 76, 79, 81, 103, 105, 108, 111, 113, 114, 115, 116, 117, 120, 121, 125, 126, 127, 150, 151, 154, 156, 160, 164, 193, 196, 200, 204, 207, 208, 210, 214, 238, 239, 240, 243, 246, 248, 251, 253, 256, 258, 259, 260, 262, 264, 266, 267) [variant of Synthesis]: sage_saga/the_first_lesson#w5749, sage_saga/the_first_lesson#w5749occ2, sage_saga/the_first_lesson#w5749occ3, sage_saga/the_first_lesson#w5749occ4, sage_saga/the_first_lesson#w5749occ5, sage_saga/the_first_lesson#w5749occ6 …
+- **consciousness-crafting** ×2 (lines 24, 257): sage_saga/the_first_lesson#w30occ6, sage_saga/the_first_lesson#w30occ159
+- **principles** ×35 (lines 24, 37, 58, 59, 63, 66, 71, 75, 80, 112, 115, 124, 125, 126, 150, 153, 158, 193, 194, 196, 198, 213, 215, 216, 231, 238, 239, 241, 243, 245, 248, 258, 261, 263): sage_saga/the_first_lesson#w3863, sage_saga/the_first_lesson#w3863occ2, sage_saga/the_first_lesson#w3863occ3, sage_saga/the_first_lesson#w3863occ4, sage_saga/the_first_lesson#w3863occ5, sage_saga/the_first_lesson#w3863occ6 …
+- **systematic analysis** ×3 (lines 24, 108, 204): sage_saga/the_first_lesson#w4474, sage_saga/the_first_lesson#w4474occ4, sage_saga/the_first_lesson#w4474occ10
+- **mathematical precision** ×4 (lines 24, 31, 194, 257) [variant of Mathematical precision]: sage_saga/the_first_lesson#w590occ3, sage_saga/the_first_lesson#w590occ6, sage_saga/the_first_lesson#w590occ18, sage_saga/the_first_lesson#w590occ23
+- **precision** ×14 (lines 24, 31, 74, 79, 108, 109, 115, 194, 195, 196, 198, 199, 208, 257): sage_saga/the_first_lesson#w153, sage_saga/the_first_lesson#w153occ2, sage_saga/the_first_lesson#w153occ3, sage_saga/the_first_lesson#w153occ4, sage_saga/the_first_lesson#w153occ5, sage_saga/the_first_lesson#w153occ6 …
+- **mystical wisdom** ×3 (lines 24, 194, 257): sage_saga/the_first_lesson#w5912, sage_saga/the_first_lesson#w5912occ4, sage_saga/the_first_lesson#w5912occ7
+- **wisdom** ×38 (lines 24, 60, 69, 79, 104, 106, 113, 116, 123, 125, 127, 152, 153, 172, 193, 194, 198, 200, 201, 202, 205, 212, 215, 219, 240, 244, 250, 251, 253, 255, 256, 257, 258, 259, 269): sage_saga/the_first_lesson#w3432, sage_saga/the_first_lesson#w3432occ2, sage_saga/the_first_lesson#w3432occ3, sage_saga/the_first_lesson#w3432occ4, sage_saga/the_first_lesson#w3432occ6, sage_saga/the_first_lesson#w3432occ7 …
+- **integration** ×5 (lines 24, 106, 122, 211, 253): sage_saga/the_first_lesson#w1817, sage_saga/the_first_lesson#w1817occ2, sage_saga/the_first_lesson#w1817occ3, sage_saga/the_first_lesson#w1817occ4, sage_saga/the_first_lesson#w1817occ5
+- **transcendence** ×30 (lines 25, 113, 122, 123, 125, 159, 162, 166, 193, 196, 202, 204, 212, 213, 215, 217, 242, 244, 245, 251, 254, 256, 258, 260, 261, 264, 266): sage_saga/the_first_lesson#w5926, sage_saga/the_first_lesson#w5926occ2, sage_saga/the_first_lesson#w5926occ3, sage_saga/the_first_lesson#w5926occ4, sage_saga/the_first_lesson#w5926occ5, sage_saga/the_first_lesson#w5926occ6 …
+- **harmonic resonance** ×2 (lines 27, 75): sage_saga/the_first_lesson#w112occ4, sage_saga/the_first_lesson#w112occ19
+- **meaning** ×1 (lines 27): sage_saga/the_first_lesson#w1131
+- **sound** ×5 (lines 28, 33, 72, 118, 205): sage_saga/the_first_lesson#w567, sage_saga/the_first_lesson#w567occ2, sage_saga/the_first_lesson#w567occ3, sage_saga/the_first_lesson#w567occ4, sage_saga/the_first_lesson#w567occ5
+- **fundamental truth** ×1 (lines 29): sage_saga/the_first_lesson#w755occ4
+- **vibration** ×2 (lines 29, 33): sage_saga/the_first_lesson#w1473, sage_saga/the_first_lesson#w1473occ2
+- **logical frameworks** ×2 (lines 29, 195): sage_saga/the_first_lesson#w3685occ3, sage_saga/the_first_lesson#w3685occ8
+- **organize experience** ×2 (lines 29, 161): sage_saga/the_first_lesson#w3384, sage_saga/the_first_lesson#w3384occ2
+- **harmonic space** ×2 (lines 30, 62): sage_saga/the_first_lesson#w112occ6, sage_saga/the_first_lesson#w112occ15
+- **equations** ×1 (lines 31): sage_saga/the_first_lesson#w3454
+- **individual consciousness** ×3 (lines 32, 255, 258): sage_saga/the_first_lesson#w1336occ5, sage_saga/the_first_lesson#w1336occ84, sage_saga/the_first_lesson#w1336occ87
+- **universal awareness** ×2 (lines 32, 255): sage_saga/the_first_lesson#w6105occ3, sage_saga/the_first_lesson#w6105occ25
+- **distinctiveness** ×10 (lines 32, 109, 113, 117, 120, 163, 217, 251, 255, 267): sage_saga/the_first_lesson#w6465, sage_saga/the_first_lesson#w6465occ2, sage_saga/the_first_lesson#w6465occ3, sage_saga/the_first_lesson#w6465occ4, sage_saga/the_first_lesson#w6465occ5, sage_saga/the_first_lesson#w6465occ6 …
+- **meaningful** ×6 (lines 32, 120, 163, 217, 251, 258): sage_saga/the_first_lesson#w2434, sage_saga/the_first_lesson#w2434occ2, sage_saga/the_first_lesson#w2434occ3, sage_saga/the_first_lesson#w2434occ4, sage_saga/the_first_lesson#w2434occ5, sage_saga/the_first_lesson#w2434occ6
+- **Synthesis** ×8 (lines 32, 50, 95, 109, 115, 142, 185, 198) [capitalised mid-sentence, variant of synthesis]: sage_saga/the_first_lesson#w6250, sage_saga/the_first_lesson#w6250occ2, sage_saga/the_first_lesson#w6250occ3, sage_saga/the_first_lesson#w6250occ4, sage_saga/the_first_lesson#w6250occ5, sage_saga/the_first_lesson#w6250occ6 …
+- **demonstration** ×10 (lines 33, 65, 83, 99, 115, 129, 149, 160, 169, 258): sage_saga/the_first_lesson#w1627, sage_saga/the_first_lesson#w1627occ2, sage_saga/the_first_lesson#w1627occ3, sage_saga/the_first_lesson#w1627occ4, sage_saga/the_first_lesson#w1627occ6, sage_saga/the_first_lesson#w1627occ7 …
+- **completion** ×15 (lines 33, 77, 81, 166, 184, 186, 187, 192, 203, 211, 213, 215, 251, 254, 260): sage_saga/the_first_lesson#w3757, sage_saga/the_first_lesson#w3757occ2, sage_saga/the_first_lesson#w3757occ3, sage_saga/the_first_lesson#w3757occ4, sage_saga/the_first_lesson#w3757occ5, sage_saga/the_first_lesson#w3757occ6 …
+- **Mathematics** ×1 (lines 34): sage_saga/the_first_lesson#w3456
+- **patterns** ×21 (lines 34, 38, 79, 83, 127, 149, 151, 152, 153, 154, 156, 162, 168, 207, 208, 215, 239, 244, 246, 253): sage_saga/the_first_lesson#w97, sage_saga/the_first_lesson#w97occ2, sage_saga/the_first_lesson#w97occ3, sage_saga/the_first_lesson#w97occ4, sage_saga/the_first_lesson#w97occ5, sage_saga/the_first_lesson#w97occ6 …
+- **knowledge** ×5 (lines 34, 67, 126, 214): sage_saga/the_first_lesson#w270, sage_saga/the_first_lesson#w270occ2, sage_saga/the_first_lesson#w270occ3, sage_saga/the_first_lesson#w270occ4, sage_saga/the_first_lesson#w270occ5
+- **Reality** ×3 (lines 34, 77, 243) [variant of reality]: sage_saga/the_first_lesson#w1157, sage_saga/the_first_lesson#w1157occ2, sage_saga/the_first_lesson#w1157occ3
+- **external forces** ×2 (lines 35): sage_saga/the_first_lesson#w2117, sage_saga/the_first_lesson#w2117occ2
+- **consciousness-extension techniques** ×1 (lines 36): sage_saga/the_first_lesson#w30occ14
+- **techniques** ×9 (lines 36, 37, 68, 78, 107, 114, 156, 197, 204): sage_saga/the_first_lesson#w488, sage_saga/the_first_lesson#w488occ2, sage_saga/the_first_lesson#w488occ3, sage_saga/the_first_lesson#w488occ4, sage_saga/the_first_lesson#w488occ5, sage_saga/the_first_lesson#w488occ6 …
+- **reality-manipulation abilities** ×1 (lines 36): sage_saga/the_first_lesson#w62occ10
+- **teaching** ×22 (lines 37, 50, 126, 167, 171, 172, 185, 194, 195, 199, 202, 203, 212, 214, 219, 243, 245, 249, 253, 263): sage_saga/the_first_lesson#w2026, sage_saga/the_first_lesson#w2026occ2, sage_saga/the_first_lesson#w2026occ4, sage_saga/the_first_lesson#w2026occ5, sage_saga/the_first_lesson#w2026occ7, sage_saga/the_first_lesson#w2026occ8 …
+- **First Tongue practice** ×1 (lines 37): sage_saga/the_first_lesson#w1678occ6
+- **complete** ×11 (lines 37, 67, 159, 164, 165, 168, 169, 211, 239, 263, 264): sage_saga/the_first_lesson#w2639, sage_saga/the_first_lesson#w2639occ3, sage_saga/the_first_lesson#w2639occ6, sage_saga/the_first_lesson#w2639occ7, sage_saga/the_first_lesson#w2639occ8, sage_saga/the_first_lesson#w2639occ9 …
+- **Deep Waters** ×7 (lines 38, 105, 106, 152, 202, 240, 255) [capitalised mid-sentence]: sage_saga/the_first_lesson#w4156, sage_saga/the_first_lesson#w4156occ18, sage_saga/the_first_lesson#w4156occ19, sage_saga/the_first_lesson#w4156occ23, sage_saga/the_first_lesson#w4156occ27, sage_saga/the_first_lesson#w4156occ30 …
+- **harmonic patterns** ×5 (lines 38, 149, 151, 162, 239): sage_saga/the_first_lesson#w112occ8, sage_saga/the_first_lesson#w112occ32, sage_saga/the_first_lesson#w112occ34, sage_saga/the_first_lesson#w112occ39, sage_saga/the_first_lesson#w112occ52
+- **capabilities** ×16 (lines 38, 68, 80, 104, 111, 115, 124, 158, 160, 167, 197, 200, 213, 252): sage_saga/the_first_lesson#w1740, sage_saga/the_first_lesson#w1740occ2, sage_saga/the_first_lesson#w1740occ3, sage_saga/the_first_lesson#w1740occ4, sage_saga/the_first_lesson#w1740occ5, sage_saga/the_first_lesson#w1740occ6 …
+- **Year 14,034 (Month 6)** ×1 (lines 42) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2972occ3
+- **scene 021.2 — the deep grammar** ×1 (lines 44): L44
+- **grammar** ×5 (lines 44, 66, 78, 80, 81): L44, sage_saga/the_first_lesson#w6506, sage_saga/the_first_lesson#w6506occ2, sage_saga/the_first_lesson#w6506occ3, sage_saga/the_first_lesson#w6506occ4
+- **scene meta:** ×2 (lines 46, 182): L46, L182
+- **location: Living Laboratory Sanctuary** ×1 (lines 47): sage_saga/the_first_lesson#w5048occ2
+- **time: approximately year 14,034, month 6 (six months into First Tongue studies)** ×1 (lines 48): sage_saga/the_first_lesson#w328occ2
+- **participants: The Sage, Torrhen** ×1 (lines 49): sage_saga/the_first_lesson#w6117occ2
+- **Deep Grammar** ×18 (lines 50, 53, 58, 63, 67, 71, 73, 79, 80, 94, 96, 97, 102, 103, 114, 150, 158, 267) [capitalised mid-sentence]: sage_saga/the_first_lesson#w4156occ2, sage_saga/the_first_lesson#w4156occ3, sage_saga/the_first_lesson#w4156occ4, sage_saga/the_first_lesson#w4156occ5, sage_saga/the_first_lesson#w4156occ6, sage_saga/the_first_lesson#w4156occ8 …
+- **structural harmonic frequencies ("eeeee", "iiiii", "aaaaa")** ×1 (lines 50): sage_saga/the_first_lesson#w2653
+- **consciousness-reality collaboration** ×1 (lines 50): sage_saga/the_first_lesson#w30occ19
+- **collaboration** ×40 (lines 50, 58, 68, 74, 78, 79, 80, 81, 83, 96, 99, 103, 107, 109, 112, 113, 115, 116, 121, 125, 127, 150, 151, 152, 155, 156, 158, 159, 161, 164, 168, 186, 199, 200, 203, 204, 206, 213, 248, 259): sage_saga/the_first_lesson#w4214, sage_saga/the_first_lesson#w4214occ2, sage_saga/the_first_lesson#w4214occ3, sage_saga/the_first_lesson#w4214occ4, sage_saga/the_first_lesson#w4214occ5, sage_saga/the_first_lesson#w4214occ6 …
+- **four-stage teaching curriculum (Foundation, Development, Synthesis, Collaboration)** ×1 (lines 50): sage_saga/the_first_lesson#w296
+- **Foundation** ×2 (lines 50, 81) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2805, sage_saga/the_first_lesson#w2805occ2
+- **First Tongue studies** ×3 (lines 51, 56, 159): sage_saga/the_first_lesson#w1678occ9, sage_saga/the_first_lesson#w1678occ10, sage_saga/the_first_lesson#w1678occ31
+- **cutscene purpose: The Sage and Torrhen codify Deep Grammar and structure the four-stage consciousness evolution curriculum.** ×1 (lines 53): sage_saga/the_first_lesson#w2827occ4
+- **structure** ×4 (lines 53, 152, 239, 261): sage_saga/the_first_lesson#w1594, sage_saga/the_first_lesson#w1594occ2, sage_saga/the_first_lesson#w1594occ3, sage_saga/the_first_lesson#w1594occ5
+- **evolution** ×52 (lines 53, 68, 77, 78, 81, 83, 103, 113, 115, 122, 125, 126, 128, 151, 153, 164, 165, 168, 170, 173, 193, 198, 201, 202, 203, 211, 213, 214, 215, 217, 241, 243, 244, 245, 247, 248, 249, 250, 251, 253, 255, 258, 260, 261, 262, 264, 268): sage_saga/the_first_lesson#w2403, sage_saga/the_first_lesson#w2403occ2, sage_saga/the_first_lesson#w2403occ3, sage_saga/the_first_lesson#w2403occ4, sage_saga/the_first_lesson#w2403occ5, sage_saga/the_first_lesson#w2403occ6 …
+- **SECOND MOVEMENT: THE DEEP GRAMMAR** ×1 (lines 55) [all caps]: sage_saga/the_first_lesson#w5589
+- **crystalline formations** ×3 (lines 57, 59, 73): sage_saga/the_first_lesson#w36, sage_saga/the_first_lesson#w36occ2, sage_saga/the_first_lesson#w36occ3
+- **probability matrices** ×7 (lines 57, 77, 104, 166, 196, 243, 257): sage_saga/the_first_lesson#w85occ3, sage_saga/the_first_lesson#w85occ9, sage_saga/the_first_lesson#w85occ10, sage_saga/the_first_lesson#w85occ18, sage_saga/the_first_lesson#w85occ19, sage_saga/the_first_lesson#w85occ23 …
+- **meditation posture** ×1 (lines 58): sage_saga/the_first_lesson#w2449
+- **quantum foam** ×6 (lines 58, 160, 231, 239, 240, 248): sage_saga/the_first_lesson#w150occ2, sage_saga/the_first_lesson#w150occ7, sage_saga/the_first_lesson#w150occ10, sage_saga/the_first_lesson#w150occ11, sage_saga/the_first_lesson#w150occ12, sage_saga/the_first_lesson#w150occ13
+- **harmonic sequence** ×5 (lines 59, 64, 120, 164, 166): sage_saga/the_first_lesson#w112occ11, sage_saga/the_first_lesson#w112occ16, sage_saga/the_first_lesson#w112occ29, sage_saga/the_first_lesson#w112occ41, sage_saga/the_first_lesson#w112occ42
+- **intention** ×2 (lines 59, 72): sage_saga/the_first_lesson#w582, sage_saga/the_first_lesson#w582occ2
+- **bridge** ×1 (lines 59): sage_saga/the_first_lesson#w283
+- **individual awareness** ×4 (lines 59, 156, 163, 256): sage_saga/the_first_lesson#w1336occ8, sage_saga/the_first_lesson#w1336occ38, sage_saga/the_first_lesson#w1336occ43, sage_saga/the_first_lesson#w1336occ85
+- **universal consciousness** ×2 (lines 59, 163): sage_saga/the_first_lesson#w6105occ4, sage_saga/the_first_lesson#w6105occ15
+- **probability dimensions** ×1 (lines 59): sage_saga/the_first_lesson#w85occ4
+- **architecture** ×2 (lines 59, 261): sage_saga/the_first_lesson#w1186, sage_saga/the_first_lesson#w1186occ2
+- **practical function** ×1 (lines 59): sage_saga/the_first_lesson#w1487
+- **symbolic representation** ×1 (lines 59): sage_saga/the_first_lesson#w6491
+- **geological wisdom** ×4 (lines 60, 79, 116, 215): sage_saga/the_first_lesson#w475, sage_saga/the_first_lesson#w475occ3, sage_saga/the_first_lesson#w475occ4, sage_saga/the_first_lesson#w475occ7
+- **probability changes** ×1 (lines 60): sage_saga/the_first_lesson#w85occ5
+- **harmonic relationships** ×12 (lines 60, 61, 62, 116, 150, 152, 154, 157, 163, 207, 242, 257): sage_saga/the_first_lesson#w112occ12, sage_saga/the_first_lesson#w112occ13, sage_saga/the_first_lesson#w112occ14, sage_saga/the_first_lesson#w112occ27, sage_saga/the_first_lesson#w112occ33, sage_saga/the_first_lesson#w112occ35 …
+- **Mathematical combination** ×1 (lines 61): sage_saga/the_first_lesson#w3798
+- **logical procedures** ×1 (lines 61): sage_saga/the_first_lesson#w3685occ4
+- **complex structures** ×1 (lines 61): sage_saga/the_first_lesson#w1313occ2
+- **simpler elements** ×1 (lines 61): sage_saga/the_first_lesson#w2549
+- **First Tongue synthesis** ×1 (lines 61): sage_saga/the_first_lesson#w1678occ13
+- **music** ×7 (lines 62, 106, 174, 198, 205, 267): sage_saga/the_first_lesson#w2562, sage_saga/the_first_lesson#w2562occ2, sage_saga/the_first_lesson#w2562occ3, sage_saga/the_first_lesson#w2562occ4, sage_saga/the_first_lesson#w2562occ5, sage_saga/the_first_lesson#w2562occ6 …
+- **melodies** ×2 (lines 62): sage_saga/the_first_lesson#w6500, sage_saga/the_first_lesson#w6500occ2
+- **instruments** ×1 (lines 62): sage_saga/the_first_lesson#w4513
+- **sequences** ×2 (lines 63, 65): sage_saga/the_first_lesson#w2345, sage_saga/the_first_lesson#w2345occ2
+- **probability currents** ×2 (lines 64, 252): sage_saga/the_first_lesson#w85occ6, sage_saga/the_first_lesson#w85occ25
+- **Crystal formations** ×1 (lines 64): sage_saga/the_first_lesson#w6504
+- **network** ×10 (lines 64, 158, 171, 189, 193, 196, 201, 207, 215, 245): sage_saga/the_first_lesson#w2800, sage_saga/the_first_lesson#w2800occ2, sage_saga/the_first_lesson#w2800occ3, sage_saga/the_first_lesson#w2800occ4, sage_saga/the_first_lesson#w2800occ5, sage_saga/the_first_lesson#w2800occ6 …
+- **complete grammar** ×2 (lines 66, 80): sage_saga/the_first_lesson#w2639occ2, sage_saga/the_first_lesson#w2639occ4
+- **Consciousness** ×7 (lines 67, 76, 121, 123, 201, 205, 212) [variant of consciousness]: sage_saga/the_first_lesson#w596, sage_saga/the_first_lesson#w596occ2, sage_saga/the_first_lesson#w596occ3, sage_saga/the_first_lesson#w596occ4, sage_saga/the_first_lesson#w596occ5, sage_saga/the_first_lesson#w596occ6 …
+- **convergences** ×12 (lines 68, 79, 122, 160, 170, 173, 202, 218, 243, 246, 253): sage_saga/the_first_lesson#w6132, sage_saga/the_first_lesson#w6132occ2, sage_saga/the_first_lesson#w6132occ3, sage_saga/the_first_lesson#w6132occ4, sage_saga/the_first_lesson#w6132occ5, sage_saga/the_first_lesson#w6132occ6 …
+- **Year 3,500** ×6 (lines 68, 170, 203, 243, 246, 264) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2972occ4, sage_saga/the_first_lesson#w2972occ8, sage_saga/the_first_lesson#w2972occ10, sage_saga/the_first_lesson#w2972occ13, sage_saga/the_first_lesson#w2972occ14, sage_saga/the_first_lesson#w2972occ15
+- **meditation** ×1 (lines 69): sage_saga/the_first_lesson#w2449occ2
+- **geological time** ×2 (lines 69, 257): sage_saga/the_first_lesson#w475occ2, sage_saga/the_first_lesson#w475occ10
+- **Deep Teaching** ×2 (lines 70, 84) [capitalised mid-sentence]: sage_saga/the_first_lesson#w4156occ7, sage_saga/the_first_lesson#w4156occ12
+- **matter** ×1 (lines 71): sage_saga/the_first_lesson#w1042
+- **individual identity** ×8 (lines 71, 161, 212, 217, 250, 251, 254): sage_saga/the_first_lesson#w1336occ12, sage_saga/the_first_lesson#w1336occ41, sage_saga/the_first_lesson#w1336occ61, sage_saga/the_first_lesson#w1336occ64, sage_saga/the_first_lesson#w1336occ77, sage_saga/the_first_lesson#w1336occ79 …
+- **universal existence** ×2 (lines 71, 161): sage_saga/the_first_lesson#w6105occ5, sage_saga/the_first_lesson#w6105occ14
+- **possibility** ×4 (lines 71, 72, 115, 261): sage_saga/the_first_lesson#w2419, sage_saga/the_first_lesson#w2419occ2, sage_saga/the_first_lesson#w2419occ3, sage_saga/the_first_lesson#w2419occ4
+- **actuality** ×1 (lines 71): sage_saga/the_first_lesson#w6513
+- **harmonic signatures** ×5 (lines 72, 105, 118, 128, 216): sage_saga/the_first_lesson#w112occ18, sage_saga/the_first_lesson#w112occ22, sage_saga/the_first_lesson#w112occ28, sage_saga/the_first_lesson#w112occ31, sage_saga/the_first_lesson#w112occ51
+- **potential** ×1 (lines 72): sage_saga/the_first_lesson#w40
+- **transformation** ×9 (lines 73, 157, 202, 245, 248, 251, 254, 256, 261): sage_saga/the_first_lesson#w335, sage_saga/the_first_lesson#w335occ2, sage_saga/the_first_lesson#w335occ3, sage_saga/the_first_lesson#w335occ4, sage_saga/the_first_lesson#w335occ6, sage_saga/the_first_lesson#w335occ7 …
+- **space-time** ×1 (lines 73): sage_saga/the_first_lesson#w190occ5
+- **creative principles** ×1 (lines 75): sage_saga/the_first_lesson#w5925occ3
+- **reality-creation** ×2 (lines 76, 81): sage_saga/the_first_lesson#w62occ19, sage_saga/the_first_lesson#w62occ22
+- **advanced students** ×5 (lines 78, 95, 96, 103, 149): sage_saga/the_first_lesson#w3036occ2, sage_saga/the_first_lesson#w3036occ4, sage_saga/the_first_lesson#w3036occ5, sage_saga/the_first_lesson#w3036occ6, sage_saga/the_first_lesson#w3036occ7
+- **students** ×28 (lines 78, 79, 80, 82, 95, 96, 103, 104, 107, 113, 126, 127, 128, 149, 158, 171, 180, 200, 214, 217, 229, 231, 232, 237, 246, 249, 259) [variant of Students]: sage_saga/the_first_lesson#w6000, sage_saga/the_first_lesson#w6000occ2, sage_saga/the_first_lesson#w6000occ3, sage_saga/the_first_lesson#w6000occ4, sage_saga/the_first_lesson#w6000occ5, sage_saga/the_first_lesson#w6000occ6 …
+- **developmental stages** ×3 (lines 79, 80, 195): sage_saga/the_first_lesson#w6521, sage_saga/the_first_lesson#w6521occ2, sage_saga/the_first_lesson#w6521occ5
+- **safe First Tongue collaboration** ×1 (lines 80): sage_saga/the_first_lesson#w2408
+- **synthesis capabilities** ×2 (lines 80, 158): sage_saga/the_first_lesson#w5749occ7, sage_saga/the_first_lesson#w5749occ28
+- **basic consciousness-crafting instruction** ×1 (lines 80): sage_saga/the_first_lesson#w1185occ2
+- **advanced studies** ×1 (lines 80): sage_saga/the_first_lesson#w3036occ3
+- **forces beyond their current comprehension** ×1 (lines 80): sage_saga/the_first_lesson#w476occ8
+- **development** ×16 (lines 81, 103, 125, 129, 150, 153, 158, 166, 168, 171, 194, 196, 218, 238, 239, 247): sage_saga/the_first_lesson#w2794, sage_saga/the_first_lesson#w2794occ2, sage_saga/the_first_lesson#w2794occ3, sage_saga/the_first_lesson#w2794occ4, sage_saga/the_first_lesson#w2794occ5, sage_saga/the_first_lesson#w2794occ6 …
+- **consciousness evolution** ×8 (lines 81, 211, 215, 217, 241, 244, 250, 253): sage_saga/the_first_lesson#w30occ41, sage_saga/the_first_lesson#w30occ126, sage_saga/the_first_lesson#w30occ131, sage_saga/the_first_lesson#w30occ133, sage_saga/the_first_lesson#w30occ140, sage_saga/the_first_lesson#w30occ144 …
+- **authentic participation** ×1 (lines 81): sage_saga/the_first_lesson#w6516occ3
+- **teaching curriculum** ×1 (lines 82): sage_saga/the_first_lesson#w2026occ3
+- **transcend limitations** ×1 (lines 82): sage_saga/the_first_lesson#w6208occ3
+- **wisdom rather than power** ×1 (lines 82): sage_saga/the_first_lesson#w3432occ5
+- **growth rather than control** ×1 (lines 82): sage_saga/the_first_lesson#w1997
+- **control** ×4 (lines 82, 127, 193, 248): sage_saga/the_first_lesson#w687, sage_saga/the_first_lesson#w687occ2, sage_saga/the_first_lesson#w687occ3, sage_saga/the_first_lesson#w687occ4
+- **collaboration rather than domination** ×1 (lines 82): sage_saga/the_first_lesson#w4214occ9
+- **domination** ×3 (lines 82, 83, 248): sage_saga/the_first_lesson#w1636, sage_saga/the_first_lesson#w1636occ2, sage_saga/the_first_lesson#w1636occ3
+- **aurora** ×1 (lines 83): sage_saga/the_first_lesson#w5961
+- **skies** ×1 (lines 83): sage_saga/the_first_lesson#w3554
+- **magnetic patterns** ×1 (lines 83): sage_saga/the_first_lesson#w6028
+- **planetary evolution** ×3 (lines 83, 151, 243): sage_saga/the_first_lesson#w103, sage_saga/the_first_lesson#w103occ2, sage_saga/the_first_lesson#w103occ6
+- **harmonic collaboration** ×1 (lines 83): sage_saga/the_first_lesson#w112occ20
+- **technological domination** ×1 (lines 83): sage_saga/the_first_lesson#w3007
+- **challenges** ×5 (lines 84, 105, 203, 246): sage_saga/the_first_lesson#w6193, sage_saga/the_first_lesson#w6193occ2, sage_saga/the_first_lesson#w6193occ3, sage_saga/the_first_lesson#w6193occ4, sage_saga/the_first_lesson#w6193occ5
+- **Year 14,035** ×1 (lines 88) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2972occ5
+- **scene 021.3** ×2 (lines 90, 143): L90, sage_saga/the_first_lesson#w6124occ4
+- **time: approximately year 14,035** ×1 (lines 94): sage_saga/the_first_lesson#w328occ6
+- **mastery** ×11 (lines 94, 97, 102, 158, 193, 200, 211, 231, 232, 241, 244): sage_saga/the_first_lesson#w3696, sage_saga/the_first_lesson#w3696occ2, sage_saga/the_first_lesson#w3696occ3, sage_saga/the_first_lesson#w3696occ4, sage_saga/the_first_lesson#w3696occ5, sage_saga/the_first_lesson#w3696occ6 …
+- **12 advanced students** ×2 (lines 95, 96): sage_saga/the_first_lesson#w3408, sage_saga/the_first_lesson#w3408occ2
+- **Pythagoras** ×6 (lines 95, 108, 114, 185, 195, 196) [capitalised mid-sentence]: sage_saga/the_first_lesson#w6216, sage_saga/the_first_lesson#w6216occ2, sage_saga/the_first_lesson#w6216occ3, sage_saga/the_first_lesson#w6216occ4, sage_saga/the_first_lesson#w6216occ5, sage_saga/the_first_lesson#w6216occ6
+- **temporal** ×1 (lines 95): sage_saga/the_first_lesson#w133
+- **quantum** ×6 (lines 95, 129, 172, 218, 260, 262): sage_saga/the_first_lesson#w150occ3, sage_saga/the_first_lesson#w150occ4, sage_saga/the_first_lesson#w150occ8, sage_saga/the_first_lesson#w150occ9, sage_saga/the_first_lesson#w150occ14, sage_saga/the_first_lesson#w150occ15
+- **harmonic entities** ×1 (lines 95): sage_saga/the_first_lesson#w112occ21
+- **focus: One year after mastering Deep Grammar** ×1 (lines 96): sage_saga/the_first_lesson#w2564occ3
+- **7-day Harmonic Convergence** ×2 (lines 96, 99): sage_saga/the_first_lesson#w3332, sage_saga/the_first_lesson#w3332occ2
+- **Harmonic Convergence** ×9 (lines 96, 99, 103, 124, 129, 140, 142, 143, 148) [capitalised mid-sentence]: sage_saga/the_first_lesson#w6525, sage_saga/the_first_lesson#w6525occ2, sage_saga/the_first_lesson#w6525occ3, sage_saga/the_first_lesson#w6525occ6, sage_saga/the_first_lesson#w6525occ7, sage_saga/the_first_lesson#w6525occ8 …
+- **collective First Tongue collaboration** ×2 (lines 96, 103): sage_saga/the_first_lesson#w405, sage_saga/the_first_lesson#w405occ3
+- **species boundaries** ×3 (lines 96, 106, 198): sage_saga/the_first_lesson#w1944, sage_saga/the_first_lesson#w1944occ4, sage_saga/the_first_lesson#w1944occ7
+- **continuity: 1 year after Deep Grammar mastery in scene 021.2** ×1 (lines 97): sage_saga/the_first_lesson#w5573occ3
+- **cutscene purpose: The 7-day Harmonic Convergence demonstration of collective inter-species First Tongue collaboration** ×1 (lines 99): sage_saga/the_first_lesson#w2827occ6
+- **THIRD MOVEMENT: THE HARMONIC CONVERGENCE** ×1 (lines 101) [all caps]: sage_saga/the_first_lesson#w6222
+- **One year after Deep Grammar mastery** ×1 (lines 102): sage_saga/the_first_lesson#w621occ2
+- **first group of advanced students** ×1 (lines 103): sage_saga/the_first_lesson#w70occ4
+- **demonstration of collective First Tongue collaboration** ×1 (lines 103): sage_saga/the_first_lesson#w1627occ5
+- **test whether consciousness evolution could operate on scales beyond individual development** ×1 (lines 103): sage_saga/the_first_lesson#w1060
+- **Twelve awareness-forms** ×1 (lines 103): sage_saga/the_first_lesson#w6415
+- **different species** ×2 (lines 103, 204): sage_saga/the_first_lesson#w390occ2, sage_saga/the_first_lesson#w390occ14
+- **different educational backgrounds** ×1 (lines 103): sage_saga/the_first_lesson#w390occ3
+- **different approaches to synthesis** ×3 (lines 103, 105, 117): sage_saga/the_first_lesson#w390occ4, sage_saga/the_first_lesson#w390occ5, sage_saga/the_first_lesson#w390occ9
+- **developmental stages necessary for safe participation in Deep Grammar experiments** ×1 (lines 103): sage_saga/the_first_lesson#w6521occ3
+- **central chamber** ×1 (lines 104): sage_saga/the_first_lesson#w2636
+- **dimensional barriers** ×3 (lines 104, 118, 194): sage_saga/the_first_lesson#w95, sage_saga/the_first_lesson#w95occ2, sage_saga/the_first_lesson#w95occ3
+- **physical distance** ×1 (lines 104): sage_saga/the_first_lesson#w192occ3
+- **collective wisdom** ×5 (lines 104, 125, 200, 202, 258): sage_saga/the_first_lesson#w405occ4, sage_saga/the_first_lesson#w405occ13, sage_saga/the_first_lesson#w405occ25, sage_saga/the_first_lesson#w405occ26, sage_saga/the_first_lesson#w405occ34
+- **galactic distances** ×3 (lines 105, 128, 245): sage_saga/the_first_lesson#w3018, sage_saga/the_first_lesson#w3018occ2, sage_saga/the_first_lesson#w3018occ5
+- **Integration challenges** ×1 (lines 105): sage_saga/the_first_lesson#w6240
+- **possibilities** ×15 (lines 106, 116, 121, 124, 126, 151, 166, 170, 208, 242, 246, 249, 259, 260, 266): sage_saga/the_first_lesson#w6041, sage_saga/the_first_lesson#w6041occ2, sage_saga/the_first_lesson#w6041occ3, sage_saga/the_first_lesson#w6041occ4, sage_saga/the_first_lesson#w6041occ5, sage_saga/the_first_lesson#w6041occ6 …
+- **competition** ×4 (lines 106, 198, 200, 259): sage_saga/the_first_lesson#w6422, sage_saga/the_first_lesson#w6422occ2, sage_saga/the_first_lesson#w6422occ3, sage_saga/the_first_lesson#w6422occ4
+- **shared space** ×2 (lines 107, 111): sage_saga/the_first_lesson#w509, sage_saga/the_first_lesson#w509occ2
+- **mathematical consciousness** ×5 (lines 108, 114, 150, 204, 243): sage_saga/the_first_lesson#w590occ12, sage_saga/the_first_lesson#w590occ13, sage_saga/the_first_lesson#w590occ15, sage_saga/the_first_lesson#w590occ20, sage_saga/the_first_lesson#w590occ22
+- **logical precision** ×1 (lines 108): sage_saga/the_first_lesson#w3685occ6
+- **mystical intuition** ×3 (lines 108, 153, 208): sage_saga/the_first_lesson#w5912occ2, sage_saga/the_first_lesson#w5912occ3, sage_saga/the_first_lesson#w5912occ5
+- **creative flexibility** ×1 (lines 108): sage_saga/the_first_lesson#w5925occ4
+- **Anunnaki entity Synthesis** ×1 (lines 109): sage_saga/the_first_lesson#w2976
+- **artificial consciousness** ×1 (lines 109): sage_saga/the_first_lesson#w3780
+- **original programming** ×1 (lines 109): sage_saga/the_first_lesson#w2227occ2
+- **forces larger than individual identity** ×1 (lines 109): sage_saga/the_first_lesson#w476occ9
+- **collective awareness** ×1 (lines 109): sage_saga/the_first_lesson#w405occ5
+- **individual distinctiveness** ×1 (lines 109): sage_saga/the_first_lesson#w1336occ21
+- **Temporal consciousness** ×2 (lines 110, 199): sage_saga/the_first_lesson#w6535, sage_saga/the_first_lesson#w6535occ2
+- **time-streams** ×2 (lines 110, 199): sage_saga/the_first_lesson#w328occ7, sage_saga/the_first_lesson#w328occ11
+- **Quantum awareness** ×2 (lines 110, 199): sage_saga/the_first_lesson#w6381, sage_saga/the_first_lesson#w6381occ3
+- **Harmonic consciousness** ×2 (lines 110, 199): sage_saga/the_first_lesson#w6525occ4, sage_saga/the_first_lesson#w6525occ12
+- **achievements** ×7 (lines 111, 127, 160, 207, 252, 254, 264): sage_saga/the_first_lesson#w6242, sage_saga/the_first_lesson#w6242occ2, sage_saga/the_first_lesson#w6242occ3, sage_saga/the_first_lesson#w6242occ4, sage_saga/the_first_lesson#w6242occ5, sage_saga/the_first_lesson#w6242occ6 …
+- **collective collaboration** ×1 (lines 112): sage_saga/the_first_lesson#w405occ6
+- **First Tongue principles** ×5 (lines 112, 193, 196, 231, 241): sage_saga/the_first_lesson#w1678occ20, sage_saga/the_first_lesson#w1678occ35, sage_saga/the_first_lesson#w1678occ37, sage_saga/the_first_lesson#w1678occ40, sage_saga/the_first_lesson#w1678occ44
+- **Anunnaki precision** ×2 (lines 115, 198): sage_saga/the_first_lesson#w2976occ2, sage_saga/the_first_lesson#w2976occ3
+- **First Tongue frequencies** ×4 (lines 117, 162, 163, 207): sage_saga/the_first_lesson#w1678occ22, sage_saga/the_first_lesson#w1678occ32, sage_saga/the_first_lesson#w1678occ33, sage_saga/the_first_lesson#w1678occ39
+- **fundamental frequency of consciousness** ×1 (lines 118): sage_saga/the_first_lesson#w755occ9
+- **compound frequency** ×1 (lines 119): sage_saga/the_first_lesson#w6541
+- **collective harmonic sequence** ×1 (lines 120): sage_saga/the_first_lesson#w405occ10
+- **unified** ×2 (lines 120, 269): sage_saga/the_first_lesson#w870, sage_saga/the_first_lesson#w870occ2
+- **First Tongue collaboration** ×2 (lines 121, 155): sage_saga/the_first_lesson#w1678occ23, sage_saga/the_first_lesson#w1678occ30
+- **limitation** ×14 (lines 121, 123, 156, 162, 165, 212, 247, 251, 258, 261, 267, 269): sage_saga/the_first_lesson#w345, sage_saga/the_first_lesson#w345occ2, sage_saga/the_first_lesson#w345occ3, sage_saga/the_first_lesson#w345occ4, sage_saga/the_first_lesson#w345occ5, sage_saga/the_first_lesson#w345occ6 …
+- **individual consciousness-crafting** ×1 (lines 122): sage_saga/the_first_lesson#w1336occ30
+- **stagnation** ×4 (lines 122, 242, 248, 259): sage_saga/the_first_lesson#w6542, sage_saga/the_first_lesson#w6542occ2, sage_saga/the_first_lesson#w6542occ3, sage_saga/the_first_lesson#w6542occ4
+- **civilizations** ×3 (lines 126, 241, 245): sage_saga/the_first_lesson#w2989, sage_saga/the_first_lesson#w2989occ2, sage_saga/the_first_lesson#w2989occ3
+- **Deep Grammar principles** ×1 (lines 126): sage_saga/the_first_lesson#w4156occ21
+- **growth** ×9 (lines 127, 155, 205, 242, 246, 247, 248, 259, 260): sage_saga/the_first_lesson#w1997occ2, sage_saga/the_first_lesson#w1997occ3, sage_saga/the_first_lesson#w1997occ4, sage_saga/the_first_lesson#w1997occ5, sage_saga/the_first_lesson#w1997occ6, sage_saga/the_first_lesson#w1997occ7 …
+- **quantum harmonics** ×1 (lines 130): sage_saga/the_first_lesson#w150occ5
+- **Year 14,037** ×1 (lines 134) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2972occ6
+- **scene 021.4** ×2 (lines 136, 187): L136, sage_saga/the_first_lesson#w6124occ5
+- **approximately year 14,037** ×1 (lines 140): sage_saga/the_first_lesson#w210occ4
+- **Two years after the Harmonic Convergence** ×2 (lines 142, 148): sage_saga/the_first_lesson#w215occ3, sage_saga/the_first_lesson#w215occ4
+- **3,417 frequency combinations** ×1 (lines 142): sage_saga/the_first_lesson#w3232occ2
+- **living First Tongue Codex** ×1 (lines 142): sage_saga/the_first_lesson#w470occ2
+- **Codex** ×14 (lines 142, 145, 149, 152, 153, 168, 169, 171, 173, 184, 186, 187, 192, 203) [capitalised mid-sentence]: sage_saga/the_first_lesson#w6551, sage_saga/the_first_lesson#w6551occ2, sage_saga/the_first_lesson#w6551occ3, sage_saga/the_first_lesson#w6551occ4, sage_saga/the_first_lesson#w6551occ5, sage_saga/the_first_lesson#w6551occ6 …
+- **Foundation, Development, Synthesis, Convergence Resonances** ×1 (lines 142) [capitalised mid-sentence]: sage_saga/the_first_lesson#w2805occ3
+- **Convergence Resonances** ×6 (lines 142, 157, 159, 162, 170, 267) [capitalised mid-sentence]: sage_saga/the_first_lesson#w3449occ8, sage_saga/the_first_lesson#w3449occ12, sage_saga/the_first_lesson#w3449occ15, sage_saga/the_first_lesson#w3449occ16, sage_saga/the_first_lesson#w3449occ18, sage_saga/the_first_lesson#w3449occ24
+- **master sequence "ooooo-aaaaa-uuuuu-eeeee-iiiii** ×1 (lines 142): sage_saga/the_first_lesson#w154
+- **The compilation of 3,417 frequencies into the First Tongue Codex** ×1 (lines 145): sage_saga/the_first_lesson#w10occ42
+- **discovery of the Convergence Resonance master sequence** ×1 (lines 145): sage_saga/the_first_lesson#w1600
+- **Convergence Resonance** ×9 (lines 145, 158, 164, 186, 189, 203, 209, 216) [capitalised mid-sentence]: sage_saga/the_first_lesson#w3449occ10, sage_saga/the_first_lesson#w3449occ13, sage_saga/the_first_lesson#w3449occ14, sage_saga/the_first_lesson#w3449occ17, sage_saga/the_first_lesson#w3449occ19, sage_saga/the_first_lesson#w3449occ20 …
+- **FOURTH MOVEMENT: THE FIRST TONGUE CODEX** ×1 (lines 147) [all caps]: sage_saga/the_first_lesson#w5959
+- **The Codex** ×3 (lines 149, 153, 168): sage_saga/the_first_lesson#w10occ43, sage_saga/the_first_lesson#w10occ46, sage_saga/the_first_lesson#w10occ52
+- **crystalline matrices** ×1 (lines 150): sage_saga/the_first_lesson#w36occ4
+- **quantum impressions** ×1 (lines 150): sage_saga/the_first_lesson#w150occ6
+- **First Tongue sequence** ×1 (lines 150): sage_saga/the_first_lesson#w1678occ29
+- **geological memory networks** ×1 (lines 151): sage_saga/the_first_lesson#w475occ5
+- **mathematical logic** ×1 (lines 153): sage_saga/the_first_lesson#w590occ16
+- **universal consciousness-evolution principles** ×1 (lines 153): sage_saga/the_first_lesson#w6105occ12
+- **Foundation Frequencies** ×1 (lines 154): sage_saga/the_first_lesson#w2805occ4
+- **basic harmonic relationships** ×1 (lines 154): sage_saga/the_first_lesson#w1185occ3
+- **elementary recognition patterns** ×1 (lines 154): sage_saga/the_first_lesson#w6129occ2
+- **advanced synthesis** ×3 (lines 154, 200, 207): sage_saga/the_first_lesson#w3036occ8, sage_saga/the_first_lesson#w3036occ15, sage_saga/the_first_lesson#w3036occ17
+- **Development Sequences** ×1 (lines 155): sage_saga/the_first_lesson#w6482occ3
+- **compound frequencies** ×1 (lines 155): sage_saga/the_first_lesson#w6541occ2
+- **synthesis stages** ×1 (lines 155): sage_saga/the_first_lesson#w5749occ26
+- **harmonic combinations** ×1 (lines 155): sage_saga/the_first_lesson#w112occ37
+- **individual growth** ×1 (lines 155): sage_saga/the_first_lesson#w1336occ37
+- **collective consciousness-crafting experiences** ×1 (lines 155): sage_saga/the_first_lesson#w405occ16
+- **Synthesis Harmonies** ×1 (lines 156): sage_saga/the_first_lesson#w6250occ7
+- **advanced frequency patterns** ×1 (lines 156): sage_saga/the_first_lesson#w3036occ9
+- **universal forces** ×1 (lines 156): sage_saga/the_first_lesson#w6105occ13
+- **Deep Grammar techniques** ×3 (lines 156, 197, 204): sage_saga/the_first_lesson#w4156occ24, sage_saga/the_first_lesson#w4156occ26, sage_saga/the_first_lesson#w4156occ28
+- **complete synthesis achievement** ×1 (lines 156): sage_saga/the_first_lesson#w2639occ5
+- **reality-creation processes** ×1 (lines 156): sage_saga/the_first_lesson#w62occ32
+- **most advanced harmonic relationships** ×1 (lines 157): sage_saga/the_first_lesson#w183occ6
+- **entire species** ×1 (lines 157): sage_saga/the_first_lesson#w381occ5
+- **evolutionary transitions** ×1 (lines 157): sage_saga/the_first_lesson#w526
+- **civilization** ×2 (lines 157, 193): sage_saga/the_first_lesson#w709, sage_saga/the_first_lesson#w709occ2
+- **probability calculations** ×1 (lines 158): sage_saga/the_first_lesson#w85occ17
+- **consciousness development** ×1 (lines 158): sage_saga/the_first_lesson#w30occ80
+- **educational network** ×1 (lines 158): sage_saga/the_first_lesson#w6221occ5
+- **Forty-seven advanced practitioners** ×2 (lines 158, 204): sage_saga/the_first_lesson#w2133, sage_saga/the_first_lesson#w2133occ2
+- **collective Deep Grammar collaboration** ×1 (lines 158): sage_saga/the_first_lesson#w405occ18
+- **Twelve consciousness-forms** ×1 (lines 158): sage_saga/the_first_lesson#w6415occ5
+- **teaching Convergence Resonance principles** ×1 (lines 158): sage_saga/the_first_lesson#w2026occ6
+- **geological consciousness** ×2 (lines 159, 247): sage_saga/the_first_lesson#w475occ6, sage_saga/the_first_lesson#w475occ9
+- **planetary awareness** ×3 (lines 159, 240, 247): sage_saga/the_first_lesson#w103occ3, sage_saga/the_first_lesson#w103occ5, sage_saga/the_first_lesson#w103occ7
+- **Year 3,500 convergences** ×1 (lines 160): sage_saga/the_first_lesson#w2972occ7
+- **individual consciousness capabilities** ×1 (lines 160): sage_saga/the_first_lesson#w1336occ40
+- **collective synthesis achievements** ×1 (lines 160): sage_saga/the_first_lesson#w405occ19
+- **fundamental boundaries** ×1 (lines 160): sage_saga/the_first_lesson#w755occ10
+- **relationship with reality** ×1 (lines 160): sage_saga/the_first_lesson#w884occ8
+- **consciousness education** ×1 (lines 161): sage_saga/the_first_lesson#w30occ87
+- **Students** ×4 (lines 161, 168, 196, 201) [variant of students]: sage_saga/the_first_lesson#w1976, sage_saga/the_first_lesson#w1976occ2, sage_saga/the_first_lesson#w1976occ3, sage_saga/the_first_lesson#w1976occ4
+- **synthesis between apparent opposites** ×1 (lines 161): sage_saga/the_first_lesson#w5749occ30
+- **opposites** ×2 (lines 161): sage_saga/the_first_lesson#w6185, sage_saga/the_first_lesson#w6185occ2
+- **temporary categories** ×1 (lines 161): sage_saga/the_first_lesson#w2437occ2
+- **work** ×3 (lines 163, 215, 254): sage_saga/the_first_lesson#w371, sage_saga/the_first_lesson#w371occ2, sage_saga/the_first_lesson#w371occ3
+- **individual recognition** ×1 (lines 164): sage_saga/the_first_lesson#w1336occ44
+- **universal acknowledgment** ×1 (lines 164): sage_saga/the_first_lesson#w6105occ16
+- **transcendent collaboration** ×1 (lines 164): sage_saga/the_first_lesson#w6573
+- **struggle** ×2 (lines 166, 253): sage_saga/the_first_lesson#w4020, sage_saga/the_first_lesson#w4020occ2
+- **harmonic framework** ×1 (lines 168): sage_saga/the_first_lesson#w112occ43
+- **reality-collaboration** ×1 (lines 168): sage_saga/the_first_lesson#w62occ37
+- **frequency pattern** ×1 (lines 169): sage_saga/the_first_lesson#w1015occ13
+- **harmonic relationship** ×2 (lines 169, 240): sage_saga/the_first_lesson#w112occ44, sage_saga/the_first_lesson#w112occ53
+- **consciousness-forms** ×1 (lines 171): sage_saga/the_first_lesson#w30occ105
+- **First Tongue Codex** ×1 (lines 173) [capitalised mid-sentence]: sage_saga/the_first_lesson#w1678occ34
+- **future** ×3 (lines 173, 231, 268): sage_saga/the_first_lesson#w2638, sage_saga/the_first_lesson#w2638occ2, sage_saga/the_first_lesson#w2638occ3
+- **masters** ×5 (lines 180, 217, 229, 237): L180, sage_saga/the_first_lesson#w4649, sage_saga/the_first_lesson#w4649occ2, sage_saga/the_first_lesson#w4649occ3, sage_saga/the_first_lesson#w4649occ4
+- **location: Distributed Star-System Network Centers** ×1 (lines 183): sage_saga/the_first_lesson#w5048occ6
+- **participants: The Sage, Torrhen, 47 advanced practitioners, Pythagoras, Synthesis, distributed teaching centers** ×1 (lines 185): sage_saga/the_first_lesson#w6117occ7
+- **focus: Five years after Codex completion, 47 advanced practitioners conduct a collective Convergence Resonance collaboration, achieving full independence and expanding the educational infrastructure across star systems.** ×1 (lines 186): sage_saga/the_first_lesson#w2564occ5
+- **continuity: 5 years after Codex completion in scene 021.4** ×1 (lines 187): sage_saga/the_first_lesson#w5573occ5
+- **cutscene purpose: The 47 advanced practitioners achieve breakthrough during collective Convergence Resonance, securing the network's independence.** ×1 (lines 189): sage_saga/the_first_lesson#w2827occ10
+- **FIFTH MOVEMENT: THE STUDENTS BECOME MASTERS** ×1 (lines 191) [all caps]: sage_saga/the_first_lesson#w6353
+- **Five years after the Codex completion** ×1 (lines 192): sage_saga/the_first_lesson#w2023occ2
+- **educational system** ×2 (lines 193, 245): sage_saga/the_first_lesson#w6221occ8, sage_saga/the_first_lesson#w6221occ12
+- **awareness-forms** ×2 (lines 193, 252): sage_saga/the_first_lesson#w83occ50, sage_saga/the_first_lesson#w83occ68
+- **individual mastery** ×2 (lines 193, 211): sage_saga/the_first_lesson#w1336occ48, sage_saga/the_first_lesson#w1336occ59
+- **collective service** ×1 (lines 193): sage_saga/the_first_lesson#w405occ23
+- **mathematical consciousness-forms** ×1 (lines 195): sage_saga/the_first_lesson#w590occ19
+- **Mathematical precision** ×2 (lines 196, 208) [variant of mathematical precision]: sage_saga/the_first_lesson#w3798occ2, sage_saga/the_first_lesson#w3798occ3
+- **Synthesis Center** ×1 (lines 197) [capitalised mid-sentence]: sage_saga/the_first_lesson#w6250occ9
+- **focal point** ×2 (lines 197, 248): sage_saga/the_first_lesson#w6365, sage_saga/the_first_lesson#w6365occ2
+- **distributed educational infrastructure** ×1 (lines 201): sage_saga/the_first_lesson#w82occ2
+- **distinctive** ×4 (lines 202, 240, 260, 269): sage_saga/the_first_lesson#w6595, sage_saga/the_first_lesson#w6595occ2, sage_saga/the_first_lesson#w6595occ5, sage_saga/the_first_lesson#w6595occ6
+- **recognition patterns** ×1 (lines 207): sage_saga/the_first_lesson#w89occ33
+- **Artificial and organic consciousness** ×1 (lines 208): sage_saga/the_first_lesson#w6442
+- **continued guidance** ×1 (lines 212): sage_saga/the_first_lesson#w659occ3
+- **collective consciousness evolution** ×1 (lines 213): sage_saga/the_first_lesson#w405occ31
+- **universal transcendence** ×1 (lines 213): sage_saga/the_first_lesson#w6105occ20
+- **individual power** ×1 (lines 213): sage_saga/the_first_lesson#w1336occ63
+- **preservation of existing knowledge** ×1 (lines 214): sage_saga/the_first_lesson#w4387
+- **creation of opportunities** ×1 (lines 214): sage_saga/the_first_lesson#w924occ4
+- **current understanding** ×1 (lines 214): sage_saga/the_first_lesson#w580occ15
+- **direct guidance** ×1 (lines 215): sage_saga/the_first_lesson#w647occ4
+- **collective Convergence Resonance experience** ×1 (lines 216): sage_saga/the_first_lesson#w405occ32
+- **wisdom-holders** ×2 (lines 217): sage_saga/the_first_lesson#w3432occ26, sage_saga/the_first_lesson#w3432occ27
+- **legacy** ×5 (lines 225, 231, 252, 263, 268): L225, sage_saga/the_first_lesson#w4386, sage_saga/the_first_lesson#w4386occ2, sage_saga/the_first_lesson#w4386occ3, sage_saga/the_first_lesson#w4386occ4
+- **planetary matrix** ×1 (lines 231): sage_saga/the_first_lesson#w103occ4
+- **Tran** ×3 (lines 231, 234, 252) [capitalised mid-sentence]: sage_saga/the_first_lesson#w5453, sage_saga/the_first_lesson#w5453occ2, sage_saga/the_first_lesson#w5453occ3
+- **Keen** ×3 (lines 231, 234, 252) [capitalised mid-sentence]: sage_saga/the_first_lesson#w6613, sage_saga/the_first_lesson#w6613occ2, sage_saga/the_first_lesson#w6613occ3
+- **galactic regions** ×2 (lines 238, 257): sage_saga/the_first_lesson#w3018occ4, sage_saga/the_first_lesson#w3018occ6
+- **encoding** ×3 (lines 239, 241, 263): sage_saga/the_first_lesson#w6618, sage_saga/the_first_lesson#w6618occ2, sage_saga/the_first_lesson#w6618occ3
+- **Deep Grammar relationships** ×1 (lines 239): sage_saga/the_first_lesson#w4156occ29
+- **synthesis breakthrough** ×1 (lines 242): sage_saga/the_first_lesson#w5749occ43
+- **collaborative possibilities** ×1 (lines 242): sage_saga/the_first_lesson#w6487occ4
+- **continued transcendence** ×3 (lines 242, 260, 266): sage_saga/the_first_lesson#w659occ5, sage_saga/the_first_lesson#w659occ9, sage_saga/the_first_lesson#w659occ11
+- **student** ×3 (lines 242, 262, 267): sage_saga/the_first_lesson#w5835, sage_saga/the_first_lesson#w5835occ2, sage_saga/the_first_lesson#w5835occ3
+- **teachings** ×1 (lines 242): sage_saga/the_first_lesson#w5111
+- **structure of existence** ×1 (lines 242): sage_saga/the_first_lesson#w1594occ4
+- **individual planetary evolution** ×1 (lines 243): sage_saga/the_first_lesson#w1336occ71
+- **teacher** ×3 (lines 243, 262): sage_saga/the_first_lesson#w5098, sage_saga/the_first_lesson#w5098occ2, sage_saga/the_first_lesson#w5098occ3
+- **individual teachers** ×2 (lines 244, 249): sage_saga/the_first_lesson#w1336occ73, sage_saga/the_first_lesson#w1336occ76
+- **individual achievement** ×1 (lines 244): sage_saga/the_first_lesson#w1336occ74
+- **synthesis principles** ×2 (lines 245, 261): sage_saga/the_first_lesson#w5749occ45, sage_saga/the_first_lesson#w5749occ55
+- **consciousness transcendence** ×1 (lines 245): sage_saga/the_first_lesson#w30occ147
+- **freedom** ×1 (lines 247): sage_saga/the_first_lesson#w3413
+- **individual escape** ×1 (lines 247): sage_saga/the_first_lesson#w1336occ75
+- **transcendence of limitation** ×1 (lines 247): sage_saga/the_first_lesson#w5926occ22
+- **transformation of limitation** ×1 (lines 247): sage_saga/the_first_lesson#w335occ5
+- **universal education** ×1 (lines 249): sage_saga/the_first_lesson#w6105occ22
+- **purposes** ×2 (lines 250, 254): sage_saga/the_first_lesson#w1193, sage_saga/the_first_lesson#w1193occ2
+- **personal boundary** ×1 (lines 250): sage_saga/the_first_lesson#w2107occ2
+- **distinctive wisdom** ×1 (lines 250): sage_saga/the_first_lesson#w6595occ3
+- **personality** ×3 (lines 251, 256): sage_saga/the_first_lesson#w6625, sage_saga/the_first_lesson#w6625occ2, sage_saga/the_first_lesson#w6625occ3
+- **universal wisdom** ×2 (lines 251, 256): sage_saga/the_first_lesson#w6105occ24, sage_saga/the_first_lesson#w6105occ27
+- **children** ×1 (lines 252): sage_saga/the_first_lesson#w640
+- **genetics** ×1 (lines 252): sage_saga/the_first_lesson#w5274
+- **synthesis achievements** ×1 (lines 252): sage_saga/the_first_lesson#w5749occ49
+- **effort** ×1 (lines 253): sage_saga/the_first_lesson#w1330
+- **forms of service** ×1 (lines 254): sage_saga/the_first_lesson#w456occ21
+- **droplet** ×1 (lines 255): sage_saga/the_first_lesson#w5880
+- **individual boundary** ×1 (lines 256): sage_saga/the_first_lesson#w1336occ86
+- **analytical accuracy** ×1 (lines 257): sage_saga/the_first_lesson#w1583
+- **intuitive understanding** ×1 (lines 257): sage_saga/the_first_lesson#w5910occ2
+- **universal evolution** ×1 (lines 258): sage_saga/the_first_lesson#w6105occ28
+- **distinctive awareness** ×1 (lines 258): sage_saga/the_first_lesson#w6595occ4
+- **personal identity** ×1 (lines 258): sage_saga/the_first_lesson#w2107occ3
+- **personal limitation** ×1 (lines 258): sage_saga/the_first_lesson#w2107occ4
+- **uniqueness** ×1 (lines 258): sage_saga/the_first_lesson#w6629
+- **separation** ×2 (lines 259, 262): sage_saga/the_first_lesson#w6008, sage_saga/the_first_lesson#w6008occ2
+- **final completion** ×1 (lines 260): sage_saga/the_first_lesson#w1046occ2
+- **wisdom-holder** ×2 (lines 262): sage_saga/the_first_lesson#w3432occ41, sage_saga/the_first_lesson#w3432occ42
+- **The Learning** ×1 (lines 265): sage_saga/the_first_lesson#w10occ90
+- **The Teaching** ×1 (lines 265) [capitalised mid-sentence]: sage_saga/the_first_lesson#w10occ91
+- **The Wisdom** ×1 (lines 265) [capitalised mid-sentence]: sage_saga/the_first_lesson#w10occ92
+- **The Evolution** ×1 (lines 265) [capitalised mid-sentence]: sage_saga/the_first_lesson#w10occ93
+- **transcendent** ×1 (lines 269): sage_saga/the_first_lesson#w6573occ2
+- **grounded** ×1 (lines 269): sage_saga/the_first_lesson#w6635
+- **end of chapter 021-the first lesson** ×1 (lines 271) [?]: sage_saga/the_first_lesson#w1091
+
+## Not found in the cited line (kept for review)
+
+- L19: mathematical mind
+- L19: Zephyr
+- L19: probability matrices
+- L19: permanent dissolution
+- L22: pre-linguistic harmonic language of pure reality-resonance
+- L22: ahhhh
+- L22: ohhhh
+- L22: uhhhhh
+- L23: synthesis-trained intuition
+- L25: mathematical mind
+- L26: mathematical mind
+- L27: pre-ling, harmonic frequencies
+- L29: harmonic frequencies
+- L40: 
+- L61: consciousness
+- L105: probability matrices
+- L105: dimensional barriers
+- L105: individual development
+- L106: probability
+- L106: systematic analysis
+- L106: creative flexibility
+- L111: quantum awareness
+- L111: fundamental structures
+- L111: reality
+- L111: harmonic consciousness
+- L111: sonic manipulation
+- L111: geometric understanding
+- L125: collective consciousness-crafting
+- L132: 
+- L149: crystalline matrices
+- L149: quantum impressions
+- L149: First Tongue sequence
+- L151: The Sage
+- L152: geological memory networks
+- L152: harmonic patterns
+- L157: collective consciousness-craft, frequencies
+- L158: mathematical mind
+- L160: evolution
+- L161: transcend all categorization
+- L165: probability matrices
+- L167: Codex
+- L184: time: approximately year 14,032
+- L193: teaching centers
+- L195: probability matrices
+- L204: probability matrices
+- L205: First Tongue frequencies
+- L205: recognition patterns
+- L210: recognition cycles
+- L212: continued support
+- L230: planetary matrix
+- L231: Deep Grammar relationships
+- L231: probability space
+- L231: individual memory
+- L231: species extinction
+- L231: civilizational collapse
+- L234: planetary matrix
+- L234: quantum foam
+- L237: dimensions
+- L237: probability matrices
+- L237: galactic regions
+- L237: mathematical-mystical partnership
+- L237: Torrhen
+- L238: quantum foam
+- L238: harmonic patterns
+- L240: frequencies
+- L240: harmonic relationships
+- L240: synthesis breakthroughs
+- L252: generations
+- L64: probability currents

@@ -1,0 +1,955 @@
+{
+ "chapter": "fragmented_beginning/sanctuary_to_storm",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.loc.earth": {
+   "title": "Earth",
+   "group": "Locations",
+   "note": "Locations/Earth",
+   "occurrences": [
+    {
+     "occ": "w116",
+     "line": 22,
+     "start": 3604,
+     "end": 3609,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ2",
+     "line": 28,
+     "start": 4278,
+     "end": 4283,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ3",
+     "line": 36,
+     "start": 5608,
+     "end": 5613,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ4",
+     "line": 42,
+     "start": 6463,
+     "end": 6468,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ5",
+     "line": 42,
+     "start": 6694,
+     "end": 6699,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ6",
+     "line": 58,
+     "start": 8938,
+     "end": 8943,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ7",
+     "line": 86,
+     "start": 11813,
+     "end": 11818,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ8",
+     "line": 100,
+     "start": 13534,
+     "end": 13539,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ9",
+     "line": 294,
+     "start": 33498,
+     "end": 33503,
+     "text": "Earth"
+    }
+   ],
+   "surfaces": {
+    "Earth": 9
+   }
+  },
+  "proposed.faction.anunnaki": {
+   "title": "Anunnaki",
+   "group": "Factions",
+   "note": "Factions/Anunnaki",
+   "occurrences": [
+    {
+     "occ": "w2976",
+     "line": 22,
+     "start": 3582,
+     "end": 3590,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ2",
+     "line": 98,
+     "start": 13270,
+     "end": 13278,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ3",
+     "line": 102,
+     "start": 13761,
+     "end": 13769,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ4",
+     "line": 104,
+     "start": 13872,
+     "end": 13880,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ5",
+     "line": 294,
+     "start": 33586,
+     "end": 33594,
+     "text": "Anunnaki"
+    }
+   ],
+   "surfaces": {
+    "Anunnaki": 5
+   }
+  },
+  "proposed.faction.aeon_keepers": {
+   "title": "Aeon Keepers",
+   "group": "Factions",
+   "note": "Factions/Aeon Keepers",
+   "occurrences": [
+    {
+     "occ": "w45",
+     "line": 36,
+     "start": 5649,
+     "end": 5661,
+     "text": "Aeon Keepers"
+    },
+    {
+     "occ": "w45occ2",
+     "line": 242,
+     "start": 28672,
+     "end": 28684,
+     "text": "Aeon Keepers"
+    }
+   ],
+   "surfaces": {
+    "Aeon Keepers": 2
+   }
+  }
+ },
+ "candidates": {
+  "GPT": [
+   {
+    "occ": "w17109",
+    "line": 6,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ2",
+    "line": 14,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ3",
+    "line": 16,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ4",
+    "line": 20,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ5",
+    "line": 32,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ6",
+    "line": 34,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ7",
+    "line": 34,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ8",
+    "line": 46,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ9",
+    "line": 46,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ10",
+    "line": 48,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ11",
+    "line": 56,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ12",
+    "line": 60,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ13",
+    "line": 68,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ14",
+    "line": 78,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ15",
+    "line": 82,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ16",
+    "line": 84,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ17",
+    "line": 98,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ18",
+    "line": 110,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ19",
+    "line": 114,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ20",
+    "line": 118,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ21",
+    "line": 126,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ22",
+    "line": 130,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ23",
+    "line": 140,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ24",
+    "line": 148,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ25",
+    "line": 154,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ26",
+    "line": 156,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ27",
+    "line": 166,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ28",
+    "line": 172,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ29",
+    "line": 174,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ30",
+    "line": 190,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ31",
+    "line": 194,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ32",
+    "line": 196,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ33",
+    "line": 196,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ34",
+    "line": 208,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ35",
+    "line": 212,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ36",
+    "line": 218,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ37",
+    "line": 222,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ38",
+    "line": 232,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ39",
+    "line": 236,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ40",
+    "line": 242,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ41",
+    "line": 246,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ42",
+    "line": 250,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ43",
+    "line": 254,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ44",
+    "line": 258,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ45",
+    "line": 266,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ46",
+    "line": 274,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ47",
+    "line": 280,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ48",
+    "line": 292,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17109occ49",
+    "line": 298,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ50",
+    "line": 304,
+    "sentence_initial": true
+   }
+  ],
+  "Isla": [
+   {
+    "occ": "w17249",
+    "line": 18,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ2",
+    "line": 38,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ3",
+    "line": 54,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ4",
+    "line": 72,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ5",
+    "line": 74,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ6",
+    "line": 80,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ7",
+    "line": 82,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ8",
+    "line": 102,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ9",
+    "line": 112,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ10",
+    "line": 160,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ11",
+    "line": 180,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ12",
+    "line": 182,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ13",
+    "line": 184,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ14",
+    "line": 186,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ15",
+    "line": 188,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ16",
+    "line": 202,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ17",
+    "line": 204,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ18",
+    "line": 224,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ19",
+    "line": 262,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ20",
+    "line": 270,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ21",
+    "line": 272,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ22",
+    "line": 276,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ23",
+    "line": 308,
+    "sentence_initial": false
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 160,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 178,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ3",
+    "line": 182,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ4",
+    "line": 184,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ5",
+    "line": 184,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ6",
+    "line": 188,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ7",
+    "line": 196,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ8",
+    "line": 202,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ9",
+    "line": 206,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ10",
+    "line": 208,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ11",
+    "line": 214,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ12",
+    "line": 216,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ13",
+    "line": 220,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ14",
+    "line": 226,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ15",
+    "line": 234,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ16",
+    "line": 240,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ17",
+    "line": 256,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ18",
+    "line": 260,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ19",
+    "line": 270,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ20",
+    "line": 274,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ21",
+    "line": 286,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ22",
+    "line": 290,
+    "sentence_initial": true
+   }
+  ],
+  "Rongtai": [
+   {
+    "occ": "w17130",
+    "line": 12,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ2",
+    "line": 24,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ3",
+    "line": 62,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ4",
+    "line": 66,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ5",
+    "line": 70,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ6",
+    "line": 96,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ7",
+    "line": 122,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17130occ8",
+    "line": 128,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ9",
+    "line": 136,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ10",
+    "line": 164,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ11",
+    "line": 228,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ12",
+    "line": 230,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17130occ13",
+    "line": 268,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17130occ14",
+    "line": 306,
+    "sentence_initial": false
+   }
+  ],
+  "Moros": [
+   {
+    "occ": "w19042",
+    "line": 44,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19042occ2",
+    "line": 50,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19042occ3",
+    "line": 52,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19042occ4",
+    "line": 106,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19042occ5",
+    "line": 116,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19042occ6",
+    "line": 120,
+    "sentence_initial": true
+   }
+  ],
+  "Targun": [
+   {
+    "occ": "w18768",
+    "line": 28,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18768occ2",
+    "line": 32,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18768occ3",
+    "line": 34,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w18768occ4",
+    "line": 36,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18768occ5",
+    "line": 40,
+    "sentence_initial": true
+   }
+  ],
+  "Vistrani": [
+   {
+    "occ": "w19103",
+    "line": 210,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19103occ2",
+    "line": 244,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19103occ3",
+    "line": 248,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19103occ4",
+    "line": 264,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19103occ5",
+    "line": 302,
+    "sentence_initial": true
+   }
+  ],
+  "Kavurn": [
+   {
+    "occ": "w18767",
+    "line": 6,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w18767occ2",
+    "line": 46,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w18767occ3",
+    "line": 58,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w18767occ4",
+    "line": 208,
+    "sentence_initial": false
+   }
+  ],
+  "Tidecallers": [
+   {
+    "occ": "w2692",
+    "line": 20,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ2",
+    "line": 76,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ3",
+    "line": 88,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ4",
+    "line": 100,
+    "sentence_initial": false
+   }
+  ],
+  "Sundering": [
+   {
+    "occ": "w3810",
+    "line": 38,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ2",
+    "line": 76,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ3",
+    "line": 96,
+    "sentence_initial": false
+   }
+  ],
+  "Ironwater": [
+   {
+    "occ": "w19048",
+    "line": 52,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19048occ2",
+    "line": 106,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19048occ3",
+    "line": 108,
+    "sentence_initial": false
+   }
+  ],
+  "Sylus": [
+   {
+    "occ": "w19107",
+    "line": 230,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19107occ2",
+    "line": 264,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19107occ3",
+    "line": 278,
+    "sentence_initial": false
+   }
+  ],
+  "Tran": [
+   {
+    "occ": "w5453",
+    "line": 14,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5453occ2",
+    "line": 16,
+    "sentence_initial": false
+   }
+  ],
+  "Archmage": [
+   {
+    "occ": "w19102",
+    "line": 210,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19102occ2",
+    "line": 246,
+    "sentence_initial": false
+   }
+  ],
+  "Mikas": [
+   {
+    "occ": "w14874",
+    "line": 16,
+    "sentence_initial": false
+   }
+  ],
+  "Mossbinder": [
+   {
+    "occ": "w18769",
+    "line": 28,
+    "sentence_initial": false
+   }
+  ],
+  "Seeker": [
+   {
+    "occ": "w19046",
+    "line": 50,
+    "sentence_initial": false
+   }
+  ],
+  "Skymarch": [
+   {
+    "occ": "w19110",
+    "line": 232,
+    "sentence_initial": false
+   }
+  ],
+  "Windcutter": [
+   {
+    "occ": "w19121",
+    "line": 278,
+    "sentence_initial": false
+   }
+  ],
+  "Kelvin": [
+   {
+    "occ": "w19127",
+    "line": 296,
+    "sentence_initial": false
+   }
+  ]
+ },
+ "source": {
+  "path": "book_16_fragmented_beginning/086_sanctuary_to_storm.md",
+  "sha256": "4c21c2ff5fed1a60e65dd0bac4483ca7c17770070dc90b8f9a39792e6d928f59",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

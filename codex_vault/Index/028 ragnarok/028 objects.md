@@ -1,0 +1,600 @@
+---
+chapter_number: '028'
+chapter: the_nameless_one/ragnarok
+index_kind: objects
+source: book_05_the_nameless_one/028_ragnarok.md
+source_sha256: 9a921ea65ef1bc4e699831e4241846a37b7ebd7921550bbad45b893ba1715fef
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_nameless_one/ragnarok
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene 028.1** ×3 (lines 6, 181, 184): L6, the_nameless_one/ragnarok#w6124, the_nameless_one/ragnarok#w6124occ2
+- **scene meta** ×5 (lines 8, 179, 475, 590, 761): L8, L179, L475, L590, L761
+- **location** ×5 (lines 9, 180, 476, 591, 611): the_nameless_one/ragnarok#w5048, the_nameless_one/ragnarok#w5048occ2, the_nameless_one/ragnarok#w5048occ3, the_nameless_one/ragnarok#w5048occ4, the_nameless_one/ragnarok#w5048occ5
+- **Liberated Compound / Eastern Boundary** ×2 (lines 9, 180) [capitalised mid-sentence]: the_nameless_one/ragnarok#w9022, the_nameless_one/ragnarok#w9022occ2
+- **time** ×20 (lines 10, 91, 115, 139, 181, 392, 412, 477, 528, 554, 592, 641, 709, 828, 856, 922): the_nameless_one/ragnarok#w328, the_nameless_one/ragnarok#w328occ2, the_nameless_one/ragnarok#w328occ3, the_nameless_one/ragnarok#w328occ4, the_nameless_one/ragnarok#w328occ5, the_nameless_one/ragnarok#w328occ6 …
+- **year 17,503** ×5 (lines 10, 181, 477, 592, 763): the_nameless_one/ragnarok#w2461, the_nameless_one/ragnarok#w2461occ2, the_nameless_one/ragnarok#w2461occ3, the_nameless_one/ragnarok#w2461occ4, the_nameless_one/ragnarok#w2461occ5
+- **Anunnaki** ×32 (lines 10, 29, 39, 43, 45, 49, 75, 97, 121, 135, 312, 380, 479, 492, 514, 558, 591, 593, 603, 605, 609, 655, 667, 685, 705, 762, 764, 784, 796, 814, 842, 912) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_nameless_one/ragnarok#w2976, the_nameless_one/ragnarok#w2976occ3, the_nameless_one/ragnarok#w2976occ4, the_nameless_one/ragnarok#w2976occ5, the_nameless_one/ragnarok#w2976occ6, the_nameless_one/ragnarok#w2976occ7 …
+- **compound** ×61 (lines 10, 12, 19, 25, 35, 57, 83, 133, 135, 139, 157, 268, 326, 338, 356, 408, 412, 418, 434, 447, 463, 479, 482, 486, 490, 496, 498, 532, 548, 556, 558, 564, 568, 570, 597, 601, 603, 613, 615, 627, 653, 669, 673, 677, 679, 697, 705, 709, 729, 743, 751, 768, 786, 814, 860, 898, 914, 916, 920, 924): the_nameless_one/ragnarok#w6541, the_nameless_one/ragnarok#w6541occ2, the_nameless_one/ragnarok#w6541occ3, the_nameless_one/ragnarok#w6541occ4, the_nameless_one/ragnarok#w6541occ5, the_nameless_one/ragnarok#w6541occ6 …
+- **participants** ×4 (lines 11, 182, 593, 764): the_nameless_one/ragnarok#w6117, the_nameless_one/ragnarok#w6117occ2, the_nameless_one/ragnarok#w6117occ4, the_nameless_one/ragnarok#w6117occ5
+- **Geralt** ×118 (lines 11, 12, 15, 21, 25, 31, 35, 45, 53, 57, 61, 65, 71, 77, 89, 93, 99, 103, 113, 117, 127, 133, 137, 147, 151, 157, 171, 182, 183, 186, 192, 194, 198, 200, 208, 220, 222, 226, 234, 240, 242, 250, 258, 262, 274, 280, 286, 298, 300, 306, 310, 314, 318, 328, 336, 344, 346, 362, 366, 386, 390, 396, 406, 426, 438, 451, 478, 479, 490, 496, 506, 520, 528, 532, 548, 566, 570, 580, 593, 594, 637, 639, 649, 661, 667, 669, 679, 681, 689, 705, 709, 715, 719, 741, 743, 751, 764, 765, 768, 786, 788, 800, 812, 818, 822, 830, 838, 848, 856, 866, 874, 878, 896, 908, 914, 920, 926) [capitalised mid-sentence, also a Codex name: character Geralt]: the_nameless_one/ragnarok#w6822, the_nameless_one/ragnarok#w6822occ2, the_nameless_one/ragnarok#w6822occ3, the_nameless_one/ragnarok#w6822occ4, the_nameless_one/ragnarok#w6822occ5, the_nameless_one/ragnarok#w6822occ6 …
+- **Oreck** ×38 (lines 11, 27, 35, 39, 45, 47, 57, 59, 73, 79, 182, 183, 198, 210, 268, 272, 292, 296, 298, 324, 374, 386, 388, 394, 478, 479, 524, 530, 593, 594, 627, 637, 645, 665, 723, 739, 764, 860) [capitalised mid-sentence, variant of ORECK, also a Codex name: character Oreck]: the_nameless_one/ragnarok#w8879, the_nameless_one/ragnarok#w8879occ2, the_nameless_one/ragnarok#w8879occ3, the_nameless_one/ragnarok#w8879occ4, the_nameless_one/ragnarok#w8879occ5, the_nameless_one/ragnarok#w8879occ6 …
+- **Applicator** ×37 (lines 11, 21, 31, 49, 103, 121, 127, 131, 147, 167, 182, 194, 214, 222, 228, 256, 290, 328, 332, 402, 478, 490, 562, 570, 593, 657, 661, 691, 764, 800, 812, 818, 820, 838, 868, 908, 912) [capitalised mid-sentence]: the_nameless_one/ragnarok#w7907, the_nameless_one/ragnarok#w7907occ2, the_nameless_one/ragnarok#w7907occ3, the_nameless_one/ragnarok#w7907occ4, the_nameless_one/ragnarok#w7907occ5, the_nameless_one/ragnarok#w7907occ6 …
+- **Zaron** ×40 (lines 11, 21, 31, 53, 55, 103, 165, 169, 182, 194, 206, 212, 214, 222, 228, 244, 250, 254, 328, 330, 398, 478, 564, 570, 593, 659, 661, 681, 691, 719, 764, 800, 812, 818, 822, 824, 828, 838, 908, 910) [capitalised mid-sentence, variant of ZARON, also a Codex name: character Zaron]: the_nameless_one/ragnarok#w8917, the_nameless_one/ragnarok#w8917occ2, the_nameless_one/ragnarok#w8917occ3, the_nameless_one/ragnarok#w8917occ4, the_nameless_one/ragnarok#w8917occ5, the_nameless_one/ragnarok#w8917occ6 …
+- **Enforcer Vel'thara** ×6 (lines 11, 12, 15, 97, 182, 280): the_nameless_one/ragnarok#w9446, the_nameless_one/ragnarok#w9446occ2, the_nameless_one/ragnarok#w9446occ3, the_nameless_one/ragnarok#w9446occ4, the_nameless_one/ragnarok#w9446occ5, the_nameless_one/ragnarok#w9446occ6
+- **Vel'thara** ×19 (lines 11, 12, 15, 97, 109, 123, 131, 141, 149, 161, 182, 183, 232, 278, 280, 282, 302, 310, 314): the_nameless_one/ragnarok#w9447, the_nameless_one/ragnarok#w9447occ2, the_nameless_one/ragnarok#w9447occ3, the_nameless_one/ragnarok#w9447occ4, the_nameless_one/ragnarok#w9447occ5, the_nameless_one/ragnarok#w9447occ6 …
+- **Federation** ×26 (lines 11, 15, 47, 49, 75, 97, 101, 111, 115, 131, 145, 186, 210, 228, 276, 290, 308, 310, 320, 332, 338, 374, 432, 440, 576, 794) [capitalised mid-sentence, also a Codex name: faction Federation]: the_nameless_one/ragnarok#w7822, the_nameless_one/ragnarok#w7822occ2, the_nameless_one/ragnarok#w7822occ3, the_nameless_one/ragnarok#w7822occ4, the_nameless_one/ragnarok#w7822occ5, the_nameless_one/ragnarok#w7822occ7 …
+- **focus** ×7 (lines 12, 171, 183, 214, 222, 479, 594): the_nameless_one/ragnarok#w2564, the_nameless_one/ragnarok#w2564occ2, the_nameless_one/ragnarok#w2564occ3, the_nameless_one/ragnarok#w2564occ4, the_nameless_one/ragnarok#w2564occ5, the_nameless_one/ragnarok#w2564occ6 …
+- **demands** ×2 (lines 12, 661): the_nameless_one/ragnarok#w4217, the_nameless_one/ragnarok#w4217occ2
+- **Dragon Mail** ×5 (lines 12, 13, 101, 443, 655) [capitalised mid-sentence]: the_nameless_one/ragnarok#w4535, the_nameless_one/ragnarok#w4535occ2, the_nameless_one/ragnarok#w4535occ3, the_nameless_one/ragnarok#w4535occ4, the_nameless_one/ragnarok#w4535occ5
+- **armor** ×59 (lines 12, 21, 31, 51, 63, 77, 93, 103, 113, 147, 192, 194, 196, 200, 208, 214, 220, 228, 230, 260, 262, 264, 276, 300, 310, 328, 346, 348, 366, 370, 386, 392, 396, 449, 520, 570, 653, 661, 669, 691, 703, 715, 719, 721, 743, 784, 788, 800, 810, 812, 818, 828, 834, 838, 848, 878, 908): the_nameless_one/ragnarok#w7457, the_nameless_one/ragnarok#w7457occ2, the_nameless_one/ragnarok#w7457occ3, the_nameless_one/ragnarok#w7457occ4, the_nameless_one/ragnarok#w7457occ5, the_nameless_one/ragnarok#w7457occ6 …
+- **continuity** ×3 (lines 13, 184, 595): the_nameless_one/ragnarok#w5573, the_nameless_one/ragnarok#w5573occ2, the_nameless_one/ragnarok#w5573occ4
+- **training** ×10 (lines 13, 21, 145, 190, 308, 685, 701, 717, 729, 745): the_nameless_one/ragnarok#w3387, the_nameless_one/ragnarok#w3387occ2, the_nameless_one/ragnarok#w3387occ3, the_nameless_one/ragnarok#w3387occ4, the_nameless_one/ragnarok#w3387occ5, the_nameless_one/ragnarok#w3387occ6 …
+- **presentation** ×3 (lines 14, 185, 596): the_nameless_one/ragnarok#w2463, the_nameless_one/ragnarok#w2463occ2, the_nameless_one/ragnarok#w2463occ4
+- **cutscene** ×8 (lines 14, 15, 185, 186, 481, 596, 597, 767): the_nameless_one/ragnarok#w2827, the_nameless_one/ragnarok#w2827occ2, the_nameless_one/ragnarok#w2827occ3, the_nameless_one/ragnarok#w2827occ4, the_nameless_one/ragnarok#w2827occ5, the_nameless_one/ragnarok#w2827occ7 …
+- **Four weeks** ×1 (lines 17): the_nameless_one/ragnarok#w1434
+- **Anunnaki patrol** ×1 (lines 19): the_nameless_one/ragnarok#w2976occ2
+- **impossible** ×8 (lines 19, 556, 641, 655, 685, 711, 792, 864): the_nameless_one/ragnarok#w802, the_nameless_one/ragnarok#w802occ2, the_nameless_one/ragnarok#w802occ3, the_nameless_one/ragnarok#w802occ4, the_nameless_one/ragnarok#w802occ5, the_nameless_one/ragnarok#w802occ6 …
+- **Earth** ×10 (lines 19, 83, 117, 288, 388, 439, 445, 560, 574, 910) [capitalised mid-sentence, also a Codex name: location Earth]: the_nameless_one/ragnarok#w116, the_nameless_one/ragnarok#w116occ2, the_nameless_one/ragnarok#w116occ3, the_nameless_one/ragnarok#w116occ4, the_nameless_one/ragnarok#w116occ5, the_nameless_one/ragnarok#w116occ6 …
+- **slaves** ×33 (lines 19, 21, 57, 133, 159, 268, 326, 338, 346, 352, 408, 414, 486, 490, 500, 510, 534, 560, 601, 603, 607, 673, 683, 703, 707, 711, 727, 747, 852, 890, 912, 918): the_nameless_one/ragnarok#w3584, the_nameless_one/ragnarok#w3584occ2, the_nameless_one/ragnarok#w3584occ3, the_nameless_one/ragnarok#w3584occ4, the_nameless_one/ragnarok#w3584occ5, the_nameless_one/ragnarok#w3584occ6 …
+- **Overseer** ×47 (lines 19, 35, 39, 77, 366, 496, 528, 613, 615, 635, 637, 657, 669, 673, 677, 743, 755, 764, 765, 768, 772, 776, 788, 792, 796, 798, 808, 814, 816, 822, 830, 832, 836, 842, 844, 850, 854, 856, 858, 866, 870, 872, 876, 880, 894, 918, 920) [capitalised mid-sentence]: the_nameless_one/ragnarok#w3087, the_nameless_one/ragnarok#w3087occ2, the_nameless_one/ragnarok#w3087occ3, the_nameless_one/ragnarok#w3087occ4, the_nameless_one/ragnarok#w3087occ5, the_nameless_one/ragnarok#w3087occ6 …
+- **dead** ×4 (lines 19, 394, 566, 898): the_nameless_one/ragnarok#w3669, the_nameless_one/ragnarok#w3669occ2, the_nameless_one/ragnarok#w3669occ3, the_nameless_one/ragnarok#w3669occ4
+- **resistance** ×14 (lines 19, 35, 103, 414, 506, 556, 603, 685, 711, 729, 743, 792, 864, 886): the_nameless_one/ragnarok#w1246, the_nameless_one/ragnarok#w1246occ2, the_nameless_one/ragnarok#w1246occ3, the_nameless_one/ragnarok#w1246occ4, the_nameless_one/ragnarok#w1246occ5, the_nameless_one/ragnarok#w1246occ6 …
+- **freed slaves** ×10 (lines 21, 57, 133, 159, 268, 326, 338, 408, 414, 727) [variant of Freed Slaves]: the_nameless_one/ragnarok#w8012, the_nameless_one/ragnarok#w8012occ2, the_nameless_one/ragnarok#w8012occ5, the_nameless_one/ragnarok#w8012occ7, the_nameless_one/ragnarok#w8012occ8, the_nameless_one/ragnarok#w8012occ9 …
+- **force** ×36 (lines 21, 25, 35, 37, 87, 143, 153, 190, 210, 240, 274, 298, 376, 402, 594, 677, 679, 691, 701, 705, 709, 725, 729, 741, 749, 751, 794, 814, 834, 838, 842, 850, 874, 920): the_nameless_one/ragnarok#w620, the_nameless_one/ragnarok#w620occ2, the_nameless_one/ragnarok#w620occ3, the_nameless_one/ragnarok#w620occ4, the_nameless_one/ragnarok#w620occ5, the_nameless_one/ragnarok#w620occ6 …
+- **the Applicator** ×28 (lines 21, 31, 49, 103, 127, 147, 167, 194, 214, 228, 290, 328, 332, 402, 490, 562, 570, 657, 661, 691, 800, 812, 818, 820, 838, 868, 908, 912): the_nameless_one/ragnarok#w20occ10, the_nameless_one/ragnarok#w20occ19, the_nameless_one/ragnarok#w20occ20, the_nameless_one/ragnarok#w20occ40, the_nameless_one/ragnarok#w20occ43, the_nameless_one/ragnarok#w20occ49 …
+- **eastern boundary** ×1 (lines 25): the_nameless_one/ragnarok#w8015
+- **use** ×6 (lines 25, 268, 376, 402, 498, 609): the_nameless_one/ragnarok#w654, the_nameless_one/ragnarok#w654occ2, the_nameless_one/ragnarok#w654occ3, the_nameless_one/ragnarok#w654occ4, the_nameless_one/ragnarok#w654occ5, the_nameless_one/ragnarok#w654occ6
+- **twin suns** ×4 (lines 25, 434, 578, 924): the_nameless_one/ragnarok#w7719, the_nameless_one/ragnarok#w7719occ2, the_nameless_one/ragnarok#w7719occ3, the_nameless_one/ragnarok#w7719occ4
+- **desert** ×4 (lines 25, 578, 627, 641): the_nameless_one/ragnarok#w1508, the_nameless_one/ragnarok#w1508occ2, the_nameless_one/ragnarok#w1508occ3, the_nameless_one/ragnarok#w1508occ4
+- **distance** ×10 (lines 25, 232, 278, 372, 406, 490, 556, 570, 786, 916): the_nameless_one/ragnarok#w1516, the_nameless_one/ragnarok#w1516occ2, the_nameless_one/ragnarok#w1516occ3, the_nameless_one/ragnarok#w1516occ4, the_nameless_one/ragnarok#w1516occ5, the_nameless_one/ragnarok#w1516occ6 …
+- **shadows** ×3 (lines 25, 621, 641): the_nameless_one/ragnarok#w2068, the_nameless_one/ragnarok#w2068occ2, the_nameless_one/ragnarok#w2068occ3
+- **armies** ×1 (lines 25): the_nameless_one/ragnarok#w4070
+- **horizon** ×3 (lines 27, 35, 434): the_nameless_one/ragnarok#w1613, the_nameless_one/ragnarok#w1613occ2, the_nameless_one/ragnarok#w1613occ3
+- **reptilian** ×14 (lines 29, 61, 159, 198, 270, 276, 294, 376, 408, 524, 629, 665, 725, 739): the_nameless_one/ragnarok#w6990, the_nameless_one/ragnarok#w6990occ2, the_nameless_one/ragnarok#w6990occ3, the_nameless_one/ragnarok#w6990occ4, the_nameless_one/ragnarok#w6990occ5, the_nameless_one/ragnarok#w6990occ6 …
+- **consciousness** ×23 (lines 31, 53, 73, 103, 147, 204, 228, 238, 280, 328, 396, 398, 426, 607, 719, 788, 800, 818, 872, 876, 882, 908): the_nameless_one/ragnarok#w30, the_nameless_one/ragnarok#w30occ2, the_nameless_one/ragnarok#w30occ3, the_nameless_one/ragnarok#w30occ4, the_nameless_one/ragnarok#w30occ5, the_nameless_one/ragnarok#w30occ6 …
+- **combat** ×17 (lines 31, 39, 194, 222, 268, 280, 328, 532, 637, 715, 721, 768, 812, 824, 830, 866, 908): the_nameless_one/ragnarok#w3380, the_nameless_one/ragnarok#w3380occ2, the_nameless_one/ragnarok#w3380occ3, the_nameless_one/ragnarok#w3380occ4, the_nameless_one/ragnarok#w3380occ5, the_nameless_one/ragnarok#w3380occ6 …
+- **numbers** ×2 (lines 31, 735): the_nameless_one/ragnarok#w3427, the_nameless_one/ragnarok#w3427occ2
+- **human** ×11 (lines 35, 89, 153, 252, 262, 344, 426, 490, 655, 776): the_nameless_one/ragnarok#w5447, the_nameless_one/ragnarok#w5447occ2, the_nameless_one/ragnarok#w5447occ3, the_nameless_one/ragnarok#w5447occ4, the_nameless_one/ragnarok#w5447occ5, the_nameless_one/ragnarok#w5447occ6 …
+- **weapons** ×15 (lines 39, 145, 159, 192, 260, 292, 605, 617, 703, 717, 737, 745, 854, 858, 870) [variant of Weapons]: the_nameless_one/ragnarok#w3042, the_nameless_one/ragnarok#w3042occ2, the_nameless_one/ragnarok#w3042occ3, the_nameless_one/ragnarok#w3042occ4, the_nameless_one/ragnarok#w3042occ5, the_nameless_one/ragnarok#w3042occ6 …
+- **ship** ×9 (lines 43, 59, 83, 85, 308, 314, 322, 324, 432): the_nameless_one/ragnarok#w7448, the_nameless_one/ragnarok#w7448occ2, the_nameless_one/ragnarok#w7448occ3, the_nameless_one/ragnarok#w7448occ4, the_nameless_one/ragnarok#w7448occ5, the_nameless_one/ragnarok#w7448occ6 …
+- **metal** ×3 (lines 45, 398, 693): the_nameless_one/ragnarok#w6899, the_nameless_one/ragnarok#w6899occ2, the_nameless_one/ragnarok#w6899occ3
+- **sunlight** ×6 (lines 45, 153, 268, 396, 655, 774): the_nameless_one/ragnarok#w1400, the_nameless_one/ragnarok#w1400occ2, the_nameless_one/ragnarok#w1400occ3, the_nameless_one/ragnarok#w1400occ4, the_nameless_one/ragnarok#w1400occ5, the_nameless_one/ragnarok#w1400occ6
+- **authority** ×23 (lines 45, 49, 83, 87, 89, 141, 214, 284, 605, 655, 685, 743, 745, 772, 782, 792, 862, 866, 874, 880, 894, 918): the_nameless_one/ragnarok#w1523, the_nameless_one/ragnarok#w1523occ2, the_nameless_one/ragnarok#w1523occ3, the_nameless_one/ragnarok#w1523occ4, the_nameless_one/ragnarok#w1523occ5, the_nameless_one/ragnarok#w1523occ6 …
+- **being** ×28 (lines 47, 53, 91, 115, 119, 127, 137, 192, 210, 274, 280, 296, 362, 657, 675, 741, 749, 772, 800, 802, 814, 818, 856, 878, 894, 918): the_nameless_one/ragnarok#w80, the_nameless_one/ragnarok#w80occ2, the_nameless_one/ragnarok#w80occ3, the_nameless_one/ragnarok#w80occ4, the_nameless_one/ragnarok#w80occ5, the_nameless_one/ragnarok#w80occ6 …
+- **Host** ×2 (lines 49, 562) [also a Codex name: character Geralt]: the_nameless_one/ragnarok#w8296, the_nameless_one/ragnarok#w8296occ2
+- **presence** ×8 (lines 49, 127, 214, 228, 524, 607, 655, 772): the_nameless_one/ragnarok#w863, the_nameless_one/ragnarok#w863occ2, the_nameless_one/ragnarok#w863occ3, the_nameless_one/ragnarok#w863occ4, the_nameless_one/ragnarok#w863occ5, the_nameless_one/ragnarok#w863occ6 …
+- **god-consciousness** ×2 (lines 53, 426): the_nameless_one/ragnarok#w8628, the_nameless_one/ragnarok#w8628occ4
+- **weapon** ×16 (lines 53, 234, 270, 296, 354, 398, 402, 548, 564, 611, 613, 665, 741, 814, 818, 896): the_nameless_one/ragnarok#w3144, the_nameless_one/ragnarok#w3144occ2, the_nameless_one/ragnarok#w3144occ3, the_nameless_one/ragnarok#w3144occ4, the_nameless_one/ragnarok#w3144occ5, the_nameless_one/ragnarok#w3144occ6 …
+- **slave** ×26 (lines 59, 264, 284, 322, 344, 386, 426, 445, 548, 609, 617, 639, 655, 659, 669, 675, 677, 679, 685, 721, 729, 788, 846, 852, 862) [variant of SLAVE]: the_nameless_one/ragnarok#w3274, the_nameless_one/ragnarok#w3274occ2, the_nameless_one/ragnarok#w3274occ3, the_nameless_one/ragnarok#w3274occ4, the_nameless_one/ragnarok#w3274occ5, the_nameless_one/ragnarok#w3274occ6 …
+- **population** ×12 (lines 59, 412, 556, 615, 711, 741, 786, 858, 864, 884, 894, 920): the_nameless_one/ragnarok#w2713, the_nameless_one/ragnarok#w2713occ2, the_nameless_one/ragnarok#w2713occ3, the_nameless_one/ragnarok#w2713occ4, the_nameless_one/ragnarok#w2713occ5, the_nameless_one/ragnarok#w2713occ6 …
+- **helm** ×2 (lines 63, 65) [variant of Helm]: the_nameless_one/ragnarok#w8927, the_nameless_one/ragnarok#w8927occ2
+- **galaxy** ×6 (lines 63, 183, 320, 424, 457, 920): the_nameless_one/ragnarok#w5508, the_nameless_one/ragnarok#w5508occ2, the_nameless_one/ragnarok#w5508occ3, the_nameless_one/ragnarok#w5508occ4, the_nameless_one/ragnarok#w5508occ6, the_nameless_one/ragnarok#w5508occ7
+- **hand** ×9 (lines 65, 73, 153, 198, 210, 292, 308, 390, 681): the_nameless_one/ragnarok#w1919, the_nameless_one/ragnarok#w1919occ2, the_nameless_one/ragnarok#w1919occ3, the_nameless_one/ragnarok#w1919occ4, the_nameless_one/ragnarok#w1919occ5, the_nameless_one/ragnarok#w1919occ6 …
+- **enemy of galactic order** ×2 (lines 75, 322) [?]: the_nameless_one/ragnarok#w4113, the_nameless_one/ragnarok#w4113occ2
+- **bounty hunter** ×2 (lines 75, 312): the_nameless_one/ragnarok#w9480, the_nameless_one/ragnarok#w9480occ3
+- **enforcer** ×7 (lines 75, 137, 198, 210, 270, 312, 320): the_nameless_one/ragnarok#w9482, the_nameless_one/ragnarok#w9482occ2, the_nameless_one/ragnarok#w9482occ3, the_nameless_one/ragnarok#w9482occ4, the_nameless_one/ragnarok#w9482occ5, the_nameless_one/ragnarok#w9482occ6 …
+- **voice** ×11 (lines 77, 95, 117, 161, 280, 300, 498, 526, 669, 743, 778): the_nameless_one/ragnarok#w1472, the_nameless_one/ragnarok#w1472occ2, the_nameless_one/ragnarok#w1472occ3, the_nameless_one/ragnarok#w1472occ4, the_nameless_one/ragnarok#w1472occ5, the_nameless_one/ragnarok#w1472occ6 …
+- **people** ×9 (lines 77, 137, 352, 424, 510, 582, 601, 788, 890): the_nameless_one/ragnarok#w3259, the_nameless_one/ragnarok#w3259occ2, the_nameless_one/ragnarok#w3259occ3, the_nameless_one/ragnarok#w3259occ4, the_nameless_one/ragnarok#w3259occ5, the_nameless_one/ragnarok#w3259occ6 …
+- **this armor** ×4 (lines 77, 348, 366, 788): the_nameless_one/ragnarok#w530, the_nameless_one/ragnarok#w530occ8, the_nameless_one/ragnarok#w530occ9, the_nameless_one/ragnarok#w530occ16
+- **The Federation** ×6 (lines 83, 190, 260, 320, 432, 794) [also a Codex name: faction Federation]: the_nameless_one/ragnarok#w10occ5, the_nameless_one/ragnarok#w10occ20, the_nameless_one/ragnarok#w10occ29, the_nameless_one/ragnarok#w10occ36, the_nameless_one/ragnarok#w10occ45, the_nameless_one/ragnarok#w10occ80
+- **Federation ship** ×1 (lines 83): the_nameless_one/ragnarok#w7822occ6
+- **sand** ×9 (lines 83, 155, 161, 192, 210, 252, 290, 298, 322) [variant of Sand]: the_nameless_one/ragnarok#w1312, the_nameless_one/ragnarok#w1312occ2, the_nameless_one/ragnarok#w1312occ3, the_nameless_one/ragnarok#w1312occ4, the_nameless_one/ragnarok#w1312occ5, the_nameless_one/ragnarok#w1312occ6 …
+- **technology** ×11 (lines 83, 93, 111, 153, 276, 396, 653, 659, 703, 802, 832): the_nameless_one/ragnarok#w4126, the_nameless_one/ragnarok#w4126occ2, the_nameless_one/ragnarok#w4126occ3, the_nameless_one/ragnarok#w4126occ4, the_nameless_one/ragnarok#w4126occ5, the_nameless_one/ragnarok#w4126occ6 …
+- **ramp** ×4 (lines 85, 314, 322, 324): the_nameless_one/ragnarok#w7851, the_nameless_one/ragnarok#w7851occ2, the_nameless_one/ragnarok#w7851occ3, the_nameless_one/ragnarok#w7851occ4
+- **figures** ×1 (lines 87): the_nameless_one/ragnarok#w6892
+- **eyes** ×10 (lines 89, 93, 99, 123, 232, 278, 302, 314, 524, 776) [variant of Eyes]: the_nameless_one/ragnarok#w1180, the_nameless_one/ragnarok#w1180occ2, the_nameless_one/ragnarok#w1180occ3, the_nameless_one/ragnarok#w1180occ4, the_nameless_one/ragnarok#w1180occ5, the_nameless_one/ragnarok#w1180occ6 …
+- **species** ×4 (lines 91, 390, 796, 882): the_nameless_one/ragnarok#w1944, the_nameless_one/ragnarok#w1944occ2, the_nameless_one/ragnarok#w1944occ3, the_nameless_one/ragnarok#w1944occ4
+- **equipment** ×7 (lines 91, 276, 376, 524, 568, 703, 735): the_nameless_one/ragnarok#w7783, the_nameless_one/ragnarok#w7783occ2, the_nameless_one/ragnarok#w7783occ3, the_nameless_one/ragnarok#w7783occ4, the_nameless_one/ragnarok#w7783occ5, the_nameless_one/ragnarok#w7783occ6 …
+- **data tablets** ×1 (lines 91): the_nameless_one/ragnarok#w1804
+- **scales** ×10 (lines 93, 153, 198, 268, 386, 396, 655, 671, 804, 818): the_nameless_one/ragnarok#w3225, the_nameless_one/ragnarok#w3225occ2, the_nameless_one/ragnarok#w3225occ3, the_nameless_one/ragnarok#w3225occ4, the_nameless_one/ragnarok#w3225occ5, the_nameless_one/ragnarok#w3225occ6 …
+- **origin** ×3 (lines 93, 653, 882): the_nameless_one/ragnarok#w1602, the_nameless_one/ragnarok#w1602occ2, the_nameless_one/ragnarok#w1602occ3
+- **processing** ×5 (lines 101, 137, 149, 326, 386) [variant of Processing]: the_nameless_one/ragnarok#w2074, the_nameless_one/ragnarok#w2074occ2, the_nameless_one/ragnarok#w2074occ3, the_nameless_one/ragnarok#w2074occ4, the_nameless_one/ragnarok#w2074occ5
+- **air** ×6 (lines 107, 240, 250, 671, 810, 828): the_nameless_one/ragnarok#w1245, the_nameless_one/ragnarok#w1245occ2, the_nameless_one/ragnarok#w1245occ3, the_nameless_one/ragnarok#w1245occ4, the_nameless_one/ragnarok#w1245occ5, the_nameless_one/ragnarok#w1245occ6
+- **stone** ×2 (lines 109, 693): the_nameless_one/ragnarok#w340, the_nameless_one/ragnarok#w340occ2
+- **words** ×2 (lines 113, 536): the_nameless_one/ragnarok#w1130, the_nameless_one/ragnarok#w1130occ2
+- **freedom** ×16 (lines 113, 300, 344, 364, 388, 459, 546, 572, 637, 713, 852, 882, 886, 920, 932): the_nameless_one/ragnarok#w3413, the_nameless_one/ragnarok#w3413occ2, the_nameless_one/ragnarok#w3413occ3, the_nameless_one/ragnarok#w3413occ4, the_nameless_one/ragnarok#w3413occ5, the_nameless_one/ragnarok#w3413occ6 …
+- **data tablet** ×1 (lines 115): the_nameless_one/ragnarok#w1804occ2
+- **designation** ×18 (lines 117, 133, 145, 165, 186, 306, 320, 410, 426, 436, 449, 465, 576, 643, 848, 882, 888): the_nameless_one/ragnarok#w3000, the_nameless_one/ragnarok#w3000occ2, the_nameless_one/ragnarok#w3000occ3, the_nameless_one/ragnarok#w3000occ4, the_nameless_one/ragnarok#w3000occ5, the_nameless_one/ragnarok#w3000occ6 …
+- **modifications** ×3 (lines 117, 502, 510): the_nameless_one/ragnarok#w3190, the_nameless_one/ragnarok#w3190occ2, the_nameless_one/ragnarok#w3190occ3
+- **capability** ×17 (lines 117, 190, 306, 496, 609, 705, 707, 717, 721, 737, 782, 796, 814, 816, 848, 870, 918): the_nameless_one/ragnarok#w1971, the_nameless_one/ragnarok#w1971occ2, the_nameless_one/ragnarok#w1971occ3, the_nameless_one/ragnarok#w1971occ4, the_nameless_one/ragnarok#w1971occ5, the_nameless_one/ragnarok#w1971occ6 …
+- **crystalline being** ×4 (lines 119, 192, 274, 280): the_nameless_one/ragnarok#w36occ2, the_nameless_one/ragnarok#w36occ3, the_nameless_one/ragnarok#w36occ4, the_nameless_one/ragnarok#w36occ5
+- **Anunnaki control device** ×1 (lines 125): the_nameless_one/ragnarok#w2976occ11
+- **Mika** ×21 (lines 133, 182, 340, 478, 479, 498, 508, 516, 528, 530, 593, 594, 603, 609, 613, 617, 697, 705, 737, 858, 896) [capitalised mid-sentence, also a Codex name: character Mika]: the_nameless_one/ragnarok#w7362, the_nameless_one/ragnarok#w7362occ2, the_nameless_one/ragnarok#w7362occ3, the_nameless_one/ragnarok#w7362occ4, the_nameless_one/ragnarok#w7362occ5, the_nameless_one/ragnarok#w7362occ6 …
+- **voices** ×3 (lines 133, 418, 888): the_nameless_one/ragnarok#w2284, the_nameless_one/ragnarok#w2284occ2, the_nameless_one/ragnarok#w2284occ3
+- **names** ×2 (lines 133, 888): the_nameless_one/ragnarok#w3016, the_nameless_one/ragnarok#w3016occ2
+- **lives** ×2 (lines 133, 888): the_nameless_one/ragnarok#w2316, the_nameless_one/ragnarok#w2316occ2
+- **appropriate facilities** ×1 (lines 135): the_nameless_one/ragnarok#w3356
+- **Federation directives** ×1 (lines 135): the_nameless_one/ragnarok#w7822occ12
+- **conscious beings** ×5 (lines 137, 416, 774, 880, 918): the_nameless_one/ragnarok#w2317occ2, the_nameless_one/ragnarok#w2317occ5, the_nameless_one/ragnarok#w2317occ6, the_nameless_one/ragnarok#w2317occ7, the_nameless_one/ragnarok#w2317occ8
+- **beings** ×21 (lines 137, 286, 294, 416, 530, 532, 605, 613, 643, 701, 707, 711, 717, 739, 749, 774, 864, 874, 880, 884, 918): the_nameless_one/ragnarok#w325, the_nameless_one/ragnarok#w325occ2, the_nameless_one/ragnarok#w325occ3, the_nameless_one/ragnarok#w325occ4, the_nameless_one/ragnarok#w325occ5, the_nameless_one/ragnarok#w325occ6 …
+- **choice** ×19 (lines 139, 143, 316, 346, 350, 352, 364, 396, 412, 426, 465, 498, 558, 564, 790, 802, 862, 882, 916): the_nameless_one/ragnarok#w294, the_nameless_one/ragnarok#w294occ2, the_nameless_one/ragnarok#w294occ3, the_nameless_one/ragnarok#w294occ4, the_nameless_one/ragnarok#w294occ5, the_nameless_one/ragnarok#w294occ6 …
+- **enslavement** ×8 (lines 139, 412, 461, 560, 605, 880, 904, 922): the_nameless_one/ragnarok#w7607, the_nameless_one/ragnarok#w7607occ3, the_nameless_one/ragnarok#w7607occ4, the_nameless_one/ragnarok#w7607occ5, the_nameless_one/ragnarok#w7607occ6, the_nameless_one/ragnarok#w7607occ7 …
+- **Artifact confiscation** ×2 (lines 143, 163): the_nameless_one/ragnarok#w9510occ2, the_nameless_one/ragnarok#w9510occ3
+- **Zaron's consciousness** ×3 (lines 147, 204, 238): the_nameless_one/ragnarok#w8917occ7, the_nameless_one/ragnarok#w8917occ12, the_nameless_one/ragnarok#w8917occ18
+- **casualties** ×5 (lines 149, 300, 326, 683, 860) [variant of Casualties]: the_nameless_one/ragnarok#w3633, the_nameless_one/ragnarok#w3633occ2, the_nameless_one/ragnarok#w3633occ3, the_nameless_one/ragnarok#w3633occ4, the_nameless_one/ragnarok#w3633occ5
+- **armored hand** ×1 (lines 153): the_nameless_one/ragnarok#w9031
+- **doubled sunlight** ×5 (lines 153, 268, 396, 655, 774): the_nameless_one/ragnarok#w9381, the_nameless_one/ragnarok#w9381occ2, the_nameless_one/ragnarok#w9381occ3, the_nameless_one/ragnarok#w9381occ4, the_nameless_one/ragnarok#w9381occ5
+- **power** ×10 (lines 153, 228, 671, 691, 721, 772, 804, 818, 838): the_nameless_one/ragnarok#w2566, the_nameless_one/ragnarok#w2566occ2, the_nameless_one/ragnarok#w2566occ3, the_nameless_one/ragnarok#w2566occ4, the_nameless_one/ragnarok#w2566occ5, the_nameless_one/ragnarok#w2566occ6 …
+- **telekinetic force** ×10 (lines 153, 274, 298, 691, 705, 741, 814, 842, 850, 874): the_nameless_one/ragnarok#w6961, the_nameless_one/ragnarok#w6961occ3, the_nameless_one/ragnarok#w6961occ4, the_nameless_one/ragnarok#w6961occ5, the_nameless_one/ragnarok#w6961occ6, the_nameless_one/ragnarok#w6961occ9 …
+- **consciousnesses** ×6 (lines 153, 194, 262, 661, 804, 812): the_nameless_one/ragnarok#w240, the_nameless_one/ragnarok#w240occ2, the_nameless_one/ragnarok#w240occ3, the_nameless_one/ragnarok#w240occ4, the_nameless_one/ragnarok#w240occ5, the_nameless_one/ragnarok#w240occ6
+- **wall** ×6 (lines 155, 532, 627, 629, 665, 725): the_nameless_one/ragnarok#w1709, the_nameless_one/ragnarok#w1709occ2, the_nameless_one/ragnarok#w1709occ3, the_nameless_one/ragnarok#w1709occ4, the_nameless_one/ragnarok#w1709occ5, the_nameless_one/ragnarok#w1709occ6
+- **barrier** ×5 (lines 155, 629, 663, 693, 725): the_nameless_one/ragnarok#w1240, the_nameless_one/ragnarok#w1240occ2, the_nameless_one/ragnarok#w1240occ3, the_nameless_one/ragnarok#w1240occ4, the_nameless_one/ragnarok#w1240occ5
+- **ORECK** ×1 (lines 157) [all caps, variant of Oreck, also a Codex name: character Oreck]: the_nameless_one/ragnarok#w9557
+- **massive form** ×2 (lines 159, 739): the_nameless_one/ragnarok#w420, the_nameless_one/ragnarok#w420occ9
+- **structures** ×1 (lines 159): the_nameless_one/ragnarok#w779
+- **energy weapons** ×3 (lines 159, 703, 717) [variant of Energy weapons]: the_nameless_one/ragnarok#w375occ2, the_nameless_one/ragnarok#w375occ10, the_nameless_one/ragnarok#w375occ11
+- **Federation enforcement protocols** ×1 (lines 159): the_nameless_one/ragnarok#w7822occ14
+- **Enforcement personnel** ×1 (lines 163): the_nameless_one/ragnarok#w9550occ2
+- **Ragnarok** ×19 (lines 165, 183, 186, 320, 342, 348, 380, 410, 416, 430, 443, 449, 467, 576, 623, 643, 669, 794, 922) [capitalised mid-sentence, also a Codex name: character Geralt]: the_nameless_one/ragnarok#w8560, the_nameless_one/ragnarok#w8560occ2, the_nameless_one/ragnarok#w8560occ3, the_nameless_one/ragnarok#w8560occ4, the_nameless_one/ragnarok#w8560occ5, the_nameless_one/ragnarok#w8560occ6 …
+- **Norse mythology** ×1 (lines 167): the_nameless_one/ragnarok#w9564
+- **world** ×4 (lines 167, 412, 711, 922): the_nameless_one/ragnarok#w510, the_nameless_one/ragnarok#w510occ2, the_nameless_one/ragnarok#w510occ3, the_nameless_one/ragnarok#w510occ4
+- **energy bolt** ×2 (lines 171, 220): the_nameless_one/ragnarok#w375occ3, the_nameless_one/ragnarok#w375occ6
+- **battle** ×6 (lines 173, 186, 276, 582, 743, 814): the_nameless_one/ragnarok#w5483, the_nameless_one/ragnarok#w5483occ2, the_nameless_one/ragnarok#w5483occ3, the_nameless_one/ragnarok#w5483occ4, the_nameless_one/ragnarok#w5483occ5, the_nameless_one/ragnarok#w5483occ6
+- **scene 028.2** ×3 (lines 177, 477, 480): L177, the_nameless_one/ragnarok#w6124occ3, the_nameless_one/ragnarok#w6124occ4
+- **the trial** ×1 (lines 177) [variant of The Trial]: L177
+- **Federation Compliance Personnel** ×1 (lines 182) [capitalised mid-sentence]: the_nameless_one/ragnarok#w7822occ15
+- **The Five** ×2 (lines 182, 356) [capitalised mid-sentence]: the_nameless_one/ragnarok#w10occ18, the_nameless_one/ragnarok#w10occ40
+- **Freed Slaves** ×2 (lines 182, 764) [capitalised mid-sentence, variant of freed slaves]: the_nameless_one/ragnarok#w8366, the_nameless_one/ragnarok#w8366occ2
+- **fight** ×6 (lines 183, 290, 338, 504, 735, 747): the_nameless_one/ragnarok#w1421, the_nameless_one/ragnarok#w1421occ2, the_nameless_one/ragnarok#w1421occ3, the_nameless_one/ragnarok#w1421occ4, the_nameless_one/ragnarok#w1421occ5, the_nameless_one/ragnarok#w1421occ6
+- **Federation Enforcers** ×1 (lines 183) [capitalised mid-sentence, variant of Federation enforcers]: the_nameless_one/ragnarok#w7822occ16
+- **Depict the battle against Federation enforcers** ×1 (lines 186): the_nameless_one/ragnarok#w8122
+- **establish Geralt's galactic bounty/designation as "Ragnarok** ×1 (lines 186): the_nameless_one/ragnarok#w504occ2
+- **commit to offensive liberation campaigns** ×1 (lines 186): the_nameless_one/ragnarok#w9573
+- **liberation** ×25 (lines 186, 288, 352, 366, 388, 406, 445, 463, 506, 530, 546, 556, 562, 572, 639, 643, 679, 727, 765, 860, 864, 908, 914, 922) [variant of Liberation]: the_nameless_one/ragnarok#w6012, the_nameless_one/ragnarok#w6012occ2, the_nameless_one/ragnarok#w6012occ3, the_nameless_one/ragnarok#w6012occ4, the_nameless_one/ragnarok#w6012occ5, the_nameless_one/ragnarok#w6012occ6 …
+- **The Trial** ×1 (lines 188) [capitalised mid-sentence, variant of the trial]: the_nameless_one/ragnarok#w10occ19
+- **Federation enforcers** ×3 (lines 190, 234, 260) [variant of Federation Enforcers]: the_nameless_one/ragnarok#w7822occ18, the_nameless_one/ragnarok#w7822occ22, the_nameless_one/ragnarok#w7822occ23
+- **coordination** ×8 (lines 190, 226, 262, 486, 605, 707, 717, 729): the_nameless_one/ragnarok#w1551, the_nameless_one/ragnarok#w1551occ2, the_nameless_one/ragnarok#w1551occ3, the_nameless_one/ragnarok#w1551occ4, the_nameless_one/ragnarok#w1551occ5, the_nameless_one/ragnarok#w1551occ6 …
+- **Energy weapons** ×1 (lines 192) [variant of energy weapons]: the_nameless_one/ragnarok#w5725
+- **focused particle beams** ×1 (lines 192): the_nameless_one/ragnarok#w404
+- **shields** ×1 (lines 192): the_nameless_one/ragnarok#w9578
+- **targets** ×3 (lines 192, 703, 810): the_nameless_one/ragnarok#w5267, the_nameless_one/ragnarok#w5267occ2, the_nameless_one/ragnarok#w5267occ3
+- **property** ×15 (lines 192, 492, 510, 532, 601, 605, 663, 673, 693, 707, 782, 798, 852, 888, 918): the_nameless_one/ragnarok#w6946, the_nameless_one/ragnarok#w6946occ2, the_nameless_one/ragnarok#w6946occ3, the_nameless_one/ragnarok#w6946occ4, the_nameless_one/ragnarok#w6946occ5, the_nameless_one/ragnarok#w6946occ6 …
+- **glass sculptures** ×2 (lines 192, 322): the_nameless_one/ragnarok#w1227, the_nameless_one/ragnarok#w1227occ2
+- **deadly art** ×1 (lines 192): the_nameless_one/ragnarok#w4903
+- **fear responses** ×1 (lines 196): the_nameless_one/ragnarok#w1397
+- **Federation enforcer** ×2 (lines 198, 270): the_nameless_one/ragnarok#w7822occ19, the_nameless_one/ragnarok#w7822occ24
+- **smaller than Oreck** ×1 (lines 198): the_nameless_one/ragnarok#w1430
+- **faster** ×6 (lines 198, 406, 558, 828, 906, 912): the_nameless_one/ragnarok#w1211, the_nameless_one/ragnarok#w1211occ2, the_nameless_one/ragnarok#w1211occ3, the_nameless_one/ragnarok#w1211occ4, the_nameless_one/ragnarok#w1211occ5, the_nameless_one/ragnarok#w1211occ6
+- **surroundings** ×1 (lines 198): the_nameless_one/ragnarok#w9380
+- **energy blade** ×3 (lines 198, 210, 296): the_nameless_one/ragnarok#w375occ4, the_nameless_one/ragnarok#w375occ5, the_nameless_one/ragnarok#w375occ8
+- **clawed hand** ×3 (lines 198, 210, 390): the_nameless_one/ragnarok#w7172, the_nameless_one/ragnarok#w7172occ2, the_nameless_one/ragnarok#w7172occ3
+- **ZARON** ×1 (lines 208) [all caps, variant of Zaron, also a Codex name: character Zaron]: the_nameless_one/ragnarok#w9591
+- **systems** ×10 (lines 214, 300, 613, 669, 705, 796, 850, 854, 868, 898): the_nameless_one/ragnarok#w2649, the_nameless_one/ragnarok#w2649occ2, the_nameless_one/ragnarok#w2649occ3, the_nameless_one/ragnarok#w2649occ4, the_nameless_one/ragnarok#w2649occ5, the_nameless_one/ragnarok#w2649occ6 …
+- **understanding** ×5 (lines 214, 344, 516, 633, 701): the_nameless_one/ragnarok#w638, the_nameless_one/ragnarok#w638occ2, the_nameless_one/ragnarok#w638occ3, the_nameless_one/ragnarok#w638occ4, the_nameless_one/ragnarok#w638occ5
+- **TRUST ME.** ×1 (lines 218) [all caps]: the_nameless_one/ragnarok#w9596
+- **movement** ×4 (lines 220, 232, 463, 916) [variant of Movement]: the_nameless_one/ragnarok#w1276, the_nameless_one/ragnarok#w1276occ2, the_nameless_one/ragnarok#w1276occ3, the_nameless_one/ragnarok#w1276occ4
+- **telekinesis** ×6 (lines 228, 262, 290, 594, 838, 868): the_nameless_one/ragnarok#w7196, the_nameless_one/ragnarok#w7196occ2, the_nameless_one/ragnarok#w7196occ3, the_nameless_one/ragnarok#w7196occ4, the_nameless_one/ragnarok#w7196occ5, the_nameless_one/ragnarok#w7196occ6
+- **Sand** ×2 (lines 228, 814) [variant of sand]: the_nameless_one/ragnarok#w2218, the_nameless_one/ragnarok#w2218occ2
+- **armor's wing-mounts** ×1 (lines 236): the_nameless_one/ragnarok#w7457occ20
+- **wings** ×6 (lines 240, 250, 824, 828, 834, 878): the_nameless_one/ragnarok#w4537, the_nameless_one/ragnarok#w4537occ2, the_nameless_one/ragnarok#w4537occ3, the_nameless_one/ragnarok#w4537occ4, the_nameless_one/ragnarok#w4537occ5, the_nameless_one/ragnarok#w4537occ6
+- **former slave** ×11 (lines 264, 284, 322, 344, 386, 426, 655, 659, 721, 862): the_nameless_one/ragnarok#w3279, the_nameless_one/ragnarok#w3279occ2, the_nameless_one/ragnarok#w3279occ3, the_nameless_one/ragnarok#w3279occ4, the_nameless_one/ragnarok#w3279occ5, the_nameless_one/ragnarok#w3279occ6 …
+- **reinforcement** ×1 (lines 266): the_nameless_one/ragnarok#w9642
+- **absolute** ×11 (lines 284, 362, 673, 685, 747, 792, 798, 844, 866, 894): the_nameless_one/ragnarok#w972, the_nameless_one/ragnarok#w972occ2, the_nameless_one/ragnarok#w972occ3, the_nameless_one/ragnarok#w972occ4, the_nameless_one/ragnarok#w972occ5, the_nameless_one/ragnarok#w972occ6 …
+- **cosmic regulations** ×2 (lines 288, 888): the_nameless_one/ragnarok#w58occ3, the_nameless_one/ragnarok#w58occ23
+- **patterns** ×8 (lines 290, 404, 496, 570, 655, 832, 868): the_nameless_one/ragnarok#w97, the_nameless_one/ragnarok#w97occ2, the_nameless_one/ragnarok#w97occ3, the_nameless_one/ragnarok#w97occ4, the_nameless_one/ragnarok#w97occ5, the_nameless_one/ragnarok#w97occ6 …
+- **visibility** ×5 (lines 290, 402, 451, 552, 641): the_nameless_one/ragnarok#w7335, the_nameless_one/ragnarok#w7335occ2, the_nameless_one/ragnarok#w7335occ3, the_nameless_one/ragnarok#w7335occ4, the_nameless_one/ragnarok#w7335occ5
+- **shadow-being** ×1 (lines 296): the_nameless_one/ragnarok#w799occ2
+- **decision** ×3 (lines 304, 394, 538): the_nameless_one/ragnarok#w844, the_nameless_one/ragnarok#w844occ2, the_nameless_one/ragnarok#w844occ3
+- **signal** ×6 (lines 308, 512, 550, 554, 617, 695): the_nameless_one/ragnarok#w5600, the_nameless_one/ragnarok#w5600occ2, the_nameless_one/ragnarok#w5600occ3, the_nameless_one/ragnarok#w5600occ4, the_nameless_one/ragnarok#w5600occ5, the_nameless_one/ragnarok#w5600occ6
+- **responsibility** ×4 (lines 316, 352, 546, 633): the_nameless_one/ragnarok#w295, the_nameless_one/ragnarok#w295occ2, the_nameless_one/ragnarok#w295occ3, the_nameless_one/ragnarok#w295occ4
+- **anonymity** ×3 (lines 316, 334, 453): the_nameless_one/ragnarok#w9668, the_nameless_one/ragnarok#w9668occ2, the_nameless_one/ragnarok#w9668occ3
+- **Federation vessel** ×1 (lines 322): the_nameless_one/ragnarok#w7822occ30
+- **extend** ×4 (lines 338, 546, 727, 790): the_nameless_one/ragnarok#w380, the_nameless_one/ragnarok#w380occ2, the_nameless_one/ragnarok#w380occ3, the_nameless_one/ragnarok#w380occ4
+- **constellation** ×1 (lines 356): the_nameless_one/ragnarok#w7801
+- **trust** ×4 (lines 362, 370, 372, 661): the_nameless_one/ragnarok#w1582, the_nameless_one/ragnarok#w1582occ2, the_nameless_one/ragnarok#w1582occ3, the_nameless_one/ragnarok#w1582occ4
+- **gesture** ×5 (lines 368, 390, 611, 691, 701): the_nameless_one/ragnarok#w1535, the_nameless_one/ragnarok#w1535occ2, the_nameless_one/ragnarok#w1535occ4, the_nameless_one/ragnarok#w1535occ5, the_nameless_one/ragnarok#w1535occ6
+- **perimeter** ×1 (lines 374): the_nameless_one/ragnarok#w3536
+- **free** ×7 (lines 388, 534, 544, 560, 631, 673, 886): the_nameless_one/ragnarok#w3903, the_nameless_one/ragnarok#w3903occ2, the_nameless_one/ragnarok#w3903occ3, the_nameless_one/ragnarok#w3903occ4, the_nameless_one/ragnarok#w3903occ5, the_nameless_one/ragnarok#w3903occ6 …
+- **shoulder** ×1 (lines 390): the_nameless_one/ragnarok#w3469
+- **war** ×5 (lines 394, 424, 445, 465, 574): the_nameless_one/ragnarok#w4695, the_nameless_one/ragnarok#w4695occ2, the_nameless_one/ragnarok#w4695occ3, the_nameless_one/ragnarok#w4695occ4, the_nameless_one/ragnarok#w4695occ5
+- **observer** ×2 (lines 398, 578): the_nameless_one/ragnarok#w9007, the_nameless_one/ragnarok#w9007occ2
+- **populations** ×2 (lines 402, 560): the_nameless_one/ragnarok#w3066, the_nameless_one/ragnarok#w3066occ2
+- **enslavement camps** ×1 (lines 406): the_nameless_one/ragnarok#w7607occ2
+- **Movement** ×2 (lines 406, 558) [variant of movement]: the_nameless_one/ragnarok#w1370, the_nameless_one/ragnarok#w1370occ2
+- **spreads** ×3 (lines 406, 558, 906): the_nameless_one/ragnarok#w9702, the_nameless_one/ragnarok#w9702occ2, the_nameless_one/ragnarok#w9702occ3
+- **conditioning** ×5 (lines 408, 685, 713, 747, 886): the_nameless_one/ragnarok#w8398, the_nameless_one/ragnarok#w8398occ2, the_nameless_one/ragnarok#w8398occ3, the_nameless_one/ragnarok#w8398occ4, the_nameless_one/ragnarok#w8398occ5
+- **twilight of gods** ×2 (lines 410, 469): the_nameless_one/ragnarok#w7891, the_nameless_one/ragnarok#w7891occ2
+- **threat classification** ×1 (lines 410): the_nameless_one/ragnarok#w788occ12
+- **promise** ×7 (lines 412, 465, 578, 580, 810, 924, 926): the_nameless_one/ragnarok#w2467, the_nameless_one/ragnarok#w2467occ2, the_nameless_one/ragnarok#w2467occ3, the_nameless_one/ragnarok#w2467occ4, the_nameless_one/ragnarok#w2467occ5, the_nameless_one/ragnarok#w2467occ6 …
+- **cosmic order** ×18 (lines 412, 443, 461, 486, 564, 601, 637, 673, 794, 798, 800, 844, 862, 880, 894, 918, 920, 922): the_nameless_one/ragnarok#w58occ6, the_nameless_one/ragnarok#w58occ8, the_nameless_one/ragnarok#w58occ9, the_nameless_one/ragnarok#w58occ10, the_nameless_one/ragnarok#w58occ11, the_nameless_one/ragnarok#w58occ12 …
+- **demonstration** ×6 (lines 414, 463, 637, 794, 862, 866): the_nameless_one/ragnarok#w1627, the_nameless_one/ragnarok#w1627occ2, the_nameless_one/ragnarok#w1627occ3, the_nameless_one/ragnarok#w1627occ4, the_nameless_one/ragnarok#w1627occ5, the_nameless_one/ragnarok#w1627occ6
+- **gesture-language** ×1 (lines 418): the_nameless_one/ragnarok#w1535occ3
+- **threshold** ×1 (lines 418): the_nameless_one/ragnarok#w2052
+- **trinity of awareness** ×1 (lines 426): the_nameless_one/ragnarok#w9014
+- **Marked** ×1 (lines 428): the_nameless_one/ragnarok#w9704
+- **Hunted** ×1 (lines 428): the_nameless_one/ragnarok#w9705
+- **Identified** ×1 (lines 428): the_nameless_one/ragnarok#w9706
+- **crimson** ×1 (lines 434): the_nameless_one/ragnarok#w7797
+- **sunset** ×1 (lines 434): the_nameless_one/ragnarok#w1654
+- **prophecy** ×1 (lines 434): the_nameless_one/ragnarok#w9708
+- **galaxy's vast bureaucratic network** ×1 (lines 436): the_nameless_one/ragnarok#w5508occ5
+- **SUBJECT: RAGNAROK (Primary Identity: Geralt)** ×1 (lines 438): the_nameless_one/ragnarok#w9712
+- **Identity** ×5 (lines 438, 443, 453, 465, 786) [capitalised mid-sentence]: the_nameless_one/ragnarok#w9713, the_nameless_one/ragnarok#w9713occ2, the_nameless_one/ragnarok#w9713occ3, the_nameless_one/ragnarok#w9713occ4, the_nameless_one/ragnarok#w9713occ5
+- **SPECIES: Human (Earth Origin)** ×1 (lines 439): the_nameless_one/ragnarok#w9714
+- **CRIMES: Unauthorized Aeon Keeper Artifact Possession, Assault on Federation Personnel, Inciting Rebellion, Genetic Modification Without Authorization** ×1 (lines 440): the_nameless_one/ragnarok#w9715
+- **STATUS: ACTIVE THREAT - TERMINATE OR CAPTURE** ×1 (lines 441) [all caps]: the_nameless_one/ragnarok#w9720
+- **BOUNTY: MAXIMUM** ×1 (lines 442) [all caps]: the_nameless_one/ragnarok#w9726
+- **NOTES: Subject refuses concealment. Face recorded. Identity confirmed. Dragon Mail bonded at soul level—confiscation may require subject termination. Approach with extreme caution. Designation "Ragnarok" reflects assessed threat to cosmic order.** ×1 (lines 443): the_nameless_one/ragnarok#w9728
+- **Face** ×2 (lines 443, 786): the_nameless_one/ragnarok#w9729, the_nameless_one/ragnarok#w9729occ2
+- **Defiance** ×1 (lines 455): the_nameless_one/ragnarok#w7963
+- **battles** ×1 (lines 457): the_nameless_one/ragnarok#w9733
+- **liberations** ×1 (lines 457): the_nameless_one/ragnarok#w9734
+- **defeats** ×2 (lines 457, 765): the_nameless_one/ragnarok#w9735, the_nameless_one/ragnarok#w9735occ2
+- **victories** ×1 (lines 457): the_nameless_one/ragnarok#w9736
+- **campaign** ×6 (lines 463, 479, 482, 574, 765, 908): the_nameless_one/ragnarok#w8511, the_nameless_one/ragnarok#w8511occ2, the_nameless_one/ragnarok#w8511occ3, the_nameless_one/ragnarok#w8511occ4, the_nameless_one/ragnarok#w8511occ5, the_nameless_one/ragnarok#w8511occ6
+- **Liberation Strike Team Staging Ground** ×1 (lines 476) [capitalised mid-sentence]: the_nameless_one/ragnarok#w9259
+- **Second Compound** ×1 (lines 476) [capitalised mid-sentence, variant of second compound]: the_nameless_one/ragnarok#w3033
+- **participants: Geralt, Mika, Oreck, Dren, Strike Team Volunteers, Applicator, Zaron** ×1 (lines 478): the_nameless_one/ragnarok#w6117occ3
+- **volunteers** ×8 (lines 479, 496, 530, 542, 627, 727, 786, 862): the_nameless_one/ragnarok#w9745, the_nameless_one/ragnarok#w9745occ2, the_nameless_one/ragnarok#w9745occ3, the_nameless_one/ragnarok#w9745occ4, the_nameless_one/ragnarok#w9745occ5, the_nameless_one/ragnarok#w9745occ6 …
+- **continuity: Days after scene 028.2 following a three-day march northeast** ×1 (lines 480): the_nameless_one/ragnarok#w5573occ3
+- **presentation: cutscene** ×2 (lines 481, 767): the_nameless_one/ragnarok#w2463occ3, the_nameless_one/ragnarok#w2463occ5
+- **cutscene purpose: Plan the three-point assault on the second compound and establish the transition from defense to offensive campaign.** ×1 (lines 482): the_nameless_one/ragnarok#w2827occ6
+- **second compound** ×4 (lines 482, 486, 597, 768) [variant of Second Compound]: the_nameless_one/ragnarok#w1449occ3, the_nameless_one/ragnarok#w1449occ4, the_nameless_one/ragnarok#w1449occ5, the_nameless_one/ragnarok#w1449occ6
+- **The Infiltration** ×1 (lines 484) [capitalised mid-sentence]: the_nameless_one/ragnarok#w10occ51
+- **three days' march northeast** ×1 (lines 486): the_nameless_one/ragnarok#w696occ10
+- **liberated territory** ×1 (lines 486): the_nameless_one/ragnarok#w9445occ4
+- **Anunnaki communication** ×1 (lines 486): the_nameless_one/ragnarok#w2976occ16
+- **status reports** ×1 (lines 486): the_nameless_one/ragnarok#w3726occ2
+- **daily coordination** ×1 (lines 486): the_nameless_one/ragnarok#w5722
+- **assumption** ×8 (lines 486, 490, 494, 556, 707, 711, 864, 880): the_nameless_one/ragnarok#w6512, the_nameless_one/ragnarok#w6512occ2, the_nameless_one/ragnarok#w6512occ3, the_nameless_one/ragnarok#w6512occ4, the_nameless_one/ragnarok#w6512occ5, the_nameless_one/ragnarok#w6512occ6 …
+- **magnification capabilities** ×1 (lines 490): the_nameless_one/ragnarok#w9751
+- **optic nerve** ×1 (lines 490): the_nameless_one/ragnarok#w7986
+- **defensive positions** ×2 (lines 490, 568): the_nameless_one/ragnarok#w2081occ2, the_nameless_one/ragnarok#w2081occ5
+- **external threat** ×2 (lines 490, 707): the_nameless_one/ragnarok#w2117, the_nameless_one/ragnarok#w2117occ2
+- **walls** ×3 (lines 492, 603, 721): the_nameless_one/ragnarok#w1114, the_nameless_one/ragnarok#w1114occ2, the_nameless_one/ragnarok#w1114occ3
+- **enemies** ×3 (lines 492, 582, 663): the_nameless_one/ragnarok#w3804, the_nameless_one/ragnarok#w3804occ2, the_nameless_one/ragnarok#w3804occ3
+- **guards** ×10 (lines 496, 615, 631, 639, 711, 721, 733, 745, 786, 860) [variant of Guards]: the_nameless_one/ragnarok#w3476, the_nameless_one/ragnarok#w3476occ2, the_nameless_one/ragnarok#w3476occ3, the_nameless_one/ragnarok#w3476occ4, the_nameless_one/ragnarok#w3476occ5, the_nameless_one/ragnarok#w3476occ6 …
+- **strike team** ×2 (lines 496, 524): the_nameless_one/ragnarok#w5019occ3, the_nameless_one/ragnarok#w5019occ4
+- **team** ×16 (lines 496, 524, 528, 548, 550, 568, 594, 603, 609, 611, 613, 627, 697, 737, 858): the_nameless_one/ragnarok#w9754, the_nameless_one/ragnarok#w9754occ2, the_nameless_one/ragnarok#w9754occ3, the_nameless_one/ragnarok#w9754occ4, the_nameless_one/ragnarok#w9754occ5, the_nameless_one/ragnarok#w9754occ6 …
+- **golden sheen** ×1 (lines 496): the_nameless_one/ragnarok#w3008occ2
+- **central structure** ×4 (lines 496, 613, 755, 792): the_nameless_one/ragnarok#w2636, the_nameless_one/ragnarok#w2636occ2, the_nameless_one/ragnarok#w2636occ3, the_nameless_one/ragnarok#w2636occ4
+- **patrol patterns** ×1 (lines 496): the_nameless_one/ragnarok#w3376occ4
+- **rotating** ×1 (lines 496): the_nameless_one/ragnarok#w9756
+- **four hours** ×1 (lines 496): the_nameless_one/ragnarok#w296occ2
+- **tactical awareness** ×2 (lines 498, 651): the_nameless_one/ragnarok#w2992occ10, the_nameless_one/ragnarok#w2992occ14
+- **rough** ×1 (lines 498): the_nameless_one/ragnarok#w1334
+- **The slaves** ×1 (lines 500): the_nameless_one/ragnarok#w10occ55
+- **dormitory** ×1 (lines 502): the_nameless_one/ragnarok#w7353
+- **cognitive enhancement** ×1 (lines 502): the_nameless_one/ragnarok#w4960
+- **obedience** ×1 (lines 502): the_nameless_one/ragnarok#w3194
+- **genetic and psychological manipulation** ×1 (lines 502): the_nameless_one/ragnarok#w3014
+- **scars** ×1 (lines 510): the_nameless_one/ragnarok#w5323
+- **physical markers** ×2 (lines 510, 605): the_nameless_one/ragnarok#w192, the_nameless_one/ragnarok#w192occ2
+- **risk** ×4 (lines 516, 530, 544, 584): the_nameless_one/ragnarok#w914, the_nameless_one/ragnarok#w914occ2, the_nameless_one/ragnarok#w914occ3, the_nameless_one/ragnarok#w914occ4
+- **being first through the breach** ×1 (lines 516): the_nameless_one/ragnarok#w80occ14
+- **striking from inside** ×1 (lines 516): the_nameless_one/ragnarok#w3860
+- **skin of those still enslaved** ×1 (lines 516): the_nameless_one/ragnarok#w1045occ2
+- **enslaved** ×10 (lines 516, 530, 546, 615, 741, 765, 786, 790, 858, 920): the_nameless_one/ragnarok#w3886, the_nameless_one/ragnarok#w3886occ2, the_nameless_one/ragnarok#w3886occ3, the_nameless_one/ragnarok#w3886occ4, the_nameless_one/ragnarok#w3886occ6, the_nameless_one/ragnarok#w3886occ7 …
+- **front gate** ×4 (lines 522, 552, 594, 653): the_nameless_one/ragnarok#w4831, the_nameless_one/ragnarok#w4831occ3, the_nameless_one/ragnarok#w4831occ4, the_nameless_one/ragnarok#w4831occ6
+- **gate** ×13 (lines 522, 552, 554, 594, 653, 663, 671, 683, 691, 693, 715, 751, 814): the_nameless_one/ragnarok#w8675, the_nameless_one/ragnarok#w8675occ2, the_nameless_one/ragnarok#w8675occ3, the_nameless_one/ragnarok#w8675occ4, the_nameless_one/ragnarok#w8675occ5, the_nameless_one/ragnarok#w8675occ6 …
+- **armored figure** ×3 (lines 522, 621, 641): the_nameless_one/ragnarok#w9031occ3, the_nameless_one/ragnarok#w9031occ4, the_nameless_one/ragnarok#w9031occ5
+- **massive reptilian presence** ×1 (lines 524): the_nameless_one/ragnarok#w420occ7
+- **rear entrance** ×1 (lines 526): the_nameless_one/ragnarok#w9765
+- **chaos begins** ×2 (lines 526, 554): the_nameless_one/ragnarok#w67occ2, the_nameless_one/ragnarok#w67occ3
+- **Three-point assault** ×1 (lines 528): the_nameless_one/ragnarok#w142occ3
+- **disabled** ×5 (lines 528, 709, 743, 749, 786) [variant of Disabled]: the_nameless_one/ragnarok#w9767, the_nameless_one/ragnarok#w9767occ2, the_nameless_one/ragnarok#w9767occ3, the_nameless_one/ragnarok#w9767occ4, the_nameless_one/ragnarok#w9767occ5
+- **twenty beings** ×1 (lines 530): the_nameless_one/ragnarok#w465occ4
+- **fortified position** ×1 (lines 532): the_nameless_one/ragnarok#w9772
+- **Success** ×1 (lines 534): the_nameless_one/ragnarok#w6364
+- **cause** ×3 (lines 534, 584, 735): the_nameless_one/ragnarok#w3885, the_nameless_one/ragnarok#w3885occ2, the_nameless_one/ragnarok#w3885occ3
+- **righteous** ×1 (lines 534): the_nameless_one/ragnarok#w9774
+- **judgment** ×2 (lines 538, 661): the_nameless_one/ragnarok#w5341, the_nameless_one/ragnarok#w5341occ2
+- **strangers** ×2 (lines 538, 544): the_nameless_one/ragnarok#w9776, the_nameless_one/ragnarok#w9776occ2
+- **young male** ×1 (lines 542): the_nameless_one/ragnarok#w321
+- **name "Dren** ×1 (lines 542): the_nameless_one/ragnarok#w969occ2
+- **after receiving speech** ×1 (lines 542): the_nameless_one/ragnarok#w2590occ7
+- **privilege** ×1 (lines 546): the_nameless_one/ragnarok#w9778
+- **vigilance** ×1 (lines 546): the_nameless_one/ragnarok#w8224
+- **Mika's team** ×1 (lines 548): the_nameless_one/ragnarok#w7362occ11
+- **infiltrates** ×2 (lines 548, 594): the_nameless_one/ragnarok#w9779, the_nameless_one/ragnarok#w9779occ2
+- **dawn** ×3 (lines 548, 568, 594): the_nameless_one/ragnarok#w1674, the_nameless_one/ragnarok#w1674occ2, the_nameless_one/ragnarok#w1674occ3
+- **mining operations** ×2 (lines 548, 603): the_nameless_one/ragnarok#w7046, the_nameless_one/ragnarok#w7046occ2
+- **guard** ×17 (lines 548, 594, 603, 607, 611, 613, 665, 667, 675, 677, 685, 703, 737, 739, 741, 751): the_nameless_one/ragnarok#w3614, the_nameless_one/ragnarok#w3614occ2, the_nameless_one/ragnarok#w3614occ3, the_nameless_one/ragnarok#w3614occ4, the_nameless_one/ragnarok#w3614occ5, the_nameless_one/ragnarok#w3614occ6 …
+- **storage** ×5 (lines 548, 613, 703, 737, 858): the_nameless_one/ragnarok#w2724, the_nameless_one/ragnarok#w2724occ2, the_nameless_one/ragnarok#w2724occ3, the_nameless_one/ragnarok#w2724occ4, the_nameless_one/ragnarok#w2724occ5
+- **Oreck and assault team** ×1 (lines 550): the_nameless_one/ragnarok#w8879occ29
+- **rear breach point** ×1 (lines 550): the_nameless_one/ragnarok#w9765occ4
+- **midday** ×3 (lines 552, 592, 594): the_nameless_one/ragnarok#w9784, the_nameless_one/ragnarok#w9784occ2, the_nameless_one/ragnarok#w9784occ3
+- **Maximum visibility** ×1 (lines 552): the_nameless_one/ragnarok#w9561occ2
+- **Maximum intimidation** ×1 (lines 552): the_nameless_one/ragnarok#w9561occ3
+- **Draw every eye** ×1 (lines 552): the_nameless_one/ragnarok#w9785
+- **Hit fast** ×1 (lines 554): the_nameless_one/ragnarok#w9786
+- **hit hard** ×1 (lines 554): the_nameless_one/ragnarok#w1148occ2
+- **coordinate response** ×1 (lines 554): the_nameless_one/ragnarok#w2818occ3
+- **architecture's skin** ×1 (lines 556): the_nameless_one/ragnarok#w1186
+- **fantasy** ×2 (lines 556, 864): the_nameless_one/ragnarok#w9787, the_nameless_one/ragnarok#w9787occ2
+- **Pattern** ×1 (lines 558): the_nameless_one/ragnarok#w9788
+- **compounds** ×5 (lines 560, 603, 643, 910, 916): the_nameless_one/ragnarok#w9789, the_nameless_one/ragnarok#w9789occ2, the_nameless_one/ragnarok#w9789occ3, the_nameless_one/ragnarok#w9789occ4, the_nameless_one/ragnarok#w9789occ5
+- **natural order** ×5 (lines 560, 721, 802, 848, 876): the_nameless_one/ragnarok#w1888, the_nameless_one/ragnarok#w1888occ2, the_nameless_one/ragnarok#w1888occ3, the_nameless_one/ragnarok#w1888occ4, the_nameless_one/ragnarok#w1888occ5
+- **strategic evolution** ×1 (lines 562): the_nameless_one/ragnarok#w3068
+- **defensive operations** ×1 (lines 562): the_nameless_one/ragnarok#w2081occ4
+- **offensive campaigns** ×1 (lines 562): the_nameless_one/ragnarok#w9574occ5
+- **protecting liberation** ×1 (lines 562): the_nameless_one/ragnarok#w3344occ2
+- **extending liberation** ×1 (lines 562): the_nameless_one/ragnarok#w959occ2
+- **Terrifying** ×1 (lines 564): the_nameless_one/ragnarok#w1127
+- **exhilarating** ×1 (lines 564): the_nameless_one/ragnarok#w9301
+- **Confidence** ×1 (lines 566): the_nameless_one/ragnarok#w9790
+- **Overconfidence** ×1 (lines 566): the_nameless_one/ragnarok#w9791
+- **Mika's infiltration group** ×1 (lines 568): the_nameless_one/ragnarok#w7362occ12
+- **staging area** ×1 (lines 568): the_nameless_one/ragnarok#w9793
+- **wait** ×1 (lines 568): the_nameless_one/ragnarok#w1637
+- **Oreck's assault team** ×1 (lines 568): the_nameless_one/ragnarok#w8879occ30
+- **breach protocols** ×1 (lines 568): the_nameless_one/ragnarok#w4599occ5
+- **main compound** ×1 (lines 568): the_nameless_one/ragnarok#w7435
+- **manned** ×1 (lines 568): the_nameless_one/ragnarok#w7709
+- **offensive operation** ×1 (lines 568): the_nameless_one/ragnarok#w9574occ6
+- **scene 028.4** ×3 (lines 588, 763, 766): L588, the_nameless_one/ragnarok#w6124occ7, the_nameless_one/ragnarok#w6124occ8
+- **Guards** ×3 (lines 593, 717, 898) [capitalised mid-sentence, variant of guards]: the_nameless_one/ragnarok#w7526, the_nameless_one/ragnarok#w7526occ2, the_nameless_one/ragnarok#w7526occ3
+- **The Approach** ×1 (lines 599) [capitalised mid-sentence]: the_nameless_one/ragnarok#w10occ60
+- **light** ×2 (lines 601, 681): the_nameless_one/ragnarok#w1136, the_nameless_one/ragnarok#w1136occ2
+- **two hundred beings** ×4 (lines 605, 711, 864, 884): the_nameless_one/ragnarok#w212occ8, the_nameless_one/ragnarok#w212occ9, the_nameless_one/ragnarok#w212occ12, the_nameless_one/ragnarok#w212occ13
+- **communication systems** ×1 (lines 613) [variant of Communication systems]: the_nameless_one/ragnarok#w996occ4
+- **golden flesh** ×4 (lines 615, 774, 832, 874): the_nameless_one/ragnarok#w3008occ3, the_nameless_one/ragnarok#w3008occ5, the_nameless_one/ragnarok#w3008occ6, the_nameless_one/ragnarok#w3008occ7
+- **crude club** ×2 (lines 633, 703): the_nameless_one/ragnarok#w614occ4, the_nameless_one/ragnarok#w614occ5
+- **hammer** ×1 (lines 639): the_nameless_one/ragnarok#w8594
+- **sun** ×1 (lines 641): the_nameless_one/ragnarok#w797
+- **radiance** ×1 (lines 655): the_nameless_one/ragnarok#w1728
+- **miles** ×1 (lines 655): the_nameless_one/ragnarok#w9385
+- **verbal declaration** ×1 (lines 655): the_nameless_one/ragnarok#w1995occ2
+- **Helm** ×2 (lines 655, 786) [variant of helm]: the_nameless_one/ragnarok#w9830, the_nameless_one/ragnarok#w9830occ2
+- **Guard posts** ×2 (lines 657, 707): the_nameless_one/ragnarok#w7194, the_nameless_one/ragnarok#w7194occ2
+- **tactical suggestions** ×1 (lines 661): the_nameless_one/ragnarok#w2992occ15
+- **smaller** ×1 (lines 665): the_nameless_one/ragnarok#w1430occ2
+- **younger** ×1 (lines 665): the_nameless_one/ragnarok#w3613
+- **Anunnaki dialect** ×1 (lines 667): the_nameless_one/ragnarok#w2976occ26
+- **organized liberation force** ×1 (lines 679): the_nameless_one/ragnarok#w129occ3
+- **armored gauntlet** ×1 (lines 681): the_nameless_one/ragnarok#w9031occ6
+- **Federation enforcement** ×1 (lines 683): the_nameless_one/ragnarok#w7822occ37
+- **Communication systems** ×2 (lines 705, 898) [variant of communication systems]: the_nameless_one/ragnarok#w4256, the_nameless_one/ragnarok#w4256occ2
+- **guard force** ×2 (lines 709, 729): the_nameless_one/ragnarok#w3614occ14, the_nameless_one/ragnarok#w3614occ15
+- **scrambling** ×1 (lines 709): the_nameless_one/ragnarok#w8595
+- **enslaved population** ×4 (lines 711, 864, 884, 894): the_nameless_one/ragnarok#w3886occ5, the_nameless_one/ragnarok#w3886occ11, the_nameless_one/ragnarok#w3886occ12, the_nameless_one/ragnarok#w3886occ13
+- **liberators** ×2 (lines 711, 912): the_nameless_one/ragnarok#w9853, the_nameless_one/ragnarok#w9853occ2
+- **victims** ×1 (lines 711): the_nameless_one/ragnarok#w3398
+- **telekinetic barriers** ×1 (lines 719): the_nameless_one/ragnarok#w6961occ8
+- **structural weakness** ×1 (lines 725): the_nameless_one/ragnarok#w2653
+- **rubble** ×1 (lines 725): the_nameless_one/ragnarok#w2514
+- **tactical situation** ×1 (lines 731): the_nameless_one/ragnarok#w2992occ17
+- **strategic positioning** ×2 (lines 735, 856): the_nameless_one/ragnarok#w3068occ2, the_nameless_one/ragnarok#w3068occ3
+- **element of surprise** ×1 (lines 735): the_nameless_one/ragnarok#w4650
+- **exit** ×1 (lines 737): the_nameless_one/ragnarok#w9865
+- **defensive formation** ×1 (lines 739): the_nameless_one/ragnarok#w2081occ7
+- **ground** ×3 (lines 741, 830, 842): the_nameless_one/ragnarok#w196, the_nameless_one/ragnarok#w196occ2, the_nameless_one/ragnarok#w196occ3
+- **Anunnaki supremacy** ×1 (lines 747): the_nameless_one/ragnarok#w2976occ30
+- **vengeance** ×1 (lines 749): the_nameless_one/ragnarok#w9873
+- **Disabled** ×1 (lines 753) [variant of disabled]: the_nameless_one/ragnarok#w9875
+- **Disarmed** ×1 (lines 753): the_nameless_one/ragnarok#w9876
+- **Contained** ×1 (lines 753): the_nameless_one/ragnarok#w9877
+- **scene 028.5** ×1 (lines 759): L759
+- **location: Second Anunnaki Compound / Central Plaza** ×1 (lines 762): the_nameless_one/ragnarok#w5048occ6
+- **time: year 17,503** ×1 (lines 763): the_nameless_one/ragnarok#w328occ17
+- **Mika, Oreck, Applicator, Zaron, Newly Freed Slaves** ×1 (lines 764) [capitalised mid-sentence]: the_nameless_one/ragnarok#w7362occ22
+- **focus: Geralt** ×1 (lines 765): the_nameless_one/ragnarok#w2564occ8
+- **Anunnaki Overseer** ×2 (lines 765, 772) [capitalised mid-sentence]: the_nameless_one/ragnarok#w2976occ33, the_nameless_one/ragnarok#w2976occ34
+- **liberating** ×1 (lines 765): the_nameless_one/ragnarok#w9334
+- **Ragnarok" liberation campaign** ×1 (lines 765): the_nameless_one/ragnarok#w8560occ18
+- **continuity: Immediately follows scene 028.4** ×1 (lines 766): the_nameless_one/ragnarok#w5573occ5
+- **cutscene purpose: Depict Geralt** ×1 (lines 768): the_nameless_one/ragnarok#w2827occ10
+- **defeating the Overseer** ×1 (lines 768): the_nameless_one/ragnarok#w6330
+- **liberating the second compound** ×1 (lines 768): the_nameless_one/ragnarok#w9334occ2
+- **establishing the momentum of the rebellion** ×1 (lines 768): the_nameless_one/ragnarok#w2436
+- **The Duel** ×1 (lines 770) [capitalised mid-sentence]: the_nameless_one/ragnarok#w10occ77
+- **Eyes** ×1 (lines 776) [variant of eyes]: the_nameless_one/ragnarok#w9882
+- **sensors** ×3 (lines 776, 832, 868): the_nameless_one/ragnarok#w3827, the_nameless_one/ragnarok#w3827occ2, the_nameless_one/ragnarok#w3827occ3
+- **SLAVE** ×1 (lines 780) [all caps, variant of slave]: the_nameless_one/ragnarok#w8981
+- **Weapons** ×1 (lines 796) [variant of weapons]: the_nameless_one/ragnarok#w3589
+- **armored hands** ×1 (lines 804): the_nameless_one/ragnarok#w9031occ7
+- **Energy beams** ×1 (lines 810): the_nameless_one/ragnarok#w5725occ4
+- **energy projectors** ×3 (lines 816, 850, 870): the_nameless_one/ragnarok#w375occ13, the_nameless_one/ragnarok#w375occ17, the_nameless_one/ragnarok#w375occ18
+- **defensive fields** ×5 (lines 832, 836, 838, 854, 870): the_nameless_one/ragnarok#w2081occ9, the_nameless_one/ragnarok#w2081occ10, the_nameless_one/ragnarok#w2081occ11, the_nameless_one/ragnarok#w2081occ13, the_nameless_one/ragnarok#w2081occ14
+- **joints** ×2 (lines 832, 868): the_nameless_one/ragnarok#w1320, the_nameless_one/ragnarok#w1320occ2
+- **weapons systems** ×1 (lines 850): the_nameless_one/ragnarok#w3042occ13
+- **mechanisms** ×1 (lines 850): the_nameless_one/ragnarok#w3820
+- **combat systems** ×1 (lines 854): the_nameless_one/ragnarok#w3380occ16
+- **combat capability** ×1 (lines 870): the_nameless_one/ragnarok#w3380occ18
+- **hierarchies** ×1 (lines 882): the_nameless_one/ragnarok#w7132
+- **Casualties** ×1 (lines 898) [variant of casualties]: the_nameless_one/ragnarok#w9925
+- **newly freed** ×2 (lines 900, 924): the_nameless_one/ragnarok#w1252occ3, the_nameless_one/ragnarok#w1252occ4
+- **Processing** ×1 (lines 902) [variant of processing]: the_nameless_one/ragnarok#w9926
+- **Liberation** ×1 (lines 906) [variant of liberation]: the_nameless_one/ragnarok#w9259occ2
+- **chapter 028-ragnarok** ×1 (lines 934): the_nameless_one/ragnarok#w1092occ4
+
+## Not found in the cited line (kept for review)
+
+- L21: Dragon Mail
+- L23: Dragon Mail
+- L29: Oreck
+- L33: Geralt
+- L37: Geralt
+- L41: Oreck
+- L43: Oreck
+- L51: Galactic Federation
+- L61: Oreck
+- L67: Ger
+- L79: mask
+- L81: nothing
+- L89: leader
+- L95: nothing
+- L97: nothing
+- L99: nothing
+- L105: nothing
+- L107: nothing
+- L109: nothing
+- L111: nothing
+- L113: nothing
+- L117: data tablet
+- L119: nothing
+- L121: nothing
+- L123: nothing
+- L129: nothing
+- L131: nothing
+- L133: nothing
+- L137: the enforcer of cosmic law
+- L139: Federation
+- L141: Federation personnel
+- L141: weapons
+- L141: concealed holsters
+- L141: energy fields
+- L141: military training
+- L143: armor
+- L143: Applicator
+- L145: Geralt
+- L145: Zaron's consciousness
+- L145: Applicator's calculations
+- L145: his own body
+- L163: Federation personnel
+- L163: energy weapons
+- L167: power
+- L167: normal human capacity
+- L175: 
+- L183: Federation Compliance Personnel
+- L183: Mika
+- L183: The Five
+- L183: Freed Slaves
+- L200: Zaron's consciousness
+- L202: Zaron's consciousness
+- L222: armor
+- L224: Applicator
+- L226: armor
+- L240: armor
+- L246: Geralt
+- L248: Zaron
+- L250: armor
+- L252: armor
+- L282: Subject Geralt
+- L284: armor
+- L286: Earth
+- L298: weapon
+- L304: Federation
+- L306: Federation
+- L316: galaxy
+- L346: mask
+- L358: mask
+- L360: mask
+- L362: armor
+- L364: armor
+- L368: armor
+- L376: Federation
+- L376: surveillance
+- L378: armor
+- L380: armor
+- L382: armor
+- L384: armor
+- L388: armor
+- L394: armor
+- L400: weapon
+- L404: strategy
+- L465: celebration
+- L478: year 17,503
+- L478: Days after scene 028.2
+- L478: three-day march northeast
+- L479: focus: Ger than Mika, and Oreck plan a three-point assault on the second Anunnaki compound three days' march away; volunteers commit to the offensive campaign.
+- L486: Anunnaki compound
+- L488: compound
+- L494: compound
+- L496: Anunnaki
+- L498: confidence
+- L506: success
+- L506: existence
+- L530: compound
+- L534: combat
+- L540: volunteers
+- L540: movement
+- L546: others
+- L548: movement
+- L548: staging area
+- L548: wait
+- L552: work parties
+- L552: mining operations
+- L552: inside compound boundaries
+- L552: guard posts
+- L552: weapon storage
+- L558: Anunn.
+- L558: cosmic order
+- L558: courage
+- L564: tactical implications
+- L572: Applicator
+- L586: 
+- L598: purpose
+- L605: work parties
+- L609: work quotas
+- L611: weapon storage
+- L615: central structure
+- L617: Overseer
+- L619: signal
+- L625: 
+- L631: desert
+- L643: armored figure
+- L645: Ragnarok
+- L653: Dragon Mail
+- L653: wing-mounts
+- L653: helm
+- L669: Federation enforcement
+- L673: gate
+- L679: Federation
+- L679: casualties
+- L683: Overseer
+- L687: guard
+- L699: infiltrators
+- L701: weapon storage
+- L701: guard
+- L701: crude club
+- L701: skull
+- L701: keys
+- L701: energy weapons
+- L701: slaves
+- L701: mining equipment
+- L703: communication systems
+- L703: crystalline relay
+- L703: Anunn,aki network
+- L707: compliance
+- L709: directions
+- L709: slaves
+- L709: compliant
+- L709: capability
+- L727: wall
+- L727: exit
+- L747: abstract authority
+- L757: 
+- L764: participants: Geralt, Anunnaki Overseer, M.
+- L782: armor
+- L790: none
+- L798: none
+- L802: none
+- L806: none
+- L808: none
+- L822: the Applicator
+- L826: none
+- L830: armor
+- L834: none
+- L838: none
+- L840: none
+- L844: ground
+- L846: none
+- L852: weapons
+- L856: weapons
+- L862: witnesses
+- L866: weapons
+- L870: combat systems
+- L872: weapons
+- L874: armor
+- L874: wings
+- L874: face
+- L886: enslaved population
+- L886: designation
+- L886: property
+- L886: cosmic regulations
+- L902: casualties
+- L902: defenders
+- L904: liberation
+- L922: compound
+- L926: compound
+- L928: compound
+- L930: compound

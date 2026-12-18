@@ -1,0 +1,824 @@
+---
+chapter_number: '041'
+chapter: light_resonance_and_the_function/the_tripartite_bond
+index_kind: objects
+source: book_07_light_resonance_and_the_function/041_the_tripartite_bond.md
+source_sha256: 62f5c3d8d7e6b6aaf89250ce204102b8b715bc6a0dbb3e82fb42223b197f1916
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · light_resonance_and_the_function/the_tripartite_bond
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Dawn** ×2 (lines 6, 414): light_resonance_and_the_function/the_tripartite_bond#w6949, light_resonance_and_the_function/the_tripartite_bond#w6949occ2
+- **The jungle** ×5 (lines 8, 270, 418, 484, 1266): light_resonance_and_the_function/the_tripartite_bond#w10, light_resonance_and_the_function/the_tripartite_bond#w10occ37, light_resonance_and_the_function/the_tripartite_bond#w10occ52, light_resonance_and_the_function/the_tripartite_bond#w10occ64, light_resonance_and_the_function/the_tripartite_bond#w10occ172
+- **jungle** ×12 (lines 8, 64, 72, 140, 172, 204, 268, 270, 418, 484, 1266, 1306): light_resonance_and_the_function/the_tripartite_bond#w13134, light_resonance_and_the_function/the_tripartite_bond#w13134occ2, light_resonance_and_the_function/the_tripartite_bond#w13134occ3, light_resonance_and_the_function/the_tripartite_bond#w13134occ4, light_resonance_and_the_function/the_tripartite_bond#w13134occ5, light_resonance_and_the_function/the_tripartite_bond#w13134occ6 …
+- **corruption** ×37 (lines 8, 22, 106, 120, 172, 208, 258, 334, 368, 378, 388, 396, 416, 476, 486, 516, 540, 562, 598, 604, 643, 701, 710, 718, 772, 798, 838, 866, 872, 952, 970, 1130, 1136, 1198, 1214, 1226, 1266) [variant of CORRUPTION]: light_resonance_and_the_function/the_tripartite_bond#w5265, light_resonance_and_the_function/the_tripartite_bond#w5265occ2, light_resonance_and_the_function/the_tripartite_bond#w5265occ3, light_resonance_and_the_function/the_tripartite_bond#w5265occ4, light_resonance_and_the_function/the_tripartite_bond#w5265occ5, light_resonance_and_the_function/the_tripartite_bond#w5265occ6 …
+- **resonance** ×12 (lines 8, 32, 50, 68, 90, 92, 106, 332, 562, 814, 842, 1164): light_resonance_and_the_function/the_tripartite_bond#w496, light_resonance_and_the_function/the_tripartite_bond#w496occ2, light_resonance_and_the_function/the_tripartite_bond#w496occ3, light_resonance_and_the_function/the_tripartite_bond#w496occ4, light_resonance_and_the_function/the_tripartite_bond#w496occ5, light_resonance_and_the_function/the_tripartite_bond#w496occ6 …
+- **soil** ×3 (lines 8, 22, 1266): light_resonance_and_the_function/the_tripartite_bond#w1254, light_resonance_and_the_function/the_tripartite_bond#w1254occ2, light_resonance_and_the_function/the_tripartite_bond#w1254occ3
+- **Geralt** ×118 (lines 8, 12, 14, 18, 26, 32, 40, 42, 46, 50, 62, 66, 68, 78, 86, 90, 102, 112, 114, 122, 126, 130, 136, 152, 164, 192, 202, 216, 218, 222, 232, 236, 248, 306, 312, 324, 332, 334, 338, 342, 344, 376, 386, 392, 406, 416, 424, 426, 430, 442, 466, 472, 474, 486, 508, 540, 562, 604, 606, 609, 645, 669, 677, 679, 689, 693, 720, 730, 748, 774, 778, 796, 798, 800, 838, 860, 888, 898, 902, 904, 920, 926, 930, 942, 956, 958, 974, 992, 1002, 1008, 1022, 1028, 1060, 1066, 1078, 1094, 1106, 1110, 1114, 1118, 1122, 1156, 1164, 1168, 1170, 1176, 1184, 1210, 1214, 1220, 1234, 1236, 1244, 1250, 1270, 1284, 1286) [capitalised mid-sentence, also a Codex name: character Geralt]: light_resonance_and_the_function/the_tripartite_bond#w6822, light_resonance_and_the_function/the_tripartite_bond#w6822occ2, light_resonance_and_the_function/the_tripartite_bond#w6822occ3, light_resonance_and_the_function/the_tripartite_bond#w6822occ4, light_resonance_and_the_function/the_tripartite_bond#w6822occ5, light_resonance_and_the_function/the_tripartite_bond#w6822occ6 …
+- **moss-slick stone** ×1 (lines 8): light_resonance_and_the_function/the_tripartite_bond#w2150
+- **stone** ×5 (lines 8, 240, 326, 502, 695) [variant of Stone]: light_resonance_and_the_function/the_tripartite_bond#w340, light_resonance_and_the_function/the_tripartite_bond#w340occ2, light_resonance_and_the_function/the_tripartite_bond#w340occ3, light_resonance_and_the_function/the_tripartite_bond#w340occ4, light_resonance_and_the_function/the_tripartite_bond#w340occ5
+- **dragon armor** ×2 (lines 8, 609): light_resonance_and_the_function/the_tripartite_bond#w9129, light_resonance_and_the_function/the_tripartite_bond#w9129occ2
+- **armor** ×30 (lines 8, 22, 40, 124, 290, 326, 422, 554, 609, 617, 621, 627, 635, 663, 685, 742, 748, 790, 796, 844, 898, 928, 942, 956, 988, 1058, 1082, 1150, 1270, 1294): light_resonance_and_the_function/the_tripartite_bond#w7457, light_resonance_and_the_function/the_tripartite_bond#w7457occ2, light_resonance_and_the_function/the_tripartite_bond#w7457occ3, light_resonance_and_the_function/the_tripartite_bond#w7457occ4, light_resonance_and_the_function/the_tripartite_bond#w7457occ5, light_resonance_and_the_function/the_tripartite_bond#w7457occ6 …
+- **breathing hard** ×4 (lines 8, 222, 890, 1154): light_resonance_and_the_function/the_tripartite_bond#w587, light_resonance_and_the_function/the_tripartite_bond#w587occ2, light_resonance_and_the_function/the_tripartite_bond#w587occ5, light_resonance_and_the_function/the_tripartite_bond#w587occ6
+- **Legion** ×16 (lines 8, 140, 150, 338, 444, 476, 540, 560, 641, 748, 892, 1156, 1232, 1252, 1290, 1300) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/the_tripartite_bond#w10923, light_resonance_and_the_function/the_tripartite_bond#w10923occ2, light_resonance_and_the_function/the_tripartite_bond#w10923occ3, light_resonance_and_the_function/the_tripartite_bond#w10923occ4, light_resonance_and_the_function/the_tripartite_bond#w10923occ5, light_resonance_and_the_function/the_tripartite_bond#w10923occ6 …
+- **Halvar's axe** ×1 (lines 8) [variant of Halvar’s axe]: light_resonance_and_the_function/the_tripartite_bond#w12427
+- **petrified thorns** ×1 (lines 8): light_resonance_and_the_function/the_tripartite_bond#w11746
+- **Ren** ×9 (lines 8, 86, 134, 214, 218, 220, 260, 264, 266) [capitalised mid-sentence, also a Codex name: character Ren]: light_resonance_and_the_function/the_tripartite_bond#w9001, light_resonance_and_the_function/the_tripartite_bond#w9001occ2, light_resonance_and_the_function/the_tripartite_bond#w9001occ3, light_resonance_and_the_function/the_tripartite_bond#w9001occ4, light_resonance_and_the_function/the_tripartite_bond#w9001occ5, light_resonance_and_the_function/the_tripartite_bond#w9001occ6 …
+- **nothing** ×7 (lines 8, 26, 774, 918, 948, 956, 1078): light_resonance_and_the_function/the_tripartite_bond#w574, light_resonance_and_the_function/the_tripartite_bond#w574occ2, light_resonance_and_the_function/the_tripartite_bond#w574occ3, light_resonance_and_the_function/the_tripartite_bond#w574occ5, light_resonance_and_the_function/the_tripartite_bond#w574occ6, light_resonance_and_the_function/the_tripartite_bond#w574occ7 …
+- **hands** ×9 (lines 8, 48, 336, 659, 774, 904, 906, 1168, 1184): light_resonance_and_the_function/the_tripartite_bond#w570, light_resonance_and_the_function/the_tripartite_bond#w570occ2, light_resonance_and_the_function/the_tripartite_bond#w570occ3, light_resonance_and_the_function/the_tripartite_bond#w570occ4, light_resonance_and_the_function/the_tripartite_bond#w570occ5, light_resonance_and_the_function/the_tripartite_bond#w570occ6 …
+- **trembling** ×4 (lines 8, 26, 86, 1184): light_resonance_and_the_function/the_tripartite_bond#w1957, light_resonance_and_the_function/the_tripartite_bond#w1957occ2, light_resonance_and_the_function/the_tripartite_bond#w1957occ3, light_resonance_and_the_function/the_tripartite_bond#w1957occ4
+- **Oreck** ×30 (lines 8, 22, 48, 104, 120, 144, 250, 278, 288, 290, 292, 294, 296, 302, 360, 366, 374, 422, 474, 518, 554, 615, 623, 627, 635, 641, 748, 912, 1190, 1280) [capitalised mid-sentence, also a Codex name: character Oreck]: light_resonance_and_the_function/the_tripartite_bond#w8879, light_resonance_and_the_function/the_tripartite_bond#w8879occ2, light_resonance_and_the_function/the_tripartite_bond#w8879occ3, light_resonance_and_the_function/the_tripartite_bond#w8879occ4, light_resonance_and_the_function/the_tripartite_bond#w8879occ5, light_resonance_and_the_function/the_tripartite_bond#w8879occ6 …
+- **arrows** ×11 (lines 8, 292, 340, 370, 420, 524, 526, 532, 594, 623, 748): light_resonance_and_the_function/the_tripartite_bond#w12134, light_resonance_and_the_function/the_tripartite_bond#w12134occ2, light_resonance_and_the_function/the_tripartite_bond#w12134occ3, light_resonance_and_the_function/the_tripartite_bond#w12134occ4, light_resonance_and_the_function/the_tripartite_bond#w12134occ5, light_resonance_and_the_function/the_tripartite_bond#w12134occ6 …
+- **Mika** ×65 (lines 10, 12, 16, 44, 52, 80, 90, 94, 108, 112, 122, 140, 144, 152, 158, 240, 246, 248, 274, 280, 282, 286, 298, 302, 306, 328, 330, 340, 352, 364, 370, 374, 378, 424, 448, 452, 458, 462, 472, 506, 538, 558, 615, 639, 643, 661, 730, 750, 754, 772, 854, 890, 904, 906, 1154, 1168, 1184, 1216, 1228, 1234, 1252, 1270, 1276, 1284, 1286) [capitalised mid-sentence, also a Codex name: character Mika]: light_resonance_and_the_function/the_tripartite_bond#w7362, light_resonance_and_the_function/the_tripartite_bond#w7362occ2, light_resonance_and_the_function/the_tripartite_bond#w7362occ3, light_resonance_and_the_function/the_tripartite_bond#w7362occ5, light_resonance_and_the_function/the_tripartite_bond#w7362occ6, light_resonance_and_the_function/the_tripartite_bond#w7362occ7 …
+- **quiet** ×5 (lines 10, 22, 116, 306, 754): light_resonance_and_the_function/the_tripartite_bond#w1783, light_resonance_and_the_function/the_tripartite_bond#w1783occ2, light_resonance_and_the_function/the_tripartite_bond#w1783occ3, light_resonance_and_the_function/the_tripartite_bond#w1783occ4, light_resonance_and_the_function/the_tripartite_bond#w1783occ5
+- **lance** ×12 (lines 10, 452, 476, 643, 750, 758, 760, 764, 772, 846, 1150, 1154): light_resonance_and_the_function/the_tripartite_bond#w12600, light_resonance_and_the_function/the_tripartite_bond#w12600occ2, light_resonance_and_the_function/the_tripartite_bond#w12600occ3, light_resonance_and_the_function/the_tripartite_bond#w12600occ4, light_resonance_and_the_function/the_tripartite_bond#w12600occ5, light_resonance_and_the_function/the_tripartite_bond#w12600occ6 …
+- **silver glow** ×1 (lines 10): light_resonance_and_the_function/the_tripartite_bond#w7438
+- **Lyra's medicae rig** ×1 (lines 10): light_resonance_and_the_function/the_tripartite_bond#w10622
+- **medicae rig** ×2 (lines 10, 332): light_resonance_and_the_function/the_tripartite_bond#w12949, light_resonance_and_the_function/the_tripartite_bond#w12949occ2
+- **injectors** ×2 (lines 10, 438): light_resonance_and_the_function/the_tripartite_bond#w12874, light_resonance_and_the_function/the_tripartite_bond#w12874occ2
+- **acidic rain** ×1 (lines 10): light_resonance_and_the_function/the_tripartite_bond#w12866
+- **her** ×65 (lines 10, 14, 26, 28, 40, 42, 52, 82, 98, 106, 114, 132, 138, 154, 162, 164, 226, 242, 334, 336, 354, 368, 388, 476, 540, 562, 604, 645, 677, 698, 718, 720, 722, 730, 750, 752, 762, 774, 830, 838, 866, 872, 900, 904, 906, 1130, 1136, 1150, 1156, 1168, 1174, 1188, 1208, 1212, 1218, 1238, 1274, 1276): light_resonance_and_the_function/the_tripartite_bond#w109, light_resonance_and_the_function/the_tripartite_bond#w109occ2, light_resonance_and_the_function/the_tripartite_bond#w109occ3, light_resonance_and_the_function/the_tripartite_bond#w109occ4, light_resonance_and_the_function/the_tripartite_bond#w109occ5, light_resonance_and_the_function/the_tripartite_bond#w109occ6 …
+- **No** ×18 (lines 12, 18, 156, 366, 382, 396, 464, 726, 732, 754, 770, 904, 956, 1016, 1066, 1168): light_resonance_and_the_function/the_tripartite_bond#w1865, light_resonance_and_the_function/the_tripartite_bond#w1865occ2, light_resonance_and_the_function/the_tripartite_bond#w1865occ3, light_resonance_and_the_function/the_tripartite_bond#w1865occ4, light_resonance_and_the_function/the_tripartite_bond#w1865occ5, light_resonance_and_the_function/the_tripartite_bond#w1865occ6 …
+- **Not** ×45 (lines 14, 30, 62, 126, 136, 228, 238, 248, 262, 318, 334, 368, 514, 546, 606, 687, 734, 736, 766, 780, 794, 796, 838, 854, 860, 870, 896, 898, 930, 1038, 1056, 1064, 1082, 1134, 1160, 1202, 1256, 1258, 1294): light_resonance_and_the_function/the_tripartite_bond#w1028, light_resonance_and_the_function/the_tripartite_bond#w1028occ2, light_resonance_and_the_function/the_tripartite_bond#w1028occ3, light_resonance_and_the_function/the_tripartite_bond#w1028occ4, light_resonance_and_the_function/the_tripartite_bond#w1028occ5, light_resonance_and_the_function/the_tripartite_bond#w1028occ6 …
+- **fissure** ×1 (lines 16): light_resonance_and_the_function/the_tripartite_bond#w11114
+- **Node Gamma's core** ×1 (lines 16): light_resonance_and_the_function/the_tripartite_bond#w13200
+- **It** ×42 (lines 16, 18, 22, 38, 92, 96, 132, 156, 208, 234, 266, 276, 366, 380, 392, 394, 430, 436, 462, 600, 617, 659, 663, 758, 792, 808, 860, 952, 954, 972, 974, 988, 990, 1018, 1020, 1044, 1168, 1198): light_resonance_and_the_function/the_tripartite_bond#w291, light_resonance_and_the_function/the_tripartite_bond#w291occ2, light_resonance_and_the_function/the_tripartite_bond#w291occ3, light_resonance_and_the_function/the_tripartite_bond#w291occ4, light_resonance_and_the_function/the_tripartite_bond#w291occ5, light_resonance_and_the_function/the_tripartite_bond#w291occ6 …
+- **parasite logic** ×1 (lines 18): light_resonance_and_the_function/the_tripartite_bond#w7980
+- **Silence** ×8 (lines 20, 84, 244, 398, 460, 876, 1084, 1140): light_resonance_and_the_function/the_tripartite_bond#w663, light_resonance_and_the_function/the_tripartite_bond#w663occ2, light_resonance_and_the_function/the_tripartite_bond#w663occ3, light_resonance_and_the_function/the_tripartite_bond#w663occ4, light_resonance_and_the_function/the_tripartite_bond#w663occ5, light_resonance_and_the_function/the_tripartite_bond#w663occ6 …
+- **canopy** ×3 (lines 20, 204, 450): light_resonance_and_the_function/the_tripartite_bond#w12120, light_resonance_and_the_function/the_tripartite_bond#w12120occ2, light_resonance_and_the_function/the_tripartite_bond#w12120occ3
+- **emitter** ×3 (lines 20, 362, 374): light_resonance_and_the_function/the_tripartite_bond#w12685, light_resonance_and_the_function/the_tripartite_bond#w12685occ2, light_resonance_and_the_function/the_tripartite_bond#w12685occ3
+- **Commander** ×14 (lines 22, 70, 124, 170, 214, 338, 354, 444, 468, 474, 774, 1282, 1300) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w5602, light_resonance_and_the_function/the_tripartite_bond#w5602occ2, light_resonance_and_the_function/the_tripartite_bond#w5602occ3, light_resonance_and_the_function/the_tripartite_bond#w5602occ4, light_resonance_and_the_function/the_tripartite_bond#w5602occ5, light_resonance_and_the_function/the_tripartite_bond#w5602occ6 …
+- **emerald light** ×1 (lines 22): light_resonance_and_the_function/the_tripartite_bond#w12340
+- **light** ×32 (lines 22, 26, 74, 204, 208, 264, 502, 516, 562, 611, 635, 659, 675, 697, 704, 716, 764, 766, 772, 842, 860, 904, 926, 944, 978, 1008, 1032, 1148, 1168, 1170, 1274) [variant of Light]: light_resonance_and_the_function/the_tripartite_bond#w1136, light_resonance_and_the_function/the_tripartite_bond#w1136occ2, light_resonance_and_the_function/the_tripartite_bond#w1136occ3, light_resonance_and_the_function/the_tripartite_bond#w1136occ4, light_resonance_and_the_function/the_tripartite_bond#w1136occ5, light_resonance_and_the_function/the_tripartite_bond#w1136occ6 …
+- **gold-green corruption** ×1 (lines 22): light_resonance_and_the_function/the_tripartite_bond#w7454
+- **green** ×9 (lines 22, 290, 420, 524, 627, 635, 766, 1266, 1306): light_resonance_and_the_function/the_tripartite_bond#w1119, light_resonance_and_the_function/the_tripartite_bond#w1119occ2, light_resonance_and_the_function/the_tripartite_bond#w1119occ3, light_resonance_and_the_function/the_tripartite_bond#w1119occ4, light_resonance_and_the_function/the_tripartite_bond#w1119occ5, light_resonance_and_the_function/the_tripartite_bond#w1119occ6 …
+- **bow** ×2 (lines 22, 146): light_resonance_and_the_function/the_tripartite_bond#w10624, light_resonance_and_the_function/the_tripartite_bond#w10624occ2
+- **hand** ×18 (lines 22, 32, 48, 78, 218, 248, 260, 288, 354, 452, 540, 677, 916, 1094, 1200, 1208, 1252, 1284): light_resonance_and_the_function/the_tripartite_bond#w1919, light_resonance_and_the_function/the_tripartite_bond#w1919occ2, light_resonance_and_the_function/the_tripartite_bond#w1919occ3, light_resonance_and_the_function/the_tripartite_bond#w1919occ4, light_resonance_and_the_function/the_tripartite_bond#w1919occ5, light_resonance_and_the_function/the_tripartite_bond#w1919occ6 …
+- **rest** ×11 (lines 22, 28, 140, 190, 250, 784, 1062, 1230, 1244, 1286): light_resonance_and_the_function/the_tripartite_bond#w3791, light_resonance_and_the_function/the_tripartite_bond#w3791occ2, light_resonance_and_the_function/the_tripartite_bond#w3791occ3, light_resonance_and_the_function/the_tripartite_bond#w3791occ4, light_resonance_and_the_function/the_tripartite_bond#w3791occ5, light_resonance_and_the_function/the_tripartite_bond#w3791occ6 …
+- **ground** ×8 (lines 22, 208, 276, 374, 450, 484, 544, 946): light_resonance_and_the_function/the_tripartite_bond#w196, light_resonance_and_the_function/the_tripartite_bond#w196occ2, light_resonance_and_the_function/the_tripartite_bond#w196occ3, light_resonance_and_the_function/the_tripartite_bond#w196occ4, light_resonance_and_the_function/the_tripartite_bond#w196occ5, light_resonance_and_the_function/the_tripartite_bond#w196occ6 …
+- **He** ×49 (lines 22, 34, 38, 42, 54, 86, 114, 122, 124, 132, 156, 204, 210, 222, 252, 276, 280, 284, 288, 306, 326, 372, 436, 440, 472, 540, 586, 625, 627, 637, 724, 728, 782, 862, 898, 904, 908, 924, 958, 962, 978, 996, 1030, 1032, 1060, 1092, 1168, 1186) [variant of he]: light_resonance_and_the_function/the_tripartite_bond#w3138, light_resonance_and_the_function/the_tripartite_bond#w3138occ2, light_resonance_and_the_function/the_tripartite_bond#w3138occ3, light_resonance_and_the_function/the_tripartite_bond#w3138occ4, light_resonance_and_the_function/the_tripartite_bond#w3138occ5, light_resonance_and_the_function/the_tripartite_bond#w3138occ6 …
+- **corrupted** ×17 (lines 22, 42, 72, 140, 450, 534, 554, 580, 582, 627, 742, 748, 830, 980, 1150, 1288): light_resonance_and_the_function/the_tripartite_bond#w4792, light_resonance_and_the_function/the_tripartite_bond#w4792occ2, light_resonance_and_the_function/the_tripartite_bond#w4792occ3, light_resonance_and_the_function/the_tripartite_bond#w4792occ4, light_resonance_and_the_function/the_tripartite_bond#w4792occ5, light_resonance_and_the_function/the_tripartite_bond#w4792occ7 …
+- **roots** ×2 (lines 22, 172) [variant of Roots]: light_resonance_and_the_function/the_tripartite_bond#w7780, light_resonance_and_the_function/the_tripartite_bond#w7780occ2
+- **I** ×88 (lines 24, 42, 60, 66, 70, 82, 88, 100, 106, 138, 140, 144, 148, 156, 220, 226, 234, 250, 254, 288, 292, 300, 302, 312, 314, 332, 336, 344, 346, 348, 374, 390, 430, 434, 436, 611, 617, 728, 772, 894, 904, 908, 1068, 1070, 1072, 1074, 1086, 1158, 1168, 1182, 1186, 1206, 1214, 1218, 1226, 1230, 1234, 1238, 1244, 1248) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w337, light_resonance_and_the_function/the_tripartite_bond#w337occ2, light_resonance_and_the_function/the_tripartite_bond#w337occ3, light_resonance_and_the_function/the_tripartite_bond#w337occ4, light_resonance_and_the_function/the_tripartite_bond#w337occ5, light_resonance_and_the_function/the_tripartite_bond#w337occ6 …
+- **Mika's jaw** ×1 (lines 24): light_resonance_and_the_function/the_tripartite_bond#w7362occ4
+- **eyes** ×29 (lines 26, 34, 50, 54, 102, 122, 148, 250, 280, 304, 328, 378, 430, 472, 516, 629, 726, 752, 828, 850, 886, 988, 1002, 1032, 1060, 1148, 1176, 1204, 1286): light_resonance_and_the_function/the_tripartite_bond#w1180, light_resonance_and_the_function/the_tripartite_bond#w1180occ2, light_resonance_and_the_function/the_tripartite_bond#w1180occ3, light_resonance_and_the_function/the_tripartite_bond#w1180occ4, light_resonance_and_the_function/the_tripartite_bond#w1180occ5, light_resonance_and_the_function/the_tripartite_bond#w1180occ6 …
+- **Luminara's presence** ×1 (lines 26): light_resonance_and_the_function/the_tripartite_bond#w12253
+- **presence** ×9 (lines 26, 114, 164, 224, 388, 1108, 1116, 1124, 1270): light_resonance_and_the_function/the_tripartite_bond#w863, light_resonance_and_the_function/the_tripartite_bond#w863occ2, light_resonance_and_the_function/the_tripartite_bond#w863occ3, light_resonance_and_the_function/the_tripartite_bond#w863occ4, light_resonance_and_the_function/the_tripartite_bond#w863occ5, light_resonance_and_the_function/the_tripartite_bond#w863occ6 …
+- **She** ×66 (lines 26, 32, 38, 40, 68, 98, 112, 152, 162, 206, 224, 234, 236, 238, 306, 310, 354, 388, 424, 430, 438, 454, 476, 604, 643, 671, 677, 716, 756, 830, 836, 842, 858, 872, 882, 886, 888, 904, 908, 916, 1136, 1148, 1168, 1170, 1172, 1176, 1182, 1186, 1208, 1214, 1218, 1220, 1222, 1232, 1234, 1244, 1246, 1248, 1274, 1278, 1284, 1286): light_resonance_and_the_function/the_tripartite_bond#w771, light_resonance_and_the_function/the_tripartite_bond#w771occ2, light_resonance_and_the_function/the_tripartite_bond#w771occ3, light_resonance_and_the_function/the_tripartite_bond#w771occ4, light_resonance_and_the_function/the_tripartite_bond#w771occ5, light_resonance_and_the_function/the_tripartite_bond#w771occ6 …
+- **Node Gamma** ×6 (lines 26, 122, 172, 264, 516, 598) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w13200occ2, light_resonance_and_the_function/the_tripartite_bond#w13200occ3, light_resonance_and_the_function/the_tripartite_bond#w13200occ4, light_resonance_and_the_function/the_tripartite_bond#w13200occ5, light_resonance_and_the_function/the_tripartite_bond#w13200occ6, light_resonance_and_the_function/the_tripartite_bond#w13200occ7
+- **whisper** ×4 (lines 26, 138, 388, 490): light_resonance_and_the_function/the_tripartite_bond#w1232, light_resonance_and_the_function/the_tripartite_bond#w1232occ2, light_resonance_and_the_function/the_tripartite_bond#w1232occ3, light_resonance_and_the_function/the_tripartite_bond#w1232occ4
+- **harmonic** ×6 (lines 26, 92, 224, 878, 1198, 1202): light_resonance_and_the_function/the_tripartite_bond#w112, light_resonance_and_the_function/the_tripartite_bond#w112occ2, light_resonance_and_the_function/the_tripartite_bond#w112occ3, light_resonance_and_the_function/the_tripartite_bond#w112occ4, light_resonance_and_the_function/the_tripartite_bond#w112occ5, light_resonance_and_the_function/the_tripartite_bond#w112occ6
+- **he** ×51 (lines 28, 38, 118, 164, 166, 206, 222, 224, 226, 240, 260, 264, 288, 292, 308, 326, 328, 362, 378, 408, 420, 422, 424, 428, 492, 542, 570, 604, 627, 647, 669, 671, 681, 722, 806, 904, 906, 974, 978, 992, 1004, 1034, 1062, 1166, 1168, 1184, 1190, 1224, 1282) [variant of He]: light_resonance_and_the_function/the_tripartite_bond#w161, light_resonance_and_the_function/the_tripartite_bond#w161occ2, light_resonance_and_the_function/the_tripartite_bond#w161occ3, light_resonance_and_the_function/the_tripartite_bond#w161occ4, light_resonance_and_the_function/the_tripartite_bond#w161occ5, light_resonance_and_the_function/the_tripartite_bond#w161occ6 …
+- **pulse** ×8 (lines 30, 228, 318, 402, 677, 718, 726, 1202): light_resonance_and_the_function/the_tripartite_bond#w1838, light_resonance_and_the_function/the_tripartite_bond#w1838occ2, light_resonance_and_the_function/the_tripartite_bond#w1838occ3, light_resonance_and_the_function/the_tripartite_bond#w1838occ4, light_resonance_and_the_function/the_tripartite_bond#w1838occ5, light_resonance_and_the_function/the_tripartite_bond#w1838occ6 …
+- **something else** ×4 (lines 30, 62, 362, 854): light_resonance_and_the_function/the_tripartite_bond#w128occ2, light_resonance_and_the_function/the_tripartite_bond#w128occ6, light_resonance_and_the_function/the_tripartite_bond#w128occ24, light_resonance_and_the_function/the_tripartite_bond#w128occ29
+- **Lyra** ×33 (lines 32, 38, 40, 98, 140, 142, 220, 238, 242, 262, 330, 336, 340, 368, 378, 426, 436, 474, 486, 508, 540, 562, 600, 645, 726, 728, 730, 748, 774, 888, 910, 1156, 1188) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w10622occ2, light_resonance_and_the_function/the_tripartite_bond#w10622occ3, light_resonance_and_the_function/the_tripartite_bond#w10622occ4, light_resonance_and_the_function/the_tripartite_bond#w10622occ6, light_resonance_and_the_function/the_tripartite_bond#w10622occ7, light_resonance_and_the_function/the_tripartite_bond#w10622occ8 …
+- **voice** ×35 (lines 32, 62, 66, 70, 82, 92, 106, 122, 214, 220, 238, 306, 336, 340, 430, 454, 466, 522, 538, 548, 558, 574, 592, 606, 639, 704, 754, 894, 906, 1120, 1158, 1174, 1184, 1212): light_resonance_and_the_function/the_tripartite_bond#w1472, light_resonance_and_the_function/the_tripartite_bond#w1472occ2, light_resonance_and_the_function/the_tripartite_bond#w1472occ3, light_resonance_and_the_function/the_tripartite_bond#w1472occ4, light_resonance_and_the_function/the_tripartite_bond#w1472occ5, light_resonance_and_the_function/the_tripartite_bond#w1472occ6 …
+- **scanner** ×12 (lines 32, 40, 68, 98, 232, 332, 368, 426, 600, 677, 910, 1188): light_resonance_and_the_function/the_tripartite_bond#w12575, light_resonance_and_the_function/the_tripartite_bond#w12575occ2, light_resonance_and_the_function/the_tripartite_bond#w12575occ3, light_resonance_and_the_function/the_tripartite_bond#w12575occ4, light_resonance_and_the_function/the_tripartite_bond#w12575occ5, light_resonance_and_the_function/the_tripartite_bond#w12575occ6 …
+- **Luminara** ×19 (lines 34, 50, 56, 66, 70, 82, 86, 88, 92, 96, 102, 106, 112, 114, 126, 130, 136, 164, 180) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w12253occ2, light_resonance_and_the_function/the_tripartite_bond#w12253occ3, light_resonance_and_the_function/the_tripartite_bond#w12253occ4, light_resonance_and_the_function/the_tripartite_bond#w12253occ5, light_resonance_and_the_function/the_tripartite_bond#w12253occ6, light_resonance_and_the_function/the_tripartite_bond#w12253occ7 …
+- **Luminaire** ×60 (lines 38, 224, 236, 254, 308, 310, 332, 356, 378, 388, 404, 430, 454, 458, 486, 490, 510, 540, 562, 604, 669, 698, 802, 804, 812, 816, 820, 842, 850, 864, 880, 902, 904, 908, 914, 930, 978, 1008, 1124, 1126, 1144, 1156, 1164, 1168, 1176, 1182, 1186, 1192, 1200, 1204, 1212, 1218, 1226, 1230, 1238, 1244, 1270, 1274, 1278, 1298) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w11797, light_resonance_and_the_function/the_tripartite_bond#w11797occ3, light_resonance_and_the_function/the_tripartite_bond#w11797occ4, light_resonance_and_the_function/the_tripartite_bond#w11797occ5, light_resonance_and_the_function/the_tripartite_bond#w11797occ6, light_resonance_and_the_function/the_tripartite_bond#w11797occ7 …
+- **Resonant Keeper** ×4 (lines 38, 454, 698, 830) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w11796, light_resonance_and_the_function/the_tripartite_bond#w11796occ2, light_resonance_and_the_function/the_tripartite_bond#w11796occ3, light_resonance_and_the_function/the_tripartite_bond#w11796occ4
+- **Void Spires** ×4 (lines 38, 82, 132, 454) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w5570, light_resonance_and_the_function/the_tripartite_bond#w5570occ2, light_resonance_and_the_function/the_tripartite_bond#w5570occ4, light_resonance_and_the_function/the_tripartite_bond#w5570occ5
+- **Spires** ×11 (lines 38, 82, 132, 162, 454, 458, 1206, 1214, 1226, 1236, 1248) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w11795, light_resonance_and_the_function/the_tripartite_bond#w11795occ2, light_resonance_and_the_function/the_tripartite_bond#w11795occ3, light_resonance_and_the_function/the_tripartite_bond#w11795occ4, light_resonance_and_the_function/the_tripartite_bond#w11795occ5, light_resonance_and_the_function/the_tripartite_bond#w11795occ6 …
+- **harmonics** ×6 (lines 40, 716, 860, 894, 1158, 1226): light_resonance_and_the_function/the_tripartite_bond#w998, light_resonance_and_the_function/the_tripartite_bond#w998occ2, light_resonance_and_the_function/the_tripartite_bond#w998occ3, light_resonance_and_the_function/the_tripartite_bond#w998occ4, light_resonance_and_the_function/the_tripartite_bond#w998occ5, light_resonance_and_the_function/the_tripartite_bond#w998occ6
+- **hollow** ×2 (lines 42, 192): light_resonance_and_the_function/the_tripartite_bond#w7604, light_resonance_and_the_function/the_tripartite_bond#w7604occ2
+- **consciousness** ×12 (lines 42, 106, 572, 645, 669, 782, 802, 814, 882, 932, 1106, 1114): light_resonance_and_the_function/the_tripartite_bond#w30, light_resonance_and_the_function/the_tripartite_bond#w30occ2, light_resonance_and_the_function/the_tripartite_bond#w30occ3, light_resonance_and_the_function/the_tripartite_bond#w30occ4, light_resonance_and_the_function/the_tripartite_bond#w30occ5, light_resonance_and_the_function/the_tripartite_bond#w30occ6 …
+- **memory** ×2 (lines 42, 798): light_resonance_and_the_function/the_tripartite_bond#w768, light_resonance_and_the_function/the_tripartite_bond#w768occ2
+- **swamp pyramid** ×4 (lines 42, 76, 104, 126): light_resonance_and_the_function/the_tripartite_bond#w12831, light_resonance_and_the_function/the_tripartite_bond#w12831occ3, light_resonance_and_the_function/the_tripartite_bond#w12831occ4, light_resonance_and_the_function/the_tripartite_bond#w12831occ5
+- **pyramid** ×26 (lines 42, 74, 76, 104, 126, 140, 276, 280, 362, 462, 502, 540, 546, 564, 588, 651, 695, 718, 802, 838, 942, 1130, 1214, 1264, 1288, 1300): light_resonance_and_the_function/the_tripartite_bond#w2465, light_resonance_and_the_function/the_tripartite_bond#w2465occ2, light_resonance_and_the_function/the_tripartite_bond#w2465occ3, light_resonance_and_the_function/the_tripartite_bond#w2465occ4, light_resonance_and_the_function/the_tripartite_bond#w2465occ5, light_resonance_and_the_function/the_tripartite_bond#w2465occ6 …
+- **obsidian Spire** ×1 (lines 42): light_resonance_and_the_function/the_tripartite_bond#w4603
+- **Spire** ×16 (lines 42, 106, 712, 742, 803, 838, 878, 914, 918, 922, 1130, 1194, 1202, 1218, 1254, 1302) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w11128, light_resonance_and_the_function/the_tripartite_bond#w11128occ2, light_resonance_and_the_function/the_tripartite_bond#w11128occ3, light_resonance_and_the_function/the_tripartite_bond#w11128occ4, light_resonance_and_the_function/the_tripartite_bond#w11128occ5, light_resonance_and_the_function/the_tripartite_bond#w11128occ6 …
+- **luminous, corrupted pool** ×1 (lines 42): light_resonance_and_the_function/the_tripartite_bond#w4545
+- **crystalline core** ×3 (lines 42, 74, 566): light_resonance_and_the_function/the_tripartite_bond#w36, light_resonance_and_the_function/the_tripartite_bond#w36occ2, light_resonance_and_the_function/the_tripartite_bond#w36occ6
+- **the air** ×5 (lines 46, 208, 416, 458, 716): light_resonance_and_the_function/the_tripartite_bond#w20occ20, light_resonance_and_the_function/the_tripartite_bond#w20occ67, light_resonance_and_the_function/the_tripartite_bond#w20occ134, light_resonance_and_the_function/the_tripartite_bond#w20occ158, light_resonance_and_the_function/the_tripartite_bond#w20occ238
+- **air** ×7 (lines 46, 72, 208, 416, 458, 687, 716): light_resonance_and_the_function/the_tripartite_bond#w1245, light_resonance_and_the_function/the_tripartite_bond#w1245occ2, light_resonance_and_the_function/the_tripartite_bond#w1245occ3, light_resonance_and_the_function/the_tripartite_bond#w1245occ4, light_resonance_and_the_function/the_tripartite_bond#w1245occ5, light_resonance_and_the_function/the_tripartite_bond#w1245occ6 …
+- **Legionnaires** ×3 (lines 48, 110, 675) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w12416, light_resonance_and_the_function/the_tripartite_bond#w12416occ2, light_resonance_and_the_function/the_tripartite_bond#w12416occ3
+- **weapons** ×5 (lines 48, 416, 516, 675, 956): light_resonance_and_the_function/the_tripartite_bond#w3042, light_resonance_and_the_function/the_tripartite_bond#w3042occ2, light_resonance_and_the_function/the_tripartite_bond#w3042occ3, light_resonance_and_the_function/the_tripartite_bond#w3042occ4, light_resonance_and_the_function/the_tripartite_bond#w3042occ5
+- **pressure** ×3 (lines 50, 102, 114): light_resonance_and_the_function/the_tripartite_bond#w527, light_resonance_and_the_function/the_tripartite_bond#w527occ2, light_resonance_and_the_function/the_tripartite_bond#w527occ3
+- **function** ×34 (lines 62, 66, 100, 122, 156, 174, 186, 192, 208, 228, 318, 390, 402, 430, 496, 578, 720, 752, 802, 830, 842, 892, 896, 912, 1112, 1124, 1146, 1156, 1160, 1190, 1212, 1278, 1288, 1300): light_resonance_and_the_function/the_tripartite_bond#w3276, light_resonance_and_the_function/the_tripartite_bond#w3276occ2, light_resonance_and_the_function/the_tripartite_bond#w3276occ4, light_resonance_and_the_function/the_tripartite_bond#w3276occ5, light_resonance_and_the_function/the_tripartite_bond#w3276occ6, light_resonance_and_the_function/the_tripartite_bond#w3276occ7 …
+- **sound** ×5 (lines 62, 534, 716, 818, 1148) [variant of Sound]: light_resonance_and_the_function/the_tripartite_bond#w567, light_resonance_and_the_function/the_tripartite_bond#w567occ2, light_resonance_and_the_function/the_tripartite_bond#w567occ3, light_resonance_and_the_function/the_tripartite_bond#w567occ4, light_resonance_and_the_function/the_tripartite_bond#w567occ5
+- **camp** ×4 (lines 64, 152, 330, 414): light_resonance_and_the_function/the_tripartite_bond#w9436, light_resonance_and_the_function/the_tripartite_bond#w9436occ2, light_resonance_and_the_function/the_tripartite_bond#w9436occ3, light_resonance_and_the_function/the_tripartite_bond#w9436occ4
+- **soldiers** ×10 (lines 64, 124, 140, 174, 304, 338, 416, 422, 450, 663): light_resonance_and_the_function/the_tripartite_bond#w4818, light_resonance_and_the_function/the_tripartite_bond#w4818occ2, light_resonance_and_the_function/the_tripartite_bond#w4818occ3, light_resonance_and_the_function/the_tripartite_bond#w4818occ4, light_resonance_and_the_function/the_tripartite_bond#w4818occ5, light_resonance_and_the_function/the_tripartite_bond#w4818occ6 …
+- **breath** ×3 (lines 64, 94, 386): light_resonance_and_the_function/the_tripartite_bond#w2163, light_resonance_and_the_function/the_tripartite_bond#w2163occ2, light_resonance_and_the_function/the_tripartite_bond#w2163occ3
+- **First Note** ×3 (lines 66, 872, 1136) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w1678, light_resonance_and_the_function/the_tripartite_bond#w1678occ3, light_resonance_and_the_function/the_tripartite_bond#w1678occ4
+- **Prime Resonance** ×3 (lines 66, 872, 1136) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w1439, light_resonance_and_the_function/the_tripartite_bond#w1439occ9, light_resonance_and_the_function/the_tripartite_bond#w1439occ10
+- **Lyra's scanner** ×2 (lines 68, 232) [variant of Lyra’s scanner]: light_resonance_and_the_function/the_tripartite_bond#w10622occ5, light_resonance_and_the_function/the_tripartite_bond#w10622occ10
+- **vessel** ×3 (lines 68, 82, 106): light_resonance_and_the_function/the_tripartite_bond#w2960, light_resonance_and_the_function/the_tripartite_bond#w2960occ2, light_resonance_and_the_function/the_tripartite_bond#w2960occ3
+- **Light** ×8 (lines 70, 476, 691, 854, 884, 1096, 1182, 1218) [capitalised mid-sentence, variant of light]: light_resonance_and_the_function/the_tripartite_bond#w6849, light_resonance_and_the_function/the_tripartite_bond#w6849occ2, light_resonance_and_the_function/the_tripartite_bond#w6849occ3, light_resonance_and_the_function/the_tripartite_bond#w6849occ5, light_resonance_and_the_function/the_tripartite_bond#w6849occ6, light_resonance_and_the_function/the_tripartite_bond#w6849occ7 …
+- **Sound** ×3 (lines 70, 854, 884) [capitalised mid-sentence, variant of sound]: light_resonance_and_the_function/the_tripartite_bond#w1297, light_resonance_and_the_function/the_tripartite_bond#w1297occ2, light_resonance_and_the_function/the_tripartite_bond#w1297occ3
+- **swamp** ×6 (lines 74, 176, 276, 500, 548, 1266): light_resonance_and_the_function/the_tripartite_bond#w12831occ2, light_resonance_and_the_function/the_tripartite_bond#w12831occ6, light_resonance_and_the_function/the_tripartite_bond#w12831occ7, light_resonance_and_the_function/the_tripartite_bond#w12831occ8, light_resonance_and_the_function/the_tripartite_bond#w12831occ9, light_resonance_and_the_function/the_tripartite_bond#w12831occ10
+- **Obsidian walls** ×1 (lines 74): light_resonance_and_the_function/the_tripartite_bond#w7036
+- **Roots** ×1 (lines 74) [variant of roots]: light_resonance_and_the_function/the_tripartite_bond#w13160
+- **water** ×35 (lines 74, 208, 218, 260, 276, 340, 366, 458, 502, 506, 512, 516, 528, 659, 663, 675, 712, 718, 740, 772, 838, 842, 844, 878, 886, 1130, 1142, 1146, 1148, 1150, 1246, 1266): light_resonance_and_the_function/the_tripartite_bond#w571, light_resonance_and_the_function/the_tripartite_bond#w571occ2, light_resonance_and_the_function/the_tripartite_bond#w571occ3, light_resonance_and_the_function/the_tripartite_bond#w571occ4, light_resonance_and_the_function/the_tripartite_bond#w571occ5, light_resonance_and_the_function/the_tripartite_bond#w571occ6 …
+- **underground lake** ×1 (lines 74): light_resonance_and_the_function/the_tripartite_bond#w2146
+- **heart** ×10 (lines 74, 126, 386, 440, 508, 568, 643, 687, 730, 748): light_resonance_and_the_function/the_tripartite_bond#w1922, light_resonance_and_the_function/the_tripartite_bond#w1922occ2, light_resonance_and_the_function/the_tripartite_bond#w1922occ3, light_resonance_and_the_function/the_tripartite_bond#w1922occ4, light_resonance_and_the_function/the_tripartite_bond#w1922occ5, light_resonance_and_the_function/the_tripartite_bond#w1922occ6 …
+- **a crystalline core** ×2 (lines 74, 566): light_resonance_and_the_function/the_tripartite_bond#w27occ9, light_resonance_and_the_function/the_tripartite_bond#w27occ70
+- **veins** ×4 (lines 74, 416, 450, 1164): light_resonance_and_the_function/the_tripartite_bond#w1423, light_resonance_and_the_function/the_tripartite_bond#w1423occ2, light_resonance_and_the_function/the_tripartite_bond#w1423occ3, light_resonance_and_the_function/the_tripartite_bond#w1423occ4
+- **Halvar** ×15 (lines 76, 110, 128, 148, 262, 268, 288, 340, 376, 468, 627, 641, 663, 748, 1288): light_resonance_and_the_function/the_tripartite_bond#w12427occ2, light_resonance_and_the_function/the_tripartite_bond#w12427occ3, light_resonance_and_the_function/the_tripartite_bond#w12427occ4, light_resonance_and_the_function/the_tripartite_bond#w12427occ5, light_resonance_and_the_function/the_tripartite_bond#w12427occ6, light_resonance_and_the_function/the_tripartite_bond#w12427occ7 …
+- **Three days** ×8 (lines 76, 118, 140, 176, 178, 180, 454, 1286) [variant of three days]: light_resonance_and_the_function/the_tripartite_bond#w142, light_resonance_and_the_function/the_tripartite_bond#w142occ2, light_resonance_and_the_function/the_tripartite_bond#w142occ3, light_resonance_and_the_function/the_tripartite_bond#w142occ4, light_resonance_and_the_function/the_tripartite_bond#w142occ5, light_resonance_and_the_function/the_tripartite_bond#w142occ6 …
+- **vision** ×10 (lines 78, 82, 204, 240, 338, 486, 568, 645, 669, 922): light_resonance_and_the_function/the_tripartite_bond#w2717, light_resonance_and_the_function/the_tripartite_bond#w2717occ2, light_resonance_and_the_function/the_tripartite_bond#w2717occ3, light_resonance_and_the_function/the_tripartite_bond#w2717occ4, light_resonance_and_the_function/the_tripartite_bond#w2717occ5, light_resonance_and_the_function/the_tripartite_bond#w2717occ6 …
+- **passages** ×3 (lines 78, 659, 1246): light_resonance_and_the_function/the_tripartite_bond#w2737, light_resonance_and_the_function/the_tripartite_bond#w2737occ2, light_resonance_and_the_function/the_tripartite_bond#w2737occ3
+- **Sludge-drakes** ×7 (lines 78, 280, 362, 514, 742, 844, 1150): light_resonance_and_the_function/the_tripartite_bond#w12856, light_resonance_and_the_function/the_tripartite_bond#w12856occ2, light_resonance_and_the_function/the_tripartite_bond#w12856occ3, light_resonance_and_the_function/the_tripartite_bond#w12856occ4, light_resonance_and_the_function/the_tripartite_bond#w12856occ6, light_resonance_and_the_function/the_tripartite_bond#w12856occ7 …
+- **clawed hand** ×1 (lines 78): light_resonance_and_the_function/the_tripartite_bond#w7172
+- **root-mass** ×1 (lines 78): light_resonance_and_the_function/the_tripartite_bond#w2648
+- **choosing** ×6 (lines 78, 186, 318, 1234): light_resonance_and_the_function/the_tripartite_bond#w2368, light_resonance_and_the_function/the_tripartite_bond#w2368occ2, light_resonance_and_the_function/the_tripartite_bond#w2368occ3, light_resonance_and_the_function/the_tripartite_bond#w2368occ4, light_resonance_and_the_function/the_tripartite_bond#w2368occ5, light_resonance_and_the_function/the_tripartite_bond#w2368occ6
+- **dying** ×16 (lines 80, 250, 394, 454, 635, 750, 796, 812, 844, 860, 942, 1004, 1032, 1108, 1116, 1150): light_resonance_and_the_function/the_tripartite_bond#w1620, light_resonance_and_the_function/the_tripartite_bond#w1620occ2, light_resonance_and_the_function/the_tripartite_bond#w1620occ3, light_resonance_and_the_function/the_tripartite_bond#w1620occ4, light_resonance_and_the_function/the_tripartite_bond#w1620occ5, light_resonance_and_the_function/the_tripartite_bond#w1620occ6 …
+- **material anchor** ×1 (lines 82): light_resonance_and_the_function/the_tripartite_bond#w2725occ3
+- **The Anunnaki** ×3 (lines 82, 458, 1286) [also a Codex name: faction Anunnaki]: light_resonance_and_the_function/the_tripartite_bond#w10occ16, light_resonance_and_the_function/the_tripartite_bond#w10occ59, light_resonance_and_the_function/the_tripartite_bond#w10occ175
+- **Anunnaki Queen** ×1 (lines 82) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w2976
+- **Queen** ×11 (lines 82, 106, 112, 172, 184, 396, 772, 970, 1182, 1214, 1238) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w2978, light_resonance_and_the_function/the_tripartite_bond#w2978occ2, light_resonance_and_the_function/the_tripartite_bond#w2978occ3, light_resonance_and_the_function/the_tripartite_bond#w2978occ5, light_resonance_and_the_function/the_tripartite_bond#w2978occ6, light_resonance_and_the_function/the_tripartite_bond#w2978occ7 …
+- **viral signature** ×1 (lines 82): light_resonance_and_the_function/the_tripartite_bond#w13407
+- **core structure** ×1 (lines 82): light_resonance_and_the_function/the_tripartite_bond#w104occ4
+- **universe** ×3 (lines 86, 160, 454): light_resonance_and_the_function/the_tripartite_bond#w3472, light_resonance_and_the_function/the_tripartite_bond#w3472occ2, light_resonance_and_the_function/the_tripartite_bond#w3472occ3
+- **function of reality** ×1 (lines 88): light_resonance_and_the_function/the_tripartite_bond#w3276occ3
+- **reality** ×10 (lines 88, 96, 466, 486, 718, 766, 803, 814, 830, 942): light_resonance_and_the_function/the_tripartite_bond#w62, light_resonance_and_the_function/the_tripartite_bond#w62occ2, light_resonance_and_the_function/the_tripartite_bond#w62occ3, light_resonance_and_the_function/the_tripartite_bond#w62occ4, light_resonance_and_the_function/the_tripartite_bond#w62occ5, light_resonance_and_the_function/the_tripartite_bond#w62occ6 …
+- **timelines** ×1 (lines 88): light_resonance_and_the_function/the_tripartite_bond#w179
+- **civilizations** ×1 (lines 88): light_resonance_and_the_function/the_tripartite_bond#w2989
+- **approach** ×4 (lines 88, 148, 362, 506): light_resonance_and_the_function/the_tripartite_bond#w560, light_resonance_and_the_function/the_tripartite_bond#w560occ2, light_resonance_and_the_function/the_tripartite_bond#w560occ3, light_resonance_and_the_function/the_tripartite_bond#w560occ4
+- **erasure** ×1 (lines 88): light_resonance_and_the_function/the_tripartite_bond#w10295
+- **continuity** ×2 (lines 88, 842): light_resonance_and_the_function/the_tripartite_bond#w5573, light_resonance_and_the_function/the_tripartite_bond#w5573occ2
+- **250** ×4 (lines 90, 92, 766, 814) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w11511, light_resonance_and_the_function/the_tripartite_bond#w11511occ2, light_resonance_and_the_function/the_tripartite_bond#w11511occ3, light_resonance_and_the_function/the_tripartite_bond#w11511occ4
+- **Xal'Zirith's scar** ×1 (lines 90): light_resonance_and_the_function/the_tripartite_bond#w10250
+- **bond** ×31 (lines 92, 224, 236, 254, 308, 332, 336, 356, 388, 430, 490, 510, 540, 562, 604, 669, 693, 720, 812, 852, 930, 992, 1032, 1110, 1118, 1124, 1172, 1174, 1176, 1234, 1310): light_resonance_and_the_function/the_tripartite_bond#w5738occ2, light_resonance_and_the_function/the_tripartite_bond#w5738occ3, light_resonance_and_the_function/the_tripartite_bond#w5738occ4, light_resonance_and_the_function/the_tripartite_bond#w5738occ5, light_resonance_and_the_function/the_tripartite_bond#w5738occ6, light_resonance_and_the_function/the_tripartite_bond#w5738occ7 …
+- **chroniton chaos** ×1 (lines 92): light_resonance_and_the_function/the_tripartite_bond#w10964occ3
+- **Impossible amplitude** ×1 (lines 96): light_resonance_and_the_function/the_tripartite_bond#w6150
+- **Human emotion** ×2 (lines 96, 122): light_resonance_and_the_function/the_tripartite_bond#w6400, light_resonance_and_the_function/the_tripartite_bond#w6400occ2
+- **measurable reality anchors** ×1 (lines 96): light_resonance_and_the_function/the_tripartite_bond#w8687
+- **anchors** ×2 (lines 96, 814): light_resonance_and_the_function/the_tripartite_bond#w5124, light_resonance_and_the_function/the_tripartite_bond#w5124occ2
+- **current** ×4 (lines 98, 366, 675, 1226): light_resonance_and_the_function/the_tripartite_bond#w580, light_resonance_and_the_function/the_tripartite_bond#w580occ2, light_resonance_and_the_function/the_tripartite_bond#w580occ3, light_resonance_and_the_function/the_tripartite_bond#w580occ4
+- **observation** ×3 (lines 100, 904, 1168): light_resonance_and_the_function/the_tripartite_bond#w137, light_resonance_and_the_function/the_tripartite_bond#w137occ2, light_resonance_and_the_function/the_tripartite_bond#w137occ3
+- **Connection** ×1 (lines 100) [variant of connection]: light_resonance_and_the_function/the_tripartite_bond#w8197
+- **Graviton technology** ×3 (lines 106, 1198, 1226): light_resonance_and_the_function/the_tripartite_bond#w13414, light_resonance_and_the_function/the_tripartite_bond#w13414occ2, light_resonance_and_the_function/the_tripartite_bond#w13414occ3
+- **technology** ×8 (lines 106, 112, 758, 860, 904, 1168, 1198, 1226): light_resonance_and_the_function/the_tripartite_bond#w4126, light_resonance_and_the_function/the_tripartite_bond#w4126occ2, light_resonance_and_the_function/the_tripartite_bond#w4126occ3, light_resonance_and_the_function/the_tripartite_bond#w4126occ4, light_resonance_and_the_function/the_tripartite_bond#w4126occ5, light_resonance_and_the_function/the_tripartite_bond#w4126occ6 …
+- **weapon** ×8 (lines 106, 288, 418, 458, 720, 762, 1058, 1082): light_resonance_and_the_function/the_tripartite_bond#w3144, light_resonance_and_the_function/the_tripartite_bond#w3144occ2, light_resonance_and_the_function/the_tripartite_bond#w3144occ3, light_resonance_and_the_function/the_tripartite_bond#w3144occ4, light_resonance_and_the_function/the_tripartite_bond#w3144occ5, light_resonance_and_the_function/the_tripartite_bond#w3144occ6 …
+- **the Void Spire** ×4 (lines 106, 914, 1194, 1302): light_resonance_and_the_function/the_tripartite_bond#w20occ38, light_resonance_and_the_function/the_tripartite_bond#w20occ301, light_resonance_and_the_function/the_tripartite_bond#w20occ354, light_resonance_and_the_function/the_tripartite_bond#w20occ384
+- **Void Spire** ×7 (lines 106, 712, 878, 914, 1194, 1254, 1302) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w5570occ3, light_resonance_and_the_function/the_tripartite_bond#w5570occ6, light_resonance_and_the_function/the_tripartite_bond#w5570occ7, light_resonance_and_the_function/the_tripartite_bond#w5570occ8, light_resonance_and_the_function/the_tripartite_bond#w5570occ9, light_resonance_and_the_function/the_tripartite_bond#w5570occ10 …
+- **network** ×9 (lines 106, 132, 180, 1206, 1214, 1218, 1226, 1238, 1276): light_resonance_and_the_function/the_tripartite_bond#w2800, light_resonance_and_the_function/the_tripartite_bond#w2800occ2, light_resonance_and_the_function/the_tripartite_bond#w2800occ3, light_resonance_and_the_function/the_tripartite_bond#w2800occ4, light_resonance_and_the_function/the_tripartite_bond#w2800occ5, light_resonance_and_the_function/the_tripartite_bond#w2800occ6 …
+- **planetary defense networks** ×1 (lines 112): light_resonance_and_the_function/the_tripartite_bond#w103
+- **realities** ×2 (lines 112, 180): light_resonance_and_the_function/the_tripartite_bond#w8104, light_resonance_and_the_function/the_tripartite_bond#w8104occ2
+- **someone** ×4 (lines 112, 248, 386, 667): light_resonance_and_the_function/the_tripartite_bond#w680, light_resonance_and_the_function/the_tripartite_bond#w680occ2, light_resonance_and_the_function/the_tripartite_bond#w680occ3, light_resonance_and_the_function/the_tripartite_bond#w680occ4
+- **people** ×3 (lines 112, 192, 1244): light_resonance_and_the_function/the_tripartite_bond#w3259, light_resonance_and_the_function/the_tripartite_bond#w3259occ2, light_resonance_and_the_function/the_tripartite_bond#w3259occ3
+- **background hum** ×2 (lines 114, 164): light_resonance_and_the_function/the_tripartite_bond#w3338, light_resonance_and_the_function/the_tripartite_bond#w3338occ2
+- **exhaustion** ×3 (lines 116, 150, 386): light_resonance_and_the_function/the_tripartite_bond#w1736, light_resonance_and_the_function/the_tripartite_bond#w1736occ2, light_resonance_and_the_function/the_tripartite_bond#w1736occ3
+- **three days** ×5 (lines 118, 126, 188, 238, 288) [variant of Three days]: light_resonance_and_the_function/the_tripartite_bond#w696, light_resonance_and_the_function/the_tripartite_bond#w696occ2, light_resonance_and_the_function/the_tripartite_bond#w696occ3, light_resonance_and_the_function/the_tripartite_bond#w696occ4, light_resonance_and_the_function/the_tripartite_bond#w696occ5
+- **Queen's parasites** ×1 (lines 122): light_resonance_and_the_function/the_tripartite_bond#w2978occ4
+- **parasites** ×2 (lines 122): light_resonance_and_the_function/the_tripartite_bond#w13417, light_resonance_and_the_function/the_tripartite_bond#w13417occ2
+- **They** ×20 (lines 122, 172, 234, 280, 422, 458, 482, 500, 510, 516, 524, 584, 604, 653, 673, 1264, 1286, 1292): light_resonance_and_the_function/the_tripartite_bond#w257, light_resonance_and_the_function/the_tripartite_bond#w257occ2, light_resonance_and_the_function/the_tripartite_bond#w257occ3, light_resonance_and_the_function/the_tripartite_bond#w257occ4, light_resonance_and_the_function/the_tripartite_bond#w257occ5, light_resonance_and_the_function/the_tripartite_bond#w257occ6 …
+- **create** ×1 (lines 122): light_resonance_and_the_function/the_tripartite_bond#w708
+- **souls** ×6 (lines 122, 174, 766, 892, 1156, 1252): light_resonance_and_the_function/the_tripartite_bond#w12335, light_resonance_and_the_function/the_tripartite_bond#w12335occ2, light_resonance_and_the_function/the_tripartite_bond#w12335occ3, light_resonance_and_the_function/the_tripartite_bond#w12335occ4, light_resonance_and_the_function/the_tripartite_bond#w12335occ5, light_resonance_and_the_function/the_tripartite_bond#w12335occ6
+- **time** ×14 (lines 122, 174, 246, 248, 486, 570, 586, 766, 864, 882, 1126, 1146, 1218, 1230): light_resonance_and_the_function/the_tripartite_bond#w328, light_resonance_and_the_function/the_tripartite_bond#w328occ2, light_resonance_and_the_function/the_tripartite_bond#w328occ3, light_resonance_and_the_function/the_tripartite_bond#w328occ4, light_resonance_and_the_function/the_tripartite_bond#w328occ5, light_resonance_and_the_function/the_tripartite_bond#w328occ6 …
+- **cosmic function** ×10 (lines 122, 174, 192, 578, 720, 802, 1112, 1124, 1288, 1300): light_resonance_and_the_function/the_tripartite_bond#w58, light_resonance_and_the_function/the_tripartite_bond#w58occ3, light_resonance_and_the_function/the_tripartite_bond#w58occ4, light_resonance_and_the_function/the_tripartite_bond#w58occ5, light_resonance_and_the_function/the_tripartite_bond#w58occ6, light_resonance_and_the_function/the_tripartite_bond#w58occ7 …
+- **hope** ×4 (lines 122, 192, 578): light_resonance_and_the_function/the_tripartite_bond#w3297, light_resonance_and_the_function/the_tripartite_bond#w3297occ2, light_resonance_and_the_function/the_tripartite_bond#w3297occ3, light_resonance_and_the_function/the_tripartite_bond#w3297occ4
+- **entire network** ×1 (lines 132): light_resonance_and_the_function/the_tripartite_bond#w381
+- **leaves** ×4 (lines 132, 162, 204, 627): light_resonance_and_the_function/the_tripartite_bond#w5373, light_resonance_and_the_function/the_tripartite_bond#w5373occ2, light_resonance_and_the_function/the_tripartite_bond#w5373occ3, light_resonance_and_the_function/the_tripartite_bond#w5373occ4
+- **connection** ×6 (lines 136, 156, 166, 224, 904, 1168) [variant of Connection]: light_resonance_and_the_function/the_tripartite_bond#w302, light_resonance_and_the_function/the_tripartite_bond#w302occ2, light_resonance_and_the_function/the_tripartite_bond#w302occ3, light_resonance_and_the_function/the_tripartite_bond#w302occ4, light_resonance_and_the_function/the_tripartite_bond#w302occ5, light_resonance_and_the_function/the_tripartite_bond#w302occ6
+- **first incursion** ×1 (lines 140): light_resonance_and_the_function/the_tripartite_bond#w70
+- **frequency signature** ×1 (lines 140): light_resonance_and_the_function/the_tripartite_bond#w1015
+- **trap** ×4 (lines 140, 462, 562, 1216): light_resonance_and_the_function/the_tripartite_bond#w8379, light_resonance_and_the_function/the_tripartite_bond#w8379occ2, light_resonance_and_the_function/the_tripartite_bond#w8379occ3, light_resonance_and_the_function/the_tripartite_bond#w8379occ4
+- **encountered** ×1 (lines 140): light_resonance_and_the_function/the_tripartite_bond#w5547
+- **going back** ×2 (lines 140, 182): light_resonance_and_the_function/the_tripartite_bond#w1993, light_resonance_and_the_function/the_tripartite_bond#w1993occ3
+- **datastores** ×1 (lines 142): light_resonance_and_the_function/the_tripartite_bond#w13421
+- **The Legion** ×5 (lines 150, 540, 560, 641, 748) [also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/the_tripartite_bond#w10occ29, light_resonance_and_the_function/the_tripartite_bond#w10occ73, light_resonance_and_the_function/the_tripartite_bond#w10occ75, light_resonance_and_the_function/the_tripartite_bond#w10occ87, light_resonance_and_the_function/the_tripartite_bond#w10occ105
+- **tuning fork** ×2 (lines 156, 803): light_resonance_and_the_function/the_tripartite_bond#w13424, light_resonance_and_the_function/the_tripartite_bond#w13424occ2
+- **Always** ×5 (lines 156, 908, 1122, 1186, 1250): light_resonance_and_the_function/the_tripartite_bond#w5844, light_resonance_and_the_function/the_tripartite_bond#w5844occ2, light_resonance_and_the_function/the_tripartite_bond#w5844occ3, light_resonance_and_the_function/the_tripartite_bond#w5844occ4, light_resonance_and_the_function/the_tripartite_bond#w5844occ5
+- **everyone** ×1 (lines 166): light_resonance_and_the_function/the_tripartite_bond#w6522
+- **changes** ×2 (lines 166, 1226): light_resonance_and_the_function/the_tripartite_bond#w1978, light_resonance_and_the_function/the_tripartite_bond#w1978occ2
+- **Philosopher** ×1 (lines 168): light_resonance_and_the_function/the_tripartite_bond#w13426
+- **small circle** ×1 (lines 174): light_resonance_and_the_function/the_tripartite_bond#w1634
+- **humans** ×1 (lines 174): light_resonance_and_the_function/the_tripartite_bond#w2618
+- **the swamp** ×3 (lines 176, 500, 548): light_resonance_and_the_function/the_tripartite_bond#w20occ56, light_resonance_and_the_function/the_tripartite_bond#w20occ172, light_resonance_and_the_function/the_tripartite_bond#w20occ189
+- **prisoner** ×2 (lines 178, 804): light_resonance_and_the_function/the_tripartite_bond#w12980, light_resonance_and_the_function/the_tripartite_bond#w12980occ2
+- **caring** ×6 (lines 186, 318, 400, 912, 1190, 1234): light_resonance_and_the_function/the_tripartite_bond#w8941, light_resonance_and_the_function/the_tripartite_bond#w8941occ2, light_resonance_and_the_function/the_tripartite_bond#w8941occ3, light_resonance_and_the_function/the_tripartite_bond#w8941occ4, light_resonance_and_the_function/the_tripartite_bond#w8941occ5, light_resonance_and_the_function/the_tripartite_bond#w8941occ6
+- **consequences** ×1 (lines 186): light_resonance_and_the_function/the_tripartite_bond#w5385
+- **equation** ×1 (lines 186): light_resonance_and_the_function/the_tripartite_bond#w4241
+- **Healing** ×2 (lines 190, 1244): light_resonance_and_the_function/the_tripartite_bond#w2795, light_resonance_and_the_function/the_tripartite_bond#w2795occ2
+- **Preparation** ×1 (lines 190): light_resonance_and_the_function/the_tripartite_bond#w8450
+- **harmony** ×3 (lines 192, 798, 814): light_resonance_and_the_function/the_tripartite_bond#w720, light_resonance_and_the_function/the_tripartite_bond#w720occ2, light_resonance_and_the_function/the_tripartite_bond#w720occ3
+- **impossibility** ×1 (lines 192): light_resonance_and_the_function/the_tripartite_bond#w2963
+- **ending** ×2 (lines 192, 1300): light_resonance_and_the_function/the_tripartite_bond#w3249, light_resonance_and_the_function/the_tripartite_bond#w3249occ2
+- **CHAPTER 39, PART 2: PREPARATIONS AND DECAY** ×1 (lines 196) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w9935
+- **DAY ONE** ×1 (lines 200) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13432
+- **morning light** ×2 (lines 204, 1274): light_resonance_and_the_function/the_tripartite_bond#w1671, light_resonance_and_the_function/the_tripartite_bond#w1671occ4
+- **life** ×4 (lines 204, 208, 910, 1188): light_resonance_and_the_function/the_tripartite_bond#w452, light_resonance_and_the_function/the_tripartite_bond#w452occ2, light_resonance_and_the_function/the_tripartite_bond#w452occ3, light_resonance_and_the_function/the_tripartite_bond#w452occ4
+- **circuit patterns** ×1 (lines 204): light_resonance_and_the_function/the_tripartite_bond#w13433
+- **Luminaire's sight** ×1 (lines 206): light_resonance_and_the_function/the_tripartite_bond#w11797occ2
+- **the ground** ×3 (lines 208, 276, 946) [variant of The ground]: light_resonance_and_the_function/the_tripartite_bond#w20occ66, light_resonance_and_the_function/the_tripartite_bond#w20occ90, light_resonance_and_the_function/the_tripartite_bond#w20occ309
+- **the water** ×14 (lines 208, 260, 340, 458, 506, 516, 663, 718, 772, 838, 842, 886, 1130) [variant of The water]: light_resonance_and_the_function/the_tripartite_bond#w20occ68, light_resonance_and_the_function/the_tripartite_bond#w20occ83, light_resonance_and_the_function/the_tripartite_bond#w20occ84, light_resonance_and_the_function/the_tripartite_bond#w20occ104, light_resonance_and_the_function/the_tripartite_bond#w20occ157, light_resonance_and_the_function/the_tripartite_bond#w20occ177 …
+- **trees** ×1 (lines 208) [variant of Trees]: light_resonance_and_the_function/the_tripartite_bond#w1714
+- **Viral mathematics** ×1 (lines 208): light_resonance_and_the_function/the_tripartite_bond#w13434
+- **biology** ×5 (lines 208, 860, 1110, 1118, 1270): light_resonance_and_the_function/the_tripartite_bond#w1194, light_resonance_and_the_function/the_tripartite_bond#w1194occ2, light_resonance_and_the_function/the_tripartite_bond#w1194occ3, light_resonance_and_the_function/the_tripartite_bond#w1194occ4, light_resonance_and_the_function/the_tripartite_bond#w1194occ5
+- **growth** ×2 (lines 208, 486): light_resonance_and_the_function/the_tripartite_bond#w1997, light_resonance_and_the_function/the_tripartite_bond#w1997occ2
+- **code** ×2 (lines 208, 488): light_resonance_and_the_function/the_tripartite_bond#w3186, light_resonance_and_the_function/the_tripartite_bond#w3186occ2
+- **arms** ×3 (lines 212, 730, 762): light_resonance_and_the_function/the_tripartite_bond#w1221, light_resonance_and_the_function/the_tripartite_bond#w1221occ2, light_resonance_and_the_function/the_tripartite_bond#w1221occ3
+- **canteen** ×1 (lines 218): light_resonance_and_the_function/the_tripartite_bond#w12298
+- **help** ×3 (lines 218, 344, 728): light_resonance_and_the_function/the_tripartite_bond#w1109, light_resonance_and_the_function/the_tripartite_bond#w1109occ2, light_resonance_and_the_function/the_tripartite_bond#w1109occ3
+- **The water** ×13 (lines 218, 276, 366, 502, 512, 663, 675, 712, 740, 878, 1142, 1266) [variant of the water]: light_resonance_and_the_function/the_tripartite_bond#w10occ33, light_resonance_and_the_function/the_tripartite_bond#w10occ39, light_resonance_and_the_function/the_tripartite_bond#w10occ48, light_resonance_and_the_function/the_tripartite_bond#w10occ49, light_resonance_and_the_function/the_tripartite_bond#w10occ68, light_resonance_and_the_function/the_tripartite_bond#w10occ70 …
+- **remembering** ×2 (lines 218, 808): light_resonance_and_the_function/the_tripartite_bond#w1154, light_resonance_and_the_function/the_tripartite_bond#w1154occ2
+- **the bond** ×19 (lines 224, 254, 332, 356, 388, 430, 490, 510, 562, 669, 693, 720, 812, 930, 992, 1032, 1174, 1176, 1234): light_resonance_and_the_function/the_tripartite_bond#w20occ73, light_resonance_and_the_function/the_tripartite_bond#w20occ81, light_resonance_and_the_function/the_tripartite_bond#w20occ102, light_resonance_and_the_function/the_tripartite_bond#w20occ111, light_resonance_and_the_function/the_tripartite_bond#w20occ127, light_resonance_and_the_function/the_tripartite_bond#w20occ143 …
+- **body** ×15 (lines 234, 386, 434, 609, 645, 716, 726, 782, 850, 886, 898, 956, 1106, 1114, 1148): light_resonance_and_the_function/the_tripartite_bond#w565, light_resonance_and_the_function/the_tripartite_bond#w565occ2, light_resonance_and_the_function/the_tripartite_bond#w565occ3, light_resonance_and_the_function/the_tripartite_bond#w565occ4, light_resonance_and_the_function/the_tripartite_bond#w565occ5, light_resonance_and_the_function/the_tripartite_bond#w565occ6 …
+- **math** ×2 (lines 238, 380): light_resonance_and_the_function/the_tripartite_bond#w10673, light_resonance_and_the_function/the_tripartite_bond#w10673occ2
+- **Jorik** ×15 (lines 250, 274, 280, 288, 292, 340, 370, 374, 420, 474, 506, 522, 584, 592, 748) [capitalised mid-sentence, also a Codex name: character Jorik]: light_resonance_and_the_function/the_tripartite_bond#w12089, light_resonance_and_the_function/the_tripartite_bond#w12089occ2, light_resonance_and_the_function/the_tripartite_bond#w12089occ3, light_resonance_and_the_function/the_tripartite_bond#w12089occ4, light_resonance_and_the_function/the_tripartite_bond#w12089occ5, light_resonance_and_the_function/the_tripartite_bond#w12089occ6 …
+- **fragmented** ×2 (lines 254, 812): light_resonance_and_the_function/the_tripartite_bond#w3295, light_resonance_and_the_function/the_tripartite_bond#w3295occ2
+- **canteens** ×2 (lines 260, 416): light_resonance_and_the_function/the_tripartite_bond#w13448, light_resonance_and_the_function/the_tripartite_bond#w13448occ2
+- **stream** ×1 (lines 260): light_resonance_and_the_function/the_tripartite_bond#w4816
+- **pulled** ×12 (lines 264, 288, 516, 528, 582, 742, 814, 836, 864, 1008, 1126, 1208): light_resonance_and_the_function/the_tripartite_bond#w6885, light_resonance_and_the_function/the_tripartite_bond#w6885occ2, light_resonance_and_the_function/the_tripartite_bond#w6885occ3, light_resonance_and_the_function/the_tripartite_bond#w6885occ4, light_resonance_and_the_function/the_tripartite_bond#w6885occ5, light_resonance_and_the_function/the_tripartite_bond#w6885occ6 …
+- **stones** ×2 (lines 264, 416): light_resonance_and_the_function/the_tripartite_bond#w1886, light_resonance_and_the_function/the_tripartite_bond#w1886occ2
+- **crystalline formations** ×1 (lines 264): light_resonance_and_the_function/the_tripartite_bond#w36occ3
+- **violet light** ×3 (lines 264, 659, 675) [variant of Violet light]: light_resonance_and_the_function/the_tripartite_bond#w7233occ2, light_resonance_and_the_function/the_tripartite_bond#w7233occ10, light_resonance_and_the_function/the_tripartite_bond#w7233occ11
+- **vines** ×6 (lines 268, 712, 722, 830, 880, 1142) [variant of Vines]: light_resonance_and_the_function/the_tripartite_bond#w11574, light_resonance_and_the_function/the_tripartite_bond#w11574occ2, light_resonance_and_the_function/the_tripartite_bond#w11574occ3, light_resonance_and_the_function/the_tripartite_bond#w11574occ4, light_resonance_and_the_function/the_tripartite_bond#w11574occ5, light_resonance_and_the_function/the_tripartite_bond#w11574occ6
+- **Flowers** ×1 (lines 268): light_resonance_and_the_function/the_tripartite_bond#w13455
+- **tree** ×2 (lines 268, 416): light_resonance_and_the_function/the_tripartite_bond#w1371, light_resonance_and_the_function/the_tripartite_bond#w1371occ2
+- **bark** ×3 (lines 268, 416, 486): light_resonance_and_the_function/the_tripartite_bond#w1395, light_resonance_and_the_function/the_tripartite_bond#w1395occ2, light_resonance_and_the_function/the_tripartite_bond#w1395occ3
+- **map** ×7 (lines 276, 280, 282, 362, 370, 374): light_resonance_and_the_function/the_tripartite_bond#w4589, light_resonance_and_the_function/the_tripartite_bond#w4589occ2, light_resonance_and_the_function/the_tripartite_bond#w4589occ3, light_resonance_and_the_function/the_tripartite_bond#w4589occ4, light_resonance_and_the_function/the_tripartite_bond#w4589occ5, light_resonance_and_the_function/the_tripartite_bond#w4589occ6 …
+- **There** ×4 (lines 280, 284, 722, 1214): light_resonance_and_the_function/the_tripartite_bond#w4648, light_resonance_and_the_function/the_tripartite_bond#w4648occ2, light_resonance_and_the_function/the_tripartite_bond#w4648occ3, light_resonance_and_the_function/the_tripartite_bond#w4648occ4
+- **formation** ×6 (lines 280, 378, 474, 486, 508, 635): light_resonance_and_the_function/the_tripartite_bond#w152, light_resonance_and_the_function/the_tripartite_bond#w152occ2, light_resonance_and_the_function/the_tripartite_bond#w152occ3, light_resonance_and_the_function/the_tripartite_bond#w152occ4, light_resonance_and_the_function/the_tripartite_bond#w152occ5, light_resonance_and_the_function/the_tripartite_bond#w152occ6
+- **The pyramid** ×7 (lines 280, 362, 462, 502, 651, 802, 840) [variant of the pyramid]: light_resonance_and_the_function/the_tripartite_bond#w10occ41, light_resonance_and_the_function/the_tripartite_bond#w10occ46, light_resonance_and_the_function/the_tripartite_bond#w10occ60, light_resonance_and_the_function/the_tripartite_bond#w10occ67, light_resonance_and_the_function/the_tripartite_bond#w10occ89, light_resonance_and_the_function/the_tripartite_bond#w10occ111 …
+- **a kill box** ×3 (lines 284, 362, 462): light_resonance_and_the_function/the_tripartite_bond#w27occ33, light_resonance_and_the_function/the_tripartite_bond#w27occ41, light_resonance_and_the_function/the_tripartite_bond#w27occ62
+- **longbow** ×1 (lines 288): light_resonance_and_the_function/the_tripartite_bond#w12131
+- **arrow** ×2 (lines 288, 294): light_resonance_and_the_function/the_tripartite_bond#w12112, light_resonance_and_the_function/the_tripartite_bond#w12112occ2
+- **shields** ×9 (lines 292, 370, 374, 420, 422, 506, 524, 598, 641): light_resonance_and_the_function/the_tripartite_bond#w9578, light_resonance_and_the_function/the_tripartite_bond#w9578occ2, light_resonance_and_the_function/the_tripartite_bond#w9578occ3, light_resonance_and_the_function/the_tripartite_bond#w9578occ4, light_resonance_and_the_function/the_tripartite_bond#w9578occ5, light_resonance_and_the_function/the_tripartite_bond#w9578occ6 …
+- **DAY TWO** ×1 (lines 322) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13432occ2
+- **legs** ×5 (lines 326, 562, 663, 724, 958): light_resonance_and_the_function/the_tripartite_bond#w1220, light_resonance_and_the_function/the_tripartite_bond#w1220occ2, light_resonance_and_the_function/the_tripartite_bond#w1220occ3, light_resonance_and_the_function/the_tripartite_bond#w1220occ4, light_resonance_and_the_function/the_tripartite_bond#w1220occ5
+- **nose** ×2 (lines 328, 604): light_resonance_and_the_function/the_tripartite_bond#w7275, light_resonance_and_the_function/the_tripartite_bond#w7275occ2
+- **clearing** ×2 (lines 338, 450): light_resonance_and_the_function/the_tripartite_bond#w2539, light_resonance_and_the_function/the_tripartite_bond#w2539occ2
+- **purge** ×9 (lines 354, 378, 806, 930, 1008, 1018, 1108, 1116, 1268) [variant of Purge]: light_resonance_and_the_function/the_tripartite_bond#w11136, light_resonance_and_the_function/the_tripartite_bond#w11136occ2, light_resonance_and_the_function/the_tripartite_bond#w11136occ3, light_resonance_and_the_function/the_tripartite_bond#w11136occ4, light_resonance_and_the_function/the_tripartite_bond#w11136occ5, light_resonance_and_the_function/the_tripartite_bond#w11136occ6 …
+- **reconnaissance team** ×1 (lines 360): light_resonance_and_the_function/the_tripartite_bond#w3063occ2
+- **new charcoal marks** ×1 (lines 362): light_resonance_and_the_function/the_tripartite_bond#w523occ3
+- **Jorik's map** ×1 (lines 362): light_resonance_and_the_function/the_tripartite_bond#w12089occ7
+- **The new entrance** ×2 (lines 362, 504): light_resonance_and_the_function/the_tripartite_bond#w10occ47, light_resonance_and_the_function/the_tripartite_bond#w10occ69
+- **scout-lizard** ×1 (lines 366): light_resonance_and_the_function/the_tripartite_bond#w4991
+- **vanguard** ×5 (lines 374, 422, 506, 534, 580): light_resonance_and_the_function/the_tripartite_bond#w12634, light_resonance_and_the_function/the_tripartite_bond#w12634occ2, light_resonance_and_the_function/the_tripartite_bond#w12634occ3, light_resonance_and_the_function/the_tripartite_bond#w12634occ4, light_resonance_and_the_function/the_tripartite_bond#w12634occ5
+- **force** ×7 (lines 374, 424, 474, 506, 814, 870, 1134): light_resonance_and_the_function/the_tripartite_bond#w620, light_resonance_and_the_function/the_tripartite_bond#w620occ2, light_resonance_and_the_function/the_tripartite_bond#w620occ3, light_resonance_and_the_function/the_tripartite_bond#w620occ4, light_resonance_and_the_function/the_tripartite_bond#w620occ5, light_resonance_and_the_function/the_tripartite_bond#w620occ6 …
+- **This one** ×4 (lines 402, 554, 970, 1018): light_resonance_and_the_function/the_tripartite_bond#w1999occ3, light_resonance_and_the_function/the_tripartite_bond#w1999occ6, light_resonance_and_the_function/the_tripartite_bond#w1999occ11, light_resonance_and_the_function/the_tripartite_bond#w1999occ13
+- **Free** ×3 (lines 404, 722, 1146): light_resonance_and_the_function/the_tripartite_bond#w4332, light_resonance_and_the_function/the_tripartite_bond#w4332occ2, light_resonance_and_the_function/the_tripartite_bond#w4332occ3
+- **DAY THREE** ×1 (lines 412) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13432occ3
+- **armor straps** ×1 (lines 416): light_resonance_and_the_function/the_tripartite_bond#w7457occ7
+- **water source** ×1 (lines 416): light_resonance_and_the_function/the_tripartite_bond#w571occ10
+- **crystalline growths** ×5 (lines 416, 712, 878, 1142, 1198): light_resonance_and_the_function/the_tripartite_bond#w36occ4, light_resonance_and_the_function/the_tripartite_bond#w36occ7, light_resonance_and_the_function/the_tripartite_bond#w36occ8, light_resonance_and_the_function/the_tripartite_bond#w36occ9, light_resonance_and_the_function/the_tripartite_bond#w36occ10
+- **chroniton-charged arrows** ×1 (lines 420): light_resonance_and_the_function/the_tripartite_bond#w10964occ5
+- **perimeter** ×2 (lines 424, 748): light_resonance_and_the_function/the_tripartite_bond#w3536, light_resonance_and_the_function/the_tripartite_bond#w3536occ2
+- **squad leaders** ×1 (lines 424) [also a Codex name: character twenty-five squad leaders]: light_resonance_and_the_function/the_tripartite_bond#w9981occ2
+- **Stimulants** ×1 (lines 430): light_resonance_and_the_function/the_tripartite_bond#w13501
+- **cocktail** ×1 (lines 440): light_resonance_and_the_function/the_tripartite_bond#w13505
+- **liquid** ×4 (lines 440, 502, 516, 663): light_resonance_and_the_function/the_tripartite_bond#w33, light_resonance_and_the_function/the_tripartite_bond#w33occ2, light_resonance_and_the_function/the_tripartite_bond#w33occ3, light_resonance_and_the_function/the_tripartite_bond#w33occ4
+- **The world** ×2 (lines 442, 633): light_resonance_and_the_function/the_tripartite_bond#w10occ55, light_resonance_and_the_function/the_tripartite_bond#w10occ84
+- **ranks** ×2 (lines 450, 456): light_resonance_and_the_function/the_tripartite_bond#w11856, light_resonance_and_the_function/the_tripartite_bond#w11856occ2
+- **The ground** ×3 (lines 450, 484, 544) [variant of the ground]: light_resonance_and_the_function/the_tripartite_bond#w10occ56, light_resonance_and_the_function/the_tripartite_bond#w10occ65, light_resonance_and_the_function/the_tripartite_bond#w10occ74
+- **mud** ×2 (lines 450, 484): light_resonance_and_the_function/the_tripartite_bond#w10887, light_resonance_and_the_function/the_tripartite_bond#w10887occ2
+- **the planet** ×2 (lines 458, 904) [variant of The planet]: light_resonance_and_the_function/the_tripartite_bond#w20occ155, light_resonance_and_the_function/the_tripartite_bond#w20occ299
+- **the land** ×1 (lines 458): light_resonance_and_the_function/the_tripartite_bond#w20occ156
+- **three thousand years** ×2 (lines 458, 1260): light_resonance_and_the_function/the_tripartite_bond#w696occ6, light_resonance_and_the_function/the_tripartite_bond#w696occ11
+- **The impossible** ×1 (lines 466): light_resonance_and_the_function/the_tripartite_bond#w10occ61
+- **the Harbinger** ×1 (lines 466): light_resonance_and_the_function/the_tripartite_bond#w20occ159
+- **the future** ×2 (lines 466, 1260): light_resonance_and_the_function/the_tripartite_bond#w20occ160, light_resonance_and_the_function/the_tripartite_bond#w20occ375
+- **THE COMMANDER** ×1 (lines 470) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w5472occ2
+- **CORRUPTION** ×1 (lines 478) [all caps, variant of corruption]: light_resonance_and_the_function/the_tripartite_bond#w13223
+- **the sun** ×1 (lines 482): light_resonance_and_the_function/the_tripartite_bond#w20occ165
+- **Vines** ×1 (lines 484) [variant of vines]: light_resonance_and_the_function/the_tripartite_bond#w11292
+- **paths** ×1 (lines 484): light_resonance_and_the_function/the_tripartite_bond#w917
+- **Trees** ×1 (lines 484) [variant of trees]: light_resonance_and_the_function/the_tripartite_bond#w1858
+- **branches** ×1 (lines 484): light_resonance_and_the_function/the_tripartite_bond#w5484
+- **the formation** ×2 (lines 486, 508): light_resonance_and_the_function/the_tripartite_bond#w20occ168, light_resonance_and_the_function/the_tripartite_bond#w20occ178
+- **four guards** ×2 (lines 486, 645): light_resonance_and_the_function/the_tripartite_bond#w296, light_resonance_and_the_function/the_tripartite_bond#w296occ2
+- **guards** ×4 (lines 486, 540, 604, 645): light_resonance_and_the_function/the_tripartite_bond#w3476, light_resonance_and_the_function/the_tripartite_bond#w3476occ2, light_resonance_and_the_function/the_tripartite_bond#w3476occ3, light_resonance_and_the_function/the_tripartite_bond#w3476occ4
+- **The planet** ×1 (lines 488) [variant of the planet]: light_resonance_and_the_function/the_tripartite_bond#w10occ66
+- **crystalline structures** ×1 (lines 502): light_resonance_and_the_function/the_tripartite_bond#w36occ5
+- **Violet light** ×2 (lines 502, 842) [variant of violet light]: light_resonance_and_the_function/the_tripartite_bond#w7220, light_resonance_and_the_function/the_tripartite_bond#w7220occ3
+- **the surface** ×1 (lines 502): light_resonance_and_the_function/the_tripartite_bond#w20occ173
+- **a heartbeat** ×1 (lines 502): light_resonance_and_the_function/the_tripartite_bond#w27occ65
+- **elevated ridges** ×1 (lines 506): light_resonance_and_the_function/the_tripartite_bond#w4443
+- **Oreck's vanguard** ×2 (lines 506, 534): light_resonance_and_the_function/the_tripartite_bond#w8879occ20, light_resonance_and_the_function/the_tripartite_bond#w8879occ22
+- **the slope** ×1 (lines 506): light_resonance_and_the_function/the_tripartite_bond#w20occ176
+- **Humanoid figures** ×1 (lines 516): light_resonance_and_the_function/the_tripartite_bond#w10259
+- **Igigi** ×10 (lines 516, 520, 528, 546, 580, 586, 627, 742, 844, 1150) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w3093, light_resonance_and_the_function/the_tripartite_bond#w3093occ2, light_resonance_and_the_function/the_tripartite_bond#w3093occ3, light_resonance_and_the_function/the_tripartite_bond#w3093occ4, light_resonance_and_the_function/the_tripartite_bond#w3093occ5, light_resonance_and_the_function/the_tripartite_bond#w3093occ6 …
+- **bodies** ×2 (lines 516, 582): light_resonance_and_the_function/the_tripartite_bond#w316, light_resonance_and_the_function/the_tripartite_bond#w316occ2
+- **violet circuitry** ×2 (lines 516, 554): light_resonance_and_the_function/the_tripartite_bond#w7233occ5, light_resonance_and_the_function/the_tripartite_bond#w7233occ6
+- **from the water** ×3 (lines 516, 838, 1130): light_resonance_and_the_function/the_tripartite_bond#w63occ30, light_resonance_and_the_function/the_tripartite_bond#w63occ42, light_resonance_and_the_function/the_tripartite_bond#w63occ51
+- **blades** ×3 (lines 516, 534, 956): light_resonance_and_the_function/the_tripartite_bond#w5734, light_resonance_and_the_function/the_tripartite_bond#w5734occ2, light_resonance_and_the_function/the_tripartite_bond#w5734occ3
+- **spears** ×1 (lines 516): light_resonance_and_the_function/the_tripartite_bond#w3590
+- **corrupted Igigi** ×3 (lines 520, 586, 844) [variant of Corrupted Igigi]: light_resonance_and_the_function/the_tripartite_bond#w4792occ6, light_resonance_and_the_function/the_tripartite_bond#w4792occ11, light_resonance_and_the_function/the_tripartite_bond#w4792occ18
+- **Thirty arrows** ×2 (lines 524, 594): light_resonance_and_the_function/the_tripartite_bond#w6138, light_resonance_and_the_function/the_tripartite_bond#w6138occ2
+- **darkness** ×4 (lines 524, 594, 1054, 1182) [variant of Darkness]: light_resonance_and_the_function/the_tripartite_bond#w1694, light_resonance_and_the_function/the_tripartite_bond#w1694occ2, light_resonance_and_the_function/the_tripartite_bond#w1694occ3, light_resonance_and_the_function/the_tripartite_bond#w1694occ4
+- **chroniton tips** ×1 (lines 524): light_resonance_and_the_function/the_tripartite_bond#w10964occ6
+- **blazing** ×6 (lines 524, 627, 852, 1108, 1116, 1156) [emphasis]: light_resonance_and_the_function/the_tripartite_bond#w5582, light_resonance_and_the_function/the_tripartite_bond#w5582occ2, light_resonance_and_the_function/the_tripartite_bond#w5582occ3, light_resonance_and_the_function/the_tripartite_bond#w5582occ4, light_resonance_and_the_function/the_tripartite_bond#w5582occ5, light_resonance_and_the_function/the_tripartite_bond#w5582occ6
+- **energy barriers** ×1 (lines 524): light_resonance_and_the_function/the_tripartite_bond#w375occ6
+- **Jorik's arrows** ×1 (lines 526): light_resonance_and_the_function/the_tripartite_bond#w12089occ14
+- **Corrupted Igigi** ×1 (lines 528) [variant of corrupted Igigi]: light_resonance_and_the_function/the_tripartite_bond#w13412occ2
+- **cleaver** ×3 (lines 534, 582, 748): light_resonance_and_the_function/the_tripartite_bond#w12374, light_resonance_and_the_function/the_tripartite_bond#w12374occ2, light_resonance_and_the_function/the_tripartite_bond#w12374occ3
+- **chroniton-enhanced strength** ×2 (lines 534, 582): light_resonance_and_the_function/the_tripartite_bond#w10964occ7, light_resonance_and_the_function/the_tripartite_bond#w10964occ8
+- **enhanced strength** ×3 (lines 534, 582, 623): light_resonance_and_the_function/the_tripartite_bond#w3189occ2, light_resonance_and_the_function/the_tripartite_bond#w3189occ3, light_resonance_and_the_function/the_tripartite_bond#w3189occ4
+- **the pyramid** ×9 (lines 540, 564, 718, 838, 942, 1130, 1264, 1270, 1300) [variant of The pyramid]: light_resonance_and_the_function/the_tripartite_bond#w20occ187, light_resonance_and_the_function/the_tripartite_bond#w20occ193, light_resonance_and_the_function/the_tripartite_bond#w20occ240, light_resonance_and_the_function/the_tripartite_bond#w20occ278, light_resonance_and_the_function/the_tripartite_bond#w20occ306, light_resonance_and_the_function/the_tripartite_bond#w20occ335 …
+- **the pyramid's entrance** ×1 (lines 546): light_resonance_and_the_function/the_tripartite_bond#w20occ188
+- **A voice** ×1 (lines 548): light_resonance_and_the_function/the_tripartite_bond#w233occ17
+- **CONTAMINATION** ×1 (lines 550) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13534
+- **PURGE PROTOCOL** ×1 (lines 550) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13535
+- **Serpentor-Prime** ×4 (lines 552, 590, 629, 1150) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w13188, light_resonance_and_the_function/the_tripartite_bond#w13188occ2, light_resonance_and_the_function/the_tripartite_bond#w13188occ3, light_resonance_and_the_function/the_tripartite_bond#w13188occ11
+- **fresh obsidian armor** ×1 (lines 554): light_resonance_and_the_function/the_tripartite_bond#w7657
+- **obsidian** ×4 (lines 554, 742, 878, 1198): light_resonance_and_the_function/the_tripartite_bond#w4603occ2, light_resonance_and_the_function/the_tripartite_bond#w4603occ5, light_resonance_and_the_function/the_tripartite_bond#w4603occ6, light_resonance_and_the_function/the_tripartite_bond#w4603occ7
+- **Reptilian warriors** ×1 (lines 554): light_resonance_and_the_function/the_tripartite_bond#w3095
+- **mechanical precision** ×4 (lines 554, 590, 742, 972): light_resonance_and_the_function/the_tripartite_bond#w5604occ3, light_resonance_and_the_function/the_tripartite_bond#w5604occ4, light_resonance_and_the_function/the_tripartite_bond#w5604occ6, light_resonance_and_the_function/the_tripartite_bond#w5604occ7
+- **An entire garrison** ×1 (lines 556): light_resonance_and_the_function/the_tripartite_bond#w1702occ2
+- **garrison** ×4 (lines 556, 590, 635, 746): light_resonance_and_the_function/the_tripartite_bond#w4187, light_resonance_and_the_function/the_tripartite_bond#w4187occ2, light_resonance_and_the_function/the_tripartite_bond#w4187occ3, light_resonance_and_the_function/the_tripartite_bond#w4187occ4
+- **steel** ×3 (lines 558, 758, 820) [variant of Steel]: light_resonance_and_the_function/the_tripartite_bond#w8619, light_resonance_and_the_function/the_tripartite_bond#w8619occ2, light_resonance_and_the_function/the_tripartite_bond#w8619occ3
+- **BREAKTHROUGH FORMATION** ×1 (lines 558) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13538
+- **Geralt's heart** ×1 (lines 568): light_resonance_and_the_function/the_tripartite_bond#w6822occ58
+- **Darkness** ×2 (lines 572, 924) [variant of darkness]: light_resonance_and_the_function/the_tripartite_bond#w2920, light_resonance_and_the_function/the_tripartite_bond#w2920occ2
+- **Mika's voice** ×1 (lines 574): light_resonance_and_the_function/the_tripartite_bond#w7362occ44
+- **Thunder** ×1 (lines 576): light_resonance_and_the_function/the_tripartite_bond#w13207
+- **Steel** ×1 (lines 576) [variant of steel]: light_resonance_and_the_function/the_tripartite_bond#w13546
+- **Screaming** ×1 (lines 576): light_resonance_and_the_function/the_tripartite_bond#w10685
+- **Oreck’s cleaver** ×1 (lines 582): light_resonance_and_the_function/the_tripartite_bond#w8879occ24
+- **Halvar’s axe** ×1 (lines 582) [variant of Halvar's axe]: light_resonance_and_the_function/the_tripartite_bond#w12427occ12
+- **violet-threaded forms** ×1 (lines 582): light_resonance_and_the_function/the_tripartite_bond#w7233occ7
+- **from the pyramid** ×4 (lines 588, 838, 1130, 1264): light_resonance_and_the_function/the_tripartite_bond#w63occ34, light_resonance_and_the_function/the_tripartite_bond#w63occ41, light_resonance_and_the_function/the_tripartite_bond#w63occ50, light_resonance_and_the_function/the_tripartite_bond#w63occ54
+- **the pyramid entrance** ×1 (lines 588): light_resonance_and_the_function/the_tripartite_bond#w20occ199
+- **obsidian claw** ×1 (lines 590): light_resonance_and_the_function/the_tripartite_bond#w4603occ3
+- **shield** ×5 (lines 590, 617, 635, 1034, 1280): light_resonance_and_the_function/the_tripartite_bond#w3634, light_resonance_and_the_function/the_tripartite_bond#w3634occ2, light_resonance_and_the_function/the_tripartite_bond#w3634occ3, light_resonance_and_the_function/the_tripartite_bond#w3634occ4, light_resonance_and_the_function/the_tripartite_bond#w3634occ5
+- **ARCHERS** ×1 (lines 592) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13549
+- **SUPPRESSING FIRE** ×1 (lines 592) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13550
+- **barrier** ×6 (lines 594, 598, 600, 615, 631, 1280): light_resonance_and_the_function/the_tripartite_bond#w1240, light_resonance_and_the_function/the_tripartite_bond#w1240occ2, light_resonance_and_the_function/the_tripartite_bond#w1240occ3, light_resonance_and_the_function/the_tripartite_bond#w1240occ4, light_resonance_and_the_function/the_tripartite_bond#w1240occ5, light_resonance_and_the_function/the_tripartite_bond#w1240occ6
+- **Mika’s mind** ×1 (lines 602): light_resonance_and_the_function/the_tripartite_bond#w7362occ45
+- **Zaron** ×19 (lines 607, 687, 704, 782, 898, 930, 952, 970, 988, 1018, 1032, 1058, 1108, 1116, 1120, 1164, 1174, 1178, 1270) [capitalised mid-sentence, also a Codex name: character Zaron]: light_resonance_and_the_function/the_tripartite_bond#w8917, light_resonance_and_the_function/the_tripartite_bond#w8917occ3, light_resonance_and_the_function/the_tripartite_bond#w8917occ4, light_resonance_and_the_function/the_tripartite_bond#w8917occ5, light_resonance_and_the_function/the_tripartite_bond#w8917occ8, light_resonance_and_the_function/the_tripartite_bond#w8917occ9 …
+- **Zaron’s thought** ×1 (lines 611): light_resonance_and_the_function/the_tripartite_bond#w8917occ2
+- **chroniton energy** ×2 (lines 617, 627): light_resonance_and_the_function/the_tripartite_bond#w10964occ9, light_resonance_and_the_function/the_tripartite_bond#w10964occ10
+- **Cost** ×1 (lines 619): light_resonance_and_the_function/the_tripartite_bond#w13557
+- **Permanently** ×3 (lines 621, 908, 1186): light_resonance_and_the_function/the_tripartite_bond#w13558, light_resonance_and_the_function/the_tripartite_bond#w13558occ2, light_resonance_and_the_function/the_tripartite_bond#w13558occ3
+- **salvaged Anunnaki tech** ×2 (lines 623, 1280): light_resonance_and_the_function/the_tripartite_bond#w9823, light_resonance_and_the_function/the_tripartite_bond#w9823occ2
+- **camouflage** ×1 (lines 623): light_resonance_and_the_function/the_tripartite_bond#w4642
+- **pathfinder arrows** ×1 (lines 623): light_resonance_and_the_function/the_tripartite_bond#w12380
+- **Oreck’s fist** ×1 (lines 631): light_resonance_and_the_function/the_tripartite_bond#w8879occ28
+- **BREAKTHROUGH** ×1 (lines 639) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13538occ2
+- **The entrance** ×1 (lines 649): light_resonance_and_the_function/the_tripartite_bond#w10occ88
+- **Stone** ×2 (lines 651, 948) [variant of stone]: light_resonance_and_the_function/the_tripartite_bond#w2395, light_resonance_and_the_function/the_tripartite_bond#w2395occ2
+- **Metal** ×1 (lines 651): light_resonance_and_the_function/the_tripartite_bond#w8573
+- **The descent** ×1 (lines 657): light_resonance_and_the_function/the_tripartite_bond#w10occ90
+- **stairs** ×2 (lines 659, 1246): light_resonance_and_the_function/the_tripartite_bond#w8579, light_resonance_and_the_function/the_tripartite_bond#w8579occ2
+- **flooded corridors** ×1 (lines 659): light_resonance_and_the_function/the_tripartite_bond#w1907occ4
+- **wrong-warm water** ×1 (lines 659): light_resonance_and_the_function/the_tripartite_bond#w1248occ4
+- **FORMATION TIGHT** ×1 (lines 661) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13539occ2
+- **passage** ×2 (lines 665, 708): light_resonance_and_the_function/the_tripartite_bond#w1718, light_resonance_and_the_function/the_tripartite_bond#w1718occ2
+- **fragmenting consciousness** ×1 (lines 669): light_resonance_and_the_function/the_tripartite_bond#w385occ7
+- **Left** ×1 (lines 671): light_resonance_and_the_function/the_tripartite_bond#w1889
+- **Down** ×1 (lines 671) [variant of DOWN]: light_resonance_and_the_function/the_tripartite_bond#w13209
+- **Warmer** ×1 (lines 675): light_resonance_and_the_function/the_tripartite_bond#w13565
+- **Lyra’s scanner** ×1 (lines 677) [variant of Lyra's scanner]: light_resonance_and_the_function/the_tripartite_bond#w10622occ28
+- **Geralt’s faltering systems** ×1 (lines 687): light_resonance_and_the_function/the_tripartite_bond#w6822occ66
+- **lungs** ×1 (lines 687): light_resonance_and_the_function/the_tripartite_bond#w1358
+- **dragon** ×17 (lines 689, 784, 796, 898, 942, 952, 958, 988, 1018, 1042, 1056, 1112, 1124, 1172, 1176, 1300): light_resonance_and_the_function/the_tripartite_bond#w9129occ3, light_resonance_and_the_function/the_tripartite_bond#w9129occ4, light_resonance_and_the_function/the_tripartite_bond#w9129occ5, light_resonance_and_the_function/the_tripartite_bond#w9129occ6, light_resonance_and_the_function/the_tripartite_bond#w9129occ7, light_resonance_and_the_function/the_tripartite_bond#w9129occ9 …
+- **Dragons** ×3 (lines 691, 697, 1180): light_resonance_and_the_function/the_tripartite_bond#w4725, light_resonance_and_the_function/the_tripartite_bond#w4725occ2, light_resonance_and_the_function/the_tripartite_bond#w4725occ3
+- **Memories** ×1 (lines 693): light_resonance_and_the_function/the_tripartite_bond#w10339
+- **song** ×3 (lines 695, 798, 1180): light_resonance_and_the_function/the_tripartite_bond#w2881, light_resonance_and_the_function/the_tripartite_bond#w2881occ2, light_resonance_and_the_function/the_tripartite_bond#w2881occ3
+- **Giants** ×2 (lines 696, 802) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w1378, light_resonance_and_the_function/the_tripartite_bond#w1378occ2
+- **Nephoretti** ×2 (lines 696, 802) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w688, light_resonance_and_the_function/the_tripartite_bond#w688occ2
+- **harmonies** ×1 (lines 696): light_resonance_and_the_function/the_tripartite_bond#w2212
+- **architecture** ×1 (lines 696): light_resonance_and_the_function/the_tripartite_bond#w1186
+- **wings** ×2 (lines 697, 988): light_resonance_and_the_function/the_tripartite_bond#w4537, light_resonance_and_the_function/the_tripartite_bond#w4537occ2
+- **crystal spires** ×1 (lines 697): light_resonance_and_the_function/the_tripartite_bond#w1113
+- **sanctuary** ×6 (lines 698, 900, 1174, 1182, 1218, 1244): light_resonance_and_the_function/the_tripartite_bond#w4884, light_resonance_and_the_function/the_tripartite_bond#w4884occ2, light_resonance_and_the_function/the_tripartite_bond#w4884occ3, light_resonance_and_the_function/the_tripartite_bond#w4884occ4, light_resonance_and_the_function/the_tripartite_bond#w4884occ5, light_resonance_and_the_function/the_tripartite_bond#w4884occ6
+- **scream** ×2 (lines 700, 720): light_resonance_and_the_function/the_tripartite_bond#w3638, light_resonance_and_the_function/the_tripartite_bond#w3638occ2
+- **flood** ×4 (lines 702, 798, 1008, 1180): light_resonance_and_the_function/the_tripartite_bond#w2278, light_resonance_and_the_function/the_tripartite_bond#w2278occ2, light_resonance_and_the_function/the_tripartite_bond#w2278occ3, light_resonance_and_the_function/the_tripartite_bond#w2278occ4
+- **cistern** ×8 (lines 708, 782, 850, 940, 1150, 1182, 1218, 1254): light_resonance_and_the_function/the_tripartite_bond#w12849, light_resonance_and_the_function/the_tripartite_bond#w12849occ2, light_resonance_and_the_function/the_tripartite_bond#w12849occ3, light_resonance_and_the_function/the_tripartite_bond#w12849occ4, light_resonance_and_the_function/the_tripartite_bond#w12849occ5, light_resonance_and_the_function/the_tripartite_bond#w12849occ6 …
+- **cathedral** ×1 (lines 710): light_resonance_and_the_function/the_tripartite_bond#w2733
+- **obsidian Void Spire** ×1 (lines 712): light_resonance_and_the_function/the_tripartite_bond#w4603occ4
+- **metal vines** ×4 (lines 712, 830, 880, 1142): light_resonance_and_the_function/the_tripartite_bond#w6899, light_resonance_and_the_function/the_tripartite_bond#w6899occ3, light_resonance_and_the_function/the_tripartite_bond#w6899occ4, light_resonance_and_the_function/the_tripartite_bond#w6899occ10
+- **Luminaire’s physical form** ×2 (lines 714, 828): light_resonance_and_the_function/the_tripartite_bond#w11797occ24, light_resonance_and_the_function/the_tripartite_bond#w11797occ30
+- **waveforms** ×3 (lines 716, 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w13572, light_resonance_and_the_function/the_tripartite_bond#w13572occ2, light_resonance_and_the_function/the_tripartite_bond#w13572occ3
+- **Violet corruption** ×1 (lines 718): light_resonance_and_the_function/the_tripartite_bond#w7220occ2
+- **Cut** ×1 (lines 722): light_resonance_and_the_function/the_tripartite_bond#w9351
+- **Purge** ×1 (lines 722) [variant of purge]: light_resonance_and_the_function/the_tripartite_bond#w12283
+- **MEDIC** ×1 (lines 728) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13574
+- **DOWN** ×1 (lines 728) [all caps, variant of Down]: light_resonance_and_the_function/the_tripartite_bond#w13575
+- **coding** ×1 (lines 728): light_resonance_and_the_function/the_tripartite_bond#w13576
+- **the Spire** ×5 (lines 742, 838, 922, 1130, 1218): light_resonance_and_the_function/the_tripartite_bond#w20occ246, light_resonance_and_the_function/the_tripartite_bond#w20occ277, light_resonance_and_the_function/the_tripartite_bond#w20occ302, light_resonance_and_the_function/the_tripartite_bond#w20occ334, light_resonance_and_the_function/the_tripartite_bond#w20occ360
+- **Serpentor** ×7 (lines 742, 752, 760, 768, 774, 844, 1152) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w13188occ4, light_resonance_and_the_function/the_tripartite_bond#w13188occ5, light_resonance_and_the_function/the_tripartite_bond#w13188occ6, light_resonance_and_the_function/the_tripartite_bond#w13188occ7, light_resonance_and_the_function/the_tripartite_bond#w13188occ8, light_resonance_and_the_function/the_tripartite_bond#w13188occ9 …
+- **armorless** ×3 (lines 748, 1190, 1280): light_resonance_and_the_function/the_tripartite_bond#w13578, light_resonance_and_the_function/the_tripartite_bond#w13578occ2, light_resonance_and_the_function/the_tripartite_bond#w13578occ3
+- **skill** ×1 (lines 748): light_resonance_and_the_function/the_tripartite_bond#w1987
+- **fury** ×2 (lines 748, 988): light_resonance_and_the_function/the_tripartite_bond#w4809, light_resonance_and_the_function/the_tripartite_bond#w4809occ2
+- **Light-Bringer** ×1 (lines 788) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w6849occ4
+- **Zaron’s essence** ×1 (lines 796): light_resonance_and_the_function/the_tripartite_bond#w8917occ6
+- **the armor** ×4 (lines 796, 928, 942, 956): light_resonance_and_the_function/the_tripartite_bond#w20occ261, light_resonance_and_the_function/the_tripartite_bond#w20occ303, light_resonance_and_the_function/the_tripartite_bond#w20occ307, light_resonance_and_the_function/the_tripartite_bond#w20occ311
+- **bridge** ×5 (lines 796, 862, 864, 898, 1126): light_resonance_and_the_function/the_tripartite_bond#w283, light_resonance_and_the_function/the_tripartite_bond#w283occ2, light_resonance_and_the_function/the_tripartite_bond#w283occ3, light_resonance_and_the_function/the_tripartite_bond#w283occ4, light_resonance_and_the_function/the_tripartite_bond#w283occ5
+- **Annunaki** ×1 (lines 798) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w12096
+- **resonator** ×1 (lines 802): light_resonance_and_the_function/the_tripartite_bond#w12642
+- **planetary consciousness** ×1 (lines 802): light_resonance_and_the_function/the_tripartite_bond#w103occ2
+- **conductor** ×1 (lines 804): light_resonance_and_the_function/the_tripartite_bond#w13136
+- **destruction** ×1 (lines 806): light_resonance_and_the_function/the_tripartite_bond#w553
+- **Zaron’s sacrifice** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w8917occ7
+- **ancient harmony** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w821occ4
+- **Geralt’s fading consciousness** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w6822occ77
+- **Mika’s resonance** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w7362occ54
+- **impossible human love** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w802occ7
+- **oblivion** ×1 (lines 814): light_resonance_and_the_function/the_tripartite_bond#w11593
+- **Teach me, Luminaire** ×1 (lines 816): light_resonance_and_the_function/the_tripartite_bond#w1497
+- **void** ×3 (lines 816, 942, 1052): light_resonance_and_the_function/the_tripartite_bond#w1123, light_resonance_and_the_function/the_tripartite_bond#w1123occ2, light_resonance_and_the_function/the_tripartite_bond#w1123occ3
+- **No answer** ×1 (lines 818): light_resonance_and_the_function/the_tripartite_bond#w1865occ13
+- **Mika fighting impossible odds** ×1 (lines 818): light_resonance_and_the_function/the_tripartite_bond#w7362occ55
+- **human woman** ×1 (lines 820): light_resonance_and_the_function/the_tripartite_bond#w5447occ3
+- **corrupted war-machine** ×1 (lines 820): light_resonance_and_the_function/the_tripartite_bond#w4792occ16
+- **nothing but love** ×1 (lines 820): light_resonance_and_the_function/the_tripartite_bond#w574occ4
+- **Caring wasn’t passive** ×1 (lines 822): light_resonance_and_the_function/the_tripartite_bond#w13583
+- **Caring was action** ×1 (lines 822): light_resonance_and_the_function/the_tripartite_bond#w13583occ2
+- **she could still act** ×1 (lines 824): light_resonance_and_the_function/the_tripartite_bond#w90occ24
+- **act** ×2 (lines 824, 834): light_resonance_and_the_function/the_tripartite_bond#w5586, light_resonance_and_the_function/the_tripartite_bond#w5586occ2
+- **stars** ×1 (lines 828): light_resonance_and_the_function/the_tripartite_bond#w1133
+- **holding her** ×1 (lines 830): light_resonance_and_the_function/the_tripartite_bond#w2162occ3
+- **chose** ×6 (lines 832, 902, 908, 1092, 1166, 1186) [emphasis]: light_resonance_and_the_function/the_tripartite_bond#w1733, light_resonance_and_the_function/the_tripartite_bond#w1733occ3, light_resonance_and_the_function/the_tripartite_bond#w1733occ4, light_resonance_and_the_function/the_tripartite_bond#w1733occ5, light_resonance_and_the_function/the_tripartite_bond#w1733occ6, light_resonance_and_the_function/the_tripartite_bond#w1733occ7
+- **Not to wait for rescue** ×1 (lines 834): light_resonance_and_the_function/the_tripartite_bond#w1028occ26
+- **Not to preserve herself** ×1 (lines 834): light_resonance_and_the_function/the_tripartite_bond#w1028occ27
+- **Inward** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w13584
+- **drawing the corruption into herself** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w1012occ2
+- **concentrating it** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w13585
+- **isolating it** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w13586
+- **from the Spire** ×3 (lines 838, 1130, 1218): light_resonance_and_the_function/the_tripartite_bond#w63occ40, light_resonance_and_the_function/the_tripartite_bond#w63occ49, light_resonance_and_the_function/the_tripartite_bond#w63occ53
+- **Taking the poison** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w13587
+- **killing both her and Geralt** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w5787occ3
+- **containing it** ×1 (lines 838): light_resonance_and_the_function/the_tripartite_bond#w1115
+- **pyramid screamed** ×1 (lines 840): light_resonance_and_the_function/the_tripartite_bond#w2465occ21
+- **flooded inward** ×1 (lines 842): light_resonance_and_the_function/the_tripartite_bond#w1907occ5
+- **abandoning the walls** ×1 (lines 842): light_resonance_and_the_function/the_tripartite_bond#w5822
+- **the constructs** ×1 (lines 842): light_resonance_and_the_function/the_tripartite_bond#w20occ283
+- **racing toward Luminaire’s form** ×1 (lines 842): light_resonance_and_the_function/the_tripartite_bond#w10769
+- **became a black hole of reversed resonance** ×1 (lines 842): light_resonance_and_the_function/the_tripartite_bond#w329occ2
+- **dissolved** ×2 (lines 844, 1150): light_resonance_and_the_function/the_tripartite_bond#w5127, light_resonance_and_the_function/the_tripartite_bond#w5127occ2
+- **Mika’s lance** ×1 (lines 846) [variant of Mika's lance]: light_resonance_and_the_function/the_tripartite_bond#w7362occ56
+- **pierced its chest** ×1 (lines 846): light_resonance_and_the_function/the_tripartite_bond#w9406
+- **Serpentor fell** ×1 (lines 848): light_resonance_and_the_function/the_tripartite_bond#w13188occ10
+- **decomposing** ×2 (lines 848, 1152): light_resonance_and_the_function/the_tripartite_bond#w13588, light_resonance_and_the_function/the_tripartite_bond#w13588occ2
+- **Lyra gasped** ×1 (lines 850): light_resonance_and_the_function/the_tripartite_bond#w10622occ34
+- **Geralt’s body convulsed** ×1 (lines 850): light_resonance_and_the_function/the_tripartite_bond#w6822occ79
+- **His back arched** ×1 (lines 850): light_resonance_and_the_function/the_tripartite_bond#w3129occ17
+- **His eyes snapped open** ×1 (lines 850): light_resonance_and_the_function/the_tripartite_bond#w3129occ18
+- **glowing with the same starlight as Luminaire’s** ×1 (lines 850): light_resonance_and_the_function/the_tripartite_bond#w1837occ3
+- **no longer fragmenting** ×1 (lines 852): light_resonance_and_the_function/the_tripartite_bond#w828occ8
+- **she poured everything** ×1 (lines 852): light_resonance_and_the_function/the_tripartite_bond#w90occ29
+- **Something she’d learned** ×1 (lines 854): light_resonance_and_the_function/the_tripartite_bond#w392occ3
+- **Choice** ×1 (lines 856): light_resonance_and_the_function/the_tripartite_bond#w7044
+- **chose to give instead of take** ×1 (lines 858): light_resonance_and_the_function/the_tripartite_bond#w1733occ2
+- **heal instead of consume** ×1 (lines 858): light_resonance_and_the_function/the_tripartite_bond#w3673occ2
+- **care actively rather than passively observe** ×1 (lines 858): light_resonance_and_the_function/the_tripartite_bond#w3423occ4
+- **Golden light** ×2 (lines 860, 926): light_resonance_and_the_function/the_tripartite_bond#w6917, light_resonance_and_the_function/the_tripartite_bond#w6917occ2
+- **erupted from Geralt’s chest** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w3694occ3
+- **raced through his failing organs** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w10996occ2
+- **his damaged cells** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w136occ64
+- **his dying systems** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w136occ65
+- **Cells learned to process Vrill energy directly** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w13590
+- **Organs synchronized with cosmic harmonics** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w1192
+- **His entire biology rewrote itself** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w3129occ19
+- **no longer dependent on external technology** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w828occ9
+- **integrated with planetary and universal forces** ×1 (lines 860): light_resonance_and_the_function/the_tripartite_bond#w3547occ2
+- **living bridge** ×1 (lines 862): light_resonance_and_the_function/the_tripartite_bond#w470occ3
+- **Human and cosmic** ×1 (lines 862): light_resonance_and_the_function/the_tripartite_bond#w6400occ4
+- **Mortal and eternal** ×1 (lines 862): light_resonance_and_the_function/the_tripartite_bond#w13591
+- **concentrated into a single point** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w1362, light_resonance_and_the_function/the_tripartite_bond#w1362occ2
+- **within her physical form** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w258occ2, light_resonance_and_the_function/the_tripartite_bond#w258occ3
+- **knot of violet mathematics** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w11488, light_resonance_and_the_function/the_tripartite_bond#w11488occ2
+- **compressed** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w127, light_resonance_and_the_function/the_tripartite_bond#w127occ2
+- **contained** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w2655, light_resonance_and_the_function/the_tripartite_bond#w2655occ2
+- **isolated** ×2 (lines 866, 1130): light_resonance_and_the_function/the_tripartite_bond#w2157, light_resonance_and_the_function/the_tripartite_bond#w2157occ2
+- **burned it** ×2 (lines 868, 1132): light_resonance_and_the_function/the_tripartite_bond#w4571occ3, light_resonance_and_the_function/the_tripartite_bond#w4571occ4
+- **truth** ×2 (lines 870, 1134): light_resonance_and_the_function/the_tripartite_bond#w1598, light_resonance_and_the_function/the_tripartite_bond#w1598occ2
+- **sang her fundamental frequency** ×2 (lines 872, 1136): light_resonance_and_the_function/the_tripartite_bond#w2560occ2, light_resonance_and_the_function/the_tripartite_bond#w2560occ3
+- **cleared** ×2 (lines 878, 1142): light_resonance_and_the_function/the_tripartite_bond#w448, light_resonance_and_the_function/the_tripartite_bond#w448occ2
+- **crumbled to dust** ×2 (lines 878, 1142): light_resonance_and_the_function/the_tripartite_bond#w12165, light_resonance_and_the_function/the_tripartite_bond#w12165occ2
+- **made of flowing waveforms** ×2 (lines 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w393occ8, light_resonance_and_the_function/the_tripartite_bond#w393occ12
+- **constantly shifting between states** ×2 (lines 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w8223, light_resonance_and_the_function/the_tripartite_bond#w8223occ2
+- **rippled with silver** ×2 (lines 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w87occ2, light_resonance_and_the_function/the_tripartite_bond#w87occ3
+- **star-cores** ×2 (lines 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w3013, light_resonance_and_the_function/the_tripartite_bond#w3013occ2
+- **burning with fundamental forces** ×2 (lines 886, 1148): light_resonance_and_the_function/the_tripartite_bond#w4858occ3, light_resonance_and_the_function/the_tripartite_bond#w4858occ6
+- **supported by Lyra** ×2 (lines 888, 1156): light_resonance_and_the_function/the_tripartite_bond#w6338, light_resonance_and_the_function/the_tripartite_bond#w6338occ2
+- **lance still raised** ×1 (lines 890): light_resonance_and_the_function/the_tripartite_bond#w12600occ11
+- **five hundred souls** ×2 (lines 892, 1252): light_resonance_and_the_function/the_tripartite_bond#w1670occ2, light_resonance_and_the_function/the_tripartite_bond#w1670occ4
+- **marched into death** ×2 (lines 892, 1156): light_resonance_and_the_function/the_tripartite_bond#w3477, light_resonance_and_the_function/the_tripartite_bond#w3477occ2
+- **free a function** ×1 (lines 892): light_resonance_and_the_function/the_tripartite_bond#w3903occ10
+- **barely understood** ×2 (lines 892, 1156): light_resonance_and_the_function/the_tripartite_bond#w1249occ6, light_resonance_and_the_function/the_tripartite_bond#w1249occ7
+- **person** ×3 (lines 896, 1160, 1300): light_resonance_and_the_function/the_tripartite_bond#w8102, light_resonance_and_the_function/the_tripartite_bond#w8102occ2, light_resonance_and_the_function/the_tripartite_bond#w8102occ3
+- **chest plate** ×2 (lines 898, 1170): light_resonance_and_the_function/the_tripartite_bond#w1927occ9, light_resonance_and_the_function/the_tripartite_bond#w1927occ15
+- **Tell her… the sanctuary is restored** ×1 (lines 900): light_resonance_and_the_function/the_tripartite_bond#w6706
+- **You chose** ×2 (lines 902, 1166): light_resonance_and_the_function/the_tripartite_bond#w1445occ16, light_resonance_and_the_function/the_tripartite_bond#w1445occ25
+- **I learned** ×1 (lines 904): light_resonance_and_the_function/the_tripartite_bond#w337occ51
+- **Caring is not observation** ×2 (lines 904, 1168): light_resonance_and_the_function/the_tripartite_bond#w13583occ3, light_resonance_and_the_function/the_tripartite_bond#w13583occ4
+- **It is action** ×1 (lines 904): light_resonance_and_the_function/the_tripartite_bond#w291occ29
+- **It is sacrifice** ×1 (lines 904): light_resonance_and_the_function/the_tripartite_bond#w291occ30
+- **bound to me now** ×2 (lines 908, 1186): light_resonance_and_the_function/the_tripartite_bond#w2650, light_resonance_and_the_function/the_tripartite_bond#w2650occ4
+- **bound to him** ×2 (lines 908, 1186): light_resonance_and_the_function/the_tripartite_bond#w2650occ2, light_resonance_and_the_function/the_tripartite_bond#w2650occ5
+- **To care for him** ×2 (lines 908, 1186): light_resonance_and_the_function/the_tripartite_bond#w684occ15, light_resonance_and_the_function/the_tripartite_bond#w684occ19
+- **To choose him** ×2 (lines 908, 1186): light_resonance_and_the_function/the_tripartite_bond#w684occ16, light_resonance_and_the_function/the_tripartite_bond#w684occ20
+- **her scanner** ×1 (lines 910): light_resonance_and_the_function/the_tripartite_bond#w109occ52
+- **its surface** ×2 (lines 916, 1200): light_resonance_and_the_function/the_tripartite_bond#w265occ13, light_resonance_and_the_function/the_tripartite_bond#w265occ18
+- **dragon scales** ×2 (lines 930, 1170): light_resonance_and_the_function/the_tripartite_bond#w9129occ8, light_resonance_and_the_function/the_tripartite_bond#w9129occ18
+- **Geralt's consciousness** ×1 (lines 932): light_resonance_and_the_function/the_tripartite_bond#w6822occ89
+- **[COMBAT SCENARIO INITIATED]** ×1 (lines 936) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#p10871
+- **[OBJECTIVE: SURVIVE THE ECHO TRIAL]** ×1 (lines 937) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#p10871occ2
+- **[FAILURE CONDITION: ZARON'S PERMANENT DEATH]** ×1 (lines 938) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#p10871occ3
+- **The cistern** ×1 (lines 940): light_resonance_and_the_function/the_tripartite_bond#w10occ126
+- **A dragon** ×3 (lines 942, 952, 988): light_resonance_and_the_function/the_tripartite_bond#w233occ23, light_resonance_and_the_function/the_tripartite_bond#w233occ26, light_resonance_and_the_function/the_tripartite_bond#w233occ28
+- **walls of living scale** ×1 (lines 944): light_resonance_and_the_function/the_tripartite_bond#w1114occ3
+- **ECHO ONE** ×1 (lines 950) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13600occ2
+- **crimson fire** ×3 (lines 952, 1108, 1116): light_resonance_and_the_function/the_tripartite_bond#w7797occ3, light_resonance_and_the_function/the_tripartite_bond#w7797occ4, light_resonance_and_the_function/the_tripartite_bond#w7797occ5
+- **Claws** ×2 (lines 956, 1022): light_resonance_and_the_function/the_tripartite_bond#w3339, light_resonance_and_the_function/the_tripartite_bond#w3339occ2
+- **The Echo's tail** ×1 (lines 958): light_resonance_and_the_function/the_tripartite_bond#w10occ127
+- **the Echo** ×4 (lines 958, 974, 978, 992) [variant of The Echo]: light_resonance_and_the_function/the_tripartite_bond#w20occ312, light_resonance_and_the_function/the_tripartite_bond#w20occ316, light_resonance_and_the_function/the_tripartite_bond#w20occ317, light_resonance_and_the_function/the_tripartite_bond#w20occ323
+- **WEAKNESS DETECTED: NECK JOINT** ×1 (lines 960) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13610
+- **his fist** ×1 (lines 962): light_resonance_and_the_function/the_tripartite_bond#w136occ72
+- **The Echo** ×6 (lines 962, 1000, 1006, 1010, 1036, 1042) [variant of the Echo]: light_resonance_and_the_function/the_tripartite_bond#w10occ128, light_resonance_and_the_function/the_tripartite_bond#w10occ132, light_resonance_and_the_function/the_tripartite_bond#w10occ133, light_resonance_and_the_function/the_tripartite_bond#w10occ134, light_resonance_and_the_function/the_tripartite_bond#w10occ136, light_resonance_and_the_function/the_tripartite_bond#w10occ138
+- **The heartbeat** ×3 (lines 964, 982, 1052): light_resonance_and_the_function/the_tripartite_bond#w10occ129, light_resonance_and_the_function/the_tripartite_bond#w10occ131, light_resonance_and_the_function/the_tripartite_bond#w10occ140
+- **ECHO TWO** ×1 (lines 968) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13600occ3
+- **WEAKNESS DETECTED: PREDICTABLE RHYTHM** ×1 (lines 976) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13610occ2
+- **His palm** ×1 (lines 978): light_resonance_and_the_function/the_tripartite_bond#w3129occ20
+- **The corrupted Echo** ×1 (lines 980): light_resonance_and_the_function/the_tripartite_bond#w10occ130
+- **ECHO THREE** ×1 (lines 986) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13600occ4
+- **WEAKNESS DETECTED: EXHAUSTION CREATES OPENINGS** ×1 (lines 994) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w13610occ3
+- **ECHO FOUR** ×1 (lines 1014) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w13600occ5
+- **NO WEAKNESS DETECTED** ×1 (lines 1024) [all caps, emphasis]: light_resonance_and_the_function/the_tripartite_bond#w7227occ2
+- **Merged** ×1 (lines 1046): light_resonance_and_the_function/the_tripartite_bond#w13633
+- **FINAL ECHO** ×1 (lines 1050) [all caps]: light_resonance_and_the_function/the_tripartite_bond#w6430
+- **The void** ×1 (lines 1052): light_resonance_and_the_function/the_tripartite_bond#w10occ139
+- **the darkness** ×1 (lines 1054): light_resonance_and_the_function/the_tripartite_bond#w20occ328
+- **ancient armor** ×1 (lines 1058): light_resonance_and_the_function/the_tripartite_bond#w821occ5
+- **ECHO TRIAL COMPLETE** ×1 (lines 1100) [all caps, ?]: light_resonance_and_the_function/the_tripartite_bond#w13600occ7
+- **ZARON STATUS: STABILIZED** ×1 (lines 1101) [all caps, ?]: light_resonance_and_the_function/the_tripartite_bond#w9591occ3
+- **BOND EVOLUTION: TRIPARTITE INTEGRATION ACHIEVED** ×1 (lines 1102) [all caps, ?]: light_resonance_and_the_function/the_tripartite_bond#w13637
+- **golden purge energy** ×2 (lines 1108, 1116): light_resonance_and_the_function/the_tripartite_bond#w3008occ2, light_resonance_and_the_function/the_tripartite_bond#w3008occ3
+- **armor scales** ×2 (lines 1110, 1118): light_resonance_and_the_function/the_tripartite_bond#w7457occ29, light_resonance_and_the_function/the_tripartite_bond#w7457occ30
+- **tripartite bond** ×4 (lines 1110, 1118, 1172, 1310): light_resonance_and_the_function/the_tripartite_bond#w10934occ3, light_resonance_and_the_function/the_tripartite_bond#w10934occ4, light_resonance_and_the_function/the_tripartite_bond#w10934occ5, light_resonance_and_the_function/the_tripartite_bond#w10934occ6
+- **Mika's lance** ×1 (lines 1150) [variant of Mika’s lance]: light_resonance_and_the_function/the_tripartite_bond#w7362occ61
+- **crimson light** ×1 (lines 1170): light_resonance_and_the_function/the_tripartite_bond#w7797occ7
+- **Keepers** ×1 (lines 1180) [capitalised mid-sentence]: light_resonance_and_the_function/the_tripartite_bond#w46
+- **refuge** ×1 (lines 1182): light_resonance_and_the_function/the_tripartite_bond#w5321
+- **Equations** ×1 (lines 1214): light_resonance_and_the_function/the_tripartite_bond#w13644
+- **planetary harmonics** ×1 (lines 1226): light_resonance_and_the_function/the_tripartite_bond#w103occ5
+- **flooded passages** ×1 (lines 1246): light_resonance_and_the_function/the_tripartite_bond#w1907occ10
+- **hidden channels** ×1 (lines 1246): light_resonance_and_the_function/the_tripartite_bond#w2715
+- **pyramid steps** ×1 (lines 1270): light_resonance_and_the_function/the_tripartite_bond#w2465occ26
+- **Tripartite** ×1 (lines 1272): light_resonance_and_the_function/the_tripartite_bond#w13652
+- **final slave encampment** ×2 (lines 1286, 1308): light_resonance_and_the_function/the_tripartite_bond#w1046occ6, light_resonance_and_the_function/the_tripartite_bond#w1046occ7
+- **Oreck's armor** ×1 (lines 1294): light_resonance_and_the_function/the_tripartite_bond#w8879occ35
+- **Geralt transformed forever** ×1 (lines 1294): light_resonance_and_the_function/the_tripartite_bond#w6822occ124
+- **Zaron integrated beyond any possibility of separation** ×1 (lines 1294): light_resonance_and_the_function/the_tripartite_bond#w8917occ23
+- **human flesh** ×1 (lines 1300): light_resonance_and_the_function/the_tripartite_bond#w5447occ7
+- **Ragnarok** ×1 (lines 1308) [capitalised mid-sentence, also a Codex name: character Geralt]: light_resonance_and_the_function/the_tripartite_bond#w8560
+
+## Not found in the cited line (kept for review)
+
+- L10: Mika's lance
+- L12: Mika's lance
+- L14: dragon armor
+- L22: Oreck's armor
+- L28: Luminara
+- L30: resonance signature
+- L32: Lyra's scanner
+- L36: Luminara
+- L38: Luminara
+- L40: Luminara
+- L44: Mika's gaze
+- L52: Mika's voice
+- L58: 
+- L60: First Note
+- L62: Geralt's voice
+- L80: the patient
+- L88: seed jump
+- L88: dormant Void Spires
+- L88: purpose
+- L96: resonance
+- L106: Void Spires
+- L108: Legionnaires
+- L122: technology
+- L126: prepare
+- L132: seed jump
+- L132: distance
+- L132: wake
+- L140: readings
+- L150: watch schedules
+- L150: approach
+- L156: her
+- L158: Luminara
+- L166: himself
+- L178: swamp
+- L180: swamp
+- L194: 
+- L198: 
+- L204: pulses
+- L210: Geralt
+- L226: Geralt
+- L230: 
+- L234: Geralt
+- L244: Mika
+- L250: Mika
+- L252: Geralt
+- L256: 
+- L262: canteens
+- L266: stones
+- L272: 
+- L274: map
+- L278: map
+- L284: map
+- L286: map
+- L290: arrow
+- L290: chroniton-charged tips
+- L290: energy cores
+- L290: Oreck's spent bolts
+- L292: arrow
+- L296: longbow
+- L298: arrows
+- L300: arrows
+- L302: arrows
+- L304: bedroll
+- L306: bond
+- L310: bond
+- L312: bond
+- L314: bond
+- L316: bond
+- L320: 
+- L324: supply crate
+- L334: injectors
+- L338: bond
+- L340: Legion
+- L342: water rations
+- L344: hand
+- L346: hand
+- L348: hand
+- L350: hand
+- L352: Commander
+- L358: 
+- L370: shieldbearers
+- L372: energy shields
+- L374: arrows
+- L384: 
+- L386: bedroll
+- L390: Luminaire
+- L394: Geralt
+- L396: Geralt
+- L398: Geralt
+- L400: Geralt
+- L408: Geralt
+- L410: 
+- L420: map
+- L428: vitals
+- L428: kidney function
+- L428: heart rhythm
+- L428: neural activity
+- L428: bond
+- L428: stabilizers
+- L428: synthetic metabolic boosters
+- L432: Lyra
+- L434: vitals
+- L434: kidney function
+- L434: heart rhythm
+- L434: neural activity
+- L434: bond
+- L438: Lyra
+- L446: 
+- L452: canopy
+- L452: sunlight
+- L466: the world
+- L466: the sun
+- L472: the Commander
+- L474: the Five
+- L474: the Legion
+- L474: the Commander
+- L476: the Lance
+- L478: the Five
+- L478: the Legion
+- L492: Luminaire
+- L494: the bond
+- L496: the function
+- L498: the bond
+- L530: Jorik
+- L536: the massive warrior
+- L536: cleaver
+- L536: chroniton-enhanced strength
+- L540: the protective box
+- L542: the ground
+- L550: the swamp
+- L570: Geralt's vision
+- L596: Anunnaki shields
+- L600: Lyra's scanner
+- L606: Zaron
+- L613: 
+- L621: salvaged Anunnaki tech
+- L625: Oreck
+- L637: Oreck's armor
+- L647: Geralt's vision
+- L653: the pyramid
+- L655: 
+- L661: Mika's voice
+- L681: Geralt
+- L681: pulse
+- L683: 
+- L689: Zaron
+- L689: Light-Bringer
+- L689: dragons
+- L689: Gravitons
+- L706: 
+- L710: cistern
+- L712: pyramid
+- L716: Luminaire
+- L726: Geralt
+- L738: 
+- L742: water
+- L744: Serpentor-Prime
+- L749: Halvar
+- L749: flank
+- L750: Jorik
+- L750: arrows
+- L750: remaining
+- L750: arrows
+- L750: gaps
+- L750: corrupted armor
+- L752: Legion
+- L752: Lyra
+- L752: Geralt
+- L756: Mika
+- L762: lance
+- L770: Serpentor
+- L776: 
+- L780: Geralt
+- L782: Geralt
+- L786: Geralt
+- L792: armor
+- L794: armor
+- L810: 
+- L826: 
+- L874: 
+- L880: Void Spire
+- L880: pure obsidian
+- L880: humming its original harmonic
+- L882: physical form
+- L882: descended
+- L882: metal vines
+- L882: falling away like shed skin
+- L894: sanctuary
+- L894: restored
+- L896: chest plate
+- L896: dragon armor
+- L896: silent
+- L896: dead
+- L896: resting
+- L896: Zaron had given what remained
+- L896: forge the bridge
+- L896: metal
+- L896: cool
+- L896: inert
+- L896: Geralt could still feel
+- L896: echo of the dragon’s final thought
+- L906: solid light
+- L906: dancing with possibility
+- L920: his knees
+- L934: 
+- L954: The Echo
+- L966: 
+- L970: a dragon
+- L984: 
+- L990: The Echo
+- L998: The Echo's claw
+- L1000: Geralt
+- L1004: The Echo
+- L1012: 
+- L1016: This one
+- L1026: He
+- L1032: Geralt
+- L1034: Geralt
+- L1038: Geralt
+- L1040: The Echo
+- L1044: The Echo
+- L1048: 
+- L1056: a man
+- L1064: Geralt
+- L1068: Geralt
+- L1070: Geralt
+- L1072: The warrior
+- L1112: tripartite bond
+- L1120: Luminaire
+- L1132: water
+- L1162: Geralt
+- L1164: connection
+- L1166: Geralt
+- L1176: Zaron
+- L1186: Geralt
+- L1186: transformation
+- L1186: biological-cosmic integration
+- L1186: life support
+- L1210: hand
+- L1220: sanctuary
+- L1222: sanctuary
+- L1224: hand
+- L1228: hand
+- L1230: sanctuary
+- L1234: Legion
+- L1240: Spires
+- L1242: Spires
+- L134: cistern
+- L1250: hand
+- L1256: cistern
+- L1258: cistern
+- L1276: hand
+- L1278: hand
+- L1282: shield barrier
+- L1286: hand
+- L1288: hand

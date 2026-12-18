@@ -1,0 +1,245 @@
+---
+chapter_number: '015'
+chapter: the_reckoning/betrayal
+index_kind: objects
+source: book_03_the_reckoning/015_betrayal.md
+source_sha256: ef6dd47d4a5e1459d242446c9bf214760945c7d269c6abd6c9dba994de2e6ac7
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_reckoning/betrayal
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **mountains** ×7 (lines 6, 12, 25, 94, 154, 168, 247): L6, L12, the_reckoning/betrayal#w2184, the_reckoning/betrayal#w2184occ2, the_reckoning/betrayal#w2184occ3, the_reckoning/betrayal#w2184occ4 …
+- **scene meta** ×5 (lines 8, 102, 139, 184, 224): L8, L102, L139, L184, L224
+- **location** ×4 (lines 9, 140, 185, 225): L9, L140, L185, L225
+- **time** ×9 (lines 10, 90, 104, 141, 164, 186, 193, 226, 237): L10, the_reckoning/betrayal#w328, L104, L141, the_reckoning/betrayal#w328occ2, L186 …
+- **Korrhan** ×15 (lines 11, 17, 25, 46, 56, 60, 70, 76, 94, 105, 106, 111, 119, 123, 125) [capitalised mid-sentence]: L11, the_reckoning/betrayal#w4587, the_reckoning/betrayal#w4587occ2, L46, the_reckoning/betrayal#w4587occ3, the_reckoning/betrayal#w4587occ4 …
+- **focus** ×4 (lines 12, 143, 188, 228): L12, L143, L188, L228
+- **Ash Giants** ×19 (lines 12, 15, 21, 33, 47, 64, 70, 76, 86, 88, 106, 129, 143, 166, 168, 172, 239, 247) [capitalised mid-sentence]: L12, the_reckoning/betrayal#w4450, the_reckoning/betrayal#w4450occ3, the_reckoning/betrayal#w4450occ5, L47, L47 …
+- **Giants** ×25 (lines 12, 15, 17, 21, 33, 47, 64, 70, 76, 86, 88, 106, 129, 143, 160, 166, 168, 172, 176, 205, 239, 243, 247) [capitalised mid-sentence]: L12, the_reckoning/betrayal#w1378, the_reckoning/betrayal#w1378occ2, the_reckoning/betrayal#w1378occ3, the_reckoning/betrayal#w1378occ4, L47 …
+- **territory** ×5 (lines 12, 31, 47, 62): L12, the_reckoning/betrayal#w2710, L47, L47, the_reckoning/betrayal#w2710occ2
+- **isolation** ×7 (lines 12, 33, 68, 143, 162, 172, 205): L12, the_reckoning/betrayal#w4161, the_reckoning/betrayal#w4161occ2, L143, the_reckoning/betrayal#w4161occ3, the_reckoning/betrayal#w4161occ4 …
+- **continuity** ×4 (lines 13, 144, 189, 229): L13, L144, L189, L229
+- **Nephilim** ×3 (lines 13, 76, 174) [capitalised mid-sentence]: L13, the_reckoning/betrayal#w3771occ2, the_reckoning/betrayal#w3771occ3
+- **presentation** ×4 (lines 14, 145, 190, 230): the_reckoning/betrayal#w2463, the_reckoning/betrayal#w2463occ4, the_reckoning/betrayal#w2463occ5, the_reckoning/betrayal#w2463occ6
+- **playable-cutscene** ×4 (lines 14, 49, 108, 230): the_reckoning/betrayal#w4828, the_reckoning/betrayal#w4828occ2, the_reckoning/betrayal#w4828occ3, the_reckoning/betrayal#w4828occ4
+- **cutscene purpose** ×4 (lines 15, 146, 191, 231): the_reckoning/betrayal#w2827occ2, the_reckoning/betrayal#w2827occ8, the_reckoning/betrayal#w2827occ10, the_reckoning/betrayal#w2827occ12
+- **The Ash Giants** ×5 (lines 15, 33, 64, 70, 129) [capitalised mid-sentence, variant of the Ash Giants]: the_reckoning/betrayal#w10, the_reckoning/betrayal#w10occ9, the_reckoning/betrayal#w10occ14, the_reckoning/betrayal#w10occ17, the_reckoning/betrayal#w10occ31
+- **mountain refuge** ×2 (lines 15, 56): the_reckoning/betrayal#w717, the_reckoning/betrayal#w717occ3
+- **stone-flesh** ×5 (lines 17, 23, 56, 111, 247): the_reckoning/betrayal#w340, the_reckoning/betrayal#w340occ2, the_reckoning/betrayal#w340occ3, the_reckoning/betrayal#w340occ4, the_reckoning/betrayal#w340occ8
+- **half-molten scars** ×1 (lines 17): the_reckoning/betrayal#w1208
+- **ritual's heat** ×1 (lines 17): the_reckoning/betrayal#w4089
+- **permanent deformations** ×1 (lines 17): the_reckoning/betrayal#w942occ2
+- **Gruulith** ×5 (lines 19, 27, 76, 158, 198) [capitalised mid-sentence]: the_reckoning/betrayal#w4465, the_reckoning/betrayal#w4465occ2, the_reckoning/betrayal#w4465occ3, the_reckoning/betrayal#w4465occ4, the_reckoning/betrayal#w4465occ5
+- **Nephilim efficiency** ×1 (lines 19): the_reckoning/betrayal#w3771
+- **the Ash Giants** ×8 (lines 21, 47, 76, 143, 166, 172, 239) [variant of The Ash Giants]: the_reckoning/betrayal#w20occ5, L47, L47, the_reckoning/betrayal#w20occ30, L143, the_reckoning/betrayal#w20occ85 …
+- **tribal elders** ×1 (lines 23): the_reckoning/betrayal#w4085occ2
+- **ritual** ×15 (lines 23, 31, 47, 56, 76, 111, 117, 119, 154, 158, 162, 195, 233, 241): the_reckoning/betrayal#w4089occ2, the_reckoning/betrayal#w4089occ4, L47, the_reckoning/betrayal#w4089occ5, the_reckoning/betrayal#w4089occ8, the_reckoning/betrayal#w4089occ9 …
+- **The other tribes** ×6 (lines 25, 86, 119, 148, 160) [variant of the other tribes]: the_reckoning/betrayal#w10occ5, the_reckoning/betrayal#w10occ6, the_reckoning/betrayal#w10occ19, the_reckoning/betrayal#w10occ26, the_reckoning/betrayal#w10occ32, the_reckoning/betrayal#w10occ34
+- **other tribes** ×14 (lines 25, 27, 62, 68, 70, 80, 86, 117, 119, 121, 125, 148, 160): the_reckoning/betrayal#w199, the_reckoning/betrayal#w199occ2, the_reckoning/betrayal#w199occ3, the_reckoning/betrayal#w199occ4, the_reckoning/betrayal#w199occ6, the_reckoning/betrayal#w199occ7 …
+- **tribes** ×21 (lines 25, 27, 33, 62, 68, 70, 80, 86, 117, 119, 121, 125, 143, 148, 160, 166, 172, 201, 208, 239): the_reckoning/betrayal#w4393, the_reckoning/betrayal#w4393occ2, the_reckoning/betrayal#w4393occ3, the_reckoning/betrayal#w4393occ4, the_reckoning/betrayal#w4393occ5, the_reckoning/betrayal#w4393occ6 …
+- **ritual's fracture** ×1 (lines 25): the_reckoning/betrayal#w4089occ3
+- **Your weakness** ×1 (lines 25): the_reckoning/betrayal#w3882
+- **Your mountains** ×1 (lines 25): the_reckoning/betrayal#w3882occ2
+- **incompetence** ×1 (lines 25): the_reckoning/betrayal#w5339
+- **purpose-built** ×1 (lines 27): the_reckoning/betrayal#w292occ2
+- **Ash Giant territories** ×2 (lines 27, 148): the_reckoning/betrayal#w4450occ4, the_reckoning/betrayal#w4450occ15
+- **territories** ×9 (lines 27, 33, 62, 82, 148, 160, 168, 200, 247): the_reckoning/betrayal#w2438, the_reckoning/betrayal#w2438occ2, the_reckoning/betrayal#w2438occ3, the_reckoning/betrayal#w2438occ4, the_reckoning/betrayal#w2438occ5, the_reckoning/betrayal#w2438occ6 …
+- **aid** ×3 (lines 27, 68, 154): the_reckoning/betrayal#w2761, the_reckoning/betrayal#w2761occ2, the_reckoning/betrayal#w2761occ3
+- **the other tribes** ×5 (lines 27, 68, 80, 117, 125) [variant of The other tribes]: the_reckoning/betrayal#w20occ12, the_reckoning/betrayal#w20occ23, the_reckoning/betrayal#w20occ36, the_reckoning/betrayal#w20occ50, the_reckoning/betrayal#w20occ57
+- **migrate** ×1 (lines 29): the_reckoning/betrayal#w5342
+- **Forest Giant territory** ×1 (lines 31): the_reckoning/betrayal#w2444
+- **Desert lands** ×1 (lines 31): the_reckoning/betrayal#w2441
+- **resources** ×3 (lines 33, 50, 62): the_reckoning/betrayal#w3222, the_reckoning/betrayal#w3222occ2, the_reckoning/betrayal#w3222occ3
+- **healing** ×7 (lines 33, 47, 62, 68, 168, 201, 247): the_reckoning/betrayal#w417, L47, the_reckoning/betrayal#w417occ2, the_reckoning/betrayal#w417occ3, the_reckoning/betrayal#w417occ4, the_reckoning/betrayal#w417occ5 …
+- **integration** ×1 (lines 33): the_reckoning/betrayal#w1817
+- **liability** ×1 (lines 33): the_reckoning/betrayal#w3948
+- **ally** ×2 (lines 33, 166): the_reckoning/betrayal#w5070, the_reckoning/betrayal#w5070occ2
+- **alternative arrangements** ×1 (lines 35): the_reckoning/betrayal#w3682
+- **Year 10,550, Month 1, Day 17** ×1 (lines 39): the_reckoning/betrayal#w2972occ2
+- **scene 015.2 — the golden offer** ×1 (lines 41): L41
+- **scene meta:** ×1 (lines 43): L43
+- **location: Northern Mountain Range, Ash Giant Territory** ×1 (lines 44): L44
+- **time: year 10,550, month 1, day 17** ×1 (lines 45): L45
+- **participants: Korrhan, Overseer Enlil** ×1 (lines 46): L46
+- **focus: Three days after the Ash Giants confront their post-ritual condition, Enlil arrives and offers healing, sustainable territory, and protection in exchange for Needle maintenance, intelligence, and access to mountain territory; he openly reveals that Anunnaki strategy has been steering the Ash Giants toward this choice for millennia.** ×1 (lines 47): L47
+- **intelligence** ×5 (lines 47, 62, 82, 168, 247): L47, the_reckoning/betrayal#w2173, the_reckoning/betrayal#w2173occ2, the_reckoning/betrayal#w2173occ3, the_reckoning/betrayal#w2173occ4
+- **choice** ×11 (lines 47, 68, 72, 74, 78, 92, 100, 127, 166, 172, 247): L47, the_reckoning/betrayal#w294, the_reckoning/betrayal#w294occ2, the_reckoning/betrayal#w294occ3, the_reckoning/betrayal#w294occ4, the_reckoning/betrayal#w294occ5 …
+- **continuity: 3 days after scene 015.1** ×1 (lines 48): L48
+- **presentation: playable-cutscene** ×2 (lines 49, 108): the_reckoning/betrayal#w2463occ2, the_reckoning/betrayal#w2463occ3
+- **cutscene purpose: Enlil's landing and explicit offer of collaboration in exchange for survival and resources.** ×1 (lines 50): the_reckoning/betrayal#w2827occ4
+- **The golden vessel** ×2 (lines 52, 94): the_reckoning/betrayal#w10occ10, the_reckoning/betrayal#w10occ22
+- **golden vessel** ×2 (lines 52, 94): the_reckoning/betrayal#w3008, the_reckoning/betrayal#w3008occ3
+- **Crimson Citadel** ×4 (lines 54, 185, 191, 210) [capitalised mid-sentence]: the_reckoning/betrayal#w2984, L185, the_reckoning/betrayal#w2984occ2, the_reckoning/betrayal#w2984occ3
+- **smaller craft** ×1 (lines 54): the_reckoning/betrayal#w1430
+- **single Anunnaki overseer** ×1 (lines 54): the_reckoning/betrayal#w1201
+- **consciousness-channels** ×2 (lines 54, 150): the_reckoning/betrayal#w30, the_reckoning/betrayal#w30occ4
+- **resistance** ×14 (lines 54, 58, 64, 86, 125, 152, 168, 199, 206, 210, 235, 241, 245, 247): the_reckoning/betrayal#w1246, the_reckoning/betrayal#w1246occ2, the_reckoning/betrayal#w1246occ3, the_reckoning/betrayal#w1246occ4, the_reckoning/betrayal#w1246occ5, the_reckoning/betrayal#w1246occ6 …
+- **alone** ×5 (lines 56, 68, 121, 158, 162): the_reckoning/betrayal#w353, the_reckoning/betrayal#w353occ2, the_reckoning/betrayal#w353occ3, the_reckoning/betrayal#w353occ4, the_reckoning/betrayal#w353occ5
+- **damaged stone-flesh** ×3 (lines 56, 111, 247): the_reckoning/betrayal#w4366occ3, the_reckoning/betrayal#w4366occ6, the_reckoning/betrayal#w4366occ8
+- **journey** ×1 (lines 56): the_reckoning/betrayal#w2275
+- **landing site** ×1 (lines 56): the_reckoning/betrayal#w1251occ2
+- **golden-skinned being** ×1 (lines 58): the_reckoning/betrayal#w3008occ2
+- **morning sun** ×1 (lines 58): the_reckoning/betrayal#w1671
+- **the First Coming** ×5 (lines 58, 70, 76, 152, 162): the_reckoning/betrayal#w20occ20, the_reckoning/betrayal#w20occ25, the_reckoning/betrayal#w20occ28, the_reckoning/betrayal#w20occ70, the_reckoning/betrayal#w20occ83
+- **diplomatic courtesy** ×1 (lines 60): the_reckoning/betrayal#w3847
+- **inter-tribal relations** ×2 (lines 60, 88): the_reckoning/betrayal#w4454occ2, the_reckoning/betrayal#w4454occ3
+- **Desperation** ×1 (lines 60): the_reckoning/betrayal#w5360
+- **ritual-damaged physiology** ×1 (lines 62): the_reckoning/betrayal#w4089occ6
+- **sustainable altitudes** ×1 (lines 62): the_reckoning/betrayal#w169
+- **security** ×1 (lines 62): the_reckoning/betrayal#w1821
+- **potential retaliation** ×1 (lines 62): the_reckoning/betrayal#w40
+- **convergence's cost** ×1 (lines 62): the_reckoning/betrayal#w949occ2
+- **Needle infrastructure** ×3 (lines 62, 168, 247): the_reckoning/betrayal#w3448, the_reckoning/betrayal#w3448occ5, the_reckoning/betrayal#w3448occ6
+- **mountain territories** ×2 (lines 62, 200): the_reckoning/betrayal#w717occ4, the_reckoning/betrayal#w717occ5
+- **collaborators** ×4 (lines 64, 74, 88, 129): the_reckoning/betrayal#w5363, the_reckoning/betrayal#w5363occ2, the_reckoning/betrayal#w5363occ3, the_reckoning/betrayal#w5363occ4
+- **Informants** ×1 (lines 64): the_reckoning/betrayal#w5364
+- **visible symbol** ×1 (lines 64): the_reckoning/betrayal#w1552
+- **factions** ×3 (lines 64, 148, 172): the_reckoning/betrayal#w2644, the_reckoning/betrayal#w2644occ2, the_reckoning/betrayal#w2644occ3
+- **Anunnaki terms** ×2 (lines 64, 125): the_reckoning/betrayal#w2976occ2, the_reckoning/betrayal#w2976occ5
+- **unified resistance** ×2 (lines 64, 86): the_reckoning/betrayal#w870, the_reckoning/betrayal#w870occ2
+- **ritual damage** ×1 (lines 68): the_reckoning/betrayal#w4089occ7
+- **natural healing** ×1 (lines 68): the_reckoning/betrayal#w1888
+- **recovery** ×2 (lines 68, 201): the_reckoning/betrayal#w2669, the_reckoning/betrayal#w2669occ2
+- **cultivated** ×1 (lines 68): the_reckoning/betrayal#w4067
+- **three thousand years** ×10 (lines 68, 76, 131, 152, 158, 166, 172, 193, 235, 239): the_reckoning/betrayal#w696occ4, the_reckoning/betrayal#w696occ5, the_reckoning/betrayal#w696occ8, the_reckoning/betrayal#w696occ9, the_reckoning/betrayal#w696occ10, the_reckoning/betrayal#w696occ12 …
+- **subtle programming** ×2 (lines 68, 172): the_reckoning/betrayal#w1451, the_reckoning/betrayal#w1451occ3
+- **Enlil's ancient eyes** ×1 (lines 70): the_reckoning/betrayal#w3150occ3
+- **The Queen** ×1 (lines 76): the_reckoning/betrayal#w10occ18
+- **the Nephilim ritual** ×1 (lines 76): the_reckoning/betrayal#w20occ31
+- **the Aeon Keepers** ×2 (lines 76, 195) [also a Codex name: faction Aeon Keepers]: the_reckoning/betrayal#w20occ32, the_reckoning/betrayal#w20occ104
+- **Aeon Keepers** ×2 (lines 76, 195) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_reckoning/betrayal#w45, the_reckoning/betrayal#w45occ2
+- **the Garden** ×3 (lines 78, 113, 152): the_reckoning/betrayal#w20occ34, the_reckoning/betrayal#w20occ46, the_reckoning/betrayal#w20occ69
+- **the mathematics** ×1 (lines 78): the_reckoning/betrayal#w20occ35
+- **Third Coming** ×6 (lines 82, 86, 166, 204, 208, 239) [capitalised mid-sentence]: the_reckoning/betrayal#w5172, the_reckoning/betrayal#w5172occ2, the_reckoning/betrayal#w5172occ3, the_reckoning/betrayal#w5172occ4, the_reckoning/betrayal#w5172occ5, the_reckoning/betrayal#w5172occ6
+- **the Sundering** ×5 (lines 86, 131, 162, 228, 241): the_reckoning/betrayal#w20occ38, the_reckoning/betrayal#w20occ59, the_reckoning/betrayal#w20occ79, L228, the_reckoning/betrayal#w20occ125
+- **Sundering** ×7 (lines 86, 131, 162, 166, 214, 228, 241) [capitalised mid-sentence]: the_reckoning/betrayal#w3810, the_reckoning/betrayal#w3810occ2, the_reckoning/betrayal#w3810occ3, the_reckoning/betrayal#w3810occ4, the_reckoning/betrayal#w3810occ5, L228 …
+- **The mathematical elegance** ×1 (lines 88): the_reckoning/betrayal#w10occ20
+- **The Ash Giants' betrayal** ×1 (lines 88): the_reckoning/betrayal#w10occ21
+- **damaged mountains** ×1 (lines 94): the_reckoning/betrayal#w4366occ5
+- **Year 10,550, Month 1, Day 20** ×1 (lines 98) [variant of year 10,550, month 1, day 20]: the_reckoning/betrayal#w2972occ3
+- **scene 015.3** ×2 (lines 100, 144): L100, L144
+- **location: Ash Giant Main Mountain Chamber** ×1 (lines 103): L103
+- **year 10,550, month 1, day 20** ×1 (lines 104) [variant of Year 10,550, Month 1, Day 20]: L104
+- **participants: Korrhan, Ash Giant council, 29 conscious survivors** ×1 (lines 105): L105
+- **focus: Korrhan presents Enlil's terms and the surviving Ash Giants vote 23-to-6 to accept collaboration rather than face extinction.** ×1 (lines 106): L106
+- **continuity: 3 days after Enlil's offer in scene 015.2** ×1 (lines 107): L107
+- **cutscene purpose: The Ash Giant tribal council debate and the vote to accept Anunnaki collaboration over extinction.** ×1 (lines 109): the_reckoning/betrayal#w2827occ6
+- **twenty-nine conscious survivors** ×1 (lines 111): the_reckoning/betrayal#w465
+- **The chamber** ×1 (lines 115): the_reckoning/betrayal#w10occ25
+- **stone-on-stone** ×1 (lines 115): the_reckoning/betrayal#w340occ5
+- **the eldest survivor** ×1 (lines 117): the_reckoning/betrayal#w20occ48
+- **shattered** ×2 (lines 121, 233): the_reckoning/betrayal#w307, the_reckoning/betrayal#w307occ2
+- **The logic** ×1 (lines 123): the_reckoning/betrayal#w10occ29
+- **Year 10,550, Month 2, Day 14** ×1 (lines 135): the_reckoning/betrayal#w2972occ4
+- **scene 015.4** ×2 (lines 137, 189): L137, L189
+- **Tidecaller** ×4 (lines 140, 152, 241, 247) [capitalised mid-sentence]: L140, the_reckoning/betrayal#w2699, the_reckoning/betrayal#w2699occ2, the_reckoning/betrayal#w2699occ3
+- **Torhh** ×9 (lines 142, 143, 150, 160, 227, 228, 233, 235, 247) [capitalised mid-sentence]: L142, L143, the_reckoning/betrayal#w1711, the_reckoning/betrayal#w1711occ2, L227, L228 …
+- **Pazuzu** ×13 (lines 142, 143, 152, 154, 162, 166, 227, 228, 231, 233, 237, 241, 245) [capitalised mid-sentence]: L142, L143, the_reckoning/betrayal#w3236, the_reckoning/betrayal#w3236occ2, the_reckoning/betrayal#w3236occ3, the_reckoning/betrayal#w3236occ4 …
+- **Saresh** ×2 (lines 142, 170) [capitalised mid-sentence]: L142, the_reckoning/betrayal#w4829
+- **Queen Eduhauana** ×5 (lines 143, 187, 188, 191, 193) [capitalised mid-sentence]: L143, L187, L188, the_reckoning/betrayal#w2978occ3, the_reckoning/betrayal#w2978occ4
+- **Eduhauana** ×6 (lines 143, 187, 188, 191, 193, 208) [capitalised mid-sentence]: L143, L187, L188, the_reckoning/betrayal#w2979, the_reckoning/betrayal#w2979occ2, the_reckoning/betrayal#w2979occ3
+- **Needle surveillance** ×1 (lines 148): the_reckoning/betrayal#w3448occ3
+- **Forest Giants** ×1 (lines 160) [capitalised mid-sentence]: the_reckoning/betrayal#w2444occ2
+- **Mountain clans** ×1 (lines 160): the_reckoning/betrayal#w2439
+- **Subterranean populations** ×1 (lines 160): the_reckoning/betrayal#w4155
+- **Second Coming** ×5 (lines 162, 188, 191, 193, 212) [capitalised mid-sentence]: the_reckoning/betrayal#w3033, L188, the_reckoning/betrayal#w3033occ2, the_reckoning/betrayal#w3033occ3, the_reckoning/betrayal#w3033occ4
+- **Fifth Coming** ×3 (lines 166, 206, 243) [capitalised mid-sentence]: the_reckoning/betrayal#w4405, the_reckoning/betrayal#w4405occ2, the_reckoning/betrayal#w4405occ3
+- **Anunnaki healing treatments** ×2 (lines 168, 247): the_reckoning/betrayal#w2976occ7, the_reckoning/betrayal#w2976occ9
+- **highlands** ×1 (lines 172): the_reckoning/betrayal#w5429
+- **subterranean depths** ×1 (lines 172): the_reckoning/betrayal#w5430
+- **quantum foam** ×1 (lines 174): the_reckoning/betrayal#w150
+- **vrill-energy** ×1 (lines 174): the_reckoning/betrayal#w92
+- **Year 10,550, Month 6, Day 21** ×1 (lines 180) [variant of year 10,550, month 6, day 21]: the_reckoning/betrayal#w2972occ5
+- **scene 015.5 — departure and legacy** ×1 (lines 182): L182
+- **Orbital Observation Aperture (Crimson Citadel)** ×1 (lines 185) [capitalised mid-sentence]: L185
+- **year 10,550, month 6, day 21** ×1 (lines 186) [variant of Year 10,550, Month 6, Day 21]: L186
+- **Ash Giant collaboration** ×2 (lines 188, 200): L188, the_reckoning/betrayal#w4450occ19
+- **observation aperture** ×1 (lines 193): the_reckoning/betrayal#w137
+- **Nephilim manifestation** ×1 (lines 195) [?]: the_reckoning/betrayal#w3771occ4
+- **Dregan forces** ×1 (lines 198): the_reckoning/betrayal#w4701
+- **Nephilim countermeasures** ×1 (lines 198): the_reckoning/betrayal#w3771occ5
+- **Brajor** ×1 (lines 199) [capitalised mid-sentence]: the_reckoning/betrayal#w4467
+- **cooperative administration** ×1 (lines 200): the_reckoning/betrayal#w5411occ2
+- **Intelligence gathering** ×1 (lines 200): the_reckoning/betrayal#w5412occ2
+- **Remaining tribes** ×1 (lines 201): the_reckoning/betrayal#w5441
+- **ice-age protocols** ×1 (lines 204): the_reckoning/betrayal#w1030
+- **Fourth Coming** ×1 (lines 205) [capitalised mid-sentence]: the_reckoning/betrayal#w5425occ2
+- **human populations** ×1 (lines 205): the_reckoning/betrayal#w5447
+- **intermediate management layer** ×1 (lines 205): the_reckoning/betrayal#w5448
+- **network activation** ×1 (lines 206): the_reckoning/betrayal#w2800occ3
+- **Tran/Viên genetic lines** ×1 (lines 206): the_reckoning/betrayal#w5453
+- **Departure authorization** ×1 (lines 208): the_reckoning/betrayal#w4272
+- **primary forces** ×1 (lines 208): the_reckoning/betrayal#w948
+- **Reptilian garrison forces** ×1 (lines 208): the_reckoning/betrayal#w3095
+- **planet** ×1 (lines 210): the_reckoning/betrayal#w268
+- **indigenous populations** ×1 (lines 210): the_reckoning/betrayal#w3065
+- **cosmic conquest** ×1 (lines 216): the_reckoning/betrayal#w58occ2
+- **Year 10,550, Month 7, Day 1** ×1 (lines 220): the_reckoning/betrayal#w2972occ6
+- **scene 015.6** ×1 (lines 222): L222
+- **what remains** ×1 (lines 222): L222
+- **Central Valley Ruins** ×1 (lines 225) [capitalised mid-sentence]: L225
+- **valley** ×3 (lines 228, 231, 233): L228, the_reckoning/betrayal#w2643, the_reckoning/betrayal#w2643occ2
+- **friendship** ×3 (lines 228, 231, 241): L228, the_reckoning/betrayal#w4377, the_reckoning/betrayal#w4377occ2
+- **Book 3 (The Reckoning)** ×1 (lines 229) [capitalised mid-sentence]: L229
+- **Torhh and Pazuzu's pledge** ×1 (lines 231): the_reckoning/betrayal#w1711occ3
+- **convergence forces** ×1 (lines 233): the_reckoning/betrayal#w949occ7
+- **terrain** ×1 (lines 233): the_reckoning/betrayal#w3128
+- **stone fused into glass** ×1 (lines 233): the_reckoning/betrayal#w340occ7
+- **water channels** ×1 (lines 233): the_reckoning/betrayal#w571
+- **frozen** ×1 (lines 233): the_reckoning/betrayal#w1921
+- **atmospheric disturbances** ×1 (lines 233): the_reckoning/betrayal#w3117
+- **air** ×1 (lines 233): the_reckoning/betrayal#w1245
+- **taste wrong** ×1 (lines 233): the_reckoning/betrayal#w4347
+- **Brajor allies** ×1 (lines 247): the_reckoning/betrayal#w4467occ2
+
+## Not found in the cited line (kept for review)
+
+- L17: tribal survivors
+- L25: survival
+- L29: tribal survivors
+- L35: Ash Giants
+- L37: 
+- L58: Overseer Enlil
+- L62: Korrhan
+- L66: Korrhan
+- L66: refusal
+- L70: the Nephilim ritual
+- L70: the Aeon Keepers
+- L72: the First Coming
+- L74: the First Coming
+- L78: the First Coming
+- L82: the other tribes
+- L84: the other tribes
+- L88: the Garden
+- L90: his tribe
+- L92: the Third Coming
+- L111: Ash Giant Main Mountain Chamber
+- L121: the other tribes
+- L127: Korrhan
+- L133: 
+- L148: Anunnaki Needle
+- L156: Torhh
+- L158: Queen Eduhauana
+- L164: Torhh
+- L172: Forest Giants
+- L178: 
+- L189: Queen Eduhauana
+- L190: Queen Eduhauana
+- L218: 
+- L226: participants
+- L231: historical truth
+- L231: Sundering
+- L231: three millennia
+- L231: new powers
+- L235: ritual
+- L237: ritual
+- L239: ritual
+- L243: ritual
+- L245: ritual

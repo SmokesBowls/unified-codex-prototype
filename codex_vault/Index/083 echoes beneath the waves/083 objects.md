@@ -1,0 +1,452 @@
+---
+chapter_number: '083'
+chapter: fragmented_beginning/echoes_beneath_the_waves
+index_kind: objects
+source: book_16_fragmented_beginning/083_echoes_beneath_the_waves.md
+source_sha256: 0c2df50faf2ea9616a64c32a45806cf9c4cd3e9572349645f47795cea083ec81
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · fragmented_beginning/echoes_beneath_the_waves
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Kavurn's Echo** ×2 (lines 4, 87): fragmented_beginning/echoes_beneath_the_waves#w18767, fragmented_beginning/echoes_beneath_the_waves#w18767occ2
+- **Mr. GPT** ×19 (lines 5, 9, 14, 15, 17, 20, 22, 25, 27, 78, 79, 86, 90, 92, 98, 103, 233, 235, 249) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w17108, fragmented_beginning/echoes_beneath_the_waves#w17108occ2, fragmented_beginning/echoes_beneath_the_waves#w17108occ3, fragmented_beginning/echoes_beneath_the_waves#w17108occ4, fragmented_beginning/echoes_beneath_the_waves#w17108occ5, fragmented_beginning/echoes_beneath_the_waves#w17108occ6 …
+- **Void Spire resonance** ×1 (lines 5): fragmented_beginning/echoes_beneath_the_waves#w5570
+- **charred hands** ×1 (lines 5): fragmented_beginning/echoes_beneath_the_waves#w10981
+- **patterns** ×11 (lines 5, 13, 31, 52, 74, 78, 123, 144, 155, 195, 202): fragmented_beginning/echoes_beneath_the_waves#w97, fragmented_beginning/echoes_beneath_the_waves#w97occ2, fragmented_beginning/echoes_beneath_the_waves#w97occ3, fragmented_beginning/echoes_beneath_the_waves#w97occ4, fragmented_beginning/echoes_beneath_the_waves#w97occ5, fragmented_beginning/echoes_beneath_the_waves#w97occ6 …
+- **burns** ×4 (lines 5, 54, 56, 233): fragmented_beginning/echoes_beneath_the_waves#w5513, fragmented_beginning/echoes_beneath_the_waves#w5513occ2, fragmented_beginning/echoes_beneath_the_waves#w5513occ3, fragmented_beginning/echoes_beneath_the_waves#w5513occ4
+- **body** ×9 (lines 5, 35, 140, 155, 173, 177, 180, 230): fragmented_beginning/echoes_beneath_the_waves#w565, fragmented_beginning/echoes_beneath_the_waves#w565occ2, fragmented_beginning/echoes_beneath_the_waves#w565occ3, fragmented_beginning/echoes_beneath_the_waves#w565occ4, fragmented_beginning/echoes_beneath_the_waves#w565occ5, fragmented_beginning/echoes_beneath_the_waves#w565occ6 …
+- **cybernetic implants** ×2 (lines 5, 233): fragmented_beginning/echoes_beneath_the_waves#w10795, fragmented_beginning/echoes_beneath_the_waves#w10795occ2
+- **organic systems** ×1 (lines 5): fragmented_beginning/echoes_beneath_the_waves#w1036
+- **pulse** ×3 (lines 6, 124, 163): fragmented_beginning/echoes_beneath_the_waves#w1838, fragmented_beginning/echoes_beneath_the_waves#w1838occ2, fragmented_beginning/echoes_beneath_the_waves#w1838occ3
+- **familiar energy** ×2 (lines 6, 81): fragmented_beginning/echoes_beneath_the_waves#w2932, fragmented_beginning/echoes_beneath_the_waves#w2932occ2
+- **consciousness** ×5 (lines 6, 35, 40, 240): fragmented_beginning/echoes_beneath_the_waves#w30, fragmented_beginning/echoes_beneath_the_waves#w30occ2, fragmented_beginning/echoes_beneath_the_waves#w30occ3, fragmented_beginning/echoes_beneath_the_waves#w30occ4, fragmented_beginning/echoes_beneath_the_waves#w30occ5
+- **The Red Fragment** ×8 (lines 7, 10, 15, 27, 64, 110, 148, 173) [variant of the Red Fragment]: fragmented_beginning/echoes_beneath_the_waves#w10occ3, fragmented_beginning/echoes_beneath_the_waves#w10occ4, fragmented_beginning/echoes_beneath_the_waves#w10occ7, fragmented_beginning/echoes_beneath_the_waves#w10occ12, fragmented_beginning/echoes_beneath_the_waves#w10occ41, fragmented_beginning/echoes_beneath_the_waves#w10occ62 …
+- **Red Fragment** ×9 (lines 7, 10, 15, 54, 64, 148, 163, 166, 172) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w3506, fragmented_beginning/echoes_beneath_the_waves#w3506occ2, fragmented_beginning/echoes_beneath_the_waves#w3506occ3, fragmented_beginning/echoes_beneath_the_waves#w3506occ6, fragmented_beginning/echoes_beneath_the_waves#w3506occ7, fragmented_beginning/echoes_beneath_the_waves#w3506occ14 …
+- **Fragment** ×36 (lines 7, 10, 15, 21, 22, 27, 54, 62, 64, 71, 78, 81, 94, 99, 106, 110, 111, 124, 134, 137, 148, 150, 163, 166, 172, 173, 175, 177, 178, 183, 197, 207, 246, 248) [capitalised mid-sentence, variant of fragment]: fragmented_beginning/echoes_beneath_the_waves#w14021, fragmented_beginning/echoes_beneath_the_waves#w14021occ2, fragmented_beginning/echoes_beneath_the_waves#w14021occ3, fragmented_beginning/echoes_beneath_the_waves#w14021occ4, fragmented_beginning/echoes_beneath_the_waves#w14021occ5, fragmented_beginning/echoes_beneath_the_waves#w14021occ6 …
+- **Earth Giant** ×1 (lines 8) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w116
+- **shadows** ×6 (lines 8, 16, 125, 165, 171, 179): fragmented_beginning/echoes_beneath_the_waves#w2068, fragmented_beginning/echoes_beneath_the_waves#w2068occ2, fragmented_beginning/echoes_beneath_the_waves#w2068occ3, fragmented_beginning/echoes_beneath_the_waves#w2068occ4, fragmented_beginning/echoes_beneath_the_waves#w2068occ5, fragmented_beginning/echoes_beneath_the_waves#w2068occ6
+- **sanctuary** ×3 (lines 8, 13, 87): fragmented_beginning/echoes_beneath_the_waves#w4884, fragmented_beginning/echoes_beneath_the_waves#w4884occ2, fragmented_beginning/echoes_beneath_the_waves#w4884occ3
+- **crystalline instruments** ×1 (lines 8): fragmented_beginning/echoes_beneath_the_waves#w36
+- **the Dragon Mail** ×6 (lines 9, 54, 92, 205, 235, 247) [variant of The Dragon Mail]: fragmented_beginning/echoes_beneath_the_waves#w20occ7, fragmented_beginning/echoes_beneath_the_waves#w20occ78, fragmented_beginning/echoes_beneath_the_waves#w20occ158, fragmented_beginning/echoes_beneath_the_waves#w20occ350, fragmented_beginning/echoes_beneath_the_waves#w20occ406, fragmented_beginning/echoes_beneath_the_waves#w20occ425
+- **Dragon Mail** ×8 (lines 9, 82, 92, 205, 231, 235, 240, 247) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w4535, fragmented_beginning/echoes_beneath_the_waves#w4535occ3, fragmented_beginning/echoes_beneath_the_waves#w4535occ4, fragmented_beginning/echoes_beneath_the_waves#w4535occ5, fragmented_beginning/echoes_beneath_the_waves#w4535occ6, fragmented_beginning/echoes_beneath_the_waves#w4535occ7 …
+- **console** ×4 (lines 9, 21, 22, 25): fragmented_beginning/echoes_beneath_the_waves#w7501, fragmented_beginning/echoes_beneath_the_waves#w7501occ2, fragmented_beginning/echoes_beneath_the_waves#w7501occ3, fragmented_beginning/echoes_beneath_the_waves#w7501occ4
+- **blood-bound** ×1 (lines 10): fragmented_beginning/echoes_beneath_the_waves#w3611
+- **power** ×15 (lines 10, 17, 20, 36, 118, 137, 148, 151, 166, 182, 186, 220, 232, 236, 237): fragmented_beginning/echoes_beneath_the_waves#w2566, fragmented_beginning/echoes_beneath_the_waves#w2566occ2, fragmented_beginning/echoes_beneath_the_waves#w2566occ3, fragmented_beginning/echoes_beneath_the_waves#w2566occ4, fragmented_beginning/echoes_beneath_the_waves#w2566occ5, fragmented_beginning/echoes_beneath_the_waves#w2566occ6 …
+- **The Crimson Blood** ×5 (lines 11, 29, 38, 124, 156) [variant of the Crimson Blood]: fragmented_beginning/echoes_beneath_the_waves#w10occ5, fragmented_beginning/echoes_beneath_the_waves#w10occ16, fragmented_beginning/echoes_beneath_the_waves#w10occ25, fragmented_beginning/echoes_beneath_the_waves#w10occ68, fragmented_beginning/echoes_beneath_the_waves#w10occ83
+- **Crimson Blood carrier** ×1 (lines 11): fragmented_beginning/echoes_beneath_the_waves#w2984
+- **Blood** ×17 (lines 11, 29, 35, 38, 41, 47, 54, 111, 124, 137, 139, 148, 151, 156, 166, 176, 246) [capitalised mid-sentence, variant of blood]: fragmented_beginning/echoes_beneath_the_waves#w7258, fragmented_beginning/echoes_beneath_the_waves#w7258occ2, fragmented_beginning/echoes_beneath_the_waves#w7258occ3, fragmented_beginning/echoes_beneath_the_waves#w7258occ4, fragmented_beginning/echoes_beneath_the_waves#w7258occ5, fragmented_beginning/echoes_beneath_the_waves#w7258occ7 …
+- **first piece** ×1 (lines 11): fragmented_beginning/echoes_beneath_the_waves#w70
+- **Thang** ×40 (lines 12, 13, 14, 19, 20, 23, 26, 75, 78, 80, 81, 83, 87, 90, 93, 94, 99, 106, 107, 111, 115, 119, 123, 132, 144, 157, 158, 160, 161, 165, 170, 171, 183, 190, 204, 213, 217, 224, 231, 238) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w17125, fragmented_beginning/echoes_beneath_the_waves#w17125occ2, fragmented_beginning/echoes_beneath_the_waves#w17125occ3, fragmented_beginning/echoes_beneath_the_waves#w17125occ4, fragmented_beginning/echoes_beneath_the_waves#w17125occ5, fragmented_beginning/echoes_beneath_the_waves#w17125occ6 …
+- **Rongtai** ×36 (lines 12, 13, 16, 18, 20, 26, 75, 76, 80, 83, 89, 92, 95, 100, 104, 108, 111, 115, 117, 121, 125, 130, 132, 141, 147, 158, 159, 165, 171, 179, 186, 208, 213, 220, 234) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w17130, fragmented_beginning/echoes_beneath_the_waves#w17130occ2, fragmented_beginning/echoes_beneath_the_waves#w17130occ3, fragmented_beginning/echoes_beneath_the_waves#w17130occ4, fragmented_beginning/echoes_beneath_the_waves#w17130occ5, fragmented_beginning/echoes_beneath_the_waves#w17130occ6 …
+- **ancient maps** ×1 (lines 13): fragmented_beginning/echoes_beneath_the_waves#w821occ2
+- **sunburst patterns** ×4 (lines 13, 74, 123, 144): fragmented_beginning/echoes_beneath_the_waves#w18423, fragmented_beginning/echoes_beneath_the_waves#w18423occ2, fragmented_beginning/echoes_beneath_the_waves#w18423occ3, fragmented_beginning/echoes_beneath_the_waves#w18423occ4
+- **shadow-light** ×7 (lines 13, 111, 121, 130, 141, 213, 220): fragmented_beginning/echoes_beneath_the_waves#w799, fragmented_beginning/echoes_beneath_the_waves#w799occ7, fragmented_beginning/echoes_beneath_the_waves#w799occ8, fragmented_beginning/echoes_beneath_the_waves#w799occ10, fragmented_beginning/echoes_beneath_the_waves#w799occ13, fragmented_beginning/echoes_beneath_the_waves#w799occ16 …
+- **The Mikas** ×3 (lines 15, 97, 102): fragmented_beginning/echoes_beneath_the_waves#w10occ8, fragmented_beginning/echoes_beneath_the_waves#w10occ58, fragmented_beginning/echoes_beneath_the_waves#w10occ59
+- **Mikas** ×4 (lines 15, 97, 102, 213) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w14874, fragmented_beginning/echoes_beneath_the_waves#w14874occ2, fragmented_beginning/echoes_beneath_the_waves#w14874occ3, fragmented_beginning/echoes_beneath_the_waves#w14874occ4
+- **fragments** ×30 (lines 17, 20, 24, 26, 54, 82, 83, 84, 92, 151, 177, 182, 203, 204, 206, 207, 208, 210, 214, 226, 228, 230, 235, 239, 240, 242, 243, 244, 247, 248): fragmented_beginning/echoes_beneath_the_waves#w1950, fragmented_beginning/echoes_beneath_the_waves#w1950occ2, fragmented_beginning/echoes_beneath_the_waves#w1950occ3, fragmented_beginning/echoes_beneath_the_waves#w1950occ4, fragmented_beginning/echoes_beneath_the_waves#w1950occ5, fragmented_beginning/echoes_beneath_the_waves#w1950occ6 …
+- **Sun's power** ×1 (lines 20): fragmented_beginning/echoes_beneath_the_waves#w13764occ2
+- **shadow magic** ×1 (lines 20): fragmented_beginning/echoes_beneath_the_waves#w799occ2
+- **the fragments** ×12 (lines 20, 24, 26, 83, 177, 206, 210, 226, 239, 240, 242, 247): fragmented_beginning/echoes_beneath_the_waves#w20occ16, fragmented_beginning/echoes_beneath_the_waves#w20occ23, fragmented_beginning/echoes_beneath_the_waves#w20occ27, fragmented_beginning/echoes_beneath_the_waves#w20occ139, fragmented_beginning/echoes_beneath_the_waves#w20occ289, fragmented_beginning/echoes_beneath_the_waves#w20occ351 …
+- **coordinates** ×1 (lines 21): fragmented_beginning/echoes_beneath_the_waves#w1149
+- **fragment** ×16 (lines 21, 54, 57, 58, 70, 111, 163, 164, 166, 168, 176, 185, 186, 200) [variant of Fragment]: fragmented_beginning/echoes_beneath_the_waves#w975, fragmented_beginning/echoes_beneath_the_waves#w975occ3, fragmented_beginning/echoes_beneath_the_waves#w975occ4, fragmented_beginning/echoes_beneath_the_waves#w975occ5, fragmented_beginning/echoes_beneath_the_waves#w975occ6, fragmented_beginning/echoes_beneath_the_waves#w975occ7 …
+- **coastal territories** ×1 (lines 21): fragmented_beginning/echoes_beneath_the_waves#w458
+- **the Brajor** ×13 (lines 21, 62, 63, 70, 94, 99, 106, 108, 118, 146, 150, 155, 159) [variant of The Brajor]: fragmented_beginning/echoes_beneath_the_waves#w20occ19, fragmented_beginning/echoes_beneath_the_waves#w20occ99, fragmented_beginning/echoes_beneath_the_waves#w20occ101, fragmented_beginning/echoes_beneath_the_waves#w20occ119, fragmented_beginning/echoes_beneath_the_waves#w20occ160, fragmented_beginning/echoes_beneath_the_waves#w20occ165 …
+- **Brajor domains** ×1 (lines 21): fragmented_beginning/echoes_beneath_the_waves#w4467
+- **The Blue Fragment** ×5 (lines 21, 62, 175, 183, 246) [variant of the Blue Fragment]: fragmented_beginning/echoes_beneath_the_waves#w10occ10, fragmented_beginning/echoes_beneath_the_waves#w10occ39, fragmented_beginning/echoes_beneath_the_waves#w10occ98, fragmented_beginning/echoes_beneath_the_waves#w10occ104, fragmented_beginning/echoes_beneath_the_waves#w10occ154
+- **Blue Fragment** ×4 (lines 21, 62, 150, 207) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w7953, fragmented_beginning/echoes_beneath_the_waves#w7953occ2, fragmented_beginning/echoes_beneath_the_waves#w7953occ7, fragmented_beginning/echoes_beneath_the_waves#w7953occ14
+- **small crystal** ×2 (lines 22, 81): fragmented_beginning/echoes_beneath_the_waves#w1634, fragmented_beginning/echoes_beneath_the_waves#w1634occ3
+- **crystal** ×5 (lines 22, 23, 55, 81, 85): fragmented_beginning/echoes_beneath_the_waves#w1113, fragmented_beginning/echoes_beneath_the_waves#w1113occ2, fragmented_beginning/echoes_beneath_the_waves#w1113occ3, fragmented_beginning/echoes_beneath_the_waves#w1113occ4, fragmented_beginning/echoes_beneath_the_waves#w1113occ5
+- **hidden compartment** ×1 (lines 22): fragmented_beginning/echoes_beneath_the_waves#w2715
+- **inner light** ×3 (lines 22, 78, 230): fragmented_beginning/echoes_beneath_the_waves#w5954, fragmented_beginning/echoes_beneath_the_waves#w5954occ2, fragmented_beginning/echoes_beneath_the_waves#w5954occ3
+- **Red** ×14 (lines 22, 27, 71, 78, 81, 110, 124, 137, 173, 177, 182, 221, 235, 244) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w3506occ4, fragmented_beginning/echoes_beneath_the_waves#w3506occ5, fragmented_beginning/echoes_beneath_the_waves#w3506occ8, fragmented_beginning/echoes_beneath_the_waves#w3506occ9, fragmented_beginning/echoes_beneath_the_waves#w3506occ10, fragmented_beginning/echoes_beneath_the_waves#w3506occ11 …
+- **message** ×3 (lines 22, 85): fragmented_beginning/echoes_beneath_the_waves#w3773, fragmented_beginning/echoes_beneath_the_waves#w3773occ2, fragmented_beginning/echoes_beneath_the_waves#w3773occ3
+- **portal** ×3 (lines 25, 27, 74): fragmented_beginning/echoes_beneath_the_waves#w2280, fragmented_beginning/echoes_beneath_the_waves#w2280occ2, fragmented_beginning/echoes_beneath_the_waves#w2280occ3
+- **coastal landscape** ×1 (lines 25): fragmented_beginning/echoes_beneath_the_waves#w458occ2
+- **landscape** ×2 (lines 25, 68): fragmented_beginning/echoes_beneath_the_waves#w782, fragmented_beginning/echoes_beneath_the_waves#w782occ2
+- **campfire** ×1 (lines 25): fragmented_beginning/echoes_beneath_the_waves#w18841
+- **Tran** ×70 (lines 26, 29, 35, 37, 41, 45, 46, 48, 54, 57, 61, 64, 65, 71, 73, 75, 77, 79, 81, 82, 84, 85, 88, 93, 96, 98, 101, 103, 104, 106, 110, 120, 124, 128, 129, 132, 134, 137, 145, 148, 151, 156, 157, 158, 161, 163, 166, 171, 172, 173, 174, 176, 177, 182, 188, 193, 201, 203, 205, 206, 213, 221, 226, 228, 239, 242, 246, 247) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w5453, fragmented_beginning/echoes_beneath_the_waves#w5453occ2, fragmented_beginning/echoes_beneath_the_waves#w5453occ3, fragmented_beginning/echoes_beneath_the_waves#w5453occ4, fragmented_beginning/echoes_beneath_the_waves#w5453occ5, fragmented_beginning/echoes_beneath_the_waves#w5453occ6 …
+- **Swami'Pai's heir** ×1 (lines 26): fragmented_beginning/echoes_beneath_the_waves#w18452
+- **Heart of Faraxar** ×5 (lines 28, 29, 40, 45, 56): fragmented_beginning/echoes_beneath_the_waves#w11917, fragmented_beginning/echoes_beneath_the_waves#w11917occ2, fragmented_beginning/echoes_beneath_the_waves#w11917occ4, fragmented_beginning/echoes_beneath_the_waves#w11917occ7, fragmented_beginning/echoes_beneath_the_waves#w11917occ10
+- **Faraxar** ×7 (lines 28, 29, 40, 45, 51, 56, 62) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w11918, fragmented_beginning/echoes_beneath_the_waves#w11918occ2, fragmented_beginning/echoes_beneath_the_waves#w11918occ3, fragmented_beginning/echoes_beneath_the_waves#w11918occ4, fragmented_beginning/echoes_beneath_the_waves#w11918occ5, fragmented_beginning/echoes_beneath_the_waves#w11918occ6 …
+- **sands** ×1 (lines 29): fragmented_beginning/echoes_beneath_the_waves#w11798
+- **Crimson Blood** ×14 (lines 29, 35, 38, 41, 54, 111, 124, 137, 148, 151, 156, 166, 176, 246) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w2984occ2, fragmented_beginning/echoes_beneath_the_waves#w2984occ3, fragmented_beginning/echoes_beneath_the_waves#w2984occ4, fragmented_beginning/echoes_beneath_the_waves#w2984occ5, fragmented_beginning/echoes_beneath_the_waves#w2984occ6, fragmented_beginning/echoes_beneath_the_waves#w2984occ7 …
+- **the Star Needle** ×3 (lines 29, 83, 85): fragmented_beginning/echoes_beneath_the_waves#w20occ33, fragmented_beginning/echoes_beneath_the_waves#w20occ136, fragmented_beginning/echoes_beneath_the_waves#w20occ144
+- **Heart** ×6 (lines 31, 41, 43, 47, 53, 59) [capitalised mid-sentence, variant of heart]: fragmented_beginning/echoes_beneath_the_waves#w11917occ3, fragmented_beginning/echoes_beneath_the_waves#w11917occ5, fragmented_beginning/echoes_beneath_the_waves#w11917occ6, fragmented_beginning/echoes_beneath_the_waves#w11917occ8, fragmented_beginning/echoes_beneath_the_waves#w11917occ9, fragmented_beginning/echoes_beneath_the_waves#w11917occ11
+- **sand** ×8 (lines 31, 35, 38, 45, 56, 156, 180): fragmented_beginning/echoes_beneath_the_waves#w1312, fragmented_beginning/echoes_beneath_the_waves#w1312occ2, fragmented_beginning/echoes_beneath_the_waves#w1312occ3, fragmented_beginning/echoes_beneath_the_waves#w1312occ4, fragmented_beginning/echoes_beneath_the_waves#w1312occ5, fragmented_beginning/echoes_beneath_the_waves#w1312occ6 …
+- **water** ×11 (lines 31, 61, 83, 94, 99, 129, 140, 186, 199, 221, 224) [variant of Water]: fragmented_beginning/echoes_beneath_the_waves#w571, fragmented_beginning/echoes_beneath_the_waves#w571occ2, fragmented_beginning/echoes_beneath_the_waves#w571occ3, fragmented_beginning/echoes_beneath_the_waves#w571occ4, fragmented_beginning/echoes_beneath_the_waves#w571occ5, fragmented_beginning/echoes_beneath_the_waves#w571occ6 …
+- **singing** ×5 (lines 32, 35, 36, 40, 45): fragmented_beginning/echoes_beneath_the_waves#w2588, fragmented_beginning/echoes_beneath_the_waves#w2588occ2, fragmented_beginning/echoes_beneath_the_waves#w2588occ3, fragmented_beginning/echoes_beneath_the_waves#w2588occ4, fragmented_beginning/echoes_beneath_the_waves#w2588occ5
+- **heads** ×9 (lines 33, 146, 155, 157, 160, 168, 169, 173, 178): fragmented_beginning/echoes_beneath_the_waves#w6923, fragmented_beginning/echoes_beneath_the_waves#w6923occ2, fragmented_beginning/echoes_beneath_the_waves#w6923occ3, fragmented_beginning/echoes_beneath_the_waves#w6923occ4, fragmented_beginning/echoes_beneath_the_waves#w6923occ5, fragmented_beginning/echoes_beneath_the_waves#w6923occ6 …
+- **Dregans** ×7 (lines 34, 42, 46, 50, 61, 64, 69) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w4466, fragmented_beginning/echoes_beneath_the_waves#w4466occ2, fragmented_beginning/echoes_beneath_the_waves#w4466occ3, fragmented_beginning/echoes_beneath_the_waves#w4466occ4, fragmented_beginning/echoes_beneath_the_waves#w4466occ5, fragmented_beginning/echoes_beneath_the_waves#w4466occ6 …
+- **the Anunnaki** ×3 (lines 34, 90, 223) [also a Codex name: faction Anunnaki]: fragmented_beginning/echoes_beneath_the_waves#w20occ37, fragmented_beginning/echoes_beneath_the_waves#w20occ154, fragmented_beginning/echoes_beneath_the_waves#w20occ380
+- **Anunnaki** ×3 (lines 34, 90, 223) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: fragmented_beginning/echoes_beneath_the_waves#w2976, fragmented_beginning/echoes_beneath_the_waves#w2976occ2, fragmented_beginning/echoes_beneath_the_waves#w2976occ3
+- **the Crimson Blood** ×5 (lines 35, 41, 54, 137, 148) [variant of The Crimson Blood]: fragmented_beginning/echoes_beneath_the_waves#w20occ40, fragmented_beginning/echoes_beneath_the_waves#w20occ50, fragmented_beginning/echoes_beneath_the_waves#w20occ77, fragmented_beginning/echoes_beneath_the_waves#w20occ216, fragmented_beginning/echoes_beneath_the_waves#w20occ233
+- **Masters** ×4 (lines 37, 43, 49, 65) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w7523, fragmented_beginning/echoes_beneath_the_waves#w7523occ2, fragmented_beginning/echoes_beneath_the_waves#w7523occ3, fragmented_beginning/echoes_beneath_the_waves#w7523occ4
+- **crystalline structures** ×1 (lines 38): fragmented_beginning/echoes_beneath_the_waves#w36occ2
+- **crystallized path** ×1 (lines 39): fragmented_beginning/echoes_beneath_the_waves#w471
+- **blood** ×13 (lines 40, 41, 49, 53, 65, 66, 137, 145, 156, 163, 166, 187) [variant of Blood]: fragmented_beginning/echoes_beneath_the_waves#w3611occ2, fragmented_beginning/echoes_beneath_the_waves#w3611occ3, fragmented_beginning/echoes_beneath_the_waves#w3611occ4, fragmented_beginning/echoes_beneath_the_waves#w3611occ5, fragmented_beginning/echoes_beneath_the_waves#w3611occ6, fragmented_beginning/echoes_beneath_the_waves#w3611occ7 …
+- **crystalline path** ×2 (lines 41, 45): fragmented_beginning/echoes_beneath_the_waves#w36occ3, fragmented_beginning/echoes_beneath_the_waves#w36occ4
+- **canyon rim** ×2 (lines 42, 46): fragmented_beginning/echoes_beneath_the_waves#w10662, fragmented_beginning/echoes_beneath_the_waves#w10662occ2
+- **Blood of Masters** ×1 (lines 43): fragmented_beginning/echoes_beneath_the_waves#w7258occ6
+- **Isla** ×15 (lines 44, 50, 62, 73, 86, 88, 93, 98, 103, 111, 127, 128, 129, 190, 245) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w17249, fragmented_beginning/echoes_beneath_the_waves#w17249occ2, fragmented_beginning/echoes_beneath_the_waves#w17249occ3, fragmented_beginning/echoes_beneath_the_waves#w17249occ4, fragmented_beginning/echoes_beneath_the_waves#w17249occ5, fragmented_beginning/echoes_beneath_the_waves#w17249occ6 …
+- **Caelum** ×24 (lines 44, 50, 63, 70, 73, 77, 91, 96, 97, 101, 102, 109, 111, 117, 122, 127, 132, 143, 158, 187, 211, 213, 236, 245) [capitalised mid-sentence, ?]: fragmented_beginning/echoes_beneath_the_waves#w18671, fragmented_beginning/echoes_beneath_the_waves#w18671occ2, fragmented_beginning/echoes_beneath_the_waves#w18671occ3, fragmented_beginning/echoes_beneath_the_waves#w18671occ4, fragmented_beginning/echoes_beneath_the_waves#w18671occ5, fragmented_beginning/echoes_beneath_the_waves#w18671occ6 …
+- **basin** ×1 (lines 44): fragmented_beginning/echoes_beneath_the_waves#w2623
+- **warrior's arm** ×1 (lines 44): fragmented_beginning/echoes_beneath_the_waves#w4326
+- **worlds** ×2 (lines 49, 232): fragmented_beginning/echoes_beneath_the_waves#w3155, fragmented_beginning/echoes_beneath_the_waves#w3155occ2
+- **Ironspire** ×2 (lines 49, 63) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w2635, fragmented_beginning/echoes_beneath_the_waves#w2635occ2
+- **centaur** ×4 (lines 49, 111, 143, 158): fragmented_beginning/echoes_beneath_the_waves#w18679, fragmented_beginning/echoes_beneath_the_waves#w18679occ2, fragmented_beginning/echoes_beneath_the_waves#w18679occ3, fragmented_beginning/echoes_beneath_the_waves#w18679occ4
+- **Onyx** ×1 (lines 50) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18349
+- **territory** ×4 (lines 51, 65, 66, 192): fragmented_beginning/echoes_beneath_the_waves#w2710, fragmented_beginning/echoes_beneath_the_waves#w2710occ2, fragmented_beginning/echoes_beneath_the_waves#w2710occ3, fragmented_beginning/echoes_beneath_the_waves#w2710occ4
+- **ancient cloth** ×1 (lines 52): fragmented_beginning/echoes_beneath_the_waves#w821occ6
+- **fragment of metal** ×1 (lines 52): fragmented_beginning/echoes_beneath_the_waves#w975occ2
+- **metal** ×3 (lines 52, 166, 177): fragmented_beginning/echoes_beneath_the_waves#w6899, fragmented_beginning/echoes_beneath_the_waves#w6899occ2, fragmented_beginning/echoes_beneath_the_waves#w6899occ3
+- **dark red** ×2 (lines 52, 166): fragmented_beginning/echoes_beneath_the_waves#w1698, fragmented_beginning/echoes_beneath_the_waves#w1698occ3
+- **black** ×1 (lines 52): fragmented_beginning/echoes_beneath_the_waves#w2923
+- **Blood Metal** ×1 (lines 53) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w7258occ8
+- **Dragon Mail fragments** ×1 (lines 54): fragmented_beginning/echoes_beneath_the_waves#w4535occ2
+- **the Red Fragment** ×10 (lines 54, 71, 78, 81, 124, 137, 163, 166, 172, 177) [variant of The Red Fragment]: fragmented_beginning/echoes_beneath_the_waves#w20occ79, fragmented_beginning/echoes_beneath_the_waves#w20occ121, fragmented_beginning/echoes_beneath_the_waves#w20occ131, fragmented_beginning/echoes_beneath_the_waves#w20occ132, fragmented_beginning/echoes_beneath_the_waves#w20occ202, fragmented_beginning/echoes_beneath_the_waves#w20occ218 …
+- **volcanic fields** ×2 (lines 54, 55): fragmented_beginning/echoes_beneath_the_waves#w1511, fragmented_beginning/echoes_beneath_the_waves#w1511occ2
+- **volcanic caldera** ×1 (lines 56): fragmented_beginning/echoes_beneath_the_waves#w1511occ3
+- **great shifting of lands** ×1 (lines 56): fragmented_beginning/echoes_beneath_the_waves#w261
+- **heartbeat** ×4 (lines 57, 148, 163, 174): fragmented_beginning/echoes_beneath_the_waves#w1450, fragmented_beginning/echoes_beneath_the_waves#w1450occ2, fragmented_beginning/echoes_beneath_the_waves#w1450occ3, fragmented_beginning/echoes_beneath_the_waves#w1450occ4
+- **pack** ×9 (lines 58, 64, 81, 110, 137, 163, 164, 193, 201): fragmented_beginning/echoes_beneath_the_waves#w4497, fragmented_beginning/echoes_beneath_the_waves#w4497occ2, fragmented_beginning/echoes_beneath_the_waves#w4497occ3, fragmented_beginning/echoes_beneath_the_waves#w4497occ4, fragmented_beginning/echoes_beneath_the_waves#w4497occ5, fragmented_beginning/echoes_beneath_the_waves#w4497occ6 …
+- **flesh** ×6 (lines 59, 140, 155, 165, 167, 172): fragmented_beginning/echoes_beneath_the_waves#w790, fragmented_beginning/echoes_beneath_the_waves#w790occ2, fragmented_beginning/echoes_beneath_the_waves#w790occ3, fragmented_beginning/echoes_beneath_the_waves#w790occ4, fragmented_beginning/echoes_beneath_the_waves#w790occ5, fragmented_beginning/echoes_beneath_the_waves#w790occ6
+- **Coastal Depths** ×1 (lines 60) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w4163
+- **allies** ×4 (lines 61, 97, 102, 179): fragmented_beginning/echoes_beneath_the_waves#w4073, fragmented_beginning/echoes_beneath_the_waves#w4073occ2, fragmented_beginning/echoes_beneath_the_waves#w4073occ3, fragmented_beginning/echoes_beneath_the_waves#w4073occ4
+- **desert predators** ×1 (lines 61): fragmented_beginning/echoes_beneath_the_waves#w1508occ5
+- **waters** ×3 (lines 62, 65, 228): fragmented_beginning/echoes_beneath_the_waves#w2741, fragmented_beginning/echoes_beneath_the_waves#w2741occ2, fragmented_beginning/echoes_beneath_the_waves#w2741occ3
+- **cliff** ×3 (lines 62, 125, 130): fragmented_beginning/echoes_beneath_the_waves#w624, fragmented_beginning/echoes_beneath_the_waves#w624occ2, fragmented_beginning/echoes_beneath_the_waves#w624occ3
+- **the sea** ×7 (lines 62, 71, 115, 118, 181, 190, 222): fragmented_beginning/echoes_beneath_the_waves#w20occ97, fragmented_beginning/echoes_beneath_the_waves#w20occ120, fragmented_beginning/echoes_beneath_the_waves#w20occ182, fragmented_beginning/echoes_beneath_the_waves#w20occ193, fragmented_beginning/echoes_beneath_the_waves#w20occ301, fragmented_beginning/echoes_beneath_the_waves#w20occ319 …
+- **sea** ×7 (lines 62, 71, 115, 118, 181, 190, 235): fragmented_beginning/echoes_beneath_the_waves#w462, fragmented_beginning/echoes_beneath_the_waves#w462occ2, fragmented_beginning/echoes_beneath_the_waves#w462occ3, fragmented_beginning/echoes_beneath_the_waves#w462occ4, fragmented_beginning/echoes_beneath_the_waves#w462occ5, fragmented_beginning/echoes_beneath_the_waves#w462occ6 …
+- **Brajor territories** ×1 (lines 62): fragmented_beginning/echoes_beneath_the_waves#w4467occ2
+- **coast** ×2 (lines 62, 70): fragmented_beginning/echoes_beneath_the_waves#w1667, fragmented_beginning/echoes_beneath_the_waves#w1667occ2
+- **coastal path** ×1 (lines 63): fragmented_beginning/echoes_beneath_the_waves#w458occ3
+- **Brajor** ×20 (lines 63, 70, 106, 108, 118, 122, 129, 133, 135, 138, 142, 146, 150, 155, 159, 162, 181, 188, 198) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w4467occ3, fragmented_beginning/echoes_beneath_the_waves#w4467occ4, fragmented_beginning/echoes_beneath_the_waves#w4467occ7, fragmented_beginning/echoes_beneath_the_waves#w4467occ8, fragmented_beginning/echoes_beneath_the_waves#w4467occ9, fragmented_beginning/echoes_beneath_the_waves#w4467occ10 …
+- **land-dwellers** ×4 (lines 63, 190, 199, 225): fragmented_beginning/echoes_beneath_the_waves#w460, fragmented_beginning/echoes_beneath_the_waves#w460occ2, fragmented_beginning/echoes_beneath_the_waves#w460occ4, fragmented_beginning/echoes_beneath_the_waves#w460occ6
+- **confidence** ×2 (lines 64, 181): fragmented_beginning/echoes_beneath_the_waves#w2108, fragmented_beginning/echoes_beneath_the_waves#w2108occ2
+- **coastal beings** ×1 (lines 65): fragmented_beginning/echoes_beneath_the_waves#w458occ4
+- **edge of Dregan territory** ×1 (lines 66): fragmented_beginning/echoes_beneath_the_waves#w561occ3
+- **ritual** ×1 (lines 66): fragmented_beginning/echoes_beneath_the_waves#w4089
+- **ash** ×1 (lines 66): fragmented_beginning/echoes_beneath_the_waves#w447
+- **mark of safe passage** ×1 (lines 67): fragmented_beginning/echoes_beneath_the_waves#w1075
+- **rocky badlands** ×1 (lines 68): fragmented_beginning/echoes_beneath_the_waves#w10361
+- **scrubland** ×1 (lines 68): fragmented_beginning/echoes_beneath_the_waves#w10596
+- **ocean** ×6 (lines 69, 177, 194, 197, 222): fragmented_beginning/echoes_beneath_the_waves#w1255, fragmented_beginning/echoes_beneath_the_waves#w1255occ2, fragmented_beginning/echoes_beneath_the_waves#w1255occ3, fragmented_beginning/echoes_beneath_the_waves#w1255occ4, fragmented_beginning/echoes_beneath_the_waves#w1255occ5, fragmented_beginning/echoes_beneath_the_waves#w1255occ6
+- **glittering expanse** ×1 (lines 69): fragmented_beginning/echoes_beneath_the_waves#w12705
+- **horizon** ×1 (lines 69): fragmented_beginning/echoes_beneath_the_waves#w1613
+- **Sighing Cliffs** ×6 (lines 70, 107, 109, 114, 115, 152) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18848, fragmented_beginning/echoes_beneath_the_waves#w18848occ2, fragmented_beginning/echoes_beneath_the_waves#w18848occ3, fragmented_beginning/echoes_beneath_the_waves#w18848occ4, fragmented_beginning/echoes_beneath_the_waves#w18848occ5, fragmented_beginning/echoes_beneath_the_waves#w18848occ6
+- **journey** ×5 (lines 70, 77, 83, 109, 191): fragmented_beginning/echoes_beneath_the_waves#w2275, fragmented_beginning/echoes_beneath_the_waves#w2275occ2, fragmented_beginning/echoes_beneath_the_waves#w2275occ3, fragmented_beginning/echoes_beneath_the_waves#w2275occ4, fragmented_beginning/echoes_beneath_the_waves#w2275occ5
+- **his weapon** ×5 (lines 72, 91, 139, 143, 148): fragmented_beginning/echoes_beneath_the_waves#w136occ41, fragmented_beginning/echoes_beneath_the_waves#w136occ50, fragmented_beginning/echoes_beneath_the_waves#w136occ63, fragmented_beginning/echoes_beneath_the_waves#w136occ64, fragmented_beginning/echoes_beneath_the_waves#w136occ68
+- **weapon** ×6 (lines 72, 77, 91, 139, 143, 148): fragmented_beginning/echoes_beneath_the_waves#w3144, fragmented_beginning/echoes_beneath_the_waves#w3144occ2, fragmented_beginning/echoes_beneath_the_waves#w3144occ3, fragmented_beginning/echoes_beneath_the_waves#w3144occ4, fragmented_beginning/echoes_beneath_the_waves#w3144occ5, fragmented_beginning/echoes_beneath_the_waves#w3144occ6
+- **Onyx's ears** ×1 (lines 73): fragmented_beginning/echoes_beneath_the_waves#w18349occ2
+- **a portal** ×1 (lines 74): fragmented_beginning/echoes_beneath_the_waves#w27occ29
+- **Two figures** ×1 (lines 74): fragmented_beginning/echoes_beneath_the_waves#w215
+- **a man** ×1 (lines 74): fragmented_beginning/echoes_beneath_the_waves#w27occ30
+- **glowing sunburst patterns** ×1 (lines 74): fragmented_beginning/echoes_beneath_the_waves#w1837
+- **a woman** ×2 (lines 74, 237): fragmented_beginning/echoes_beneath_the_waves#w27occ31, fragmented_beginning/echoes_beneath_the_waves#w27occ92
+- **shadow-light magic** ×4 (lines 74, 95, 100, 147): fragmented_beginning/echoes_beneath_the_waves#w799occ3, fragmented_beginning/echoes_beneath_the_waves#w799occ5, fragmented_beginning/echoes_beneath_the_waves#w799occ6, fragmented_beginning/echoes_beneath_the_waves#w799occ14
+- **his face** ×1 (lines 75): fragmented_beginning/echoes_beneath_the_waves#w136occ42
+- **Keen** ×3 (lines 75, 88, 104) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w6613, fragmented_beginning/echoes_beneath_the_waves#w6613occ2, fragmented_beginning/echoes_beneath_the_waves#w6613occ3
+- **battle** ×7 (lines 76, 124, 130, 150, 152, 187, 188): fragmented_beginning/echoes_beneath_the_waves#w5483, fragmented_beginning/echoes_beneath_the_waves#w5483occ2, fragmented_beginning/echoes_beneath_the_waves#w5483occ3, fragmented_beginning/echoes_beneath_the_waves#w5483occ4, fragmented_beginning/echoes_beneath_the_waves#w5483occ5, fragmented_beginning/echoes_beneath_the_waves#w5483occ6 …
+- **his own weapon** ×1 (lines 77): fragmented_beginning/echoes_beneath_the_waves#w136occ43
+- **a charred figure** ×1 (lines 81): fragmented_beginning/echoes_beneath_the_waves#w27occ33
+- **eyes that seemed to contain galaxies** ×1 (lines 81): fragmented_beginning/echoes_beneath_the_waves#w1180occ3
+- **the Dragon Mail fragments** ×1 (lines 82): fragmented_beginning/echoes_beneath_the_waves#w20occ135
+- **Trust** ×2 (lines 84, 112): fragmented_beginning/echoes_beneath_the_waves#w2038, fragmented_beginning/echoes_beneath_the_waves#w2038occ2
+- **the Fifth Coming** ×2 (lines 84, 242): fragmented_beginning/echoes_beneath_the_waves#w20occ140, fragmented_beginning/echoes_beneath_the_waves#w20occ415
+- **his sanctuary** ×1 (lines 87): fragmented_beginning/echoes_beneath_the_waves#w136occ48
+- **the Moon Kingdom's heir** ×1 (lines 89): fragmented_beginning/echoes_beneath_the_waves#w20occ152
+- **the applicator** ×2 (lines 89, 233): fragmented_beginning/echoes_beneath_the_waves#w20occ153, fragmented_beginning/echoes_beneath_the_waves#w20occ398
+- **Enheduanna** ×3 (lines 90, 238, 242) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w15973, fragmented_beginning/echoes_beneath_the_waves#w15973occ2, fragmented_beginning/echoes_beneath_the_waves#w15973occ3
+- **the Starbound Queen** ×1 (lines 90): fragmented_beginning/echoes_beneath_the_waves#w20occ155
+- **ancient legends** ×1 (lines 91): fragmented_beginning/echoes_beneath_the_waves#w821occ7
+- **the world** ×1 (lines 92): fragmented_beginning/echoes_beneath_the_waves#w20occ157
+- **solar energies** ×2 (lines 94, 99): fragmented_beginning/echoes_beneath_the_waves#w3083, fragmented_beginning/echoes_beneath_the_waves#w3083occ2
+- **deep-water pressures** ×2 (lines 94, 99): fragmented_beginning/echoes_beneath_the_waves#w494, fragmented_beginning/echoes_beneath_the_waves#w494occ2
+- **the Blue Fragment** ×8 (lines 94, 99, 106, 134, 150, 178, 197, 207) [variant of The Blue Fragment]: fragmented_beginning/echoes_beneath_the_waves#w20occ159, fragmented_beginning/echoes_beneath_the_waves#w20occ164, fragmented_beginning/echoes_beneath_the_waves#w20occ169, fragmented_beginning/echoes_beneath_the_waves#w20occ214, fragmented_beginning/echoes_beneath_the_waves#w20occ236, fragmented_beginning/echoes_beneath_the_waves#w20occ294 …
+- **Blue** ×14 (lines 94, 99, 106, 134, 175, 178, 182, 183, 197, 201, 221, 235, 244, 246) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w7953occ3, fragmented_beginning/echoes_beneath_the_waves#w7953occ4, fragmented_beginning/echoes_beneath_the_waves#w7953occ5, fragmented_beginning/echoes_beneath_the_waves#w7953occ6, fragmented_beginning/echoes_beneath_the_waves#w7953occ8, fragmented_beginning/echoes_beneath_the_waves#w7953occ9 …
+- **Brajor's underwater domains** ×2 (lines 94, 99): fragmented_beginning/echoes_beneath_the_waves#w4467occ5, fragmented_beginning/echoes_beneath_the_waves#w4467occ6
+- **My mother** ×2 (lines 98, 103): fragmented_beginning/echoes_beneath_the_waves#w3848, fragmented_beginning/echoes_beneath_the_waves#w3848occ2
+- **the Sighing Cliffs** ×2 (lines 107, 115): fragmented_beginning/echoes_beneath_the_waves#w20occ171, fragmented_beginning/echoes_beneath_the_waves#w20occ180
+- **The Abyssal Grotto** ×2 (lines 107, 192) [variant of the Abyssal Grotto]: fragmented_beginning/echoes_beneath_the_waves#w10occ60, fragmented_beginning/echoes_beneath_the_waves#w10occ116
+- **Abyssal Grotto** ×7 (lines 107, 120, 183, 189, 192, 196, 217) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w4967, fragmented_beginning/echoes_beneath_the_waves#w4967occ2, fragmented_beginning/echoes_beneath_the_waves#w4967occ3, fragmented_beginning/echoes_beneath_the_waves#w4967occ4, fragmented_beginning/echoes_beneath_the_waves#w4967occ5, fragmented_beginning/echoes_beneath_the_waves#w4967occ6 …
+- **his weapons** ×1 (lines 109): fragmented_beginning/echoes_beneath_the_waves#w136occ54
+- **the dying fire** ×1 (lines 110): fragmented_beginning/echoes_beneath_the_waves#w20occ174
+- **Whatever** ×1 (lines 113): fragmented_beginning/echoes_beneath_the_waves#w5115
+- **The Assault on the Sighing Cliffs** ×1 (lines 114): fragmented_beginning/echoes_beneath_the_waves#w10occ63
+- **the Sighing** ×2 (lines 114, 152): fragmented_beginning/echoes_beneath_the_waves#w20occ179, fragmented_beginning/echoes_beneath_the_waves#w20occ243
+- **the wind** ×1 (lines 115): fragmented_beginning/echoes_beneath_the_waves#w20occ183
+- **the coastline** ×1 (lines 116): fragmented_beginning/echoes_beneath_the_waves#w20occ186
+- **The reptilian invasion** ×1 (lines 117): fragmented_beginning/echoes_beneath_the_waves#w10occ65
+- **The Brajor** ×9 (lines 118, 122, 142, 162, 181, 184, 188, 191) [variant of the Brajor]: fragmented_beginning/echoes_beneath_the_waves#w10occ66, fragmented_beginning/echoes_beneath_the_waves#w10occ67, fragmented_beginning/echoes_beneath_the_waves#w10occ76, fragmented_beginning/echoes_beneath_the_waves#w10occ87, fragmented_beginning/echoes_beneath_the_waves#w10occ103, fragmented_beginning/echoes_beneath_the_waves#w10occ105 …
+- **the Applicators** ×1 (lines 119): fragmented_beginning/echoes_beneath_the_waves#w20occ195
+- **the reptilians** ×1 (lines 120): fragmented_beginning/echoes_beneath_the_waves#w20occ196
+- **the Abyssal Grotto** ×5 (lines 120, 183, 189, 196, 217) [variant of The Abyssal Grotto]: fragmented_beginning/echoes_beneath_the_waves#w20occ197, fragmented_beginning/echoes_beneath_the_waves#w20occ303, fragmented_beginning/echoes_beneath_the_waves#w20occ318, fragmented_beginning/echoes_beneath_the_waves#w20occ331, fragmented_beginning/echoes_beneath_the_waves#w20occ367
+- **reach** ×3 (lines 120, 161, 179): fragmented_beginning/echoes_beneath_the_waves#w1938, fragmented_beginning/echoes_beneath_the_waves#w1938occ2, fragmented_beginning/echoes_beneath_the_waves#w1938occ3
+- **barriers** ×3 (lines 123, 147, 159): fragmented_beginning/echoes_beneath_the_waves#w3608, fragmented_beginning/echoes_beneath_the_waves#w3608occ2, fragmented_beginning/echoes_beneath_the_waves#w3608occ3
+- **The ancient texts** ×1 (lines 129): fragmented_beginning/echoes_beneath_the_waves#w10occ70
+- **the cliff edge** ×1 (lines 130): fragmented_beginning/echoes_beneath_the_waves#w20occ207
+- **the battle** ×2 (lines 130, 150): fragmented_beginning/echoes_beneath_the_waves#w20occ208, fragmented_beginning/echoes_beneath_the_waves#w20occ235
+- **The descent** ×3 (lines 133, 215, 217): fragmented_beginning/echoes_beneath_the_waves#w10occ71, fragmented_beginning/echoes_beneath_the_waves#w10occ130, fragmented_beginning/echoes_beneath_the_waves#w10occ132
+- **the Brajor defensive line** ×1 (lines 133): fragmented_beginning/echoes_beneath_the_waves#w20occ212
+- **spear** ×3 (lines 136, 144, 157): fragmented_beginning/echoes_beneath_the_waves#w3616, fragmented_beginning/echoes_beneath_the_waves#w3616occ2, fragmented_beginning/echoes_beneath_the_waves#w3616occ3
+- **The Brajor leader** ×1 (lines 138): fragmented_beginning/echoes_beneath_the_waves#w10occ72
+- **the gills** ×1 (lines 138): fragmented_beginning/echoes_beneath_the_waves#w20occ219
+- **The Blood of Balance** ×2 (lines 139, 200): fragmented_beginning/echoes_beneath_the_waves#w10occ73, fragmented_beginning/echoes_beneath_the_waves#w10occ119
+- **Hydra** ×13 (lines 141, 143, 158, 160, 165, 167, 168, 172, 173, 177, 180, 185, 186) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18880, fragmented_beginning/echoes_beneath_the_waves#w18880occ2, fragmented_beginning/echoes_beneath_the_waves#w18880occ6, fragmented_beginning/echoes_beneath_the_waves#w18880occ7, fragmented_beginning/echoes_beneath_the_waves#w18880occ8, fragmented_beginning/echoes_beneath_the_waves#w18880occ9 …
+- **blade** ×6 (lines 143, 148, 156, 158, 172, 187): fragmented_beginning/echoes_beneath_the_waves#w4553, fragmented_beginning/echoes_beneath_the_waves#w4553occ2, fragmented_beginning/echoes_beneath_the_waves#w4553occ3, fragmented_beginning/echoes_beneath_the_waves#w4553occ4, fragmented_beginning/echoes_beneath_the_waves#w4553occ5, fragmented_beginning/echoes_beneath_the_waves#w4553occ6
+- **Solar energy** ×1 (lines 144) [variant of solar energy]: fragmented_beginning/echoes_beneath_the_waves#w17116
+- **central mass** ×4 (lines 145, 162, 169, 172): fragmented_beginning/echoes_beneath_the_waves#w2636occ4, fragmented_beginning/echoes_beneath_the_waves#w2636occ6, fragmented_beginning/echoes_beneath_the_waves#w2636occ7, fragmented_beginning/echoes_beneath_the_waves#w2636occ8
+- **Hydra Servitor** ×4 (lines 146, 151, 155, 178) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18880occ3, fragmented_beginning/echoes_beneath_the_waves#w18880occ4, fragmented_beginning/echoes_beneath_the_waves#w18880occ5, fragmented_beginning/echoes_beneath_the_waves#w18880occ15
+- **Acid** ×2 (lines 146, 169) [variant of acid]: fragmented_beginning/echoes_beneath_the_waves#w18884, fragmented_beginning/echoes_beneath_the_waves#w18884occ2
+- **stone cliffs** ×1 (lines 146): fragmented_beginning/echoes_beneath_the_waves#w340occ2
+- **acid** ×4 (lines 147, 155, 156, 171) [variant of Acid]: fragmented_beginning/echoes_beneath_the_waves#w12888, fragmented_beginning/echoes_beneath_the_waves#w12888occ2, fragmented_beginning/echoes_beneath_the_waves#w12888occ3, fragmented_beginning/echoes_beneath_the_waves#w12888occ5
+- **Fury of the Tides** ×1 (lines 154): fragmented_beginning/echoes_beneath_the_waves#w11756
+- **fangs** ×1 (lines 155): fragmented_beginning/echoes_beneath_the_waves#w16507
+- **central body** ×1 (lines 155): fragmented_beginning/echoes_beneath_the_waves#w2636occ5
+- **core** ×4 (lines 155, 157, 161, 178): fragmented_beginning/echoes_beneath_the_waves#w104, fragmented_beginning/echoes_beneath_the_waves#w104occ2, fragmented_beginning/echoes_beneath_the_waves#w104occ3, fragmented_beginning/echoes_beneath_the_waves#w104occ4
+- **applicator technology** ×1 (lines 155): fragmented_beginning/echoes_beneath_the_waves#w10896occ2
+- **scale** ×1 (lines 155): fragmented_beginning/echoes_beneath_the_waves#w2729
+- **solar energy** ×6 (lines 157, 160, 171, 190, 213, 218) [variant of Solar energy]: fragmented_beginning/echoes_beneath_the_waves#w3083occ5, fragmented_beginning/echoes_beneath_the_waves#w3083occ6, fragmented_beginning/echoes_beneath_the_waves#w3083occ8, fragmented_beginning/echoes_beneath_the_waves#w3083occ9, fragmented_beginning/echoes_beneath_the_waves#w3083occ10, fragmented_beginning/echoes_beneath_the_waves#w3083occ11
+- **shadow-light constructs** ×1 (lines 159): fragmented_beginning/echoes_beneath_the_waves#w799occ15
+- **acid spray** ×1 (lines 159): fragmented_beginning/echoes_beneath_the_waves#w12888occ4
+- **attacks** ×2 (lines 159, 178): fragmented_beginning/echoes_beneath_the_waves#w3610, fragmented_beginning/echoes_beneath_the_waves#w3610occ2
+- **scales** ×4 (lines 160, 202, 230): fragmented_beginning/echoes_beneath_the_waves#w3225, fragmented_beginning/echoes_beneath_the_waves#w3225occ2, fragmented_beginning/echoes_beneath_the_waves#w3225occ3, fragmented_beginning/echoes_beneath_the_waves#w3225occ4
+- **defense systems** ×1 (lines 162): fragmented_beginning/echoes_beneath_the_waves#w2083
+- **Blood of Balance** ×2 (lines 162, 200): fragmented_beginning/echoes_beneath_the_waves#w7258occ17, fragmented_beginning/echoes_beneath_the_waves#w7258occ20
+- **solar barrage** ×1 (lines 165): fragmented_beginning/echoes_beneath_the_waves#w3083occ7
+- **blinding flash** ×1 (lines 165): fragmented_beginning/echoes_beneath_the_waves#w4848
+- **spikes** ×1 (lines 165): fragmented_beginning/echoes_beneath_the_waves#w11926
+- **limbs** ×1 (lines 165): fragmented_beginning/echoes_beneath_the_waves#w1319
+- **heart** ×6 (lines 167, 172, 174, 192, 248) [variant of Heart]: fragmented_beginning/echoes_beneath_the_waves#w1922, fragmented_beginning/echoes_beneath_the_waves#w1922occ2, fragmented_beginning/echoes_beneath_the_waves#w1922occ3, fragmented_beginning/echoes_beneath_the_waves#w1922occ4, fragmented_beginning/echoes_beneath_the_waves#w1922occ5, fragmented_beginning/echoes_beneath_the_waves#w1922occ6
+- **umbrella-like shield** ×1 (lines 171): fragmented_beginning/echoes_beneath_the_waves#w18894
+- **prism effect** ×1 (lines 171): fragmented_beginning/echoes_beneath_the_waves#w12881
+- **rainbow pattern** ×1 (lines 171): fragmented_beginning/echoes_beneath_the_waves#w1949
+- **deadly light** ×1 (lines 171): fragmented_beginning/echoes_beneath_the_waves#w4903occ4
+- **blood-infused blade** ×1 (lines 172): fragmented_beginning/echoes_beneath_the_waves#w3611occ14
+- **armored flesh** ×1 (lines 172): fragmented_beginning/echoes_beneath_the_waves#w9031
+- **something that pulsed** ×1 (lines 174): fragmented_beginning/echoes_beneath_the_waves#w128occ4
+- **Hydra's heart** ×1 (lines 174): fragmented_beginning/echoes_beneath_the_waves#w18880occ13
+- **something else embedded within the muscle** ×1 (lines 174): fragmented_beginning/echoes_beneath_the_waves#w128occ5
+- **something hard and smooth and familiar** ×1 (lines 174): fragmented_beginning/echoes_beneath_the_waves#w128occ6
+- **a newly liberated piece of metal** ×1 (lines 177): fragmented_beginning/echoes_beneath_the_waves#w27occ63
+- **deep blue like the ocean depths** ×1 (lines 177): fragmented_beginning/echoes_beneath_the_waves#w494occ4
+- **dripping with the creature's ichor** ×1 (lines 177): fragmented_beginning/echoes_beneath_the_waves#w1170
+- **regenerative abilities** ×1 (lines 178): fragmented_beginning/echoes_beneath_the_waves#w18213
+- **lashing out randomly** ×1 (lines 178): fragmented_beginning/echoes_beneath_the_waves#w7539
+- **turning on each other** ×1 (lines 178): fragmented_beginning/echoes_beneath_the_waves#w1373occ2
+- **death throes** ×1 (lines 178): fragmented_beginning/echoes_beneath_the_waves#w2988occ2
+- **dissolving into a caustic slurry** ×1 (lines 180): fragmented_beginning/echoes_beneath_the_waves#w1143occ2
+- **hissed and bubbled on the sand** ×1 (lines 180): fragmented_beginning/echoes_beneath_the_waves#w4803occ2
+- **smaller servitors** ×2 (lines 180, 187): fragmented_beginning/echoes_beneath_the_waves#w1430occ4, fragmented_beginning/echoes_beneath_the_waves#w1430occ5
+- **movements** ×1 (lines 180): fragmented_beginning/echoes_beneath_the_waves#w477
+- **erratic and uncoordinated** ×1 (lines 180): fragmented_beginning/echoes_beneath_the_waves#w11519
+- **pressed the attack** ×1 (lines 181): fragmented_beginning/echoes_beneath_the_waves#w952
+- **invaders** ×1 (lines 181): fragmented_beginning/echoes_beneath_the_waves#w3562
+- **Fire** ×1 (lines 182) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w5514
+- **Water** ×2 (lines 182, 194) [capitalised mid-sentence, variant of water]: fragmented_beginning/echoes_beneath_the_waves#w208, fragmented_beginning/echoes_beneath_the_waves#w208occ2
+- **tingle of power** ×1 (lines 182): fragmented_beginning/echoes_beneath_the_waves#w17528
+- **Brajor leader** ×3 (lines 184, 188, 191): fragmented_beginning/echoes_beneath_the_waves#w4467occ23, fragmented_beginning/echoes_beneath_the_waves#w4467occ24, fragmented_beginning/echoes_beneath_the_waves#w4467occ27
+- **amphibious features** ×1 (lines 184): fragmented_beginning/echoes_beneath_the_waves#w18873occ2
+- **grotto** ×1 (lines 185): fragmented_beginning/echoes_beneath_the_waves#w18902
+- **sacred guardian** ×1 (lines 185): fragmented_beginning/echoes_beneath_the_waves#w2875occ2
+- **thieves** ×1 (lines 185): fragmented_beginning/echoes_beneath_the_waves#w9108
+- **abomination** ×1 (lines 185): fragmented_beginning/echoes_beneath_the_waves#w18903
+- **connection to water** ×1 (lines 186): fragmented_beginning/echoes_beneath_the_waves#w302occ3
+- **creature's abilities** ×1 (lines 186): fragmented_beginning/echoes_beneath_the_waves#w563occ9
+- **Council of Tides** ×1 (lines 188): fragmented_beginning/echoes_beneath_the_waves#w3088
+- **Depths of the Abyssal Grotto** ×1 (lines 189): fragmented_beginning/echoes_beneath_the_waves#w18320occ2
+- **underwater passage** ×1 (lines 190): fragmented_beginning/echoes_beneath_the_waves#w4998occ6
+- **protective bubbles** ×3 (lines 190, 217, 224): fragmented_beginning/echoes_beneath_the_waves#w6053, fragmented_beginning/echoes_beneath_the_waves#w6053occ3, fragmented_beginning/echoes_beneath_the_waves#w6053occ4
+- **breathe** ×2 (lines 190, 224): fragmented_beginning/echoes_beneath_the_waves#w6755, fragmented_beginning/echoes_beneath_the_waves#w6755occ2
+- **speak normally** ×1 (lines 190): fragmented_beginning/echoes_beneath_the_waves#w644occ2
+- **Brajor guards** ×1 (lines 190): fragmented_beginning/echoes_beneath_the_waves#w4467occ26
+- **Korvus Tidecaller** ×1 (lines 191) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18905
+- **network of tunnels** ×1 (lines 191): fragmented_beginning/echoes_beneath_the_waves#w2800occ2
+- **twisted deeper beneath the cliffs** ×1 (lines 191): fragmented_beginning/echoes_beneath_the_waves#w4034
+- **Bioluminescent corals** ×1 (lines 191): fragmented_beginning/echoes_beneath_the_waves#w7375
+- **ethereal blue glow** ×1 (lines 191): fragmented_beginning/echoes_beneath_the_waves#w191
+- **dreamlike** ×1 (lines 191): fragmented_beginning/echoes_beneath_the_waves#w4325
+- **Korvus** ×12 (lines 192, 194, 197, 198, 199, 200, 219, 223, 225, 227, 241, 246) [capitalised mid-sentence, ?]: fragmented_beginning/echoes_beneath_the_waves#w18905occ2, fragmented_beginning/echoes_beneath_the_waves#w18905occ3, fragmented_beginning/echoes_beneath_the_waves#w18905occ4, fragmented_beginning/echoes_beneath_the_waves#w18905occ5, fragmented_beginning/echoes_beneath_the_waves#w18905occ6, fragmented_beginning/echoes_beneath_the_waves#w18905occ7 …
+- **veil between realms** ×1 (lines 192): fragmented_beginning/echoes_beneath_the_waves#w10260
+- **memories of the deep** ×1 (lines 192) [variant of Memories of the deep]: fragmented_beginning/echoes_beneath_the_waves#w542occ4
+- **Memories of the deep** ×1 (lines 193) [variant of memories of the deep]: fragmented_beginning/echoes_beneath_the_waves#w10339
+- **fragments pulsing** ×1 (lines 193): fragmented_beginning/echoes_beneath_the_waves#w1950occ13
+- **land forgets** ×1 (lines 194): fragmented_beginning/echoes_beneath_the_waves#w460occ3
+- **echoes** ×2 (lines 194, 251): fragmented_beginning/echoes_beneath_the_waves#w2400occ2, fragmented_beginning/echoes_beneath_the_waves#w2400occ3
+- **coral cathedrals** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w1390occ2
+- **spiral architecture** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w1906
+- **human mind** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w5447
+- **living walls** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w470occ2
+- **walls** ×4 (lines 195, 196, 203, 217): fragmented_beginning/echoes_beneath_the_waves#w1114, fragmented_beginning/echoes_beneath_the_waves#w1114occ2, fragmented_beginning/echoes_beneath_the_waves#w1114occ3, fragmented_beginning/echoes_beneath_the_waves#w1114occ4
+- **sea anemones** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w462occ7
+- **hidden passages** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w2715occ2
+- **vast caverns** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w2181occ2
+- **schools of luminescent fish** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w18907
+- **synchronized patterns** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w7856occ2
+- **living constellations** ×1 (lines 195): fragmented_beginning/echoes_beneath_the_waves#w470occ3
+- **massive spherical chamber** ×1 (lines 196): fragmented_beginning/echoes_beneath_the_waves#w420occ3
+- **crystals** ×2 (lines 196, 203): fragmented_beginning/echoes_beneath_the_waves#w6263, fragmented_beginning/echoes_beneath_the_waves#w6263occ2
+- **bioluminescent light** ×1 (lines 196): fragmented_beginning/echoes_beneath_the_waves#w1720occ2
+- **throne** ×3 (lines 196, 198, 207): fragmented_beginning/echoes_beneath_the_waves#w5637, fragmented_beginning/echoes_beneath_the_waves#w5637occ2, fragmented_beginning/echoes_beneath_the_waves#w5637occ3
+- **spiraling shells** ×1 (lines 196): fragmented_beginning/echoes_beneath_the_waves#w1945
+- **empty** ×1 (lines 196): fragmented_beginning/echoes_beneath_the_waves#w6677
+- **slightly damaged** ×1 (lines 196): fragmented_beginning/echoes_beneath_the_waves#w2860occ4
+- **Guardian's Seat** ×1 (lines 197): fragmented_beginning/echoes_beneath_the_waves#w9134
+- **Koral Deepchanter** ×1 (lines 197) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w18908
+- **seven generations** ×1 (lines 197): fragmented_beginning/echoes_beneath_the_waves#w2006
+- **protecting** ×1 (lines 197): fragmented_beginning/echoes_beneath_the_waves#w3344
+- **communing** ×1 (lines 197): fragmented_beginning/echoes_beneath_the_waves#w5866
+- **council of elder Brajor** ×1 (lines 198): fragmented_beginning/echoes_beneath_the_waves#w2785
+- **semicircle** ×1 (lines 198): fragmented_beginning/echoes_beneath_the_waves#w1417
+- **empty throne** ×1 (lines 198): fragmented_beginning/echoes_beneath_the_waves#w6677occ2
+- **one of them** ×2 (lines 199, 200): fragmented_beginning/echoes_beneath_the_waves#w556occ6, fragmented_beginning/echoes_beneath_the_waves#w556occ7
+- **voice bubbling through the water** ×1 (lines 199): fragmented_beginning/echoes_beneath_the_waves#w1472occ5
+- **Thang's protective magic** ×1 (lines 199): fragmented_beginning/echoes_beneath_the_waves#w17125occ35
+- **High Elder** ×6 (lines 200, 205, 207, 209, 212, 215) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w11187, fragmented_beginning/echoes_beneath_the_waves#w11187occ2, fragmented_beginning/echoes_beneath_the_waves#w11187occ3, fragmented_beginning/echoes_beneath_the_waves#w11187occ4, fragmented_beginning/echoes_beneath_the_waves#w11187occ5, fragmented_beginning/echoes_beneath_the_waves#w11187occ6
+- **Red and Blue Fragments** ×1 (lines 201): fragmented_beginning/echoes_beneath_the_waves#w3506occ21
+- **warmer** ×2 (lines 201, 221): fragmented_beginning/echoes_beneath_the_waves#w9268, fragmented_beginning/echoes_beneath_the_waves#w9268occ2
+- **Grotto's energy** ×1 (lines 201): fragmented_beginning/echoes_beneath_the_waves#w4968occ9
+- **Show us** ×1 (lines 202): fragmented_beginning/echoes_beneath_the_waves#w1932occ2
+- **Grotto's main chamber** ×1 (lines 203): fragmented_beginning/echoes_beneath_the_waves#w4968occ10
+- **ancient eyes** ×1 (lines 205): fragmented_beginning/echoes_beneath_the_waves#w821occ14
+- **damaged throne** ×1 (lines 207): fragmented_beginning/echoes_beneath_the_waves#w4366occ7
+- **councilors** ×1 (lines 209): fragmented_beginning/echoes_beneath_the_waves#w18911
+- **Memory Pool** ×7 (lines 210, 214, 216, 223, 228, 235, 239) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w5210, fragmented_beginning/echoes_beneath_the_waves#w5210occ2, fragmented_beginning/echoes_beneath_the_waves#w5210occ3, fragmented_beginning/echoes_beneath_the_waves#w5210occ4, fragmented_beginning/echoes_beneath_the_waves#w5210occ5, fragmented_beginning/echoes_beneath_the_waves#w5210occ6 …
+- **trench** ×2 (lines 210, 217): fragmented_beginning/echoes_beneath_the_waves#w4551, fragmented_beginning/echoes_beneath_the_waves#w4551occ2
+- **pressure** ×4 (lines 212, 217, 221, 224): fragmented_beginning/echoes_beneath_the_waves#w527, fragmented_beginning/echoes_beneath_the_waves#w527occ2, fragmented_beginning/echoes_beneath_the_waves#w527occ3, fragmented_beginning/echoes_beneath_the_waves#w527occ4
+- **Magic of Tides** ×4 (lines 212, 219, 225, 247): fragmented_beginning/echoes_beneath_the_waves#w5811, fragmented_beginning/echoes_beneath_the_waves#w5811occ2, fragmented_beginning/echoes_beneath_the_waves#w5811occ3, fragmented_beginning/echoes_beneath_the_waves#w5811occ4
+- **warrior's instinct** ×1 (lines 213): fragmented_beginning/echoes_beneath_the_waves#w4326occ7
+- **creatures** ×1 (lines 221): fragmented_beginning/echoes_beneath_the_waves#w1436
+- **eyeless** ×1 (lines 221): fragmented_beginning/echoes_beneath_the_waves#w18916
+- **pale** ×1 (lines 221): fragmented_beginning/echoes_beneath_the_waves#w4951
+- **sea floor** ×1 (lines 222): fragmented_beginning/echoes_beneath_the_waves#w462occ8
+- **volcanic glass** ×1 (lines 222): fragmented_beginning/echoes_beneath_the_waves#w1511occ4
+- **seawater** ×1 (lines 222): fragmented_beginning/echoes_beneath_the_waves#w1586
+- **First Tide** ×1 (lines 223) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w1678
+- **Last Flame** ×1 (lines 223) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w6162
+- **great serpent** ×1 (lines 230): fragmented_beginning/echoes_beneath_the_waves#w261occ3
+- **Tiamat** ×2 (lines 230, 231) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w308, fragmented_beginning/echoes_beneath_the_waves#w308occ2
+- **cosmos** ×1 (lines 230): fragmented_beginning/echoes_beneath_the_waves#w6808
+- **stars** ×3 (lines 230, 237, 247): fragmented_beginning/echoes_beneath_the_waves#w1133, fragmented_beginning/echoes_beneath_the_waves#w1133occ2, fragmented_beginning/echoes_beneath_the_waves#w1133occ3
+- **golden hammer** ×1 (lines 230): fragmented_beginning/echoes_beneath_the_waves#w3008occ4
+- **Earth** ×2 (lines 230, 237) [capitalised mid-sentence, also a Codex name: location Earth]: fragmented_beginning/echoes_beneath_the_waves#w116occ2, fragmented_beginning/echoes_beneath_the_waves#w116occ3
+- **armor** ×6 (lines 230, 232, 233, 234, 240, 244): fragmented_beginning/echoes_beneath_the_waves#w7457, fragmented_beginning/echoes_beneath_the_waves#w7457occ2, fragmented_beginning/echoes_beneath_the_waves#w7457occ3, fragmented_beginning/echoes_beneath_the_waves#w7457occ4, fragmented_beginning/echoes_beneath_the_waves#w7457occ5, fragmented_beginning/echoes_beneath_the_waves#w7457occ6
+- **conscious energy** ×1 (lines 230): fragmented_beginning/echoes_beneath_the_waves#w2317occ2
+- **The Dragon Mail** ×2 (lines 231, 240) [variant of the Dragon Mail]: fragmented_beginning/echoes_beneath_the_waves#w10occ142, fragmented_beginning/echoes_beneath_the_waves#w10occ149
+- **rift** ×2 (lines 232, 233): fragmented_beginning/echoes_beneath_the_waves#w15012, fragmented_beginning/echoes_beneath_the_waves#w15012occ2
+- **the armor** ×2 (lines 233, 234): fragmented_beginning/echoes_beneath_the_waves#w20occ400, fragmented_beginning/echoes_beneath_the_waves#w20occ402
+- **Green** ×2 (lines 235, 248) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w2149, fragmented_beginning/echoes_beneath_the_waves#w2149occ2
+- **White** ×2 (lines 235, 248) [capitalised mid-sentence]: fragmented_beginning/echoes_beneath_the_waves#w14851, fragmented_beginning/echoes_beneath_the_waves#w14851occ2
+- **a massive vessel** ×1 (lines 237): fragmented_beginning/echoes_beneath_the_waves#w27occ89
+- **a cloak** ×1 (lines 237): fragmented_beginning/echoes_beneath_the_waves#w27occ93
+- **an Aeon Keeper** ×1 (lines 240): fragmented_beginning/echoes_beneath_the_waves#w1138occ8
+- **The Green Fragment** ×1 (lines 248): fragmented_beginning/echoes_beneath_the_waves#w10occ156
+- **The White Fragment** ×1 (lines 248): fragmented_beginning/echoes_beneath_the_waves#w10occ157
+- **the Keeper of Crossroads** ×1 (lines 248): fragmented_beginning/echoes_beneath_the_waves#w20occ436
+
+## Not found in the cited line (kept for review)
+
+- L16: shadow-light magic
+- L17: Sun's power
+- L18: Thang
+- L30: Heart of Faraxar
+- L31: Heart of Faraxar
+- L33: singing
+- L34: Dregan
+- L35: Heart of Faraxar
+- L36: Heart of Faraxar
+- L37: Crimson Blood
+- L47: Heart of Faraxar
+- L48: Heart of Faraxar
+- L49: Heart of Faraxar
+- L51: Dregans
+- L75: the Red Fragment
+- L75: disappointment
+- L76: a small crystal
+- L76: familiar energy
+- L76: the Red Fragment
+- L76: Tran's pack
+- L78: the Star Needle
+- L78: geometric water channels
+- L80: a small crystal
+- L85: a small crystal
+- L88: the Moon
+- L93: the Dragon Mail fragments
+- L96: his weapon
+- L101: his weapon
+- L104: his weapon
+- L105: her eyes
+- L111: the Red Fragment
+- L111: the Violet Fragment
+- L111: the Crimson Blood
+- L116: the dark smoke
+- L117: the battle
+- L117: the Brajor
+- L117: the amphibious humanoids
+- L117: the Brajor
+- L117: the bioluminescent markings
+- L117: the tridents
+- L117: the nets
+- L118: the Coastal Servitors
+- L121: the Brajor
+- L121: the central position
+- L121: the flanking caverns
+- L122: the cave entrances
+- L123: the central cavern entrance
+- L125: the tides
+- L126: the shadow-paths
+- L128: the water flask
+- L130: the Brajor defensive line
+- L131: the shadow-light magic
+- L131: the vortex
+- L132: the shadow
+- L134: the Brajor warriors
+- L134: the coral-tipped spear
+- L135: the Brajor leader
+- L135: the webbed hands
+- L136: the Land-dwellers
+- L137: the blood
+- L140: the Hydra Servitor
+- L140: the Applicators
+- L140: the organic weapons
+- L149: Crimson Blood
+- L151: acid
+- L151: fangs
+- L151: central body
+- L151: applicator technology
+- L151: Brajor defenses
+- L156: weapon
+- L158: weapon
+- L165: servitors
+- L168: weapon
+- L168: blood-infused blade
+- L170: solar energy
+- L182: Red Fragment
+- L182: Blue Fragment
+- L182: pulses
+- L184: trident
+- L187: Brajor leader
+- L187: retreated back into the depths
+- L194: memories
+- L199: High Elder
+- L206: Dragon Mail
+- L208: Memory Pool
+- L211: Memory Pool
+- L217: solar energy
+- L218: protective bubbles
+- L222: trench
+- L224: Magic of Tides
+- L227: Memory Pool
+- L229: Memory Pool
+- L232: Dragon Mail
+- L244: the Red Fragment
+- L244: the Blue Fragment
+- L248: the Violet Fragment
+- L249: the Magic of Tides

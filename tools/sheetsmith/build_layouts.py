@@ -270,8 +270,35 @@ def element():
     ])
 
 
+# Gameplay Test Bench: test-only overrides for the AP rules (EngAIn tier1/engainos/aproom/gameplay_balance.py
+# owns the parameter forms, scopes and validation). Never production values and never canon. One row per override;
+# the row label is only a handle for compare/reset, the binding is in the columns. `original` is tool-written
+# (integration/engain/testbench.py original): the approved production value, or — when none is approved.
+TB_SCOPES = ["global", "encounter", "side", "character"]
+
+
+def overrides_table(cid, label, at):
+    return table(cid, label, at, [text("parameter"), enum("scope", TB_SCOPES), text("target"), num("value", min=0),
+                                  text("original"), text("note", secondary=True)], header="override")
+
+
+def test_bench():
+    return layout("Ob-Scene Test Bench", [
+        passport([("config_id", "Config"), ("purpose", "Purpose")], pos(1, 1, 12, 2)),
+        # One tab per gameplay category; new categories (elemental reactions, biome, physiology, effects,
+        # progression) are added here as the Gameplay Authoring Blueprint defines their parameters.
+        tabs("categories", "Categories", pos(1, 3, 12, 8), [
+            ("tab_tp", "TP", [overrides_table("tp", "Turn points", pos(1, 1, 12, 8))]),
+            ("tab_actions", "Actions", [overrides_table("actions", "Action costs", pos(1, 1, 12, 8))]),
+            ("tab_resources", "Resources", [overrides_table("resources", "Resource consumption and recovery",
+                                                             pos(1, 1, 12, 8))]),
+        ]),
+        rich("notes", "Notes", pos(1, 11, 12, 3)),
+    ])
+
+
 def main(vault):
-    for spec in (profile(), environment(), item(), element()):
+    for spec in (profile(), environment(), item(), element(), test_bench()):
         with open(os.path.join(vault, "Sheetsmith layouts", spec["name"] + ".sheetsmith"), "w", encoding="utf-8") as fh:
             json.dump(spec, fh, indent="\t", ensure_ascii=False)
             fh.write("\n")

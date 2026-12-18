@@ -1,0 +1,238 @@
+---
+chapter_number: '001'
+chapter: book_of_genesis/the_ethereal_vigil
+index_kind: objects
+source: book_01_book_of_genesis/001_the_ethereal_vigil.md
+source_sha256: 6f2eee8f93e9b8af8a6623e2f944f9eca51ed4ca9d729e292370cee20ec7a54f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · book_of_genesis/the_ethereal_vigil
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Ethereal Realm** ×7 (lines 3, 8, 24, 34, 70, 124, 152) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w11occ2, book_of_genesis/the_ethereal_vigil#w11occ4, book_of_genesis/the_ethereal_vigil#w11occ5, book_of_genesis/the_ethereal_vigil#w11occ8, book_of_genesis/the_ethereal_vigil#w11occ9, book_of_genesis/the_ethereal_vigil#w11occ11 …
+- **consciousness** ×30 (lines 8, 12, 16, 20, 28, 32, 36, 40, 46, 54, 62, 78, 80, 82, 86, 104, 110, 114, 120, 126, 130, 136, 140, 142, 146, 148, 154, 156): book_of_genesis/the_ethereal_vigil#w30, book_of_genesis/the_ethereal_vigil#w30occ2, book_of_genesis/the_ethereal_vigil#w30occ3, book_of_genesis/the_ethereal_vigil#w30occ4, book_of_genesis/the_ethereal_vigil#w30occ5, book_of_genesis/the_ethereal_vigil#w30occ6 …
+- **crystalline networks** ×1 (lines 8): book_of_genesis/the_ethereal_vigil#w36
+- **pure potential** ×1 (lines 8): book_of_genesis/the_ethereal_vigil#w39
+- **potential** ×4 (lines 8, 64, 98, 136): book_of_genesis/the_ethereal_vigil#w40, book_of_genesis/the_ethereal_vigil#w40occ2, book_of_genesis/the_ethereal_vigil#w40occ3, book_of_genesis/the_ethereal_vigil#w40occ4
+- **Aeon Keepers** ×5 (lines 8, 26, 110, 112, 124) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: book_of_genesis/the_ethereal_vigil#w45, book_of_genesis/the_ethereal_vigil#w45occ2, book_of_genesis/the_ethereal_vigil#w45occ5, book_of_genesis/the_ethereal_vigil#w45occ6, book_of_genesis/the_ethereal_vigil#w45occ7
+- **reality** ×9 (lines 8, 20, 28, 34, 92, 110, 118, 124, 140): book_of_genesis/the_ethereal_vigil#w62, book_of_genesis/the_ethereal_vigil#w62occ2, book_of_genesis/the_ethereal_vigil#w62occ3, book_of_genesis/the_ethereal_vigil#w62occ4, book_of_genesis/the_ethereal_vigil#w62occ5, book_of_genesis/the_ethereal_vigil#w62occ6 …
+- **probability matrices** ×1 (lines 12): book_of_genesis/the_ethereal_vigil#w85
+- **vrill** ×11 (lines 12, 28, 32, 78, 88, 124, 126, 132, 134, 136, 148): book_of_genesis/the_ethereal_vigil#w92, book_of_genesis/the_ethereal_vigil#w92occ3, book_of_genesis/the_ethereal_vigil#w92occ4, book_of_genesis/the_ethereal_vigil#w92occ7, book_of_genesis/the_ethereal_vigil#w92occ8, book_of_genesis/the_ethereal_vigil#w92occ11 …
+- **harmonic frequencies** ×2 (lines 14, 72): book_of_genesis/the_ethereal_vigil#w112, book_of_genesis/the_ethereal_vigil#w112occ2
+- **Earth** ×4 (lines 14, 56, 60, 84) [capitalised mid-sentence, also a Codex name: location Earth]: book_of_genesis/the_ethereal_vigil#w116, book_of_genesis/the_ethereal_vigil#w116occ2, book_of_genesis/the_ethereal_vigil#w116occ3, book_of_genesis/the_ethereal_vigil#w116occ4
+- **debris** ×3 (lines 14, 42, 54): book_of_genesis/the_ethereal_vigil#w124, book_of_genesis/the_ethereal_vigil#w124occ2, book_of_genesis/the_ethereal_vigil#w124occ3
+- **observation channels** ×2 (lines 16, 38): book_of_genesis/the_ethereal_vigil#w137, book_of_genesis/the_ethereal_vigil#w137occ3
+- **quantum signatures** ×1 (lines 16): book_of_genesis/the_ethereal_vigil#w150
+- **Veil** ×7 (lines 20, 74, 124, 126, 138, 148, 154) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w187, book_of_genesis/the_ethereal_vigil#w187occ2, book_of_genesis/the_ethereal_vigil#w187occ3, book_of_genesis/the_ethereal_vigil#w187occ4, book_of_genesis/the_ethereal_vigil#w187occ5, book_of_genesis/the_ethereal_vigil#w187occ6 …
+- **friction-space** ×1 (lines 20): book_of_genesis/the_ethereal_vigil#w188
+- **cosmic gears** ×1 (lines 20): book_of_genesis/the_ethereal_vigil#w58occ2
+- **Water coverage** ×1 (lines 22): book_of_genesis/the_ethereal_vigil#w208
+- **continental masses** ×2 (lines 22, 104): book_of_genesis/the_ethereal_vigil#w217, book_of_genesis/the_ethereal_vigil#w217occ2
+- **thermal vents** ×1 (lines 22): book_of_genesis/the_ethereal_vigil#w229
+- **tidal pools** ×1 (lines 22): book_of_genesis/the_ethereal_vigil#w231
+- **Akashic Records** ×2 (lines 24, 92) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w259, book_of_genesis/the_ethereal_vigil#w259occ2
+- **library** ×7 (lines 24, 26, 28, 40, 124, 148, 154): book_of_genesis/the_ethereal_vigil#w262, book_of_genesis/the_ethereal_vigil#w262occ2, book_of_genesis/the_ethereal_vigil#w262occ3, book_of_genesis/the_ethereal_vigil#w262occ4, book_of_genesis/the_ethereal_vigil#w262occ6, book_of_genesis/the_ethereal_vigil#w262occ7 …
+- **planet** ×4 (lines 24, 42, 70, 84): book_of_genesis/the_ethereal_vigil#w268, book_of_genesis/the_ethereal_vigil#w268occ2, book_of_genesis/the_ethereal_vigil#w268occ3, book_of_genesis/the_ethereal_vigil#w268occ4
+- **vrill flow** ×2 (lines 26, 70): book_of_genesis/the_ethereal_vigil#w92occ2, book_of_genesis/the_ethereal_vigil#w92occ5
+- **dimensional membrane** ×1 (lines 26): book_of_genesis/the_ethereal_vigil#w95occ2
+- **purpose** ×6 (lines 26, 86, 92, 106, 108, 114): book_of_genesis/the_ethereal_vigil#w292, book_of_genesis/the_ethereal_vigil#w292occ2, book_of_genesis/the_ethereal_vigil#w292occ3, book_of_genesis/the_ethereal_vigil#w292occ4, book_of_genesis/the_ethereal_vigil#w292occ5, book_of_genesis/the_ethereal_vigil#w292occ6
+- **Mordain** ×7 (lines 28, 56, 72, 96, 122, 154, 158) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w300, book_of_genesis/the_ethereal_vigil#w300occ2, book_of_genesis/the_ethereal_vigil#w300occ3, book_of_genesis/the_ethereal_vigil#w300occ4, book_of_genesis/the_ethereal_vigil#w300occ5, book_of_genesis/the_ethereal_vigil#w300occ6 …
+- **temporal archives** ×1 (lines 28): book_of_genesis/the_ethereal_vigil#w133occ2
+- **Marduk** ×2 (lines 28, 90) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w305, book_of_genesis/the_ethereal_vigil#w305occ2
+- **Tiamat** ×10 (lines 28, 42, 56, 76, 80, 84, 88, 90, 110, 114) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w308, book_of_genesis/the_ethereal_vigil#w308occ2, book_of_genesis/the_ethereal_vigil#w308occ4, book_of_genesis/the_ethereal_vigil#w308occ5, book_of_genesis/the_ethereal_vigil#w308occ6, book_of_genesis/the_ethereal_vigil#w308occ7 …
+- **stone** ×6 (lines 30, 42, 46, 60, 62, 98): book_of_genesis/the_ethereal_vigil#w340, book_of_genesis/the_ethereal_vigil#w340occ2, book_of_genesis/the_ethereal_vigil#w340occ3, book_of_genesis/the_ethereal_vigil#w340occ5, book_of_genesis/the_ethereal_vigil#w340occ6, book_of_genesis/the_ethereal_vigil#w340occ7
+- **physical form** ×5 (lines 30, 100, 110, 130, 136) [variant of Physical form]: book_of_genesis/the_ethereal_vigil#w192occ2, book_of_genesis/the_ethereal_vigil#w192occ9, book_of_genesis/the_ethereal_vigil#w192occ11, book_of_genesis/the_ethereal_vigil#w192occ14, book_of_genesis/the_ethereal_vigil#w192occ17
+- **Physical form** ×2 (lines 32, 152) [variant of physical form]: book_of_genesis/the_ethereal_vigil#w344, book_of_genesis/the_ethereal_vigil#w344occ2
+- **magical energy** ×2 (lines 34, 136): book_of_genesis/the_ethereal_vigil#w374, book_of_genesis/the_ethereal_vigil#w374occ4
+- **higher and lower dimensional frequencies** ×1 (lines 34): book_of_genesis/the_ethereal_vigil#w193occ2
+- **dimensional frequencies** ×3 (lines 34, 106, 126): book_of_genesis/the_ethereal_vigil#w95occ3, book_of_genesis/the_ethereal_vigil#w95occ6, book_of_genesis/the_ethereal_vigil#w95occ7
+- **surface level** ×1 (lines 38): book_of_genesis/the_ethereal_vigil#w398
+- **Life signatures** ×1 (lines 38) [variant of life signatures]: book_of_genesis/the_ethereal_vigil#w236occ2
+- **observation lattice** ×1 (lines 40): book_of_genesis/the_ethereal_vigil#w137occ4
+- **crystalline viewing windows** ×1 (lines 40): book_of_genesis/the_ethereal_vigil#w36occ2
+- **interfaces between realms** ×1 (lines 40): book_of_genesis/the_ethereal_vigil#w410
+- **Continents** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w418
+- **primordial oceans** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w66occ2
+- **Volcanic chains** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w223occ2
+- **tectonic boundaries** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w431
+- **vegetation** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w433
+- **mineral-rich slopes** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w436
+- **Forests** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w439
+- **valleys** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w441
+- **rivers** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w442
+- **virgin stone** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w444
+- **sky** ×2 (lines 42, 90): book_of_genesis/the_ethereal_vigil#w445, book_of_genesis/the_ethereal_vigil#w445occ2
+- **ash** ×1 (lines 42): book_of_genesis/the_ethereal_vigil#w447
+- **life signatures** ×1 (lines 44) [variant of Life signatures]: book_of_genesis/the_ethereal_vigil#w452
+- **coastal regions** ×1 (lines 46): book_of_genesis/the_ethereal_vigil#w458
+- **land met sea** ×1 (lines 46): book_of_genesis/the_ethereal_vigil#w460
+- **living stone** ×1 (lines 46): book_of_genesis/the_ethereal_vigil#w470
+- **crystallized minerals** ×1 (lines 46): book_of_genesis/the_ethereal_vigil#w471
+- **forces** ×5 (lines 46, 60, 74, 80, 96): book_of_genesis/the_ethereal_vigil#w476, book_of_genesis/the_ethereal_vigil#w476occ2, book_of_genesis/the_ethereal_vigil#w476occ3, book_of_genesis/the_ethereal_vigil#w476occ4, book_of_genesis/the_ethereal_vigil#w476occ5
+- **movements** ×1 (lines 46): book_of_genesis/the_ethereal_vigil#w477
+- **Pelagor** ×15 (lines 48, 52, 56, 58, 62, 68, 74, 78, 80, 96, 102, 104, 106, 114, 122) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w480, book_of_genesis/the_ethereal_vigil#w480occ3, book_of_genesis/the_ethereal_vigil#w480occ4, book_of_genesis/the_ethereal_vigil#w480occ5, book_of_genesis/the_ethereal_vigil#w480occ6, book_of_genesis/the_ethereal_vigil#w480occ7 …
+- **transformed** ×7 (lines 48, 58, 62, 74, 78, 104, 122): book_of_genesis/the_ethereal_vigil#w483, book_of_genesis/the_ethereal_vigil#w483occ2, book_of_genesis/the_ethereal_vigil#w483occ3, book_of_genesis/the_ethereal_vigil#w483occ4, book_of_genesis/the_ethereal_vigil#w483occ5, book_of_genesis/the_ethereal_vigil#w483occ8 …
+- **Evolved** ×1 (lines 48): book_of_genesis/the_ethereal_vigil#w484
+- **survived** ×4 (lines 48, 56, 68, 96): book_of_genesis/the_ethereal_vigil#w485, book_of_genesis/the_ethereal_vigil#w485occ2, book_of_genesis/the_ethereal_vigil#w485occ3, book_of_genesis/the_ethereal_vigil#w485occ4
+- **Pelagor essence** ×1 (lines 50): book_of_genesis/the_ethereal_vigil#w480occ2
+- **Tiamat's oceans** ×1 (lines 50): book_of_genesis/the_ethereal_vigil#w308occ3
+- **territorial colonies** ×1 (lines 50): book_of_genesis/the_ethereal_vigil#w505
+- **temporal consciousness** ×1 (lines 54): book_of_genesis/the_ethereal_vigil#w133occ3
+- **library's archives** ×1 (lines 56): book_of_genesis/the_ethereal_vigil#w262occ5
+- **tidal pool** ×1 (lines 58): book_of_genesis/the_ethereal_vigil#w231occ2
+- **stone-like body** ×1 (lines 58): book_of_genesis/the_ethereal_vigil#w340occ4
+- **body** ×2 (lines 58, 144): book_of_genesis/the_ethereal_vigil#w565, book_of_genesis/the_ethereal_vigil#w565occ2
+- **massive hands** ×1 (lines 58): book_of_genesis/the_ethereal_vigil#w420occ4
+- **water** ×5 (lines 58, 60, 98, 136): book_of_genesis/the_ethereal_vigil#w571, book_of_genesis/the_ethereal_vigil#w571occ2, book_of_genesis/the_ethereal_vigil#w571occ3, book_of_genesis/the_ethereal_vigil#w571occ4, book_of_genesis/the_ethereal_vigil#w571occ5
+- **Geomantic awareness** ×1 (lines 60): book_of_genesis/the_ethereal_vigil#w595
+- **Consciousness-touch** ×1 (lines 60) [variant of consciousness-touch]: book_of_genesis/the_ethereal_vigil#w596
+- **elemental forces** ×2 (lines 60, 80): book_of_genesis/the_ethereal_vigil#w602, book_of_genesis/the_ethereal_vigil#w602occ2
+- **manipulate** ×3 (lines 62, 96, 98): book_of_genesis/the_ethereal_vigil#w610, book_of_genesis/the_ethereal_vigil#w610occ2, book_of_genesis/the_ethereal_vigil#w610occ3
+- **framework** ×3 (lines 64, 96, 146): book_of_genesis/the_ethereal_vigil#w637, book_of_genesis/the_ethereal_vigil#w637occ2, book_of_genesis/the_ethereal_vigil#w637occ3
+- **understanding** ×4 (lines 64, 96, 114, 132): book_of_genesis/the_ethereal_vigil#w638, book_of_genesis/the_ethereal_vigil#w638occ2, book_of_genesis/the_ethereal_vigil#w638occ3, book_of_genesis/the_ethereal_vigil#w638occ4
+- **language** ×2 (lines 64, 96): book_of_genesis/the_ethereal_vigil#w645, book_of_genesis/the_ethereal_vigil#w645occ2
+- **space between spaces** ×1 (lines 66): book_of_genesis/the_ethereal_vigil#w190occ2
+- **geomantic abilities** ×1 (lines 68): book_of_genesis/the_ethereal_vigil#w118occ2
+- **sophistication** ×1 (lines 68): book_of_genesis/the_ethereal_vigil#w653
+- **Silence** ×1 (lines 72) [variant of silence]: book_of_genesis/the_ethereal_vigil#w663
+- **silence** ×1 (lines 72) [variant of Silence]: book_of_genesis/the_ethereal_vigil#w665
+- **vrill currents** ×2 (lines 74, 112): book_of_genesis/the_ethereal_vigil#w92occ6, book_of_genesis/the_ethereal_vigil#w92occ9
+- **dimensional circulation** ×1 (lines 74): book_of_genesis/the_ethereal_vigil#w95occ4
+- **permeable** ×2 (lines 74, 154): book_of_genesis/the_ethereal_vigil#w679, book_of_genesis/the_ethereal_vigil#w679occ2
+- **physical plane** ×3 (lines 74, 78, 112): book_of_genesis/the_ethereal_vigil#w192occ4, book_of_genesis/the_ethereal_vigil#w192occ5, book_of_genesis/the_ethereal_vigil#w192occ12
+- **guide** ×2 (lines 74, 114): book_of_genesis/the_ethereal_vigil#w683, book_of_genesis/the_ethereal_vigil#w683occ2
+- **teach** ×4 (lines 74, 98, 114, 132): book_of_genesis/the_ethereal_vigil#w685, book_of_genesis/the_ethereal_vigil#w685occ2, book_of_genesis/the_ethereal_vigil#w685occ3, book_of_genesis/the_ethereal_vigil#w685occ4
+- **control** ×4 (lines 74, 112, 114, 118): book_of_genesis/the_ethereal_vigil#w687, book_of_genesis/the_ethereal_vigil#w687occ2, book_of_genesis/the_ethereal_vigil#w687occ3, book_of_genesis/the_ethereal_vigil#w687occ4
+- **Nephoretti** ×20 (lines 76, 78, 80, 82, 84, 86, 88, 92, 98, 102, 104, 110, 112, 116, 130, 132, 150, 160) [capitalised mid-sentence]: book_of_genesis/the_ethereal_vigil#w688, book_of_genesis/the_ethereal_vigil#w688occ2, book_of_genesis/the_ethereal_vigil#w688occ3, book_of_genesis/the_ethereal_vigil#w688occ4, book_of_genesis/the_ethereal_vigil#w688occ5, book_of_genesis/the_ethereal_vigil#w688occ7 …
+- **intermediaries** ×2 (lines 76, 110): book_of_genesis/the_ethereal_vigil#w694, book_of_genesis/the_ethereal_vigil#w694occ2
+- **relationships** ×2 (lines 78, 116): book_of_genesis/the_ethereal_vigil#w707, book_of_genesis/the_ethereal_vigil#w707occ2
+- **civilization** ×2 (lines 78, 112): book_of_genesis/the_ethereal_vigil#w709, book_of_genesis/the_ethereal_vigil#w709occ2
+- **shape** ×4 (lines 80, 98, 118, 132): book_of_genesis/the_ethereal_vigil#w716, book_of_genesis/the_ethereal_vigil#w716occ2, book_of_genesis/the_ethereal_vigil#w716occ3, book_of_genesis/the_ethereal_vigil#w716occ4
+- **mountain cities** ×2 (lines 80, 88): book_of_genesis/the_ethereal_vigil#w717, book_of_genesis/the_ethereal_vigil#w717occ2
+- **geomantic harmony** ×2 (lines 80, 114): book_of_genesis/the_ethereal_vigil#w118occ3, book_of_genesis/the_ethereal_vigil#w118occ5
+- **physical bodies** ×1 (lines 82): book_of_genesis/the_ethereal_vigil#w192occ6
+- **intentions** ×3 (lines 82, 84, 108): book_of_genesis/the_ethereal_vigil#w733, book_of_genesis/the_ethereal_vigil#w733occ2, book_of_genesis/the_ethereal_vigil#w733occ3
+- **geomantic patterns** ×1 (lines 84): book_of_genesis/the_ethereal_vigil#w118occ4
+- **elemental balances** ×1 (lines 84): book_of_genesis/the_ethereal_vigil#w602occ3
+- **specialized domains** ×1 (lines 86): book_of_genesis/the_ethereal_vigil#w132occ2
+- **planetary conditions** ×2 (lines 86, 122): book_of_genesis/the_ethereal_vigil#w103occ4, book_of_genesis/the_ethereal_vigil#w103occ5
+- **Nephoretti physiology** ×1 (lines 86): book_of_genesis/the_ethereal_vigil#w688occ6
+- **Aeon Keepers' purpose** ×1 (lines 86): book_of_genesis/the_ethereal_vigil#w45occ3
+- **memory** ×2 (lines 88, 96): book_of_genesis/the_ethereal_vigil#w768, book_of_genesis/the_ethereal_vigil#w768occ2
+- **archives of sensation** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w303occ3
+- **cliff faces** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w624occ2
+- **dwarven-style stonework** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w774
+- **elven grace** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w777
+- **structures** ×3 (lines 88, 116, 132): book_of_genesis/the_ethereal_vigil#w779, book_of_genesis/the_ethereal_vigil#w779occ2, book_of_genesis/the_ethereal_vigil#w779occ3
+- **Pelagor colonies** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w480occ11
+- **coastlines** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w784
+- **territorial disputes** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w505occ3
+- **land-venturing octopi** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w460occ3
+- **thought made flesh** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w23occ5
+- **consciousness given form** ×1 (lines 88): book_of_genesis/the_ethereal_vigil#w30occ17
+- **red** ×1 (lines 90): book_of_genesis/the_ethereal_vigil#w794
+- **sun** ×1 (lines 90): book_of_genesis/the_ethereal_vigil#w797
+- **collision trajectory** ×1 (lines 90): book_of_genesis/the_ethereal_vigil#w306occ2
+- **survival** ×2 (lines 92, 108): book_of_genesis/the_ethereal_vigil#w814, book_of_genesis/the_ethereal_vigil#w814occ2
+- **dimensional membranes** ×1 (lines 92): book_of_genesis/the_ethereal_vigil#w95occ5
+- **opportunity** ×1 (lines 94): book_of_genesis/the_ethereal_vigil#w817
+- **ancient memory** ×1 (lines 96): book_of_genesis/the_ethereal_vigil#w821
+- **transformed Pelagor** ×4 (lines 96, 102, 106, 114): book_of_genesis/the_ethereal_vigil#w483occ6, book_of_genesis/the_ethereal_vigil#w483occ7, book_of_genesis/the_ethereal_vigil#w483occ9, book_of_genesis/the_ethereal_vigil#w483occ10
+- **physical strength** ×1 (lines 96): book_of_genesis/the_ethereal_vigil#w192occ8
+- **magical ability** ×1 (lines 96): book_of_genesis/the_ethereal_vigil#w374occ3
+- **culture** ×1 (lines 96): book_of_genesis/the_ethereal_vigil#w829
+- **instinctively manipulate** ×1 (lines 96): book_of_genesis/the_ethereal_vigil#w830
+- **actualization** ×1 (lines 98): book_of_genesis/the_ethereal_vigil#w835
+- **listen to stone** ×1 (lines 98): book_of_genesis/the_ethereal_vigil#w836
+- **create harmony** ×1 (lines 98): book_of_genesis/the_ethereal_vigil#w708occ2
+- **survive chaos** ×1 (lines 98): book_of_genesis/the_ethereal_vigil#w838
+- **Nephoretti extensions** ×1 (lines 100): book_of_genesis/the_ethereal_vigil#w688occ11
+- **decision** ×1 (lines 102): book_of_genesis/the_ethereal_vigil#w844
+- **forming world** ×1 (lines 102): book_of_genesis/the_ethereal_vigil#w120occ4
+- **distribution patterns** ×1 (lines 104): book_of_genesis/the_ethereal_vigil#w861
+- **concentration** ×1 (lines 104): book_of_genesis/the_ethereal_vigil#w864
+- **unified purpose** ×1 (lines 106): book_of_genesis/the_ethereal_vigil#w870
+- **cascade** ×1 (lines 106): book_of_genesis/the_ethereal_vigil#w871
+- **consciousness-formation** ×1 (lines 106): book_of_genesis/the_ethereal_vigil#w30occ19
+- **Aeon Keepers' will** ×1 (lines 110): book_of_genesis/the_ethereal_vigil#w45occ4
+- **helpers** ×1 (lines 110): book_of_genesis/the_ethereal_vigil#w882
+- **assistants** ×1 (lines 110): book_of_genesis/the_ethereal_vigil#w883
+- **ethereal consciousness** ×1 (lines 110): book_of_genesis/the_ethereal_vigil#w191occ4
+- **physical reality** ×2 (lines 110, 124): book_of_genesis/the_ethereal_vigil#w192occ10, book_of_genesis/the_ethereal_vigil#w192occ13
+- **command** ×1 (lines 112): book_of_genesis/the_ethereal_vigil#w892
+- **Independent agents** ×1 (lines 112): book_of_genesis/the_ethereal_vigil#w894
+- **Co-creators** ×1 (lines 112): book_of_genesis/the_ethereal_vigil#w896
+- **Partners** ×1 (lines 112): book_of_genesis/the_ethereal_vigil#w898
+- **building civilization** ×1 (lines 112): book_of_genesis/the_ethereal_vigil#w899
+- **kin** ×1 (lines 114): book_of_genesis/the_ethereal_vigil#w902
+- **survivors** ×2 (lines 114): book_of_genesis/the_ethereal_vigil#w903, book_of_genesis/the_ethereal_vigil#w903occ2
+- **vrill manipulation** ×1 (lines 114): book_of_genesis/the_ethereal_vigil#w92occ10
+- **consciousness-touch** ×1 (lines 114) [variant of Consciousness-touch]: book_of_genesis/the_ethereal_vigil#w30occ22
+- **curiosity** ×1 (lines 114): book_of_genesis/the_ethereal_vigil#w906
+- **Compassion** ×1 (lines 114): book_of_genesis/the_ethereal_vigil#w907
+- **desire** ×2 (lines 114, 132): book_of_genesis/the_ethereal_vigil#w908, book_of_genesis/the_ethereal_vigil#w908occ2
+- **rule** ×1 (lines 114): book_of_genesis/the_ethereal_vigil#w909
+- **Autonomy** ×1 (lines 116): book_of_genesis/the_ethereal_vigil#w912
+- **paths** ×1 (lines 116): book_of_genesis/the_ethereal_vigil#w917
+- **predict** ×1 (lines 116): book_of_genesis/the_ethereal_vigil#w920
+- **creation** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w924
+- **initial conditions** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w552occ3
+- **fundamental patterns** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w755occ2
+- **unfold** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w926
+- **emerging logic** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w219occ2
+- **cooperation** ×1 (lines 118): book_of_genesis/the_ethereal_vigil#w931
+- **primary vrill convergence points** ×1 (lines 124): book_of_genesis/the_ethereal_vigil#w948
+- **crystalline lattices** ×1 (lines 126): book_of_genesis/the_ethereal_vigil#w36occ3
+- **thought-seed** ×5 (lines 128, 132, 134, 140, 142): book_of_genesis/the_ethereal_vigil#w23occ7, book_of_genesis/the_ethereal_vigil#w23occ8, book_of_genesis/the_ethereal_vigil#w23occ10, book_of_genesis/the_ethereal_vigil#w23occ12, book_of_genesis/the_ethereal_vigil#w23occ13
+- **vrill patterns** ×1 (lines 146): book_of_genesis/the_ethereal_vigil#w92occ16
+- **mathematical harmonics** ×1 (lines 146): book_of_genesis/the_ethereal_vigil#w590occ3
+- **emotional resonances** ×1 (lines 146): book_of_genesis/the_ethereal_vigil#w1043
+- **thought-seeds** ×3 (lines 148, 154, 156): book_of_genesis/the_ethereal_vigil#w23occ15, book_of_genesis/the_ethereal_vigil#w23occ16, book_of_genesis/the_ethereal_vigil#w23occ17
+- **Vrill channels** ×1 (lines 154): book_of_genesis/the_ethereal_vigil#w1072
+
+## Not found in the cited line (kept for review)
+
+- L14: vrill currents
+- L14: dimensional strata
+- L18: temporal mechanics
+- L18: observation channels
+- L24: geosynchronous anchor-point
+- L32: stone beneath feet
+- L36: observation channels
+- L43: blue
+- L64: magical infrastructure
+- L68: forces
+- L84: vrill flow
+- L86: Nephoretti abilities
+- L90: dimensional membranes
+- L90: reality
+- L98: listen to water
+- L102: consciousness
+- L102: manifestation
+- L102: physical plane
+- L104: transformed Pel,agor
+- L106: manifestation
+- L108: Nephoretti
+- L112: autonomy
+- L114: survival
+- L120: intervention
+- L120: planetary conditions
+- L120: transformed Pelagor
+- L120: crystallized
+- L120: permanent patterns
+- L120: moment
+- L120: proper term
+- L120: intervention
+- L130: thought-seed
+- L136: vrill current
+- L140: Veil
+- L142: Veil
+- L148: thought-seed
+- L148: thought-seed
+- L158: Veil

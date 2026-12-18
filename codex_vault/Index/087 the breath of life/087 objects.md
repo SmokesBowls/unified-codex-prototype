@@ -1,0 +1,183 @@
+---
+chapter_number: '087'
+chapter: fragmented_beginning/the_breath_of_life
+index_kind: objects
+source: book_16_fragmented_beginning/087_the_breath_of_life.md
+source_sha256: 618e8f00753f7bc38e2491caae5f6d1dc9d15973af8cc1c12f6bb6fa04e24af9
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · fragmented_beginning/the_breath_of_life
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **sodden ground** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w19131
+- **Tran** ×50 (lines 4, 6, 7, 8, 9, 13, 14, 16, 17, 19, 20, 22, 27, 32, 33, 36, 40, 41, 43, 47, 48, 49, 50, 56, 58, 59, 61, 65, 67, 70, 71, 74, 79, 80, 81, 82, 84, 90, 92, 94, 98, 100, 101, 103, 105, 108, 109, 110, 112) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w5453, fragmented_beginning/the_breath_of_life#w5453occ2, fragmented_beginning/the_breath_of_life#w5453occ3, fragmented_beginning/the_breath_of_life#w5453occ4, fragmented_beginning/the_breath_of_life#w5453occ5, fragmented_beginning/the_breath_of_life#w5453occ6 …
+- **marshlands** ×6 (lines 4, 8, 12, 22, 103, 110): fragmented_beginning/the_breath_of_life#w18960, fragmented_beginning/the_breath_of_life#w18960occ2, fragmented_beginning/the_breath_of_life#w18960occ3, fragmented_beginning/the_breath_of_life#w18960occ4, fragmented_beginning/the_breath_of_life#w18960occ5, fragmented_beginning/the_breath_of_life#w18960occ6
+- **solid earth** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w4777
+- **earth** ×3 (lines 4, 5, 107) [also a Codex name: location Earth]: fragmented_beginning/the_breath_of_life#w1717, fragmented_beginning/the_breath_of_life#w1717occ2, fragmented_beginning/the_breath_of_life#w1717occ3
+- **soggy soil** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w19132
+- **sparse trees** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w11896
+- **dense canopy** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w3098
+- **sunlight** ×4 (lines 4, 28, 31, 98): fragmented_beginning/the_breath_of_life#w1400, fragmented_beginning/the_breath_of_life#w1400occ2, fragmented_beginning/the_breath_of_life#w1400occ3, fragmented_beginning/the_breath_of_life#w1400occ4
+- **emerald shafts** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w12340
+- **moisture** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w3950
+- **decaying vegetation** ×1 (lines 4): fragmented_beginning/the_breath_of_life#w11131
+- **vegetation** ×3 (lines 4, 15, 31): fragmented_beginning/the_breath_of_life#w433, fragmented_beginning/the_breath_of_life#w433occ2, fragmented_beginning/the_breath_of_life#w433occ3
+- **Nephoretti** ×27 (lines 5, 10, 13, 21, 25, 30, 33, 37, 39, 40, 42, 45, 52, 55, 60, 64, 72, 73, 74, 83, 89, 93, 94, 97, 101, 103, 107) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w688, fragmented_beginning/the_breath_of_life#w688occ2, fragmented_beginning/the_breath_of_life#w688occ3, fragmented_beginning/the_breath_of_life#w688occ4, fragmented_beginning/the_breath_of_life#w688occ5, fragmented_beginning/the_breath_of_life#w688occ6 …
+- **water** ×21 (lines 5, 10, 15, 23, 28, 29, 31, 32, 34, 45, 48, 51, 57, 67, 69, 73, 77, 78, 81, 107): fragmented_beginning/the_breath_of_life#w571, fragmented_beginning/the_breath_of_life#w571occ2, fragmented_beginning/the_breath_of_life#w571occ3, fragmented_beginning/the_breath_of_life#w571occ4, fragmented_beginning/the_breath_of_life#w571occ5, fragmented_beginning/the_breath_of_life#w571occ6 …
+- **the Dragon Mail** ×14 (lines 6, 9, 16, 21, 22, 36, 48, 56, 62, 76, 79, 81, 98, 105) [variant of The Dragon Mail]: fragmented_beginning/the_breath_of_life#w20occ8, fragmented_beginning/the_breath_of_life#w20occ18, fragmented_beginning/the_breath_of_life#w20occ37, fragmented_beginning/the_breath_of_life#w20occ45, fragmented_beginning/the_breath_of_life#w20occ49, fragmented_beginning/the_breath_of_life#w20occ78 …
+- **Dragon Mail armor** ×1 (lines 6): fragmented_beginning/the_breath_of_life#w4535
+- **armor** ×30 (lines 6, 7, 9, 18, 20, 22, 27, 34, 35, 37, 40, 46, 48, 50, 51, 53, 59, 71, 72, 75, 82, 93, 94, 98, 99, 110, 111): fragmented_beginning/the_breath_of_life#w7457, fragmented_beginning/the_breath_of_life#w7457occ2, fragmented_beginning/the_breath_of_life#w7457occ3, fragmented_beginning/the_breath_of_life#w7457occ4, fragmented_beginning/the_breath_of_life#w7457occ5, fragmented_beginning/the_breath_of_life#w7457occ6 …
+- **energy** ×11 (lines 6, 7, 8, 11, 27, 70, 71, 77, 88, 98, 104): fragmented_beginning/the_breath_of_life#w375, fragmented_beginning/the_breath_of_life#w375occ2, fragmented_beginning/the_breath_of_life#w375occ3, fragmented_beginning/the_breath_of_life#w375occ4, fragmented_beginning/the_breath_of_life#w375occ5, fragmented_beginning/the_breath_of_life#w375occ6 …
+- **the armor** ×19 (lines 7, 9, 18, 20, 27, 37, 40, 46, 48, 50, 59, 71, 72, 75, 82, 94, 98, 110, 111) [variant of The armor]: fragmented_beginning/the_breath_of_life#w20occ11, fragmented_beginning/the_breath_of_life#w20occ20, fragmented_beginning/the_breath_of_life#w20occ39, fragmented_beginning/the_breath_of_life#w20occ44, fragmented_beginning/the_breath_of_life#w20occ57, fragmented_beginning/the_breath_of_life#w20occ79 …
+- **Phoenix Mage** ×1 (lines 7) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w17348
+- **light** ×8 (lines 7, 19, 31, 52, 57, 86, 109): fragmented_beginning/the_breath_of_life#w1136, fragmented_beginning/the_breath_of_life#w1136occ2, fragmented_beginning/the_breath_of_life#w1136occ3, fragmented_beginning/the_breath_of_life#w1136occ4, fragmented_beginning/the_breath_of_life#w1136occ5, fragmented_beginning/the_breath_of_life#w1136occ6 …
+- **solar energy** ×3 (lines 7, 11, 104): fragmented_beginning/the_breath_of_life#w3083, fragmented_beginning/the_breath_of_life#w3083occ2, fragmented_beginning/the_breath_of_life#w3083occ3
+- **crimson energy** ×3 (lines 8, 70, 71): fragmented_beginning/the_breath_of_life#w7797, fragmented_beginning/the_breath_of_life#w7797occ2, fragmented_beginning/the_breath_of_life#w7797occ3
+- **Red and Blue Fragments** ×2 (lines 9, 19): fragmented_beginning/the_breath_of_life#w3506, fragmented_beginning/the_breath_of_life#w3506occ2
+- **Blue** ×6 (lines 9, 19, 41, 58, 64, 82) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w7953, fragmented_beginning/the_breath_of_life#w7953occ2, fragmented_beginning/the_breath_of_life#w7953occ3, fragmented_beginning/the_breath_of_life#w7953occ4, fragmented_beginning/the_breath_of_life#w7953occ5, fragmented_beginning/the_breath_of_life#w7953occ6
+- **Memory Pool** ×1 (lines 9) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w5210
+- **Dragon Mail** ×22 (lines 9, 16, 21, 22, 26, 32, 36, 40, 48, 56, 59, 62, 65, 70, 76, 79, 81, 92, 98, 105, 108, 112) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w4535occ2, fragmented_beginning/the_breath_of_life#w4535occ3, fragmented_beginning/the_breath_of_life#w4535occ4, fragmented_beginning/the_breath_of_life#w4535occ5, fragmented_beginning/the_breath_of_life#w4535occ6, fragmented_beginning/the_breath_of_life#w4535occ7 …
+- **Zaron** ×12 (lines 9, 21, 37, 38, 44, 60, 62, 63, 70, 85, 95, 110) [capitalised mid-sentence, also a Codex name: character Zaron]: fragmented_beginning/the_breath_of_life#w8917, fragmented_beginning/the_breath_of_life#w8917occ2, fragmented_beginning/the_breath_of_life#w8917occ3, fragmented_beginning/the_breath_of_life#w8917occ4, fragmented_beginning/the_breath_of_life#w8917occ5, fragmented_beginning/the_breath_of_life#w8917occ6 …
+- **Tiamat** ×7 (lines 9, 13, 15, 35, 39, 63, 111) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w308, fragmented_beginning/the_breath_of_life#w308occ2, fragmented_beginning/the_breath_of_life#w308occ3, fragmented_beginning/the_breath_of_life#w308occ4, fragmented_beginning/the_breath_of_life#w308occ5, fragmented_beginning/the_breath_of_life#w308occ6 …
+- **shallow pool** ×1 (lines 10): fragmented_beginning/the_breath_of_life#w2388
+- **patterns** ×7 (lines 10, 23, 29, 31, 57, 86, 88): fragmented_beginning/the_breath_of_life#w97, fragmented_beginning/the_breath_of_life#w97occ2, fragmented_beginning/the_breath_of_life#w97occ3, fragmented_beginning/the_breath_of_life#w97occ4, fragmented_beginning/the_breath_of_life#w97occ5, fragmented_beginning/the_breath_of_life#w97occ6 …
+- **the Nephoretti** ×14 (lines 13, 21, 30, 33, 40, 55, 64, 72, 74, 89, 93, 94, 97, 101): fragmented_beginning/the_breath_of_life#w20occ24, fragmented_beginning/the_breath_of_life#w20occ46, fragmented_beginning/the_breath_of_life#w20occ66, fragmented_beginning/the_breath_of_life#w20occ74, fragmented_beginning/the_breath_of_life#w20occ88, fragmented_beginning/the_breath_of_life#w20occ114 …
+- **vril entities** ×1 (lines 13): fragmented_beginning/the_breath_of_life#w18942
+- **Gaiana Stoneheart** ×1 (lines 13) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w18933
+- **Verdant Mika** ×3 (lines 14, 15, 41) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w12402, fragmented_beginning/the_breath_of_life#w12402occ2, fragmented_beginning/the_breath_of_life#w12402occ3
+- **Earth Giant settlement** ×1 (lines 14): fragmented_beginning/the_breath_of_life#w116occ2
+- **The Green Fragment** ×3 (lines 15, 42, 58) [variant of the Green Fragment]: fragmented_beginning/the_breath_of_life#w10occ11, fragmented_beginning/the_breath_of_life#w10occ32, fragmented_beginning/the_breath_of_life#w10occ40
+- **Green** ×11 (lines 15, 41, 42, 58, 64, 66, 68, 77, 81, 82, 84) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w2149, fragmented_beginning/the_breath_of_life#w2149occ2, fragmented_beginning/the_breath_of_life#w2149occ3, fragmented_beginning/the_breath_of_life#w2149occ4, fragmented_beginning/the_breath_of_life#w2149occ5, fragmented_beginning/the_breath_of_life#w2149occ6 …
+- **plates** ×7 (lines 16, 20, 32, 48, 59, 70, 92): fragmented_beginning/the_breath_of_life#w157, fragmented_beginning/the_breath_of_life#w157occ2, fragmented_beginning/the_breath_of_life#w157occ3, fragmented_beginning/the_breath_of_life#w157occ4, fragmented_beginning/the_breath_of_life#w157occ5, fragmented_beginning/the_breath_of_life#w157occ6 …
+- **shoulder guards** ×1 (lines 16): fragmented_beginning/the_breath_of_life#w3469
+- **tree trunk** ×1 (lines 17): fragmented_beginning/the_breath_of_life#w1371
+- **The armor** ×7 (lines 18, 22, 34, 51, 53, 82, 93) [variant of the armor]: fragmented_beginning/the_breath_of_life#w10occ12, fragmented_beginning/the_breath_of_life#w10occ17, fragmented_beginning/the_breath_of_life#w10occ26, fragmented_beginning/the_breath_of_life#w10occ35, fragmented_beginning/the_breath_of_life#w10occ38, fragmented_beginning/the_breath_of_life#w10occ51 …
+- **Aeon Keepers** ×2 (lines 21, 39) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: fragmented_beginning/the_breath_of_life#w45occ2, fragmented_beginning/the_breath_of_life#w45occ3
+- **Massive fungi** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w455
+- **fungi** ×4 (lines 23, 28, 31, 57): fragmented_beginning/the_breath_of_life#w7376, fragmented_beginning/the_breath_of_life#w7376occ2, fragmented_beginning/the_breath_of_life#w7376occ3, fragmented_beginning/the_breath_of_life#w7376occ4
+- **petrified sentinels** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w11746
+- **bioluminescent patterns** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w1720
+- **desert cacti** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w1508occ2
+- **deep-sea kelp** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w494
+- **roots** ×1 (lines 23): fragmented_beginning/the_breath_of_life#w7780
+- **vril** ×3 (lines 24, 89, 103): fragmented_beginning/the_breath_of_life#w18942occ2, fragmented_beginning/the_breath_of_life#w18942occ3, fragmented_beginning/the_breath_of_life#w18942occ4
+- **ethereal** ×2 (lines 25, 89): fragmented_beginning/the_breath_of_life#w191, fragmented_beginning/the_breath_of_life#w191occ2
+- **humming** ×4 (lines 26, 29, 40, 108): fragmented_beginning/the_breath_of_life#w6827, fragmented_beginning/the_breath_of_life#w6827occ2, fragmented_beginning/the_breath_of_life#w6827occ3, fragmented_beginning/the_breath_of_life#w6827occ4
+- **The Dragon Mail** ×9 (lines 26, 32, 40, 59, 65, 70, 92, 108, 112) [variant of the Dragon Mail]: fragmented_beginning/the_breath_of_life#w10occ21, fragmented_beginning/the_breath_of_life#w10occ25, fragmented_beginning/the_breath_of_life#w10occ28, fragmented_beginning/the_breath_of_life#w10occ41, fragmented_beginning/the_breath_of_life#w10occ45, fragmented_beginning/the_breath_of_life#w10occ47 …
+- **a vast clearing** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w27occ16
+- **a perfect circle of clear water** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w27occ17
+- **a ring of trees** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w27occ18
+- **a natural dome** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w27occ19
+- **Spores** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w19149
+- **shafts of sunlight** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w12054occ2
+- **luminous particles** ×1 (lines 28): fragmented_beginning/the_breath_of_life#w4545
+- **a structure** ×1 (lines 29): fragmented_beginning/the_breath_of_life#w27occ21
+- **bioluminescence** ×1 (lines 29): fragmented_beginning/the_breath_of_life#w1655
+- **The Heart of the Marsh** ×1 (lines 30): fragmented_beginning/the_breath_of_life#w10occ23
+- **figures** ×1 (lines 31): fragmented_beginning/the_breath_of_life#w6892
+- **humanoid** ×1 (lines 31): fragmented_beginning/the_breath_of_life#w1179
+- **features** ×3 (lines 31, 35, 42): fragmented_beginning/the_breath_of_life#w3133, fragmented_beginning/the_breath_of_life#w3133occ2, fragmented_beginning/the_breath_of_life#w3133occ3
+- **lichen** ×1 (lines 31): fragmented_beginning/the_breath_of_life#w17540
+- **crystalline formations** ×1 (lines 31): fragmented_beginning/the_breath_of_life#w36
+- **prismatic patterns** ×1 (lines 31): fragmented_beginning/the_breath_of_life#w2132
+- **breastplate** ×2 (lines 32, 71): fragmented_beginning/the_breath_of_life#w10759, fragmented_beginning/the_breath_of_life#w10759occ2
+- **a hand** ×1 (lines 33): fragmented_beginning/the_breath_of_life#w27occ23
+- **the Memory Keepers of Tiamat's last breath** ×1 (lines 35): fragmented_beginning/the_breath_of_life#w20occ75
+- **the Fragment Bearer** ×1 (lines 35) [variant of The Fragment Bearer]: fragmented_beginning/the_breath_of_life#w20occ76
+- **Fragment Bearer** ×5 (lines 35, 53, 78, 95, 107) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w14021occ2, fragmented_beginning/the_breath_of_life#w14021occ5, fragmented_beginning/the_breath_of_life#w14021occ11, fragmented_beginning/the_breath_of_life#w14021occ15, fragmented_beginning/the_breath_of_life#w14021occ19
+- **the armor that once sheltered our creator** ×1 (lines 35): fragmented_beginning/the_breath_of_life#w20occ77
+- **fragments** ×13 (lines 37, 62, 63, 75, 79, 81, 82, 83, 92, 94, 98, 109, 111): fragmented_beginning/the_breath_of_life#w1950, fragmented_beginning/the_breath_of_life#w1950occ2, fragmented_beginning/the_breath_of_life#w1950occ3, fragmented_beginning/the_breath_of_life#w1950occ4, fragmented_beginning/the_breath_of_life#w1950occ5, fragmented_beginning/the_breath_of_life#w1950occ6 …
+- **the Green Fragment** ×6 (lines 41, 66, 68, 77, 81, 98) [variant of The Green Fragment]: fragmented_beginning/the_breath_of_life#w20occ89, fragmented_beginning/the_breath_of_life#w20occ129, fragmented_beginning/the_breath_of_life#w20occ135, fragmented_beginning/the_breath_of_life#w20occ156, fragmented_beginning/the_breath_of_life#w20occ161, fragmented_beginning/the_breath_of_life#w20occ197
+- **the Red and Blue Fragments** ×2 (lines 41, 58): fragmented_beginning/the_breath_of_life#w20occ90, fragmented_beginning/the_breath_of_life#w20occ119
+- **Red** ×5 (lines 41, 58, 64, 72, 82) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w3506occ3, fragmented_beginning/the_breath_of_life#w3506occ4, fragmented_beginning/the_breath_of_life#w3506occ5, fragmented_beginning/the_breath_of_life#w3506occ6, fragmented_beginning/the_breath_of_life#w3506occ7
+- **the central structure** ×3 (lines 42, 45, 52): fragmented_beginning/the_breath_of_life#w20occ93, fragmented_beginning/the_breath_of_life#w20occ96, fragmented_beginning/the_breath_of_life#w20occ110
+- **the Memory Chamber** ×3 (lines 42, 48, 100): fragmented_beginning/the_breath_of_life#w20occ94, fragmented_beginning/the_breath_of_life#w20occ106, fragmented_beginning/the_breath_of_life#w20occ200
+- **life's purpose** ×1 (lines 44): fragmented_beginning/the_breath_of_life#w452occ3
+- **an entrance** ×1 (lines 52): fragmented_beginning/the_breath_of_life#w1138occ4
+- **green light** ×2 (lines 52, 57): fragmented_beginning/the_breath_of_life#w1119occ2, fragmented_beginning/the_breath_of_life#w1119occ3
+- **The Nephoretti elder** ×3 (lines 52, 60, 107) [variant of the Nephoretti elder]: fragmented_beginning/the_breath_of_life#w10occ36, fragmented_beginning/the_breath_of_life#w10occ42, fragmented_beginning/the_breath_of_life#w10occ64
+- **The Fragment Bearer** ×1 (lines 53) [variant of the Fragment Bearer]: fragmented_beginning/the_breath_of_life#w10occ37
+- **a sound like sighing leaves** ×1 (lines 56): fragmented_beginning/the_breath_of_life#w27occ30
+- **chamber** ×6 (lines 56, 57, 67, 86, 96, 104): fragmented_beginning/the_breath_of_life#w2662, fragmented_beginning/the_breath_of_life#w2662occ2, fragmented_beginning/the_breath_of_life#w2662occ3, fragmented_beginning/the_breath_of_life#w2662occ4, fragmented_beginning/the_breath_of_life#w2662occ5, fragmented_beginning/the_breath_of_life#w2662occ6
+- **walls** ×3 (lines 57, 86, 96): fragmented_beginning/the_breath_of_life#w1114, fragmented_beginning/the_breath_of_life#w1114occ2, fragmented_beginning/the_breath_of_life#w1114occ3
+- **plants** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w2152
+- **bioluminescent light** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w1720occ2
+- **flowing data** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w94
+- **a perfect sphere of water** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w27occ31
+- **a fragment of metal** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w27occ32
+- **brilliant green light** ×1 (lines 57): fragmented_beginning/the_breath_of_life#w7434
+- **the suspended sphere** ×1 (lines 60) [variant of The suspended sphere]: fragmented_beginning/the_breath_of_life#w20occ122
+- **The suspended sphere** ×1 (lines 63) [variant of the suspended sphere]: fragmented_beginning/the_breath_of_life#w10occ44
+- **images** ×3 (lines 63, 88, 90) [variant of Images]: fragmented_beginning/the_breath_of_life#w2334, fragmented_beginning/the_breath_of_life#w2334occ2, fragmented_beginning/the_breath_of_life#w2334occ3
+- **White** ×3 (lines 64, 87, 109) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w14851, fragmented_beginning/the_breath_of_life#w14851occ2, fragmented_beginning/the_breath_of_life#w14851occ5
+- **Violet** ×1 (lines 64): fragmented_beginning/the_breath_of_life#w7220
+- **bubble** ×6 (lines 67, 68, 73, 77, 81): fragmented_beginning/the_breath_of_life#w10584, fragmented_beginning/the_breath_of_life#w10584occ2, fragmented_beginning/the_breath_of_life#w10584occ3, fragmented_beginning/the_breath_of_life#w10584occ4, fragmented_beginning/the_breath_of_life#w10584occ5, fragmented_beginning/the_breath_of_life#w10584occ6
+- **Images** ×1 (lines 70) [variant of images]: fragmented_beginning/the_breath_of_life#w7951
+- **the consciousness within the armor** ×2 (lines 72, 94): fragmented_beginning/the_breath_of_life#w20occ146, fragmented_beginning/the_breath_of_life#w20occ183
+- **The water bubble** ×3 (lines 73, 77, 81): fragmented_beginning/the_breath_of_life#w10occ48, fragmented_beginning/the_breath_of_life#w10occ49, fragmented_beginning/the_breath_of_life#w10occ50
+- **the Nephoretti elder** ×2 (lines 73, 83) [variant of The Nephoretti elder]: fragmented_beginning/the_breath_of_life#w20occ149, fragmented_beginning/the_breath_of_life#w20occ166
+- **The chamber** ×1 (lines 86): fragmented_beginning/the_breath_of_life#w10occ53
+- **The patterns** ×1 (lines 88): fragmented_beginning/the_breath_of_life#w10occ55
+- **Ironspire** ×7 (lines 88, 89, 91, 93, 101, 103, 111) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w2635, fragmented_beginning/the_breath_of_life#w2635occ2, fragmented_beginning/the_breath_of_life#w2635occ3, fragmented_beginning/the_breath_of_life#w2635occ4, fragmented_beginning/the_breath_of_life#w2635occ5, fragmented_beginning/the_breath_of_life#w2635occ6 …
+- **foundations** ×1 (lines 88): fragmented_beginning/the_breath_of_life#w2611
+- **machinery** ×2 (lines 88, 104): fragmented_beginning/the_breath_of_life#w1041, fragmented_beginning/the_breath_of_life#w1041occ2
+- **living beings** ×1 (lines 89): fragmented_beginning/the_breath_of_life#w470
+- **pathway** ×1 (lines 96): fragmented_beginning/the_breath_of_life#w5136
+- **exterior pool** ×1 (lines 96): fragmented_beginning/the_breath_of_life#w3268
+- **White Fragment** ×2 (lines 97, 106) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w14851occ3, fragmented_beginning/the_breath_of_life#w14851occ4
+- **Green Fragment** ×1 (lines 98) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w2149occ12
+- **Nexus Engine** ×1 (lines 104) [capitalised mid-sentence]: fragmented_beginning/the_breath_of_life#w2766
+- **energy containers** ×1 (lines 104): fragmented_beginning/the_breath_of_life#w375occ12
+- **children of stone** ×1 (lines 107): fragmented_beginning/the_breath_of_life#w640occ2
+
+## Not found in the cited line (kept for review)
+
+- L8: Dragon Mail
+- L12: water
+- L15: Crimson Mika
+- L15: desert
+- L19: Dragon Mail
+- L20: Dragon Mail
+- L22: water
+- L27: Dragon Mail
+- L30: a dwelling place of the Nephoretti Elders
+- L31: a pool
+- L31: a structure
+- L36: the Red and Blue Fragments
+- L37: the Green Fragment
+- L38: the Verdant Mika
+- L39: the Mikas
+- L43: the Green Fragment
+- L45: the Green Fragment
+- L47: the Dragon Mail
+- L49: the Dragon Mail
+- L54: the Dragon Mail
+- L56: an opening
+- L62: The Nephoretti elder
+- L67: The suspended sphere
+- L69: The Nephoretti elder
+- L71: The Dragon Mail
+- L75: Tran
+- L78: The Nephoretti elder
+- L82: The Dragon Mail
+- L82: the existing fragments
+- L84: The Green Fragment
+- L85: The Nephoretti elder
+- L87: The Nephoretti elder
+- L93: Dragon Mail
+- L94: Dragon Mail
+- L95: White Fragment
+- L99: Green Fragment
+- L100: Dragon Mail
+- L100: fragments
+- L110: Dragon Mail
+- L110: fragments
+- L111: Dragon Mail
+- L12: Dragon Mail
+- L112: fragments

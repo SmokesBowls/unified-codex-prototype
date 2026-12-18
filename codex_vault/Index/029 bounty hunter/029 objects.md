@@ -1,0 +1,417 @@
+---
+chapter_number: '029'
+chapter: the_ragnarok/bounty_hunter
+index_kind: objects
+source: book_06_the_ragnarok/029_bounty_hunter.md
+source_sha256: 4b5ce54782073269b4ef2edd16cf00ae5cb6be3724963616211c0e12abee887f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/bounty_hunter
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Five hundred people** ×4 (lines 7, 83, 167, 492) [variant of five hundred people]: the_ragnarok/bounty_hunter#w2023, the_ragnarok/bounty_hunter#w2023occ5, the_ragnarok/bounty_hunter#w2023occ6, the_ragnarok/bounty_hunter#w2023occ12
+- **Geralt** ×49 (lines 9, 27, 35, 41, 53, 67, 71, 127, 135, 147, 155, 173, 209, 217, 227, 229, 235, 249, 251, 257, 259, 261, 263, 265, 277, 296, 298, 306, 310, 322, 324, 338, 340, 342, 344, 358, 364, 376, 386, 396, 400, 412, 418, 428, 432, 436, 468, 478) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/bounty_hunter#w6822, the_ragnarok/bounty_hunter#w6822occ2, the_ragnarok/bounty_hunter#w6822occ3, the_ragnarok/bounty_hunter#w6822occ4, the_ragnarok/bounty_hunter#w6822occ5, the_ragnarok/bounty_hunter#w6822occ6 …
+- **compound** ×11 (lines 9, 45, 77, 115, 191, 217, 229, 245, 263, 458, 468): the_ragnarok/bounty_hunter#w6541, the_ragnarok/bounty_hunter#w6541occ3, the_ragnarok/bounty_hunter#w6541occ4, the_ragnarok/bounty_hunter#w6541occ5, the_ragnarok/bounty_hunter#w6541occ6, the_ragnarok/bounty_hunter#w6541occ7 …
+- **the space between facilities** ×1 (lines 9): the_ragnarok/bounty_hunter#w20occ3
+- **space** ×9 (lines 9, 197, 213, 217, 239, 344, 378, 408, 440): the_ragnarok/bounty_hunter#w190, the_ragnarok/bounty_hunter#w190occ2, the_ragnarok/bounty_hunter#w190occ3, the_ragnarok/bounty_hunter#w190occ4, the_ragnarok/bounty_hunter#w190occ5, the_ragnarok/bounty_hunter#w190occ6 …
+- **impromptu command center** ×1 (lines 9): the_ragnarok/bounty_hunter#w9940
+- **training ground** ×1 (lines 9): the_ragnarok/bounty_hunter#w3387
+- **ground** ×7 (lines 9, 35, 424, 430, 440, 450, 464): the_ragnarok/bounty_hunter#w196, the_ragnarok/bounty_hunter#w196occ2, the_ragnarok/bounty_hunter#w196occ3, the_ragnarok/bounty_hunter#w196occ4, the_ragnarok/bounty_hunter#w196occ5, the_ragnarok/bounty_hunter#w196occ6 …
+- **proof** ×4 (lines 9, 45, 127, 470): the_ragnarok/bounty_hunter#w2429, the_ragnarok/bounty_hunter#w2429occ2, the_ragnarok/bounty_hunter#w2429occ3, the_ragnarok/bounty_hunter#w2429occ4
+- **liberation** ×19 (lines 9, 27, 37, 45, 51, 59, 77, 85, 115, 119, 267, 269, 285, 418, 470, 480, 484, 490, 500): the_ragnarok/bounty_hunter#w6012, the_ragnarok/bounty_hunter#w6012occ2, the_ragnarok/bounty_hunter#w6012occ3, the_ragnarok/bounty_hunter#w6012occ4, the_ragnarok/bounty_hunter#w6012occ5, the_ragnarok/bounty_hunter#w6012occ6 …
+- **voices** ×4 (lines 11, 81, 171, 494): the_ragnarok/bounty_hunter#w2284, the_ragnarok/bounty_hunter#w2284occ2, the_ragnarok/bounty_hunter#w2284occ3, the_ragnarok/bounty_hunter#w2284occ4
+- **lives** ×3 (lines 11, 115, 119): the_ragnarok/bounty_hunter#w2316, the_ragnarok/bounty_hunter#w2316occ2, the_ragnarok/bounty_hunter#w2316occ3
+- **designation** ×10 (lines 11, 79, 161, 177, 390, 408, 450, 454, 470, 488): the_ragnarok/bounty_hunter#w3000, the_ragnarok/bounty_hunter#w3000occ2, the_ragnarok/bounty_hunter#w3000occ3, the_ragnarok/bounty_hunter#w3000occ4, the_ragnarok/bounty_hunter#w3000occ5, the_ragnarok/bounty_hunter#w3000occ6 …
+- **galaxy** ×7 (lines 11, 19, 87, 167, 177, 223, 476): the_ragnarok/bounty_hunter#w5508, the_ragnarok/bounty_hunter#w5508occ2, the_ragnarok/bounty_hunter#w5508occ3, the_ragnarok/bounty_hunter#w5508occ4, the_ragnarok/bounty_hunter#w5508occ5, the_ragnarok/bounty_hunter#w5508occ6 …
+- **Food** ×1 (lines 15): the_ragnarok/bounty_hunter#w5723
+- **Water** ×1 (lines 15): the_ragnarok/bounty_hunter#w208
+- **Shelter** ×1 (lines 15): the_ragnarok/bounty_hunter#w1749
+- **Medical care** ×1 (lines 15): the_ragnarok/bounty_hunter#w9943
+- **injured** ×1 (lines 15): the_ragnarok/bounty_hunter#w2511
+- **decades of systematic abuse** ×1 (lines 15): the_ragnarok/bounty_hunter#w2544
+- **Coordination** ×2 (lines 15, 133) [variant of coordination]: the_ragnarok/bounty_hunter#w8884, the_ragnarok/bounty_hunter#w8884occ2
+- **groups** ×1 (lines 15): the_ragnarok/bounty_hunter#w1539
+- **Leadership structures** ×1 (lines 15): the_ragnarok/bounty_hunter#w9945
+- **hierarchy** ×3 (lines 15, 97, 165): the_ragnarok/bounty_hunter#w4505, the_ragnarok/bounty_hunter#w4505occ2, the_ragnarok/bounty_hunter#w4505occ3
+- **training** ×12 (lines 17, 63, 73, 107, 125, 155, 163, 217, 227, 430) [variant of Training]: the_ragnarok/bounty_hunter#w3387occ2, the_ragnarok/bounty_hunter#w3387occ3, the_ragnarok/bounty_hunter#w3387occ4, the_ragnarok/bounty_hunter#w3387occ5, the_ragnarok/bounty_hunter#w3387occ6, the_ragnarok/bounty_hunter#w3387occ9 …
+- **freed slaves** ×8 (lines 19, 59, 73, 95, 141, 217, 239, 261): the_ragnarok/bounty_hunter#w8012occ2, the_ragnarok/bounty_hunter#w8012occ5, the_ragnarok/bounty_hunter#w8012occ7, the_ragnarok/bounty_hunter#w8012occ9, the_ragnarok/bounty_hunter#w8012occ10, the_ragnarok/bounty_hunter#w8012occ11 …
+- **achieved** ×9 (lines 19, 37, 51, 85, 398, 414, 422, 470, 490): the_ragnarok/bounty_hunter#w2754, the_ragnarok/bounty_hunter#w2754occ2, the_ragnarok/bounty_hunter#w2754occ3, the_ragnarok/bounty_hunter#w2754occ4, the_ragnarok/bounty_hunter#w2754occ5, the_ragnarok/bounty_hunter#w2754occ6 …
+- **Federation** ×9 (lines 19, 49, 221, 225, 378, 408, 436, 450, 482) [capitalised mid-sentence, also a Codex name: faction Federation]: the_ragnarok/bounty_hunter#w7822, the_ragnarok/bounty_hunter#w7822occ2, the_ragnarok/bounty_hunter#w7822occ3, the_ragnarok/bounty_hunter#w7822occ4, the_ragnarok/bounty_hunter#w7822occ5, the_ragnarok/bounty_hunter#w7822occ6 …
+- **five hundred people** ×11 (lines 21, 29, 57, 65, 97, 129, 225, 312, 390, 438, 468) [variant of Five hundred people]: the_ragnarok/bounty_hunter#w1670occ5, the_ragnarok/bounty_hunter#w1670occ6, the_ragnarok/bounty_hunter#w1670occ8, the_ragnarok/bounty_hunter#w1670occ9, the_ragnarok/bounty_hunter#w1670occ10, the_ragnarok/bounty_hunter#w1670occ12 …
+- **survival** ×6 (lines 21, 81, 101, 103, 490, 494): the_ragnarok/bounty_hunter#w814, the_ragnarok/bounty_hunter#w814occ2, the_ragnarok/bounty_hunter#w814occ3, the_ragnarok/bounty_hunter#w814occ4, the_ragnarok/bounty_hunter#w814occ5, the_ragnarok/bounty_hunter#w814occ6
+- **coordination** ×10 (lines 21, 63, 99, 103, 109, 129, 155, 173, 217, 306) [variant of Coordination]: the_ragnarok/bounty_hunter#w1551, the_ragnarok/bounty_hunter#w1551occ2, the_ragnarok/bounty_hunter#w1551occ3, the_ragnarok/bounty_hunter#w1551occ4, the_ragnarok/bounty_hunter#w1551occ5, the_ragnarok/bounty_hunter#w1551occ6 …
+- **freedom** ×15 (lines 23, 79, 119, 165, 207, 225, 235, 253, 273, 281, 438, 442, 462, 478, 496): the_ragnarok/bounty_hunter#w3413, the_ragnarok/bounty_hunter#w3413occ2, the_ragnarok/bounty_hunter#w3413occ3, the_ragnarok/bounty_hunter#w3413occ4, the_ragnarok/bounty_hunter#w3413occ5, the_ragnarok/bounty_hunter#w3413occ6 …
+- **crude weapons** ×2 (lines 23, 59): the_ragnarok/bounty_hunter#w614, the_ragnarok/bounty_hunter#w614occ2
+- **weapons** ×8 (lines 23, 59, 63, 65, 141, 147, 149, 348): the_ragnarok/bounty_hunter#w3042, the_ragnarok/bounty_hunter#w3042occ2, the_ragnarok/bounty_hunter#w3042occ3, the_ragnarok/bounty_hunter#w3042occ4, the_ragnarok/bounty_hunter#w3042occ5, the_ragnarok/bounty_hunter#w3042occ6 …
+- **fundamental** ×9 (lines 25, 107, 121, 213, 239, 257, 292, 308, 340): the_ragnarok/bounty_hunter#w755, the_ragnarok/bounty_hunter#w755occ2, the_ragnarok/bounty_hunter#w755occ3, the_ragnarok/bounty_hunter#w755occ4, the_ragnarok/bounty_hunter#w755occ5, the_ragnarok/bounty_hunter#w755occ6 …
+- **elevated position** ×1 (lines 27): the_ragnarok/bounty_hunter#w4443
+- **compound wall** ×1 (lines 27): the_ragnarok/bounty_hunter#w6541occ2
+- **assembly** ×12 (lines 27, 39, 51, 61, 75, 81, 225, 344, 390, 470, 480, 490): the_ragnarok/bounty_hunter#w185, the_ragnarok/bounty_hunter#w185occ2, the_ragnarok/bounty_hunter#w185occ3, the_ragnarok/bounty_hunter#w185occ4, the_ragnarok/bounty_hunter#w185occ5, the_ragnarok/bounty_hunter#w185occ6 …
+- **responsibility** ×2 (lines 27, 105): the_ragnarok/bounty_hunter#w295, the_ragnarok/bounty_hunter#w295occ2
+- **commitment** ×3 (lines 29, 81, 494): the_ragnarok/bounty_hunter#w6507, the_ragnarok/bounty_hunter#w6507occ2, the_ragnarok/bounty_hunter#w6507occ3
+- **Zaron** ×18 (lines 31, 131, 137, 173, 253, 306, 322, 324, 336, 340, 342, 370, 376, 394, 400, 414, 422, 430) [capitalised mid-sentence, variant of ZARON, also a Codex name: character Zaron]: the_ragnarok/bounty_hunter#w8917, the_ragnarok/bounty_hunter#w8917occ2, the_ragnarok/bounty_hunter#w8917occ3, the_ragnarok/bounty_hunter#w8917occ4, the_ragnarok/bounty_hunter#w8917occ5, the_ragnarok/bounty_hunter#w8917occ6 …
+- **leadership** ×5 (lines 33, 71, 97, 131, 137): the_ragnarok/bounty_hunter#w8020, the_ragnarok/bounty_hunter#w8020occ2, the_ragnarok/bounty_hunter#w8020occ3, the_ragnarok/bounty_hunter#w8020occ4, the_ragnarok/bounty_hunter#w8020occ5
+- **Applicator** ×30 (lines 33, 133, 173, 241, 247, 249, 253, 257, 259, 261, 265, 292, 296, 300, 306, 308, 316, 322, 324, 332, 334, 340, 342, 350, 368, 376, 392, 400, 416, 422) [capitalised mid-sentence, variant of APPLICATOR]: the_ragnarok/bounty_hunter#w7907, the_ragnarok/bounty_hunter#w7907occ2, the_ragnarok/bounty_hunter#w7907occ3, the_ragnarok/bounty_hunter#w7907occ4, the_ragnarok/bounty_hunter#w7907occ5, the_ragnarok/bounty_hunter#w7907occ6 …
+- **wing-mounts** ×3 (lines 37, 209, 380) [variant of Wing-mounts]: the_ragnarok/bounty_hunter#w3184, the_ragnarok/bounty_hunter#w3184occ2, the_ragnarok/bounty_hunter#w3184occ3
+- **capability** ×17 (lines 37, 57, 99, 107, 109, 127, 137, 165, 173, 197, 247, 263, 390, 404, 416, 444, 464): the_ragnarok/bounty_hunter#w1971, the_ragnarok/bounty_hunter#w1971occ2, the_ragnarok/bounty_hunter#w1971occ3, the_ragnarok/bounty_hunter#w1971occ4, the_ragnarok/bounty_hunter#w1971occ5, the_ragnarok/bounty_hunter#w1971occ6 …
+- **five hundred faces** ×2 (lines 39, 480): the_ragnarok/bounty_hunter#w1670occ7, the_ragnarok/bounty_hunter#w1670occ23
+- **compounds** ×5 (lines 41, 47, 77, 125, 484): the_ragnarok/bounty_hunter#w9789, the_ragnarok/bounty_hunter#w9789occ2, the_ragnarok/bounty_hunter#w9789occ3, the_ragnarok/bounty_hunter#w9789occ4, the_ragnarok/bounty_hunter#w9789occ5
+- **voice** ×4 (lines 41, 63, 229, 233): the_ragnarok/bounty_hunter#w1472, the_ragnarok/bounty_hunter#w1472occ2, the_ragnarok/bounty_hunter#w1472occ3, the_ragnarok/bounty_hunter#w1472occ4
+- **armor** ×27 (lines 41, 55, 57, 65, 127, 143, 145, 147, 153, 173, 209, 227, 229, 249, 300, 324, 330, 356, 380, 386, 388, 398, 404, 440, 450, 468): the_ragnarok/bounty_hunter#w7457, the_ragnarok/bounty_hunter#w7457occ2, the_ragnarok/bounty_hunter#w7457occ3, the_ragnarok/bounty_hunter#w7457occ4, the_ragnarok/bounty_hunter#w7457occ5, the_ragnarok/bounty_hunter#w7457occ6 …
+- **casualties** ×5 (lines 41, 57, 115, 410): the_ragnarok/bounty_hunter#w3633, the_ragnarok/bounty_hunter#w3633occ2, the_ragnarok/bounty_hunter#w3633occ3, the_ragnarok/bounty_hunter#w3633occ4, the_ragnarok/bounty_hunter#w3633occ5
+- **combat** ×7 (lines 41, 129, 135, 271, 390, 402, 444) [variant of Combat]: the_ragnarok/bounty_hunter#w3380, the_ragnarok/bounty_hunter#w3380occ3, the_ragnarok/bounty_hunter#w3380occ4, the_ragnarok/bounty_hunter#w3380occ6, the_ragnarok/bounty_hunter#w3380occ7, the_ragnarok/bounty_hunter#w3380occ8 …
+- **demonstration** ×5 (lines 45, 171, 273, 444, 470): the_ragnarok/bounty_hunter#w1627, the_ragnarok/bounty_hunter#w1627occ2, the_ragnarok/bounty_hunter#w1627occ3, the_ragnarok/bounty_hunter#w1627occ4, the_ragnarok/bounty_hunter#w1627occ5
+- **pattern** ×1 (lines 45): the_ragnarok/bounty_hunter#w982
+- **Strategy** ×1 (lines 45) [variant of strategy]: the_ragnarok/bounty_hunter#w9961
+- **cosmic order** ×9 (lines 47, 185, 273, 285, 414, 436, 444, 458, 470): the_ragnarok/bounty_hunter#w58, the_ragnarok/bounty_hunter#w58occ2, the_ragnarok/bounty_hunter#w58occ3, the_ragnarok/bounty_hunter#w58occ4, the_ragnarok/bounty_hunter#w58occ6, the_ragnarok/bounty_hunter#w58occ7 …
+- **order** ×11 (lines 47, 99, 185, 273, 285, 390, 414, 436, 444, 458, 470): the_ragnarok/bounty_hunter#w3229, the_ragnarok/bounty_hunter#w3229occ2, the_ragnarok/bounty_hunter#w3229occ3, the_ragnarok/bounty_hunter#w3229occ4, the_ragnarok/bounty_hunter#w3229occ5, the_ragnarok/bounty_hunter#w3229occ6 …
+- **Anunnaki** ×9 (lines 49, 65, 103, 141, 143, 259, 292, 408, 482) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_ragnarok/bounty_hunter#w2976, the_ragnarok/bounty_hunter#w2976occ2, the_ragnarok/bounty_hunter#w2976occ4, the_ragnarok/bounty_hunter#w2976occ5, the_ragnarok/bounty_hunter#w2976occ6, the_ragnarok/bounty_hunter#w2976occ8 …
+- **spreading** ×4 (lines 49, 77, 484, 490): the_ragnarok/bounty_hunter#w2926, the_ragnarok/bounty_hunter#w2926occ2, the_ragnarok/bounty_hunter#w2926occ3, the_ragnarok/bounty_hunter#w2926occ4
+- **fear** ×5 (lines 51, 81, 308, 480, 488): the_ragnarok/bounty_hunter#w1397, the_ragnarok/bounty_hunter#w1397occ2, the_ragnarok/bounty_hunter#w1397occ3, the_ragnarok/bounty_hunter#w1397occ4, the_ragnarok/bounty_hunter#w1397occ5
+- **determination** ×5 (lines 51, 81, 324, 480, 490): the_ragnarok/bounty_hunter#w735, the_ragnarok/bounty_hunter#w735occ2, the_ragnarok/bounty_hunter#w735occ3, the_ragnarok/bounty_hunter#w735occ4, the_ragnarok/bounty_hunter#w735occ5
+- **recognition** ×9 (lines 51, 71, 103, 119, 227, 263, 412, 480, 490): the_ragnarok/bounty_hunter#w89, the_ragnarok/bounty_hunter#w89occ2, the_ragnarok/bounty_hunter#w89occ3, the_ragnarok/bounty_hunter#w89occ4, the_ragnarok/bounty_hunter#w89occ5, the_ragnarok/bounty_hunter#w89occ6 …
+- **forces** ×11 (lines 53, 63, 69, 115, 213, 239, 340, 408, 422, 482, 504): the_ragnarok/bounty_hunter#w476, the_ragnarok/bounty_hunter#w476occ2, the_ragnarok/bounty_hunter#w476occ3, the_ragnarok/bounty_hunter#w476occ4, the_ragnarok/bounty_hunter#w476occ5, the_ragnarok/bounty_hunter#w476occ6 …
+- **Dragon Mail** ×2 (lines 55, 209) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w4535, the_ragnarok/bounty_hunter#w4535occ2
+- **gleamed** ×1 (lines 55): the_ragnarok/bounty_hunter#w6993
+- **power** ×5 (lines 55, 209, 328, 338, 472): the_ragnarok/bounty_hunter#w2566, the_ragnarok/bounty_hunter#w2566occ2, the_ragnarok/bounty_hunter#w2566occ3, the_ragnarok/bounty_hunter#w2566occ4, the_ragnarok/bounty_hunter#w2566occ5
+- **assembled beings** ×1 (lines 55): the_ragnarok/bounty_hunter#w1549
+- **match** ×5 (lines 55, 103, 109, 472): the_ragnarok/bounty_hunter#w4566, the_ragnarok/bounty_hunter#w4566occ2, the_ragnarok/bounty_hunter#w4566occ3, the_ragnarok/bounty_hunter#w4566occ4, the_ragnarok/bounty_hunter#w4566occ5
+- **army** ×4 (lines 59, 83, 165): the_ragnarok/bounty_hunter#w4580, the_ragnarok/bounty_hunter#w4580occ2, the_ragnarok/bounty_hunter#w4580occ3, the_ragnarok/bounty_hunter#w4580occ4
+- **Coordinated** ×1 (lines 59): the_ragnarok/bounty_hunter#w7329
+- **Trained** ×1 (lines 59): the_ragnarok/bounty_hunter#w9965
+- **desperate courage** ×1 (lines 59): the_ragnarok/bounty_hunter#w2402occ3
+- **Oreck** ×7 (lines 61, 97, 109, 155, 267, 296, 344) [capitalised mid-sentence, also a Codex name: character Oreck]: the_ragnarok/bounty_hunter#w8879, the_ragnarok/bounty_hunter#w8879occ2, the_ragnarok/bounty_hunter#w8879occ3, the_ragnarok/bounty_hunter#w8879occ4, the_ragnarok/bounty_hunter#w8879occ5, the_ragnarok/bounty_hunter#w8879occ6 …
+- **massive reptilian presence** ×1 (lines 61): the_ragnarok/bounty_hunter#w420
+- **eyes** ×14 (lines 61, 75, 211, 235, 259, 265, 275, 296, 332, 344, 358, 432, 452, 474): the_ragnarok/bounty_hunter#w1180, the_ragnarok/bounty_hunter#w1180occ2, the_ragnarok/bounty_hunter#w1180occ3, the_ragnarok/bounty_hunter#w1180occ4, the_ragnarok/bounty_hunter#w1180occ5, the_ragnarok/bounty_hunter#w1180occ6 …
+- **weeks** ×7 (lines 61, 103, 135, 191, 227, 306, 430): the_ragnarok/bounty_hunter#w6274, the_ragnarok/bounty_hunter#w6274occ2, the_ragnarok/bounty_hunter#w6274occ3, the_ragnarok/bounty_hunter#w6274occ4, the_ragnarok/bounty_hunter#w6274occ5, the_ragnarok/bounty_hunter#w6274occ6 …
+- **centuries** ×4 (lines 61, 97, 103, 267): the_ragnarok/bounty_hunter#w2340, the_ragnarok/bounty_hunter#w2340occ2, the_ragnarok/bounty_hunter#w2340occ3, the_ragnarok/bounty_hunter#w2340occ4
+- **military experience** ×1 (lines 61): the_ragnarok/bounty_hunter#w3049
+- **experience** ×4 (lines 61, 97, 103, 402): the_ragnarok/bounty_hunter#w769, the_ragnarok/bounty_hunter#w769occ2, the_ragnarok/bounty_hunter#w769occ3, the_ragnarok/bounty_hunter#w769occ4
+- **energy weapons** ×3 (lines 63, 141, 147): the_ragnarok/bounty_hunter#w375, the_ragnarok/bounty_hunter#w375occ2, the_ragnarok/bounty_hunter#w375occ3
+- **tactical coordination** ×2 (lines 63, 155): the_ragnarok/bounty_hunter#w2992occ2, the_ragnarok/bounty_hunter#w2992occ12
+- **Squad-based operations** ×1 (lines 63): the_ragnarok/bounty_hunter#w9967
+- **sight lines** ×3 (lines 63, 101, 109): the_ragnarok/bounty_hunter#w6049, the_ragnarok/bounty_hunter#w6049occ2, the_ragnarok/bounty_hunter#w6049occ3
+- **cover** ×1 (lines 63): the_ragnarok/bounty_hunter#w2505
+- **compress enemy forces** ×1 (lines 63): the_ragnarok/bounty_hunter#w1689
+- **strategic positioning** ×1 (lines 63): the_ragnarok/bounty_hunter#w3068
+- **Mika** ×7 (lines 65, 145, 157, 265, 296, 344, 474) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/bounty_hunter#w7362, the_ragnarok/bounty_hunter#w7362occ2, the_ragnarok/bounty_hunter#w7362occ3, the_ragnarok/bounty_hunter#w7362occ4, the_ragnarok/bounty_hunter#w7362occ5, the_ragnarok/bounty_hunter#w7362occ6 …
+- **stolen Anunnaki weapons** ×1 (lines 65): the_ragnarok/bounty_hunter#w8140occ2
+- **materials** ×2 (lines 65, 143): the_ragnarok/bounty_hunter#w3174, the_ragnarok/bounty_hunter#w3174occ2
+- **confiscation** ×1 (lines 65): the_ragnarok/bounty_hunter#w9451
+- **Aeon Keeper components** ×1 (lines 69): the_ragnarok/bounty_hunter#w45
+- **Protection** ×1 (lines 69): the_ragnarok/bounty_hunter#w5012
+- **Anunnaki forces** ×1 (lines 69): the_ragnarok/bounty_hunter#w2976occ3
+- **fighting chance** ×1 (lines 69): the_ragnarok/bounty_hunter#w1217
+- **desperation** ×2 (lines 69, 263): the_ragnarok/bounty_hunter#w4403, the_ragnarok/bounty_hunter#w4403occ2
+- **everything** ×7 (lines 71, 85, 211, 225, 398, 422, 496): the_ragnarok/bounty_hunter#w649, the_ragnarok/bounty_hunter#w649occ2, the_ragnarok/bounty_hunter#w649occ3, the_ragnarok/bounty_hunter#w649occ4, the_ragnarok/bounty_hunter#w649occ5, the_ragnarok/bounty_hunter#w649occ6 …
+- **equipment manufacturing** ×3 (lines 73, 125, 163): the_ragnarok/bounty_hunter#w7783occ2, the_ragnarok/bounty_hunter#w7783occ3, the_ragnarok/bounty_hunter#w7783occ5
+- **liberation operations** ×1 (lines 73): the_ragnarok/bounty_hunter#w6012occ7
+- **movement** ×7 (lines 79, 157, 177, 219, 462, 464, 486): the_ragnarok/bounty_hunter#w1276, the_ragnarok/bounty_hunter#w1276occ2, the_ragnarok/bounty_hunter#w1276occ3, the_ragnarok/bounty_hunter#w1276occ4, the_ragnarok/bounty_hunter#w1276occ5, the_ragnarok/bounty_hunter#w1276occ6 …
+- **Ragnarok** ×11 (lines 79, 161, 175, 221, 229, 275, 283, 450, 454, 470, 488) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/bounty_hunter#w8560, the_ragnarok/bounty_hunter#w8560occ2, the_ragnarok/bounty_hunter#w8560occ3, the_ragnarok/bounty_hunter#w8560occ4, the_ragnarok/bounty_hunter#w8560occ5, the_ragnarok/bounty_hunter#w8560occ6 …
+- **agreement** ×1 (lines 81): the_ragnarok/bounty_hunter#w1665
+- **concern** ×1 (lines 81): the_ragnarok/bounty_hunter#w3729
+- **cause** ×6 (lines 81, 215, 366, 376, 494): the_ragnarok/bounty_hunter#w3885, the_ragnarok/bounty_hunter#w3885occ2, the_ragnarok/bounty_hunter#w3885occ3, the_ragnarok/bounty_hunter#w3885occ4, the_ragnarok/bounty_hunter#w3885occ5, the_ragnarok/bounty_hunter#w3885occ7
+- **individual survival** ×2 (lines 81, 494): the_ragnarok/bounty_hunter#w1336occ4, the_ragnarok/bounty_hunter#w1336occ17
+- **risk** ×1 (lines 85): the_ragnarok/bounty_hunter#w914
+- **still enslaved** ×2 (lines 85, 496): the_ragnarok/bounty_hunter#w428occ2, the_ragnarok/bounty_hunter#w428occ10
+- **enslavement** ×7 (lines 87, 121, 344, 390, 436, 468, 488): the_ragnarok/bounty_hunter#w7607, the_ragnarok/bounty_hunter#w7607occ2, the_ragnarok/bounty_hunter#w7607occ3, the_ragnarok/bounty_hunter#w7607occ4, the_ragnarok/bounty_hunter#w7607occ5, the_ragnarok/bounty_hunter#w7607occ6 …
+- **challenged** ×2 (lines 87, 390): the_ragnarok/bounty_hunter#w2864, the_ragnarok/bounty_hunter#w2864occ2
+- **accumulated choice** ×1 (lines 87): the_ragnarok/bounty_hunter#w2043
+- **divine intervention** ×1 (lines 87): the_ragnarok/bounty_hunter#w3158
+- **forging** ×1 (lines 89): the_ragnarok/bounty_hunter#w9976
+- **The Crucible** ×1 (lines 93) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w10occ10
+- **training grounds** ×1 (lines 95) [also a Codex name: location training grounds]: the_ragnarok/bounty_hunter#w3387occ7
+- **mining operations** ×2 (lines 95, 143): the_ragnarok/bounty_hunter#w7046, the_ragnarok/bounty_hunter#w7046occ2
+- **open spaces** ×1 (lines 95): the_ragnarok/bounty_hunter#w4455
+- **rock** ×1 (lines 95): the_ragnarok/bounty_hunter#w632
+- **combat drills** ×1 (lines 95): the_ragnarok/bounty_hunter#w3380occ2
+- **tactical exercises** ×1 (lines 95): the_ragnarok/bounty_hunter#w2992occ4
+- **capabilities** ×8 (lines 95, 127, 141, 362, 408, 454, 472): the_ragnarok/bounty_hunter#w1740, the_ragnarok/bounty_hunter#w1740occ2, the_ragnarok/bounty_hunter#w1740occ3, the_ragnarok/bounty_hunter#w1740occ4, the_ragnarok/bounty_hunter#w1740occ5, the_ragnarok/bounty_hunter#w1740occ6 …
+- **military precision** ×1 (lines 97): the_ragnarok/bounty_hunter#w3049occ2
+- **squads** ×4 (lines 97, 101, 123, 191): the_ragnarok/bounty_hunter#w9979, the_ragnarok/bounty_hunter#w9979occ2, the_ragnarok/bounty_hunter#w9979occ3, the_ragnarok/bounty_hunter#w9979occ4
+- **tactical awareness** ×1 (lines 97): the_ragnarok/bounty_hunter#w2992occ5
+- **functional** ×2 (lines 97, 213): the_ragnarok/bounty_hunter#w3179, the_ragnarok/bounty_hunter#w3179occ2
+- **oppressive** ×1 (lines 97): the_ragnarok/bounty_hunter#w6853
+- **Combat** ×1 (lines 99) [variant of combat]: the_ragnarok/bounty_hunter#w4769
+- **chaos** ×3 (lines 99, 386): the_ragnarok/bounty_hunter#w67, the_ragnarok/bounty_hunter#w67occ2, the_ragnarok/bounty_hunter#w67occ3
+- **squad leaders** ×3 (lines 99, 119, 135) [also a Codex name: character twenty-five squad leaders]: the_ragnarok/bounty_hunter#w9981, the_ragnarok/bounty_hunter#w9981occ2, the_ragnarok/bounty_hunter#w9981occ3
+- **rigid commands** ×1 (lines 99): the_ragnarok/bounty_hunter#w5155
+- **practiced coordination** ×1 (lines 99): the_ragnarok/bounty_hunter#w2793
+- **instinctive** ×1 (lines 99): the_ragnarok/bounty_hunter#w2332
+- **deliberate** ×1 (lines 99): the_ragnarok/bounty_hunter#w1852
+- **training area** ×1 (lines 101): the_ragnarok/bounty_hunter#w3387occ8
+- **formations** ×3 (lines 101, 123, 342): the_ragnarok/bounty_hunter#w1389, the_ragnarok/bounty_hunter#w1389occ2, the_ragnarok/bounty_hunter#w1389occ3
+- **units** ×1 (lines 101): the_ragnarok/bounty_hunter#w3385
+- **individuals** ×3 (lines 101, 163, 472): the_ragnarok/bounty_hunter#w1785, the_ragnarok/bounty_hunter#w1785occ2, the_ragnarok/bounty_hunter#w1785occ3
+- **covering fire** ×1 (lines 101): the_ragnarok/bounty_hunter#w9111
+- **supporting** ×1 (lines 101): the_ragnarok/bounty_hunter#w5200
+- **individual heroics** ×2 (lines 101, 117): the_ragnarok/bounty_hunter#w1336occ5, the_ragnarok/bounty_hunter#w1336occ7
+- **intensive practice** ×1 (lines 103): the_ragnarok/bounty_hunter#w6327
+- **functioning** ×6 (lines 103, 310, 330, 332, 376, 472): the_ragnarok/bounty_hunter#w3352, the_ragnarok/bounty_hunter#w3352occ2, the_ragnarok/bounty_hunter#w3352occ3, the_ragnarok/bounty_hunter#w3352occ4, the_ragnarok/bounty_hunter#w3352occ5, the_ragnarok/bounty_hunter#w3352occ6
+- **unified force** ×2 (lines 103, 350): the_ragnarok/bounty_hunter#w870occ2, the_ragnarok/bounty_hunter#w870occ8
+- **Dren** ×1 (lines 105) [also a Codex name: character Dren]: the_ragnarok/bounty_hunter#w9743
+- **volunteer** ×1 (lines 105): the_ragnarok/bounty_hunter#w9770
+- **campaign** ×1 (lines 105): the_ragnarok/bounty_hunter#w8511
+- **Faster** ×2 (lines 107, 462): the_ragnarok/bounty_hunter#w9983, the_ragnarok/bounty_hunter#w9983occ2
+- **stronger** ×1 (lines 107): the_ragnarok/bounty_hunter#w3471
+- **better equipped** ×1 (lines 107): the_ragnarok/bounty_hunter#w355occ2
+- **differences** ×1 (lines 107): the_ragnarok/bounty_hunter#w7743
+- **superior capability** ×1 (lines 109): the_ragnarok/bounty_hunter#w1628occ2
+- **relevant** ×1 (lines 109): the_ragnarok/bounty_hunter#w330
+- **attacked** ×1 (lines 109): the_ragnarok/bounty_hunter#w3615
+- **six directions** ×1 (lines 109): the_ragnarok/bounty_hunter#w44
+- **environment** ×1 (lines 109) [variant of Environment]: the_ragnarok/bounty_hunter#w5874
+- **manipulated** ×2 (lines 109, 213): the_ragnarok/bounty_hunter#w1953, the_ragnarok/bounty_hunter#w1953occ2
+- **tactical decision** ×1 (lines 109): the_ragnarok/bounty_hunter#w2992occ6
+- **countered** ×1 (lines 109): the_ragnarok/bounty_hunter#w711
+- **swarm** ×1 (lines 111): the_ragnarok/bounty_hunter#w9986
+- **network** ×4 (lines 111, 165, 261, 350) [variant of Network]: the_ragnarok/bounty_hunter#w2800, the_ragnarok/bounty_hunter#w2800occ2, the_ragnarok/bounty_hunter#w2800occ3, the_ragnarok/bounty_hunter#w2800occ4
+- **distributed intelligence** ×1 (lines 111): the_ragnarok/bounty_hunter#w82
+- **individual superiority** ×1 (lines 111): the_ragnarok/bounty_hunter#w1336occ6
+- **accumulated tactical advantage** ×1 (lines 111): the_ragnarok/bounty_hunter#w2043occ2
+- **vertical pupils** ×1 (lines 113): the_ragnarok/bounty_hunter#w2486
+- **assembled leaders** ×1 (lines 113): the_ragnarok/bounty_hunter#w1549occ3
+- **return** ×6 (lines 115, 149, 263, 324, 482): the_ragnarok/bounty_hunter#w3975, the_ragnarok/bounty_hunter#w3975occ2, the_ragnarok/bounty_hunter#w3975occ3, the_ragnarok/bounty_hunter#w3975occ4, the_ragnarok/bounty_hunter#w3975occ5, the_ragnarok/bounty_hunter#w3975occ6
+- **demonstrated truth** ×1 (lines 117): the_ragnarok/bounty_hunter#w3604occ3
+- **enslaving** ×2 (lines 117, 458): the_ragnarok/bounty_hunter#w7502, the_ragnarok/bounty_hunter#w7502occ2
+- **conscious beings** ×2 (lines 117, 458): the_ragnarok/bounty_hunter#w2317, the_ragnarok/bounty_hunter#w2317occ3
+- **costs** ×1 (lines 117): the_ragnarok/bounty_hunter#w3891
+- **extracting resources** ×1 (lines 117): the_ragnarok/bounty_hunter#w5759
+- **justifies** ×1 (lines 117): the_ragnarok/bounty_hunter#w9922
+- **prices** ×4 (lines 119, 121, 404, 480): the_ragnarok/bounty_hunter#w9426, the_ragnarok/bounty_hunter#w9426occ2, the_ragnarok/bounty_hunter#w9426occ3, the_ragnarok/bounty_hunter#w9426occ4
+- **effort** ×1 (lines 119): the_ragnarok/bounty_hunter#w1330
+- **sacrifices** ×1 (lines 119): the_ragnarok/bounty_hunter#w9989
+- **inspiring rhetoric** ×1 (lines 119): the_ragnarok/bounty_hunter#w9990
+- **Training** ×2 (lines 123, 135) [variant of training]: the_ragnarok/bounty_hunter#w8453, the_ragnarok/bounty_hunter#w8453occ2
+- **understanding** ×4 (lines 123, 340, 348, 422): the_ragnarok/bounty_hunter#w638, the_ragnarok/bounty_hunter#w638occ2, the_ragnarok/bounty_hunter#w638occ3, the_ragnarok/bounty_hunter#w638occ4
+- **knowledge** ×1 (lines 129): the_ragnarok/bounty_hunter#w270
+- **consciousness** ×21 (lines 129, 245, 247, 249, 253, 257, 265, 292, 294, 300, 308, 324, 328, 334, 338, 350, 354, 436, 444, 472): the_ragnarok/bounty_hunter#w30, the_ragnarok/bounty_hunter#w30occ2, the_ragnarok/bounty_hunter#w30occ3, the_ragnarok/bounty_hunter#w30occ4, the_ragnarok/bounty_hunter#w30occ5, the_ragnarok/bounty_hunter#w30occ6 …
+- **Social dynamics analysis** ×1 (lines 133): the_ragnarok/bounty_hunter#w7326
+- **weapon** ×6 (lines 137, 215, 265, 400, 474): the_ragnarok/bounty_hunter#w3144, the_ragnarok/bounty_hunter#w3144occ2, the_ragnarok/bounty_hunter#w3144occ3, the_ragnarok/bounty_hunter#w3144occ4, the_ragnarok/bounty_hunter#w3144occ5, the_ragnarok/bounty_hunter#w3144occ6
+- **defensive fields** ×1 (lines 141): the_ragnarok/bounty_hunter#w2081
+- **combat systems** ×1 (lines 141): the_ragnarok/bounty_hunter#w3380occ5
+- **chest plate** ×1 (lines 151): the_ragnarok/bounty_hunter#w1927occ2
+- **command structure** ×1 (lines 165): the_ragnarok/bounty_hunter#w892occ2
+- **silence** ×2 (lines 181, 219) [variant of Silence]: the_ragnarok/bounty_hunter#w665, the_ragnarok/bounty_hunter#w665occ2
+- **darkness** ×1 (lines 183): the_ragnarok/bounty_hunter#w1694
+- **hunter** ×23 (lines 185, 207, 221, 229, 269, 304, 342, 350, 354, 366, 378, 388, 398, 404, 408, 412, 424, 430, 434, 444, 450, 466, 512): the_ragnarok/bounty_hunter#w9481occ2, the_ragnarok/bounty_hunter#w9481occ3, the_ragnarok/bounty_hunter#w9481occ4, the_ragnarok/bounty_hunter#w9481occ5, the_ragnarok/bounty_hunter#w9481occ6, the_ragnarok/bounty_hunter#w9481occ7 …
+- **The Descent** ×1 (lines 189) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w10occ20
+- **training exercises** ×1 (lines 191): the_ragnarok/bounty_hunter#w3387occ13
+- **sky** ×1 (lines 195): the_ragnarok/bounty_hunter#w445
+- **light** ×6 (lines 197, 209, 213, 221, 275, 330): the_ragnarok/bounty_hunter#w1136, the_ragnarok/bounty_hunter#w1136occ2, the_ragnarok/bounty_hunter#w1136occ3, the_ragnarok/bounty_hunter#w1136occ4, the_ragnarok/bounty_hunter#w1136occ5, the_ragnarok/bounty_hunter#w1136occ6
+- **dimensional barriers** ×2 (lines 197, 464): the_ragnarok/bounty_hunter#w95, the_ragnarok/bounty_hunter#w95occ2
+- **physical laws** ×1 (lines 201): the_ragnarok/bounty_hunter#w192occ3
+- **Sath'rak** ×22 (lines 203, 209, 233, 247, 259, 261, 265, 275, 332, 342, 348, 350, 354, 388, 402, 406, 412, 424, 432, 446, 464, 482): the_ragnarok/bounty_hunter#w10032, the_ragnarok/bounty_hunter#w10032occ2, the_ragnarok/bounty_hunter#w10032occ3, the_ragnarok/bounty_hunter#w10032occ4, the_ragnarok/bounty_hunter#w10032occ5, the_ragnarok/bounty_hunter#w10032occ6 …
+- **The Reclamation Warden** ×1 (lines 205): the_ragnarok/bounty_hunter#w10occ22
+- **First hunter** ×1 (lines 207): the_ragnarok/bounty_hunter#w1678
+- **unauthorized divine technology** ×3 (lines 207, 304, 390): the_ragnarok/bounty_hunter#w7873, the_ragnarok/bounty_hunter#w7873occ2, the_ragnarok/bounty_hunter#w7873occ3
+- **bone-white armor** ×4 (lines 209, 388, 404, 450): the_ragnarok/bounty_hunter#w1282, the_ragnarok/bounty_hunter#w1282occ2, the_ragnarok/bounty_hunter#w1282occ3, the_ragnarok/bounty_hunter#w1282occ4
+- **mask of glass and pearl** ×1 (lines 211): the_ragnarok/bounty_hunter#w4691
+- **mask** ×7 (lines 211, 235, 247, 332, 342, 402, 432): the_ragnarok/bounty_hunter#w4691occ2, the_ragnarok/bounty_hunter#w4691occ3, the_ragnarok/bounty_hunter#w4691occ4, the_ragnarok/bounty_hunter#w4691occ5, the_ragnarok/bounty_hunter#w4691occ6, the_ragnarok/bounty_hunter#w4691occ7 …
+- **thousand eyes** ×8 (lines 211, 235, 259, 275, 332, 358, 432, 452): the_ragnarok/bounty_hunter#w143, the_ragnarok/bounty_hunter#w143occ2, the_ragnarok/bounty_hunter#w143occ4, the_ragnarok/bounty_hunter#w143occ5, the_ragnarok/bounty_hunter#w143occ6, the_ragnarok/bounty_hunter#w143occ8 …
+- **photonic wings** ×5 (lines 213, 239, 402, 426, 456): the_ragnarok/bounty_hunter#w10045, the_ragnarok/bounty_hunter#w10045occ2, the_ragnarok/bounty_hunter#w10045occ4, the_ragnarok/bounty_hunter#w10045occ5, the_ragnarok/bounty_hunter#w10045occ7
+- **wings** ×8 (lines 213, 239, 275, 354, 402, 426, 456): the_ragnarok/bounty_hunter#w4537, the_ragnarok/bounty_hunter#w4537occ2, the_ragnarok/bounty_hunter#w4537occ3, the_ragnarok/bounty_hunter#w4537occ4, the_ragnarok/bounty_hunter#w4537occ5, the_ragnarok/bounty_hunter#w4537occ6 …
+- **patterns** ×4 (lines 213, 221, 342, 400): the_ragnarok/bounty_hunter#w97, the_ragnarok/bounty_hunter#w97occ2, the_ragnarok/bounty_hunter#w97occ3, the_ragnarok/bounty_hunter#w97occ4
+- **reality** ×7 (lines 213, 225, 239, 275, 354, 378, 466): the_ragnarok/bounty_hunter#w62, the_ragnarok/bounty_hunter#w62occ2, the_ragnarok/bounty_hunter#w62occ3, the_ragnarok/bounty_hunter#w62occ4, the_ragnarok/bounty_hunter#w62occ5, the_ragnarok/bounty_hunter#w62occ6 …
+- **spear** ×5 (lines 215, 275, 281, 362, 366) [variant of Spear]: the_ragnarok/bounty_hunter#w3616, the_ragnarok/bounty_hunter#w3616occ2, the_ragnarok/bounty_hunter#w3616occ3, the_ragnarok/bounty_hunter#w3616occ4, the_ragnarok/bounty_hunter#w3616occ5
+- **Chrono-Sigil** ×6 (lines 215, 281, 362, 378, 402, 404) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w10051, the_ragnarok/bounty_hunter#w10051occ2, the_ragnarok/bounty_hunter#w10051occ3, the_ragnarok/bounty_hunter#w10051occ4, the_ragnarok/bounty_hunter#w10051occ5, the_ragnarok/bounty_hunter#w10051occ6
+- **Spear** ×1 (lines 215) [variant of spear]: the_ragnarok/bounty_hunter#w10053
+- **floor** ×1 (lines 219): the_ragnarok/bounty_hunter#w3710
+- **blades of light** ×1 (lines 221): the_ragnarok/bounty_hunter#w5734
+- **sand** ×4 (lines 221, 342, 388, 424) [variant of Sand]: the_ragnarok/bounty_hunter#w1312, the_ragnarok/bounty_hunter#w1312occ2, the_ragnarok/bounty_hunter#w1312occ3, the_ragnarok/bounty_hunter#w1312occ4
+- **bounty hunter** ×3 (lines 221, 408, 512): the_ragnarok/bounty_hunter#w9480occ2, the_ragnarok/bounty_hunter#w9480occ3, the_ragnarok/bounty_hunter#w9480occ4
+- **Anunnaki Overseer** ×1 (lines 225) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w2976occ7
+- **Overseer** ×2 (lines 225, 324) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w3087, the_ragnarok/bounty_hunter#w3087occ2
+- **specialist** ×3 (lines 225, 378, 390): the_ragnarok/bounty_hunter#w10059, the_ragnarok/bounty_hunter#w10059occ2, the_ragnarok/bounty_hunter#w10059occ3
+- **soul** ×1 (lines 231): the_ragnarok/bounty_hunter#w4523
+- **tongues** ×1 (lines 235): the_ragnarok/bounty_hunter#w10067
+- **What** ×1 (lines 243): the_ragnarok/bounty_hunter#w411
+- **synthetic consciousness** ×5 (lines 247, 249, 257, 294, 324): the_ragnarok/bounty_hunter#w9318, the_ragnarok/bounty_hunter#w9318occ2, the_ragnarok/bounty_hunter#w9318occ3, the_ragnarok/bounty_hunter#w9318occ4, the_ragnarok/bounty_hunter#w9318occ5
+- **thousand-eyed mask** ×3 (lines 247, 342, 402): the_ragnarok/bounty_hunter#w143occ3, the_ragnarok/bounty_hunter#w143occ7, the_ragnarok/bounty_hunter#w143occ9
+- **body** ×3 (lines 249, 259, 277): the_ragnarok/bounty_hunter#w565, the_ragnarok/bounty_hunter#w565occ2, the_ragnarok/bounty_hunter#w565occ3
+- **ZARON** ×2 (lines 251, 298) [all caps, variant of Zaron, also a Codex name: character Zaron]: the_ragnarok/bounty_hunter#w9591, the_ragnarok/bounty_hunter#w9591occ2
+- **RESIST** ×1 (lines 255) [all caps]: the_ragnarok/bounty_hunter#w10073
+- **trauma** ×3 (lines 269, 346, 350): the_ragnarok/bounty_hunter#w2321, the_ragnarok/bounty_hunter#w2321occ2, the_ragnarok/bounty_hunter#w2321occ3
+- **The Resistance** ×1 (lines 288) [capitalised mid-sentence]: the_ragnarok/bounty_hunter#w10occ29
+- **Pain** ×1 (lines 290): the_ragnarok/bounty_hunter#w7097
+- **APPLICATOR** ×1 (lines 302) [all caps, variant of Applicator]: the_ragnarok/bounty_hunter#w10101
+- **Silence** ×2 (lines 312, 444) [variant of silence]: the_ragnarok/bounty_hunter#w663, the_ragnarok/bounty_hunter#w663occ2
+- **synchronization** ×6 (lines 316, 326, 386, 468, 472, 498): the_ragnarok/bounty_hunter#w586, the_ragnarok/bounty_hunter#w586occ2, the_ragnarok/bounty_hunter#w586occ3, the_ragnarok/bounty_hunter#w586occ4, the_ragnarok/bounty_hunter#w586occ5, the_ragnarok/bounty_hunter#w586occ6
+- **whip** ×1 (lines 324): the_ragnarok/bounty_hunter#w4863
+- **coherent system** ×2 (lines 330, 472): the_ragnarok/bounty_hunter#w121, the_ragnarok/bounty_hunter#w121occ2
+- **Anunnaki protocols** ×1 (lines 334): the_ragnarok/bounty_hunter#w2976occ10
+- **Telekinesis** ×1 (lines 340) [variant of telekinesis]: the_ragnarok/bounty_hunter#w9173
+- **grip** ×1 (lines 344): the_ragnarok/bounty_hunter#w5855
+- **five hundred minds** ×1 (lines 344): the_ragnarok/bounty_hunter#w1670occ19
+- **the Five** ×1 (lines 346): the_ragnarok/bounty_hunter#w20occ51
+- **direct assault** ×1 (lines 348): the_ragnarok/bounty_hunter#w647
+- **Jin** ×1 (lines 350) [also a Codex name: character Jin]: the_ragnarok/bounty_hunter#w8997
+- **constellation** ×1 (lines 350): the_ragnarok/bounty_hunter#w7801
+- **psionic network** ×1 (lines 350): the_ragnarok/bounty_hunter#w10038occ6
+- **Static** ×1 (lines 350): the_ragnarok/bounty_hunter#w10129
+- **signal** ×1 (lines 350): the_ragnarok/bounty_hunter#w5600
+- **photonic sheets** ×2 (lines 354, 430): the_ragnarok/bounty_hunter#w10045occ3, the_ragnarok/bounty_hunter#w10045occ6
+- **neural manipulation** ×2 (lines 362, 472): the_ragnarok/bounty_hunter#w1037occ7, the_ragnarok/bounty_hunter#w1037occ8
+- **host** ×1 (lines 372) [also a Codex name: character Geralt]: the_ragnarok/bounty_hunter#w7909
+- **Impact** ×1 (lines 382): the_ragnarok/bounty_hunter#w3245
+- **cause and effect** ×1 (lines 384): the_ragnarok/bounty_hunter#w3885occ6
+- **Physics** ×1 (lines 384): the_ragnarok/bounty_hunter#w10142
+- **Paradox** ×1 (lines 384): the_ragnarok/bounty_hunter#w10144
+- **energy discharge** ×1 (lines 384): the_ragnarok/bounty_hunter#w375occ5
+- **scorch marks** ×3 (lines 388, 404, 466): the_ragnarok/bounty_hunter#w10147, the_ragnarok/bounty_hunter#w10147occ2, the_ragnarok/bounty_hunter#w10147occ3
+- **cosmic order's representative** ×1 (lines 390): the_ragnarok/bounty_hunter#w58occ5
+- **Ragnarok designation** ×1 (lines 390): the_ragnarok/bounty_hunter#w8560occ8
+- **telekinesis** ×1 (lines 400) [variant of Telekinesis]: the_ragnarok/bounty_hunter#w7196
+- **force vectors** ×1 (lines 400): the_ragnarok/bounty_hunter#w620occ12
+- **execution** ×1 (lines 400): the_ragnarok/bounty_hunter#w2477
+- **strategy** ×1 (lines 400) [variant of Strategy]: the_ragnarok/bounty_hunter#w3504
+- **Sand** ×1 (lines 400) [variant of sand]: the_ragnarok/bounty_hunter#w2218
+- **Debris** ×1 (lines 400): the_ragnarok/bounty_hunter#w9896
+- **Environment** ×1 (lines 400) [variant of environment]: the_ragnarok/bounty_hunter#w10152
+- **temporal distortions** ×1 (lines 402): the_ragnarok/bounty_hunter#w133occ6
+- **causality manipulation** ×1 (lines 402): the_ragnarok/bounty_hunter#w5540occ2
+- **wildfire** ×2 (lines 418, 492): the_ragnarok/bounty_hunter#w10158, the_ragnarok/bounty_hunter#w10158occ2
+- **telekinetic force** ×1 (lines 422): the_ragnarok/bounty_hunter#w6961
+- **fundamental forces** ×1 (lines 422): the_ragnarok/bounty_hunter#w755occ10
+- **Wing-mounts** ×1 (lines 430) [variant of wing-mounts]: the_ragnarok/bounty_hunter#w9288
+- **grappling tools** ×1 (lines 430): the_ragnarok/bounty_hunter#w10161
+- **liquefied ground** ×3 (lines 440, 450, 464): the_ragnarok/bounty_hunter#w5152occ2, the_ragnarok/bounty_hunter#w5152occ3, the_ragnarok/bounty_hunter#w5152occ4
+- **space-folding** ×1 (lines 464): the_ragnarok/bounty_hunter#w190occ10
+- **temporal manipulations** ×1 (lines 466): the_ragnarok/bounty_hunter#w133occ8
+- **unified consciousness** ×1 (lines 472): the_ragnarok/bounty_hunter#w870occ10
+- **three minds** ×1 (lines 472): the_ragnarok/bounty_hunter#w696occ17
+- **singular consciousness** ×1 (lines 472): the_ragnarok/bounty_hunter#w4570occ2
+- **elimination force** ×1 (lines 478): the_ragnarok/bounty_hunter#w5182occ3
+- **Multiple hunters** ×1 (lines 478): the_ragnarok/bounty_hunter#w2076
+- **orbital bombardment** ×1 (lines 482): the_ragnarok/bounty_hunter#w2977
+- **ground reclamation** ×1 (lines 482): the_ragnarok/bounty_hunter#w196occ8
+- **planet** ×2 (lines 484, 506): the_ragnarok/bounty_hunter#w268, the_ragnarok/bounty_hunter#w268occ2
+- **Earth** ×1 (lines 484) [capitalised mid-sentence, also a Codex name: location Earth]: the_ragnarok/bounty_hunter#w116
+- **Network** ×1 (lines 486) [variant of network]: the_ragnarok/bounty_hunter#w3171
+- **Distributed resistance** ×1 (lines 486): the_ragnarok/bounty_hunter#w6578
+- **planetary liberation** ×1 (lines 500): the_ragnarok/bounty_hunter#w103
+- **Sath'rak's warning** ×1 (lines 502): the_ragnarok/bounty_hunter#w10032occ23
+- **race** ×1 (lines 510): the_ragnarok/bounty_hunter#w10185
+- **chapter 029-bounty hunter** ×1 (lines 512): the_ragnarok/bounty_hunter#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L15: crude weapons
+- L27: armored hand
+- L27: scales
+- L27: wing-mounts
+- L27: technology
+- L27: individual capability
+- L41: armored
+- L45: numbers
+- L47: Overseers
+- L47: guards
+- L47: enslaved populations
+- L47: combat
+- L51: casualties
+- L51: individual capability
+- L51: Dragon Mail
+- L51: power
+- L51: assembled beings
+- L53: victories
+- L53: consequences
+- L53: liberation
+- L53: survival
+- L77: enforcement operations
+- L77: tactical suppression
+- L77: Ragnarok
+- L77: designation
+- L77: identity
+- L77: freedom
+- L77: compliance
+- L85: five hundred people
+- L91: 
+- L97: training grounds
+- L101: movement
+- L107: physical capability
+- L113: squad leaders
+- L115: survival
+- L115: economic unsustainable
+- L121: training
+- L121: squads
+- L121: formations
+- L121: gesture-language
+- L121: communication
+- L121: speech gift
+- L121: tactical competence
+- L121: repetition
+- L121: responses
+- L121: automatic
+- L121: conscious
+- L123: days
+- L123: dawn
+- L123: midday
+- L123: equipment manufacturing
+- L123: evening
+- L123: continued drills
+- L123: night watches
+- L123: compounds
+- L123: defended
+- L123: population
+- L123: transformed
+- L139: energy weapons
+- L149: armor
+- L155: armor
+- L157: armor
+- L159: armor
+- L161: armor
+- L163: armor
+- L167: armor
+- L169: armor
+- L171: armor
+- L175: armor
+- L179: hunter
+- L193: equipment
+- L199: hunter
+- L223: coordinates
+- L237: eternity
+- L263: Applicator
+- L267: Applicator
+- L269: Applicator
+- L277: spear
+- L279: Chrono-Sigil
+- L294: Applicator
+- L298: Applicator
+- L304: Applicator
+- L310: Applicator
+- L312: Applicator
+- L314: Applicator
+- L318: Applicator
+- L320: Applicator
+- L328: armor
+- L336: Applicator
+- L348: trauma
+- L348: Applicator
+- L352: Five
+- L356: Chrono-Sigil
+- L360: Sath'rak
+- L366: Applicator
+- L366: Zaron
+- L366: Geralt
+- L374: Applicator
+- L410: Sath'rak
+- L420: 
+- L422: Geralt
+- L428: 
+- L434: Sath'rak
+- L438: Sath'rak
+- L442: Sath'rak
+- L448: Sath'rak
+- L454: Federation database
+- L460: reclamation
+- L460: resources
+- L460: population
+- L460: systemic resistance
+- L478: military
+- L508: infection

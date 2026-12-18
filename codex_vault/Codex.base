@@ -153,3 +153,13 @@ views:
       - value_ref
       - basis
       - time_from
+  - type: table
+    name: Mentioned in chapters
+    filters:
+      and:
+        - file.inFolder("Index")
+        - file.hasLink(this.file)
+    order:
+      - file.folder
+      - file.name
+      - index_kind

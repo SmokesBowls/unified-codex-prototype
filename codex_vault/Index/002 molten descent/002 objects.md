@@ -1,0 +1,278 @@
+---
+chapter_number: '002'
+chapter: book_of_genesis/molten_descent
+index_kind: objects
+source: book_01_book_of_genesis/002_molten_descent.md
+source_sha256: 4e4ee8c029a7529e1ce6989a86d62841a256af788db47b7067a345717fd54a2d
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · book_of_genesis/molten_descent
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Senareth** ×33 (lines 4, 12, 18, 30, 36, 38, 50, 56, 58, 66, 70, 72, 74, 76, 78, 80, 82, 84, 88, 90, 96, 98, 102, 110, 112, 116, 118, 120, 124, 126, 128) [capitalised mid-sentence]: book_of_genesis/molten_descent#w1097, book_of_genesis/molten_descent#w1097occ2, book_of_genesis/molten_descent#w1097occ3, book_of_genesis/molten_descent#w1097occ5, book_of_genesis/molten_descent#w1097occ6, book_of_genesis/molten_descent#w1097occ7 …
+- **physical form** ×2 (lines 4, 30): book_of_genesis/molten_descent#w192, book_of_genesis/molten_descent#w192occ5
+- **identity** ×2 (lines 4, 32): book_of_genesis/molten_descent#w986, book_of_genesis/molten_descent#w986occ2
+- **thought** ×5 (lines 4, 14, 26, 30, 100): book_of_genesis/molten_descent#w23occ2, book_of_genesis/molten_descent#w23occ3, book_of_genesis/molten_descent#w23occ5, book_of_genesis/molten_descent#w23occ6, book_of_genesis/molten_descent#w23occ7
+- **purpose** ×4 (lines 4, 30, 84, 90): book_of_genesis/molten_descent#w292, book_of_genesis/molten_descent#w292occ2, book_of_genesis/molten_descent#w292occ3, book_of_genesis/molten_descent#w292occ4
+- **Akashic Records** ×1 (lines 8) [capitalised mid-sentence]: book_of_genesis/molten_descent#w259
+- **library** ×2 (lines 8, 14): book_of_genesis/molten_descent#w262, book_of_genesis/molten_descent#w262occ2
+- **living crystal** ×1 (lines 8): book_of_genesis/molten_descent#w470
+- **walls** ×1 (lines 8): book_of_genesis/molten_descent#w1114
+- **observation windows** ×1 (lines 8): book_of_genesis/molten_descent#w137
+- **Earth** ×1 (lines 8) [capitalised mid-sentence, also a Codex name: location Earth]: book_of_genesis/molten_descent#w116
+- **blue** ×1 (lines 8): book_of_genesis/molten_descent#w449
+- **green** ×9 (lines 8, 62, 66, 86, 96, 124, 126): book_of_genesis/molten_descent#w1119, book_of_genesis/molten_descent#w1119occ2, book_of_genesis/molten_descent#w1119occ3, book_of_genesis/molten_descent#w1119occ4, book_of_genesis/molten_descent#w1119occ5, book_of_genesis/molten_descent#w1119occ6 …
+- **brown** ×1 (lines 8): book_of_genesis/molten_descent#w1120
+- **spinning** ×1 (lines 8): book_of_genesis/molten_descent#w1121
+- **void** ×2 (lines 8, 14): book_of_genesis/molten_descent#w1123, book_of_genesis/molten_descent#w1123occ2
+- **continents** ×1 (lines 8): book_of_genesis/molten_descent#w568
+- **primordial oceans** ×1 (lines 8): book_of_genesis/molten_descent#w66
+- **ethereal** ×5 (lines 8, 26, 74, 78, 94): book_of_genesis/molten_descent#w191, book_of_genesis/molten_descent#w191occ2, book_of_genesis/molten_descent#w191occ4, book_of_genesis/molten_descent#w191occ5, book_of_genesis/molten_descent#w191occ6
+- **Mordain's consciousness** ×1 (lines 10): book_of_genesis/molten_descent#w300
+- **others** ×8 (lines 14, 30, 52, 76, 78, 90, 94, 124) [variant of Others]: book_of_genesis/molten_descent#w114, book_of_genesis/molten_descent#w114occ2, book_of_genesis/molten_descent#w114occ3, book_of_genesis/molten_descent#w114occ4, book_of_genesis/molten_descent#w114occ5, book_of_genesis/molten_descent#w114occ6 …
+- **cascade** ×2 (lines 14, 30): book_of_genesis/molten_descent#w871, book_of_genesis/molten_descent#w871occ2
+- **stars** ×1 (lines 14): book_of_genesis/molten_descent#w1133
+- **upward** ×1 (lines 14): book_of_genesis/molten_descent#w1135
+- **thousand points of light** ×1 (lines 14): book_of_genesis/molten_descent#w143occ2
+- **there** ×3 (lines 14, 40, 62): book_of_genesis/molten_descent#w207, book_of_genesis/molten_descent#w207occ2, book_of_genesis/molten_descent#w207occ3
+- **sensation** ×6 (lines 14, 18, 26, 40, 42, 72): book_of_genesis/molten_descent#w339, book_of_genesis/molten_descent#w339occ2, book_of_genesis/molten_descent#w339occ3, book_of_genesis/molten_descent#w339occ4, book_of_genesis/molten_descent#w339occ5, book_of_genesis/molten_descent#w339occ6
+- **space** ×5 (lines 14, 18, 40, 94, 128): book_of_genesis/molten_descent#w190occ2, book_of_genesis/molten_descent#w190occ3, book_of_genesis/molten_descent#w190occ4, book_of_genesis/molten_descent#w190occ5, book_of_genesis/molten_descent#w190occ6
+- **Veil** ×1 (lines 16) [capitalised mid-sentence]: book_of_genesis/molten_descent#w187
+- **friction** ×1 (lines 18): book_of_genesis/molten_descent#w188
+- **Higher frequency consciousness** ×1 (lines 18): book_of_genesis/molten_descent#w1014
+- **lower frequency reality** ×1 (lines 18): book_of_genesis/molten_descent#w194
+- **dimensional coordinates** ×1 (lines 18): book_of_genesis/molten_descent#w95occ3
+- **thought-pattern** ×1 (lines 18): book_of_genesis/molten_descent#w23occ4
+- **sound** ×6 (lines 18, 30, 44, 66, 78, 100) [variant of Sound]: book_of_genesis/molten_descent#w567, book_of_genesis/molten_descent#w567occ2, book_of_genesis/molten_descent#w567occ3, book_of_genesis/molten_descent#w567occ4, book_of_genesis/molten_descent#w567occ5, book_of_genesis/molten_descent#w567occ6
+- **matter** ×4 (lines 18, 26, 50): book_of_genesis/molten_descent#w1042, book_of_genesis/molten_descent#w1042occ2, book_of_genesis/molten_descent#w1042occ4, book_of_genesis/molten_descent#w1042occ5
+- **Zoup** ×3 (lines 18, 20, 28) [variant of zoup]: book_of_genesis/molten_descent#w1156, book_of_genesis/molten_descent#w1156occ2, book_of_genesis/molten_descent#w1156occ3
+- **physical** ×6 (lines 18, 26, 48, 70, 74, 104): book_of_genesis/molten_descent#w192occ2, book_of_genesis/molten_descent#w192occ4, book_of_genesis/molten_descent#w192occ8, book_of_genesis/molten_descent#w192occ9, book_of_genesis/molten_descent#w192occ10, book_of_genesis/molten_descent#w192occ11
+- **zoup** ×3 (lines 20, 28) [variant of Zoup]: book_of_genesis/molten_descent#w1161, book_of_genesis/molten_descent#w1161occ2, book_of_genesis/molten_descent#w1161occ3
+- **body** ×8 (lines 22, 38, 44, 66, 96, 100, 124): book_of_genesis/molten_descent#w565, book_of_genesis/molten_descent#w565occ2, book_of_genesis/molten_descent#w565occ3, book_of_genesis/molten_descent#w565occ4, book_of_genesis/molten_descent#w565occ5, book_of_genesis/molten_descent#w565occ6 …
+- **Senareth's consciousness-pattern** ×1 (lines 24): book_of_genesis/molten_descent#w1097occ4
+- **framework** ×4 (lines 24, 26, 30, 100): book_of_genesis/molten_descent#w637, book_of_genesis/molten_descent#w637occ2, book_of_genesis/molten_descent#w637occ3, book_of_genesis/molten_descent#w637occ4
+- **geometric lines** ×1 (lines 24): book_of_genesis/molten_descent#w1175
+- **crystallized vrill** ×1 (lines 24): book_of_genesis/molten_descent#w471
+- **vrill** ×8 (lines 24, 26, 32, 38, 52, 94, 108, 128): book_of_genesis/molten_descent#w92, book_of_genesis/molten_descent#w92occ2, book_of_genesis/molten_descent#w92occ4, book_of_genesis/molten_descent#w92occ5, book_of_genesis/molten_descent#w92occ6, book_of_genesis/molten_descent#w92occ8 …
+- **outline** ×1 (lines 24): book_of_genesis/molten_descent#w1178
+- **humanoid form** ×1 (lines 24): book_of_genesis/molten_descent#w1179
+- **dimensions** ×2 (lines 24, 72): book_of_genesis/molten_descent#w250occ2, book_of_genesis/molten_descent#w250occ3
+- **physical eyes** ×1 (lines 24): book_of_genesis/molten_descent#w192occ3
+- **eyes** ×3 (lines 24, 116, 126): book_of_genesis/molten_descent#w1180, book_of_genesis/molten_descent#w1180occ2, book_of_genesis/molten_descent#w1180occ3
+- **Arms** ×1 (lines 24): book_of_genesis/molten_descent#w1181
+- **Legs** ×1 (lines 24) [variant of legs]: book_of_genesis/molten_descent#w1182
+- **Torso** ×1 (lines 24): book_of_genesis/molten_descent#w1183
+- **Head** ×1 (lines 24): book_of_genesis/molten_descent#w1184
+- **embodied existence** ×1 (lines 24): book_of_genesis/molten_descent#w1057
+- **Muscles** ×1 (lines 26): book_of_genesis/molten_descent#w1189
+- **Organs** ×1 (lines 26): book_of_genesis/molten_descent#w1192
+- **Neural networks** ×1 (lines 26): book_of_genesis/molten_descent#w1195
+- **point** ×3 (lines 26, 40, 50): book_of_genesis/molten_descent#w279, book_of_genesis/molten_descent#w279occ2, book_of_genesis/molten_descent#w279occ3
+- **half-formed bodies** ×1 (lines 30): book_of_genesis/molten_descent#w1208
+- **vrill-frameworks** ×1 (lines 30): book_of_genesis/molten_descent#w92occ3
+- **crystallizing** ×2 (lines 30, 130): book_of_genesis/molten_descent#w387, book_of_genesis/molten_descent#w387occ2
+- **hundreds of feet** ×1 (lines 30): book_of_genesis/molten_descent#w713
+- **surface** ×2 (lines 30, 34): book_of_genesis/molten_descent#w398, book_of_genesis/molten_descent#w398occ2
+- **Others** ×3 (lines 30, 52, 62) [variant of others]: book_of_genesis/molten_descent#w1214, book_of_genesis/molten_descent#w1214occ2, book_of_genesis/molten_descent#w1214occ3
+- **legs** ×4 (lines 30, 50, 76, 102) [variant of Legs]: book_of_genesis/molten_descent#w1220, book_of_genesis/molten_descent#w1220occ2, book_of_genesis/molten_descent#w1220occ3, book_of_genesis/molten_descent#w1220occ4
+- **a sound** ×2 (lines 30, 66): book_of_genesis/molten_descent#w27occ11, book_of_genesis/molten_descent#w27occ24
+- **skin** ×2 (lines 32, 42): book_of_genesis/molten_descent#w1045, book_of_genesis/molten_descent#w1045occ2
+- **membrane** ×1 (lines 32): book_of_genesis/molten_descent#w290
+- **self** ×1 (lines 32): book_of_genesis/molten_descent#w994
+- **world** ×1 (lines 32): book_of_genesis/molten_descent#w510
+- **boundary** ×1 (lines 32): book_of_genesis/molten_descent#w1047
+- **interaction** ×1 (lines 32): book_of_genesis/molten_descent#w1048
+- **atmosphere** ×4 (lines 34, 38, 54, 94): book_of_genesis/molten_descent#w1244, book_of_genesis/molten_descent#w1244occ2, book_of_genesis/molten_descent#w1244occ3, book_of_genesis/molten_descent#w1244occ4
+- **air resistance** ×1 (lines 34): book_of_genesis/molten_descent#w1245
+- **hurt** ×1 (lines 34): book_of_genesis/molten_descent#w1247
+- **revelation** ×1 (lines 36): book_of_genesis/molten_descent#w1250
+- **landing** ×2 (lines 38, 54): book_of_genesis/molten_descent#w1251, book_of_genesis/molten_descent#w1251occ2
+- **newly-formed body** ×1 (lines 38): book_of_genesis/molten_descent#w1252
+- **sandy soil** ×1 (lines 38): book_of_genesis/molten_descent#w1253
+- **soil** ×2 (lines 38, 136): book_of_genesis/molten_descent#w1254, book_of_genesis/molten_descent#w1254occ2
+- **ocean** ×5 (lines 38, 46, 54, 66, 86): book_of_genesis/molten_descent#w1255, book_of_genesis/molten_descent#w1255occ2, book_of_genesis/molten_descent#w1255occ3, book_of_genesis/molten_descent#w1255occ4, book_of_genesis/molten_descent#w1255occ5
+- **land** ×1 (lines 38): book_of_genesis/molten_descent#w460
+- **crater** ×1 (lines 38): book_of_genesis/molten_descent#w1256
+- **rippled** ×2 (lines 38, 70): book_of_genesis/molten_descent#w87, book_of_genesis/molten_descent#w87occ2
+- **concentric circles** ×1 (lines 38): book_of_genesis/molten_descent#w1257
+- **Steam** ×2 (lines 38, 54): book_of_genesis/molten_descent#w1259, book_of_genesis/molten_descent#w1259occ2
+- **residual vrill-energy** ×1 (lines 38): book_of_genesis/molten_descent#w1261
+- **traces** ×2 (lines 38, 52): book_of_genesis/molten_descent#w1263, book_of_genesis/molten_descent#w1263occ2
+- **ethereal existence** ×1 (lines 38): book_of_genesis/molten_descent#w191occ3
+- **physical reality** ×2 (lines 38, 42): book_of_genesis/molten_descent#w192occ6, book_of_genesis/molten_descent#w192occ7
+- **think** ×3 (lines 38, 40, 124): book_of_genesis/molten_descent#w558, book_of_genesis/molten_descent#w558occ2, book_of_genesis/molten_descent#w558occ3
+- **Weight** ×1 (lines 40): book_of_genesis/molten_descent#w1270
+- **gravity** ×1 (lines 40): book_of_genesis/molten_descent#w1274
+- **Ethereal Realm** ×2 (lines 40, 58) [capitalised mid-sentence]: book_of_genesis/molten_descent#w11, book_of_genesis/molten_descent#w11occ3
+- **movement** ×1 (lines 40): book_of_genesis/molten_descent#w1276
+- **intention** ×2 (lines 40, 112): book_of_genesis/molten_descent#w582occ2, book_of_genesis/molten_descent#w582occ3
+- **elsewhere** ×1 (lines 40): book_of_genesis/molten_descent#w1278
+- **Temperature** ×1 (lines 42): book_of_genesis/molten_descent#w1285
+- **Hot** ×1 (lines 42): book_of_genesis/molten_descent#w1286
+- **sun** ×3 (lines 42, 54, 116): book_of_genesis/molten_descent#w797, book_of_genesis/molten_descent#w797occ2, book_of_genesis/molten_descent#w797occ3
+- **Cool** ×1 (lines 42): book_of_genesis/molten_descent#w1287
+- **shadow** ×1 (lines 42): book_of_genesis/molten_descent#w799
+- **contrast** ×1 (lines 42): book_of_genesis/molten_descent#w1288
+- **shocking** ×1 (lines 42): book_of_genesis/molten_descent#w1289
+- **painful** ×1 (lines 42): book_of_genesis/molten_descent#w1290
+- **chaos** ×1 (lines 42): book_of_genesis/molten_descent#w67
+- **million** ×1 (lines 42): book_of_genesis/molten_descent#w1293
+- **tiny** ×3 (lines 42, 50, 70): book_of_genesis/molten_descent#w1294, book_of_genesis/molten_descent#w1294occ2, book_of_genesis/molten_descent#w1294occ3
+- **gradients** ×1 (lines 42): book_of_genesis/molten_descent#w1295
+- **attention** ×2 (lines 42, 56): book_of_genesis/molten_descent#w454, book_of_genesis/molten_descent#w454occ2
+- **Sound** ×1 (lines 44) [variant of sound]: book_of_genesis/molten_descent#w1297
+- **Wind** ×1 (lines 44): book_of_genesis/molten_descent#w1298
+- **air** ×4 (lines 44, 54, 78): book_of_genesis/molten_descent#w1245occ2, book_of_genesis/molten_descent#w1245occ3, book_of_genesis/molten_descent#w1245occ4, book_of_genesis/molten_descent#w1245occ5
+- **Waves** ×1 (lines 44): book_of_genesis/molten_descent#w583
+- **crashing** ×1 (lines 44): book_of_genesis/molten_descent#w1299
+- **shore** ×1 (lines 44): book_of_genesis/molten_descent#w1300
+- **breathing** ×3 (lines 44, 52): book_of_genesis/molten_descent#w587, book_of_genesis/molten_descent#w587occ2, book_of_genesis/molten_descent#w587occ3
+- **automatic** ×1 (lines 44): book_of_genesis/molten_descent#w1301
+- **intake** ×1 (lines 44): book_of_genesis/molten_descent#w1302
+- **expulsion** ×1 (lines 44): book_of_genesis/molten_descent#w1303
+- **Salt from the ocean** ×1 (lines 46): book_of_genesis/molten_descent#w1310
+- **Minerals from the sand** ×1 (lines 46): book_of_genesis/molten_descent#w1311
+- **the sand** ×2 (lines 46, 66) [variant of The sand]: book_of_genesis/molten_descent#w20occ39, book_of_genesis/molten_descent#w20occ64
+- **the scent of growing things** ×1 (lines 46): book_of_genesis/molten_descent#w20occ40
+- **matter in constant transformation** ×1 (lines 46): book_of_genesis/molten_descent#w1042occ3
+- **Their legs** ×2 (lines 50, 76): book_of_genesis/molten_descent#w293occ3, book_of_genesis/molten_descent#w293occ5
+- **The sand** ×1 (lines 50) [variant of the sand]: book_of_genesis/molten_descent#w10occ15
+- **their palms** ×1 (lines 50): book_of_genesis/molten_descent#w48occ10
+- **each individual grain** ×1 (lines 50): book_of_genesis/molten_descent#w198occ3
+- **each tiny pressure point where matter met matter** ×1 (lines 50): book_of_genesis/molten_descent#w198occ4
+- **Bodies** ×3 (lines 52, 92, 134): book_of_genesis/molten_descent#w1340, book_of_genesis/molten_descent#w1340occ2, book_of_genesis/molten_descent#w1340occ3
+- **the beach** ×7 (lines 52, 58, 66, 68, 88, 92, 96): book_of_genesis/molten_descent#w20occ45, book_of_genesis/molten_descent#w20occ55, book_of_genesis/molten_descent#w20occ62, book_of_genesis/molten_descent#w20occ68, book_of_genesis/molten_descent#w20occ90, book_of_genesis/molten_descent#w20occ93 …
+- **beach** ×7 (lines 52, 58, 66, 68, 88, 92, 96): book_of_genesis/molten_descent#w1342, book_of_genesis/molten_descent#w1342occ2, book_of_genesis/molten_descent#w1342occ3, book_of_genesis/molten_descent#w1342occ4, book_of_genesis/molten_descent#w1342occ5, book_of_genesis/molten_descent#w1342occ6 …
+- **their hands** ×1 (lines 52): book_of_genesis/molten_descent#w48occ11
+- **their forms** ×1 (lines 52): book_of_genesis/molten_descent#w48occ12
+- **the last traces of vrill-energy** ×1 (lines 52): book_of_genesis/molten_descent#w20occ46
+- **the shallows** ×2 (lines 52, 102): book_of_genesis/molten_descent#w20occ48, book_of_genesis/molten_descent#w20occ104
+- **shallows** ×2 (lines 52, 102): book_of_genesis/molten_descent#w1354, book_of_genesis/molten_descent#w1354occ2
+- **water** ×2 (lines 52, 54): book_of_genesis/molten_descent#w571, book_of_genesis/molten_descent#w571occ2
+- **lungs** ×1 (lines 52): book_of_genesis/molten_descent#w1358
+- **The landing sites** ×1 (lines 54): book_of_genesis/molten_descent#w10occ16
+- **coastlines** ×1 (lines 54): book_of_genesis/molten_descent#w784
+- **river valleys** ×1 (lines 54): book_of_genesis/molten_descent#w1361
+- **the two great continental masses** ×1 (lines 54): book_of_genesis/molten_descent#w20occ51
+- **thousand** ×2 (lines 54, 130): book_of_genesis/molten_descent#w143occ3, book_of_genesis/molten_descent#w143occ4
+- **impact points** ×1 (lines 54): book_of_genesis/molten_descent#w534occ3
+- **mist** ×1 (lines 54): book_of_genesis/molten_descent#w1363
+- **The air** ×1 (lines 54): book_of_genesis/molten_descent#w10occ17
+- **residual magic** ×1 (lines 54): book_of_genesis/molten_descent#w1261occ2
+- **vrill-energy** ×1 (lines 54): book_of_genesis/molten_descent#w92occ7
+- **the response to their arrival** ×1 (lines 56): book_of_genesis/molten_descent#w20occ53
+- **Movement along the tree line** ×1 (lines 58): book_of_genesis/molten_descent#w1370
+- **the tree line** ×4 (lines 58, 68, 80, 116): book_of_genesis/molten_descent#w20occ54, book_of_genesis/molten_descent#w20occ67, book_of_genesis/molten_descent#w20occ79, book_of_genesis/molten_descent#w20occ116
+- **Massive forms** ×1 (lines 58): book_of_genesis/molten_descent#w455
+- **twenty, thirty, forty feet tall** ×1 (lines 58): book_of_genesis/molten_descent#w465
+- **the Nephoretti** ×5 (lines 58, 88, 102, 110, 132): book_of_genesis/molten_descent#w20occ56, book_of_genesis/molten_descent#w20occ91, book_of_genesis/molten_descent#w20occ103, book_of_genesis/molten_descent#w20occ112, book_of_genesis/molten_descent#w20occ133
+- **The transformed Pelagor** ×2 (lines 58, 80): book_of_genesis/molten_descent#w10occ18, book_of_genesis/molten_descent#w10occ28
+- **The ones they were meant to help** ×1 (lines 58): book_of_genesis/molten_descent#w10occ19
+- **The Giants** ×4 (lines 60, 104, 110, 116) [variant of the Giants]: book_of_genesis/molten_descent#w10occ20, book_of_genesis/molten_descent#w10occ37, book_of_genesis/molten_descent#w10occ39, book_of_genesis/molten_descent#w10occ41
+- **Giants** ×13 (lines 60, 68, 70, 80, 84, 86, 96, 104, 110, 116, 132) [capitalised mid-sentence]: book_of_genesis/molten_descent#w1378, book_of_genesis/molten_descent#w1378occ2, book_of_genesis/molten_descent#w1378occ3, book_of_genesis/molten_descent#w1378occ4, book_of_genesis/molten_descent#w1378occ5, book_of_genesis/molten_descent#w1378occ6 …
+- **Their bodies** ×1 (lines 62): book_of_genesis/molten_descent#w293occ4
+- **living stone and crystal** ×1 (lines 62): book_of_genesis/molten_descent#w470occ2
+- **surfaces mottled with colors** ×1 (lines 62): book_of_genesis/molten_descent#w1380
+- **jade-green** ×4 (lines 62, 86, 124, 126): book_of_genesis/molten_descent#w1384, book_of_genesis/molten_descent#w1384occ3, book_of_genesis/molten_descent#w1384occ5, book_of_genesis/molten_descent#w1384occ6
+- **burnt copper** ×1 (lines 62): book_of_genesis/molten_descent#w1385
+- **charcoal-grey** ×1 (lines 62): book_of_genesis/molten_descent#w1387
+- **formations like coral** ×1 (lines 62): book_of_genesis/molten_descent#w1389
+- **tree bark** ×1 (lines 62): book_of_genesis/molten_descent#w1371occ2
+- **weathered cliff faces** ×1 (lines 62): book_of_genesis/molten_descent#w1396
+- **fear** ×4 (lines 64, 84, 110, 124): book_of_genesis/molten_descent#w1397, book_of_genesis/molten_descent#w1397occ2, book_of_genesis/molten_descent#w1397occ3, book_of_genesis/molten_descent#w1397occ4
+- **the nearest Giant** ×1 (lines 66): book_of_genesis/molten_descent#w20occ60
+- **its body** ×1 (lines 66): book_of_genesis/molten_descent#w265occ2
+- **blue-green of deep ocean touched by sunlight** ×1 (lines 66): book_of_genesis/molten_descent#w449occ2
+- **Its massive head** ×1 (lines 66): book_of_genesis/molten_descent#w1403
+- **Other Giants** ×1 (lines 68): book_of_genesis/molten_descent#w1412
+- **the forest** ×2 (lines 68, 86): book_of_genesis/molten_descent#w20occ65, book_of_genesis/molten_descent#w20occ83
+- **massive bodies** ×1 (lines 68): book_of_genesis/molten_descent#w420occ2
+- **The largest among them** ×1 (lines 68): book_of_genesis/molten_descent#w10occ22
+- **stone-flesh** ×1 (lines 68): book_of_genesis/molten_descent#w340occ3
+- **veins** ×2 (lines 68, 126): book_of_genesis/molten_descent#w1423, book_of_genesis/molten_descent#w1423occ2
+- **charcoal** ×2 (lines 68, 86): book_of_genesis/molten_descent#w1387occ2, book_of_genesis/molten_descent#w1387occ4
+- **aggressive gestures** ×1 (lines 68): book_of_genesis/molten_descent#w1425
+- **Confusion** ×1 (lines 70): book_of_genesis/molten_descent#w1432
+- **the Giants** ×4 (lines 70, 80, 96, 132) [variant of The Giants]: book_of_genesis/molten_descent#w20occ70, book_of_genesis/molten_descent#w20occ78, book_of_genesis/molten_descent#w20occ101, book_of_genesis/molten_descent#w20occ132
+- **Prime** ×2 (lines 72) [capitalised mid-sentence]: book_of_genesis/molten_descent#w1439, book_of_genesis/molten_descent#w1439occ2
+- **The Aeon Keepers** ×2 (lines 72, 110) [also a Codex name: faction Aeon Keepers]: book_of_genesis/molten_descent#w10occ24, book_of_genesis/molten_descent#w10occ38
+- **role and responsibility** ×1 (lines 72): book_of_genesis/molten_descent#w1444
+- **You are Prime** ×1 (lines 72): book_of_genesis/molten_descent#w1445
+- **Coordinate** ×1 (lines 72): book_of_genesis/molten_descent#w1446
+- **Understand** ×1 (lines 72): book_of_genesis/molten_descent#w1447
+- **Bridge** ×1 (lines 72): book_of_genesis/molten_descent#w1448
+- **The connection** ×1 (lines 74): book_of_genesis/molten_descent#w10occ25
+- **a second heartbeat** ×1 (lines 74): book_of_genesis/molten_descent#w27occ28
+- **something larger** ×1 (lines 74): book_of_genesis/molten_descent#w128occ4
+- **guidance** ×2 (lines 74, 80): book_of_genesis/molten_descent#w728, book_of_genesis/molten_descent#w728occ2
+- **autonomy** ×2 (lines 74, 110): book_of_genesis/molten_descent#w762, book_of_genesis/molten_descent#w762occ2
+- **determination** ×1 (lines 76): book_of_genesis/molten_descent#w735
+- **inexperience** ×1 (lines 76): book_of_genesis/molten_descent#w1464
+- **Survivors of Tiamat** ×1 (lines 80): book_of_genesis/molten_descent#w1481
+- **Vairis** ×3 (lines 82, 106, 122) [capitalised mid-sentence]: book_of_genesis/molten_descent#w1486, book_of_genesis/molten_descent#w1486occ2, book_of_genesis/molten_descent#w1486occ3
+- **practical nature** ×1 (lines 82): book_of_genesis/molten_descent#w1487
+- **briefing** ×1 (lines 84): book_of_genesis/molten_descent#w1492
+- **compressed understanding** ×1 (lines 84): book_of_genesis/molten_descent#w127occ5
+- **beings a tenth their size** ×1 (lines 84): book_of_genesis/molten_descent#w325occ4
+- **jade-green bodies** ×1 (lines 86): book_of_genesis/molten_descent#w1384occ2
+- **burnt-red forms** ×2 (lines 86): book_of_genesis/molten_descent#w1385occ2, book_of_genesis/molten_descent#w1385occ3
+- **desert stone** ×1 (lines 86): book_of_genesis/molten_descent#w1508
+- **charcoal-grey Giants** ×1 (lines 86): book_of_genesis/molten_descent#w1387occ3
+- **volcanic rock** ×1 (lines 86): book_of_genesis/molten_descent#w1511
+- **water's edge** ×2 (lines 96, 106): book_of_genesis/molten_descent#w571occ3, book_of_genesis/molten_descent#w571occ4
+- **jade-green one** ×1 (lines 96): book_of_genesis/molten_descent#w1384occ4
+- **seawater** ×1 (lines 104): book_of_genesis/molten_descent#w1586
+- **Prime connection** ×1 (lines 110): book_of_genesis/molten_descent#w1439occ3
+- **sky** ×2 (lines 116, 118): book_of_genesis/molten_descent#w445, book_of_genesis/molten_descent#w445occ2
+- **orange** ×1 (lines 116): book_of_genesis/molten_descent#w1616
+- **purple** ×1 (lines 116): book_of_genesis/molten_descent#w1617
+- **force** ×2 (lines 118, 134): book_of_genesis/molten_descent#w620, book_of_genesis/molten_descent#w620occ2
+- **sunset** ×1 (lines 126): book_of_genesis/molten_descent#w1654
+- **bioluminescence** ×1 (lines 126): book_of_genesis/molten_descent#w1655
+- **ocean depths** ×1 (lines 126): book_of_genesis/molten_descent#w1255occ6
+- **physical space** ×1 (lines 128): book_of_genesis/molten_descent#w192occ12
+- **consensus** ×1 (lines 130): book_of_genesis/molten_descent#w848
+- **nightfall** ×1 (lines 130): book_of_genesis/molten_descent#w1669
+- **morning** ×1 (lines 130): book_of_genesis/molten_descent#w1671
+- **dawn** ×1 (lines 134): book_of_genesis/molten_descent#w1674
+- **Time** ×1 (lines 134): book_of_genesis/molten_descent#w15
+- **Garden** ×1 (lines 136) [capitalised mid-sentence]: book_of_genesis/molten_descent#w1677
+- **grow** ×1 (lines 136): book_of_genesis/molten_descent#w781
+
+## Not found in the cited line (kept for review)
+
+- L18: harmonic frequency
+- L26: crystallizing
+- L26: physical form
+- L44: keep
+- L62: the ground
+- L66: its mouth
+- L68: veins of copper
+- L78: their voice
+- L80: air
+- L80: the others
+- L80: what was lost
+- L82: the transformed Pelagor
+- L90: beach
+- L94: beach
+- L98: water's edge
+- L100: water's edge
+- L108: water's edge
+- L112: water's edge
+- L114: water's edge
+- L118: sun
+- L118: horizon
+- L118: dying light
+- L118: tree line
+- L118: silhouettes
+- L120: water's edge
+- L122: water's edge
+- L124: water's edge
+- L126: jade-green Giant
+- L132: fear

@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "437a8d85d3d1e65c",
+    "type": "split",
+    "children": [
+      {
+        "id": "6e327d52e7e9ca95",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "645c3cd0ebc7c067",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "deb89be8e5d06fba",
+    "type": "split",
+    "children": [
+      {
+        "id": "62a56ac2ad5a5b1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c2bd0d0538a5cffc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a4353bebbba8e14b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6f8f092392f68c0e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fcc52d8be80554c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "c9eade7bab6330e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c1d633fcbe3e0f1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "822ee43130c3de22",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "415a01105f2ebf70",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "87ae10bf0658ed45",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2b6a7f64db453159",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c2bd0d0538a5cffc",
+  "lastOpenFiles": [
+    "integration/engain/arena_match.py.tmp.467490.65322371c145",
+    "tests/test_arena_match.py",
+    "out/arena/Geralt_vs_Sythara_seed1.json",
+    "out/arena",
+    "integration/engain/arena_match.py",
+    "integration/engain/arena_match.py.tmp.467490.e6adf2dfd7cd",
+    "tests/test_test_numbers.py",
+    "integration/engain/test_numbers.py",
+    "integration/engain/test_numbers.py.tmp.467490.acd910f08695",
+    "codex_vault/Test Bench/MATH TEST NUMBERS worked examples.md",
+    "codex_vault/Test Bench/MATH TEST NUMBERS worked examples.md.tmp.467490.bff115419dda",
+    "codex_vault/Index/Magic/prose sources/character effects.md",
+    "codex_vault/Index/Magic/prose sources/keen magic.md",
+    "codex_vault/Index/Magic/prose sources/Elemental Lords_ Guardians of Earth.md",
+    "codex_vault/Index/Magic/prose sources/psionic_fracture.md",
+    "codex_vault/Index/Magic/prose sources/magical artifacts void and vrill.md",
+    "codex_vault/Index/Magic/prose sources/last_ember.md",
+    "codex_vault/Index/Magic/prose sources/intro_magic_log.md",
+    "codex_vault/Index/Magic/prose sources/faction_magic_npc_Veilbreakers_Jarek Nightshade (Ironspire).md",
+    "codex_vault/Index/Magic/prose sources/effects resolution.md",
+    "codex_vault/Index/Magic/prose sources/chapter_2_magic.md",
+    "codex_vault/Index/Magic/prose sources/blood_echo.md",
+    "codex_vault/Index/Magic/prose sources/Spark_merge.md",
+    "codex_vault/Index/Magic/prose sources/Chapter 33 Abilities And NPC.md",
+    "codex_vault/Index/Magic/prose sources/03.02_runestone_emergence.md",
+    "codex_vault/Index/Magic/prose sources",
+    "codex_vault/Index/Magic/magic index.md",
+    "codex_vault/Test Bench/MATHEMATICAL GAME SYSTEM TEST NUMBERS.md",
+    "codex_vault/Test Bench/Untitled.md",
+    "codex_vault/Index/102 convergence on mars/102 classified.md",
+    "codex_vault/Index/105 garden grove/105 objects.md",
+    "codex_vault/Index/104 the rising tide/104 objects.md",
+    "codex_vault/Index/103 the second song resonance of a broken needle/103 objects.md",
+    "codex_vault/Index/102 convergence on mars/102 objects.md",
+    "codex_vault/Index/101 the hidden resonance/101 objects.md",
+    "codex_vault/Index/100 convergence at ironspire/100 objects.md"
+  ]
+}

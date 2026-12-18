@@ -1,0 +1,341 @@
+---
+chapter_number: '033'
+chapter: the_ragnarok/the_march
+index_kind: objects
+source: book_06_the_ragnarok/033_the_march.md
+source_sha256: c6ff372b6e9e8c81622d5d1f09ea007cb88d0668fbd5a1fc0dfad10d824fd809
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/the_march
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **war** ×6 (lines 6, 84, 198, 202, 264, 268): the_ragnarok/the_march#w4695, the_ragnarok/the_march#w4695occ2, the_ragnarok/the_march#w4695occ3, the_ragnarok/the_march#w4695occ4, the_ragnarok/the_march#w4695occ5, the_ragnarok/the_march#w4695occ6
+- **Mika** ×68 (lines 6, 10, 26, 30, 34, 38, 42, 44, 52, 56, 62, 70, 76, 78, 80, 88, 98, 104, 112, 120, 122, 136, 140, 144, 152, 154, 156, 164, 174, 180, 184, 188, 192, 200, 204, 210, 216, 220, 224, 228, 232, 240, 242, 251, 255, 261, 268, 272, 278, 282, 288, 290, 292, 294, 296, 300, 306, 310, 314, 324, 330, 334, 336, 338) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/the_march#w7362, the_ragnarok/the_march#w7362occ2, the_ragnarok/the_march#w7362occ3, the_ragnarok/the_march#w7362occ4, the_ragnarok/the_march#w7362occ5, the_ragnarok/the_march#w7362occ6 …
+- **Geralt** ×33 (lines 6, 8, 12, 16, 26, 28, 46, 54, 76, 80, 92, 124, 234, 240, 255, 288, 294, 296, 298, 300, 302, 306, 308, 320, 340) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/the_march#w6822, the_ragnarok/the_march#w6822occ2, the_ragnarok/the_march#w6822occ3, the_ragnarok/the_march#w6822occ4, the_ragnarok/the_march#w6822occ5, the_ragnarok/the_march#w6822occ6 …
+- **the grain of the wood** ×1 (lines 10): the_ragnarok/the_march#w20occ9
+- **wood** ×3 (lines 10, 182, 196): the_ragnarok/the_march#w2127, the_ragnarok/the_march#w2127occ2, the_ragnarok/the_march#w2127occ3
+- **new** ×8 (lines 12, 196, 264, 312, 326, 330, 332, 334): the_ragnarok/the_march#w523, the_ragnarok/the_march#w523occ2, the_ragnarok/the_march#w523occ3, the_ragnarok/the_march#w523occ4, the_ragnarok/the_march#w523occ5, the_ragnarok/the_march#w523occ6 …
+- **the dust** ×3 (lines 12, 300, 308): the_ragnarok/the_march#w20occ13, the_ragnarok/the_march#w20occ198, the_ragnarok/the_march#w20occ237
+- **dust** ×7 (lines 12, 251, 300, 308): the_ragnarok/the_march#w2508, the_ragnarok/the_march#w2508occ2, the_ragnarok/the_march#w2508occ3, the_ragnarok/the_march#w2508occ4, the_ragnarok/the_march#w2508occ5, the_ragnarok/the_march#w2508occ6 …
+- **air** ×6 (lines 14, 253, 296, 300, 318, 336): the_ragnarok/the_march#w1245, the_ragnarok/the_march#w1245occ2, the_ragnarok/the_march#w1245occ3, the_ragnarok/the_march#w1245occ4, the_ragnarok/the_march#w1245occ5, the_ragnarok/the_march#w1245occ6
+- **wounded** ×2 (lines 16, 261): the_ragnarok/the_march#w1538, the_ragnarok/the_march#w1538occ2
+- **there** ×8 (lines 18, 20, 42, 64, 240, 264, 292, 308): the_ragnarok/the_march#w207, the_ragnarok/the_march#w207occ2, the_ragnarok/the_march#w207occ3, the_ragnarok/the_march#w207occ4, the_ragnarok/the_march#w207occ5, the_ragnarok/the_march#w207occ6 …
+- **gear** ×6 (lines 20, 48, 92, 138, 316, 336): the_ragnarok/the_march#w10786, the_ragnarok/the_march#w10786occ2, the_ragnarok/the_march#w10786occ3, the_ragnarok/the_march#w10786occ4, the_ragnarok/the_march#w10786occ5, the_ragnarok/the_march#w10786occ6
+- **the back of the crowd** ×1 (lines 24): the_ragnarok/the_march#w20occ20
+- **Commander** ×9 (lines 24, 122, 259, 264, 276, 286, 324, 336, 342) [capitalised mid-sentence]: the_ragnarok/the_march#w5602, the_ragnarok/the_march#w5602occ2, the_ragnarok/the_march#w5602occ3, the_ragnarok/the_march#w5602occ4, the_ragnarok/the_march#w5602occ5, the_ragnarok/the_march#w5602occ6 …
+- **crash** ×7 (lines 26, 42, 64, 68, 232, 264): the_ragnarok/the_march#w10400, the_ragnarok/the_march#w10400occ2, the_ragnarok/the_march#w10400occ3, the_ragnarok/the_march#w10400occ4, the_ragnarok/the_march#w10400occ5, the_ragnarok/the_march#w10400occ8 …
+- **Lieutenant Kress** ×1 (lines 28) [capitalised mid-sentence]: the_ragnarok/the_march#w10982
+- **Kress** ×15 (lines 28, 32, 34, 40, 78, 98, 104, 106, 110, 118, 122, 152, 172, 226, 238) [capitalised mid-sentence]: the_ragnarok/the_march#w11192, the_ragnarok/the_march#w11192occ2, the_ragnarok/the_march#w11192occ3, the_ragnarok/the_march#w11192occ4, the_ragnarok/the_march#w11192occ5, the_ragnarok/the_march#w11192occ6 …
+- **universe** ×3 (lines 28, 246, 298): the_ragnarok/the_march#w3472, the_ragnarok/the_march#w3472occ2, the_ragnarok/the_march#w3472occ3
+- **rations** ×2 (lines 34, 336): the_ragnarok/the_march#w11199, the_ragnarok/the_march#w11199occ2
+- **eyes** ×12 (lines 38, 140, 156, 166, 261, 274, 286, 298, 312, 324, 330, 340): the_ragnarok/the_march#w1180, the_ragnarok/the_march#w1180occ2, the_ragnarok/the_march#w1180occ3, the_ragnarok/the_march#w1180occ4, the_ragnarok/the_march#w1180occ5, the_ragnarok/the_march#w1180occ6 …
+- **jaw** ×3 (lines 42, 240, 288): the_ragnarok/the_march#w8071, the_ragnarok/the_march#w8071occ2, the_ragnarok/the_march#w8071occ3
+- **The crowd** ×1 (lines 44): the_ragnarok/the_march#w10occ3
+- **armor** ×8 (lines 46, 62, 192, 308, 312, 326, 334, 342): the_ragnarok/the_march#w7457, the_ragnarok/the_march#w7457occ2, the_ragnarok/the_march#w7457occ3, the_ragnarok/the_march#w7457occ4, the_ragnarok/the_march#w7457occ5, the_ragnarok/the_march#w7457occ6 …
+- **Dragon Armor** ×4 (lines 46, 120, 174, 184) [capitalised mid-sentence]: the_ragnarok/the_march#w4535, the_ragnarok/the_march#w4535occ2, the_ragnarok/the_march#w4535occ3, the_ragnarok/the_march#w4535occ4
+- **speed** ×2 (lines 46, 180): the_ragnarok/the_march#w1794, the_ragnarok/the_march#w1794occ2
+- **scales** ×5 (lines 46, 48, 257, 296, 312): the_ragnarok/the_march#w3225, the_ragnarok/the_march#w3225occ2, the_ragnarok/the_march#w3225occ3, the_ragnarok/the_march#w3225occ4, the_ragnarok/the_march#w3225occ5
+- **the scales** ×1 (lines 48): the_ragnarok/the_march#w20occ36
+- **Sera** ×17 (lines 52, 54, 58, 62, 64, 72, 162, 166, 176, 188, 190, 206, 210, 212, 218, 220, 230) [capitalised mid-sentence]: the_ragnarok/the_march#w11213, the_ragnarok/the_march#w11213occ2, the_ragnarok/the_march#w11213occ3, the_ragnarok/the_march#w11213occ4, the_ragnarok/the_march#w11213occ5, the_ragnarok/the_march#w11213occ6 …
+- **wards** ×3 (lines 52, 188, 218): the_ragnarok/the_march#w11214, the_ragnarok/the_march#w11214occ2, the_ragnarok/the_march#w11214occ3
+- **years** ×2 (lines 62, 261): the_ragnarok/the_march#w144, the_ragnarok/the_march#w144occ2
+- **focus crystals** ×5 (lines 62, 146, 162, 212, 230): the_ragnarok/the_march#w2564, the_ragnarok/the_march#w2564occ2, the_ragnarok/the_march#w2564occ3, the_ragnarok/the_march#w2564occ4, the_ragnarok/the_march#w2564occ5
+- **Mika's voice** ×1 (lines 66): the_ragnarok/the_march#w7362occ13
+- **miles** ×8 (lines 66, 102, 214, 222, 230, 253, 326, 328): the_ragnarok/the_march#w9385, the_ragnarok/the_march#w9385occ2, the_ragnarok/the_march#w9385occ3, the_ragnarok/the_march#w9385occ4, the_ragnarok/the_march#w9385occ5, the_ragnarok/the_march#w9385occ6 …
+- **ship** ×6 (lines 68, 234, 236, 253, 278, 334): the_ragnarok/the_march#w7448, the_ragnarok/the_march#w7448occ2, the_ragnarok/the_march#w7448occ3, the_ragnarok/the_march#w7448occ4, the_ragnarok/the_march#w7448occ5, the_ragnarok/the_march#w7448occ6
+- **sword** ×6 (lines 70, 164, 182, 192, 200, 232): the_ragnarok/the_march#w11229, the_ragnarok/the_march#w11229occ2, the_ragnarok/the_march#w11229occ3, the_ragnarok/the_march#w11229occ4, the_ragnarok/the_march#w11229occ5, the_ragnarok/the_march#w11229occ6
+- **strike force** ×1 (lines 76): the_ragnarok/the_march#w5019
+- **Talven** ×5 (lines 82, 134, 138, 142, 226) [capitalised mid-sentence]: the_ragnarok/the_march#w11239, the_ragnarok/the_march#w11239occ2, the_ragnarok/the_march#w11239occ3, the_ragnarok/the_march#w11239occ4, the_ragnarok/the_march#w11239occ5
+- **No one** ×1 (lines 90): the_ragnarok/the_march#w1865occ2
+- **A ripple of dark laughter** ×1 (lines 94): the_ragnarok/the_march#w233occ3
+- **the sun** ×1 (lines 98): the_ragnarok/the_march#w20occ55
+- **scouts** ×4 (lines 98, 154, 158, 259): the_ragnarok/the_march#w5631, the_ragnarok/the_march#w5631occ2, the_ragnarok/the_march#w5631occ3, the_ragnarok/the_march#w5631occ4
+- **The terrain** ×1 (lines 100): the_ragnarok/the_march#w10occ9
+- **the settled farmlands** ×1 (lines 100): the_ragnarok/the_march#w20occ59
+- **hills** ×3 (lines 100, 134, 228): the_ragnarok/the_march#w11247, the_ragnarok/the_march#w11247occ2, the_ragnarok/the_march#w11247occ3
+- **ground** ×8 (lines 100, 170, 174, 176, 222, 334, 342): the_ragnarok/the_march#w196, the_ragnarok/the_march#w196occ2, the_ragnarok/the_march#w196occ3, the_ragnarok/the_march#w196occ4, the_ragnarok/the_march#w196occ5, the_ragnarok/the_march#w196occ6 …
+- **the first day** ×1 (lines 102): the_ragnarok/the_march#w20occ62
+- **the stars** ×1 (lines 124) [variant of The stars]: the_ragnarok/the_march#w20occ75
+- **The stars** ×1 (lines 128) [variant of the stars]: the_ragnarok/the_march#w10occ11
+- **Contact** ×1 (lines 132): the_ragnarok/the_march#w2393
+- **column** ×10 (lines 134, 136, 146, 160, 170, 176, 188, 218, 222, 242): the_ragnarok/the_march#w7062, the_ragnarok/the_march#w7062occ2, the_ragnarok/the_march#w7062occ3, the_ragnarok/the_march#w7062occ4, the_ragnarok/the_march#w7062occ5, the_ragnarok/the_march#w7062occ6 …
+- **the ridge** ×6 (lines 140, 148, 150, 304, 306): the_ragnarok/the_march#w20occ83, the_ragnarok/the_march#w20occ87, the_ragnarok/the_march#w20occ88, the_ragnarok/the_march#w20occ216, the_ragnarok/the_march#w20occ227, the_ragnarok/the_march#w20occ231
+- **ridge** ×10 (lines 140, 148, 270, 300, 302, 304, 306, 308): the_ragnarok/the_march#w3342, the_ragnarok/the_march#w3342occ2, the_ragnarok/the_march#w3342occ4, the_ragnarok/the_march#w3342occ5, the_ragnarok/the_march#w3342occ6, the_ragnarok/the_march#w3342occ7 …
+- **figures** ×4 (lines 140, 148, 180, 257): the_ragnarok/the_march#w6892, the_ragnarok/the_march#w6892occ2, the_ragnarok/the_march#w6892occ3, the_ragnarok/the_march#w6892occ4
+- **troops** ×2 (lines 144, 236): the_ragnarok/the_march#w11018, the_ragnarok/the_march#w11018occ2
+- **ridge line** ×1 (lines 150): the_ragnarok/the_march#w3342occ3
+- **vegetation** ×1 (lines 158): the_ragnarok/the_march#w433
+- **trees** ×4 (lines 158, 180, 190, 202): the_ragnarok/the_march#w1714, the_ragnarok/the_march#w1714occ2, the_ragnarok/the_march#w1714occ3, the_ragnarok/the_march#w1714occ4
+- **game trail** ×1 (lines 160): the_ragnarok/the_march#w11287
+- **forest** ×9 (lines 168, 172, 192, 200, 202, 204, 218, 222): the_ragnarok/the_march#w1413, the_ragnarok/the_march#w1413occ2, the_ragnarok/the_march#w1413occ3, the_ragnarok/the_march#w1413occ4, the_ragnarok/the_march#w1413occ5, the_ragnarok/the_march#w1413occ6 …
+- **Vines** ×1 (lines 170): the_ragnarok/the_march#w11292
+- **soil** ×3 (lines 170, 198): the_ragnarok/the_march#w1254, the_ragnarok/the_march#w1254occ2, the_ragnarok/the_march#w1254occ3
+- **boots** ×5 (lines 170, 253, 296, 300, 308): the_ragnarok/the_march#w11037, the_ragnarok/the_march#w11037occ2, the_ragnarok/the_march#w11037occ3, the_ragnarok/the_march#w11037occ4, the_ragnarok/the_march#w11037occ5
+- **legs** ×2 (lines 170, 306): the_ragnarok/the_march#w1220, the_ragnarok/the_march#w1220occ2
+- **roots** ×1 (lines 170): the_ragnarok/the_march#w7780
+- **Everyone** ×3 (lines 174, 216, 224): the_ragnarok/the_march#w1524, the_ragnarok/the_march#w1524occ2, the_ragnarok/the_march#w1524occ3
+- **bark** ×1 (lines 180): the_ragnarok/the_march#w1395
+- **leaves** ×3 (lines 180, 192, 292): the_ragnarok/the_march#w5373, the_ragnarok/the_march#w5373occ2, the_ragnarok/the_march#w5373occ3
+- **chest** ×2 (lines 184, 334): the_ragnarok/the_march#w1927, the_ragnarok/the_march#w1927occ2
+- **spear** ×1 (lines 190): the_ragnarok/the_march#w3616
+- **thorns** ×1 (lines 190): the_ragnarok/the_march#w11313
+- **tree line** ×1 (lines 196): the_ragnarok/the_march#w1371
+- **antlers** ×1 (lines 196): the_ragnarok/the_march#w11320
+- **bone** ×1 (lines 196): the_ragnarok/the_march#w1282
+- **blood** ×11 (lines 200, 253, 292, 294, 302, 304, 308) [variant of Blood]: the_ragnarok/the_march#w3611, the_ragnarok/the_march#w3611occ2, the_ragnarok/the_march#w3611occ3, the_ragnarok/the_march#w3611occ4, the_ragnarok/the_march#w3611occ5, the_ragnarok/the_march#w3611occ6 …
+- **crash site** ×3 (lines 204, 228, 236): the_ragnarok/the_march#w10400occ6, the_ragnarok/the_march#w10400occ7, the_ragnarok/the_march#w10400occ9
+- **antlered druid** ×2 (lines 210, 218): the_ragnarok/the_march#w11327occ2, the_ragnarok/the_march#w11327occ3
+- **portal** ×4 (lines 210, 218, 220, 228): the_ragnarok/the_march#w2280, the_ragnarok/the_march#w2280occ2, the_ragnarok/the_march#w2280occ3, the_ragnarok/the_march#w2280occ4
+- **Space** ×1 (lines 214): the_ragnarok/the_march#w6787
+- **shimmering doorway** ×1 (lines 214): the_ragnarok/the_march#w4844
+- **landscape** ×2 (lines 214, 334): the_ragnarok/the_march#w782, the_ragnarok/the_march#w782occ2
+- **Soldiers** ×2 (lines 218, 336): the_ragnarok/the_march#w8368, the_ragnarok/the_march#w8368occ2
+- **rocky ground** ×1 (lines 222): the_ragnarok/the_march#w10361
+- **open sky** ×1 (lines 222): the_ragnarok/the_march#w4455occ2
+- **intact** ×2 (lines 222, 276): the_ragnarok/the_march#w9422, the_ragnarok/the_march#w9422occ2
+- **smoke** ×4 (lines 228, 240, 242, 270): the_ragnarok/the_march#w7928, the_ragnarok/the_march#w7928occ2, the_ragnarok/the_march#w7928occ3, the_ragnarok/the_march#w7928occ5
+- **exhaustion** ×1 (lines 232): the_ragnarok/the_march#w1736
+- **bones** ×4 (lines 232, 234, 302, 318): the_ragnarok/the_march#w3286, the_ragnarok/the_march#w3286occ2, the_ragnarok/the_march#w3286occ3, the_ragnarok/the_march#w3286occ4
+- **wreckage** ×3 (lines 234, 242, 300): the_ragnarok/the_march#w2529, the_ragnarok/the_march#w2529occ2, the_ragnarok/the_march#w2529occ3
+- **mistake** ×1 (lines 246): the_ragnarok/the_march#w4862
+- **old igigi compass** ×1 (lines 251): the_ragnarok/the_march#w2286occ2
+- **needle** ×1 (lines 251): the_ragnarok/the_march#w3481
+- **north** ×1 (lines 251): the_ragnarok/the_march#w6226
+- **canyon** ×1 (lines 251): the_ragnarok/the_march#w10662
+- **mountains** ×3 (lines 251, 264, 340): the_ragnarok/the_march#w2184, the_ragnarok/the_march#w2184occ2, the_ragnarok/the_march#w2184occ3
+- **Anunnaki ship** ×1 (lines 253): the_ragnarok/the_march#w2976occ2
+- **tomb** ×1 (lines 253): the_ragnarok/the_march#w9083
+- **armored hull** ×1 (lines 253): the_ragnarok/the_march#w9031
+- **hull** ×4 (lines 253, 274, 276, 286): the_ragnarok/the_march#w3818, the_ragnarok/the_march#w3818occ2, the_ragnarok/the_march#w3818occ3, the_ragnarok/the_march#w3818occ4
+- **peaks** ×1 (lines 253): the_ragnarok/the_march#w2577
+- **valleys** ×1 (lines 253): the_ragnarok/the_march#w441
+- **Jagged metal cliffs** ×1 (lines 253): the_ragnarok/the_march#w11340
+- **cliffs** ×2 (lines 253, 270): the_ragnarok/the_march#w9251, the_ragnarok/the_march#w9251occ2
+- **cathedrals** ×1 (lines 253): the_ragnarok/the_march#w11341
+- **coolant** ×1 (lines 253): the_ragnarok/the_march#w11342
+- **black blood** ×1 (lines 253): the_ragnarok/the_march#w2923
+- **scorched earth** ×1 (lines 253): the_ragnarok/the_march#w11344
+- **sweet** ×1 (lines 253): the_ragnarok/the_march#w11346
+- **plating** ×2 (lines 255, 274): the_ragnarok/the_march#w7459, the_ragnarok/the_march#w7459occ2
+- **horizon** ×2 (lines 255, 300): the_ragnarok/the_march#w1613, the_ragnarok/the_march#w1613occ2
+- **devastation** ×1 (lines 255): the_ragnarok/the_march#w5062
+- **smoke-choked plains** ×1 (lines 255): the_ragnarok/the_march#w7928occ4
+- **Oreck** ×19 (lines 257, 259, 270, 274, 284, 286, 312, 314, 316, 322, 324, 326, 330, 334, 336, 340) [capitalised mid-sentence, also a Codex name: character Oreck]: the_ragnarok/the_march#w8879, the_ragnarok/the_march#w8879occ2, the_ragnarok/the_march#w8879occ3, the_ragnarok/the_march#w8879occ4, the_ragnarok/the_march#w8879occ5, the_ragnarok/the_march#w8879occ6 …
+- **massive form** ×1 (lines 257): the_ragnarok/the_march#w420occ2
+- **soot** ×1 (lines 257): the_ragnarok/the_march#w11350
+- **Kael** ×4 (lines 257, 263, 266, 286) [capitalised mid-sentence, also a Codex name: character Kael]: the_ragnarok/the_march#w8998, the_ragnarok/the_march#w8998occ2, the_ragnarok/the_march#w8998occ3, the_ragnarok/the_march#w8998occ4
+- **Roric** ×3 (lines 257, 263, 286) [capitalised mid-sentence]: the_ragnarok/the_march#w10742, the_ragnarok/the_march#w10742occ2, the_ragnarok/the_march#w10742occ3
+- **filthy** ×1 (lines 257): the_ragnarok/the_march#w11351
+- **hollow-eyed** ×1 (lines 257): the_ragnarok/the_march#w7604
+- **upright** ×2 (lines 257, 310): the_ragnarok/the_march#w7010, the_ragnarok/the_march#w7010occ2
+- **slave markings** ×1 (lines 261): the_ragnarok/the_march#w3274
+- **wrists** ×1 (lines 261): the_ragnarok/the_march#w6906
+- **food** ×1 (lines 261): the_ragnarok/the_march#w8219
+- **shelter** ×1 (lines 261): the_ragnarok/the_march#w1734
+- **chains** ×1 (lines 264): the_ragnarok/the_march#w427
+- **hollow** ×1 (lines 264): the_ragnarok/the_march#w7604occ2
+- **deep** ×4 (lines 264, 308, 316, 318): the_ragnarok/the_march#w494, the_ragnarok/the_march#w494occ2, the_ragnarok/the_march#w494occ3, the_ragnarok/the_march#w494occ4
+- **someone else’s war** ×1 (lines 264): the_ragnarok/the_march#w680occ6
+- **start** ×1 (lines 264): the_ragnarok/the_march#w5243
+- **freedom** ×1 (lines 268): the_ragnarok/the_march#w3413
+- **birth shroud** ×1 (lines 270): the_ragnarok/the_march#w1165
+- **jagged remains** ×1 (lines 274): the_ragnarok/the_march#w11110
+- **the hull** ×2 (lines 274, 286): the_ragnarok/the_march#w20occ163, the_ragnarok/the_march#w20occ171
+- **core chambers** ×1 (lines 276): the_ragnarok/the_march#w104
+- **aft hull** ×1 (lines 276): the_ragnarok/the_march#w10674
+- **Echo Tower** ×3 (lines 286, 300, 326) [capitalised mid-sentence]: the_ragnarok/the_march#w9131, the_ragnarok/the_march#w9131occ3, the_ragnarok/the_march#w9131occ5
+- **Five bodies** ×1 (lines 288): the_ragnarok/the_march#w2023
+- **this entire ruin** ×1 (lines 290): the_ragnarok/the_march#w530occ8
+- **crevices** ×1 (lines 290): the_ragnarok/the_march#w2151
+- **caverns of torn alloy** ×1 (lines 290): the_ragnarok/the_march#w532
+- **Nephoretti** ×3 (lines 292, 294) [capitalised mid-sentence]: the_ragnarok/the_march#w688, the_ragnarok/the_march#w688occ2, the_ragnarok/the_march#w688occ3
+- **debris** ×1 (lines 292): the_ragnarok/the_march#w124
+- **the blood** ×2 (lines 292, 302): the_ragnarok/the_march#w20occ176, the_ragnarok/the_march#w20occ212
+- **Blood** ×1 (lines 294) [variant of blood]: the_ragnarok/the_march#w7258
+- **the fissure** ×2 (lines 294, 300) [variant of The fissure]: the_ragnarok/the_march#w20occ180, the_ragnarok/the_march#w20occ200
+- **The passage** ×1 (lines 296) [variant of the passage]: the_ragnarok/the_march#w10occ45
+- **jagged rock** ×1 (lines 296): the_ragnarok/the_march#w11110occ2
+- **The rock walls** ×1 (lines 296): the_ragnarok/the_march#w10occ47
+- **The path** ×1 (lines 296): the_ragnarok/the_march#w10occ48
+- **stalactite** ×1 (lines 296): the_ragnarok/the_march#w11387
+- **The fissure** ×1 (lines 296) [variant of the fissure]: the_ragnarok/the_march#w10occ49
+- **the cold stone** ×1 (lines 298): the_ragnarok/the_march#w20occ186
+- **the tower** ×3 (lines 298, 300, 308): the_ragnarok/the_march#w20occ191, the_ragnarok/the_march#w20occ201, the_ragnarok/the_march#w20occ233
+- **the passage** ×1 (lines 298) [variant of The passage]: the_ragnarok/the_march#w20occ193
+- **bloody cloth** ×2 (lines 302, 306): the_ragnarok/the_march#w7246, the_ragnarok/the_march#w7246occ3
+- **The crimson stains** ×1 (lines 304): the_ragnarok/the_march#w10occ54
+- **the plateau** ×3 (lines 304, 318, 334) [variant of The plateau]: the_ragnarok/the_march#w20occ214, the_ragnarok/the_march#w20occ254, the_ragnarok/the_march#w20occ274
+- **the falcons’ path** ×1 (lines 306): the_ragnarok/the_march#w20occ230
+- **The plateau** ×1 (lines 308) [variant of the plateau]: the_ragnarok/the_march#w10occ59
+- **swirling, ochre dust devils** ×1 (lines 308): the_ragnarok/the_march#w6856occ2
+- **Dark fabric** ×1 (lines 308): the_ragnarok/the_march#w5250
+- **Geralt’s armor** ×1 (lines 308): the_ragnarok/the_march#w6822occ30
+- **the basin** ×1 (lines 308): the_ragnarok/the_march#w20occ236
+- **the ridge above** ×1 (lines 308): the_ragnarok/the_march#w20occ238
+- **Falcons nest** ×1 (lines 308): the_ragnarok/the_march#w11434occ2
+- **Babys** ×1 (lines 308): the_ragnarok/the_march#w11450
+- **the swirling dust** ×1 (lines 308): the_ragnarok/the_march#w20occ239
+- **the oppressive heat** ×1 (lines 308): the_ragnarok/the_march#w20occ240
+- **the crushing weight** ×1 (lines 308): the_ragnarok/the_march#w20occ241
+- **the sand** ×1 (lines 308): the_ragnarok/the_march#w20occ242
+- **Cold water** ×1 (lines 310): the_ragnarok/the_march#w5153
+- **torches** ×1 (lines 310): the_ragnarok/the_march#w11453
+- **a cowl of iridescent, reptilian scales** ×1 (lines 312): the_ragnarok/the_march#w27occ88
+- **form-fitting armor** ×1 (lines 312): the_ragnarok/the_march#w25occ3
+- **Wrist-mounted gauntlets** ×1 (lines 312): the_ragnarok/the_march#w11464
+- **crystalline lenses** ×2 (lines 312, 336): the_ragnarok/the_march#w36, the_ragnarok/the_march#w36occ2
+- **the blueprint of the world** ×1 (lines 312): the_ragnarok/the_march#w20occ247
+- **The trail** ×1 (lines 320): the_ragnarok/the_march#w10occ62
+- **the dried bloodstain** ×1 (lines 322): the_ragnarok/the_march#w20occ256
+- **a cracked slate tablet** ×1 (lines 324): the_ragnarok/the_march#w27occ95
+- **angular symbols** ×1 (lines 324): the_ragnarok/the_march#w7846
+- **soft, internal light** ×1 (lines 324): the_ragnarok/the_march#w1723
+- **Oreck's presence** ×1 (lines 324): the_ragnarok/the_march#w8879occ12
+- **The Sage’s path** ×1 (lines 326): the_ragnarok/the_march#w10occ63
+- **The Echo Tower** ×1 (lines 326): the_ragnarok/the_march#w10occ64
+- **the Skyfire Peaks** ×1 (lines 326): the_ragnarok/the_march#w20occ260
+- **Skyfire Peaks** ×2 (lines 326, 336) [capitalised mid-sentence]: the_ragnarok/the_march#w11476, the_ragnarok/the_march#w11476occ3
+- **the Salt Flats** ×2 (lines 326, 342): the_ragnarok/the_march#w20occ261, the_ragnarok/the_march#w20occ292
+- **Salt Flats** ×3 (lines 326, 336, 342) [capitalised mid-sentence]: the_ragnarok/the_march#w1310, the_ragnarok/the_march#w1310occ2, the_ragnarok/the_march#w1310occ3
+- **The distance** ×1 (lines 328): the_ragnarok/the_march#w10occ65
+- **grit from her palms** ×1 (lines 330): the_ragnarok/the_march#w7163occ2
+- **boots on gravel** ×1 (lines 334): the_ragnarok/the_march#w11037occ6
+- **The segmented plates** ×1 (lines 334): the_ragnarok/the_march#w10occ68
+- **the harsh sunlight** ×1 (lines 334): the_ragnarok/the_march#w20occ268
+- **the dusty ground** ×1 (lines 334): the_ragnarok/the_march#w20occ269
+- **wind-scoured sandstone pillars** ×1 (lines 336): the_ragnarok/the_march#w579occ3
+- **thermal blankets** ×1 (lines 336): the_ragnarok/the_march#w229
+- **dried ration meat** ×1 (lines 338): the_ragnarok/the_march#w8025occ6
+- **ration** ×2 (lines 338, 342): the_ragnarok/the_march#w11499, the_ragnarok/the_march#w11499occ2
+- **night wind** ×1 (lines 342): the_ragnarok/the_march#w1683occ5
+
+## Not found in the cited line (kept for review)
+
+- L12: the platform's railing
+- L16: the platform
+- L20: the camp
+- L22: the crowd
+- L26: the Commander
+- L30: the tactical officers
+- L32: the Battle of Ashren Gate
+- L34: the main force
+- L36: Captain Vorren
+- L38: the base operations
+- L40: the crash site
+- L42: the Needle's energy signature
+- L50: the combat mage
+- L52: the defensive wards
+- L54: the focus crystals
+- L56: the armor
+- L58: the bracers
+- L60: the crash site
+- L68: Mika's voice
+- L70: Mika's sword hilt
+- L72: Sera's grin
+- L74: 
+- L80: Mika's voice
+- L82: Talven's hand
+- L84: Mika's voice
+- L86: someone's voice
+- L88: Mika's voice
+- L92: Mika's voice
+- L96: 
+- L100: the forests
+- L100: the hills
+- L104: the sun
+- L104: the sun reached its zenith
+- L104: the evening
+- L104: the first day
+- L104: the cold camp
+- L104: the defensible ravine
+- L104: the night
+- L104: the stars
+- L106: the hooded glow-crystal
+- L108: Mika's voice
+- L114: Kress
+- L116: Mika
+- L126: Mika's voice
+- L130: 
+- L134: the narrow valley
+- L134: the steep hills
+- L134: Talven's fist
+- L138: Talven's fingers
+- L140: Mika's eyes
+- L142: Talven's face
+- L144: focus crystals
+- L152: sword
+- L154: Dragon Armor
+- L156: Dragon Armor
+- L166: focus crystals
+- L172: Dragon Armor
+- L174: focus crystals
+- L176: focus crystals
+- L178: trees
+- L186: sword
+- L188: sword
+- L194: sword
+- L198: tree line
+- L206: sword
+- L208: focus crystals
+- L232: column
+- L236: Mika
+- L242: Geralt
+- L244: Geralt
+- L246: Geralt
+- L248: universe
+- L248: mistake
+- L248: Geralt
+- L250: 
+- L261: Kress
+- L261: burns
+- L264: Oreck
+- L266: chains
+- L266: war
+- L274: coolant
+- L274: black blood
+- L276: Oreck
+- L276: ship
+- L278: Oreck
+- L280: Oreck
+- L280: Commander
+- L280: ship
+- L282: Oreck
+- L282: ship
+- L292: the fissure
+- L294: the Sage
+- L294: the blood
+- L294: the tower
+- L298: the rock walls
+- L298: the fissure
+- L300: the rock walls
+- L300: the plateau
+- L300: the ridges
+- L300: the sky
+- L300: the wind
+- L300: the ozone
+- L300: the ridge
+- L302: the ridge
+- L302: the sand
+- L302: the fabric
+- L302: the cloak
+- L304: the summit
+- L304: the sand
+- L308: the dead shrub
+- L308: the scree slope
+- L308: the dried pool of blood
+- L314: a man with the machine
+- L316: the crushing weight
+- L316: the plateau night air
+- L316: her cloak
+- L322: her tracks
+- L332: the treacherous scree slopes
+- L332: the Skyfire foothills
+- L340: gauntlets
+- L340: crystalline lenses
+- L340: salt crust

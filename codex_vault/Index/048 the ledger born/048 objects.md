@@ -1,0 +1,177 @@
+---
+chapter_number: '048'
+chapter: bureaucratic_debt/the_ledger_born
+index_kind: objects
+source: book_09_bureaucratic_debt/048_the_ledger_born.md
+source_sha256: b58d09f0fddc3191bdbe4c1d6b014c6e70a7b1d2bab6aef940a6aaeba3909257
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/the_ledger_born
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **world** ×5 (lines 10, 160, 257, 269, 327): bureaucratic_debt/the_ledger_born#w510, bureaucratic_debt/the_ledger_born#w510occ2, bureaucratic_debt/the_ledger_born#w510occ3, bureaucratic_debt/the_ledger_born#w510occ4, bureaucratic_debt/the_ledger_born#w510occ5
+- **plasma turret** ×1 (lines 14): bureaucratic_debt/the_ledger_born#w10801
+- **Sundrift Spire-town** ×2 (lines 14, 30): bureaucratic_debt/the_ledger_born#w11361, bureaucratic_debt/the_ledger_born#w11361occ2
+- **Geralt** ×41 (lines 16, 32, 50, 62, 78, 84, 88, 98, 106, 110, 112, 116, 120, 126, 130, 142, 156, 164, 194, 208, 216, 224, 235, 241, 253, 259, 267, 273, 279, 285, 295, 307, 317, 329, 335, 343, 347) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/the_ledger_born#w6822, bureaucratic_debt/the_ledger_born#w6822occ2, bureaucratic_debt/the_ledger_born#w6822occ3, bureaucratic_debt/the_ledger_born#w6822occ4, bureaucratic_debt/the_ledger_born#w6822occ5, bureaucratic_debt/the_ledger_born#w6822occ6 …
+- **Falcon Ridge** ×4 (lines 18, 32, 78, 345) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w14716, bureaucratic_debt/the_ledger_born#w14716occ2, bureaucratic_debt/the_ledger_born#w14716occ3, bureaucratic_debt/the_ledger_born#w14716occ4
+- **valley** ×2 (lines 20, 329): bureaucratic_debt/the_ledger_born#w2643, bureaucratic_debt/the_ledger_born#w2643occ2
+- **green** ×2 (lines 20, 345) [variant of Green]: bureaucratic_debt/the_ledger_born#w1119, bureaucratic_debt/the_ledger_born#w1119occ2
+- **stream** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w4816
+- **hut** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w8105
+- **stone porch** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w340
+- **chimney** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w14802
+- **shelves** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w4995
+- **trinkets** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w14803
+- **carved falcons** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w443
+- **polished stones** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w2731
+- **dried flowers** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w8025
+- **blueflowers** ×2 (lines 20, 317): bureaucratic_debt/the_ledger_born#w14786, bureaucratic_debt/the_ledger_born#w14786occ2
+- **stone marker** ×2 (lines 20, 315): bureaucratic_debt/the_ledger_born#w340occ2, bureaucratic_debt/the_ledger_born#w340occ9
+- **scarf** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w11900
+- **bloodstain** ×1 (lines 20): bureaucratic_debt/the_ledger_born#w11473
+- **dragon armor** ×3 (lines 24, 106, 295): bureaucratic_debt/the_ledger_born#w9129, bureaucratic_debt/the_ledger_born#w9129occ2, bureaucratic_debt/the_ledger_born#w9129occ3
+- **armor** ×7 (lines 24, 46, 106, 110, 154, 196, 295): bureaucratic_debt/the_ledger_born#w7457, bureaucratic_debt/the_ledger_born#w7457occ2, bureaucratic_debt/the_ledger_born#w7457occ3, bureaucratic_debt/the_ledger_born#w7457occ4, bureaucratic_debt/the_ledger_born#w7457occ5, bureaucratic_debt/the_ledger_born#w7457occ6 …
+- **city** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w2632
+- **Walls** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w8066
+- **towers** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w7706
+- **forges** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w3998
+- **marketplace** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w14806
+- **school** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w14698
+- **temple** ×1 (lines 28): bureaucratic_debt/the_ledger_born#w9070
+- **Star Needle** ×1 (lines 30) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w6579
+- **engineers** ×1 (lines 30): bureaucratic_debt/the_ledger_born#w12539
+- **mystics** ×1 (lines 30): bureaucratic_debt/the_ledger_born#w14748
+- **Mika** ×12 (lines 32, 78, 226, 230, 231, 232, 233, 243, 267, 273, 313, 323) [capitalised mid-sentence, also a Codex name: character Mika]: bureaucratic_debt/the_ledger_born#w7362, bureaucratic_debt/the_ledger_born#w7362occ2, bureaucratic_debt/the_ledger_born#w7362occ3, bureaucratic_debt/the_ledger_born#w7362occ4, bureaucratic_debt/the_ledger_born#w7362occ5, bureaucratic_debt/the_ledger_born#w7362occ6 …
+- **Anunnaki signals** ×1 (lines 34): bureaucratic_debt/the_ledger_born#w2976
+- **corruption blooms** ×1 (lines 34): bureaucratic_debt/the_ledger_born#w5265
+- **temporal rifts** ×1 (lines 34): bureaucratic_debt/the_ledger_born#w133
+- **network** ×3 (lines 34, 78, 289): bureaucratic_debt/the_ledger_born#w2800, bureaucratic_debt/the_ledger_born#w2800occ2, bureaucratic_debt/the_ledger_born#w2800occ3
+- **Peace** ×1 (lines 36): bureaucratic_debt/the_ledger_born#w10614
+- **breath** ×5 (lines 38, 48, 235, 265, 335): bureaucratic_debt/the_ledger_born#w2163, bureaucratic_debt/the_ledger_born#w2163occ2, bureaucratic_debt/the_ledger_born#w2163occ3, bureaucratic_debt/the_ledger_born#w2163occ4, bureaucratic_debt/the_ledger_born#w2163occ5
+- **stranger** ×1 (lines 44): bureaucratic_debt/the_ledger_born#w7057
+- **eastern badlands** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w8015
+- **magma** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w4489
+- **heat-scarred** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w536
+- **pitted** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w13857
+- **helm** ×7 (lines 46, 64, 88, 150, 170, 182, 196): bureaucratic_debt/the_ledger_born#w8927, bureaucratic_debt/the_ledger_born#w8927occ2, bureaucratic_debt/the_ledger_born#w8927occ3, bureaucratic_debt/the_ledger_born#w8927occ5, bureaucratic_debt/the_ledger_born#w8927occ6, bureaucratic_debt/the_ledger_born#w8927occ7 …
+- **split-visor** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w7115
+- **slit** ×4 (lines 46, 88, 122, 130): bureaucratic_debt/the_ledger_born#w11070, bureaucratic_debt/the_ledger_born#w11070occ2, bureaucratic_debt/the_ledger_born#w11070occ3, bureaucratic_debt/the_ledger_born#w11070occ4
+- **ember-red light** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w5575
+- **red** ×3 (lines 46, 88, 345) [variant of Red]: bureaucratic_debt/the_ledger_born#w794, bureaucratic_debt/the_ledger_born#w794occ2, bureaucratic_debt/the_ledger_born#w794occ4
+- **weighted chain** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w8319
+- **chain** ×11 (lines 46, 82, 110, 112, 134, 142, 146, 186, 188, 196, 307): bureaucratic_debt/the_ledger_born#w5029, bureaucratic_debt/the_ledger_born#w5029occ2, bureaucratic_debt/the_ledger_born#w5029occ3, bureaucratic_debt/the_ledger_born#w5029occ4, bureaucratic_debt/the_ledger_born#w5029occ5, bureaucratic_debt/the_ledger_born#w5029occ6 …
+- **script** ×1 (lines 46): bureaucratic_debt/the_ledger_born#w6901
+- **gate guards** ×1 (lines 48): bureaucratic_debt/the_ledger_born#w8675occ2
+- **air** ×11 (lines 48, 70, 78, 112, 156, 178, 182, 198, 241, 295, 305): bureaucratic_debt/the_ledger_born#w1245, bureaucratic_debt/the_ledger_born#w1245occ2, bureaucratic_debt/the_ledger_born#w1245occ3, bureaucratic_debt/the_ledger_born#w1245occ4, bureaucratic_debt/the_ledger_born#w1245occ5, bureaucratic_debt/the_ledger_born#w1245occ6 …
+- **captain** ×3 (lines 52, 62, 72): bureaucratic_debt/the_ledger_born#w13670, bureaucratic_debt/the_ledger_born#w13670occ2, bureaucratic_debt/the_ledger_born#w13670occ3
+- **hand** ×8 (lines 52, 96, 172, 222, 261, 269, 295, 341): bureaucratic_debt/the_ledger_born#w1919, bureaucratic_debt/the_ledger_born#w1919occ2, bureaucratic_debt/the_ledger_born#w1919occ3, bureaucratic_debt/the_ledger_born#w1919occ4, bureaucratic_debt/the_ledger_born#w1919occ5, bureaucratic_debt/the_ledger_born#w1919occ6 …
+- **sword** ×1 (lines 52): bureaucratic_debt/the_ledger_born#w11229
+- **Karvex** ×31 (lines 54, 64, 82, 84, 88, 100, 106, 110, 112, 114, 116, 118, 124, 128, 146, 150, 154, 158, 164, 170, 176, 178, 180, 182, 186, 188, 196, 307, 333) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w14812, bureaucratic_debt/the_ledger_born#w14812occ2, bureaucratic_debt/the_ledger_born#w14812occ3, bureaucratic_debt/the_ledger_born#w14812occ4, bureaucratic_debt/the_ledger_born#w14812occ5, bureaucratic_debt/the_ledger_born#w14812occ6 …
+- **Ledger-Born** ×1 (lines 54) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w14813
+- **contract** ×4 (lines 68, 92, 116, 170): bureaucratic_debt/the_ledger_born#w14102, bureaucratic_debt/the_ledger_born#w14102occ2, bureaucratic_debt/the_ledger_born#w14102occ3, bureaucratic_debt/the_ledger_born#w14102occ4
+- **pressure** ×2 (lines 78, 178): bureaucratic_debt/the_ledger_born#w527, bureaucratic_debt/the_ledger_born#w527occ2
+- **wrongness** ×1 (lines 78): bureaucratic_debt/the_ledger_born#w2903
+- **garden** ×1 (lines 78): bureaucratic_debt/the_ledger_born#w2459
+- **fire** ×4 (lines 82, 176, 257, 295) [variant of Fire]: bureaucratic_debt/the_ledger_born#w3135, bureaucratic_debt/the_ledger_born#w3135occ2, bureaucratic_debt/the_ledger_born#w3135occ3, bureaucratic_debt/the_ledger_born#w3135occ4
+- **granary** ×2 (lines 84, 126): bureaucratic_debt/the_ledger_born#w14829, bureaucratic_debt/the_ledger_born#w14829occ2
+- **Energy staff blast** ×1 (lines 114): bureaucratic_debt/the_ledger_born#w5725
+- **helm’s slit** ×1 (lines 122): bureaucratic_debt/the_ledger_born#w8927occ4
+- **wrist** ×1 (lines 124): bureaucratic_debt/the_ledger_born#w8185
+- **wall of the granary** ×1 (lines 126): bureaucratic_debt/the_ledger_born#w1709
+- **red slit** ×1 (lines 130): bureaucratic_debt/the_ledger_born#w794occ3
+- **ACT 4: THE SALVATION—COLORS BLUR** ×1 (lines 138) [all caps]: bureaucratic_debt/the_ledger_born#w13674occ4
+- **Blue** ×9 (lines 140, 162, 178, 211, 221, 249, 263, 289, 302) [capitalised mid-sentence, variant of blue]: bureaucratic_debt/the_ledger_born#w7953, bureaucratic_debt/the_ledger_born#w7953occ2, bureaucratic_debt/the_ledger_born#w7953occ3, bureaucratic_debt/the_ledger_born#w7953occ4, bureaucratic_debt/the_ledger_born#w7953occ5, bureaucratic_debt/the_ledger_born#w7953occ6 …
+- **cobalt and sea-foam** ×1 (lines 142): bureaucratic_debt/the_ledger_born#w13105
+- **sea** ×3 (lines 142, 263): bureaucratic_debt/the_ledger_born#w462, bureaucratic_debt/the_ledger_born#w462occ2, bureaucratic_debt/the_ledger_born#w462occ3
+- **Green** ×9 (lines 144, 162, 180, 212, 222, 249, 261, 291, 303) [capitalised mid-sentence, variant of green]: bureaucratic_debt/the_ledger_born#w2149, bureaucratic_debt/the_ledger_born#w2149occ2, bureaucratic_debt/the_ledger_born#w2149occ3, bureaucratic_debt/the_ledger_born#w2149occ4, bureaucratic_debt/the_ledger_born#w2149occ5, bureaucratic_debt/the_ledger_born#w2149occ6 …
+- **earth** ×4 (lines 146, 180, 222, 261) [also a Codex name: location Earth]: bureaucratic_debt/the_ledger_born#w1717, bureaucratic_debt/the_ledger_born#w1717occ2, bureaucratic_debt/the_ledger_born#w1717occ3, bureaucratic_debt/the_ledger_born#w1717occ4
+- **Yellow-white** ×1 (lines 148): bureaucratic_debt/the_ledger_born#w14849
+- **white** ×3 (lines 148, 154, 345) [variant of White]: bureaucratic_debt/the_ledger_born#w2131, bureaucratic_debt/the_ledger_born#w2131occ2, bureaucratic_debt/the_ledger_born#w2131occ3
+- **wind** ×2 (lines 150, 304): bureaucratic_debt/the_ledger_born#w579, bureaucratic_debt/the_ledger_born#w579occ2
+- **Red** ×10 (lines 152, 162, 176, 210, 220, 249, 259, 277, 287, 301) [capitalised mid-sentence, variant of red]: bureaucratic_debt/the_ledger_born#w3506, bureaucratic_debt/the_ledger_born#w3506occ2, bureaucratic_debt/the_ledger_born#w3506occ3, bureaucratic_debt/the_ledger_born#w3506occ4, bureaucratic_debt/the_ledger_born#w3506occ5, bureaucratic_debt/the_ledger_born#w3506occ6 …
+- **Fire** ×1 (lines 154) [variant of fire]: bureaucratic_debt/the_ledger_born#w5514
+- **Five** ×8 (lines 158, 237, 241, 267, 295, 327, 345) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w2023, bureaucratic_debt/the_ledger_born#w2023occ2, bureaucratic_debt/the_ledger_born#w2023occ3, bureaucratic_debt/the_ledger_born#w2023occ4, bureaucratic_debt/the_ledger_born#w2023occ5, bureaucratic_debt/the_ledger_born#w2023occ6 …
+- **figures** ×2 (lines 158, 208): bureaucratic_debt/the_ledger_born#w6892, bureaucratic_debt/the_ledger_born#w6892occ2
+- **White** ×8 (lines 162, 182, 213, 223, 249, 265, 293, 304) [capitalised mid-sentence, variant of white]: bureaucratic_debt/the_ledger_born#w14851, bureaucratic_debt/the_ledger_born#w14851occ2, bureaucratic_debt/the_ledger_born#w14851occ3, bureaucratic_debt/the_ledger_born#w14851occ4, bureaucratic_debt/the_ledger_born#w14851occ5, bureaucratic_debt/the_ledger_born#w14851occ6 …
+- **Violet** ×15 (lines 162, 172, 184, 188, 194, 214, 216, 224, 226, 249, 257, 267, 295, 305) [capitalised mid-sentence]: bureaucratic_debt/the_ledger_born#w7220, bureaucratic_debt/the_ledger_born#w7220occ2, bureaucratic_debt/the_ledger_born#w7220occ3, bureaucratic_debt/the_ledger_born#w7220occ4, bureaucratic_debt/the_ledger_born#w7220occ5, bureaucratic_debt/the_ledger_born#w7220occ6 …
+- **reality** ×1 (lines 164): bureaucratic_debt/the_ledger_born#w62
+- **ACT 5: THE FIVE STRIKE** ×1 (lines 168) [all caps]: bureaucratic_debt/the_ledger_born#w13674occ5
+- **assault** ×1 (lines 174): bureaucratic_debt/the_ledger_born#w1268
+- **water** ×3 (lines 178, 211, 295): bureaucratic_debt/the_ledger_born#w571, bureaucratic_debt/the_ledger_born#w571occ2, bureaucratic_debt/the_ledger_born#w571occ3
+- **stone** ×7 (lines 180, 212, 249, 295, 303, 327): bureaucratic_debt/the_ledger_born#w340occ3, bureaucratic_debt/the_ledger_born#w340occ4, bureaucratic_debt/the_ledger_born#w340occ5, bureaucratic_debt/the_ledger_born#w340occ6, bureaucratic_debt/the_ledger_born#w340occ7, bureaucratic_debt/the_ledger_born#w340occ8 …
+- **law** ×1 (lines 194): bureaucratic_debt/the_ledger_born#w3020
+- **ACT 6: THE REVELATION** ×1 (lines 204) [all caps]: bureaucratic_debt/the_ledger_born#w13674occ6
+- **Silence** ×1 (lines 206): bureaucratic_debt/the_ledger_born#w663
+- **memory** ×4 (lines 226, 273, 291, 347): bureaucratic_debt/the_ledger_born#w768, bureaucratic_debt/the_ledger_born#w768occ2, bureaucratic_debt/the_ledger_born#w768occ3, bureaucratic_debt/the_ledger_born#w768occ4
+- **ADDENDUM: THE WEIGHT OF A WORD** ×1 (lines 239) [all caps]: bureaucratic_debt/the_ledger_born#w14867
+- **slave encmp** ×1 (lines 245): bureaucratic_debt/the_ledger_born#w3274
+- **constellation eyes** ×1 (lines 257): bureaucratic_debt/the_ledger_born#w7801
+- **ember-eyes** ×1 (lines 259): bureaucratic_debt/the_ledger_born#w5575occ4
+- **the Five Mikas** ×3 (lines 267, 295, 345): bureaucratic_debt/the_ledger_born#w20occ101, bureaucratic_debt/the_ledger_born#w20occ120, bureaucratic_debt/the_ledger_born#w20occ137
+- **sparks** ×1 (lines 301): bureaucratic_debt/the_ledger_born#w7640
+- **mist** ×1 (lines 302): bureaucratic_debt/the_ledger_born#w1363
+- **violet light** ×1 (lines 305): bureaucratic_debt/the_ledger_born#w7233
+- **blue** ×1 (lines 345) [variant of Blue]: bureaucratic_debt/the_ledger_born#w449
+- **legend** ×1 (lines 347): bureaucratic_debt/the_ledger_born#w2753
+- **five pairs of eyes** ×1 (lines 347): bureaucratic_debt/the_ledger_born#w1670occ5
+- **what came next** ×1 (lines 347): bureaucratic_debt/the_ledger_born#w205occ7
+
+## Not found in the cited line (kept for review)
+
+- L12: the Saltwick ledger | ?
+- L16: dragon armor
+- L26: plasma turret
+- L46: links
+- L46: names
+- L50: captain
+- L56: captain
+- L58: captain
+- L60: Karvex
+- L66: captain
+- L68: Karvex
+- L70: Karvex
+- L74: captain
+- L76: Geralt
+- L80: Ironspire
+- L86: Geralt
+- L90: Geralt
+- L92: Karvex
+- L94: Geralt
+- L96: Karvex
+- L102: Geralt
+- L104: Karvex
+- L108: Geralt
+- L110: dragon armor
+- L112: wings
+- L118: contract
+- L120: helm
+- L128: helm
+- L132: chain
+- L136: 
+- L166: 
+- L190: aether
+- L192: law
+- L198: armor
+- L200: words
+- L202: 
+- L218: legs
+- L228: Mika
+- L247: 250 erased
+- L249: heaven
+- L251: death
+- L249: constellation eyes
+- L265: air
+- L267: heart
+- L269: dragon armor
+- L279: chain-links
+- L313: blueflowers
+- L323: stone marker
+- L335: ledger
+- L337: ledger
+- L339: hand

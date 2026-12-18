@@ -1,0 +1,925 @@
+{
+ "chapter": "inquisition_of_yourself/roots_of_change",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.loc.earth": {
+   "title": "Earth",
+   "group": "Locations",
+   "note": "Locations/Earth",
+   "occurrences": [
+    {
+     "occ": "w116",
+     "line": 263,
+     "start": 24357,
+     "end": 24362,
+     "text": "Earth"
+    }
+   ],
+   "surfaces": {
+    "Earth": 1
+   }
+  },
+  "proposed.obj.dragon_mail": {
+   "title": "Dragon Mail",
+   "group": "Objects",
+   "note": "Objects/Dragon Mail",
+   "occurrences": [
+    {
+     "occ": "w4535",
+     "line": 263,
+     "start": 24387,
+     "end": 24398,
+     "text": "Dragon Mail"
+    }
+   ],
+   "surfaces": {
+    "Dragon Mail": 1
+   }
+  }
+ },
+ "candidates": {
+  "Sathinee": [
+   {
+    "occ": "w19393",
+    "line": 9,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ2",
+    "line": 15,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ3",
+    "line": 17,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ4",
+    "line": 31,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ5",
+    "line": 33,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ6",
+    "line": 51,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ7",
+    "line": 53,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ8",
+    "line": 57,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ9",
+    "line": 59,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ10",
+    "line": 65,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ11",
+    "line": 75,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ12",
+    "line": 105,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ13",
+    "line": 107,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ14",
+    "line": 109,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ15",
+    "line": 121,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ16",
+    "line": 143,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ17",
+    "line": 157,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ18",
+    "line": 159,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ19",
+    "line": 163,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ20",
+    "line": 165,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ21",
+    "line": 169,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ22",
+    "line": 173,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ23",
+    "line": 179,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ24",
+    "line": 191,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ25",
+    "line": 231,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ26",
+    "line": 233,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ27",
+    "line": 245,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ28",
+    "line": 259,
+    "sentence_initial": true
+   }
+  ],
+  "GPT": [
+   {
+    "occ": "w17109",
+    "line": 9,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ2",
+    "line": 13,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ3",
+    "line": 21,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ4",
+    "line": 31,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ5",
+    "line": 41,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ6",
+    "line": 49,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ7",
+    "line": 65,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ8",
+    "line": 77,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ9",
+    "line": 85,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ10",
+    "line": 87,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ11",
+    "line": 95,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ12",
+    "line": 109,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ13",
+    "line": 133,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ14",
+    "line": 149,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ15",
+    "line": 161,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ16",
+    "line": 173,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ17",
+    "line": 201,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ18",
+    "line": 229,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ19",
+    "line": 239,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ20",
+    "line": 257,
+    "sentence_initial": true
+   }
+  ],
+  "Willowdancer": [
+   {
+    "occ": "w19431",
+    "line": 47,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19431occ2",
+    "line": 63,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ3",
+    "line": 73,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ4",
+    "line": 91,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ5",
+    "line": 103,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ6",
+    "line": 109,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ7",
+    "line": 115,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ8",
+    "line": 131,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ9",
+    "line": 135,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ10",
+    "line": 147,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ11",
+    "line": 167,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ12",
+    "line": 187,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ13",
+    "line": 197,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ14",
+    "line": 203,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ15",
+    "line": 215,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19431occ16",
+    "line": 223,
+    "sentence_initial": true
+   }
+  ],
+  "Oakenheart": [
+   {
+    "occ": "w19426",
+    "line": 39,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19426occ2",
+    "line": 43,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ3",
+    "line": 59,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ4",
+    "line": 71,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ5",
+    "line": 79,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ6",
+    "line": 83,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ7",
+    "line": 89,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19426occ8",
+    "line": 93,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ9",
+    "line": 97,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ10",
+    "line": 199,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19426occ11",
+    "line": 211,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ12",
+    "line": 217,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ13",
+    "line": 221,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19426occ14",
+    "line": 235,
+    "sentence_initial": true
+   }
+  ],
+  "Sundering": [
+   {
+    "occ": "w3810",
+    "line": 33,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ2",
+    "line": 41,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ3",
+    "line": 43,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ4",
+    "line": 71,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ5",
+    "line": 73,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ6",
+    "line": 93,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ7",
+    "line": 101,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ8",
+    "line": 111,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ9",
+    "line": 135,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ10",
+    "line": 203,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ11",
+    "line": 247,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ12",
+    "line": 257,
+    "sentence_initial": false
+   }
+  ],
+  "Heartwood": [
+   {
+    "occ": "w19395",
+    "line": 7,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ2",
+    "line": 11,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ3",
+    "line": 23,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ4",
+    "line": 71,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ5",
+    "line": 79,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ6",
+    "line": 93,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ7",
+    "line": 199,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ8",
+    "line": 235,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ9",
+    "line": 245,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ10",
+    "line": 259,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19395occ11",
+    "line": 267,
+    "sentence_initial": false
+   }
+  ],
+  "Birch": [
+   {
+    "occ": "w19439",
+    "line": 83,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19439occ2",
+    "line": 89,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ3",
+    "line": 105,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ4",
+    "line": 109,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19439occ5",
+    "line": 137,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ6",
+    "line": 155,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ7",
+    "line": 167,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ8",
+    "line": 195,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ9",
+    "line": 213,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19439occ10",
+    "line": 225,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19439occ11",
+    "line": 245,
+    "sentence_initial": false
+   }
+  ],
+  "Isla": [
+   {
+    "occ": "w17249",
+    "line": 11,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ2",
+    "line": 27,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ3",
+    "line": 45,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ4",
+    "line": 109,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ5",
+    "line": 113,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ6",
+    "line": 153,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ7",
+    "line": 171,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ8",
+    "line": 237,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ9",
+    "line": 255,
+    "sentence_initial": true
+   }
+  ],
+  "Elmheart": [
+   {
+    "occ": "w19467",
+    "line": 185,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19467occ2",
+    "line": 189,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19467occ3",
+    "line": 199,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19467occ4",
+    "line": 203,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19467occ5",
+    "line": 205,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19467occ6",
+    "line": 213,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19467occ7",
+    "line": 231,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19467occ8",
+    "line": 243,
+    "sentence_initial": true
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 19,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 61,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ3",
+    "line": 109,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ4",
+    "line": 119,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ5",
+    "line": 151,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ6",
+    "line": 169,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ7",
+    "line": 241,
+    "sentence_initial": true
+   }
+  ],
+  "Tidecallers": [
+   {
+    "occ": "w2692",
+    "line": 239,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ2",
+    "line": 243,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ3",
+    "line": 253,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w2692occ4",
+    "line": 255,
+    "sentence_initial": false
+   }
+  ],
+  "THE": [
+   {
+    "occ": "w5472",
+    "line": 141,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5472occ2",
+    "line": 141,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5472occ3",
+    "line": 177,
+    "sentence_initial": true
+   }
+  ],
+  "Enkialu": [
+   {
+    "occ": "w19418",
+    "line": 4,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19418occ2",
+    "line": 207,
+    "sentence_initial": false
+   }
+  ],
+  "Patriarch": [
+   {
+    "occ": "w19425",
+    "line": 39,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19425occ2",
+    "line": 59,
+    "sentence_initial": false
+   }
+  ],
+  "Shepherd": [
+   {
+    "occ": "w19428",
+    "line": 39,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19428occ2",
+    "line": 81,
+    "sentence_initial": false
+   }
+  ],
+  "NEW": [
+   {
+    "occ": "w13834",
+    "line": 141,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w13834occ2",
+    "line": 141,
+    "sentence_initial": true
+   }
+  ],
+  "Nephoretti": [
+   {
+    "occ": "w688",
+    "line": 53,
+    "sentence_initial": false
+   }
+  ],
+  "Aeon": [
+   {
+    "occ": "w45",
+    "line": 53,
+    "sentence_initial": false
+   }
+  ],
+  "CONNECTIONS": [
+   {
+    "occ": "w19451",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "SEVER": [
+   {
+    "occ": "w13274",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "GROWTH": [
+   {
+    "occ": "w19452",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "CORRUPT": [
+   {
+    "occ": "w19453",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "VOID": [
+   {
+    "occ": "w15196",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "SILENCE": [
+   {
+    "occ": "w19456",
+    "line": 141,
+    "sentence_initial": false
+   }
+  ],
+  "BURNING": [
+   {
+    "occ": "w15541",
+    "line": 177,
+    "sentence_initial": false
+   }
+  ],
+  "WERE": [
+   {
+    "occ": "w19464",
+    "line": 177,
+    "sentence_initial": false
+   }
+  ],
+  "ONE": [
+   {
+    "occ": "w6834",
+    "line": 177,
+    "sentence_initial": true
+   }
+  ],
+  "Seaward": [
+   {
+    "occ": "w19478",
+    "line": 251,
+    "sentence_initial": false
+   }
+  ],
+  "Tran": [
+   {
+    "occ": "w5453",
+    "line": 263,
+    "sentence_initial": false
+   }
+  ]
+ },
+ "source": {
+  "path": "book_18_inquisition_of_yourself/095_roots_of_change.md",
+  "sha256": "d47adf2e145d45dc8ebb11c910977737b7864e7b68de124f742d2b5353d04950",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

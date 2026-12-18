@@ -1,0 +1,244 @@
+---
+chapter_number: '098'
+chapter: worthy_opponents_north/depths_of_memory
+index_kind: objects
+source: book_19_worthy_opponents_north/098_depths_of_memory.md
+source_sha256: c8e7b556e845724748c629293665b6f5c533b0046c89398ff880005872cfc602
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · worthy_opponents_north/depths_of_memory
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The entrance to the Sunken Reaches** ×1 (lines 7): worthy_opponents_north/depths_of_memory#w10
+- **Sunken Reaches** ×3 (lines 7, 77, 189) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w19568, worthy_opponents_north/depths_of_memory#w19568occ2, worthy_opponents_north/depths_of_memory#w19568occ3
+- **the Sundering** ×2 (lines 7, 189): worthy_opponents_north/depths_of_memory#w20occ5, worthy_opponents_north/depths_of_memory#w20occ123
+- **Mr. GPT** ×8 (lines 7, 23, 45, 59, 81, 115, 151, 189) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w17108, worthy_opponents_north/depths_of_memory#w17108occ2, worthy_opponents_north/depths_of_memory#w17108occ3, worthy_opponents_north/depths_of_memory#w17108occ4, worthy_opponents_north/depths_of_memory#w17108occ5, worthy_opponents_north/depths_of_memory#w17108occ6 …
+- **stellar energy** ×3 (lines 7, 115, 151): worthy_opponents_north/depths_of_memory#w3071, worthy_opponents_north/depths_of_memory#w3071occ4, worthy_opponents_north/depths_of_memory#w3071occ5
+- **the luminescent fungi** ×1 (lines 9): worthy_opponents_north/depths_of_memory#w20occ8
+- **eyes** ×7 (lines 9, 33, 43, 57, 75, 77, 105): worthy_opponents_north/depths_of_memory#w1180, worthy_opponents_north/depths_of_memory#w1180occ2, worthy_opponents_north/depths_of_memory#w1180occ3, worthy_opponents_north/depths_of_memory#w1180occ4, worthy_opponents_north/depths_of_memory#w1180occ5, worthy_opponents_north/depths_of_memory#w1180occ6 …
+- **the Stone Giants** ×3 (lines 9, 45, 51): worthy_opponents_north/depths_of_memory#w20occ11, worthy_opponents_north/depths_of_memory#w20occ32, worthy_opponents_north/depths_of_memory#w20occ34
+- **the stone** ×1 (lines 11) [variant of The stone]: worthy_opponents_north/depths_of_memory#w20occ14
+- **stone** ×7 (lines 11, 23, 29, 145, 167, 193): worthy_opponents_north/depths_of_memory#w340, worthy_opponents_north/depths_of_memory#w340occ2, worthy_opponents_north/depths_of_memory#w340occ3, worthy_opponents_north/depths_of_memory#w340occ4, worthy_opponents_north/depths_of_memory#w340occ6, worthy_opponents_north/depths_of_memory#w340occ7 …
+- **patterns** ×7 (lines 11, 13, 33, 71, 85, 129): worthy_opponents_north/depths_of_memory#w97, worthy_opponents_north/depths_of_memory#w97occ2, worthy_opponents_north/depths_of_memory#w97occ3, worthy_opponents_north/depths_of_memory#w97occ4, worthy_opponents_north/depths_of_memory#w97occ5, worthy_opponents_north/depths_of_memory#w97occ6 …
+- **cracks** ×3 (lines 11, 105, 159): worthy_opponents_north/depths_of_memory#w629, worthy_opponents_north/depths_of_memory#w629occ2, worthy_opponents_north/depths_of_memory#w629occ3
+- **The Igigi** ×4 (lines 13, 79, 85, 103) [variant of the Igigi]: worthy_opponents_north/depths_of_memory#w10occ3, worthy_opponents_north/depths_of_memory#w10occ23, worthy_opponents_north/depths_of_memory#w10occ27, worthy_opponents_north/depths_of_memory#w10occ36
+- **Igigi** ×23 (lines 13, 35, 41, 53, 63, 67, 69, 79, 85, 91, 97, 103, 105, 109, 119, 123, 129, 139, 149, 163, 175, 189, 197) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w3093, worthy_opponents_north/depths_of_memory#w3093occ2, worthy_opponents_north/depths_of_memory#w3093occ3, worthy_opponents_north/depths_of_memory#w3093occ4, worthy_opponents_north/depths_of_memory#w3093occ5, worthy_opponents_north/depths_of_memory#w3093occ6 …
+- **The path** ×2 (lines 17, 201) [variant of the path]: worthy_opponents_north/depths_of_memory#w10occ6, worthy_opponents_north/depths_of_memory#w10occ59
+- **path** ×4 (lines 17, 23, 29, 201): worthy_opponents_north/depths_of_memory#w5188, worthy_opponents_north/depths_of_memory#w5188occ2, worthy_opponents_north/depths_of_memory#w5188occ3, worthy_opponents_north/depths_of_memory#w5188occ4
+- **the walls** ×2 (lines 17, 71): worthy_opponents_north/depths_of_memory#w20occ19, worthy_opponents_north/depths_of_memory#w20occ49
+- **equations** ×6 (lines 17, 23, 79, 89, 105, 139): worthy_opponents_north/depths_of_memory#w3454, worthy_opponents_north/depths_of_memory#w3454occ2, worthy_opponents_north/depths_of_memory#w3454occ3, worthy_opponents_north/depths_of_memory#w3454occ4, worthy_opponents_north/depths_of_memory#w3454occ5, worthy_opponents_north/depths_of_memory#w3454occ6
+- **Isla** ×7 (lines 19, 49, 95, 121, 149, 175, 185) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w17249, worthy_opponents_north/depths_of_memory#w17249occ2, worthy_opponents_north/depths_of_memory#w17249occ3, worthy_opponents_north/depths_of_memory#w17249occ4, worthy_opponents_north/depths_of_memory#w17249occ5, worthy_opponents_north/depths_of_memory#w17249occ6 …
+- **problems** ×3 (lines 21, 105, 197): worthy_opponents_north/depths_of_memory#w1609, worthy_opponents_north/depths_of_memory#w1609occ2, worthy_opponents_north/depths_of_memory#w1609occ3
+- **The first checkpoint** ×1 (lines 23): worthy_opponents_north/depths_of_memory#w10occ7
+- **chamber** ×8 (lines 23, 75, 79, 103, 149, 151, 167, 175): worthy_opponents_north/depths_of_memory#w2662, worthy_opponents_north/depths_of_memory#w2662occ2, worthy_opponents_north/depths_of_memory#w2662occ3, worthy_opponents_north/depths_of_memory#w2662occ4, worthy_opponents_north/depths_of_memory#w2662occ5, worthy_opponents_north/depths_of_memory#w2662occ6 …
+- **the path** ×1 (lines 23) [variant of The path]: worthy_opponents_north/depths_of_memory#w20occ23
+- **solutions** ×2 (lines 25, 105): worthy_opponents_north/depths_of_memory#w1607, worthy_opponents_north/depths_of_memory#w1607occ2
+- **the pedestal** ×1 (lines 27): worthy_opponents_north/depths_of_memory#w20occ25
+- **The stone** ×1 (lines 29) [variant of the stone]: worthy_opponents_north/depths_of_memory#w10occ9
+- **light** ×4 (lines 33, 79, 85, 151): worthy_opponents_north/depths_of_memory#w1136, worthy_opponents_north/depths_of_memory#w1136occ2, worthy_opponents_north/depths_of_memory#w1136occ3, worthy_opponents_north/depths_of_memory#w1136occ4
+- **calculation** ×9 (lines 33, 57, 123, 127, 139, 157, 163, 173, 193): worthy_opponents_north/depths_of_memory#w3464, worthy_opponents_north/depths_of_memory#w3464occ2, worthy_opponents_north/depths_of_memory#w3464occ3, worthy_opponents_north/depths_of_memory#w3464occ4, worthy_opponents_north/depths_of_memory#w3464occ5, worthy_opponents_north/depths_of_memory#w3464occ6 …
+- **numbers** ×2 (lines 33, 105): worthy_opponents_north/depths_of_memory#w3427, worthy_opponents_north/depths_of_memory#w3427occ2
+- **surface dwellers** ×2 (lines 37, 67): worthy_opponents_north/depths_of_memory#w398occ4, worthy_opponents_north/depths_of_memory#w398occ5
+- **Zyx-9** ×13 (lines 41, 47, 51, 57, 61, 65, 83, 89, 103, 113, 125, 141, 171) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w19588, worthy_opponents_north/depths_of_memory#w19588occ2, worthy_opponents_north/depths_of_memory#w19588occ3, worthy_opponents_north/depths_of_memory#w19588occ4, worthy_opponents_north/depths_of_memory#w19588occ5, worthy_opponents_north/depths_of_memory#w19588occ6 …
+- **the Igigi** ×8 (lines 41, 53, 97, 119, 123, 149, 175, 197) [variant of The Igigi]: worthy_opponents_north/depths_of_memory#w20occ30, worthy_opponents_north/depths_of_memory#w20occ35, worthy_opponents_north/depths_of_memory#w20occ73, worthy_opponents_north/depths_of_memory#w20occ89, worthy_opponents_north/depths_of_memory#w20occ91, worthy_opponents_north/depths_of_memory#w20occ104 …
+- **mathematics** ×5 (lines 43, 53, 67, 85, 129): worthy_opponents_north/depths_of_memory#w2474, worthy_opponents_north/depths_of_memory#w2474occ2, worthy_opponents_north/depths_of_memory#w2474occ3, worthy_opponents_north/depths_of_memory#w2474occ4, worthy_opponents_north/depths_of_memory#w2474occ5
+- **Great Resonance** ×2 (lines 45, 71) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w2033, worthy_opponents_north/depths_of_memory#w2033occ2
+- **certainty** ×3 (lines 47, 169, 199) [variant of Certainty]: worthy_opponents_north/depths_of_memory#w2147, worthy_opponents_north/depths_of_memory#w2147occ2, worthy_opponents_north/depths_of_memory#w2147occ3
+- **probability** ×9 (lines 47, 61, 65, 67, 71, 105, 129, 181, 183): worthy_opponents_north/depths_of_memory#w85, worthy_opponents_north/depths_of_memory#w85occ2, worthy_opponents_north/depths_of_memory#w85occ3, worthy_opponents_north/depths_of_memory#w85occ4, worthy_opponents_north/depths_of_memory#w85occ5, worthy_opponents_north/depths_of_memory#w85occ6 …
+- **calculations** ×6 (lines 53, 63, 69, 91, 161, 197): worthy_opponents_north/depths_of_memory#w800, worthy_opponents_north/depths_of_memory#w800occ2, worthy_opponents_north/depths_of_memory#w800occ3, worthy_opponents_north/depths_of_memory#w800occ4, worthy_opponents_north/depths_of_memory#w800occ5, worthy_opponents_north/depths_of_memory#w800occ6
+- **The passages** ×1 (lines 53): worthy_opponents_north/depths_of_memory#w10occ13
+- **The corruption** ×6 (lines 55, 87, 115, 127, 149, 199): worthy_opponents_north/depths_of_memory#w10occ14, worthy_opponents_north/depths_of_memory#w10occ28, worthy_opponents_north/depths_of_memory#w10occ37, worthy_opponents_north/depths_of_memory#w10occ39, worthy_opponents_north/depths_of_memory#w10occ46, worthy_opponents_north/depths_of_memory#w10occ58
+- **corruption** ×11 (lines 55, 87, 91, 95, 109, 113, 115, 127, 149, 157, 199): worthy_opponents_north/depths_of_memory#w5265, worthy_opponents_north/depths_of_memory#w5265occ2, worthy_opponents_north/depths_of_memory#w5265occ3, worthy_opponents_north/depths_of_memory#w5265occ4, worthy_opponents_north/depths_of_memory#w5265occ5, worthy_opponents_north/depths_of_memory#w5265occ6 …
+- **crystalline features** ×1 (lines 57): worthy_opponents_north/depths_of_memory#w36occ2
+- **Paradox Recursive** ×2 (lines 57, 89) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w10144, worthy_opponents_north/depths_of_memory#w10144occ2
+- **virus of logic** ×1 (lines 59): worthy_opponents_north/depths_of_memory#w19593
+- **logic** ×4 (lines 59, 75, 157, 199): worthy_opponents_north/depths_of_memory#w929, worthy_opponents_north/depths_of_memory#w929occ2, worthy_opponents_north/depths_of_memory#w929occ3, worthy_opponents_north/depths_of_memory#w929occ4
+- **Precision** ×1 (lines 61): worthy_opponents_north/depths_of_memory#w8161
+- **imprecision** ×1 (lines 61): worthy_opponents_north/depths_of_memory#w19594
+- **Certainty** ×1 (lines 61) [variant of certainty]: worthy_opponents_north/depths_of_memory#w15757
+- **Order** ×1 (lines 61): worthy_opponents_north/depths_of_memory#w15842
+- **chaos** ×10 (lines 61, 77, 123, 125, 147, 157, 165, 179, 187, 201): worthy_opponents_north/depths_of_memory#w67, worthy_opponents_north/depths_of_memory#w67occ2, worthy_opponents_north/depths_of_memory#w67occ3, worthy_opponents_north/depths_of_memory#w67occ4, worthy_opponents_north/depths_of_memory#w67occ5, worthy_opponents_north/depths_of_memory#w67occ6 …
+- **mathematical shadows** ×1 (lines 63): worthy_opponents_north/depths_of_memory#w590occ2
+- **bodies** ×1 (lines 63): worthy_opponents_north/depths_of_memory#w316
+- **multiple states** ×1 (lines 63): worthy_opponents_north/depths_of_memory#w1860
+- **elderly** ×3 (lines 63, 67, 109): worthy_opponents_north/depths_of_memory#w17271, worthy_opponents_north/depths_of_memory#w17271occ2, worthy_opponents_north/depths_of_memory#w17271occ3
+- **crystalline skin** ×1 (lines 63): worthy_opponents_north/depths_of_memory#w36occ3
+- **complex calculations** ×1 (lines 63): worthy_opponents_north/depths_of_memory#w1313occ3
+- **Qorinth** ×2 (lines 65, 187) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w19595, worthy_opponents_north/depths_of_memory#w19595occ2
+- **Vrex** ×6 (lines 67, 69, 93, 131, 179, 183) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w19596, worthy_opponents_north/depths_of_memory#w19596occ2, worthy_opponents_north/depths_of_memory#w19596occ3, worthy_opponents_north/depths_of_memory#w19596occ4, worthy_opponents_north/depths_of_memory#w19596occ5, worthy_opponents_north/depths_of_memory#w19596occ6
+- **quantum signature** ×1 (lines 69): worthy_opponents_north/depths_of_memory#w150occ2
+- **sound** ×3 (lines 71, 151, 203): worthy_opponents_north/depths_of_memory#w567, worthy_opponents_north/depths_of_memory#w567occ2, worthy_opponents_north/depths_of_memory#w567occ3
+- **Day 44 - The Deep Mathematics** ×1 (lines 73) [emphasis]: worthy_opponents_north/depths_of_memory#w1841occ4
+- **architectural logic** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w9104occ2
+- **vast** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w2181
+- **intimate** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w17636
+- **dimensions** ×2 (lines 75, 85): worthy_opponents_north/depths_of_memory#w250, worthy_opponents_north/depths_of_memory#w250occ2
+- **observer** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w9007
+- **throne** ×2 (lines 75, 165): worthy_opponents_north/depths_of_memory#w5637, worthy_opponents_north/depths_of_memory#w5637occ2
+- **geode** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w4898
+- **crystals** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w6263
+- **seat** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w16997
+- **uncomfortable** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w10419
+- **Giant** ×5 (lines 75, 77, 83, 123, 169) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w1399, worthy_opponents_north/depths_of_memory#w1399occ2, worthy_opponents_north/depths_of_memory#w1399occ3, worthy_opponents_north/depths_of_memory#w1399occ4, worthy_opponents_north/depths_of_memory#w1399occ5
+- **stone skin** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w340occ5
+- **geological ages** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w475
+- **mountains** ×1 (lines 75): worthy_opponents_north/depths_of_memory#w2184
+- **complexity** ×2 (lines 79, 85): worthy_opponents_north/depths_of_memory#w974, worthy_opponents_north/depths_of_memory#w974occ2
+- **crystalline hands** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w36occ4
+- **air** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w1245
+- **holographic display** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w7302
+- **display** ×2 (lines 85, 91): worthy_opponents_north/depths_of_memory#w5595, worthy_opponents_north/depths_of_memory#w5595occ2
+- **underground realm** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w2146occ2
+- **tunnels** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w4893
+- **multiple dimensions** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w1860occ2
+- **chambers** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w2656
+- **spatial law** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w9341
+- **threading** ×1 (lines 85): worthy_opponents_north/depths_of_memory#w6096
+- **void** ×4 (lines 89, 93): worthy_opponents_north/depths_of_memory#w1123, worthy_opponents_north/depths_of_memory#w1123occ2, worthy_opponents_north/depths_of_memory#w1123occ3, worthy_opponents_north/depths_of_memory#w1123occ4
+- **flawless** ×1 (lines 89): worthy_opponents_north/depths_of_memory#w4732
+- **Absolute** ×1 (lines 89): worthy_opponents_north/depths_of_memory#w2925
+- **language** ×1 (lines 89): worthy_opponents_north/depths_of_memory#w645
+- **communicate** ×1 (lines 89): worthy_opponents_north/depths_of_memory#w2817
+- **corrupt** ×1 (lines 89): worthy_opponents_north/depths_of_memory#w9212
+- **nodes** ×1 (lines 91): worthy_opponents_north/depths_of_memory#w5201
+- **strongest** ×1 (lines 91): worthy_opponents_north/depths_of_memory#w8107
+- **feed** ×1 (lines 91): worthy_opponents_north/depths_of_memory#w11325
+- **synchronized response** ×1 (lines 97): worthy_opponents_north/depths_of_memory#w7856
+- **harmonic resonance** ×1 (lines 97): worthy_opponents_north/depths_of_memory#w112occ2
+- **reality** ×1 (lines 97): worthy_opponents_north/depths_of_memory#w62
+- **hiccup** ×1 (lines 97): worthy_opponents_north/depths_of_memory#w12519
+- **Day 44 - The Corruption of Logic** ×1 (lines 99) [emphasis]: worthy_opponents_north/depths_of_memory#w1841occ5
+- **Subject Seven** ×1 (lines 101) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w5871
+- **worried glances** ×1 (lines 103): worthy_opponents_north/depths_of_memory#w17465
+- **faces** ×1 (lines 103): worthy_opponents_north/depths_of_memory#w773
+- **mathematical constructs** ×1 (lines 103): worthy_opponents_north/depths_of_memory#w590occ4
+- **figure** ×1 (lines 105): worthy_opponents_north/depths_of_memory#w6896
+- **crystalline form** ×1 (lines 105): worthy_opponents_north/depths_of_memory#w36occ5
+- **calculated problems** ×1 (lines 105): worthy_opponents_north/depths_of_memory#w748occ2
+- **mouth** ×1 (lines 105): worthy_opponents_north/depths_of_memory#w1406
+- **endless stream** ×1 (lines 105): worthy_opponents_north/depths_of_memory#w5681
+- **victims** ×2 (lines 115, 199): worthy_opponents_north/depths_of_memory#w3398, worthy_opponents_north/depths_of_memory#w3398occ2
+- **transparent floor** ×1 (lines 129): worthy_opponents_north/depths_of_memory#w7298occ2
+- **emotion** ×4 (lines 137, 149, 157, 193): worthy_opponents_north/depths_of_memory#w5280, worthy_opponents_north/depths_of_memory#w5280occ2, worthy_opponents_north/depths_of_memory#w5280occ3, worthy_opponents_north/depths_of_memory#w5280occ4
+- **solved** ×2 (lines 139, 197): worthy_opponents_north/depths_of_memory#w5781, worthy_opponents_north/depths_of_memory#w5781occ2
+- **Voice of Air** ×1 (lines 149): worthy_opponents_north/depths_of_memory#w8690
+- **map** ×2 (lines 181, 183): worthy_opponents_north/depths_of_memory#w4589, worthy_opponents_north/depths_of_memory#w4589occ2
+- **probability map** ×1 (lines 183): worthy_opponents_north/depths_of_memory#w85occ9
+- **mathematical artwork** ×1 (lines 185): worthy_opponents_north/depths_of_memory#w590occ10
+- **functional chaos** ×1 (lines 187): worthy_opponents_north/depths_of_memory#w3179
+- **Four essences** ×1 (lines 189): worthy_opponents_north/depths_of_memory#w1434
+- **four communities** ×1 (lines 189): worthy_opponents_north/depths_of_memory#w296occ2
+- **Sundering's wounds** ×1 (lines 189): worthy_opponents_north/depths_of_memory#w3810occ2
+- **Tidecallers** ×1 (lines 191) [capitalised mid-sentence]: worthy_opponents_north/depths_of_memory#w2692
+- **deepest waters** ×1 (lines 193): worthy_opponents_north/depths_of_memory#w301
+- **chaotic transformations** ×1 (lines 195): worthy_opponents_north/depths_of_memory#w1911
+- **intuition** ×1 (lines 197): worthy_opponents_north/depths_of_memory#w992
+- **danced with** ×1 (lines 197): worthy_opponents_north/depths_of_memory#w5920
+- **sung to** ×1 (lines 197): worthy_opponents_north/depths_of_memory#w14734
+- **ignored entirely** ×1 (lines 197): worthy_opponents_north/depths_of_memory#w2598
+- **deep places** ×1 (lines 199): worthy_opponents_north/depths_of_memory#w494
+- **sea** ×1 (lines 201): worthy_opponents_north/depths_of_memory#w462
+- **final essence** ×1 (lines 201): worthy_opponents_north/depths_of_memory#w1046
+- **judges** ×1 (lines 201): worthy_opponents_north/depths_of_memory#w16046
+- **laughter** ×1 (lines 203): worthy_opponents_north/depths_of_memory#w5897
+- **calculated halls** ×1 (lines 203): worthy_opponents_north/depths_of_memory#w748occ4
+
+## Not found in the cited line (kept for review)
+
+- L7: the crack in the earth
+- L7: the wound
+- L9: the shoulders
+- L11: the hybrid hand
+- L17: the water
+- L17: the excavation
+- L17: the geometric symbols
+- L17: the equations
+- L17: the formulae
+- L19: the complex array
+- L21: the cave fisher
+- L23: the chamber
+- L23: the stone pedestal
+- L25: the small bag
+- L25: the carved tokens
+- L27: the token
+- L31: the natural rock formation
+- L33: the being
+- L33: the humanoid shape
+- L33: the crystalline quality
+- L33: the skin
+- L33: the eyes
+- L35: the Igigi
+- L37: the physical presence
+- L37: the existence
+- L39: the calculated encounters
+- L41: the Probability Architect
+- L41: the Third Decimal
+- L43: the calculating eyes
+- L43: the corporeal thought-form
+- L45: the Great Resonance
+- L47: the probability cone
+- L49: the fractional success
+- L51: the success
+- L53: the walls
+- L53: the corridors
+- L77: Igigi
+- L77: chamber's perimeter
+- L77: forms
+- L77: living calculator
+- L77: complexity
+- L77: numbers
+- L77: streams of light
+- L77: equations
+- L77: real-time
+- L79: Mr. GPT
+- L81: Bones of Stone
+- L81: fourth essence
+- L81: ritual
+- L81: myth
+- L105: chamber
+- L107: Helix
+- L107: greatest calculator
+- L107: perfect solution
+- L107: corruption
+- L107: evolved
+- L107: solution
+- L107: problem
+- L107: calculates infinitely
+- L107: solve
+- L107: solving
+- L117: stellar energy
+- L119: stellar energy
+- L121: stellar energy
+- L123: stellar energy
+- L125: stellar energy
+- L127: stellar energy
+- L131: transparent floor
+- L133: transparent floor
+- L135: Voice of Air
+- L137: Voice of Air
+- L139: transparent floor
+- L141: Voice of Air
+- L143: Voice of Air
+- L145: Voice of Air
+- L147: Voice of Air
+- L151: Voice of Air
+- L153: Voice of Air
+- L155: Voice of Air
+- L157: Voice of Air
+- L159: Voice of Air
+- L161: Voice of Air
+- L163: Voice of Air
+- L165: Voice of Air
+- L167: Voice of Air
+- L169: Voice of Air
+- L171: Voice of Air
+- L173: Voice of Air
+- L175: Voice of Air
+- L177: Voice of Air
+- L179: Voice of Air

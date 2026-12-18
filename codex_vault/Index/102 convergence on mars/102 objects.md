@@ -1,0 +1,695 @@
+---
+chapter_number: '102'
+chapter: worthy_opponents_north/convergence_on_mars
+index_kind: objects
+source: book_19_worthy_opponents_north/102_convergence_on_mars.md
+source_sha256: c1ca0aaa6fcc42af5c75218c16c0b2dd26490662f0f90e7d70df08fd83563672
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · worthy_opponents_north/convergence_on_mars
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Convergence** ×3 (lines 4, 173, 378) [capitalised mid-sentence, variant of convergence]: worthy_opponents_north/convergence_on_mars#w3449, worthy_opponents_north/convergence_on_mars#w3449occ2, worthy_opponents_north/convergence_on_mars#w3449occ3
+- **portal** ×6 (lines 9, 21, 25, 35, 41, 45): worthy_opponents_north/convergence_on_mars#w2280, worthy_opponents_north/convergence_on_mars#w2280occ2, worthy_opponents_north/convergence_on_mars#w2280occ3, worthy_opponents_north/convergence_on_mars#w2280occ4, worthy_opponents_north/convergence_on_mars#w2280occ5, worthy_opponents_north/convergence_on_mars#w2280occ6
+- **Earth Void Spire** ×1 (lines 9) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w116
+- **Void Spire** ×3 (lines 9, 45, 181) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w5570, worthy_opponents_north/convergence_on_mars#w5570occ2, worthy_opponents_north/convergence_on_mars#w5570occ3
+- **Reality** ×2 (lines 9, 77) [variant of reality]: worthy_opponents_north/convergence_on_mars#w1157, worthy_opponents_north/convergence_on_mars#w1157occ2
+- **force** ×13 (lines 9, 29, 59, 77, 103, 111, 199, 237, 239, 283, 303, 333, 394): worthy_opponents_north/convergence_on_mars#w620, worthy_opponents_north/convergence_on_mars#w620occ2, worthy_opponents_north/convergence_on_mars#w620occ3, worthy_opponents_north/convergence_on_mars#w620occ4, worthy_opponents_north/convergence_on_mars#w620occ5, worthy_opponents_north/convergence_on_mars#w620occ6 …
+- **form** ×26 (lines 9, 15, 23, 25, 27, 31, 33, 35, 39, 41, 53, 55, 73, 81, 149, 183, 193, 195, 199, 207, 239, 267, 368, 374, 376, 474): worthy_opponents_north/convergence_on_mars#w25, worthy_opponents_north/convergence_on_mars#w25occ2, worthy_opponents_north/convergence_on_mars#w25occ3, worthy_opponents_north/convergence_on_mars#w25occ4, worthy_opponents_north/convergence_on_mars#w25occ5, worthy_opponents_north/convergence_on_mars#w25occ6 …
+- **Mars** ×22 (lines 11, 13, 17, 19, 21, 39, 41, 61, 71, 175, 181, 209, 297, 376, 388, 442, 452, 460, 466, 470, 486) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w13002, worthy_opponents_north/convergence_on_mars#w13002occ2, worthy_opponents_north/convergence_on_mars#w13002occ3, worthy_opponents_north/convergence_on_mars#w13002occ4, worthy_opponents_north/convergence_on_mars#w13002occ5, worthy_opponents_north/convergence_on_mars#w13002occ7 …
+- **node** ×2 (lines 11, 253): worthy_opponents_north/convergence_on_mars#w6219, worthy_opponents_north/convergence_on_mars#w6219occ2
+- **fighting** ×5 (lines 11, 177, 203, 311, 370): worthy_opponents_north/convergence_on_mars#w1217, worthy_opponents_north/convergence_on_mars#w1217occ2, worthy_opponents_north/convergence_on_mars#w1217occ3, worthy_opponents_north/convergence_on_mars#w1217occ4, worthy_opponents_north/convergence_on_mars#w1217occ5
+- **Giants** ×25 (lines 13, 15, 17, 19, 21, 23, 49, 51, 65, 75, 83, 133, 161, 169, 317, 333, 366, 388, 454, 470) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w1378, worthy_opponents_north/convergence_on_mars#w1378occ2, worthy_opponents_north/convergence_on_mars#w1378occ3, worthy_opponents_north/convergence_on_mars#w1378occ4, worthy_opponents_north/convergence_on_mars#w1378occ5, worthy_opponents_north/convergence_on_mars#w1378occ6 …
+- **war** ×10 (lines 13, 17, 31, 73, 408, 454, 466, 480, 484, 490): worthy_opponents_north/convergence_on_mars#w4695, worthy_opponents_north/convergence_on_mars#w4695occ2, worthy_opponents_north/convergence_on_mars#w4695occ3, worthy_opponents_north/convergence_on_mars#w4695occ4, worthy_opponents_north/convergence_on_mars#w4695occ5, worthy_opponents_north/convergence_on_mars#w4695occ6 …
+- **Tsunami-Singer** ×3 (lines 13, 75, 470): worthy_opponents_north/convergence_on_mars#w19624, worthy_opponents_north/convergence_on_mars#w19624occ2, worthy_opponents_north/convergence_on_mars#w19624occ3
+- **phalanx of their warriors** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w14217
+- **warriors** ×5 (lines 13, 15, 19, 23, 215): worthy_opponents_north/convergence_on_mars#w3368, worthy_opponents_north/convergence_on_mars#w3368occ2, worthy_opponents_north/convergence_on_mars#w3368occ3, worthy_opponents_north/convergence_on_mars#w3368occ4, worthy_opponents_north/convergence_on_mars#w3368occ5
+- **weapons forged from compressed ocean depths** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w3042
+- **Water** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w208
+- **blue-green skin** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w449
+- **salt crystals** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w11496
+- **Brajor auxiliaries** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w4467
+- **amphibian forms** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w19625
+- **alien environment** ×1 (lines 13): worthy_opponents_north/convergence_on_mars#w3010
+- **Ash Giants** ×3 (lines 15, 75, 470) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w4450, worthy_opponents_north/convergence_on_mars#w4450occ2, worthy_opponents_north/convergence_on_mars#w4450occ5
+- **Forge Primarch** ×1 (lines 15) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w9970
+- **augmented form** ×2 (lines 15, 31): worthy_opponents_north/convergence_on_mars#w14284, worthy_opponents_north/convergence_on_mars#w14284occ2
+- **industrial fury** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w15678
+- **past** ×8 (lines 15, 117, 201, 297, 311, 315, 398): worthy_opponents_north/convergence_on_mars#w2282, worthy_opponents_north/convergence_on_mars#w2282occ2, worthy_opponents_north/convergence_on_mars#w2282occ3, worthy_opponents_north/convergence_on_mars#w2282occ4, worthy_opponents_north/convergence_on_mars#w2282occ5, worthy_opponents_north/convergence_on_mars#w2282occ6 …
+- **fusion of flesh and machinery** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w7914
+- **flesh** ×5 (lines 15, 41, 81, 161, 372): worthy_opponents_north/convergence_on_mars#w790, worthy_opponents_north/convergence_on_mars#w790occ2, worthy_opponents_north/convergence_on_mars#w790occ3, worthy_opponents_north/convergence_on_mars#w790occ4, worthy_opponents_north/convergence_on_mars#w790occ5
+- **steam and sinew** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w1553
+- **weapons integrated directly into their bodies** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w3042occ2
+- **corruption's removal** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w5265
+- **something** ×32 (lines 15, 25, 31, 37, 65, 93, 105, 111, 117, 119, 125, 141, 183, 239, 285, 299, 305, 321, 323, 339, 341, 349, 351, 370, 376, 390, 398, 422, 448, 478) [variant of Something]: worthy_opponents_north/convergence_on_mars#w128, worthy_opponents_north/convergence_on_mars#w128occ2, worthy_opponents_north/convergence_on_mars#w128occ3, worthy_opponents_north/convergence_on_mars#w128occ4, worthy_opponents_north/convergence_on_mars#w128occ5, worthy_opponents_north/convergence_on_mars#w128occ6 …
+- **cyborgs** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w19735
+- **modifications** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w3190
+- **artistic expression** ×1 (lines 15): worthy_opponents_north/convergence_on_mars#w1533
+- **Kronocht Elder** ×2 (lines 17, 161): worthy_opponents_north/convergence_on_mars#w19227, worthy_opponents_north/convergence_on_mars#w19227occ3
+- **Stone Giants' contingent** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w2395
+- **ground of Mars** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w196
+- **beings** ×5 (lines 17, 55, 57, 75, 420): worthy_opponents_north/convergence_on_mars#w325, worthy_opponents_north/convergence_on_mars#w325occ2, worthy_opponents_north/convergence_on_mars#w325occ3, worthy_opponents_north/convergence_on_mars#w325occ4, worthy_opponents_north/convergence_on_mars#w325occ5
+- **Earth's depths** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w116occ3
+- **awakening for war** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w6039
+- **weapons carved from mountains** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w3042occ3
+- **fists** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w1880
+- **continental plates** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w217
+- **Kronocht the Younger** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w19227occ2
+- **Titanborn** ×1 (lines 17) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19221
+- **Tran's quest** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w5453
+- **relative youth** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w323
+- **centuries** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w2340
+- **swift and adaptable** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w11803
+- **elders** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w5331
+- **ponderous and certain** ×1 (lines 17): worthy_opponents_north/convergence_on_mars#w6863
+- **Forest Giants** ×3 (lines 19, 333, 470) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2444, worthy_opponents_north/convergence_on_mars#w2444occ5, worthy_opponents_north/convergence_on_mars#w2444occ6
+- **Verdant Patriarch Oakenheart** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w12402
+- **presence** ×9 (lines 19, 53, 79, 115, 191, 207, 259, 269, 299): worthy_opponents_north/convergence_on_mars#w863, worthy_opponents_north/convergence_on_mars#w863occ2, worthy_opponents_north/convergence_on_mars#w863occ3, worthy_opponents_north/convergence_on_mars#w863occ4, worthy_opponents_north/convergence_on_mars#w863occ5, worthy_opponents_north/convergence_on_mars#w863occ6 …
+- **red sand** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w794
+- **sand** ×3 (lines 19, 45, 83): worthy_opponents_north/convergence_on_mars#w1312, worthy_opponents_north/convergence_on_mars#w1312occ2, worthy_opponents_north/convergence_on_mars#w1312occ3
+- **Seeds** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w19738
+- **dormant** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w7394
+- **Martian soil** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w13030
+- **hostile** ×4 (lines 19, 63, 65, 83): worthy_opponents_north/convergence_on_mars#w2182, worthy_opponents_north/convergence_on_mars#w2182occ2, worthy_opponents_north/convergence_on_mars#w2182occ3, worthy_opponents_north/convergence_on_mars#w2182occ4
+- **living weapons** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w470
+- **weapons** ×16 (lines 19, 21, 33, 45, 49, 69, 75, 149, 161, 207, 231, 297, 299, 311, 364): worthy_opponents_north/convergence_on_mars#w3042occ4, worthy_opponents_north/convergence_on_mars#w3042occ5, worthy_opponents_north/convergence_on_mars#w3042occ7, worthy_opponents_north/convergence_on_mars#w3042occ8, worthy_opponents_north/convergence_on_mars#w3042occ9, worthy_opponents_north/convergence_on_mars#w3042occ10 …
+- **vines** ×2 (lines 19, 151): worthy_opponents_north/convergence_on_mars#w11574, worthy_opponents_north/convergence_on_mars#w11574occ2
+- **thorns** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w11313
+- **armor** ×16 (lines 19, 27, 37, 45, 49, 51, 59, 69, 81, 93, 99, 101, 105, 149, 165): worthy_opponents_north/convergence_on_mars#w7457, worthy_opponents_north/convergence_on_mars#w7457occ2, worthy_opponents_north/convergence_on_mars#w7457occ3, worthy_opponents_north/convergence_on_mars#w7457occ4, worthy_opponents_north/convergence_on_mars#w7457occ5, worthy_opponents_north/convergence_on_mars#w7457occ6 …
+- **spores** ×1 (lines 19): worthy_opponents_north/convergence_on_mars#w12857
+- **Highland Giants** ×1 (lines 21): worthy_opponents_north/convergence_on_mars#w4023
+- **eternal** ×2 (lines 21, 101): worthy_opponents_north/convergence_on_mars#w49, worthy_opponents_north/convergence_on_mars#w49occ2
+- **Althurion** ×1 (lines 21) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w12170
+- **winds** ×2 (lines 21, 333): worthy_opponents_north/convergence_on_mars#w5557, worthy_opponents_north/convergence_on_mars#w5557occ2
+- **Earth's robust currents** ×1 (lines 21): worthy_opponents_north/convergence_on_mars#w116occ4
+- **breathable air** ×1 (lines 21): worthy_opponents_north/convergence_on_mars#w15161
+- **air** ×9 (lines 21, 53, 63, 75, 79, 149, 231, 251): worthy_opponents_north/convergence_on_mars#w1245, worthy_opponents_north/convergence_on_mars#w1245occ2, worthy_opponents_north/convergence_on_mars#w1245occ3, worthy_opponents_north/convergence_on_mars#w1245occ4, worthy_opponents_north/convergence_on_mars#w1245occ5, worthy_opponents_north/convergence_on_mars#w1245occ6 …
+- **human forces** ×2 (lines 21, 27): worthy_opponents_north/convergence_on_mars#w5447, worthy_opponents_north/convergence_on_mars#w5447occ2
+- **forces** ×26 (lines 21, 27, 49, 57, 63, 65, 85, 133, 139, 161, 227, 245, 307, 331, 366, 370, 384, 386, 388, 392, 412, 436, 462, 466): worthy_opponents_north/convergence_on_mars#w476, worthy_opponents_north/convergence_on_mars#w476occ2, worthy_opponents_north/convergence_on_mars#w476occ3, worthy_opponents_north/convergence_on_mars#w476occ4, worthy_opponents_north/convergence_on_mars#w476occ5, worthy_opponents_north/convergence_on_mars#w476occ6 …
+- **sonic attacks** ×1 (lines 21): worthy_opponents_north/convergence_on_mars#w4541
+- **attacks** ×4 (lines 21, 75, 317, 364): worthy_opponents_north/convergence_on_mars#w3610, worthy_opponents_north/convergence_on_mars#w3610occ2, worthy_opponents_north/convergence_on_mars#w3610occ3, worthy_opponents_north/convergence_on_mars#w3610occ4
+- **bonds** ×5 (lines 21, 113, 169, 329, 392): worthy_opponents_north/convergence_on_mars#w2533, worthy_opponents_north/convergence_on_mars#w2533occ2, worthy_opponents_north/convergence_on_mars#w2533occ3, worthy_opponents_north/convergence_on_mars#w2533occ4, worthy_opponents_north/convergence_on_mars#w2533occ5
+- **pressure differentials** ×1 (lines 21): worthy_opponents_north/convergence_on_mars#w527
+- **Igigi** ×8 (lines 23, 77, 79, 133, 169, 301, 317, 472) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w3093, worthy_opponents_north/convergence_on_mars#w3093occ2, worthy_opponents_north/convergence_on_mars#w3093occ3, worthy_opponents_north/convergence_on_mars#w3093occ4, worthy_opponents_north/convergence_on_mars#w3093occ6, worthy_opponents_north/convergence_on_mars#w3093occ7 …
+- **crystalline bodies** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w36
+- **Mars's double sunlight** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w13002occ6
+- **probability cascades** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w85
+- **Helix** ×5 (lines 23, 77, 157, 301, 472): worthy_opponents_north/convergence_on_mars#w19603, worthy_opponents_north/convergence_on_mars#w19603occ2, worthy_opponents_north/convergence_on_mars#w19603occ3, worthy_opponents_north/convergence_on_mars#w19603occ4, worthy_opponents_north/convergence_on_mars#w19603occ5
+- **computational prison** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w5479
+- **joy** ×5 (lines 23, 279, 430, 472, 474): worthy_opponents_north/convergence_on_mars#w2225, worthy_opponents_north/convergence_on_mars#w2225occ2, worthy_opponents_north/convergence_on_mars#w2225occ3, worthy_opponents_north/convergence_on_mars#w2225occ4, worthy_opponents_north/convergence_on_mars#w2225occ5
+- **reality hiccup** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w62
+- **battle scenarios** ×1 (lines 23): worthy_opponents_north/convergence_on_mars#w5483
+- **Maerellia** ×1 (lines 25): worthy_opponents_north/convergence_on_mars#w19743
+- **transcendent form** ×1 (lines 25): worthy_opponents_north/convergence_on_mars#w6573
+- **Nephoretti** ×2 (lines 25) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w688, worthy_opponents_north/convergence_on_mars#w688occ2
+- **Aeon Keeper** ×1 (lines 25) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w45
+- **hybrid energies** ×1 (lines 25): worthy_opponents_north/convergence_on_mars#w5838
+- **Anunnaki technology** ×2 (lines 25, 470): worthy_opponents_north/convergence_on_mars#w2976, worthy_opponents_north/convergence_on_mars#w2976occ22
+- **cadre** ×1 (lines 25): worthy_opponents_north/convergence_on_mars#w19745
+- **liberated Nephoretti** ×1 (lines 25): worthy_opponents_north/convergence_on_mars#w9445
+- **Ironspire's Guard** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w2635
+- **traditional armor** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w5890
+- **runic protections** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w17209
+- **unified magical council** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w870
+- **Captain Ulric** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w11015
+- **anti-magic stance** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w11760
+- **nuanced understanding** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w8498
+- **power's proper application** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w2566
+- **daughter Lyra** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w3462
+- **Lyra** ×4 (lines 27, 149, 368, 474) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w10622, worthy_opponents_north/convergence_on_mars#w10622occ2, worthy_opponents_north/convergence_on_mars#w10622occ3, worthy_opponents_north/convergence_on_mars#w10622occ4
+- **shifting** ×6 (lines 27, 81, 185, 448, 456, 474): worthy_opponents_north/convergence_on_mars#w173, worthy_opponents_north/convergence_on_mars#w173occ2, worthy_opponents_north/convergence_on_mars#w173occ3, worthy_opponents_north/convergence_on_mars#w173occ4, worthy_opponents_north/convergence_on_mars#w173occ5, worthy_opponents_north/convergence_on_mars#w173occ6
+- **transformations battle** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w6133
+- **battle would demand** ×1 (lines 27): worthy_opponents_north/convergence_on_mars#w5483occ2
+- **Mages Guild** ×1 (lines 29) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w11274
+- **deployed** ×4 (lines 29, 75, 77, 85): worthy_opponents_north/convergence_on_mars#w3275, worthy_opponents_north/convergence_on_mars#w3275occ2, worthy_opponents_north/convergence_on_mars#w3275occ3, worthy_opponents_north/convergence_on_mars#w3275occ4
+- **coordinated magical army** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w2099
+- **army** ×4 (lines 29, 47, 69, 159): worthy_opponents_north/convergence_on_mars#w4580, worthy_opponents_north/convergence_on_mars#w4580occ2, worthy_opponents_north/convergence_on_mars#w4580occ3, worthy_opponents_north/convergence_on_mars#w4580occ4
+- **Veylan** ×2 (lines 29, 167): worthy_opponents_north/convergence_on_mars#w19665, worthy_opponents_north/convergence_on_mars#w19665occ2
+- **feline grace** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w19666
+- **Syvanna** ×1 (lines 29) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19669
+- **luminous markings** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w4545
+- **communication network** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w996
+- **instant spell coordination** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w8264
+- **battlefield** ×13 (lines 29, 55, 71, 99, 103, 163, 203, 243, 313, 384, 394, 396, 420): worthy_opponents_north/convergence_on_mars#w5457, worthy_opponents_north/convergence_on_mars#w5457occ2, worthy_opponents_north/convergence_on_mars#w5457occ3, worthy_opponents_north/convergence_on_mars#w5457occ4, worthy_opponents_north/convergence_on_mars#w5457occ5, worthy_opponents_north/convergence_on_mars#w5457occ6 …
+- **Apprentices** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w19746
+- **weeks ago** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w6274
+- **candles** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w19747
+- **masters of previous generations** ×1 (lines 29): worthy_opponents_north/convergence_on_mars#w4649
+- **Circle of Progress** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w12499
+- **weapons that shouldn't exist** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w3042occ6
+- **devices** ×3 (lines 31, 63, 311): worthy_opponents_north/convergence_on_mars#w7747, worthy_opponents_north/convergence_on_mars#w7747occ2, worthy_opponents_north/convergence_on_mars#w7747occ3
+- **science and sorcery** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w15328
+- **Korvax** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w19687
+- **interfaced directly** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w5560
+- **equipment** ×2 (lines 31, 69): worthy_opponents_north/convergence_on_mars#w7783, worthy_opponents_north/convergence_on_mars#w7783occ2
+- **consciousness** ×14 (lines 31, 33, 37, 43, 53, 55, 77, 83, 93, 99, 135, 233, 313, 482): worthy_opponents_north/convergence_on_mars#w30, worthy_opponents_north/convergence_on_mars#w30occ2, worthy_opponents_north/convergence_on_mars#w30occ3, worthy_opponents_north/convergence_on_mars#w30occ4, worthy_opponents_north/convergence_on_mars#w30occ5, worthy_opponents_north/convergence_on_mars#w30occ6 …
+- **multiple war machines** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w1860
+- **Chief Scientist Kelvin** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w19685
+- **staff** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w12596
+- **computer** ×2 (lines 31, 77): worthy_opponents_north/convergence_on_mars#w19748, worthy_opponents_north/convergence_on_mars#w19748occ2
+- **grimoire** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w19749
+- **crystalline core** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w36occ2
+- **equations** ×1 (lines 31): worthy_opponents_north/convergence_on_mars#w3454
+- **local physics** ×3 (lines 31, 59, 63): worthy_opponents_north/convergence_on_mars#w5624, worthy_opponents_north/convergence_on_mars#w5624occ2, worthy_opponents_north/convergence_on_mars#w5624occ3
+- **Caelum and Onyx** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w18671
+- **centaur form** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w18679
+- **transformation** ×12 (lines 33, 99, 143, 149, 247, 265, 287, 307, 368, 370, 376, 388): worthy_opponents_north/convergence_on_mars#w335, worthy_opponents_north/convergence_on_mars#w335occ2, worthy_opponents_north/convergence_on_mars#w335occ3, worthy_opponents_north/convergence_on_mars#w335occ4, worthy_opponents_north/convergence_on_mars#w335occ5, worthy_opponents_north/convergence_on_mars#w335occ6 …
+- **smooth** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w2732
+- **natural as breathing** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w1888
+- **hybrid being** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w5838occ2
+- **four legs** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w296
+- **mobility** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w9658
+- **two arms** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w212
+- **supernatural precision** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w8352
+- **animal instinct** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w6895
+- **human strategy** ×1 (lines 33): worthy_opponents_north/convergence_on_mars#w5447occ3
+- **Mr. GPT** ×5 (lines 35, 73, 93, 436, 484): worthy_opponents_north/convergence_on_mars#w17108, worthy_opponents_north/convergence_on_mars#w17108occ2, worthy_opponents_north/convergence_on_mars#w17108occ3, worthy_opponents_north/convergence_on_mars#w17108occ4, worthy_opponents_north/convergence_on_mars#w17108occ5
+- **GPT** ×9 (lines 35, 73, 91, 93, 95, 99, 436, 440, 484) [all caps]: worthy_opponents_north/convergence_on_mars#w17109, worthy_opponents_north/convergence_on_mars#w17109occ2, worthy_opponents_north/convergence_on_mars#w17109occ3, worthy_opponents_north/convergence_on_mars#w17109occ4, worthy_opponents_north/convergence_on_mars#w17109occ5, worthy_opponents_north/convergence_on_mars#w17109occ6 …
+- **stellar fire** ×3 (lines 35, 436, 484): worthy_opponents_north/convergence_on_mars#w3071, worthy_opponents_north/convergence_on_mars#w3071occ8, worthy_opponents_north/convergence_on_mars#w3071occ9
+- **fire** ×11 (lines 35, 39, 57, 73, 149, 151, 155, 305, 376, 436, 484): worthy_opponents_north/convergence_on_mars#w3135, worthy_opponents_north/convergence_on_mars#w3135occ2, worthy_opponents_north/convergence_on_mars#w3135occ3, worthy_opponents_north/convergence_on_mars#w3135occ4, worthy_opponents_north/convergence_on_mars#w3135occ5, worthy_opponents_north/convergence_on_mars#w3135occ6 …
+- **journey** ×3 (lines 35, 103, 436): worthy_opponents_north/convergence_on_mars#w2275, worthy_opponents_north/convergence_on_mars#w2275occ2, worthy_opponents_north/convergence_on_mars#w2275occ3
+- **resonance key** ×1 (lines 35): worthy_opponents_north/convergence_on_mars#w496
+- **Tran** ×16 (lines 37, 87, 91, 97, 101, 105, 227, 233, 235, 243, 303, 313, 428, 436, 482) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w5453occ2, worthy_opponents_north/convergence_on_mars#w5453occ3, worthy_opponents_north/convergence_on_mars#w5453occ4, worthy_opponents_north/convergence_on_mars#w5453occ5, worthy_opponents_north/convergence_on_mars#w5453occ6, worthy_opponents_north/convergence_on_mars#w5453occ7 …
+- **Dragon Mail** ×14 (lines 37, 91, 93, 99, 103, 105, 133, 227, 235, 237, 239, 243, 299, 436) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w4535, worthy_opponents_north/convergence_on_mars#w4535occ3, worthy_opponents_north/convergence_on_mars#w4535occ4, worthy_opponents_north/convergence_on_mars#w4535occ5, worthy_opponents_north/convergence_on_mars#w4535occ6, worthy_opponents_north/convergence_on_mars#w4535occ7 …
+- **there** ×10 (lines 37, 77, 95, 101, 155, 235, 253, 368, 446): worthy_opponents_north/convergence_on_mars#w207, worthy_opponents_north/convergence_on_mars#w207occ2, worthy_opponents_north/convergence_on_mars#w207occ3, worthy_opponents_north/convergence_on_mars#w207occ4, worthy_opponents_north/convergence_on_mars#w207occ5, worthy_opponents_north/convergence_on_mars#w207occ6 …
+- **the armor** ×3 (lines 37, 93): worthy_opponents_north/convergence_on_mars#w20occ34, worthy_opponents_north/convergence_on_mars#w20occ35, worthy_opponents_north/convergence_on_mars#w20occ92
+- **Zaron** ×16 (lines 37, 91, 95, 99, 101, 105, 227, 233, 235, 243, 299, 303, 313, 436, 438, 482) [capitalised mid-sentence, also a Codex name: character Zaron]: worthy_opponents_north/convergence_on_mars#w8917, worthy_opponents_north/convergence_on_mars#w8917occ2, worthy_opponents_north/convergence_on_mars#w8917occ4, worthy_opponents_north/convergence_on_mars#w8917occ5, worthy_opponents_north/convergence_on_mars#w8917occ6, worthy_opponents_north/convergence_on_mars#w8917occ7 …
+- **final piece** ×2 (lines 37, 93): worthy_opponents_north/convergence_on_mars#w1046, worthy_opponents_north/convergence_on_mars#w1046occ2
+- **piece** ×4 (lines 37, 73, 93, 119): worthy_opponents_north/convergence_on_mars#w2553, worthy_opponents_north/convergence_on_mars#w2553occ2, worthy_opponents_north/convergence_on_mars#w2553occ3, worthy_opponents_north/convergence_on_mars#w2553occ4
+- **Thang** ×3 (lines 39, 305, 374) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w17125, worthy_opponents_north/convergence_on_mars#w17125occ2, worthy_opponents_north/convergence_on_mars#w17125occ3
+- **phoenix flames** ×1 (lines 39): worthy_opponents_north/convergence_on_mars#w17355
+- **patterns** ×12 (lines 39, 49, 53, 79, 103, 155, 329, 333, 376, 382, 436, 476): worthy_opponents_north/convergence_on_mars#w97, worthy_opponents_north/convergence_on_mars#w97occ2, worthy_opponents_north/convergence_on_mars#w97occ3, worthy_opponents_north/convergence_on_mars#w97occ4, worthy_opponents_north/convergence_on_mars#w97occ5, worthy_opponents_north/convergence_on_mars#w97occ6 …
+- **time** ×16 (lines 39, 71, 91, 119, 163, 185, 199, 287, 297, 309, 317, 323, 384, 416, 458, 494): worthy_opponents_north/convergence_on_mars#w328, worthy_opponents_north/convergence_on_mars#w328occ2, worthy_opponents_north/convergence_on_mars#w328occ3, worthy_opponents_north/convergence_on_mars#w328occ4, worthy_opponents_north/convergence_on_mars#w328occ5, worthy_opponents_north/convergence_on_mars#w328occ6 …
+- **awakened** ×5 (lines 39, 99, 105, 133, 299): worthy_opponents_north/convergence_on_mars#w3114, worthy_opponents_north/convergence_on_mars#w3114occ2, worthy_opponents_north/convergence_on_mars#w3114occ3, worthy_opponents_north/convergence_on_mars#w3114occ4, worthy_opponents_north/convergence_on_mars#w3114occ5
+- **Sathinee** ×4 (lines 41, 153, 370, 476): worthy_opponents_north/convergence_on_mars#w19393, worthy_opponents_north/convergence_on_mars#w19393occ2, worthy_opponents_north/convergence_on_mars#w19393occ3, worthy_opponents_north/convergence_on_mars#w19393occ4
+- **reality** ×11 (lines 41, 43, 51, 63, 111, 193, 203, 211, 231, 237) [variant of Reality]: worthy_opponents_north/convergence_on_mars#w62occ2, worthy_opponents_north/convergence_on_mars#w62occ3, worthy_opponents_north/convergence_on_mars#w62occ4, worthy_opponents_north/convergence_on_mars#w62occ5, worthy_opponents_north/convergence_on_mars#w62occ6, worthy_opponents_north/convergence_on_mars#w62occ7 …
+- **hybrid nature** ×2 (lines 41, 153): worthy_opponents_north/convergence_on_mars#w5838occ3, worthy_opponents_north/convergence_on_mars#w5838occ5
+- **thought-form** ×1 (lines 41): worthy_opponents_north/convergence_on_mars#w23
+- **living harmony** ×1 (lines 41): worthy_opponents_north/convergence_on_mars#w470occ4
+- **corruption** ×15 (lines 41, 121, 147, 181, 209, 251, 253, 269, 281, 283, 321, 333, 349, 376, 484): worthy_opponents_north/convergence_on_mars#w5265occ2, worthy_opponents_north/convergence_on_mars#w5265occ3, worthy_opponents_north/convergence_on_mars#w5265occ4, worthy_opponents_north/convergence_on_mars#w5265occ5, worthy_opponents_north/convergence_on_mars#w5265occ6, worthy_opponents_north/convergence_on_mars#w5265occ7 …
+- **Anunnaki** ×13 (lines 41, 57, 59, 63, 69, 85, 125, 133, 149, 293, 402, 452) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: worthy_opponents_north/convergence_on_mars#w2976occ2, worthy_opponents_north/convergence_on_mars#w2976occ5, worthy_opponents_north/convergence_on_mars#w2976occ6, worthy_opponents_north/convergence_on_mars#w2976occ7, worthy_opponents_north/convergence_on_mars#w2976occ8, worthy_opponents_north/convergence_on_mars#w2976occ9 …
+- **First Language** ×2 (lines 43, 155) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w1678, worthy_opponents_north/convergence_on_mars#w1678occ2
+- **battle** ×23 (lines 43, 57, 85, 93, 131, 133, 139, 143, 171, 175, 193, 201, 227, 277, 297, 299, 331, 364, 370, 372, 374, 386, 422): worthy_opponents_north/convergence_on_mars#w5483occ3, worthy_opponents_north/convergence_on_mars#w5483occ4, worthy_opponents_north/convergence_on_mars#w5483occ5, worthy_opponents_north/convergence_on_mars#w5483occ6, worthy_opponents_north/convergence_on_mars#w5483occ7, worthy_opponents_north/convergence_on_mars#w5483occ8 …
+- **spells** ×4 (lines 43, 69, 317, 366): worthy_opponents_north/convergence_on_mars#w18086, worthy_opponents_north/convergence_on_mars#w18086occ2, worthy_opponents_north/convergence_on_mars#w18086occ3, worthy_opponents_north/convergence_on_mars#w18086occ4
+- **Mars Void Spire** ×1 (lines 45) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w13002occ9
+- **canyon system** ×1 (lines 45): worthy_opponents_north/convergence_on_mars#w10662
+- **killing field** ×2 (lines 45, 83): worthy_opponents_north/convergence_on_mars#w5787, worthy_opponents_north/convergence_on_mars#w5787occ2
+- **walls** ×8 (lines 45, 61, 63, 69, 147, 177, 251, 448): worthy_opponents_north/convergence_on_mars#w1114, worthy_opponents_north/convergence_on_mars#w1114occ2, worthy_opponents_north/convergence_on_mars#w1114occ3, worthy_opponents_north/convergence_on_mars#w1114occ4, worthy_opponents_north/convergence_on_mars#w1114occ5, worthy_opponents_north/convergence_on_mars#w1114occ6 …
+- **acoustic chambers** ×1 (lines 45): worthy_opponents_north/convergence_on_mars#w2657
+- **Hidden weapons emplacements** ×1 (lines 45): worthy_opponents_north/convergence_on_mars#w8452
+- **rock formations** ×1 (lines 45): worthy_opponents_north/convergence_on_mars#w632
+- **Anunnaki armor** ×1 (lines 45): worthy_opponents_north/convergence_on_mars#w2976occ3
+- **Anunnaki regular forces** ×1 (lines 49): worthy_opponents_north/convergence_on_mars#w2976occ4
+- **soldiers** ×7 (lines 49, 69, 71, 149, 402, 406, 446): worthy_opponents_north/convergence_on_mars#w4818, worthy_opponents_north/convergence_on_mars#w4818occ2, worthy_opponents_north/convergence_on_mars#w4818occ3, worthy_opponents_north/convergence_on_mars#w4818occ4, worthy_opponents_north/convergence_on_mars#w4818occ5, worthy_opponents_north/convergence_on_mars#w4818occ6 …
+- **void** ×4 (lines 49, 109, 203, 374): worthy_opponents_north/convergence_on_mars#w1123, worthy_opponents_north/convergence_on_mars#w1123occ2, worthy_opponents_north/convergence_on_mars#w1123occ3, worthy_opponents_north/convergence_on_mars#w1123occ4
+- **energy** ×12 (lines 49, 73, 109, 113, 233, 275, 283, 289, 321, 376, 402, 450): worthy_opponents_north/convergence_on_mars#w375, worthy_opponents_north/convergence_on_mars#w375occ2, worthy_opponents_north/convergence_on_mars#w375occ3, worthy_opponents_north/convergence_on_mars#w375occ4, worthy_opponents_north/convergence_on_mars#w375occ6, worthy_opponents_north/convergence_on_mars#w375occ7 …
+- **deployment patterns** ×1 (lines 49): worthy_opponents_north/convergence_on_mars#w3080
+- **Nephilim Suppressors** ×6 (lines 51, 79, 105, 157, 331, 372) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w3771, worthy_opponents_north/convergence_on_mars#w3771occ3, worthy_opponents_north/convergence_on_mars#w3771occ4, worthy_opponents_north/convergence_on_mars#w3771occ5, worthy_opponents_north/convergence_on_mars#w3771occ8, worthy_opponents_north/convergence_on_mars#w3771occ9
+- **Suppressors** ×7 (lines 51, 79, 105, 157, 331, 372, 376) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19757, worthy_opponents_north/convergence_on_mars#w19757occ2, worthy_opponents_north/convergence_on_mars#w19757occ3, worthy_opponents_north/convergence_on_mars#w19757occ4, worthy_opponents_north/convergence_on_mars#w19757occ5, worthy_opponents_north/convergence_on_mars#w19757occ6 …
+- **shifted** ×6 (lines 51, 103, 111, 235, 285, 422): worthy_opponents_north/convergence_on_mars#w1572, worthy_opponents_north/convergence_on_mars#w1572occ2, worthy_opponents_north/convergence_on_mars#w1572occ3, worthy_opponents_north/convergence_on_mars#w1572occ4, worthy_opponents_north/convergence_on_mars#w1572occ5, worthy_opponents_north/convergence_on_mars#w1572occ6
+- **Suppressor** ×1 (lines 53) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19760
+- **Pazuzu the Wind-Render** ×1 (lines 53): worthy_opponents_north/convergence_on_mars#w3236
+- **Wind** ×2 (lines 53, 372) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w1298, worthy_opponents_north/convergence_on_mars#w1298occ2
+- **wings** ×3 (lines 53, 79, 149): worthy_opponents_north/convergence_on_mars#w4537, worthy_opponents_north/convergence_on_mars#w4537occ2, worthy_opponents_north/convergence_on_mars#w4537occ3
+- **dimensions** ×3 (lines 53, 59, 185): worthy_opponents_north/convergence_on_mars#w250, worthy_opponents_north/convergence_on_mars#w250occ2, worthy_opponents_north/convergence_on_mars#w250occ3
+- **age** ×4 (lines 53, 111, 199, 213): worthy_opponents_north/convergence_on_mars#w2859, worthy_opponents_north/convergence_on_mars#w2859occ2, worthy_opponents_north/convergence_on_mars#w2859occ3, worthy_opponents_north/convergence_on_mars#w2859occ4
+- **dust** ×2 (lines 53, 199): worthy_opponents_north/convergence_on_mars#w2508, worthy_opponents_north/convergence_on_mars#w2508occ2
+- **Lamashtu the Flesh-Weaver** ×1 (lines 53): worthy_opponents_north/convergence_on_mars#w19762
+- **Weaver** ×3 (lines 53, 396, 402) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w15604, worthy_opponents_north/convergence_on_mars#w15604occ2, worthy_opponents_north/convergence_on_mars#w15604occ3
+- **Asag the Stone-Plague** ×1 (lines 53): worthy_opponents_north/convergence_on_mars#w17883
+- **malevolent intent** ×2 (lines 53, 71): worthy_opponents_north/convergence_on_mars#w6994, worthy_opponents_north/convergence_on_mars#w6994occ2
+- **Vimana Corps** ×5 (lines 55, 165, 227, 231, 364) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19764, worthy_opponents_north/convergence_on_mars#w19764occ2, worthy_opponents_north/convergence_on_mars#w19764occ4, worthy_opponents_north/convergence_on_mars#w19764occ5, worthy_opponents_north/convergence_on_mars#w19764occ6
+- **aerodynamics** ×1 (lines 55): worthy_opponents_north/convergence_on_mars#w7440
+- **Commander Ravana** ×2 (lines 55, 227): worthy_opponents_north/convergence_on_mars#w5602, worthy_opponents_north/convergence_on_mars#w5602occ3
+- **crystalline lotus** ×2 (lines 55, 227): worthy_opponents_north/convergence_on_mars#w36occ3, worthy_opponents_north/convergence_on_mars#w36occ5
+- **beams** ×6 (lines 55, 229, 231, 237, 239, 364): worthy_opponents_north/convergence_on_mars#w6855, worthy_opponents_north/convergence_on_mars#w6855occ2, worthy_opponents_north/convergence_on_mars#w6855occ3, worthy_opponents_north/convergence_on_mars#w6855occ4, worthy_opponents_north/convergence_on_mars#w6855occ5, worthy_opponents_north/convergence_on_mars#w6855occ6
+- **entropy** ×6 (lines 55, 165, 231, 239, 327, 374) [variant of Entropy]: worthy_opponents_north/convergence_on_mars#w5515, worthy_opponents_north/convergence_on_mars#w5515occ2, worthy_opponents_north/convergence_on_mars#w5515occ4, worthy_opponents_north/convergence_on_mars#w5515occ6, worthy_opponents_north/convergence_on_mars#w5515occ8, worthy_opponents_north/convergence_on_mars#w5515occ10
+- **Djinn Enslavers** ×3 (lines 57, 151, 368) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19767, worthy_opponents_north/convergence_on_mars#w19767occ2, worthy_opponents_north/convergence_on_mars#w19767occ6
+- **smokeless fire** ×2 (lines 57, 151): worthy_opponents_north/convergence_on_mars#w19769, worthy_opponents_north/convergence_on_mars#w19769occ2
+- **possession vectors** ×2 (lines 57, 155): worthy_opponents_north/convergence_on_mars#w6662, worthy_opponents_north/convergence_on_mars#w6662occ4
+- **heat mirages** ×1 (lines 57): worthy_opponents_north/convergence_on_mars#w536
+- **fingers made of flame** ×1 (lines 57): worthy_opponents_north/convergence_on_mars#w1757
+- **canyon** ×4 (lines 59, 61, 63, 85): worthy_opponents_north/convergence_on_mars#w10662occ2, worthy_opponents_north/convergence_on_mars#w10662occ3, worthy_opponents_north/convergence_on_mars#w10662occ4, worthy_opponents_north/convergence_on_mars#w10662occ6
+- **Commander Enlil** ×3 (lines 59, 309, 386) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w5602occ2, worthy_opponents_north/convergence_on_mars#w5602occ4, worthy_opponents_north/convergence_on_mars#w5602occ5
+- **script** ×1 (lines 59): worthy_opponents_north/convergence_on_mars#w6901
+- **advantage** ×5 (lines 59, 85, 157, 313, 384): worthy_opponents_north/convergence_on_mars#w1437, worthy_opponents_north/convergence_on_mars#w1437occ2, worthy_opponents_north/convergence_on_mars#w1437occ3, worthy_opponents_north/convergence_on_mars#w1437occ4, worthy_opponents_north/convergence_on_mars#w1437occ5
+- **spear** ×1 (lines 59): worthy_opponents_north/convergence_on_mars#w3616
+- **voice** ×17 (lines 61, 91, 111, 119, 127, 177, 243, 269, 287, 323, 325, 390, 410, 438, 446, 452, 480): worthy_opponents_north/convergence_on_mars#w1472, worthy_opponents_north/convergence_on_mars#w1472occ2, worthy_opponents_north/convergence_on_mars#w1472occ3, worthy_opponents_north/convergence_on_mars#w1472occ4, worthy_opponents_north/convergence_on_mars#w1472occ5, worthy_opponents_north/convergence_on_mars#w1472occ6 …
+- **Queen** ×60 (lines 61, 71, 109, 115, 119, 123, 125, 127, 135, 143, 177, 179, 189, 191, 197, 199, 201, 205, 207, 211, 219, 247, 255, 259, 271, 273, 277, 283, 285, 287, 291, 321, 327, 329, 335, 339, 345, 349, 353, 382, 384, 388, 394, 398, 402, 406, 410, 416, 420, 424, 430, 440, 446, 452, 456, 476, 496) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2978, worthy_opponents_north/convergence_on_mars#w2978occ2, worthy_opponents_north/convergence_on_mars#w2978occ3, worthy_opponents_north/convergence_on_mars#w2978occ4, worthy_opponents_north/convergence_on_mars#w2978occ5, worthy_opponents_north/convergence_on_mars#w2978occ6 …
+- **Earth forces** ×13 (lines 63, 65, 85, 227, 245, 307, 366, 370, 384, 388, 436, 462, 466): worthy_opponents_north/convergence_on_mars#w116occ5, worthy_opponents_north/convergence_on_mars#w116occ7, worthy_opponents_north/convergence_on_mars#w116occ10, worthy_opponents_north/convergence_on_mars#w116occ12, worthy_opponents_north/convergence_on_mars#w116occ13, worthy_opponents_north/convergence_on_mars#w116occ14 …
+- **essences** ×3 (lines 65, 169, 366): worthy_opponents_north/convergence_on_mars#w19063, worthy_opponents_north/convergence_on_mars#w19063occ2, worthy_opponents_north/convergence_on_mars#w19063occ3
+- **Nephilim ritual** ×2 (lines 65, 169): worthy_opponents_north/convergence_on_mars#w3771occ2, worthy_opponents_north/convergence_on_mars#w3771occ7
+- **suppression field** ×1 (lines 65): worthy_opponents_north/convergence_on_mars#w3766
+- **fundamental forces** ×1 (lines 65): worthy_opponents_north/convergence_on_mars#w755occ3
+- **humans** ×3 (lines 65, 133, 388) [variant of Humans]: worthy_opponents_north/convergence_on_mars#w2618, worthy_opponents_north/convergence_on_mars#w2618occ2, worthy_opponents_north/convergence_on_mars#w2618occ3
+- **primal powers** ×1 (lines 65): worthy_opponents_north/convergence_on_mars#w6939
+- **tactical parameters** ×1 (lines 67): worthy_opponents_north/convergence_on_mars#w2992
+- **Protocol Seven** ×1 (lines 67) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w15080
+- **canyon walls** ×2 (lines 69, 147): worthy_opponents_north/convergence_on_mars#w10662occ5, worthy_opponents_north/convergence_on_mars#w10662occ7
+- **massive gates** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w420
+- **Reinforcements** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w13174
+- **specialized units** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w132
+- **units** ×2 (lines 69, 83): worthy_opponents_north/convergence_on_mars#w3385, worthy_opponents_north/convergence_on_mars#w3385occ2
+- **threats** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w3359
+- **Giant-killers** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w1399
+- **geological resonance** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w475occ3
+- **resonance** ×9 (lines 69, 153, 167, 201, 209, 349, 442, 450, 478): worthy_opponents_north/convergence_on_mars#w496occ2, worthy_opponents_north/convergence_on_mars#w496occ3, worthy_opponents_north/convergence_on_mars#w496occ4, worthy_opponents_north/convergence_on_mars#w496occ6, worthy_opponents_north/convergence_on_mars#w496occ7, worthy_opponents_north/convergence_on_mars#w496occ8 …
+- **Mage-hunters** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w18455
+- **Tech-nullifiers** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w19771
+- **scientific equipment** ×1 (lines 69): worthy_opponents_north/convergence_on_mars#w17002
+- **fatal errors** ×2 (lines 69, 79): worthy_opponents_north/convergence_on_mars#w2617, worthy_opponents_north/convergence_on_mars#w2617occ2
+- **dark sun** ×9 (lines 71, 73, 163, 243, 297, 374, 384, 456, 460): worthy_opponents_north/convergence_on_mars#w1698, worthy_opponents_north/convergence_on_mars#w1698occ2, worthy_opponents_north/convergence_on_mars#w1698occ3, worthy_opponents_north/convergence_on_mars#w1698occ4, worthy_opponents_north/convergence_on_mars#w1698occ5, worthy_opponents_north/convergence_on_mars#w1698occ8 …
+- **captured fragment** ×1 (lines 71): worthy_opponents_north/convergence_on_mars#w2748
+- **fragment** ×7 (lines 71, 103, 117, 119, 125, 163, 424): worthy_opponents_north/convergence_on_mars#w975, worthy_opponents_north/convergence_on_mars#w975occ2, worthy_opponents_north/convergence_on_mars#w975occ3, worthy_opponents_north/convergence_on_mars#w975occ4, worthy_opponents_north/convergence_on_mars#w975occ5, worthy_opponents_north/convergence_on_mars#w975occ6 …
+- **Nibiru** ×4 (lines 71, 416, 458, 492) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w4120, worthy_opponents_north/convergence_on_mars#w4120occ2, worthy_opponents_north/convergence_on_mars#w4120occ3, worthy_opponents_north/convergence_on_mars#w4120occ4
+- **orbit** ×2 (lines 71, 456): worthy_opponents_north/convergence_on_mars#w266, worthy_opponents_north/convergence_on_mars#w266occ2
+- **Gravity waves** ×2 (lines 71, 384): worthy_opponents_north/convergence_on_mars#w10828, worthy_opponents_north/convergence_on_mars#w10828occ2
+- **zones** ×1 (lines 71): worthy_opponents_north/convergence_on_mars#w3507
+- **Earth soldiers** ×1 (lines 71): worthy_opponents_north/convergence_on_mars#w116occ9
+- **aged** ×2 (lines 71, 372): worthy_opponents_north/convergence_on_mars#w2858, worthy_opponents_north/convergence_on_mars#w2858occ2
+- **seconds** ×3 (lines 71, 297, 311): worthy_opponents_north/convergence_on_mars#w8417, worthy_opponents_north/convergence_on_mars#w8417occ2, worthy_opponents_north/convergence_on_mars#w8417occ3
+- **temporal bubbles** ×1 (lines 71): worthy_opponents_north/convergence_on_mars#w133occ2
+- **defend** ×1 (lines 71): worthy_opponents_north/convergence_on_mars#w5105
+- **Defensive positions** ×1 (lines 73) [variant of defensive positions]: worthy_opponents_north/convergence_on_mars#w9891
+- **stellar energy** ×1 (lines 73): worthy_opponents_north/convergence_on_mars#w3071occ4
+- **barrier** ×2 (lines 73, 402): worthy_opponents_north/convergence_on_mars#w1240, worthy_opponents_north/convergence_on_mars#w1240occ3
+- **fusion fire** ×1 (lines 73): worthy_opponents_north/convergence_on_mars#w7914occ3
+- **celestial body** ×1 (lines 73): worthy_opponents_north/convergence_on_mars#w4302
+- **body** ×2 (lines 73, 81): worthy_opponents_north/convergence_on_mars#w565, worthy_opponents_north/convergence_on_mars#w565occ2
+- **wandering planet** ×1 (lines 73): worthy_opponents_north/convergence_on_mars#w5791
+- **corrupted** ×2 (lines 73, 181): worthy_opponents_north/convergence_on_mars#w4792, worthy_opponents_north/convergence_on_mars#w4792occ2
+- **massive hands** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w420occ2
+- **moisture** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w3950
+- **stones** ×1 (lines 75) [variant of Stones]: worthy_opponents_north/convergence_on_mars#w1886
+- **defensive barriers** ×2 (lines 75, 470): worthy_opponents_north/convergence_on_mars#w2081occ2, worthy_opponents_north/convergence_on_mars#w2081occ5
+- **ice** ×3 (lines 75, 165, 418): worthy_opponents_north/convergence_on_mars#w1030, worthy_opponents_north/convergence_on_mars#w1030occ2, worthy_opponents_north/convergence_on_mars#w1030occ3
+- **fog** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w2905
+- **integrated weapons** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w3547occ3
+- **projectiles** ×2 (lines 75, 311): worthy_opponents_north/convergence_on_mars#w9576, worthy_opponents_north/convergence_on_mars#w9576occ2
+- **bullets** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w19773
+- **exotic matter** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w10516
+- **theoretical states** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w17364
+- **Stone Giants** ×3 (lines 75, 161, 470): worthy_opponents_north/convergence_on_mars#w2395occ3, worthy_opponents_north/convergence_on_mars#w2395occ5, worthy_opponents_north/convergence_on_mars#w2395occ6
+- **geological patience** ×1 (lines 75): worthy_opponents_north/convergence_on_mars#w475occ4
+- **lesser beings** ×2 (lines 75, 420): worthy_opponents_north/convergence_on_mars#w3227, worthy_opponents_north/convergence_on_mars#w3227occ2
+- **Mathematical defense grid** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w3798
+- **initialize** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w19774
+- **combat computer** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w3380
+- **complexity** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w974
+- **flicker** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w2252
+- **probability paths** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w85occ2
+- **events** ×5 (lines 77, 193, 299, 366, 380): worthy_opponents_north/convergence_on_mars#w6023, worthy_opponents_north/convergence_on_mars#w6023occ2, worthy_opponents_north/convergence_on_mars#w6023occ3, worthy_opponents_north/convergence_on_mars#w6023occ4, worthy_opponents_north/convergence_on_mars#w6023occ5
+- **outcomes** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w5433
+- **computational force** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w5479occ2
+- **missile** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w19777
+- **deflected** ×2 (lines 77, 233): worthy_opponents_north/convergence_on_mars#w9855, worthy_opponents_north/convergence_on_mars#w9855occ2
+- **last second** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w1234
+- **enemy soldier** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w4113
+- **stone** ×4 (lines 77, 147, 333, 372): worthy_opponents_north/convergence_on_mars#w340, worthy_opponents_north/convergence_on_mars#w340occ2, worthy_opponents_north/convergence_on_mars#w340occ3, worthy_opponents_north/convergence_on_mars#w340occ4
+- **statistically** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w14011
+- **Chaos theory** ×1 (lines 77) [variant of chaos theory]: worthy_opponents_north/convergence_on_mars#w10450
+- **weaponized** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w13157
+- **surgical precision** ×1 (lines 77): worthy_opponents_north/convergence_on_mars#w4032
+- **Pazuzu** ×3 (lines 79, 157, 372): worthy_opponents_north/convergence_on_mars#w3236occ2, worthy_opponents_north/convergence_on_mars#w3236occ3, worthy_opponents_north/convergence_on_mars#w3236occ5
+- **impossible wings** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w802
+- **wind patterns** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w579
+- **calculations** ×3 (lines 79, 157, 366): worthy_opponents_north/convergence_on_mars#w800, worthy_opponents_north/convergence_on_mars#w800occ2, worthy_opponents_north/convergence_on_mars#w800occ3
+- **mathematics** ×2 (lines 79, 472): worthy_opponents_north/convergence_on_mars#w2474, worthy_opponents_north/convergence_on_mars#w2474occ3
+- **probability** ×3 (lines 79, 301, 317): worthy_opponents_north/convergence_on_mars#w85occ3, worthy_opponents_north/convergence_on_mars#w85occ6, worthy_opponents_north/convergence_on_mars#w85occ8
+- **clouded** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w15386
+- **Two plus two** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w215occ2
+- **reliably** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w19779
+- **equaled** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w19780
+- **four** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w296occ2
+- **computational grid** ×1 (lines 79): worthy_opponents_north/convergence_on_mars#w5479occ3
+- **Lamashtu** ×4 (lines 81, 159, 333, 372) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19762occ2, worthy_opponents_north/convergence_on_mars#w19762occ4, worthy_opponents_north/convergence_on_mars#w19762occ5, worthy_opponents_north/convergence_on_mars#w19762occ6
+- **steal** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w10399
+- **biological advantages** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w1040occ2
+- **Forest Giant** ×1 (lines 81) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2444occ2
+- **bark armor** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w1395
+- **Contact** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w2393
+- **Ash Giant** ×1 (lines 81) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w4450occ3
+- **mechanical components** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w5604
+- **erupt** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w15197
+- **amalgamation** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w19781
+- **stolen power** ×1 (lines 81): worthy_opponents_north/convergence_on_mars#w8140
+- **Asag** ×3 (lines 83, 333, 372) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w17883occ2, worthy_opponents_north/convergence_on_mars#w17883occ4, worthy_opponents_north/convergence_on_mars#w17883occ5
+- **ground** ×4 (lines 83, 161, 211, 215): worthy_opponents_north/convergence_on_mars#w196occ2, worthy_opponents_north/convergence_on_mars#w196occ3, worthy_opponents_north/convergence_on_mars#w196occ4, worthy_opponents_north/convergence_on_mars#w196occ5
+- **rebel** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w3639
+- **Stones** ×1 (lines 83) [variant of stones]: worthy_opponents_north/convergence_on_mars#w11091
+- **rudimentary consciousness** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w19783
+- **attacked** ×4 (lines 83, 207, 364, 372): worthy_opponents_north/convergence_on_mars#w3615, worthy_opponents_north/convergence_on_mars#w3615occ2, worthy_opponents_north/convergence_on_mars#w3615occ3, worthy_opponents_north/convergence_on_mars#w3615occ4
+- **carefully prepared sand** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w486
+- **whirlpools** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w1900
+- **swallow** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w11895
+- **connection** ×5 (lines 83, 161, 289, 333, 357): worthy_opponents_north/convergence_on_mars#w302, worthy_opponents_north/convergence_on_mars#w302occ2, worthy_opponents_north/convergence_on_mars#w302occ3, worthy_opponents_north/convergence_on_mars#w302occ4, worthy_opponents_north/convergence_on_mars#w302occ5
+- **earth** ×2 (lines 83, 161) [also a Codex name: location Earth]: worthy_opponents_north/convergence_on_mars#w1717, worthy_opponents_north/convergence_on_mars#w1717occ2
+- **liability** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w3948
+- **element** ×1 (lines 83): worthy_opponents_north/convergence_on_mars#w4650
+- **horrifically even** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w19784
+- **stratagem** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w19785
+- **unpredictable** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w3527
+- **creativity** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w5914
+- **true unity** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w923occ2
+- **unity** ×12 (lines 85, 101, 105, 111, 131, 197, 213, 235, 243, 289, 303, 486): worthy_opponents_north/convergence_on_mars#w2431, worthy_opponents_north/convergence_on_mars#w2431occ2, worthy_opponents_north/convergence_on_mars#w2431occ3, worthy_opponents_north/convergence_on_mars#w2431occ4, worthy_opponents_north/convergence_on_mars#w2431occ5, worthy_opponents_north/convergence_on_mars#w2431occ6 …
+- **charnel house** ×1 (lines 85): worthy_opponents_north/convergence_on_mars#w13889
+- **victory** ×11 (lines 85, 193, 223, 271, 317, 430, 436, 442, 462, 466, 488): worthy_opponents_north/convergence_on_mars#w4309, worthy_opponents_north/convergence_on_mars#w4309occ2, worthy_opponents_north/convergence_on_mars#w4309occ3, worthy_opponents_north/convergence_on_mars#w4309occ4, worthy_opponents_north/convergence_on_mars#w4309occ5, worthy_opponents_north/convergence_on_mars#w4309occ6 …
+- **impossible** ×10 (lines 85, 157, 243, 245, 273, 299, 303, 368, 420): worthy_opponents_north/convergence_on_mars#w802occ2, worthy_opponents_north/convergence_on_mars#w802occ3, worthy_opponents_north/convergence_on_mars#w802occ8, worthy_opponents_north/convergence_on_mars#w802occ9, worthy_opponents_north/convergence_on_mars#w802occ10, worthy_opponents_north/convergence_on_mars#w802occ11 …
+- **side** ×5 (lines 85, 133, 171, 297): worthy_opponents_north/convergence_on_mars#w2961, worthy_opponents_north/convergence_on_mars#w2961occ2, worthy_opponents_north/convergence_on_mars#w2961occ3, worthy_opponents_north/convergence_on_mars#w2961occ4, worthy_opponents_north/convergence_on_mars#w2961occ5
+- **Dragon's Gambit** ×1 (lines 89): worthy_opponents_north/convergence_on_mars#w4535occ2
+- **harmonics** ×3 (lines 91, 111, 177): worthy_opponents_north/convergence_on_mars#w998, worthy_opponents_north/convergence_on_mars#w998occ2, worthy_opponents_north/convergence_on_mars#w998occ3
+- **stellar core** ×1 (lines 93): worthy_opponents_north/convergence_on_mars#w3071occ5
+- **sphere** ×6 (lines 93, 117, 133, 143, 203, 331): worthy_opponents_north/convergence_on_mars#w8647, worthy_opponents_north/convergence_on_mars#w8647occ2, worthy_opponents_north/convergence_on_mars#w8647occ3, worthy_opponents_north/convergence_on_mars#w8647occ4, worthy_opponents_north/convergence_on_mars#w8647occ6, worthy_opponents_north/convergence_on_mars#w8647occ7
+- **crystallized consciousness** ×1 (lines 93): worthy_opponents_north/convergence_on_mars#w471occ2
+- **Zaron's true soul** ×1 (lines 93): worthy_opponents_north/convergence_on_mars#w8917occ3
+- **initial creation** ×1 (lines 93): worthy_opponents_north/convergence_on_mars#w552
+- **ancient warrior** ×2 (lines 93, 105): worthy_opponents_north/convergence_on_mars#w821occ3, worthy_opponents_north/convergence_on_mars#w821occ5
+- **resurrection** ×1 (lines 93): worthy_opponents_north/convergence_on_mars#w8354
+- **you** ×27 (lines 95, 111, 115, 119, 123, 127, 131, 135, 137, 139, 193, 287, 329, 355, 390, 428): worthy_opponents_north/convergence_on_mars#w1279, worthy_opponents_north/convergence_on_mars#w1279occ2, worthy_opponents_north/convergence_on_mars#w1279occ3, worthy_opponents_north/convergence_on_mars#w1279occ4, worthy_opponents_north/convergence_on_mars#w1279occ5, worthy_opponents_north/convergence_on_mars#w1279occ6 …
+- **reunified** ×1 (lines 95): worthy_opponents_north/convergence_on_mars#w12282
+- **going back** ×1 (lines 95): worthy_opponents_north/convergence_on_mars#w1993
+- **reborn** ×2 (lines 95, 105): worthy_opponents_north/convergence_on_mars#w12397, worthy_opponents_north/convergence_on_mars#w12397occ2
+- **soul transfer** ×2 (lines 99, 109): worthy_opponents_north/convergence_on_mars#w4523occ2, worthy_opponents_north/convergence_on_mars#w4523occ3
+- **moment** ×8 (lines 99, 101, 103, 201, 341, 402, 424): worthy_opponents_north/convergence_on_mars#w573, worthy_opponents_north/convergence_on_mars#w573occ2, worthy_opponents_north/convergence_on_mars#w573occ3, worthy_opponents_north/convergence_on_mars#w573occ4, worthy_opponents_north/convergence_on_mars#w573occ5, worthy_opponents_north/convergence_on_mars#w573occ6 …
+- **profound transformation** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w3705
+- **chaos** ×9 (lines 99, 139, 157, 201, 237, 299, 303, 313, 386): worthy_opponents_north/convergence_on_mars#w67, worthy_opponents_north/convergence_on_mars#w67occ2, worthy_opponents_north/convergence_on_mars#w67occ3, worthy_opponents_north/convergence_on_mars#w67occ5, worthy_opponents_north/convergence_on_mars#w67occ6, worthy_opponents_north/convergence_on_mars#w67occ7 …
+- **essence** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w497
+- **streamed** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w7303
+- **liquid starlight** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w33
+- **ancient home** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w821occ4
+- **complete being** ×1 (lines 99): worthy_opponents_north/convergence_on_mars#w2639occ3
+- **bearer** ×1 (lines 101): worthy_opponents_north/convergence_on_mars#w18316
+- **mortal** ×3 (lines 101, 127, 321): worthy_opponents_north/convergence_on_mars#w3011, worthy_opponents_north/convergence_on_mars#w3011occ2, worthy_opponents_north/convergence_on_mars#w3011occ3
+- **achieved** ×3 (lines 101, 111, 368): worthy_opponents_north/convergence_on_mars#w2754, worthy_opponents_north/convergence_on_mars#w2754occ2, worthy_opponents_north/convergence_on_mars#w2754occ3
+- **dominance** ×2 (lines 101, 351): worthy_opponents_north/convergence_on_mars#w5523, worthy_opponents_north/convergence_on_mars#w5523occ2
+- **synthesis** ×7 (lines 101, 111, 131, 227, 229, 235, 301): worthy_opponents_north/convergence_on_mars#w5749, worthy_opponents_north/convergence_on_mars#w5749occ2, worthy_opponents_north/convergence_on_mars#w5749occ3, worthy_opponents_north/convergence_on_mars#w5749occ4, worthy_opponents_north/convergence_on_mars#w5749occ5, worthy_opponents_north/convergence_on_mars#w5749occ6 …
+- **declared** ×4 (lines 103, 213, 267, 438): worthy_opponents_north/convergence_on_mars#w2874, worthy_opponents_north/convergence_on_mars#w2874occ2, worthy_opponents_north/convergence_on_mars#w2874occ3, worthy_opponents_north/convergence_on_mars#w2874occ4
+- **tangible force** ×1 (lines 103): worthy_opponents_north/convergence_on_mars#w11101occ2
+- **scales** ×5 (lines 103, 105, 149, 235, 436): worthy_opponents_north/convergence_on_mars#w3225, worthy_opponents_north/convergence_on_mars#w3225occ2, worthy_opponents_north/convergence_on_mars#w3225occ3, worthy_opponents_north/convergence_on_mars#w3225occ4, worthy_opponents_north/convergence_on_mars#w3225occ5
+- **story** ×4 (lines 103, 281, 337, 436): worthy_opponents_north/convergence_on_mars#w1966, worthy_opponents_north/convergence_on_mars#w1966occ2, worthy_opponents_north/convergence_on_mars#w1966occ3, worthy_opponents_north/convergence_on_mars#w1966occ4
+- **acquisition** ×1 (lines 103): worthy_opponents_north/convergence_on_mars#w6815
+- **trial** ×2 (lines 103, 454): worthy_opponents_north/convergence_on_mars#w2601, worthy_opponents_north/convergence_on_mars#w2601occ2
+- **overcome** ×2 (lines 103, 197): worthy_opponents_north/convergence_on_mars#w1641, worthy_opponents_north/convergence_on_mars#w1641occ2
+- **choice** ×15 (lines 103, 111, 197, 283, 289, 325, 335, 337, 349, 355, 382): worthy_opponents_north/convergence_on_mars#w294, worthy_opponents_north/convergence_on_mars#w294occ2, worthy_opponents_north/convergence_on_mars#w294occ3, worthy_opponents_north/convergence_on_mars#w294occ4, worthy_opponents_north/convergence_on_mars#w294occ5, worthy_opponents_north/convergence_on_mars#w294occ6 …
+- **tower** ×2 (lines 109, 247): worthy_opponents_north/convergence_on_mars#w3501, worthy_opponents_north/convergence_on_mars#w3501occ2
+- **Crimson Citadel** ×2 (lines 109, 448) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2984occ2, worthy_opponents_north/convergence_on_mars#w2984occ3
+- **Citadel** ×13 (lines 109, 189, 251, 255, 263, 321, 349, 351, 382, 402, 440, 448, 460) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2985, worthy_opponents_north/convergence_on_mars#w2985occ2, worthy_opponents_north/convergence_on_mars#w2985occ3, worthy_opponents_north/convergence_on_mars#w2985occ4, worthy_opponents_north/convergence_on_mars#w2985occ5, worthy_opponents_north/convergence_on_mars#w2985occ7 …
+- **Anunnaki Queen** ×1 (lines 109) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2976occ11
+- **Viên** ×42 (lines 109, 111, 113, 117, 121, 123, 129, 137, 141, 179, 247, 265, 273, 277, 285, 289, 293, 323, 325, 329, 337, 341, 349, 355, 357, 359, 390, 392, 400, 402, 404, 408, 418, 422, 426, 428, 436, 444, 446, 460, 492) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w5454, worthy_opponents_north/convergence_on_mars#w5454occ2, worthy_opponents_north/convergence_on_mars#w5454occ3, worthy_opponents_north/convergence_on_mars#w5454occ4, worthy_opponents_north/convergence_on_mars#w5454occ5, worthy_opponents_north/convergence_on_mars#w5454occ6 …
+- **chains of crystallized void energy** ×1 (lines 109): worthy_opponents_north/convergence_on_mars#w427
+- **the red curse** ×4 (lines 109, 125, 355, 392): worthy_opponents_north/convergence_on_mars#w20occ109, worthy_opponents_north/convergence_on_mars#w20occ117, worthy_opponents_north/convergence_on_mars#w20occ288, worthy_opponents_north/convergence_on_mars#w20occ319
+- **red curse** ×8 (lines 109, 121, 125, 141, 285, 325, 355, 392): worthy_opponents_north/convergence_on_mars#w794occ2, worthy_opponents_north/convergence_on_mars#w794occ3, worthy_opponents_north/convergence_on_mars#w794occ4, worthy_opponents_north/convergence_on_mars#w794occ5, worthy_opponents_north/convergence_on_mars#w794occ6, worthy_opponents_north/convergence_on_mars#w794occ7 …
+- **fragmented** ×6 (lines 111, 131, 177, 273, 394, 426): worthy_opponents_north/convergence_on_mars#w3295, worthy_opponents_north/convergence_on_mars#w3295occ2, worthy_opponents_north/convergence_on_mars#w3295occ3, worthy_opponents_north/convergence_on_mars#w3295occ4, worthy_opponents_north/convergence_on_mars#w3295occ5, worthy_opponents_north/convergence_on_mars#w3295occ6
+- **viewing sphere** ×4 (lines 117, 133, 143, 331): worthy_opponents_north/convergence_on_mars#w408, worthy_opponents_north/convergence_on_mars#w408occ2, worthy_opponents_north/convergence_on_mars#w408occ3, worthy_opponents_north/convergence_on_mars#w408occ4
+- **present** ×3 (lines 117, 201, 315): worthy_opponents_north/convergence_on_mars#w681, worthy_opponents_north/convergence_on_mars#w681occ2, worthy_opponents_north/convergence_on_mars#w681occ3
+- **future** ×6 (lines 117, 201, 297, 311, 315, 317): worthy_opponents_north/convergence_on_mars#w2638, worthy_opponents_north/convergence_on_mars#w2638occ2, worthy_opponents_north/convergence_on_mars#w2638occ3, worthy_opponents_north/convergence_on_mars#w2638occ4, worthy_opponents_north/convergence_on_mars#w2638occ5, worthy_opponents_north/convergence_on_mars#w2638occ6
+- **love** ×6 (lines 119, 197, 277, 325, 327, 424) [variant of Love]: worthy_opponents_north/convergence_on_mars#w6068, worthy_opponents_north/convergence_on_mars#w6068occ2, worthy_opponents_north/convergence_on_mars#w6068occ3, worthy_opponents_north/convergence_on_mars#w6068occ4, worthy_opponents_north/convergence_on_mars#w6068occ5, worthy_opponents_north/convergence_on_mars#w6068occ6
+- **the quantum foam** ×2 (lines 135, 193): worthy_opponents_north/convergence_on_mars#w20occ126, worthy_opponents_north/convergence_on_mars#w20occ171
+- **the chains** ×3 (lines 139, 355): worthy_opponents_north/convergence_on_mars#w20occ130, worthy_opponents_north/convergence_on_mars#w20occ287, worthy_opponents_north/convergence_on_mars#w20occ290
+- **Something** ×2 (lines 141, 183) [variant of something]: worthy_opponents_north/convergence_on_mars#w392, worthy_opponents_north/convergence_on_mars#w392occ2
+- **weapon impacts** ×1 (lines 147): worthy_opponents_north/convergence_on_mars#w3144occ3
+- **energy discharges** ×1 (lines 147): worthy_opponents_north/convergence_on_mars#w375occ5
+- **Lamashtu's biological corruption** ×1 (lines 147): worthy_opponents_north/convergence_on_mars#w19762occ3
+- **dragon and phoenix** ×1 (lines 149): worthy_opponents_north/convergence_on_mars#w9129
+- **Ironspire guards** ×1 (lines 151): worthy_opponents_north/convergence_on_mars#w2635occ2
+- **eyes** ×5 (lines 151, 155, 191, 197, 390): worthy_opponents_north/convergence_on_mars#w1180, worthy_opponents_north/convergence_on_mars#w1180occ2, worthy_opponents_north/convergence_on_mars#w1180occ3, worthy_opponents_north/convergence_on_mars#w1180occ4, worthy_opponents_north/convergence_on_mars#w1180occ5
+- **Forest Giant's living weapon** ×1 (lines 151): worthy_opponents_north/convergence_on_mars#w2444occ3
+- **circle of clarity** ×1 (lines 153): worthy_opponents_north/convergence_on_mars#w5052occ2
+- **heat mirage** ×1 (lines 153): worthy_opponents_north/convergence_on_mars#w536occ2
+- **hurricane** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w8133
+- **eye** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w2211
+- **Igigi formation** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w3093occ5
+- **Mathematical certainty** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w3798occ2
+- **probability calculations** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w85occ4
+- **chaos theory** ×1 (lines 157) [variant of Chaos theory]: worthy_opponents_north/convergence_on_mars#w67occ4
+- **controlled randomness** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w3197
+- **directed meteorological assault** ×1 (lines 157): worthy_opponents_north/convergence_on_mars#w2736
+- **Forest Giant regeneration** ×1 (lines 159): worthy_opponents_north/convergence_on_mars#w2444occ4
+- **Ash Giant augmentation** ×1 (lines 159): worthy_opponents_north/convergence_on_mars#w4450occ4
+- **Stone Giant durability** ×1 (lines 159): worthy_opponents_north/convergence_on_mars#w2395occ4
+- **Highland Giant atmospheric control** ×1 (lines 159): worthy_opponents_north/convergence_on_mars#w4023occ2
+- **Asag's influence** ×1 (lines 161): worthy_opponents_north/convergence_on_mars#w17883occ3
+- **deep connection to geological forces** ×1 (lines 161): worthy_opponents_north/convergence_on_mars#w494occ2
+- **sinkholes** ×1 (lines 161): worthy_opponents_north/convergence_on_mars#w19799
+- **spikes** ×1 (lines 161): worthy_opponents_north/convergence_on_mars#w11926
+- **mountain-fragments** ×1 (lines 161): worthy_opponents_north/convergence_on_mars#w717
+- **anti-light** ×4 (lines 163, 243, 305, 374): worthy_opponents_north/convergence_on_mars#w11760occ2, worthy_opponents_north/convergence_on_mars#w11760occ3, worthy_opponents_north/convergence_on_mars#w11760occ4, worthy_opponents_north/convergence_on_mars#w11760occ5
+- **darkness** ×5 (lines 163, 165, 167, 179, 305): worthy_opponents_north/convergence_on_mars#w1694, worthy_opponents_north/convergence_on_mars#w1694occ2, worthy_opponents_north/convergence_on_mars#w1694occ3, worthy_opponents_north/convergence_on_mars#w1694occ4, worthy_opponents_north/convergence_on_mars#w1694occ5
+- **Shadows** ×1 (lines 163) [variant of shadows]: worthy_opponents_north/convergence_on_mars#w13245
+- **portals** ×1 (lines 163): worthy_opponents_north/convergence_on_mars#w2265
+- **Light sources** ×1 (lines 163): worthy_opponents_north/convergence_on_mars#w6849
+- **Beams of entropy** ×1 (lines 165): worthy_opponents_north/convergence_on_mars#w19800
+- **crystalline vehicles** ×1 (lines 165): worthy_opponents_north/convergence_on_mars#w36occ4
+- **defensive positions** ×1 (lines 165) [variant of Defensive positions]: worthy_opponents_north/convergence_on_mars#w2081occ3
+- **barrier of ice** ×1 (lines 165): worthy_opponents_north/convergence_on_mars#w1240occ2
+- **Giant's armor** ×1 (lines 165): worthy_opponents_north/convergence_on_mars#w1399occ10
+- **essence resonance** ×1 (lines 167): worthy_opponents_north/convergence_on_mars#w497occ2
+- **physical senses** ×1 (lines 169): worthy_opponents_north/convergence_on_mars#w192
+- **Humans** ×2 (lines 169, 366) [variant of humans]: worthy_opponents_north/convergence_on_mars#w7710, worthy_opponents_north/convergence_on_mars#w7710occ2
+- **magical resonances** ×1 (lines 169): worthy_opponents_north/convergence_on_mars#w374occ3
+- **resonances** ×2 (lines 169, 380): worthy_opponents_north/convergence_on_mars#w1044, worthy_opponents_north/convergence_on_mars#w1044occ2
+- **probability clouds** ×1 (lines 169): worthy_opponents_north/convergence_on_mars#w85occ5
+- **adaptation** ×3 (lines 171, 335): worthy_opponents_north/convergence_on_mars#w5685, worthy_opponents_north/convergence_on_mars#w5685occ2, worthy_opponents_north/convergence_on_mars#w5685occ3
+- **counter-adaptation** ×1 (lines 171): worthy_opponents_north/convergence_on_mars#w10150occ2
+- **Underground Convergence** ×1 (lines 173) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w531
+- **ancient underground** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w821occ6
+- **Keen** ×20 (lines 175, 179, 187, 191, 197, 199, 205, 213, 221, 251, 257, 265, 273, 345, 382, 422, 428, 442, 444, 480) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w6613, worthy_opponents_north/convergence_on_mars#w6613occ2, worthy_opponents_north/convergence_on_mars#w6613occ3, worthy_opponents_north/convergence_on_mars#w6613occ4, worthy_opponents_north/convergence_on_mars#w6613occ5, worthy_opponents_north/convergence_on_mars#w6613occ6 …
+- **Rongtai** ×17 (lines 175, 181, 195, 199, 207, 217, 251, 255, 267, 279, 345, 382, 396, 400, 402, 442, 446) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w17130, worthy_opponents_north/convergence_on_mars#w17130occ2, worthy_opponents_north/convergence_on_mars#w17130occ3, worthy_opponents_north/convergence_on_mars#w17130occ4, worthy_opponents_north/convergence_on_mars#w17130occ5, worthy_opponents_north/convergence_on_mars#w17130occ6 …
+- **Xerion** ×19 (lines 175, 177, 189, 201, 209, 219, 223, 251, 253, 269, 271, 281, 345, 347, 382, 442, 450, 476, 478) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19802, worthy_opponents_north/convergence_on_mars#w19802occ2, worthy_opponents_north/convergence_on_mars#w19802occ3, worthy_opponents_north/convergence_on_mars#w19802occ4, worthy_opponents_north/convergence_on_mars#w19802occ5, worthy_opponents_north/convergence_on_mars#w19802occ6 …
+- **passages** ×4 (lines 175, 181, 189, 442): worthy_opponents_north/convergence_on_mars#w2737, worthy_opponents_north/convergence_on_mars#w2737occ2, worthy_opponents_north/convergence_on_mars#w2737occ3, worthy_opponents_north/convergence_on_mars#w2737occ4
+- **Anunnaki occupation** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w2976occ15
+- **resonance keeper** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w496occ5
+- **infrastructure** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w59
+- **hidden pathways** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w2715occ3
+- **routes** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w3377
+- **spaces between spaces** ×1 (lines 175): worthy_opponents_north/convergence_on_mars#w21
+- **brother** ×2 (lines 177, 273): worthy_opponents_north/convergence_on_mars#w8955, worthy_opponents_north/convergence_on_mars#w8955occ2
+- **temporal signature** ×1 (lines 177): worthy_opponents_north/convergence_on_mars#w133occ6
+- **struggling** ×1 (lines 177): worthy_opponents_north/convergence_on_mars#w1468
+- **Moon Queen powers** ×1 (lines 179): worthy_opponents_north/convergence_on_mars#w16116
+- **sphere of silver light** ×1 (lines 179): worthy_opponents_north/convergence_on_mars#w8647occ5
+- **battle above** ×1 (lines 179): worthy_opponents_north/convergence_on_mars#w5483occ13
+- **Queen's real plan** ×1 (lines 179): worthy_opponents_north/convergence_on_mars#w2978occ13
+- **shadow-walked** ×2 (lines 181, 396): worthy_opponents_north/convergence_on_mars#w799occ3, worthy_opponents_north/convergence_on_mars#w799occ9
+- **non-euclidean geometries** ×1 (lines 181): worthy_opponents_north/convergence_on_mars#w1850occ2
+- **enslaved** ×1 (lines 181): worthy_opponents_north/convergence_on_mars#w3886
+- **chamber** ×3 (lines 185, 201, 215): worthy_opponents_north/convergence_on_mars#w2662, worthy_opponents_north/convergence_on_mars#w2662occ2, worthy_opponents_north/convergence_on_mars#w2662occ4
+- **observer** ×1 (lines 185): worthy_opponents_north/convergence_on_mars#w9007
+- **throne** ×1 (lines 185): worthy_opponents_north/convergence_on_mars#w5637
+- **crystallized time** ×1 (lines 185): worthy_opponents_north/convergence_on_mars#w471occ4
+- **Echo Queen** ×7 (lines 191, 197, 199, 201, 205, 207, 273) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w9131occ2, worthy_opponents_north/convergence_on_mars#w9131occ3, worthy_opponents_north/convergence_on_mars#w9131occ4, worthy_opponents_north/convergence_on_mars#w9131occ5, worthy_opponents_north/convergence_on_mars#w9131occ6, worthy_opponents_north/convergence_on_mars#w9131occ7 …
+- **The Moon Kingdom's heir** ×1 (lines 193): worthy_opponents_north/convergence_on_mars#w10occ73
+- **convergence** ×8 (lines 193, 219, 231, 357, 420, 434, 490, 498) [variant of Convergence]: worthy_opponents_north/convergence_on_mars#w949occ2, worthy_opponents_north/convergence_on_mars#w949occ3, worthy_opponents_north/convergence_on_mars#w949occ4, worthy_opponents_north/convergence_on_mars#w949occ5, worthy_opponents_north/convergence_on_mars#w949occ6, worthy_opponents_north/convergence_on_mars#w949occ7 …
+- **shadows** ×4 (lines 195, 207, 420, 458) [variant of Shadows]: worthy_opponents_north/convergence_on_mars#w2068, worthy_opponents_north/convergence_on_mars#w2068occ2, worthy_opponents_north/convergence_on_mars#w2068occ3, worthy_opponents_north/convergence_on_mars#w2068occ4
+- **crystal** ×5 (lines 197, 388, 396, 422, 424): worthy_opponents_north/convergence_on_mars#w1113, worthy_opponents_north/convergence_on_mars#w1113occ2, worthy_opponents_north/convergence_on_mars#w1113occ3, worthy_opponents_north/convergence_on_mars#w1113occ4, worthy_opponents_north/convergence_on_mars#w1113occ5
+- **philosophy** ×1 (lines 197): worthy_opponents_north/convergence_on_mars#w5288
+- **design** ×7 (lines 197, 283, 291, 293, 331, 357, 420): worthy_opponents_north/convergence_on_mars#w1897, worthy_opponents_north/convergence_on_mars#w1897occ2, worthy_opponents_north/convergence_on_mars#w1897occ3, worthy_opponents_north/convergence_on_mars#w1897occ4, worthy_opponents_north/convergence_on_mars#w1897occ5, worthy_opponents_north/convergence_on_mars#w1897occ6 …
+- **physical force** ×1 (lines 199): worthy_opponents_north/convergence_on_mars#w192occ4
+- **temporal manipulation** ×1 (lines 199): worthy_opponents_north/convergence_on_mars#w133occ8
+- **Moon Queen's spiritual state** ×1 (lines 199): worthy_opponents_north/convergence_on_mars#w16116occ3
+- **standing waves** ×1 (lines 201): worthy_opponents_north/convergence_on_mars#w1529
+- **spacetime** ×1 (lines 201): worthy_opponents_north/convergence_on_mars#w13116
+- **multiple versions** ×1 (lines 201): worthy_opponents_north/convergence_on_mars#w1860occ3
+- **possibilities** ×2 (lines 201, 213): worthy_opponents_north/convergence_on_mars#w6041, worthy_opponents_north/convergence_on_mars#w6041occ2
+- **chamber's geometry** ×1 (lines 203): worthy_opponents_north/convergence_on_mars#w2662occ3
+- **impossible sphere** ×1 (lines 203): worthy_opponents_north/convergence_on_mars#w802occ4
+- **Mars's core** ×1 (lines 203): worthy_opponents_north/convergence_on_mars#w13002occ15
+- **space between atoms** ×1 (lines 203): worthy_opponents_north/convergence_on_mars#w190
+- **spiritual training** ×1 (lines 205): worthy_opponents_north/convergence_on_mars#w10617occ2
+- **space** ×4 (lines 205, 303, 460, 492): worthy_opponents_north/convergence_on_mars#w190occ2, worthy_opponents_north/convergence_on_mars#w190occ3, worthy_opponents_north/convergence_on_mars#w190occ4, worthy_opponents_north/convergence_on_mars#w190occ5
+- **crescents** ×1 (lines 205): worthy_opponents_north/convergence_on_mars#w19805
+- **moonlight** ×1 (lines 205): worthy_opponents_north/convergence_on_mars#w12721
+- **possibility** ×4 (lines 207, 251, 303, 309): worthy_opponents_north/convergence_on_mars#w2419, worthy_opponents_north/convergence_on_mars#w2419occ2, worthy_opponents_north/convergence_on_mars#w2419occ3, worthy_opponents_north/convergence_on_mars#w2419occ4
+- **conceptual stability** ×1 (lines 207): worthy_opponents_north/convergence_on_mars#w977occ3
+- **impossible geometry** ×2 (lines 209, 215): worthy_opponents_north/convergence_on_mars#w802occ5, worthy_opponents_north/convergence_on_mars#w802occ6
+- **harmonic pressure** ×1 (lines 209): worthy_opponents_north/convergence_on_mars#w112
+- **Echo Queen's smile** ×1 (lines 211): worthy_opponents_north/convergence_on_mars#w9131occ8
+- **moonlight blade** ×1 (lines 213): worthy_opponents_north/convergence_on_mars#w12721occ2
+- **shoulder** ×1 (lines 213): worthy_opponents_north/convergence_on_mars#w3469
+- **normal chamber** ×1 (lines 215): worthy_opponents_north/convergence_on_mars#w5638
+- **solid ground** ×1 (lines 215): worthy_opponents_north/convergence_on_mars#w4777occ2
+- **Vimana Gambit** ×1 (lines 225) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19764occ3
+- **targeting parameters** ×1 (lines 229): worthy_opponents_north/convergence_on_mars#w8634
+- **entropy beams** ×2 (lines 229, 237): worthy_opponents_north/convergence_on_mars#w5515occ3, worthy_opponents_north/convergence_on_mars#w5515occ5
+- **impossible vehicles** ×1 (lines 231): worthy_opponents_north/convergence_on_mars#w802occ7
+- **unified consciousness** ×3 (lines 233, 313, 482): worthy_opponents_north/convergence_on_mars#w870occ6, worthy_opponents_north/convergence_on_mars#w870occ9, worthy_opponents_north/convergence_on_mars#w870occ15
+- **Entropy** ×3 (lines 233, 237, 241) [variant of entropy]: worthy_opponents_north/convergence_on_mars#w13060, worthy_opponents_north/convergence_on_mars#w13060occ2, worthy_opponents_north/convergence_on_mars#w13060occ3
+- **infinite order** ×1 (lines 237): worthy_opponents_north/convergence_on_mars#w1203
+- **predictable** ×1 (lines 237): worthy_opponents_north/convergence_on_mars#w6320
+- **critical unmaking** ×1 (lines 239): worthy_opponents_north/convergence_on_mars#w3491occ2
+- **weaponized unmaking** ×1 (lines 243): worthy_opponents_north/convergence_on_mars#w13157occ2
+- **Anunnaki forces** ×2 (lines 245, 386): worthy_opponents_north/convergence_on_mars#w2976occ16, worthy_opponents_north/convergence_on_mars#w2976occ18
+- **The Deep Strike** ×1 (lines 249) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w10occ95
+- **Mars underground** ×1 (lines 251): worthy_opponents_north/convergence_on_mars#w13002occ17
+- **floors** ×1 (lines 251): worthy_opponents_north/convergence_on_mars#w2230
+- **structural weakness** ×1 (lines 253): worthy_opponents_north/convergence_on_mars#w2653
+- **shadow-walking instrument** ×1 (lines 261): worthy_opponents_north/convergence_on_mars#w799occ5
+- **corrupted keeper** ×1 (lines 261): worthy_opponents_north/convergence_on_mars#w4792occ3
+- **corruption streams** ×1 (lines 263): worthy_opponents_north/convergence_on_mars#w5265occ9
+- **structural integrity** ×1 (lines 263): worthy_opponents_north/convergence_on_mars#w2653occ2
+- **Citadel's power** ×1 (lines 265): worthy_opponents_north/convergence_on_mars#w2985occ6
+- **shadow-light** ×2 (lines 267, 396): worthy_opponents_north/convergence_on_mars#w799occ6, worthy_opponents_north/convergence_on_mars#w799occ10
+- **circuit** ×8 (lines 269, 275, 283, 287, 321, 345, 349, 382): worthy_opponents_north/convergence_on_mars#w13433, worthy_opponents_north/convergence_on_mars#w13433occ2, worthy_opponents_north/convergence_on_mars#w13433occ3, worthy_opponents_north/convergence_on_mars#w13433occ4, worthy_opponents_north/convergence_on_mars#w13433occ5, worthy_opponents_north/convergence_on_mars#w13433occ6 …
+- **Love** ×3 (lines 273, 283, 327) [variant of love]: worthy_opponents_north/convergence_on_mars#w3442, worthy_opponents_north/convergence_on_mars#w3442occ2, worthy_opponents_north/convergence_on_mars#w3442occ3
+- **Moon Queen** ×2 (lines 277, 398) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w16116occ4, worthy_opponents_north/convergence_on_mars#w16116occ6
+- **lullaby** ×1 (lines 277): worthy_opponents_north/convergence_on_mars#w19312
+- **memory** ×2 (lines 277, 283): worthy_opponents_north/convergence_on_mars#w768, worthy_opponents_north/convergence_on_mars#w768occ2
+- **acceptance** ×1 (lines 283): worthy_opponents_north/convergence_on_mars#w4797
+- **The Dragon and Phoenix Dance** ×1 (lines 295): worthy_opponents_north/convergence_on_mars#w10occ111
+- **temporal distortion** ×1 (lines 297): worthy_opponents_north/convergence_on_mars#w133occ11
+- **Ghost armies** ×1 (lines 297): worthy_opponents_north/convergence_on_mars#w11719
+- **ancient wars** ×1 (lines 297): worthy_opponents_north/convergence_on_mars#w821occ9
+- **entropy absorption** ×1 (lines 299): worthy_opponents_north/convergence_on_mars#w5515occ7
+- **Tran-Zaron** ×2 (lines 299, 438) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w5453occ13, worthy_opponents_north/convergence_on_mars#w5453occ18
+- **Enemy weapons** ×1 (lines 299): worthy_opponents_north/convergence_on_mars#w19826
+- **Allied strikes** ×1 (lines 299): worthy_opponents_north/convergence_on_mars#w19827
+- **mathematics of warfare** ×1 (lines 299): worthy_opponents_north/convergence_on_mars#w2474occ2
+- **Reality cascade** ×1 (lines 301): worthy_opponents_north/convergence_on_mars#w1157occ3
+- **dark sun's anti-light** ×1 (lines 305): worthy_opponents_north/convergence_on_mars#w1698occ6
+- **Cosmic Phoenix** ×1 (lines 307) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w6809
+- **Temporal Shredders** ×1 (lines 309) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w6535
+- **probability engines** ×1 (lines 311): worthy_opponents_north/convergence_on_mars#w85occ7
+- **paradoxes** ×1 (lines 311): worthy_opponents_north/convergence_on_mars#w11111
+- **temporal chaos** ×1 (lines 313): worthy_opponents_north/convergence_on_mars#w133occ13
+- **Human mages** ×1 (lines 317): worthy_opponents_north/convergence_on_mars#w6400
+- **The Mother's Lament** ×1 (lines 319): worthy_opponents_north/convergence_on_mars#w10occ123
+- **Pazuzu's winds** ×1 (lines 333): worthy_opponents_north/convergence_on_mars#w3236occ4
+- **The Resonance Gambit** ×1 (lines 343) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w10occ130
+- **energy circuit** ×1 (lines 345): worthy_opponents_north/convergence_on_mars#w375occ11
+- **Moon Queen spirituality** ×1 (lines 349): worthy_opponents_north/convergence_on_mars#w16116occ5
+- **shadow-light duality** ×1 (lines 349): worthy_opponents_north/convergence_on_mars#w799occ8
+- **the Zaryonic pattern** ×2 (lines 355, 426): worthy_opponents_north/convergence_on_mars#w20occ289, worthy_opponents_north/convergence_on_mars#w20occ350
+- **The temporal fragments** ×1 (lines 357): worthy_opponents_north/convergence_on_mars#w10occ136
+- **the execution pressure** ×1 (lines 357): worthy_opponents_north/convergence_on_mars#w20occ292
+- **the failsafe** ×1 (lines 357): worthy_opponents_north/convergence_on_mars#w20occ293
+- **The Pattern** ×2 (lines 357, 359): worthy_opponents_north/convergence_on_mars#w10occ138, worthy_opponents_north/convergence_on_mars#w10occ139
+- **The execution** ×1 (lines 359): worthy_opponents_north/convergence_on_mars#w10occ140
+- **The dead-man's switch** ×1 (lines 359): worthy_opponents_north/convergence_on_mars#w10occ141
+- **entropy weapons** ×1 (lines 364): worthy_opponents_north/convergence_on_mars#w5515occ9
+- **information** ×1 (lines 364): worthy_opponents_north/convergence_on_mars#w1799
+- **geography** ×1 (lines 366): worthy_opponents_north/convergence_on_mars#w16713
+- **magical abilities** ×1 (lines 366): worthy_opponents_north/convergence_on_mars#w374occ5
+- **Giant essences** ×1 (lines 366): worthy_opponents_north/convergence_on_mars#w1399occ12
+- **Igigi calculations** ×1 (lines 366): worthy_opponents_north/convergence_on_mars#w3093occ9
+- **hybrid of creatures** ×1 (lines 368): worthy_opponents_north/convergence_on_mars#w5838occ6
+- **living embodiment of change** ×1 (lines 368): worthy_opponents_north/convergence_on_mars#w470occ9
+- **symphony of transformation** ×1 (lines 370): worthy_opponents_north/convergence_on_mars#w4481
+- **Phoenix mage** ×1 (lines 374): worthy_opponents_north/convergence_on_mars#w17348occ3
+- **phoenix fire** ×1 (lines 376): worthy_opponents_north/convergence_on_mars#w17355occ4
+- **Nephilim corruption** ×1 (lines 376): worthy_opponents_north/convergence_on_mars#w3771occ10
+- **balanced transformation** ×1 (lines 376): worthy_opponents_north/convergence_on_mars#w5205occ2
+- **designed perfection** ×2 (lines 376, 486): worthy_opponents_north/convergence_on_mars#w754occ10, worthy_opponents_north/convergence_on_mars#w754occ12
+- **corruption circuit** ×1 (lines 382): worthy_opponents_north/convergence_on_mars#w5265occ17
+- **energy patterns** ×1 (lines 382): worthy_opponents_north/convergence_on_mars#w375occ13
+- **Temporal distortions** ×1 (lines 384): worthy_opponents_north/convergence_on_mars#w6535occ2
+- **linear time** ×1 (lines 384): worthy_opponents_north/convergence_on_mars#w255
+- **tactical withdrawal** ×2 (lines 386, 478): worthy_opponents_north/convergence_on_mars#w2992occ4, worthy_opponents_north/convergence_on_mars#w2992occ5
+- **prepared positions** ×1 (lines 386): worthy_opponents_north/convergence_on_mars#w1773occ4
+- **perfect formations** ×1 (lines 386): worthy_opponents_north/convergence_on_mars#w585occ14
+- **throne room** ×2 (lines 388, 426): worthy_opponents_north/convergence_on_mars#w5637occ2, worthy_opponents_north/convergence_on_mars#w5637occ3
+- **great window** ×1 (lines 388): worthy_opponents_north/convergence_on_mars#w261
+- **viewing crystal** ×2 (lines 396, 422): worthy_opponents_north/convergence_on_mars#w408occ5, worthy_opponents_north/convergence_on_mars#w408occ6
+- **shadow-dancer** ×1 (lines 398): worthy_opponents_north/convergence_on_mars#w799occ11
+- **Anunnaki stragglers** ×1 (lines 400): worthy_opponents_north/convergence_on_mars#w2976occ19
+- **void energy** ×1 (lines 402): worthy_opponents_north/convergence_on_mars#w1123occ5
+- **protective barrier** ×1 (lines 402): worthy_opponents_north/convergence_on_mars#w6053
+- **communication crystals** ×1 (lines 410): worthy_opponents_north/convergence_on_mars#w996occ2
+- **outer system** ×1 (lines 412): worthy_opponents_north/convergence_on_mars#w12468
+- **Phase Two** ×2 (lines 412, 414) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w2969, worthy_opponents_north/convergence_on_mars#w2969occ2
+- **Fifth Coming protocols** ×1 (lines 414): worthy_opponents_north/convergence_on_mars#w4405
+- **Titan Forges** ×1 (lines 416) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w19007
+- **garden** ×1 (lines 422): worthy_opponents_north/convergence_on_mars#w2459
+- **boy** ×1 (lines 422): worthy_opponents_north/convergence_on_mars#w14130
+- **The Bitter Victory** ×1 (lines 432) [capitalised mid-sentence]: worthy_opponents_north/convergence_on_mars#w10occ161
+- **Epilogue: The War to Come** ×1 (lines 464): worthy_opponents_north/convergence_on_mars#w6098
+- **dark star** ×1 (lines 466): worthy_opponents_north/convergence_on_mars#w1698occ12
+- **polar caps** ×1 (lines 470): worthy_opponents_north/convergence_on_mars#w19857
+- **scarred landscape** ×1 (lines 470): worthy_opponents_north/convergence_on_mars#w4618occ4
+- **strategic positions** ×1 (lines 470): worthy_opponents_north/convergence_on_mars#w3068
+- **probability matrices** ×1 (lines 472): worthy_opponents_north/convergence_on_mars#w85occ9
+- **shape-shifting abilities** ×1 (lines 474): worthy_opponents_north/convergence_on_mars#w716occ2
+- **planet's surface** ×1 (lines 474): worthy_opponents_north/convergence_on_mars#w268occ5
+- **transformations** ×1 (lines 474): worthy_opponents_north/convergence_on_mars#w6133occ2
+- **corruption patterns** ×1 (lines 476): worthy_opponents_north/convergence_on_mars#w5265occ18
+- **signatures** ×1 (lines 476): worthy_opponents_north/convergence_on_mars#w151
+- **Anunnaki planning** ×1 (lines 478): worthy_opponents_north/convergence_on_mars#w2976occ23
+- **Void Spire network** ×1 (lines 486): worthy_opponents_north/convergence_on_mars#w5570occ4
+- **cosmic predator** ×1 (lines 488): worthy_opponents_north/convergence_on_mars#w58occ9
+- **two suns** ×1 (lines 490): worthy_opponents_north/convergence_on_mars#w212occ5
+- **solar system** ×1 (lines 490): worthy_opponents_north/convergence_on_mars#w3083
+- **worlds** ×1 (lines 492): worthy_opponents_north/convergence_on_mars#w3155
+- **adventure** ×1 (lines 494): worthy_opponents_north/convergence_on_mars#w17275
+- **chapter 102-convergence on mars** ×1 (lines 498): worthy_opponents_north/convergence_on_mars#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L43: Guild's archive
+- L61: portal
+- L61: Mars Void Spire
+- L61: null-field generators
+- L61: reality anchors
+- L61: physics
+- L61: Earth-based life
+- L77: trip
+- L79: Neph
+- L97: Zaron
+- L97: bearer
+- L97: armor
+- L97: mortal
+- L97: eternal
+- L103: Tran
+- L103: Zaron
+- L111: viewing sphere
+- L119: red curse
+- L123: red curse
+- L127: battle
+- L129: battle
+- L135: viewing sphere
+- L137: battle
+- L171: evolution
+- L185: Citadel's foundations
+- L187: Echo
+- L187: Queen
+- L187: temporal duplicate
+- L187: deep passages
+- L211: Moonlight blade
+- L211: shoulder
+- L217: Vimana Gambit
+- L219: Vimana Gambit
+- L221: Vimana Gambit
+- L223: Vimana Gambit
+- L233: Dragon Mail
+- L235: unified consciousness
+- L235: defensive options
+- L235: physical barriers
+- L235: energy shields
+- L235: entropy
+- L235: negation
+- L235: existence
+- L237: scales
+- L237: mirrors
+- L237: synthesis
+- L239: entropy beams
+- L241: Dragon Mail
+- L257: Queen
+- L261: Queen
+- L275: Moon Queen powers
+- L303: probability space
+- L372: Lamas,htu
+- L376: creation
+- L376: entropy
+- L390: crystalline bonds
+- L390: red curse
+- L396: Moon Queen
+- L408: Queen
+- L434: Tran-Zaron
+- L434: Dragon Mail
+- L454: Queen
+- L458: Queen
+- L468: Earth forces

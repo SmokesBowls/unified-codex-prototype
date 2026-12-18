@@ -1,0 +1,447 @@
+---
+chapter_number: '102'
+chapter: worthy_opponents_north/convergence_on_mars
+index_kind: classified
+index_basis: classification test (Claude), not approval
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Classified · worthy_opponents_north/convergence_on_mars
+
+Built from [[102 names]] and [[102 objects]] (unchanged). An entry can sit under several categories; `?` = possible, not sure. `suggest:` marks entries that hint at a category the Codex does not have yet. Nothing here is a Codex record.
+
+## Characters (80)
+
+- **Luminara** ×1 (names; L9): w12253
+- **Primarch** ×1 (names; L15) [Characters?; part of: Forge Primarch]: w19537
+- **Tran** ×19 (names; L17, L37, L87, L91, L97, L101 …) [part of: Tran's quest, Tran-Zaron]: w5453, w5453occ2, w5453occ3 …
+- **Kronocht** ×3 (names; L17, L161) [part of: Kronocht Elder, Kronocht the Younger]: w19227, w19227occ2, w19227occ3
+- **Patriarch** ×1 (names; L19) [Characters?; part of: Verdant Patriarch Oakenheart]: w19425
+- **Oakenheart** ×1 (names; L19) [part of: Verdant Patriarch Oakenheart]: w19426
+- **Althurion** ×1 (names; L21): w12170
+- **Helix** ×5 (names; L23, L77, L157, L301, L472): w19603, w19603occ2, w19603occ3 …
+- **Lyra** ×4 (names; L27, L149, L368, L474) [part of: daughter Lyra]: w10622, w10622occ2, w10622occ3 …
+- **Ulric** ×1 (names; L27) [part of: Captain Ulric]: w17574
+- **Veylan** ×2 (names; L29, L167): w19665, w19665occ2
+- **Syvanna** ×1 (names; L29): w19669
+- **Korvax** ×1 (names; L31): w19687
+- **Kelvin** ×1 (names; L31) [part of: Chief Scientist Kelvin]: w19127
+- **Caelum** ×1 (names; L33) [part of: Caelum and Onyx]: w18671
+- **Onyx** ×1 (names; L33) [part of: Caelum and Onyx]: w18349
+- **GPT** ×9 (names; L35, L73, L91, L93, L95, L99 …) [part of: Mr. GPT]: w17109, w17109occ2, w17109occ3 …
+- [[Characters/Zaron|Zaron]] ×17 (names; L37, L91, L93, L95, L99, L101 …): w8917, w8917occ2, w8917occ3 …
+- **Thang** ×3 (names; L39, L305, L374): w17125, w17125occ2, w17125occ3
+- **Swami** ×1 (names; L39) [Characters?; fragment of Swami'Pai]: w18452
+- **Sathinee** ×4 (names; L41, L153, L370, L476): w19393, w19393occ2, w19393occ3 …
+- **Isla** ×2 (names; L43, L155): w17249, w17249occ2
+- **Lamashtu** ×6 (names; L53, L81, L147, L159, L333, L372) [part of: Lamashtu the Flesh-Weaver, Lamashtu's biological corruption]: w19762, w19762occ2, w19762occ3 …
+- **Pazuzu** ×5 (names; L53, L79, L157, L333, L372) [part of: Pazuzu the Wind-Render, Pazuzu's winds]: w3236, w3236occ2, w3236occ3 …
+- **Asag** ×5 (names; L53, L83, L161, L333, L372) [part of: Asag the Stone-Plague, Asag's influence]: w17883, w17883occ2, w17883occ3 …
+- **Ravana** ×4 (names; L55, L227, L229, L241) [part of: Commander Ravana]: w19766, w19766occ2, w19766occ3 …
+- **Enlil** ×7 (names; L59, L61, L67, L309, L386, L410 …) [part of: Commander Enlil]: w3150, w3150occ2, w3150occ3 …
+- **Viên** ×42 (names; L109, L111, L113, L117, L121, L123 …): w5454, w5454occ2, w5454occ3 …
+- **Xerion** ×19 (names; L175, L177, L189, L201, L209, L219 …): w19802, w19802occ2, w19802occ3 …
+- **Rongtai** ×17 (names; L175, L181, L195, L199, L207, L217 …): w17130, w17130occ2, w17130occ3 …
+- **Tsunami-Singer** ×3 (objects; L13, L75, L470): w19624, w19624occ2, w19624occ3
+- **Forge Primarch** ×1 (objects; L15): w9970
+- **Kronocht Elder** ×2 (objects; L17, L161): w19227, w19227occ3
+- **Kronocht the Younger** ×1 (objects; L17): w19227occ2
+- **Verdant Patriarch Oakenheart** ×1 (objects; L19): w12402
+- **Althurion** ×1 (objects; L21): w12170
+- **Helix** ×5 (objects; L23, L77, L157, L301, L472): w19603, w19603occ2, w19603occ3 …
+- **Maerellia** ×1 (objects; L25): w19743
+- **Aeon Keeper** ×1 (objects; L25): w45
+- **Captain Ulric** ×1 (objects; L27): w11015
+- **daughter Lyra** ×1 (objects; L27): w3462
+- **Lyra** ×4 (objects; L27, L149, L368, L474): w10622, w10622occ2, w10622occ3 …
+- **Veylan** ×2 (objects; L29, L167): w19665, w19665occ2
+- **Syvanna** ×1 (objects; L29): w19669
+- **Korvax** ×1 (objects; L31): w19687
+- **Chief Scientist Kelvin** ×1 (objects; L31): w19685
+- **Caelum and Onyx** ×1 (objects; L33): w18671
+- **Mr. GPT** ×5 (objects; L35, L73, L93, L436, L484): w17108, w17108occ2, w17108occ3 …
+- **GPT** ×9 (objects; L35, L73, L91, L93, L95, L99 …): w17109, w17109occ2, w17109occ3 …
+- **Tran** ×16 (objects; L37, L87, L91, L97, L101, L105 …): w5453occ2, w5453occ3, w5453occ4 …
+- **Zaron** ×16 (objects; L37, L91, L95, L99, L101, L105 …): w8917, w8917occ2, w8917occ4 …
+- **Thang** ×3 (objects; L39, L305, L374): w17125, w17125occ2, w17125occ3
+- **Sathinee** ×4 (objects; L41, L153, L370, L476): w19393, w19393occ2, w19393occ3 …
+- **Pazuzu the Wind-Render** ×1 (objects; L53): w3236
+- **Lamashtu the Flesh-Weaver** ×1 (objects; L53): w19762
+- **Weaver** ×3 (objects; L53, L396, L402) [Characters?]: w15604, w15604occ2, w15604occ3
+- **Asag the Stone-Plague** ×1 (objects; L53): w17883
+- **Commander Ravana** ×2 (objects; L55, L227): w5602, w5602occ3
+- **Commander Enlil** ×3 (objects; L59, L309, L386): w5602occ2, w5602occ4, w5602occ5
+- **Queen** ×60 (objects; L61, L71, L109, L115, L119, L123 …) [Characters?]: w2978, w2978occ2, w2978occ3 …
+- **Pazuzu** ×3 (objects; L79, L157, L372): w3236occ2, w3236occ3, w3236occ5
+- **Lamashtu** ×4 (objects; L81, L159, L333, L372): w19762occ2, w19762occ4, w19762occ5 …
+- **Asag** ×3 (objects; L83, L333, L372): w17883occ2, w17883occ4, w17883occ5
+- **ancient warrior** ×2 (objects; L93, L105) [Characters?]: w821occ3, w821occ5
+- **Anunnaki Queen** ×1 (objects; L109): w2976occ11
+- **Viên** ×42 (objects; L109, L111, L113, L117, L121, L123 …): w5454, w5454occ2, w5454occ3 …
+- **Keen** ×20 (objects; L175, L179, L187, L191, L197, L199 …): w6613, w6613occ2, w6613occ3 …
+- **Rongtai** ×17 (objects; L175, L181, L195, L199, L207, L217 …): w17130, w17130occ2, w17130occ3 …
+- **Xerion** ×19 (objects; L175, L177, L189, L201, L209, L219 …): w19802, w19802occ2, w19802occ3 …
+- **resonance keeper** ×1 (objects; L175) [Characters?]: w496occ5
+- **observer** ×1 (objects; L185) [Characters?]: w9007
+- **Echo Queen** ×7 (objects; L191, L197, L199, L201, L205, L207 …): w9131occ2, w9131occ3, w9131occ4 …
+- **The Moon Kingdom's heir** ×1 (objects; L193): w10occ73
+- **corrupted keeper** ×1 (objects; L261) [Characters?]: w4792occ3
+- **Moon Queen** ×2 (objects; L277, L398): w16116occ4, w16116occ6
+- **Tran-Zaron** ×2 (objects; L299, L438): w5453occ13, w5453occ18
+- **Cosmic Phoenix** ×1 (objects; L307) [Characters?; Locations?]: w6809
+- **Phoenix mage** ×1 (objects; L374) [Characters?]: w17348occ3
+- **shadow-dancer** ×1 (objects; L398) [Characters?]: w799occ11
+- **boy** ×1 (objects; L422) [Characters?]: w14130
+
+## Factions (52)
+
+- **Tidecallers** ×1 (names; L13): w2692
+- **Brajor** ×1 (names; L13) [part of: Brajor auxiliaries]: w4467
+- **Titanborn** ×1 (names; L17) [suggest: species]: w19221
+- **Nephoretti** ×2 (names; L25) [suggest: species; part of: liberated Nephoretti]: w688, w688occ2
+- **Aeon** ×1 (names; L25) [Factions?; part of: Aeon Keeper]: w45
+- [[Factions/Anunnaki|Anunnaki]] ×23 (names; L25, L41, L45, L49, L57, L59 …): w2976, w2976occ2, w2976occ3 …
+- **Suppressors** ×7 (names; L51, L79, L105, L157, L331, L372 …) [part of: Nephilim Suppressors]: w19757, w19757occ2, w19757occ3 …
+- **Suppressor** ×1 (names; L53): w19760
+- **Vimana** ×6 (names; L55, L165, L225, L227, L231, L364) [Factions?; part of: Vimana Corps, Vimana Gambit]: w19764, w19764occ2, w19764occ3 …
+- **Corps** ×5 (names; L55, L165, L227, L231, L364) [Factions?; part of: Vimana Corps]: w17352, w17352occ2, w17352occ3 …
+- **Djinn** ×6 (names; L57, L151, L153, L155, L368) [suggest: species; part of: Djinn Enslavers]: w19767, w19767occ2, w19767occ3 …
+- **Enslavers** ×3 (names; L57, L151, L368) [Factions?; part of: Djinn Enslavers]: w19768, w19768occ2, w19768occ3
+- **Giants** ×25 (objects; L13, L15, L17, L19, L21, L23 …) [suggest: species]: w1378, w1378occ2, w1378occ3 …
+- **phalanx of their warriors** ×1 (objects; L13) [Factions?]: w14217
+- **Brajor auxiliaries** ×1 (objects; L13): w4467
+- **Ash Giants** ×3 (objects; L15, L75, L470): w4450, w4450occ2, w4450occ5
+- **Stone Giants' contingent** ×1 (objects; L17): w2395
+- **Titanborn** ×1 (objects; L17) [suggest: species]: w19221
+- **Forest Giants** ×3 (objects; L19, L333, L470): w2444, w2444occ5, w2444occ6
+- **Highland Giants** ×1 (objects; L21): w4023
+- **human forces** ×2 (objects; L21, L27): w5447, w5447occ2
+- **Igigi** ×8 (objects; L23, L77, L79, L133, L169, L301 …) [suggest: species]: w3093, w3093occ2, w3093occ3 …
+- **Nephoretti** ×2 (objects; L25) [suggest: species]: w688, w688occ2
+- **liberated Nephoretti** ×1 (objects; L25): w9445
+- **Ironspire's Guard** ×1 (objects; L27): w2635
+- **unified magical council** ×1 (objects; L27): w870
+- **Mages Guild** ×1 (objects; L29): w11274
+- **coordinated magical army** ×1 (objects; L29): w2099
+- **Apprentices** ×1 (objects; L29) [Factions?]: w19746
+- **Circle of Progress** ×1 (objects; L31): w12499
+- **Anunnaki** ×13 (objects; L41, L57, L59, L63, L69, L85 …): w2976occ2, w2976occ5, w2976occ6 …
+- **Anunnaki regular forces** ×1 (objects; L49): w2976occ4
+- **Nephilim Suppressors** ×6 (objects; L51, L79, L105, L157, L331, L372) [suggest: species]: w3771, w3771occ3, w3771occ4 …
+- **Suppressors** ×7 (objects; L51, L79, L105, L157, L331, L372 …): w19757, w19757occ2, w19757occ3 …
+- **Suppressor** ×1 (objects; L53): w19760
+- **Vimana Corps** ×5 (objects; L55, L165, L227, L231, L364): w19764, w19764occ2, w19764occ4 …
+- **Djinn Enslavers** ×3 (objects; L57, L151, L368) [suggest: species]: w19767, w19767occ2, w19767occ6
+- **Earth forces** ×13 (objects; L63, L65, L85, L227, L245, L307 …): w116occ5, w116occ7, w116occ10 …
+- **humans** ×3 (objects; L65, L133, L388) [suggest: species]: w2618, w2618occ2, w2618occ3
+- **Giant-killers** ×1 (objects; L69): w1399
+- **Mage-hunters** ×1 (objects; L69): w18455
+- **Tech-nullifiers** ×1 (objects; L69): w19771
+- **Earth soldiers** ×1 (objects; L71): w116occ9
+- **Stone Giants** ×3 (objects; L75, L161, L470): w2395occ3, w2395occ5, w2395occ6
+- **Forest Giant** ×1 (objects; L81): w2444occ2
+- **Ash Giant** ×1 (objects; L81): w4450occ3
+- **Ironspire guards** ×1 (objects; L151): w2635occ2
+- **Humans** ×2 (objects; L169, L366) [suggest: species]: w7710, w7710occ2
+- **Anunnaki forces** ×2 (objects; L245, L386): w2976occ16, w2976occ18
+- **Ghost armies** ×1 (objects; L297) [Factions?]: w11719
+- **Human mages** ×1 (objects; L317): w6400
+- **Anunnaki stragglers** ×1 (objects; L400): w2976occ19
+
+## Locations (38)
+
+- [[Locations/Earth|Earth]] ×22 (names; L9, L15, L17, L21, L63, L65 …): w116, w116occ2, w116occ3 …
+- **Nibiru** ×4 (names; L71, L416, L458, L492): w4120, w4120occ2, w4120occ3 …
+- **portal** ×6 (objects; L9, L21, L25, L35, L41, L45) [Locations?]: w2280, w2280occ2, w2280occ3 …
+- **Earth Void Spire** ×1 (objects; L9): w116
+- **Void Spire** ×3 (objects; L9, L45, L181): w5570, w5570occ2, w5570occ3
+- **Mars** ×22 (objects; L11, L13, L17, L19, L21, L39 …): w13002, w13002occ2, w13002occ3 …
+- **Earth's depths** ×1 (objects; L17) [Locations; Environments]: w116occ3
+- **Mars Void Spire** ×1 (objects; L45): w13002occ9
+- **canyon system** ×1 (objects; L45) [Locations; Environments]: w10662
+- **killing field** ×2 (objects; L45, L83): w5787, w5787occ2
+- **acoustic chambers** ×1 (objects; L45): w2657
+- **canyon** ×4 (objects; L59, L61, L63, L85) [Locations; Environments]: w10662occ2, w10662occ3, w10662occ4 …
+- **canyon walls** ×2 (objects; L69, L147) [Locations; Environments]: w10662occ5, w10662occ7
+- **Nibiru** ×4 (objects; L71, L416, L458, L492): w4120, w4120occ2, w4120occ3 …
+- **celestial body** ×1 (objects; L73) [Locations; Environments]: w4302
+- **wandering planet** ×1 (objects; L73): w5791
+- **charnel house** ×1 (objects; L85) [Locations?]: w13889
+- **ancient home** ×1 (objects; L99) [Locations?]: w821occ4
+- **tower** ×2 (objects; L109, L247): w3501, w3501occ2
+- **Crimson Citadel** ×2 (objects; L109, L448): w2984occ2, w2984occ3
+- **Citadel** ×13 (objects; L109, L189, L251, L255, L263, L321 …): w2985, w2985occ2, w2985occ3 …
+- **portals** ×1 (objects; L163) [Locations?]: w2265
+- **ancient underground** ×1 (objects; L175): w821occ6
+- **passages** ×4 (objects; L175, L181, L189, L442): w2737, w2737occ2, w2737occ3 …
+- **hidden pathways** ×1 (objects; L175): w2715occ3
+- **spaces between spaces** ×1 (objects; L175) [Locations?]: w21
+- **chamber** ×3 (objects; L185, L201, L215): w2662, w2662occ2, w2662occ4
+- **Mars's core** ×1 (objects; L203): w13002occ15
+- **normal chamber** ×1 (objects; L215): w5638
+- **Mars underground** ×1 (objects; L251): w13002occ17
+- **Cosmic Phoenix** ×1 (objects; L307) [Characters?; Locations?]: w6809
+- **throne room** ×2 (objects; L388, L426): w5637occ2, w5637occ3
+- **outer system** ×1 (objects; L412): w12468
+- **Titan Forges** ×1 (objects; L416): w19007
+- **garden** ×1 (objects; L422): w2459
+- **polar caps** ×1 (objects; L470) [Locations; Environments]: w19857
+- **Void Spire network** ×1 (objects; L486): w5570occ4
+- **solar system** ×1 (objects; L490): w3083
+
+## Objects (61)
+
+- [[Objects/Dragon Mail|Dragon Mail]] ×14 (names; L37, L91, L93, L99, L103, L105 …): w4535, w4535occ3, w4535occ4 …
+- **weapons forged from compressed ocean depths** ×1 (objects; L13): w3042
+- **weapons integrated directly into their bodies** ×1 (objects; L15) [Objects; Abilities]: w3042occ2
+- **weapons carved from mountains** ×1 (objects; L17): w3042occ3
+- **living weapons** ×1 (objects; L19): w470
+- **weapons** ×16 (objects; L19, L21, L33, L45, L49, L69 …): w3042occ4, w3042occ5, w3042occ7 …
+- **armor** ×16 (objects; L19, L27, L37, L45, L49, L51 …): w7457, w7457occ2, w7457occ3 …
+- **Anunnaki technology** ×2 (objects; L25, L470) [suggest: technology]: w2976, w2976occ22
+- **traditional armor** ×1 (objects; L27): w5890
+- **runic protections** ×1 (objects; L27) [Objects; Abilities]: w17209
+- **communication network** ×1 (objects; L29) [suggest: technology]: w996
+- **candles** ×1 (objects; L29): w19747
+- **weapons that shouldn't exist** ×1 (objects; L31): w3042occ6
+- **devices** ×3 (objects; L31, L63, L311): w7747, w7747occ2, w7747occ3
+- **equipment** ×2 (objects; L31, L69): w7783, w7783occ2
+- **multiple war machines** ×1 (objects; L31) [suggest: technology]: w1860
+- **staff** ×1 (objects; L31): w12596
+- **computer** ×2 (objects; L31, L77) [suggest: technology]: w19748, w19748occ2
+- **grimoire** ×1 (objects; L31): w19749
+- **crystalline core** ×1 (objects; L31): w36occ2
+- **resonance key** ×1 (objects; L35) [suggest: technology]: w496
+- **Dragon Mail** ×14 (objects; L37, L91, L93, L99, L103, L105 …): w4535, w4535occ3, w4535occ4 …
+- **the armor** ×3 (objects; L37, L93): w20occ34, w20occ35, w20occ92
+- **final piece** ×2 (objects; L37, L93) [Objects?]: w1046, w1046occ2
+- **Hidden weapons emplacements** ×1 (objects; L45): w8452
+- **Anunnaki armor** ×1 (objects; L45): w2976occ3
+- **crystalline lotus** ×2 (objects; L55, L227) [Objects?]: w36occ3, w36occ5
+- **script** ×1 (objects; L59) [Objects?]: w6901
+- **spear** ×1 (objects; L59): w3616
+- **massive gates** ×1 (objects; L69) [Objects?]: w420
+- **scientific equipment** ×1 (objects; L69) [suggest: technology]: w17002
+- **captured fragment** ×1 (objects; L71) [Objects?]: w2748
+- **stones** ×1 (objects; L75) [Objects?]: w1886
+- **defensive barriers** ×2 (objects; L75, L470) [Objects; Abilities]: w2081occ2, w2081occ5
+- **integrated weapons** ×1 (objects; L75) [Objects; Abilities]: w3547occ3
+- **projectiles** ×2 (objects; L75, L311): w9576, w9576occ2
+- **bullets** ×1 (objects; L75): w19773
+- **combat computer** ×1 (objects; L77) [suggest: technology]: w3380
+- **missile** ×1 (objects; L77): w19777
+- **bark armor** ×1 (objects; L81): w1395
+- **mechanical components** ×1 (objects; L81): w5604
+- **sphere** ×6 (objects; L93, L117, L133, L143, L203, L331) [Objects?]: w8647, w8647occ2, w8647occ3 …
+- **crystallized consciousness** ×1 (objects; L93) [Objects?]: w471occ2
+- **chains of crystallized void energy** ×1 (objects; L109) [suggest: material]: w427
+- **viewing sphere** ×4 (objects; L117, L133, L143, L331): w408, w408occ2, w408occ3 …
+- **the chains** ×3 (objects; L139, L355): w20occ130, w20occ287, w20occ290
+- **Forest Giant's living weapon** ×1 (objects; L151): w2444occ3
+- **mountain-fragments** ×1 (objects; L161) [Objects?]: w717
+- **crystalline vehicles** ×1 (objects; L165) [suggest: technology]: w36occ4
+- **sphere of silver light** ×1 (objects; L179) [Objects?]: w8647occ5
+- **throne** ×1 (objects; L185): w5637
+- **crystal** ×5 (objects; L197, L388, L396, L422, L424) [suggest: material]: w1113, w1113occ2, w1113occ3 …
+- **moonlight blade** ×1 (objects; L213) [Objects; Abilities]: w12721occ2
+- **impossible vehicles** ×1 (objects; L231) [suggest: technology]: w802occ7
+- **shadow-walking instrument** ×1 (objects; L261): w799occ5
+- **Enemy weapons** ×1 (objects; L299): w19826
+- **probability engines** ×1 (objects; L311) [suggest: technology]: w85occ7
+- **entropy weapons** ×1 (objects; L364): w5515occ9
+- **great window** ×1 (objects; L388): w261
+- **viewing crystal** ×2 (objects; L396, L422): w408occ5, w408occ6
+- **communication crystals** ×1 (objects; L410) [suggest: technology]: w996occ2
+
+## Abilities (58)
+
+- **augmented form** ×2 (objects; L15, L31) [suggest: form]: w14284, w14284occ2
+- **weapons integrated directly into their bodies** ×1 (objects; L15) [Objects; Abilities]: w3042occ2
+- **sonic attacks** ×1 (objects; L21): w4541
+- **pressure differentials** ×1 (objects; L21) [Abilities; Environments; suggest: effect]: w527
+- **probability cascades** ×1 (objects; L23): w85
+- **transcendent form** ×1 (objects; L25) [suggest: form]: w6573
+- **runic protections** ×1 (objects; L27) [Objects; Abilities]: w17209
+- **anti-magic stance** ×1 (objects; L27): w11760
+- **instant spell coordination** ×1 (objects; L29): w8264
+- **centaur form** ×1 (objects; L33) [suggest: form]: w18679
+- **stellar fire** ×3 (objects; L35, L436, L484) [Abilities; Environments; suggest: effect]: w3071, w3071occ8, w3071occ9
+- **phoenix flames** ×1 (objects; L39): w17355
+- **First Language** ×2 (objects; L43, L155): w1678, w1678occ2
+- **spells** ×4 (objects; L43, L69, L317, L366): w18086, w18086occ2, w18086occ3 …
+- **beams** ×6 (objects; L55, L229, L231, L237, L239, L364): w6855, w6855occ2, w6855occ3 …
+- **smokeless fire** ×2 (objects; L57, L151) [Abilities; Environments; suggest: effect]: w19769, w19769occ2
+- **possession vectors** ×2 (objects; L57, L155): w6662, w6662occ4
+- **heat mirages** ×1 (objects; L57) [Abilities; Environments; suggest: effect]: w536
+- **fingers made of flame** ×1 (objects; L57) [Abilities; Environments; suggest: appearance]: w1757
+- **suppression field** ×1 (objects; L65) [Abilities?; suggest: technology]: w3766
+- **primal powers** ×1 (objects; L65): w6939
+- **geological resonance** ×1 (objects; L69): w475occ3
+- **Gravity waves** ×2 (objects; L71, L384) [Abilities; Environments; suggest: effect]: w10828, w10828occ2
+- **temporal bubbles** ×1 (objects; L71) [Abilities; Environments; suggest: effect]: w133occ2
+- **barrier** ×2 (objects; L73, L402) [Abilities?]: w1240, w1240occ3
+- **fusion fire** ×1 (objects; L73) [Abilities; Environments; suggest: effect]: w7914occ3
+- **defensive barriers** ×2 (objects; L75, L470) [Objects; Abilities]: w2081occ2, w2081occ5
+- **integrated weapons** ×1 (objects; L75) [Objects; Abilities]: w3547occ3
+- **Mathematical defense grid** ×1 (objects; L77) [Abilities?; suggest: technology]: w3798
+- **computational grid** ×1 (objects; L79) [Abilities?; suggest: technology]: w5479occ3
+- **soul transfer** ×2 (objects; L99, L109): w4523occ2, w4523occ3
+- **the red curse** ×4 (objects; L109, L125, L355, L392) [Abilities?; suggest: effect]: w20occ109, w20occ117, w20occ288 …
+- **red curse** ×8 (objects; L109, L121, L125, L141, L285, L325 …) [Abilities?; suggest: effect]: w794occ2, w794occ3, w794occ4 …
+- **Lamashtu's biological corruption** ×1 (objects; L147): w19762occ3
+- **heat mirage** ×1 (objects; L153) [Abilities; Environments; suggest: effect]: w536occ2
+- **Igigi formation** ×1 (objects; L157) [suggest: tactic]: w3093occ5
+- **controlled randomness** ×1 (objects; L157): w3197
+- **directed meteorological assault** ×1 (objects; L157): w2736
+- **Forest Giant regeneration** ×1 (objects; L159): w2444occ4
+- **Ash Giant augmentation** ×1 (objects; L159): w4450occ4
+- **Stone Giant durability** ×1 (objects; L159): w2395occ4
+- **Highland Giant atmospheric control** ×1 (objects; L159): w4023occ2
+- **anti-light** ×4 (objects; L163, L243, L305, L374) [Abilities; Environments; suggest: effect]: w11760occ2, w11760occ3, w11760occ4 …
+- **Beams of entropy** ×1 (objects; L165): w19800
+- **barrier of ice** ×1 (objects; L165) [Abilities?]: w1240occ2
+- **Moon Queen powers** ×1 (objects; L179): w16116
+- **shadow-walked** ×2 (objects; L181, L396): w799occ3, w799occ9
+- **temporal manipulation** ×1 (objects; L199): w133occ8
+- **moonlight blade** ×1 (objects; L213) [Objects; Abilities]: w12721occ2
+- **entropy beams** ×2 (objects; L229, L237): w5515occ3, w5515occ5
+- **weaponized unmaking** ×1 (objects; L243): w13157occ2
+- **shadow-light** ×2 (objects; L267, L396) [Abilities?]: w799occ6, w799occ10
+- **entropy absorption** ×1 (objects; L299): w5515occ7
+- **magical abilities** ×1 (objects; L366): w374occ5
+- **phoenix fire** ×1 (objects; L376): w17355occ4
+- **perfect formations** ×1 (objects; L386) [suggest: tactic]: w585occ14
+- **protective barrier** ×1 (objects; L402) [Abilities?]: w6053
+- **shape-shifting abilities** ×1 (objects; L474) [suggest: form]: w716occ2
+
+## Environments (51)
+
+- **alien environment** ×1 (objects; L13): w3010
+- **Earth's depths** ×1 (objects; L17) [Locations; Environments]: w116occ3
+- **red sand** ×1 (objects; L19): w794
+- **sand** ×3 (objects; L19, L45, L83): w1312, w1312occ2, w1312occ3
+- **Martian soil** ×1 (objects; L19): w13030
+- **vines** ×2 (objects; L19, L151) [Environments?]: w11574, w11574occ2
+- **thorns** ×1 (objects; L19) [Environments?]: w11313
+- **spores** ×1 (objects; L19) [Environments?]: w12857
+- **winds** ×2 (objects; L21, L333): w5557, w5557occ2
+- **Earth's robust currents** ×1 (objects; L21): w116occ4
+- **breathable air** ×1 (objects; L21): w15161
+- **pressure differentials** ×1 (objects; L21) [Abilities; Environments; suggest: effect]: w527
+- **Mars's double sunlight** ×1 (objects; L23): w13002occ6
+- **local physics** ×3 (objects; L31, L59, L63): w5624, w5624occ2, w5624occ3
+- **stellar fire** ×3 (objects; L35, L436, L484) [Abilities; Environments; suggest: effect]: w3071, w3071occ8, w3071occ9
+- **canyon system** ×1 (objects; L45) [Locations; Environments]: w10662
+- **rock formations** ×1 (objects; L45): w632
+- **dust** ×2 (objects; L53, L199): w2508, w2508occ2
+- **smokeless fire** ×2 (objects; L57, L151) [Abilities; Environments; suggest: effect]: w19769, w19769occ2
+- **heat mirages** ×1 (objects; L57) [Abilities; Environments; suggest: effect]: w536
+- **fingers made of flame** ×1 (objects; L57) [Abilities; Environments; suggest: appearance]: w1757
+- **canyon** ×4 (objects; L59, L61, L63, L85) [Locations; Environments]: w10662occ2, w10662occ3, w10662occ4 …
+- **canyon walls** ×2 (objects; L69, L147) [Locations; Environments]: w10662occ5, w10662occ7
+- **dark sun** ×9 (objects; L71, L73, L163, L243, L297, L374 …): w1698, w1698occ2, w1698occ3 …
+- **Gravity waves** ×2 (objects; L71, L384) [Abilities; Environments; suggest: effect]: w10828, w10828occ2
+- **temporal bubbles** ×1 (objects; L71) [Abilities; Environments; suggest: effect]: w133occ2
+- **stellar energy** ×1 (objects; L73) [Environments?]: w3071occ4
+- **fusion fire** ×1 (objects; L73) [Abilities; Environments; suggest: effect]: w7914occ3
+- **celestial body** ×1 (objects; L73) [Locations; Environments]: w4302
+- **moisture** ×1 (objects; L75): w3950
+- **ice** ×3 (objects; L75, L165, L418): w1030, w1030occ2, w1030occ3
+- **fog** ×1 (objects; L75): w2905
+- **wind patterns** ×1 (objects; L79): w579
+- **carefully prepared sand** ×1 (objects; L83): w486
+- **whirlpools** ×1 (objects; L83): w1900
+- **the quantum foam** ×2 (objects; L135, L193) [Environments?; suggest: effect]: w20occ126, w20occ171
+- **heat mirage** ×1 (objects; L153) [Abilities; Environments; suggest: effect]: w536occ2
+- **hurricane** ×1 (objects; L157): w8133
+- **sinkholes** ×1 (objects; L161): w19799
+- **spikes** ×1 (objects; L161) [Environments?]: w11926
+- **anti-light** ×4 (objects; L163, L243, L305, L374) [Abilities; Environments; suggest: effect]: w11760occ2, w11760occ3, w11760occ4 …
+- **darkness** ×5 (objects; L163, L165, L167, L179, L305): w1694, w1694occ2, w1694occ3 …
+- **Shadows** ×1 (objects; L163): w13245
+- **non-euclidean geometries** ×1 (objects; L181) [Environments?; suggest: effect]: w1850occ2
+- **moonlight** ×1 (objects; L205): w12721
+- **impossible geometry** ×2 (objects; L209, L215) [Environments?; suggest: effect]: w802occ5, w802occ6
+- **dark star** ×1 (objects; L466): w1698occ12
+- **polar caps** ×1 (objects; L470) [Locations; Environments]: w19857
+- **scarred landscape** ×1 (objects; L470): w4618occ4
+- **planet's surface** ×1 (objects; L474): w268occ5
+- **two suns** ×1 (objects; L490): w212occ5
+
+## Events (26)
+
+- **Convergence** ×3 (objects; L4, L173, L378): w3449, w3449occ2, w3449occ3
+- **war** ×10 (objects; L13, L17, L31, L73, L408, L454 …): w4695, w4695occ2, w4695occ3 …
+- **awakening for war** ×1 (objects; L17): w6039
+- **reality hiccup** ×1 (objects; L23) [Events?; suggest: effect]: w62
+- **transformations battle** ×1 (objects; L27): w6133
+- **battle** ×23 (objects; L43, L57, L85, L93, L131, L133 …): w5483occ3, w5483occ4, w5483occ5 …
+- **Nephilim ritual** ×2 (objects; L65, L169) [Events?]: w3771occ2, w3771occ7
+- **Protocol Seven** ×1 (objects; L67) [suggest: tactic]: w15080
+- **Dragon's Gambit** ×1 (objects; L89) [suggest: tactic; section heading]: w4535occ2
+- **resurrection** ×1 (objects; L93): w8354
+- **Underground Convergence** ×1 (objects; L173) [Events?; section heading]: w531
+- **battle above** ×1 (objects; L179): w5483occ13
+- **convergence** ×8 (objects; L193, L219, L231, L357, L420, L434 …): w949occ2, w949occ3, w949occ4 …
+- **Vimana Gambit** ×1 (objects; L225) [suggest: tactic; section heading]: w19764occ3
+- **The Deep Strike** ×1 (objects; L249) [suggest: tactic; section heading]: w10occ95
+- **The Dragon and Phoenix Dance** ×1 (objects; L295) [suggest: tactic; section heading]: w10occ111
+- **ancient wars** ×1 (objects; L297): w821occ9
+- **Reality cascade** ×1 (objects; L301) [Events?; suggest: effect]: w1157occ3
+- **The Mother's Lament** ×1 (objects; L319) [suggest: tactic; section heading]: w10occ123
+- **The Resonance Gambit** ×1 (objects; L343) [suggest: tactic; section heading]: w10occ130
+- **the failsafe** ×1 (objects; L357) [suggest: tactic]: w20occ293
+- **The dead-man's switch** ×1 (objects; L359) [suggest: tactic]: w10occ141
+- **tactical withdrawal** ×2 (objects; L386, L478) [suggest: tactic]: w2992occ4, w2992occ5
+- **Phase Two** ×2 (objects; L412, L414) [suggest: tactic]: w2969, w2969occ2
+- **Fifth Coming protocols** ×1 (objects; L414) [suggest: tactic]: w4405
+- **The Bitter Victory** ×1 (objects; L432): w10occ161
+
+## Unclassified (38)
+
+- **Zaryonic** ×3 (names; L139, L355, L426) [part of: the Zaryonic pattern]: w11535, w11535occ2, w11535occ3
+- **Shredders** ×1 (names; L309) [part of: Temporal Shredders]: w19828
+- **blue-green skin** ×1 (objects; L13) [suggest: appearance]: w449
+- **salt crystals** ×1 (objects; L13) [suggest: appearance; suggest: material]: w11496
+- **amphibian forms** ×1 (objects; L13) [suggest: appearance; suggest: form]: w19625
+- **fusion of flesh and machinery** ×1 (objects; L15) [suggest: appearance]: w7914
+- **steam and sinew** ×1 (objects; L15) [suggest: appearance]: w1553
+- **cyborgs** ×1 (objects; L15) [suggest: species]: w19735
+- **fists** ×1 (objects; L17) [suggest: appearance]: w1880
+- **crystalline bodies** ×1 (objects; L23) [suggest: appearance]: w36
+- **computational prison** ×1 (objects; L23): w5479
+- **feline grace** ×1 (objects; L29) [suggest: appearance]: w19666
+- **luminous markings** ×1 (objects; L29) [suggest: appearance]: w4545
+- **hybrid being** ×1 (objects; L33) [suggest: appearance; suggest: form]: w5838occ2
+- **four legs** ×1 (objects; L33) [suggest: appearance]: w296
+- **two arms** ×1 (objects; L33) [suggest: appearance]: w212
+- **energy** ×12 (objects; L49, L73, L109, L113, L233, L275 …) [suggest: material]: w375, w375occ2, w375occ3 …
+- **wings** ×3 (objects; L53, L79, L149) [suggest: appearance]: w4537, w4537occ2, w4537occ3
+- **massive hands** ×1 (objects; L75) [suggest: appearance]: w420occ2
+- **exotic matter** ×1 (objects; L75) [suggest: material]: w10516
+- **stone** ×4 (objects; L77, L147, L333, L372) [suggest: material]: w340, w340occ2, w340occ3 …
+- **impossible wings** ×1 (objects; L79) [suggest: appearance]: w802
+- **Zaron's true soul** ×1 (objects; L93): w8917occ3
+- **liquid starlight** ×1 (objects; L99) [suggest: material]: w33
+- **circle of clarity** ×1 (objects; L153): w5052occ2
+- **temporal signature** ×1 (objects; L177) [suggest: effect]: w133occ6
+- **crystallized time** ×1 (objects; L185) [suggest: effect]: w471occ4
+- **standing waves** ×1 (objects; L201) [suggest: effect]: w1529
+- **impossible sphere** ×1 (objects; L203): w802occ4
+- **temporal distortion** ×1 (objects; L297) [suggest: effect]: w133occ11
+- **Temporal Shredders** ×1 (objects; L309): w6535
+- **temporal chaos** ×1 (objects; L313) [suggest: effect]: w133occ13
+- **the Zaryonic pattern** ×2 (objects; L355, L426): w20occ289, w20occ350
+- **The Pattern** ×2 (objects; L357, L359): w10occ138, w10occ139
+- **Giant essences** ×1 (objects; L366): w1399occ12
+- **hybrid of creatures** ×1 (objects; L368) [suggest: appearance]: w5838occ6
+- **Temporal distortions** ×1 (objects; L384) [suggest: effect]: w6535occ2
+- **void energy** ×1 (objects; L402) [suggest: material]: w1123occ5
+
+## Other vocabulary (279)
+
+Grammar, abstract words and headings: kept, not classified.
+
+Reality ×2; force ×13; form ×26; node ×2; fighting ×5; warriors ×5; Water ×1; industrial fury ×1; past ×8; flesh ×5; corruption's removal ×1; something ×32; modifications ×1; artistic expression ×1; ground of Mars ×1; beings ×5; continental plates ×1; Tran's quest ×1; relative youth ×1; centuries ×1; swift and adaptable ×1; elders ×1; ponderous and certain ×1; presence ×9; Seeds ×1; dormant ×1; hostile ×4; eternal ×2; air ×9; forces ×26; attacks ×4; bonds ×5; joy ×5; battle scenarios ×1; hybrid energies ×1; cadre ×1; nuanced understanding ×1; power's proper application ×1; shifting ×6; battle would demand ×1; deployed ×4; army ×4; battlefield ×13; weeks ago ×1; masters of previous generations ×1; science and sorcery ×1; interfaced directly ×1; consciousness ×14; equations ×1; transformation ×12; smooth ×1; natural as breathing ×1; mobility ×1; supernatural precision ×1; animal instinct ×1; human strategy ×1; fire ×11; journey ×3; there ×10; piece ×4; patterns ×12; time ×16; awakened ×5; reality ×11; hybrid nature ×2; thought-form ×1; living harmony ×1; corruption ×15; walls ×8; soldiers ×7; void ×4; deployment patterns ×1; shifted ×6; Wind ×2; dimensions ×3; age ×4; malevolent intent ×2; aerodynamics ×1; entropy ×6; advantage ×5; voice ×17; essences ×3; fundamental forces ×1; tactical parameters ×1; Reinforcements ×1; specialized units ×1; units ×2; threats ×1; resonance ×9; fatal errors ×2; fragment ×7; orbit ×2; zones ×1; aged ×2; seconds ×3; defend ×1; Defensive positions ×1; body ×2; corrupted ×2; theoretical states ×1; geological patience ×1; lesser beings ×2; initialize ×1; complexity ×1; flicker ×1; probability paths ×1; events ×5; outcomes ×1; computational force ×1; deflected ×2; last second ×1; enemy soldier ×1; statistically ×1; Chaos theory ×1; weaponized ×1; surgical precision ×1; calculations ×3; mathematics ×2; probability ×3; clouded ×1; Two plus two ×1; reliably ×1; equaled ×1; four ×1; steal ×1; biological advantages ×1; Contact ×1; erupt ×1; amalgamation ×1; stolen power ×1; ground ×4; rebel ×1; Stones ×1; rudimentary consciousness ×1; attacked ×4; swallow ×1; connection ×5; earth ×2; liability ×1; element ×1; horrifically even ×1; stratagem ×1; unpredictable ×1; creativity ×1; true unity ×1; unity ×12; victory ×11; impossible ×10; side ×5; harmonics ×3; stellar core ×1; initial creation ×1; you ×27; reunified ×1; going back ×1; reborn ×2; moment ×8; profound transformation ×1; chaos ×9; essence ×1; streamed ×1; complete being ×1; bearer ×1; mortal ×3; achieved ×3; dominance ×2; synthesis ×7; declared ×4; tangible force ×1; scales ×5; story ×4; acquisition ×1; trial ×2; overcome ×2; choice ×15; fragmented ×6; present ×3; future ×6; love ×6; Something ×2; weapon impacts ×1; energy discharges ×1; dragon and phoenix ×1; eyes ×5; eye ×1; Mathematical certainty ×1; probability calculations ×1; chaos theory ×1; Asag's influence ×1; deep connection to geological forces ×1; Light sources ×1; defensive positions ×1; Giant's armor ×1; essence resonance ×1; physical senses ×1; magical resonances ×1; resonances ×2; probability clouds ×1; adaptation ×3; counter-adaptation ×1; Anunnaki occupation ×1; infrastructure ×1; routes ×1; brother ×2; struggling ×1; Queen's real plan ×1; enslaved ×1; shadows ×4; philosophy ×1; design ×7; physical force ×1; Moon Queen's spiritual state ×1; spacetime ×1; multiple versions ×1; possibilities ×2; chamber's geometry ×1; space between atoms ×1; spiritual training ×1; space ×4; crescents ×1; possibility ×4; conceptual stability ×1; harmonic pressure ×1; Echo Queen's smile ×1; shoulder ×1; solid ground ×1; targeting parameters ×1; unified consciousness ×3; Entropy ×3; infinite order ×1; predictable ×1; critical unmaking ×1; floors ×1; structural weakness ×1; corruption streams ×1; structural integrity ×1; Citadel's power ×1; circuit ×8; Love ×3; lullaby ×1; memory ×2; acceptance ×1; Allied strikes ×1; mathematics of warfare ×1; dark sun's anti-light ×1; paradoxes ×1; Pazuzu's winds ×1; energy circuit ×1; Moon Queen spirituality ×1; shadow-light duality ×1; The temporal fragments ×1; the execution pressure ×1; The execution ×1; information ×1; geography ×1; Igigi calculations ×1; living embodiment of change ×1; symphony of transformation ×1; Nephilim corruption ×1; balanced transformation ×1; designed perfection ×2; corruption circuit ×1; energy patterns ×1; linear time ×1; prepared positions ×1; Epilogue: The War to Come ×1; strategic positions ×1; probability matrices ×1; transformations ×1; corruption patterns ×1; signatures ×1; Anunnaki planning ×1; cosmic predator ×1; worlds ×1; adventure ×1; chapter 102-convergence on mars ×1; Enkialu ×1; Martian ×1; Deepens ×1

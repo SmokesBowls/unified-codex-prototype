@@ -1,0 +1,338 @@
+---
+chapter_number: '006'
+chapter: age_of_servitude/the_first_coming
+index_kind: objects
+source: book_02_age_of_servitude/006_the_first_coming.md
+source_sha256: caaa4eecd3f606b8a86a70a7b0fa8a3e46029f4fa18245e92791faba4f7c36ee
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · age_of_servitude/the_first_coming
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year 0** ×2 (lines 6, 113): age_of_servitude/the_first_coming#w2972, age_of_servitude/the_first_coming#w2972occ3
+- **scene meta** ×5 (lines 10, 61, 117, 174, 216): L10, L61, L117, L174, L216
+- **location** ×5 (lines 11, 62, 118, 175, 217): L11, L62, L118, L175, L217
+- **Crimson Citadel** ×4 (lines 11, 19, 51, 97) [capitalised mid-sentence]: L11, age_of_servitude/the_first_coming#w2984, age_of_servitude/the_first_coming#w2984occ2, age_of_servitude/the_first_coming#w2984occ3
+- **time** ×5 (lines 12, 63, 119, 176, 218): L12, L63, L119, L176, L218
+- **participants** ×5 (lines 13, 64, 120, 177, 219): L13, L64, L120, L177, L219
+- **Queen Eduhauana** ×5 (lines 13, 14, 17, 19, 258) [capitalised mid-sentence]: L13, L14, age_of_servitude/the_first_coming#w2978, age_of_servitude/the_first_coming#w2978occ2, age_of_servitude/the_first_coming#w2978occ4
+- **focus** ×5 (lines 14, 65, 121, 178, 220): L14, L65, L121, L178, L220
+- **resource extraction** ×4 (lines 14, 31, 244, 258): L14, age_of_servitude/the_first_coming#w3025, age_of_servitude/the_first_coming#w3025occ2, age_of_servitude/the_first_coming#w3025occ3
+- **Anunnaki** ×23 (lines 15, 17, 65, 99, 107, 134, 136, 138, 140, 144, 162, 190, 202, 206, 228, 230, 238, 242, 244, 248, 252, 254, 256) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: L15, age_of_servitude/the_first_coming#w2976, L65, age_of_servitude/the_first_coming#w2976occ7, age_of_servitude/the_first_coming#w2976occ8, age_of_servitude/the_first_coming#w2976occ9 …
+- **presentation** ×5 (lines 16, 67, 123, 180, 222): age_of_servitude/the_first_coming#w2463, age_of_servitude/the_first_coming#w2463occ2, age_of_servitude/the_first_coming#w2463occ3, age_of_servitude/the_first_coming#w2463occ4, age_of_servitude/the_first_coming#w2463occ5
+- **stone** ×8 (lines 19, 33, 37, 89, 107, 142, 184, 252) [variant of Stone]: age_of_servitude/the_first_coming#w340, age_of_servitude/the_first_coming#w340occ2, age_of_servitude/the_first_coming#w340occ3, age_of_servitude/the_first_coming#w340occ4, age_of_servitude/the_first_coming#w340occ5, age_of_servitude/the_first_coming#w340occ6 …
+- **observation aperture** ×2 (lines 19, 45): age_of_servitude/the_first_coming#w137, age_of_servitude/the_first_coming#w137occ2
+- **reality** ×2 (lines 21, 85): age_of_servitude/the_first_coming#w62, age_of_servitude/the_first_coming#w62occ2
+- **tactical consciousness** ×5 (lines 23, 33, 97, 177, 200): age_of_servitude/the_first_coming#w2992, age_of_servitude/the_first_coming#w2992occ2, age_of_servitude/the_first_coming#w2992occ3, L177, age_of_servitude/the_first_coming#w2992occ4
+- **consciousness** ×18 (lines 23, 33, 37, 89, 97, 103, 130, 138, 142, 160, 177, 186, 190, 200, 206, 242): age_of_servitude/the_first_coming#w30, age_of_servitude/the_first_coming#w30occ2, age_of_servitude/the_first_coming#w30occ3, age_of_servitude/the_first_coming#w30occ4, age_of_servitude/the_first_coming#w30occ6, age_of_servitude/the_first_coming#w30occ7 …
+- **geometric patterns** ×2 (lines 23, 89): age_of_servitude/the_first_coming#w1175, age_of_servitude/the_first_coming#w1175occ2
+- **species** ×9 (lines 23, 27, 33, 37, 73, 130, 206, 252): age_of_servitude/the_first_coming#w1944, age_of_servitude/the_first_coming#w1944occ2, age_of_servitude/the_first_coming#w1944occ3, age_of_servitude/the_first_coming#w1944occ4, age_of_servitude/the_first_coming#w1944occ5, age_of_servitude/the_first_coming#w1944occ6 …
+- **designation** ×3 (lines 25, 69, 232): age_of_servitude/the_first_coming#w3000, age_of_servitude/the_first_coming#w3000occ2, age_of_servitude/the_first_coming#w3000occ3
+- **mathematics** ×12 (lines 25, 29, 35, 107, 128, 150, 164, 166, 226, 240, 256) [variant of Mathematics]: age_of_servitude/the_first_coming#w2474, age_of_servitude/the_first_coming#w2474occ2, age_of_servitude/the_first_coming#w2474occ3, age_of_servitude/the_first_coming#w2474occ4, age_of_servitude/the_first_coming#w2474occ5, age_of_servitude/the_first_coming#w2474occ6 …
+- **golden skin** ×1 (lines 27): age_of_servitude/the_first_coming#w3008
+- **eyes** ×3 (lines 27, 73, 190): age_of_servitude/the_first_coming#w1180, age_of_servitude/the_first_coming#w1180occ2, age_of_servitude/the_first_coming#w1180occ3
+- **world** ×11 (lines 27, 29, 39, 140, 142, 154, 160, 246, 258): age_of_servitude/the_first_coming#w510, age_of_servitude/the_first_coming#w510occ2, age_of_servitude/the_first_coming#w510occ3, age_of_servitude/the_first_coming#w510occ4, age_of_servitude/the_first_coming#w510occ5, age_of_servitude/the_first_coming#w510occ6 …
+- **names** ×2 (lines 27, 69): age_of_servitude/the_first_coming#w3016, age_of_servitude/the_first_coming#w3016occ2
+- **probability matrices** ×3 (lines 31, 130, 202): age_of_servitude/the_first_coming#w85occ2, age_of_servitude/the_first_coming#w85occ4, age_of_servitude/the_first_coming#w85occ5
+- **population** ×7 (lines 33, 71, 95, 138, 158, 238): age_of_servitude/the_first_coming#w2713, age_of_servitude/the_first_coming#w2713occ2, age_of_servitude/the_first_coming#w2713occ3, age_of_servitude/the_first_coming#w2713occ4, age_of_servitude/the_first_coming#w2713occ5, age_of_servitude/the_first_coming#w2713occ6 …
+- **infrastructure** ×7 (lines 41, 79, 83, 99, 140, 244, 258): age_of_servitude/the_first_coming#w59, age_of_servitude/the_first_coming#w59occ2, age_of_servitude/the_first_coming#w59occ3, age_of_servitude/the_first_coming#w59occ4, age_of_servitude/the_first_coming#w59occ5, age_of_servitude/the_first_coming#w59occ6 …
+- **workforce** ×7 (lines 41, 95, 120, 121, 200, 232, 238): age_of_servitude/the_first_coming#w3079, age_of_servitude/the_first_coming#w3079occ2, L120, L121, age_of_servitude/the_first_coming#w3079occ4, age_of_servitude/the_first_coming#w3079occ5 …
+- **Overseer Council** ×1 (lines 43) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w3087
+- **ground** ×3 (lines 43, 79, 87): age_of_servitude/the_first_coming#w196, age_of_servitude/the_first_coming#w196occ3, age_of_servitude/the_first_coming#w196occ4
+- **Igigi** ×21 (lines 43, 87, 95, 121, 124, 130, 134, 136, 138, 146, 150, 152, 156, 160, 179, 190, 200, 202, 206, 228) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w3093, age_of_servitude/the_first_coming#w3093occ4, age_of_servitude/the_first_coming#w3093occ5, age_of_servitude/the_first_coming#w3093occ6, L121, age_of_servitude/the_first_coming#w3093occ8 …
+- **Reptilian genesis** ×4 (lines 43, 71, 87, 103): age_of_servitude/the_first_coming#w3095, age_of_servitude/the_first_coming#w3095occ3, age_of_servitude/the_first_coming#w3095occ5, age_of_servitude/the_first_coming#w3095occ7
+- **facilities** ×13 (lines 43, 65, 71, 83, 95, 99, 121, 158, 220, 228, 248, 258): age_of_servitude/the_first_coming#w3097, L65, age_of_servitude/the_first_coming#w3097occ2, age_of_servitude/the_first_coming#w3097occ3, age_of_servitude/the_first_coming#w3097occ4, age_of_servitude/the_first_coming#w3097occ5 …
+- **indigenous biologicals** ×10 (lines 45, 79, 99, 107, 109, 146, 190, 198, 256, 262): age_of_servitude/the_first_coming#w3065occ2, age_of_servitude/the_first_coming#w3065occ4, age_of_servitude/the_first_coming#w3065occ8, age_of_servitude/the_first_coming#w3065occ9, age_of_servitude/the_first_coming#w3065occ10, age_of_servitude/the_first_coming#w3065occ11 …
+- **monitor** ×2 (lines 47, 97): age_of_servitude/the_first_coming#w674, age_of_servitude/the_first_coming#w674occ2
+- **violence** ×3 (lines 49, 190, 202): age_of_servitude/the_first_coming#w3107, age_of_servitude/the_first_coming#w3107occ2, age_of_servitude/the_first_coming#w3107occ3
+- **orbital position** ×2 (lines 51, 258): age_of_servitude/the_first_coming#w2977occ5, age_of_servitude/the_first_coming#w2977occ6
+- **primitive perception** ×2 (lines 51, 79): age_of_servitude/the_first_coming#w1973occ4, age_of_servitude/the_first_coming#w1973occ5
+- **manufacturing systems** ×1 (lines 51): age_of_servitude/the_first_coming#w3090occ2
+- **Transport pods** ×1 (lines 51) [variant of transport pods]: age_of_servitude/the_first_coming#w3115
+- **atmospheric entry** ×2 (lines 51, 121): age_of_servitude/the_first_coming#w3117, L121
+- **genesis chambers** ×4 (lines 51, 65, 87, 204) [variant of Genesis chambers]: age_of_servitude/the_first_coming#w3096occ2, L65, age_of_servitude/the_first_coming#w3096occ5, age_of_servitude/the_first_coming#w3096occ8
+- **Reptilian embryos** ×2 (lines 51, 93): age_of_servitude/the_first_coming#w3095occ2, age_of_servitude/the_first_coming#w3095occ6
+- **crystalline wombs** ×3 (lines 51, 93, 196): age_of_servitude/the_first_coming#w36occ2, age_of_servitude/the_first_coming#w36occ3, age_of_servitude/the_first_coming#w36occ4
+- **processed Earth biology** ×1 (lines 51): age_of_servitude/the_first_coming#w3110occ2
+- **Year 0, Month 2, Day 15** ×1 (lines 57): age_of_servitude/the_first_coming#w2972occ2
+- **manufacturing complex foundation** ×1 (lines 59): L59
+- **Landing Site Gamma** ×6 (lines 62, 118, 121, 122, 175, 217) [capitalised mid-sentence]: L62, L118, L121, L122, L175, L217
+- **Overseer Marduk** ×2 (lines 64, 69) [capitalised mid-sentence]: L64, age_of_servitude/the_first_coming#w3087occ2
+- **Enlil** ×3 (lines 64, 75, 79) [capitalised mid-sentence]: L64, age_of_servitude/the_first_coming#w3150, age_of_servitude/the_first_coming#w3150occ2
+- **Ninurta** ×10 (lines 64, 75, 177, 178, 182, 188, 192, 196, 200, 204) [capitalised mid-sentence]: L64, age_of_servitude/the_first_coming#w3151, L177, L178, age_of_servitude/the_first_coming#w3151occ2, age_of_servitude/the_first_coming#w3151occ3 …
+- **Ishkur** ×2 (lines 64, 75) [capitalised mid-sentence]: L64, age_of_servitude/the_first_coming#w3152
+- **applied physics** ×2 (lines 65, 79): L65, age_of_servitude/the_first_coming#w2476
+- **bedrock** ×2 (lines 65, 144) [variant of Bedrock]: L65, age_of_servitude/the_first_coming#w350
+- **primary manufacturing complex** ×2 (lines 65, 69): L65, age_of_servitude/the_first_coming#w948occ4
+- **manufacturing complex** ×6 (lines 65, 69, 89, 152, 160, 200) [variant of Manufacturing complex]: L65, age_of_servitude/the_first_coming#w3090occ3, age_of_servitude/the_first_coming#w3090occ4, age_of_servitude/the_first_coming#w3090occ5, age_of_servitude/the_first_coming#w3090occ6, age_of_servitude/the_first_coming#w3090occ7
+- **breeding facilities** ×7 (lines 65, 71, 121, 158, 220, 228, 258) [variant of Breeding facilities, variant of Breeding Facilities]: L65, age_of_servitude/the_first_coming#w3126, L121, age_of_servitude/the_first_coming#w3126occ5, L220, age_of_servitude/the_first_coming#w3126occ6 …
+- **command centers** ×1 (lines 65) [variant of Command centers]: L65
+- **orbital invasion directive** ×1 (lines 66): L66
+- **undecided** ×3 (lines 67, 180, 222): age_of_servitude/the_first_coming#w2464, age_of_servitude/the_first_coming#w2464occ2, age_of_servitude/the_first_coming#w2464occ3
+- **site** ×1 (lines 71): age_of_servitude/the_first_coming#w1260
+- **indigenous population concentrations** ×1 (lines 71): age_of_servitude/the_first_coming#w3065occ3
+- **mineral deposits** ×1 (lines 71): age_of_servitude/the_first_coming#w436
+- **water sources** ×1 (lines 71): age_of_servitude/the_first_coming#w571occ2
+- **Igigi breeding facilities** ×1 (lines 71): age_of_servitude/the_first_coming#w3093occ2
+- **Defensible terrain** ×1 (lines 71): age_of_servitude/the_first_coming#w3127
+- **Anunnaki overseers** ×6 (lines 73, 97, 120, 156, 219, 258): age_of_servitude/the_first_coming#w2976occ2, age_of_servitude/the_first_coming#w2976occ6, L120, age_of_servitude/the_first_coming#w2976occ14, L219, age_of_servitude/the_first_coming#w2976occ29
+- **overseers** ×8 (lines 73, 75, 85, 97, 120, 156, 219, 258): age_of_servitude/the_first_coming#w3131, age_of_servitude/the_first_coming#w3131occ2, age_of_servitude/the_first_coming#w3131occ3, age_of_servitude/the_first_coming#w3131occ4, L120, age_of_servitude/the_first_coming#w3131occ5 …
+- **golden-skinned perfection** ×1 (lines 73): age_of_servitude/the_first_coming#w3008occ2
+- **features** ×1 (lines 73): age_of_servitude/the_first_coming#w3133
+- **terrible beauty** ×2 (lines 73, 160): age_of_servitude/the_first_coming#w2697occ2, age_of_servitude/the_first_coming#w2697occ4
+- **absolute authority** ×1 (lines 73): age_of_servitude/the_first_coming#w972
+- **cold fire** ×1 (lines 73): age_of_servitude/the_first_coming#w2268
+- **suns** ×1 (lines 73): age_of_servitude/the_first_coming#w3136
+- **eons** ×1 (lines 73): age_of_servitude/the_first_coming#w3137
+- **clothing** ×1 (lines 73): age_of_servitude/the_first_coming#w3140
+- **conceits** ×1 (lines 73): age_of_servitude/the_first_coming#w3142
+- **shame** ×1 (lines 73): age_of_servitude/the_first_coming#w3143
+- **cold** ×2 (lines 73, 248): age_of_servitude/the_first_coming#w2268occ2, age_of_servitude/the_first_coming#w2268occ3
+- **body** ×2 (lines 73, 184): age_of_servitude/the_first_coming#w565, age_of_servitude/the_first_coming#w565occ2
+- **weapon** ×1 (lines 73): age_of_servitude/the_first_coming#w3144
+- **tool** ×2 (lines 73, 192): age_of_servitude/the_first_coming#w3145, age_of_servitude/the_first_coming#w3145occ2
+- **statement** ×1 (lines 73): age_of_servitude/the_first_coming#w3146
+- **genetic supremacy** ×1 (lines 73): age_of_servitude/the_first_coming#w3014occ2
+- **ornamentation** ×1 (lines 73): age_of_servitude/the_first_coming#w3148
+- **ground operations** ×1 (lines 75): age_of_servitude/the_first_coming#w196occ2
+- **extraction operations** ×1 (lines 75): age_of_servitude/the_first_coming#w3026occ5
+- **worlds** ×2 (lines 75, 95): age_of_servitude/the_first_coming#w3155, age_of_servitude/the_first_coming#w3155occ2
+- **genetic engineering** ×1 (lines 75): age_of_servitude/the_first_coming#w3014occ3
+- **practice** ×1 (lines 75): age_of_servitude/the_first_coming#w3156
+- **Foundation assessment** ×1 (lines 77): age_of_servitude/the_first_coming#w2805
+- **consciousness-touch** ×2 (lines 79, 192): age_of_servitude/the_first_coming#w30occ5, age_of_servitude/the_first_coming#w30occ15
+- **magic** ×1 (lines 79): age_of_servitude/the_first_coming#w288
+- **divine power** ×1 (lines 79): age_of_servitude/the_first_coming#w3158
+- **Bedrock** ×1 (lines 81) [variant of bedrock]: age_of_servitude/the_first_coming#w3159
+- **Vrill-flow** ×1 (lines 81): age_of_servitude/the_first_coming#w1072
+- **energy extraction** ×1 (lines 81): age_of_servitude/the_first_coming#w375occ2
+- **Geological composition** ×1 (lines 81): age_of_servitude/the_first_coming#w3162
+- **Reptilian genesis requirements** ×1 (lines 81): age_of_servitude/the_first_coming#w3095occ4
+- **indigenous presence** ×1 (lines 81): age_of_servitude/the_first_coming#w3065occ5
+- **Atmospheric composition** ×1 (lines 81): age_of_servitude/the_first_coming#w171
+- **acceptable parameters** ×3 (lines 81, 103, 186): age_of_servitude/the_first_coming#w3166, age_of_servitude/the_first_coming#w3166occ2, age_of_servitude/the_first_coming#w3166occ3
+- **Igigi habitation** ×1 (lines 81): age_of_servitude/the_first_coming#w3093occ3
+- **Phase One construction** ×1 (lines 83): age_of_servitude/the_first_coming#w2969occ2
+- **Manufacturing facilities** ×1 (lines 83): age_of_servitude/the_first_coming#w3169
+- **Worker deployment** ×1 (lines 83): age_of_servitude/the_first_coming#w3170
+- **Network infrastructure** ×1 (lines 83) [variant of network infrastructure]: age_of_servitude/the_first_coming#w3171
+- **hands** ×1 (lines 85): age_of_servitude/the_first_coming#w570
+- **Anunnaki will** ×1 (lines 85): age_of_servitude/the_first_coming#w2976occ3
+- **move** ×1 (lines 87): age_of_servitude/the_first_coming#w578
+- **reorganized** ×1 (lines 87): age_of_servitude/the_first_coming#w3172
+- **Stone** ×2 (lines 87, 154) [variant of stone]: age_of_servitude/the_first_coming#w2395, age_of_servitude/the_first_coming#w2395occ2
+- **liquid** ×1 (lines 87): age_of_servitude/the_first_coming#w33
+- **foundations** ×1 (lines 87): age_of_servitude/the_first_coming#w2611
+- **structures** ×2 (lines 87, 89): age_of_servitude/the_first_coming#w779, age_of_servitude/the_first_coming#w779occ2
+- **skeleton** ×1 (lines 89): age_of_servitude/the_first_coming#w1188
+- **functional** ×1 (lines 89): age_of_servitude/the_first_coming#w3179
+- **Massive structures** ×1 (lines 89): age_of_servitude/the_first_coming#w455
+- **processed minerals** ×1 (lines 89): age_of_servitude/the_first_coming#w3110occ4
+- **surfaces** ×1 (lines 89): age_of_servitude/the_first_coming#w1380
+- **vrill-energy** ×1 (lines 89): age_of_servitude/the_first_coming#w92occ7
+- **Anunnaki consciousness-touch** ×1 (lines 89): age_of_servitude/the_first_coming#w2976occ4
+- **Genesis chambers** ×1 (lines 93) [variant of genesis chambers]: age_of_servitude/the_first_coming#w3182
+- **genetic code** ×1 (lines 93): age_of_servitude/the_first_coming#w3014occ4
+- **Earth's indigenous reptiles** ×1 (lines 93): age_of_servitude/the_first_coming#w116occ2
+- **Anunnaki modifications** ×1 (lines 93): age_of_servitude/the_first_coming#w2976occ5
+- **obedience** ×4 (lines 93, 156, 186, 192): age_of_servitude/the_first_coming#w3194, age_of_servitude/the_first_coming#w3194occ2, age_of_servitude/the_first_coming#w3194occ3, age_of_servitude/the_first_coming#w3194occ4
+- **Breeding facilities** ×1 (lines 95) [variant of breeding facilities, variant of Breeding Facilities]: age_of_servitude/the_first_coming#w3195
+- **vast chambers** ×1 (lines 95): age_of_servitude/the_first_coming#w2181occ2
+- **genetic diversity** ×3 (lines 95, 136, 238): age_of_servitude/the_first_coming#w3014occ5, age_of_servitude/the_first_coming#w3014occ6, age_of_servitude/the_first_coming#w3014occ11
+- **degradation** ×1 (lines 95): age_of_servitude/the_first_coming#w3202
+- **occupation timeline** ×1 (lines 95): age_of_servitude/the_first_coming#w3203
+- **Command centers** ×1 (lines 97) [variant of command centers]: age_of_servitude/the_first_coming#w3205
+- **spaces** ×2 (lines 97, 228): age_of_servitude/the_first_coming#w21, age_of_servitude/the_first_coming#w21occ2
+- **coordinate operations** ×1 (lines 97): age_of_servitude/the_first_coming#w2818
+- **interface** ×1 (lines 97): age_of_servitude/the_first_coming#w3206
+- **construction progress** ×1 (lines 97): age_of_servitude/the_first_coming#w2668occ6
+- **indigenous biological activities** ×1 (lines 97): age_of_servitude/the_first_coming#w3065occ7
+- **vrill-extraction infrastructure** ×1 (lines 99): age_of_servitude/the_first_coming#w92occ8
+- **energy harvesting** ×1 (lines 99): age_of_servitude/the_first_coming#w375occ4
+- **Manufacturing complex** ×1 (lines 101) [variant of manufacturing complex]: age_of_servitude/the_first_coming#w3169occ2
+- **workforce deployment** ×1 (lines 101): age_of_servitude/the_first_coming#w3079occ3
+- **Igigi transport vessels** ×1 (lines 103): age_of_servitude/the_first_coming#w3093occ7
+- **arrival** ×2 (lines 103, 179): age_of_servitude/the_first_coming#w1369, L179
+- **embryonic development** ×1 (lines 103): age_of_servitude/the_first_coming#w3215
+- **generation** ×5 (lines 103, 177, 196, 200): age_of_servitude/the_first_coming#w3217, L177, age_of_servitude/the_first_coming#w3217occ2, age_of_servitude/the_first_coming#w3217occ3, age_of_servitude/the_first_coming#w3217occ4
+- **maturation** ×3 (lines 103, 172, 196): age_of_servitude/the_first_coming#w3218, L172, age_of_servitude/the_first_coming#w3218occ2
+- **scales** ×2 (lines 107, 184): age_of_servitude/the_first_coming#w3225, age_of_servitude/the_first_coming#w3225occ2
+- **place** ×1 (lines 109): age_of_servitude/the_first_coming#w2711
+- **natural order** ×1 (lines 109): age_of_servitude/the_first_coming#w1888
+- **Month 3** ×1 (lines 113) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w2974occ3
+- **Day 21** ×1 (lines 113) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w1841occ3
+- **scene 006.3** ×2 (lines 115, 179): L115, L179
+- **igigi transport descent** ×1 (lines 115): L115
+- **Igigi Transport Vessel** ×1 (lines 118) [capitalised mid-sentence]: L118
+- **Pazuzu** ×15 (lines 120, 121, 126, 134, 138, 144, 150, 154, 160, 219, 220, 232, 242, 246, 256) [capitalised mid-sentence]: L120, L121, age_of_servitude/the_first_coming#w3236, age_of_servitude/the_first_coming#w3236occ2, age_of_servitude/the_first_coming#w3236occ3, age_of_servitude/the_first_coming#w3236occ4 …
+- **Ishara** ×14 (lines 120, 121, 132, 142, 148, 219, 220, 224, 234, 244, 248, 254, 256) [capitalised mid-sentence]: L120, L121, age_of_servitude/the_first_coming#w3253, age_of_servitude/the_first_coming#w3253occ2, age_of_servitude/the_first_coming#w3253occ3, L219 …
+- **Igigi workforce** ×2 (lines 120, 232): L120, age_of_servitude/the_first_coming#w3093occ23
+- **transport pods** ×1 (lines 121) [variant of Transport pods]: L121
+- **touchdown** ×1 (lines 121): L121
+- **enslaved Igigi workforce** ×1 (lines 121): L121
+- **transport pod** ×3 (lines 126, 136, 152): age_of_servitude/the_first_coming#w3094occ3, age_of_servitude/the_first_coming#w3094occ4, age_of_servitude/the_first_coming#w3094occ5
+- **bio-lumuminescent skin** ×1 (lines 132): age_of_servitude/the_first_coming#w3034occ2
+- **natives** ×2 (lines 148, 252): age_of_servitude/the_first_coming#w3290, age_of_servitude/the_first_coming#w3290occ2
+- **resistance** ×4 (lines 160, 192, 252): age_of_servitude/the_first_coming#w1246, age_of_servitude/the_first_coming#w1246occ2, age_of_servitude/the_first_coming#w1246occ3, age_of_servitude/the_first_coming#w1246occ4
+- **probabilities** ×4 (lines 162, 220, 248): age_of_servitude/the_first_coming#w3326, age_of_servitude/the_first_coming#w3326occ2, L220, age_of_servitude/the_first_coming#w3326occ3
+- **rebellion** ×2 (lines 162, 220): age_of_servitude/the_first_coming#w3327, L220
+- **scene 006.4** ×2 (lines 172, 221): L172, L221
+- **Genesis Chamber Complex** ×1 (lines 175) [capitalised mid-sentence]: L175
+- **reverse-articulated legs** ×1 (lines 184): age_of_servitude/the_first_coming#w3336
+- **deep green** ×1 (lines 184): age_of_servitude/the_first_coming#w494occ5
+- **mottled brown** ×1 (lines 184): age_of_servitude/the_first_coming#w1381
+- **Claws** ×1 (lines 184): age_of_servitude/the_first_coming#w3339
+- **powerful limbs** ×1 (lines 184): age_of_servitude/the_first_coming#w3341
+- **ridge of bone** ×1 (lines 184): age_of_servitude/the_first_coming#w3342
+- **elongated skull** ×1 (lines 184): age_of_servitude/the_first_coming#w3237occ3
+- **enlarged cranial cavity** ×1 (lines 184): age_of_servitude/the_first_coming#w3345
+- **neural tissue** ×1 (lines 184): age_of_servitude/the_first_coming#w1037
+- **problem-solving** ×1 (lines 184): age_of_servitude/the_first_coming#w3348
+- **command-following** ×1 (lines 184): age_of_servitude/the_first_coming#w892occ3
+- **genetic modifications** ×2 (lines 186, 204): age_of_servitude/the_first_coming#w3014occ7, age_of_servitude/the_first_coming#w3014occ9
+- **absolute obedience** ×1 (lines 186): age_of_servitude/the_first_coming#w972occ3
+- **Anunnaki consciousness-commands** ×1 (lines 186): age_of_servitude/the_first_coming#w2976occ16
+- **functioning** ×1 (lines 186): age_of_servitude/the_first_coming#w3352
+- **Cognitive assessment** ×1 (lines 188): age_of_servitude/the_first_coming#w3353
+- **Reptilian's eyes** ×1 (lines 190): age_of_servitude/the_first_coming#w3095occ9
+- **vertical slits** ×1 (lines 190): age_of_servitude/the_first_coming#w2486
+- **multiple wavelengths** ×1 (lines 190): age_of_servitude/the_first_coming#w1860occ2
+- **orders** ×2 (lines 190, 202): age_of_servitude/the_first_coming#w3358, age_of_servitude/the_first_coming#w3358occ2
+- **Command structure integration** ×1 (lines 192): age_of_servitude/the_first_coming#w3205occ2
+- **neural pathways** ×1 (lines 192): age_of_servitude/the_first_coming#w1037occ2
+- **genetically-mandated obedience** ×1 (lines 192): age_of_servitude/the_first_coming#w3361
+- **perfect tool** ×1 (lines 192): age_of_servitude/the_first_coming#w585occ3
+- **Perfect** ×1 (lines 194): age_of_servitude/the_first_coming#w3364
+- **genesis chamber** ×1 (lines 196): age_of_servitude/the_first_coming#w3096occ7
+- **Reptilians** ×4 (lines 196, 198, 202, 206) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w3366, age_of_servitude/the_first_coming#w3366occ2, age_of_servitude/the_first_coming#w3366occ3, age_of_servitude/the_first_coming#w3366occ4
+- **genetic templates** ×1 (lines 196): age_of_servitude/the_first_coming#w3014occ8
+- **performance data** ×1 (lines 196): age_of_servitude/the_first_coming#w3371
+- **Year Two** ×1 (lines 198) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w2972occ5
+- **Year Five** ×1 (lines 198) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w2972occ6
+- **containment operations** ×1 (lines 198): age_of_servitude/the_first_coming#w3056occ3
+- **patrol routes** ×2 (lines 200, 258): age_of_servitude/the_first_coming#w3376, age_of_servitude/the_first_coming#w3376occ2
+- **combat protocols** ×1 (lines 200): age_of_servitude/the_first_coming#w3380
+- **genetically-enhanced instincts** ×1 (lines 202): age_of_servitude/the_first_coming#w3361occ2
+- **units** ×1 (lines 202): age_of_servitude/the_first_coming#w3385
+- **consciousness-touch techniques** ×1 (lines 202): age_of_servitude/the_first_coming#w30occ17
+- **march** ×1 (lines 204): age_of_servitude/the_first_coming#w3392
+- **Earth reptiles** ×1 (lines 206): age_of_servitude/the_first_coming#w116occ4
+- **genetic material** ×1 (lines 206): age_of_servitude/the_first_coming#w3014occ10
+- **project** ×1 (lines 206): age_of_servitude/the_first_coming#w2547
+- **Year 2** ×1 (lines 212) [variant of year 2]: age_of_servitude/the_first_coming#w2972occ7
+- **Month 4** ×1 (lines 212) [capitalised mid-sentence, variant of month 4]: age_of_servitude/the_first_coming#w2974occ5
+- **Day 12** ×1 (lines 212) [capitalised mid-sentence, variant of day 12]: age_of_servitude/the_first_coming#w1841occ5
+- **scene 006.5** ×1 (lines 214): L214
+- **birth of layla and needle targeting** ×1 (lines 214): L214
+- **Breeding Facilities** ×1 (lines 217) [capitalised mid-sentence, variant of breeding facilities, variant of Breeding facilities]: L217
+- **year 2** ×1 (lines 218) [variant of Year 2]: L218
+- **month 4** ×1 (lines 218) [variant of Month 4]: L218
+- **day 12** ×1 (lines 218) [variant of Day 12]: L218
+- **newborn Layla** ×1 (lines 219): L219
+- **Layla** ×4 (lines 219, 220, 254, 256) [capitalised mid-sentence]: L219, L220, age_of_servitude/the_first_coming#w3466, age_of_servitude/the_first_coming#w3466occ2
+- **Reptilian guards** ×2 (lines 219, 258): L219, age_of_servitude/the_first_coming#w3095occ11
+- **Needle convergence sites** ×1 (lines 220): L220
+- **chapter 007** ×1 (lines 221): L221
+- **newborn** ×2 (lines 224, 254): age_of_servitude/the_first_coming#w3409, age_of_servitude/the_first_coming#w3409occ2
+- **freedom** ×2 (lines 224, 256): age_of_servitude/the_first_coming#w3413, age_of_servitude/the_first_coming#w3413occ2
+- **Clean** ×1 (lines 228): age_of_servitude/the_first_coming#w3414
+- **Well-maintained** ×1 (lines 228): age_of_servitude/the_first_coming#w3415
+- **medical care** ×1 (lines 228): age_of_servitude/the_first_coming#w3422
+- **disease** ×1 (lines 228): age_of_servitude/the_first_coming#w3425
+- **population numbers** ×1 (lines 228): age_of_servitude/the_first_coming#w2713occ7
+- **breeding animals** ×1 (lines 230): age_of_servitude/the_first_coming#w3126occ7
+- **leader** ×1 (lines 232): age_of_servitude/the_first_coming#w3430
+- **official designation** ×1 (lines 232): age_of_servitude/the_first_coming#w3431
+- **quiet authority** ×1 (lines 232): age_of_servitude/the_first_coming#w1783
+- **age** ×1 (lines 232): age_of_servitude/the_first_coming#w2859
+- **wisdom** ×1 (lines 232): age_of_servitude/the_first_coming#w3432
+- **bioluminescent patterns** ×1 (lines 234): age_of_servitude/the_first_coming#w1720
+- **exhaustion** ×1 (lines 234): age_of_servitude/the_first_coming#w1736
+- **breeding chambers** ×1 (lines 238): age_of_servitude/the_first_coming#w3126occ8
+- **Igigi families** ×1 (lines 238): age_of_servitude/the_first_coming#w3093occ24
+- **reproduction** ×1 (lines 238) [variant of Reproduction]: age_of_servitude/the_first_coming#w3436
+- **Pairs** ×1 (lines 238): age_of_servitude/the_first_coming#w3438
+- **compatibility matrices** ×1 (lines 238): age_of_servitude/the_first_coming#w3439
+- **Reproduction** ×1 (lines 238) [variant of reproduction]: age_of_servitude/the_first_coming#w3440
+- **labor requirements** ×1 (lines 238): age_of_servitude/the_first_coming#w3192occ4
+- **Love** ×1 (lines 240): age_of_servitude/the_first_coming#w3442
+- **Needle Points** ×1 (lines 242): age_of_servitude/the_first_coming#w3448
+- **Convergence Locations** ×1 (lines 242): age_of_servitude/the_first_coming#w3449
+- **networks** ×1 (lines 244): age_of_servitude/the_first_coming#w37
+- **controlling conquered populations** ×1 (lines 244): age_of_servitude/the_first_coming#w3451
+- **monuments** ×1 (lines 244): age_of_servitude/the_first_coming#w2299
+- **Something** ×2 (lines 246): age_of_servitude/the_first_coming#w392, age_of_servitude/the_first_coming#w392occ2
+- **planetary vrill-signatures** ×1 (lines 248): age_of_servitude/the_first_coming#w103occ2
+- **Will** ×1 (lines 250): age_of_servitude/the_first_coming#w2409
+- **Mathematics** ×1 (lines 252) [variant of mathematics]: age_of_servitude/the_first_coming#w3456
+- **daughter** ×1 (lines 254): age_of_servitude/the_first_coming#w3462
+- **ancient word** ×1 (lines 254): age_of_servitude/the_first_coming#w821occ2
+- **language** ×1 (lines 254): age_of_servitude/the_first_coming#w645
+- **darkness** ×1 (lines 254): age_of_servitude/the_first_coming#w1694
+- **dawn** ×1 (lines 254): age_of_servitude/the_first_coming#w1674
+- **construction timelines** ×1 (lines 258): age_of_servitude/the_first_coming#w2668occ8
+- **network infrastructure** ×1 (lines 258) [variant of Network infrastructure]: age_of_servitude/the_first_coming#w2800occ3
+- **harvest** ×1 (lines 260): age_of_servitude/the_first_coming#w2952
+- **Garden** ×1 (lines 262) [capitalised mid-sentence]: age_of_servitude/the_first_coming#w1677
+
+## Not found in the cited line (kept for review)
+
+- L21: Queen Eduhauana
+- L25: orbital operations
+- L29: alien sun
+- L31: Queen Eduhauana
+- L35: Queen Eduhauana
+- L37: tactical consciousness
+- L39: Queen Eduhauana
+- L41: Queen Eduhauana
+- L45: Queen Eduhauana
+- L47: tactical consciousness
+- L49: Queen Eduhauana
+- L53: Crimson Citadel
+- L63: Northern Continental Mass
+- L87: processed minerals
+- L87: surfaces
+- L87: geometric patterns
+- L87: vrill-energy
+- L87: Anunnaki consciousness-touch
+- L91: manufacturing complex
+- L105: indigenous biologicals
+- L105: massive stone-entities
+- L105: luminescent forms
+- L105: civilization
+- L105: continents
+- L111: 
+- L134: consciousness
+- L138: transport pod
+- L140: transport pod
+- L144: consciousness
+- L154: transport pod
+- L162: manufacturing complex
+- L176: Landing Site Gamma
+- L178: first-generation Reptilian warrior
+- L180: Overseer Ninurta
+- L182: Overseer Nin, biological engineering
+- L208: Earth reptiles
+- L208: Igigi
+- L208: slave labor
+- L210: 
+- L221: Year 2
+- L221: Month 4
+- L221: Day 12
+- L224: bioluminescent patterns
+- L230: livestock
+- L230: yields
+- L236: Pazuzu
+- L246: Anunnaki
+- L246: mathematical mind
+- L246: probabilities
+- L246: trajectories
+- L246: equations
+- L252: probability
+- L256: mathematical mind

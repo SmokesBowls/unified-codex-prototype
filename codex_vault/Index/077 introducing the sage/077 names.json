@@ -1,0 +1,667 @@
+{
+ "chapter": "lessons_of_inheritance/introducing_the_sage",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.char.mika": {
+   "title": "Mika",
+   "group": "Characters",
+   "note": "Characters/Mika",
+   "occurrences": [
+    {
+     "occ": "w7362",
+     "line": 6,
+     "start": 146,
+     "end": 150,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ2",
+     "line": 14,
+     "start": 1278,
+     "end": 1282,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ3",
+     "line": 18,
+     "start": 1714,
+     "end": 1718,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ4",
+     "line": 22,
+     "start": 2021,
+     "end": 2025,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ5",
+     "line": 61,
+     "start": 6774,
+     "end": 6778,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ6",
+     "line": 71,
+     "start": 7896,
+     "end": 7900,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ7",
+     "line": 127,
+     "start": 14624,
+     "end": 14628,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ8",
+     "line": 129,
+     "start": 14931,
+     "end": 14935,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ9",
+     "line": 131,
+     "start": 15158,
+     "end": 15162,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ10",
+     "line": 133,
+     "start": 15452,
+     "end": 15456,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ11",
+     "line": 135,
+     "start": 15678,
+     "end": 15682,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ12",
+     "line": 137,
+     "start": 16050,
+     "end": 16054,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ13",
+     "line": 139,
+     "start": 16587,
+     "end": 16591,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ14",
+     "line": 179,
+     "start": 20960,
+     "end": 20964,
+     "text": "Mika"
+    },
+    {
+     "occ": "w7362occ15",
+     "line": 183,
+     "start": 21405,
+     "end": 21409,
+     "text": "Mika"
+    }
+   ],
+   "surfaces": {
+    "Mika": 15
+   }
+  },
+  "proposed.char.the_five": {
+   "title": "The Five",
+   "group": "Characters",
+   "note": "Characters/The Five",
+   "occurrences": [
+    {
+     "occ": "w10occ13",
+     "line": 38,
+     "start": 4159,
+     "end": 4167,
+     "text": "The Five"
+    },
+    {
+     "occ": "w10occ22",
+     "line": 59,
+     "start": 6650,
+     "end": 6658,
+     "text": "The Five"
+    },
+    {
+     "occ": "w10occ38",
+     "line": 125,
+     "start": 14501,
+     "end": 14509,
+     "text": "The Five"
+    },
+    {
+     "occ": "w10occ47",
+     "line": 177,
+     "start": 20829,
+     "end": 20837,
+     "text": "The Five"
+    },
+    {
+     "occ": "w10occ50",
+     "line": 189,
+     "start": 22272,
+     "end": 22280,
+     "text": "The Five"
+    }
+   ],
+   "surfaces": {
+    "The Five": 5
+   }
+  },
+  "proposed.loc.earth": {
+   "title": "Earth",
+   "group": "Locations",
+   "note": "Locations/Earth",
+   "occurrences": [
+    {
+     "occ": "w116",
+     "line": 73,
+     "start": 8273,
+     "end": 8278,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ2",
+     "line": 79,
+     "start": 8993,
+     "end": 8998,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ3",
+     "line": 107,
+     "start": 12320,
+     "end": 12325,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ4",
+     "line": 109,
+     "start": 12558,
+     "end": 12563,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ5",
+     "line": 119,
+     "start": 14090,
+     "end": 14095,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ6",
+     "line": 129,
+     "start": 14976,
+     "end": 14981,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ7",
+     "line": 149,
+     "start": 18014,
+     "end": 18019,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ8",
+     "line": 159,
+     "start": 19087,
+     "end": 19092,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ9",
+     "line": 169,
+     "start": 20148,
+     "end": 20153,
+     "text": "Earth"
+    }
+   ],
+   "surfaces": {
+    "Earth": 9
+   }
+  }
+ },
+ "candidates": {
+  "Zephyr": [
+   {
+    "occ": "w5480",
+    "line": 32,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ2",
+    "line": 36,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ3",
+    "line": 42,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ4",
+    "line": 48,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ5",
+    "line": 50,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ6",
+    "line": 52,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ7",
+    "line": 65,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ8",
+    "line": 73,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ9",
+    "line": 77,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ10",
+    "line": 81,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ11",
+    "line": 89,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ12",
+    "line": 93,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ13",
+    "line": 97,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ14",
+    "line": 101,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ15",
+    "line": 107,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ16",
+    "line": 113,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ17",
+    "line": 117,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ18",
+    "line": 119,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ19",
+    "line": 141,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ20",
+    "line": 147,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ21",
+    "line": 155,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ22",
+    "line": 161,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ23",
+    "line": 171,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ24",
+    "line": 177,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ25",
+    "line": 181,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ26",
+    "line": 185,
+    "sentence_initial": true
+   }
+  ],
+  "Isla": [
+   {
+    "occ": "w17249",
+    "line": 6,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ2",
+    "line": 6,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ3",
+    "line": 8,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ4",
+    "line": 28,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ5",
+    "line": 42,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ6",
+    "line": 48,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ7",
+    "line": 48,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ8",
+    "line": 50,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ9",
+    "line": 52,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ10",
+    "line": 101,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ11",
+    "line": 105,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ12",
+    "line": 109,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ13",
+    "line": 121,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ14",
+    "line": 139,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ15",
+    "line": 149,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ16",
+    "line": 159,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ17",
+    "line": 165,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ18",
+    "line": 167,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ19",
+    "line": 169,
+    "sentence_initial": false
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 20,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 52,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ3",
+    "line": 54,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ4",
+    "line": 63,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ5",
+    "line": 67,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ6",
+    "line": 69,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ7",
+    "line": 143,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ8",
+    "line": 145,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ9",
+    "line": 151,
+    "sentence_initial": true
+   }
+  ],
+  "Subchapter": [
+   {
+    "occ": "w5474",
+    "line": 4,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ2",
+    "line": 26,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ3",
+    "line": 46,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ4",
+    "line": 75,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ5",
+    "line": 99,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ6",
+    "line": 123,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ7",
+    "line": 153,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5474occ8",
+    "line": 175,
+    "sentence_initial": true
+   }
+  ],
+  "Mikas": [
+   {
+    "occ": "w14874",
+    "line": 6,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ2",
+    "line": 16,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ3",
+    "line": 36,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ4",
+    "line": 38,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ5",
+    "line": 59,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ6",
+    "line": 125,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ7",
+    "line": 177,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w14874occ8",
+    "line": 189,
+    "sentence_initial": false
+   }
+  ],
+  "Viên": [
+   {
+    "occ": "w5454",
+    "line": 91,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5454occ2",
+    "line": 95,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5454occ3",
+    "line": 101,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5454occ4",
+    "line": 137,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5454occ5",
+    "line": 137,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5454occ6",
+    "line": 163,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5454occ7",
+    "line": 169,
+    "sentence_initial": false
+   }
+  ],
+  "Ulric": [
+   {
+    "occ": "w17574",
+    "line": 20,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17574occ2",
+    "line": 143,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17574occ3",
+    "line": 151,
+    "sentence_initial": false
+   }
+  ],
+  "Partings": [
+   {
+    "occ": "w18560",
+    "line": 123,
+    "sentence_initial": false
+   }
+  ]
+ },
+ "source": {
+  "path": "book_14_lessons_of_inheritance/077_introducing_the_sage.md",
+  "sha256": "3c626b81bc403c134fd9aa1b3ed9f45e8e6f33acfb17e34df46f455575399bf1",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

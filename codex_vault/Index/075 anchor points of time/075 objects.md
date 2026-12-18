@@ -1,0 +1,395 @@
+---
+chapter_number: '075'
+chapter: lessons_of_inheritance/anchor_points_of_time
+index_kind: objects
+source: book_14_lessons_of_inheritance/075_anchor_points_of_time.md
+source_sha256: 919ea7d6aabcaa44f76bf7de8457b3d01e30eb7173bccf2b8b7156017343ae5d
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · lessons_of_inheritance/anchor_points_of_time
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Temporal Nexus** ×1 (lines 4) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w6535
+- **Nexus** ×13 (lines 4, 8, 12, 18, 26, 34, 36, 130, 144, 222, 248, 284, 294) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w2766, lessons_of_inheritance/anchor_points_of_time#w2766occ2, lessons_of_inheritance/anchor_points_of_time#w2766occ3, lessons_of_inheritance/anchor_points_of_time#w2766occ4, lessons_of_inheritance/anchor_points_of_time#w2766occ5, lessons_of_inheritance/anchor_points_of_time#w2766occ6 …
+- **crystalline resonance** ×1 (lines 4): lessons_of_inheritance/anchor_points_of_time#w36
+- **Viên** ×77 (lines 4, 6, 14, 20, 22, 28, 30, 34, 40, 42, 44, 46, 48, 54, 58, 64, 68, 72, 74, 84, 86, 88, 90, 92, 96, 98, 100, 106, 112, 114, 116, 120, 126, 130, 132, 136, 140, 142, 144, 146, 156, 158, 164, 170, 174, 176, 182, 184, 188, 194, 200, 204, 210, 212, 218, 224, 228, 232, 234, 238, 242, 246, 248, 250, 254, 258, 262, 266, 270, 274, 278, 282, 286, 294, 300, 312, 318) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w5454, lessons_of_inheritance/anchor_points_of_time#w5454occ2, lessons_of_inheritance/anchor_points_of_time#w5454occ3, lessons_of_inheritance/anchor_points_of_time#w5454occ4, lessons_of_inheritance/anchor_points_of_time#w5454occ5, lessons_of_inheritance/anchor_points_of_time#w5454occ6 …
+- **consciousness** ×44 (lines 4, 6, 14, 16, 38, 42, 52, 56, 74, 84, 118, 120, 128, 132, 142, 164, 170, 182, 188, 190, 194, 200, 204, 224, 232, 234, 236, 238, 248, 256, 260, 262, 266, 276, 278, 294, 304, 312): lessons_of_inheritance/anchor_points_of_time#w30, lessons_of_inheritance/anchor_points_of_time#w30occ2, lessons_of_inheritance/anchor_points_of_time#w30occ3, lessons_of_inheritance/anchor_points_of_time#w30occ4, lessons_of_inheritance/anchor_points_of_time#w30occ5, lessons_of_inheritance/anchor_points_of_time#w30occ6 …
+- **flow** ×16 (lines 4, 12, 20, 28, 34, 68, 126, 128, 132, 142, 148, 254, 262, 284, 286): lessons_of_inheritance/anchor_points_of_time#w287, lessons_of_inheritance/anchor_points_of_time#w287occ2, lessons_of_inheritance/anchor_points_of_time#w287occ3, lessons_of_inheritance/anchor_points_of_time#w287occ4, lessons_of_inheritance/anchor_points_of_time#w287occ5, lessons_of_inheritance/anchor_points_of_time#w287occ6 …
+- **past** ×5 (lines 4, 136, 162, 202, 210): lessons_of_inheritance/anchor_points_of_time#w2282, lessons_of_inheritance/anchor_points_of_time#w2282occ4, lessons_of_inheritance/anchor_points_of_time#w2282occ6, lessons_of_inheritance/anchor_points_of_time#w2282occ7, lessons_of_inheritance/anchor_points_of_time#w2282occ8
+- **present** ×5 (lines 4, 34, 106, 142, 202): lessons_of_inheritance/anchor_points_of_time#w681, lessons_of_inheritance/anchor_points_of_time#w681occ2, lessons_of_inheritance/anchor_points_of_time#w681occ3, lessons_of_inheritance/anchor_points_of_time#w681occ4, lessons_of_inheritance/anchor_points_of_time#w681occ5
+- **future** ×11 (lines 4, 6, 34, 106, 136, 142, 162, 202, 274, 310, 316): lessons_of_inheritance/anchor_points_of_time#w2638, lessons_of_inheritance/anchor_points_of_time#w2638occ2, lessons_of_inheritance/anchor_points_of_time#w2638occ3, lessons_of_inheritance/anchor_points_of_time#w2638occ4, lessons_of_inheritance/anchor_points_of_time#w2638occ5, lessons_of_inheritance/anchor_points_of_time#w2638occ6 …
+- **viewing portal** ×6 (lines 4, 8, 182, 256, 276, 304): lessons_of_inheritance/anchor_points_of_time#w408, lessons_of_inheritance/anchor_points_of_time#w408occ2, lessons_of_inheritance/anchor_points_of_time#w408occ4, lessons_of_inheritance/anchor_points_of_time#w408occ5, lessons_of_inheritance/anchor_points_of_time#w408occ6, lessons_of_inheritance/anchor_points_of_time#w408occ7
+- **information** ×3 (lines 4, 38, 206): lessons_of_inheritance/anchor_points_of_time#w1799, lessons_of_inheritance/anchor_points_of_time#w1799occ2, lessons_of_inheritance/anchor_points_of_time#w1799occ3
+- **Green Mika** ×46 (lines 4, 10, 12, 14, 18, 24, 28, 36, 40, 54, 62, 64, 66, 70, 76, 86, 88, 98, 102, 108, 124, 134, 140, 150, 154, 160, 166, 172, 178, 186, 192, 208, 216, 228, 236, 250, 260, 264, 268, 272, 280, 284, 290, 294) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w2149, lessons_of_inheritance/anchor_points_of_time#w2149occ2, lessons_of_inheritance/anchor_points_of_time#w2149occ3, lessons_of_inheritance/anchor_points_of_time#w2149occ4, lessons_of_inheritance/anchor_points_of_time#w2149occ5, lessons_of_inheritance/anchor_points_of_time#w2149occ6 …
+- **network** ×15 (lines 6, 24, 38, 42, 44, 58, 74, 154, 158, 190, 258, 294, 314): lessons_of_inheritance/anchor_points_of_time#w2800, lessons_of_inheritance/anchor_points_of_time#w2800occ2, lessons_of_inheritance/anchor_points_of_time#w2800occ3, lessons_of_inheritance/anchor_points_of_time#w2800occ4, lessons_of_inheritance/anchor_points_of_time#w2800occ5, lessons_of_inheritance/anchor_points_of_time#w2800occ6 …
+- **First Tree** ×3 (lines 6, 16, 188) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w1678, lessons_of_inheritance/anchor_points_of_time#w1678occ2, lessons_of_inheritance/anchor_points_of_time#w1678occ3
+- **planetary** ×7 (lines 6, 16, 18, 50, 182, 256): lessons_of_inheritance/anchor_points_of_time#w103, lessons_of_inheritance/anchor_points_of_time#w103occ2, lessons_of_inheritance/anchor_points_of_time#w103occ3, lessons_of_inheritance/anchor_points_of_time#w103occ4, lessons_of_inheritance/anchor_points_of_time#w103occ7, lessons_of_inheritance/anchor_points_of_time#w103occ8 …
+- **forces** ×29 (lines 6, 14, 28, 44, 56, 58, 64, 68, 70, 88, 92, 136, 138, 156, 180, 182, 214, 254, 262, 264, 266, 270, 272, 278, 290, 296, 298, 310, 312): lessons_of_inheritance/anchor_points_of_time#w476, lessons_of_inheritance/anchor_points_of_time#w476occ2, lessons_of_inheritance/anchor_points_of_time#w476occ3, lessons_of_inheritance/anchor_points_of_time#w476occ4, lessons_of_inheritance/anchor_points_of_time#w476occ5, lessons_of_inheritance/anchor_points_of_time#w476occ6 …
+- **temporal senses** ×7 (lines 6, 22, 44, 64, 90, 146, 206): lessons_of_inheritance/anchor_points_of_time#w133, lessons_of_inheritance/anchor_points_of_time#w133occ4, lessons_of_inheritance/anchor_points_of_time#w133occ9, lessons_of_inheritance/anchor_points_of_time#w133occ10, lessons_of_inheritance/anchor_points_of_time#w133occ15, lessons_of_inheritance/anchor_points_of_time#w133occ27 …
+- **ripple** ×2 (lines 6, 54): lessons_of_inheritance/anchor_points_of_time#w394, lessons_of_inheritance/anchor_points_of_time#w394occ2
+- **eternity** ×3 (lines 6, 54, 234): lessons_of_inheritance/anchor_points_of_time#w10068, lessons_of_inheritance/anchor_points_of_time#w10068occ2, lessons_of_inheritance/anchor_points_of_time#w10068occ3
+- **development** ×11 (lines 6, 20, 42, 56, 90, 170, 172, 174, 186, 238): lessons_of_inheritance/anchor_points_of_time#w2794, lessons_of_inheritance/anchor_points_of_time#w2794occ2, lessons_of_inheritance/anchor_points_of_time#w2794occ3, lessons_of_inheritance/anchor_points_of_time#w2794occ4, lessons_of_inheritance/anchor_points_of_time#w2794occ5, lessons_of_inheritance/anchor_points_of_time#w2794occ6 …
+- **transformation** ×8 (lines 8, 86, 130, 182, 254, 256, 276, 288): lessons_of_inheritance/anchor_points_of_time#w335, lessons_of_inheritance/anchor_points_of_time#w335occ2, lessons_of_inheritance/anchor_points_of_time#w335occ3, lessons_of_inheritance/anchor_points_of_time#w335occ4, lessons_of_inheritance/anchor_points_of_time#w335occ5, lessons_of_inheritance/anchor_points_of_time#w335occ6 …
+- **mountains** ×2 (lines 8, 134): lessons_of_inheritance/anchor_points_of_time#w2184, lessons_of_inheritance/anchor_points_of_time#w2184occ2
+- **growth** ×6 (lines 8, 56, 90, 96, 194, 238): lessons_of_inheritance/anchor_points_of_time#w1997, lessons_of_inheritance/anchor_points_of_time#w1997occ2, lessons_of_inheritance/anchor_points_of_time#w1997occ3, lessons_of_inheritance/anchor_points_of_time#w1997occ4, lessons_of_inheritance/anchor_points_of_time#w1997occ5, lessons_of_inheritance/anchor_points_of_time#w1997occ6
+- **roots** ×4 (lines 10, 74, 78): lessons_of_inheritance/anchor_points_of_time#w7780, lessons_of_inheritance/anchor_points_of_time#w7780occ2, lessons_of_inheritance/anchor_points_of_time#w7780occ3, lessons_of_inheritance/anchor_points_of_time#w7780occ4
+- **dimensions** ×8 (lines 10, 164, 180, 194, 234, 266, 290, 294): lessons_of_inheritance/anchor_points_of_time#w250, lessons_of_inheritance/anchor_points_of_time#w250occ2, lessons_of_inheritance/anchor_points_of_time#w250occ3, lessons_of_inheritance/anchor_points_of_time#w250occ4, lessons_of_inheritance/anchor_points_of_time#w250occ5, lessons_of_inheritance/anchor_points_of_time#w250occ6 …
+- **geological time** ×3 (lines 10, 36, 108): lessons_of_inheritance/anchor_points_of_time#w475, lessons_of_inheritance/anchor_points_of_time#w475occ2, lessons_of_inheritance/anchor_points_of_time#w475occ3
+- **stability** ×33 (lines 10, 20, 24, 28, 30, 32, 56, 72, 82, 98, 104, 110, 112, 124, 132, 134, 136, 138, 146, 148, 174, 192, 194, 214, 216, 232, 248, 254, 280, 286, 294, 300, 310): lessons_of_inheritance/anchor_points_of_time#w2646, lessons_of_inheritance/anchor_points_of_time#w2646occ2, lessons_of_inheritance/anchor_points_of_time#w2646occ3, lessons_of_inheritance/anchor_points_of_time#w2646occ4, lessons_of_inheritance/anchor_points_of_time#w2646occ5, lessons_of_inheritance/anchor_points_of_time#w2646occ6 …
+- **eons** ×6 (lines 10, 42, 46, 70, 134, 316): lessons_of_inheritance/anchor_points_of_time#w3137, lessons_of_inheritance/anchor_points_of_time#w3137occ2, lessons_of_inheritance/anchor_points_of_time#w3137occ3, lessons_of_inheritance/anchor_points_of_time#w3137occ4, lessons_of_inheritance/anchor_points_of_time#w3137occ5, lessons_of_inheritance/anchor_points_of_time#w3137occ6
+- **structure** ×13 (lines 12, 26, 38, 52, 58, 118, 152, 160, 192, 196, 212, 246, 250): lessons_of_inheritance/anchor_points_of_time#w1594, lessons_of_inheritance/anchor_points_of_time#w1594occ2, lessons_of_inheritance/anchor_points_of_time#w1594occ3, lessons_of_inheritance/anchor_points_of_time#w1594occ4, lessons_of_inheritance/anchor_points_of_time#w1594occ5, lessons_of_inheritance/anchor_points_of_time#w1594occ6 …
+- **reality** ×8 (lines 12, 48, 124, 136, 180, 226, 230, 264): lessons_of_inheritance/anchor_points_of_time#w62, lessons_of_inheritance/anchor_points_of_time#w62occ2, lessons_of_inheritance/anchor_points_of_time#w62occ3, lessons_of_inheritance/anchor_points_of_time#w62occ4, lessons_of_inheritance/anchor_points_of_time#w62occ5, lessons_of_inheritance/anchor_points_of_time#w62occ6 …
+- **integrated consciousness** ×4 (lines 14, 42, 200, 204): lessons_of_inheritance/anchor_points_of_time#w3547, lessons_of_inheritance/anchor_points_of_time#w3547occ2, lessons_of_inheritance/anchor_points_of_time#w3547occ4, lessons_of_inheritance/anchor_points_of_time#w3547occ5
+- **cosmic teacher** ×5 (lines 16, 80, 100, 152, 282): lessons_of_inheritance/anchor_points_of_time#w58occ3, lessons_of_inheritance/anchor_points_of_time#w58occ17, lessons_of_inheritance/anchor_points_of_time#w58occ19, lessons_of_inheritance/anchor_points_of_time#w58occ21, lessons_of_inheritance/anchor_points_of_time#w58occ47
+- **viewing screen** ×1 (lines 16): lessons_of_inheritance/anchor_points_of_time#w408occ3
+- **continents** ×3 (lines 16, 36, 74): lessons_of_inheritance/anchor_points_of_time#w568, lessons_of_inheritance/anchor_points_of_time#w568occ2, lessons_of_inheritance/anchor_points_of_time#w568occ3
+- **light** ×11 (lines 16, 30, 38, 48, 54, 58, 76, 88, 130, 182, 256): lessons_of_inheritance/anchor_points_of_time#w1136, lessons_of_inheritance/anchor_points_of_time#w1136occ2, lessons_of_inheritance/anchor_points_of_time#w1136occ3, lessons_of_inheritance/anchor_points_of_time#w1136occ4, lessons_of_inheritance/anchor_points_of_time#w1136occ5, lessons_of_inheritance/anchor_points_of_time#w1136occ6 …
+- **observation** ×2 (lines 20, 62): lessons_of_inheritance/anchor_points_of_time#w137, lessons_of_inheritance/anchor_points_of_time#w137occ2
+- **temporal currents** ×5 (lines 20, 28, 128, 148, 254): lessons_of_inheritance/anchor_points_of_time#w133occ3, lessons_of_inheritance/anchor_points_of_time#w133occ6, lessons_of_inheritance/anchor_points_of_time#w133occ24, lessons_of_inheritance/anchor_points_of_time#w133occ28, lessons_of_inheritance/anchor_points_of_time#w133occ42
+- **adaptation** ×5 (lines 20, 84, 104, 254): lessons_of_inheritance/anchor_points_of_time#w5685, lessons_of_inheritance/anchor_points_of_time#w5685occ2, lessons_of_inheritance/anchor_points_of_time#w5685occ3, lessons_of_inheritance/anchor_points_of_time#w5685occ4, lessons_of_inheritance/anchor_points_of_time#w5685occ5
+- **authority** ×5 (lines 24, 70, 124, 134, 230): lessons_of_inheritance/anchor_points_of_time#w1523, lessons_of_inheritance/anchor_points_of_time#w1523occ2, lessons_of_inheritance/anchor_points_of_time#w1523occ3, lessons_of_inheritance/anchor_points_of_time#w1523occ4, lessons_of_inheritance/anchor_points_of_time#w1523occ5
+- **nodes** ×17 (lines 24, 46, 48, 50, 52, 54, 58, 64, 68, 76, 86, 154, 156, 166, 194, 200, 204): lessons_of_inheritance/anchor_points_of_time#w5201, lessons_of_inheritance/anchor_points_of_time#w5201occ2, lessons_of_inheritance/anchor_points_of_time#w5201occ3, lessons_of_inheritance/anchor_points_of_time#w5201occ4, lessons_of_inheritance/anchor_points_of_time#w5201occ5, lessons_of_inheritance/anchor_points_of_time#w5201occ6 …
+- **temporal stability** ×3 (lines 24, 112, 192): lessons_of_inheritance/anchor_points_of_time#w133occ5, lessons_of_inheritance/anchor_points_of_time#w133occ19, lessons_of_inheritance/anchor_points_of_time#w133occ35
+- **crystalline structure** ×1 (lines 26): lessons_of_inheritance/anchor_points_of_time#w36occ4
+- **timeline** ×11 (lines 26, 94, 180, 192, 210, 226, 230, 236, 238, 240): lessons_of_inheritance/anchor_points_of_time#w3204, lessons_of_inheritance/anchor_points_of_time#w3204occ2, lessons_of_inheritance/anchor_points_of_time#w3204occ3, lessons_of_inheritance/anchor_points_of_time#w3204occ4, lessons_of_inheritance/anchor_points_of_time#w3204occ5, lessons_of_inheritance/anchor_points_of_time#w3204occ6 …
+- **causality** ×18 (lines 26, 28, 40, 44, 58, 64, 180, 200, 202, 206, 210, 218, 244, 254, 264, 284, 286, 294): lessons_of_inheritance/anchor_points_of_time#w5540, lessons_of_inheritance/anchor_points_of_time#w5540occ2, lessons_of_inheritance/anchor_points_of_time#w5540occ3, lessons_of_inheritance/anchor_points_of_time#w5540occ4, lessons_of_inheritance/anchor_points_of_time#w5540occ5, lessons_of_inheritance/anchor_points_of_time#w5540occ6 …
+- **anchor** ×29 (lines 26, 48, 70, 88, 102, 112, 118, 134, 142, 148, 154, 162, 168, 188, 192, 202, 214, 216, 246, 254, 260, 270, 284, 286, 306, 314, 322): lessons_of_inheritance/anchor_points_of_time#w278occ2, lessons_of_inheritance/anchor_points_of_time#w278occ3, lessons_of_inheritance/anchor_points_of_time#w278occ6, lessons_of_inheritance/anchor_points_of_time#w278occ7, lessons_of_inheritance/anchor_points_of_time#w278occ8, lessons_of_inheritance/anchor_points_of_time#w278occ9 …
+- **guardians** ×4 (lines 26, 62, 268, 310): lessons_of_inheritance/anchor_points_of_time#w57, lessons_of_inheritance/anchor_points_of_time#w57occ2, lessons_of_inheritance/anchor_points_of_time#w57occ3, lessons_of_inheritance/anchor_points_of_time#w57occ4
+- **force** ×10 (lines 26, 32, 38, 84, 126, 132, 134, 242, 260): lessons_of_inheritance/anchor_points_of_time#w620, lessons_of_inheritance/anchor_points_of_time#w620occ2, lessons_of_inheritance/anchor_points_of_time#w620occ3, lessons_of_inheritance/anchor_points_of_time#w620occ4, lessons_of_inheritance/anchor_points_of_time#w620occ5, lessons_of_inheritance/anchor_points_of_time#w620occ6 …
+- **change** ×13 (lines 26, 60, 84, 94, 102, 128, 138, 146, 186, 210, 218, 254, 284): lessons_of_inheritance/anchor_points_of_time#w2352, lessons_of_inheritance/anchor_points_of_time#w2352occ2, lessons_of_inheritance/anchor_points_of_time#w2352occ3, lessons_of_inheritance/anchor_points_of_time#w2352occ4, lessons_of_inheritance/anchor_points_of_time#w2352occ5, lessons_of_inheritance/anchor_points_of_time#w2352occ6 …
+- **implications** ×6 (lines 28, 56, 148, 164, 240, 262): lessons_of_inheritance/anchor_points_of_time#w2789, lessons_of_inheritance/anchor_points_of_time#w2789occ2, lessons_of_inheritance/anchor_points_of_time#w2789occ3, lessons_of_inheritance/anchor_points_of_time#w2789occ4, lessons_of_inheritance/anchor_points_of_time#w2789occ5, lessons_of_inheritance/anchor_points_of_time#w2789occ6
+- **multiple states** ×6 (lines 28, 32, 84, 102, 126, 242): lessons_of_inheritance/anchor_points_of_time#w1860occ2, lessons_of_inheritance/anchor_points_of_time#w1860occ3, lessons_of_inheritance/anchor_points_of_time#w1860occ5, lessons_of_inheritance/anchor_points_of_time#w1860occ7, lessons_of_inheritance/anchor_points_of_time#w1860occ8, lessons_of_inheritance/anchor_points_of_time#w1860occ20
+- **chaos** ×19 (lines 28, 84, 94, 102, 104, 110, 146, 216, 232, 234, 248, 252, 264, 284, 292, 300, 314): lessons_of_inheritance/anchor_points_of_time#w67, lessons_of_inheritance/anchor_points_of_time#w67occ3, lessons_of_inheritance/anchor_points_of_time#w67occ4, lessons_of_inheritance/anchor_points_of_time#w67occ5, lessons_of_inheritance/anchor_points_of_time#w67occ6, lessons_of_inheritance/anchor_points_of_time#w67occ7 …
+- **possibility** ×5 (lines 28, 84, 138, 232, 234): lessons_of_inheritance/anchor_points_of_time#w2419, lessons_of_inheritance/anchor_points_of_time#w2419occ2, lessons_of_inheritance/anchor_points_of_time#w2419occ3, lessons_of_inheritance/anchor_points_of_time#w2419occ4, lessons_of_inheritance/anchor_points_of_time#w2419occ5
+- **timestream** ×2 (lines 28, 62): lessons_of_inheritance/anchor_points_of_time#w18470, lessons_of_inheritance/anchor_points_of_time#w18470occ2
+- **absolute stability** ×4 (lines 28, 110, 136, 232): lessons_of_inheritance/anchor_points_of_time#w972, lessons_of_inheritance/anchor_points_of_time#w972occ2, lessons_of_inheritance/anchor_points_of_time#w972occ5, lessons_of_inheritance/anchor_points_of_time#w972occ7
+- **cosmic forces** ×8 (lines 28, 56, 182, 272, 290, 298, 310, 312): lessons_of_inheritance/anchor_points_of_time#w58occ5, lessons_of_inheritance/anchor_points_of_time#w58occ10, lessons_of_inheritance/anchor_points_of_time#w58occ27, lessons_of_inheritance/anchor_points_of_time#w58occ43, lessons_of_inheritance/anchor_points_of_time#w58occ50, lessons_of_inheritance/anchor_points_of_time#w58occ54 …
+- **fundamental nature** ×3 (lines 28, 44, 48): lessons_of_inheritance/anchor_points_of_time#w755, lessons_of_inheritance/anchor_points_of_time#w755occ2, lessons_of_inheritance/anchor_points_of_time#w755occ3
+- **Nyssa** ×4 (lines 30, 50, 130, 248): lessons_of_inheritance/anchor_points_of_time#w18146, lessons_of_inheritance/anchor_points_of_time#w18146occ2, lessons_of_inheritance/anchor_points_of_time#w18146occ3, lessons_of_inheritance/anchor_points_of_time#w18146occ4
+- **golden light** ×5 (lines 30, 88, 130, 182, 256): lessons_of_inheritance/anchor_points_of_time#w3008, lessons_of_inheritance/anchor_points_of_time#w3008occ2, lessons_of_inheritance/anchor_points_of_time#w3008occ3, lessons_of_inheritance/anchor_points_of_time#w3008occ4, lessons_of_inheritance/anchor_points_of_time#w3008occ5
+- **temporal patterns** ×1 (lines 30): lessons_of_inheritance/anchor_points_of_time#w133occ7
+- **patterns** ×10 (lines 30, 38, 42, 50, 54, 58, 166, 256, 264, 272): lessons_of_inheritance/anchor_points_of_time#w97, lessons_of_inheritance/anchor_points_of_time#w97occ2, lessons_of_inheritance/anchor_points_of_time#w97occ3, lessons_of_inheritance/anchor_points_of_time#w97occ4, lessons_of_inheritance/anchor_points_of_time#w97occ5, lessons_of_inheritance/anchor_points_of_time#w97occ6 …
+- **Draco essence** ×6 (lines 30, 84, 96, 102, 136, 148): lessons_of_inheritance/anchor_points_of_time#w16017, lessons_of_inheritance/anchor_points_of_time#w16017occ2, lessons_of_inheritance/anchor_points_of_time#w16017occ3, lessons_of_inheritance/anchor_points_of_time#w16017occ4, lessons_of_inheritance/anchor_points_of_time#w16017occ5, lessons_of_inheritance/anchor_points_of_time#w16017occ6
+- **paradox** ×16 (lines 32, 80, 98, 108, 198, 202, 204, 212, 216, 226, 230, 232, 238, 242, 246): lessons_of_inheritance/anchor_points_of_time#w10148, lessons_of_inheritance/anchor_points_of_time#w10148occ2, lessons_of_inheritance/anchor_points_of_time#w10148occ3, lessons_of_inheritance/anchor_points_of_time#w10148occ4, lessons_of_inheritance/anchor_points_of_time#w10148occ5, lessons_of_inheritance/anchor_points_of_time#w10148occ6 …
+- **chaotic nature** ×3 (lines 32, 112, 148): lessons_of_inheritance/anchor_points_of_time#w1911occ2, lessons_of_inheritance/anchor_points_of_time#w1911occ5, lessons_of_inheritance/anchor_points_of_time#w1911occ7
+- **adapt** ×3 (lines 32, 172, 238): lessons_of_inheritance/anchor_points_of_time#w538, lessons_of_inheritance/anchor_points_of_time#w538occ2, lessons_of_inheritance/anchor_points_of_time#w538occ3
+- **unchanging stability** ×1 (lines 32): lessons_of_inheritance/anchor_points_of_time#w14129
+- **past-present-future selves** ×3 (lines 34, 106, 142): lessons_of_inheritance/anchor_points_of_time#w2282occ2, lessons_of_inheritance/anchor_points_of_time#w2282occ3, lessons_of_inheritance/anchor_points_of_time#w2282occ5
+- **Blue Mika's flow teachings** ×1 (lines 34): lessons_of_inheritance/anchor_points_of_time#w7953occ5
+- **energy** ×5 (lines 34, 84, 96, 118, 136): lessons_of_inheritance/anchor_points_of_time#w375, lessons_of_inheritance/anchor_points_of_time#w375occ2, lessons_of_inheritance/anchor_points_of_time#w375occ3, lessons_of_inheritance/anchor_points_of_time#w375occ4, lessons_of_inheritance/anchor_points_of_time#w375occ5
+- **slow grace** ×1 (lines 36): lessons_of_inheritance/anchor_points_of_time#w473occ2
+- **growing things** ×1 (lines 36): lessons_of_inheritance/anchor_points_of_time#w1032occ2
+- **patient processes** ×1 (lines 36): lessons_of_inheritance/anchor_points_of_time#w145occ2
+- **will** ×25 (lines 36, 124, 128, 134, 138, 180, 186, 192, 230, 260, 264, 272, 278, 280, 284, 298): lessons_of_inheritance/anchor_points_of_time#w872, lessons_of_inheritance/anchor_points_of_time#w872occ2, lessons_of_inheritance/anchor_points_of_time#w872occ3, lessons_of_inheritance/anchor_points_of_time#w872occ4, lessons_of_inheritance/anchor_points_of_time#w872occ5, lessons_of_inheritance/anchor_points_of_time#w872occ6 …
+- **vast three-dimensional structure** ×1 (lines 38): lessons_of_inheritance/anchor_points_of_time#w2181occ4
+- **web of light** ×1 (lines 38): lessons_of_inheritance/anchor_points_of_time#w2815
+- **cosmic scales** ×2 (lines 38, 170): lessons_of_inheritance/anchor_points_of_time#w58occ6, lessons_of_inheritance/anchor_points_of_time#w58occ24
+- **strand** ×1 (lines 38): lessons_of_inheritance/anchor_points_of_time#w11789
+- **meaning** ×1 (lines 38): lessons_of_inheritance/anchor_points_of_time#w1131
+- **systems** ×7 (lines 38, 46, 48, 74, 88, 120, 258): lessons_of_inheritance/anchor_points_of_time#w2649, lessons_of_inheritance/anchor_points_of_time#w2649occ2, lessons_of_inheritance/anchor_points_of_time#w2649occ3, lessons_of_inheritance/anchor_points_of_time#w2649occ4, lessons_of_inheritance/anchor_points_of_time#w2649occ5, lessons_of_inheritance/anchor_points_of_time#w2649occ6 …
+- **normal consciousness** ×1 (lines 38): lessons_of_inheritance/anchor_points_of_time#w5638
+- **bright node** ×1 (lines 40): lessons_of_inheritance/anchor_points_of_time#w3868
+- **node** ×7 (lines 40, 42, 98, 102, 114, 120, 170): lessons_of_inheritance/anchor_points_of_time#w6219, lessons_of_inheritance/anchor_points_of_time#w6219occ2, lessons_of_inheritance/anchor_points_of_time#w6219occ3, lessons_of_inheritance/anchor_points_of_time#w6219occ4, lessons_of_inheritance/anchor_points_of_time#w6219occ5, lessons_of_inheritance/anchor_points_of_time#w6219occ6 …
+- **crucial moment** ×5 (lines 40, 92, 118, 132, 226): lessons_of_inheritance/anchor_points_of_time#w8470occ2, lessons_of_inheritance/anchor_points_of_time#w8470occ6, lessons_of_inheritance/anchor_points_of_time#w8470occ8, lessons_of_inheritance/anchor_points_of_time#w8470occ9, lessons_of_inheritance/anchor_points_of_time#w8470occ12
+- **cascade** ×9 (lines 40, 90, 122, 198, 202, 220, 232, 234, 242): lessons_of_inheritance/anchor_points_of_time#w871, lessons_of_inheritance/anchor_points_of_time#w871occ2, lessons_of_inheritance/anchor_points_of_time#w871occ3, lessons_of_inheritance/anchor_points_of_time#w871occ4, lessons_of_inheritance/anchor_points_of_time#w871occ5, lessons_of_inheritance/anchor_points_of_time#w871occ6 …
+- **timelines** ×7 (lines 40, 46, 162, 224, 234, 242, 244): lessons_of_inheritance/anchor_points_of_time#w179, lessons_of_inheritance/anchor_points_of_time#w179occ2, lessons_of_inheritance/anchor_points_of_time#w179occ3, lessons_of_inheritance/anchor_points_of_time#w179occ4, lessons_of_inheritance/anchor_points_of_time#w179occ5, lessons_of_inheritance/anchor_points_of_time#w179occ6 …
+- **grid** ×29 (lines 42, 44, 48, 50, 52, 58, 64, 70, 72, 142, 150, 152, 160, 166, 190, 200, 212, 220, 246, 250, 260, 266, 268, 270, 282, 294, 298, 312): lessons_of_inheritance/anchor_points_of_time#w8629, lessons_of_inheritance/anchor_points_of_time#w8629occ2, lessons_of_inheritance/anchor_points_of_time#w8629occ3, lessons_of_inheritance/anchor_points_of_time#w8629occ4, lessons_of_inheritance/anchor_points_of_time#w8629occ5, lessons_of_inheritance/anchor_points_of_time#w8629occ6 …
+- **complexity** ×3 (lines 42, 166, 216): lessons_of_inheritance/anchor_points_of_time#w974, lessons_of_inheritance/anchor_points_of_time#w974occ2, lessons_of_inheritance/anchor_points_of_time#w974occ3
+- **magnitude** ×1 (lines 42): lessons_of_inheritance/anchor_points_of_time#w5500
+- **rhythm** ×1 (lines 42): lessons_of_inheritance/anchor_points_of_time#w2060
+- **significance** ×4 (lines 42, 48, 120, 294): lessons_of_inheritance/anchor_points_of_time#w10878, lessons_of_inheritance/anchor_points_of_time#w10878occ2, lessons_of_inheritance/anchor_points_of_time#w10878occ3, lessons_of_inheritance/anchor_points_of_time#w10878occ4
+- **connection** ×10 (lines 42, 56, 122, 246, 266, 282, 298, 310, 312): lessons_of_inheritance/anchor_points_of_time#w302, lessons_of_inheritance/anchor_points_of_time#w302occ2, lessons_of_inheritance/anchor_points_of_time#w302occ3, lessons_of_inheritance/anchor_points_of_time#w302occ4, lessons_of_inheritance/anchor_points_of_time#w302occ5, lessons_of_inheritance/anchor_points_of_time#w302occ6 …
+- **civilization** ×1 (lines 42): lessons_of_inheritance/anchor_points_of_time#w709
+- **galaxy** ×12 (lines 42, 56, 174, 238, 260, 268, 274, 284, 298, 306, 310, 316): lessons_of_inheritance/anchor_points_of_time#w5508, lessons_of_inheritance/anchor_points_of_time#w5508occ2, lessons_of_inheritance/anchor_points_of_time#w5508occ3, lessons_of_inheritance/anchor_points_of_time#w5508occ4, lessons_of_inheritance/anchor_points_of_time#w5508occ5, lessons_of_inheritance/anchor_points_of_time#w5508occ6 …
+- **stress** ×3 (lines 44, 58, 66): lessons_of_inheritance/anchor_points_of_time#w1023, lessons_of_inheritance/anchor_points_of_time#w1023occ2, lessons_of_inheritance/anchor_points_of_time#w1023occ3
+- **Voss** ×4 (lines 46, 144, 220): lessons_of_inheritance/anchor_points_of_time#w12574, lessons_of_inheritance/anchor_points_of_time#w12574occ2, lessons_of_inheritance/anchor_points_of_time#w12574occ3, lessons_of_inheritance/anchor_points_of_time#w12574occ4
+- **silver form** ×2 (lines 46, 220): lessons_of_inheritance/anchor_points_of_time#w7438, lessons_of_inheritance/anchor_points_of_time#w7438occ3
+- **context** ×2 (lines 46, 94): lessons_of_inheritance/anchor_points_of_time#w1108, lessons_of_inheritance/anchor_points_of_time#w1108occ2
+- **largest nodes** ×2 (lines 46, 48): lessons_of_inheritance/anchor_points_of_time#w1422, lessons_of_inheritance/anchor_points_of_time#w1422occ2
+- **cosmic conflicts** ×2 (lines 46, 296): lessons_of_inheritance/anchor_points_of_time#w58occ7, lessons_of_inheritance/anchor_points_of_time#w58occ53
+- **conflicts** ×7 (lines 46, 90, 178, 266, 296, 298, 312): lessons_of_inheritance/anchor_points_of_time#w2637, lessons_of_inheritance/anchor_points_of_time#w2637occ2, lessons_of_inheritance/anchor_points_of_time#w2637occ3, lessons_of_inheritance/anchor_points_of_time#w2637occ4, lessons_of_inheritance/anchor_points_of_time#w2637occ5, lessons_of_inheritance/anchor_points_of_time#w2637occ6 …
+- **star systems** ×5 (lines 46, 48, 88, 120, 258): lessons_of_inheritance/anchor_points_of_time#w3013, lessons_of_inheritance/anchor_points_of_time#w3013occ2, lessons_of_inheritance/anchor_points_of_time#w3013occ3, lessons_of_inheritance/anchor_points_of_time#w3013occ4, lessons_of_inheritance/anchor_points_of_time#w3013occ5
+- **species** ×4 (lines 46, 90, 172, 262): lessons_of_inheritance/anchor_points_of_time#w1944, lessons_of_inheritance/anchor_points_of_time#w1944occ2, lessons_of_inheritance/anchor_points_of_time#w1944occ3, lessons_of_inheritance/anchor_points_of_time#w1944occ4
+- **civilizations** ×5 (lines 46, 52, 88, 90, 120): lessons_of_inheritance/anchor_points_of_time#w2989, lessons_of_inheritance/anchor_points_of_time#w2989occ2, lessons_of_inheritance/anchor_points_of_time#w2989occ3, lessons_of_inheritance/anchor_points_of_time#w2989occ4, lessons_of_inheritance/anchor_points_of_time#w2989occ5
+- **gravitational field** ×1 (lines 48): lessons_of_inheritance/anchor_points_of_time#w4124
+- **changes** ×3 (lines 48, 50, 144): lessons_of_inheritance/anchor_points_of_time#w1978, lessons_of_inheritance/anchor_points_of_time#w1978occ2, lessons_of_inheritance/anchor_points_of_time#w1978occ3
+- **reshape** ×6 (lines 48, 180, 264, 268, 272, 304): lessons_of_inheritance/anchor_points_of_time#w2954, lessons_of_inheritance/anchor_points_of_time#w2954occ3, lessons_of_inheritance/anchor_points_of_time#w2954occ4, lessons_of_inheritance/anchor_points_of_time#w2954occ5, lessons_of_inheritance/anchor_points_of_time#w2954occ6, lessons_of_inheritance/anchor_points_of_time#w2954occ7
+- **multiple star systems** ×1 (lines 48): lessons_of_inheritance/anchor_points_of_time#w1860occ4
+- **medium nodes** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w1955
+- **moderately bright points** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w18473
+- **complex patterns** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w1313occ4
+- **regional** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w18474
+- **Wars** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w15286
+- **natural disasters** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w1888
+- **technological breakthroughs** ×1 (lines 50): lessons_of_inheritance/anchor_points_of_time#w3007
+- **cultures** ×2 (lines 50, 90): lessons_of_inheritance/anchor_points_of_time#w17412, lessons_of_inheritance/anchor_points_of_time#w17412occ2
+- **backbone** ×1 (lines 52): lessons_of_inheritance/anchor_points_of_time#w18476
+- **massive galactic events** ×1 (lines 52): lessons_of_inheritance/anchor_points_of_time#w420
+- **smaller** ×1 (lines 52): lessons_of_inheritance/anchor_points_of_time#w1430
+- **crucial moments** ×4 (lines 52, 64, 68, 94): lessons_of_inheritance/anchor_points_of_time#w8470occ3, lessons_of_inheritance/anchor_points_of_time#w8470occ4, lessons_of_inheritance/anchor_points_of_time#w8470occ5, lessons_of_inheritance/anchor_points_of_time#w8470occ7
+- **cosmic pressures** ×1 (lines 52): lessons_of_inheritance/anchor_points_of_time#w58occ8
+- **smallest nodes** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w4608
+- **points of light** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w950occ6
+- **subtle** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w1451
+- **invisible** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w2263
+- **individual choices** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w1336occ2
+- **insignificant** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w5612
+- **decision** ×5 (lines 54, 56, 90, 128, 138): lessons_of_inheritance/anchor_points_of_time#w844, lessons_of_inheritance/anchor_points_of_time#w844occ2, lessons_of_inheritance/anchor_points_of_time#w844occ3, lessons_of_inheritance/anchor_points_of_time#w844occ4, lessons_of_inheritance/anchor_points_of_time#w844occ5
+- **show kindness** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w1604
+- **moment of courage** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w573occ4
+- **single word** ×1 (lines 54): lessons_of_inheritance/anchor_points_of_time#w1201
+- **war** ×8 (lines 54, 88, 94, 120, 222, 234, 240): lessons_of_inheritance/anchor_points_of_time#w4695, lessons_of_inheritance/anchor_points_of_time#w4695occ2, lessons_of_inheritance/anchor_points_of_time#w4695occ3, lessons_of_inheritance/anchor_points_of_time#w4695occ4, lessons_of_inheritance/anchor_points_of_time#w4695occ5, lessons_of_inheritance/anchor_points_of_time#w4695occ6 …
+- **cosmic order** ×10 (lines 56, 68, 96, 156, 238, 240, 260, 264, 316): lessons_of_inheritance/anchor_points_of_time#w58occ9, lessons_of_inheritance/anchor_points_of_time#w58occ11, lessons_of_inheritance/anchor_points_of_time#w58occ13, lessons_of_inheritance/anchor_points_of_time#w58occ18, lessons_of_inheritance/anchor_points_of_time#w58occ22, lessons_of_inheritance/anchor_points_of_time#w58occ31 …
+- **order** ×20 (lines 56, 68, 82, 96, 110, 156, 194, 212, 238, 240, 248, 252, 260, 264, 272, 292, 304, 314, 316): lessons_of_inheritance/anchor_points_of_time#w3229, lessons_of_inheritance/anchor_points_of_time#w3229occ2, lessons_of_inheritance/anchor_points_of_time#w3229occ3, lessons_of_inheritance/anchor_points_of_time#w3229occ4, lessons_of_inheritance/anchor_points_of_time#w3229occ5, lessons_of_inheritance/anchor_points_of_time#w3229occ6 …
+- **grand events** ×1 (lines 56): lessons_of_inheritance/anchor_points_of_time#w7018
+- **countless individual moments** ×1 (lines 56): lessons_of_inheritance/anchor_points_of_time#w852
+- **choice** ×6 (lines 56, 88, 120, 134, 138, 240): lessons_of_inheritance/anchor_points_of_time#w294, lessons_of_inheritance/anchor_points_of_time#w294occ2, lessons_of_inheritance/anchor_points_of_time#w294occ3, lessons_of_inheritance/anchor_points_of_time#w294occ4, lessons_of_inheritance/anchor_points_of_time#w294occ5, lessons_of_inheritance/anchor_points_of_time#w294occ6
+- **beauty** ×1 (lines 58): lessons_of_inheritance/anchor_points_of_time#w2571
+- **vulnerability** ×1 (lines 58): lessons_of_inheritance/anchor_points_of_time#w1631
+- **uncertainty** ×1 (lines 58): lessons_of_inheritance/anchor_points_of_time#w1101
+- **fundamental patterns** ×2 (lines 58, 264): lessons_of_inheritance/anchor_points_of_time#w755occ4, lessons_of_inheritance/anchor_points_of_time#w755occ8
+- **existence** ×6 (lines 62, 106, 136, 234, 264, 288): lessons_of_inheritance/anchor_points_of_time#w377, lessons_of_inheritance/anchor_points_of_time#w377occ2, lessons_of_inheritance/anchor_points_of_time#w377occ3, lessons_of_inheritance/anchor_points_of_time#w377occ4, lessons_of_inheritance/anchor_points_of_time#w377occ5, lessons_of_inheritance/anchor_points_of_time#w377occ6
+- **immovable fixtures** ×1 (lines 62): lessons_of_inheritance/anchor_points_of_time#w349occ3
+- **section** ×5 (lines 64, 166, 200, 220, 246): lessons_of_inheritance/anchor_points_of_time#w4200, lessons_of_inheritance/anchor_points_of_time#w4200occ2, lessons_of_inheritance/anchor_points_of_time#w4200occ3, lessons_of_inheritance/anchor_points_of_time#w4200occ4, lessons_of_inheritance/anchor_points_of_time#w4200occ5
+- **instability** ×3 (lines 64, 198, 200): lessons_of_inheritance/anchor_points_of_time#w2489, lessons_of_inheritance/anchor_points_of_time#w2489occ2, lessons_of_inheritance/anchor_points_of_time#w2489occ3
+- **disturbance** ×3 (lines 64, 66, 200): lessons_of_inheritance/anchor_points_of_time#w1503, lessons_of_inheritance/anchor_points_of_time#w1503occ2, lessons_of_inheritance/anchor_points_of_time#w1503occ3
+- **weakness** ×1 (lines 64): lessons_of_inheritance/anchor_points_of_time#w5336
+- **decay** ×1 (lines 64): lessons_of_inheritance/anchor_points_of_time#w11129
+- **corruption** ×4 (lines 64, 122, 132, 156): lessons_of_inheritance/anchor_points_of_time#w5265, lessons_of_inheritance/anchor_points_of_time#w5265occ2, lessons_of_inheritance/anchor_points_of_time#w5265occ3, lessons_of_inheritance/anchor_points_of_time#w5265occ4
+- **destabilize** ×7 (lines 64, 68, 88, 96, 132, 136, 156): lessons_of_inheritance/anchor_points_of_time#w14659, lessons_of_inheritance/anchor_points_of_time#w14659occ2, lessons_of_inheritance/anchor_points_of_time#w14659occ3, lessons_of_inheritance/anchor_points_of_time#w14659occ4, lessons_of_inheritance/anchor_points_of_time#w14659occ5, lessons_of_inheritance/anchor_points_of_time#w14659occ6 …
+- **anchor points** ×6 (lines 66, 68, 190, 194, 294, 300): lessons_of_inheritance/anchor_points_of_time#w278occ4, lessons_of_inheritance/anchor_points_of_time#w278occ5, lessons_of_inheritance/anchor_points_of_time#w278occ23, lessons_of_inheritance/anchor_points_of_time#w278occ25, lessons_of_inheritance/anchor_points_of_time#w278occ35, lessons_of_inheritance/anchor_points_of_time#w278occ36
+- **Observe** ×2 (lines 66, 168): lessons_of_inheritance/anchor_points_of_time#w2102, lessons_of_inheritance/anchor_points_of_time#w2102occ2
+- **flickering nodes** ×1 (lines 68): lessons_of_inheritance/anchor_points_of_time#w3548occ2
+- **Temporal Guardians** ×1 (lines 70) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w6535occ3
+- **hold** ×4 (lines 70, 74, 132, 180): lessons_of_inheritance/anchor_points_of_time#w4685, lessons_of_inheritance/anchor_points_of_time#w4685occ2, lessons_of_inheritance/anchor_points_of_time#w4685occ3, lessons_of_inheritance/anchor_points_of_time#w4685occ4
+- **matter** ×4 (lines 70, 136, 192): lessons_of_inheritance/anchor_points_of_time#w1042, lessons_of_inheritance/anchor_points_of_time#w1042occ2, lessons_of_inheritance/anchor_points_of_time#w1042occ3, lessons_of_inheritance/anchor_points_of_time#w1042occ4
+- **temporal grid** ×11 (lines 72, 142, 152, 246, 260, 266, 270, 282, 294, 298, 312): lessons_of_inheritance/anchor_points_of_time#w133occ12, lessons_of_inheritance/anchor_points_of_time#w133occ26, lessons_of_inheritance/anchor_points_of_time#w133occ30, lessons_of_inheritance/anchor_points_of_time#w133occ40, lessons_of_inheritance/anchor_points_of_time#w133occ43, lessons_of_inheritance/anchor_points_of_time#w133occ44 …
+- **cosmic stability** ×2 (lines 72, 148): lessons_of_inheritance/anchor_points_of_time#w58occ15, lessons_of_inheritance/anchor_points_of_time#w58occ20
+- **planetary network** ×2 (lines 74, 158): lessons_of_inheritance/anchor_points_of_time#w103occ5, lessons_of_inheritance/anchor_points_of_time#w103occ6
+- **smile** ×1 (lines 76): lessons_of_inheritance/anchor_points_of_time#w3957
+- **student** ×2 (lines 78, 252): lessons_of_inheritance/anchor_points_of_time#w5835, lessons_of_inheritance/anchor_points_of_time#w5835occ2
+- **cosmic principles** ×1 (lines 78): lessons_of_inheritance/anchor_points_of_time#w58occ16
+- **anchoring** ×10 (lines 80, 116, 128, 130, 156, 214, 232, 248, 262, 264): lessons_of_inheritance/anchor_points_of_time#w1275, lessons_of_inheritance/anchor_points_of_time#w1275occ2, lessons_of_inheritance/anchor_points_of_time#w1275occ3, lessons_of_inheritance/anchor_points_of_time#w1275occ4, lessons_of_inheritance/anchor_points_of_time#w1275occ6, lessons_of_inheritance/anchor_points_of_time#w1275occ7 …
+- **chaos essence** ×9 (lines 82, 110, 126, 138, 230, 238, 242, 254, 286): lessons_of_inheritance/anchor_points_of_time#w67occ2, lessons_of_inheritance/anchor_points_of_time#w67occ9, lessons_of_inheritance/anchor_points_of_time#w67occ10, lessons_of_inheritance/anchor_points_of_time#w67occ11, lessons_of_inheritance/anchor_points_of_time#w67occ15, lessons_of_inheritance/anchor_points_of_time#w67occ18 …
+- **perfect stability** ×2 (lines 82, 138): lessons_of_inheritance/anchor_points_of_time#w585occ2, lessons_of_inheritance/anchor_points_of_time#w585occ3
+- **threatened nodes** ×1 (lines 86): lessons_of_inheritance/anchor_points_of_time#w5229occ2
+- **Jhevari Decision** ×6 (lines 88, 94, 114, 120, 126, 156) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w18479, lessons_of_inheritance/anchor_points_of_time#w18479occ2, lessons_of_inheritance/anchor_points_of_time#w18479occ3, lessons_of_inheritance/anchor_points_of_time#w18479occ4, lessons_of_inheritance/anchor_points_of_time#w18479occ5, lessons_of_inheritance/anchor_points_of_time#w18479occ6
+- **focus** ×3 (lines 88, 138, 142): lessons_of_inheritance/anchor_points_of_time#w2564, lessons_of_inheritance/anchor_points_of_time#w2564occ2, lessons_of_inheritance/anchor_points_of_time#w2564occ3
+- **galactic powers** ×1 (lines 88): lessons_of_inheritance/anchor_points_of_time#w3018occ3
+- **fourteen star systems** ×2 (lines 88, 120): lessons_of_inheritance/anchor_points_of_time#w3004, lessons_of_inheritance/anchor_points_of_time#w3004occ2
+- **negotiator** ×3 (lines 88, 90, 122): lessons_of_inheritance/anchor_points_of_time#w18480, lessons_of_inheritance/anchor_points_of_time#w18480occ2, lessons_of_inheritance/anchor_points_of_time#w18480occ3
+- **trust** ×3 (lines 88, 90, 122): lessons_of_inheritance/anchor_points_of_time#w1582, lessons_of_inheritance/anchor_points_of_time#w1582occ2, lessons_of_inheritance/anchor_points_of_time#w1582occ3
+- **attack** ×3 (lines 88, 136, 200): lessons_of_inheritance/anchor_points_of_time#w1929, lessons_of_inheritance/anchor_points_of_time#w1929occ2, lessons_of_inheritance/anchor_points_of_time#w1929occ3
+- **conference chamber** ×1 (lines 90): lessons_of_inheritance/anchor_points_of_time#w246
+- **ultimatums** ×1 (lines 90): lessons_of_inheritance/anchor_points_of_time#w18482
+- **cooperation** ×8 (lines 90, 96, 120, 122, 164, 238, 262, 266): lessons_of_inheritance/anchor_points_of_time#w931, lessons_of_inheritance/anchor_points_of_time#w931occ2, lessons_of_inheritance/anchor_points_of_time#w931occ3, lessons_of_inheritance/anchor_points_of_time#w931occ4, lessons_of_inheritance/anchor_points_of_time#w931occ5, lessons_of_inheritance/anchor_points_of_time#w931occ6 …
+- **Time raiders** ×1 (lines 94) [variant of time raiders]: lessons_of_inheritance/anchor_points_of_time#w15
+- **raiders** ×5 (lines 94, 122, 132, 134, 136): lessons_of_inheritance/anchor_points_of_time#w6695, lessons_of_inheritance/anchor_points_of_time#w6695occ2, lessons_of_inheritance/anchor_points_of_time#w6695occ4, lessons_of_inheritance/anchor_points_of_time#w6695occ5, lessons_of_inheritance/anchor_points_of_time#w6695occ6
+- **temporal chaos** ×1 (lines 94): lessons_of_inheritance/anchor_points_of_time#w133occ16
+- **paradoxes** ×3 (lines 94, 254, 284): lessons_of_inheritance/anchor_points_of_time#w11111, lessons_of_inheritance/anchor_points_of_time#w11111occ2, lessons_of_inheritance/anchor_points_of_time#w11111occ3
+- **anger** ×2 (lines 96, 98): lessons_of_inheritance/anchor_points_of_time#w7245, lessons_of_inheritance/anchor_points_of_time#w7245occ2
+- **threatened node** ×2 (lines 98, 120): lessons_of_inheritance/anchor_points_of_time#w5229occ3, lessons_of_inheritance/anchor_points_of_time#w5229occ5
+- **storm** ×3 (lines 102, 128, 140): lessons_of_inheritance/anchor_points_of_time#w4716, lessons_of_inheritance/anchor_points_of_time#w4716occ2, lessons_of_inheritance/anchor_points_of_time#w4716occ3
+- **contradiction** ×4 (lines 104, 200, 212, 246): lessons_of_inheritance/anchor_points_of_time#w6318, lessons_of_inheritance/anchor_points_of_time#w6318occ2, lessons_of_inheritance/anchor_points_of_time#w6318occ3, lessons_of_inheritance/anchor_points_of_time#w6318occ4
+- **anchor point** ×4 (lines 110, 132, 140, 142): lessons_of_inheritance/anchor_points_of_time#w278occ10, lessons_of_inheritance/anchor_points_of_time#w278occ13, lessons_of_inheritance/anchor_points_of_time#w278occ15, lessons_of_inheritance/anchor_points_of_time#w278occ17
+- **suppressed** ×3 (lines 112, 148, 254): lessons_of_inheritance/anchor_points_of_time#w3976, lessons_of_inheritance/anchor_points_of_time#w3976occ2, lessons_of_inheritance/anchor_points_of_time#w3976occ3
+- **infinite adaptability** ×1 (lines 112): lessons_of_inheritance/anchor_points_of_time#w1203
+- **role of immovable anchor** ×1 (lines 112): lessons_of_inheritance/anchor_points_of_time#w1444occ2
+- **immovable anchor** ×2 (lines 112, 148): lessons_of_inheritance/anchor_points_of_time#w349occ5, lessons_of_inheritance/anchor_points_of_time#w349occ7
+- **flickering node** ×1 (lines 114): lessons_of_inheritance/anchor_points_of_time#w3548occ3
+- **Green Mika's guidance** ×1 (lines 116): lessons_of_inheritance/anchor_points_of_time#w2149occ23
+- **grid structure** ×2 (lines 118, 196): lessons_of_inheritance/anchor_points_of_time#w8629occ10, lessons_of_inheritance/anchor_points_of_time#w8629occ17
+- **supportive energy** ×1 (lines 118): lessons_of_inheritance/anchor_points_of_time#w17767
+- **preservation** ×4 (lines 118, 138, 238, 252): lessons_of_inheritance/anchor_points_of_time#w4387, lessons_of_inheritance/anchor_points_of_time#w4387occ2, lessons_of_inheritance/anchor_points_of_time#w4387occ3, lessons_of_inheritance/anchor_points_of_time#w4387occ4
+- **temporal barriers** ×2 (lines 120, 124): lessons_of_inheritance/anchor_points_of_time#w133occ21, lessons_of_inheritance/anchor_points_of_time#w133occ23
+- **weight of civilizations** ×1 (lines 120): lessons_of_inheritance/anchor_points_of_time#w343occ3
+- **negotiations** ×1 (lines 120): lessons_of_inheritance/anchor_points_of_time#w18160
+- **devastating war** ×1 (lines 120): lessons_of_inheritance/anchor_points_of_time#w4794
+- **single moment of choice** ×1 (lines 120): lessons_of_inheritance/anchor_points_of_time#w1201occ2
+- **temporal connection** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w133occ22
+- **time raiders' attempts** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w328occ8
+- **subtle alterations** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w1451occ2
+- **aggression** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w3913
+- **violence** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w3107
+- **poison** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w4348
+- **clear stream** ×1 (lines 122): lessons_of_inheritance/anchor_points_of_time#w1867
+- **precise pattern** ×1 (lines 126): lessons_of_inheritance/anchor_points_of_time#w699
+- **integrity** ×3 (lines 126, 218, 244): lessons_of_inheritance/anchor_points_of_time#w5806, lessons_of_inheritance/anchor_points_of_time#w5806occ2, lessons_of_inheritance/anchor_points_of_time#w5806occ3
+- **sensation** ×2 (lines 128, 142): lessons_of_inheritance/anchor_points_of_time#w339, lessons_of_inheritance/anchor_points_of_time#w339occ2
+- **living stone** ×1 (lines 128): lessons_of_inheritance/anchor_points_of_time#w470
+- **single point of absolute determination** ×1 (lines 128): lessons_of_inheritance/anchor_points_of_time#w1201occ4
+- **This moment will not change** ×1 (lines 128): lessons_of_inheritance/anchor_points_of_time#w1999occ2
+- **This decision will not be altered** ×1 (lines 128): lessons_of_inheritance/anchor_points_of_time#w1999occ3
+- **This peace will not be stolen** ×1 (lines 128): lessons_of_inheritance/anchor_points_of_time#w1999occ4
+- **raiders' alterations** ×1 (lines 130): lessons_of_inheritance/anchor_points_of_time#w6695occ3
+- **stability field** ×1 (lines 130): lessons_of_inheritance/anchor_points_of_time#w2646occ15
+- **time raiders' assault** ×1 (lines 132): lessons_of_inheritance/anchor_points_of_time#w328occ9
+- **attacks** ×2 (lines 132, 136): lessons_of_inheritance/anchor_points_of_time#w3610, lessons_of_inheritance/anchor_points_of_time#w3610occ2
+- **chaotic flow** ×1 (lines 132): lessons_of_inheritance/anchor_points_of_time#w1911occ6
+- **release** ×1 (lines 132): lessons_of_inheritance/anchor_points_of_time#w1076
+- **erosion** ×1 (lines 134): lessons_of_inheritance/anchor_points_of_time#w2185
+- **test** ×6 (lines 134, 210, 228, 250, 266, 298): lessons_of_inheritance/anchor_points_of_time#w1060, lessons_of_inheritance/anchor_points_of_time#w1060occ2, lessons_of_inheritance/anchor_points_of_time#w1060occ3, lessons_of_inheritance/anchor_points_of_time#w1060occ4, lessons_of_inheritance/anchor_points_of_time#w1060occ5, lessons_of_inheritance/anchor_points_of_time#w1060occ6
+- **time raiders** ×1 (lines 136) [variant of Time raiders]: lessons_of_inheritance/anchor_points_of_time#w328occ10
+- **weapons** ×1 (lines 136): lessons_of_inheritance/anchor_points_of_time#w3042
+- **void** ×1 (lines 136): lessons_of_inheritance/anchor_points_of_time#w1123
+- **chosen configuration** ×1 (lines 136): lessons_of_inheritance/anchor_points_of_time#w918occ2
+- **quantum** ×1 (lines 136): lessons_of_inheritance/anchor_points_of_time#w150
+- **position** ×1 (lines 136): lessons_of_inheritance/anchor_points_of_time#w274
+- **experience** ×4 (lines 138, 144, 230, 232): lessons_of_inheritance/anchor_points_of_time#w769, lessons_of_inheritance/anchor_points_of_time#w769occ2, lessons_of_inheritance/anchor_points_of_time#w769occ3, lessons_of_inheritance/anchor_points_of_time#w769occ4
+- **exhilarating** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w9301
+- **exhausting** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w9995
+- **constant choice** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w1316
+- **passive endurance** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w6624
+- **active decision** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w5847occ2
+- **remain unchanged** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w3111
+- **reshape galaxies** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w2954occ2
+- **infinite possibility** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w1203occ2
+- **perfect preservation** ×1 (lines 138): lessons_of_inheritance/anchor_points_of_time#w585occ4
+- **raiders' final assault** ×1 (lines 140): lessons_of_inheritance/anchor_points_of_time#w6695occ7
+- **secure** ×5 (lines 140, 154, 194, 300, 314): lessons_of_inheritance/anchor_points_of_time#w4509, lessons_of_inheritance/anchor_points_of_time#w4509occ2, lessons_of_inheritance/anchor_points_of_time#w4509occ3, lessons_of_inheritance/anchor_points_of_time#w4509occ4, lessons_of_inheritance/anchor_points_of_time#w4509occ5
+- **releasing the anchor** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w1053
+- **normal state** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w5638occ4
+- **temporal integration** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w133occ25
+- **harmonious flow** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w6688occ2
+- **glowing** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w1837
+- **securely integrated** ×1 (lines 142): lessons_of_inheritance/anchor_points_of_time#w18490
+- **silver radiance** ×1 (lines 144): lessons_of_inheritance/anchor_points_of_time#w7438occ2
+- **anchoring experience** ×1 (lines 144): lessons_of_inheritance/anchor_points_of_time#w1275occ5
+- **muscle** ×1 (lines 146): lessons_of_inheritance/anchor_points_of_time#w1191
+- **discovery** ×2 (lines 148, 170): lessons_of_inheritance/anchor_points_of_time#w1600, lessons_of_inheritance/anchor_points_of_time#w1600occ2
+- **diminished** ×1 (lines 148): lessons_of_inheritance/anchor_points_of_time#w2161
+- **new forms of expression** ×1 (lines 148): lessons_of_inheritance/anchor_points_of_time#w523occ4
+- **complemented** ×1 (lines 148): lessons_of_inheritance/anchor_points_of_time#w6181
+- **replaced** ×1 (lines 148): lessons_of_inheritance/anchor_points_of_time#w7144
+- **harmonic resonance** ×4 (lines 150, 192, 260, 284): lessons_of_inheritance/anchor_points_of_time#w112occ2, lessons_of_inheritance/anchor_points_of_time#w112occ3, lessons_of_inheritance/anchor_points_of_time#w112occ4, lessons_of_inheritance/anchor_points_of_time#w112occ5
+- **temporal nodes** ×1 (lines 154): lessons_of_inheritance/anchor_points_of_time#w133occ31
+- **Earth** ×4 (lines 162, 182, 276, 304) [capitalised mid-sentence, also a Codex name: location Earth]: lessons_of_inheritance/anchor_points_of_time#w116, lessons_of_inheritance/anchor_points_of_time#w116occ2, lessons_of_inheritance/anchor_points_of_time#w116occ4, lessons_of_inheritance/anchor_points_of_time#w116occ5
+- **Moon** ×3 (lines 162, 262, 276) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w16116, lessons_of_inheritance/anchor_points_of_time#w16116occ2, lessons_of_inheritance/anchor_points_of_time#w16116occ3
+- **temporal dimensions** ×1 (lines 164): lessons_of_inheritance/anchor_points_of_time#w133occ32
+- **Human Awakening Sequence** ×1 (lines 168) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w6400
+- **language** ×3 (lines 170, 172, 174): lessons_of_inheritance/anchor_points_of_time#w645, lessons_of_inheritance/anchor_points_of_time#w645occ2, lessons_of_inheritance/anchor_points_of_time#w645occ3
+- **agriculture** ×3 (lines 170, 172, 174) [variant of Agriculture]: lessons_of_inheritance/anchor_points_of_time#w17406, lessons_of_inheritance/anchor_points_of_time#w17406occ2, lessons_of_inheritance/anchor_points_of_time#w17406occ3
+- **written history** ×3 (lines 170, 172, 174) [variant of Written history]: lessons_of_inheritance/anchor_points_of_time#w2322, lessons_of_inheritance/anchor_points_of_time#w2322occ2, lessons_of_inheritance/anchor_points_of_time#w2322occ3
+- **space travel** ×2 (lines 170, 172): lessons_of_inheritance/anchor_points_of_time#w190occ7, lessons_of_inheritance/anchor_points_of_time#w190occ8
+- **magical abilities** ×1 (lines 170): lessons_of_inheritance/anchor_points_of_time#w374
+- **human development** ×1 (lines 172): lessons_of_inheritance/anchor_points_of_time#w5447occ2
+- **Agriculture** ×1 (lines 174) [variant of agriculture]: lessons_of_inheritance/anchor_points_of_time#w18493
+- **Written history** ×1 (lines 174) [variant of written history]: lessons_of_inheritance/anchor_points_of_time#w18494
+- **technological advancement** ×2 (lines 174): lessons_of_inheritance/anchor_points_of_time#w3007occ2, lessons_of_inheritance/anchor_points_of_time#w3007occ3
+- **magical awakening** ×1 (lines 174): lessons_of_inheritance/anchor_points_of_time#w374occ2
+- **cosmic mantle** ×1 (lines 176): lessons_of_inheritance/anchor_points_of_time#w58occ26
+- **convergence** ×7 (lines 180, 264, 268, 284, 298, 310, 316): lessons_of_inheritance/anchor_points_of_time#w949, lessons_of_inheritance/anchor_points_of_time#w949occ2, lessons_of_inheritance/anchor_points_of_time#w949occ3, lessons_of_inheritance/anchor_points_of_time#w949occ4, lessons_of_inheritance/anchor_points_of_time#w949occ5, lessons_of_inheritance/anchor_points_of_time#w949occ6 …
+- **temporal anchors** ×1 (lines 180): lessons_of_inheritance/anchor_points_of_time#w133occ33
+- **individual powers** ×1 (lines 186): lessons_of_inheritance/anchor_points_of_time#w1336occ7
+- **temporal structure** ×1 (lines 192): lessons_of_inheritance/anchor_points_of_time#w133occ34
+- **cosmic music** ×1 (lines 194): lessons_of_inheritance/anchor_points_of_time#w58occ28
+- **Temporal paradox cascade** ×2 (lines 198, 202): lessons_of_inheritance/anchor_points_of_time#w6535occ4, lessons_of_inheritance/anchor_points_of_time#w6535occ5
+- **Level Seven** ×1 (lines 198): lessons_of_inheritance/anchor_points_of_time#w8010
+- **resolution** ×13 (lines 216, 218, 230, 232, 234, 238, 242, 244, 246, 248, 254, 286, 300): lessons_of_inheritance/anchor_points_of_time#w2430, lessons_of_inheritance/anchor_points_of_time#w2430occ2, lessons_of_inheritance/anchor_points_of_time#w2430occ3, lessons_of_inheritance/anchor_points_of_time#w2430occ4, lessons_of_inheritance/anchor_points_of_time#w2430occ5, lessons_of_inheritance/anchor_points_of_time#w2430occ6 …
+- **realities** ×4 (lines 218, 224, 232, 236): lessons_of_inheritance/anchor_points_of_time#w8104, lessons_of_inheritance/anchor_points_of_time#w8104occ2, lessons_of_inheritance/anchor_points_of_time#w8104occ3, lessons_of_inheritance/anchor_points_of_time#w8104occ4
+- **Temporal Guardian** ×3 (lines 222, 240, 262) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w6535occ6, lessons_of_inheritance/anchor_points_of_time#w6535occ7, lessons_of_inheritance/anchor_points_of_time#w6535occ8
+- **galactic war** ×2 (lines 222, 234): lessons_of_inheritance/anchor_points_of_time#w3018occ4, lessons_of_inheritance/anchor_points_of_time#w3018occ5
+- **multiple powerful beings** ×1 (lines 226): lessons_of_inheritance/anchor_points_of_time#w1860occ17
+- **dominant timeline** ×2 (lines 230, 236): lessons_of_inheritance/anchor_points_of_time#w12394, lessons_of_inheritance/anchor_points_of_time#w12394occ2
+- **greatest good** ×1 (lines 230): lessons_of_inheritance/anchor_points_of_time#w4510
+- **paradox cascade** ×1 (lines 232): lessons_of_inheritance/anchor_points_of_time#w10148occ13
+- **Earth-Moon Bridge** ×1 (lines 262) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w116occ3
+- **community** ×5 (lines 266, 274, 286, 304, 318): lessons_of_inheritance/anchor_points_of_time#w1967, lessons_of_inheritance/anchor_points_of_time#w1967occ2, lessons_of_inheritance/anchor_points_of_time#w1967occ3, lessons_of_inheritance/anchor_points_of_time#w1967occ4, lessons_of_inheritance/anchor_points_of_time#w1967occ5
+- **cosmic heritage** ×1 (lines 268): lessons_of_inheritance/anchor_points_of_time#w58occ38
+- **Crimson Blood** ×1 (lines 270) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w2984
+- **planetary networks** ×1 (lines 270): lessons_of_inheritance/anchor_points_of_time#w103occ10
+- **stellar heritage** ×1 (lines 270): lessons_of_inheritance/anchor_points_of_time#w3071
+- **cosmic fire** ×1 (lines 270): lessons_of_inheritance/anchor_points_of_time#w58occ41
+- **cosmic shadow mastery** ×1 (lines 270): lessons_of_inheritance/anchor_points_of_time#w58occ42
+- **Five Mikas** ×1 (lines 272) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w2023
+- **Foundation Chamber** ×2 (lines 276, 304) [capitalised mid-sentence]: lessons_of_inheritance/anchor_points_of_time#w2805occ3, lessons_of_inheritance/anchor_points_of_time#w2805occ4
+- **paradox resolution** ×1 (lines 286): lessons_of_inheritance/anchor_points_of_time#w10148occ18
+- **cosmic connections** ×1 (lines 286): lessons_of_inheritance/anchor_points_of_time#w58occ49
+- **temporal guardian training** ×1 (lines 300): lessons_of_inheritance/anchor_points_of_time#w133occ49
+
+## Not found in the cited line (kept for review)
+
+- L6: viewing portal
+- L6: Keen's trial
+- L6: Green Mika's earthen domain
+- L10: viewing screen
+- L12: viewing screen
+- L14: viewing screen
+- L18: viewing screen
+- L20: viewing screen
+- L22: viewing screen
+- L24: viewing screen
+- L38: glow
+- L38: intensity
+- L38: pattern
+- L38: system
+- L39: Temporal Foundation Grid
+- L44: stress point
+- L44: connection
+- L44: moment
+- L44: force
+- L46: timeline
+- L48: anchor point
+- L48: region
+- L50: cluster
+- L54: show cruelty
+- L54: inspire generations
+- L54: prevent
+- L54: start
+- L58: point
+- L58: flicker
+- L58: node
+- L58: force
+- L60: point
+- L64: flicker
+- L64: reaction
+- L64: force
+- L92: threatened node
+- L102: adaptability
+- L102: immobility
+- L102: stability
+- L122: single moment of choice
+- L122: fourteen star systems
+- L126: temporal connection
+- L136: absorb
+- L148: chaos essence
+- L164: spatial dimensions
+- L184: earth magic
+- L194: temporal grid
+- L194: temporal stability
+- L200: anchor points
+- L230: temporal grid
+- L220: Nexus Choice
+- L224: versions of events
+- L226: timelines
+- L226: versions of events
+- L226: realities
+- L228: temporal grid
+- L234: paradox cascade
+- L236: paradox cascade
+- L244: paradox cascade
+- L250: temporal grid
+- L252: temporal grid
+- L258: viewing portal
+- L264: temporal grid
+- L268: stellar heritage
+- L268: cosmic fire
+- L272: temporal grid
+- L274: temporal grid
+- L278: temporal grid
+- L280: temporal grid
+- L284: temporal grid
+- L286: temporal grid
+- L288: temporal grid
+- L290: temporal grid
+- L292: temporal grid
+- L296: temporal grid
+- L296: convergence
+- L298: cosmic conflicts
+- L300: temporal grid

@@ -1,0 +1,338 @@
+---
+chapter_number: '034'
+chapter: the_ragnarok/the_250
+index_kind: objects
+source: book_06_the_ragnarok/034_the_250.md
+source_sha256: 701f9e7872ae04f22bb6ab24e9d6301d5081e9129f102f598d4f391b71826f5e
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/the_250
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **cavern** ×6 (lines 4, 8, 14, 18, 22, 50): the_ragnarok/the_250#w7142, the_ragnarok/the_250#w7142occ2, the_ragnarok/the_250#w7142occ3, the_ragnarok/the_250#w7142occ4, the_ragnarok/the_250#w7142occ5, the_ragnarok/the_250#w7142occ6
+- **ice** ×15 (lines 4, 8, 10, 18, 20, 22, 34, 36, 38, 46, 48, 50) [variant of Ice]: the_ragnarok/the_250#w1030, the_ragnarok/the_250#w1030occ2, the_ragnarok/the_250#w1030occ3, the_ragnarok/the_250#w1030occ5, the_ragnarok/the_250#w1030occ6, the_ragnarok/the_250#w1030occ7 …
+- **frozen stone** ×2 (lines 4, 36): the_ragnarok/the_250#w1921, the_ragnarok/the_250#w1921occ6
+- **Kaelen** ×64 (lines 4, 8, 10, 14, 18, 20, 22, 24, 26, 30, 34, 36, 38, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 66, 68, 70, 72, 74, 78, 84, 86, 88, 90) [capitalised mid-sentence]: the_ragnarok/the_250#w10929, the_ragnarok/the_250#w10929occ2, the_ragnarok/the_250#w10929occ3, the_ragnarok/the_250#w10929occ4, the_ragnarok/the_250#w10929occ5, the_ragnarok/the_250#w10929occ6 …
+- **frozen waterfall** ×2 (lines 4, 10): the_ragnarok/the_250#w1921occ2, the_ragnarok/the_250#w1921occ3
+- **deep, dark pool** ×1 (lines 4): the_ragnarok/the_250#w494
+- **icefall** ×1 (lines 4): the_ragnarok/the_250#w11513
+- **cluster of fist-sized crystals** ×1 (lines 4): the_ragnarok/the_250#w2013
+- **raw chroniton nodes** ×1 (lines 4): the_ragnarok/the_250#w202
+- **chroniton** ×10 (lines 4, 26, 42, 50, 52, 88, 90): the_ragnarok/the_250#w10964, the_ragnarok/the_250#w10964occ2, the_ragnarok/the_250#w10964occ4, the_ragnarok/the_250#w10964occ6, the_ragnarok/the_250#w10964occ7, the_ragnarok/the_250#w10964occ8 …
+- **corrupted Spire** ×3 (lines 4, 26, 34): the_ragnarok/the_250#w4792, the_ragnarok/the_250#w4792occ2, the_ragnarok/the_250#w4792occ3
+- **Spire** ×15 (lines 4, 26, 30, 34, 36, 38, 42, 44) [capitalised mid-sentence]: the_ragnarok/the_250#w11128, the_ragnarok/the_250#w11128occ2, the_ragnarok/the_250#w11128occ3, the_ragnarok/the_250#w11128occ4, the_ragnarok/the_250#w11128occ5, the_ragnarok/the_250#w11128occ6 …
+- **Chronohounds** ×6 (lines 4, 6, 8, 18, 20, 36) [capitalised mid-sentence]: the_ragnarok/the_250#w11148, the_ragnarok/the_250#w11148occ2, the_ragnarok/the_250#w11148occ3, the_ragnarok/the_250#w11148occ4, the_ragnarok/the_250#w11148occ5, the_ragnarok/the_250#w11148occ6
+- **Geralt** ×92 (lines 4, 6, 10, 12, 16, 18, 20, 22, 24, 28, 30, 32, 34, 36, 38, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/the_250#w6822, the_ragnarok/the_250#w6822occ2, the_ragnarok/the_250#w6822occ3, the_ragnarok/the_250#w6822occ4, the_ragnarok/the_250#w6822occ5, the_ragnarok/the_250#w6822occ6 …
+- **The applicator** ×16 (lines 4, 8, 16, 22, 24, 28, 38, 42, 58, 72, 78, 84, 86) [variant of the applicator]: the_ragnarok/the_250#w10occ2, the_ragnarok/the_250#w10occ6, the_ragnarok/the_250#w10occ14, the_ragnarok/the_250#w10occ16, the_ragnarok/the_250#w10occ18, the_ragnarok/the_250#w10occ25 …
+- **applicator** ×40 (lines 4, 6, 8, 16, 20, 22, 24, 28, 36, 38, 42, 46, 52, 54, 58, 66, 68, 70, 72, 76, 78, 80, 82, 84, 86, 88, 90): the_ragnarok/the_250#w10896, the_ragnarok/the_250#w10896occ2, the_ragnarok/the_250#w10896occ3, the_ragnarok/the_250#w10896occ4, the_ragnarok/the_250#w10896occ5, the_ragnarok/the_250#w10896occ6 …
+- **resonance** ×7 (lines 4, 16, 28, 36, 68, 70, 90): the_ragnarok/the_250#w496, the_ragnarok/the_250#w496occ2, the_ragnarok/the_250#w496occ3, the_ragnarok/the_250#w496occ4, the_ragnarok/the_250#w496occ5, the_ragnarok/the_250#w496occ6 …
+- **armor** ×31 (lines 4, 6, 8, 16, 20, 24, 28, 36, 38, 42, 46, 48, 52, 54, 68, 70, 72, 76, 78, 80, 84, 88) [variant of Armor]: the_ragnarok/the_250#w7457, the_ragnarok/the_250#w7457occ2, the_ragnarok/the_250#w7457occ3, the_ragnarok/the_250#w7457occ4, the_ragnarok/the_250#w7457occ5, the_ragnarok/the_250#w7457occ6 …
+- **tripartite signature** ×3 (lines 4, 36, 90): the_ragnarok/the_250#w10934, the_ragnarok/the_250#w10934occ5, the_ragnarok/the_250#w10934occ12
+- **the applicator** ×11 (lines 6, 20, 46, 52, 66, 70, 76, 86, 88, 90) [variant of The applicator]: the_ragnarok/the_250#w20occ10, the_ragnarok/the_250#w20occ65, the_ragnarok/the_250#w20occ169, the_ragnarok/the_250#w20occ188, the_ragnarok/the_250#w20occ193, the_ragnarok/the_250#w20occ265 …
+- **will** ×18 (lines 6, 14, 16, 18, 28, 34, 38, 42, 52, 54, 68, 70, 76, 80, 84): the_ragnarok/the_250#w872, the_ragnarok/the_250#w872occ2, the_ragnarok/the_250#w872occ3, the_ragnarok/the_250#w872occ4, the_ragnarok/the_250#w872occ5, the_ragnarok/the_250#w872occ6 …
+- **tripartite harmony** ×5 (lines 6, 28, 42, 68, 84): the_ragnarok/the_250#w10934occ2, the_ragnarok/the_250#w10934occ3, the_ragnarok/the_250#w10934occ6, the_ragnarok/the_250#w10934occ8, the_ragnarok/the_250#w10934occ11
+- **galactic eyes** ×7 (lines 10, 18, 30, 46, 68, 78, 90): the_ragnarok/the_250#w3018, the_ragnarok/the_250#w3018occ2, the_ragnarok/the_250#w3018occ3, the_ragnarok/the_250#w3018occ4, the_ragnarok/the_250#w3018occ5, the_ragnarok/the_250#w3018occ6 …
+- **Zaryonic Pattern** ×2 (lines 10, 18) [capitalised mid-sentence]: the_ragnarok/the_250#w11535, the_ragnarok/the_250#w11535occ2
+- **time** ×20 (lines 12, 14, 20, 30, 36, 38, 52, 56, 58, 60, 64, 78, 82, 84, 86, 88) [variant of Time]: the_ragnarok/the_250#w328, the_ragnarok/the_250#w328occ2, the_ragnarok/the_250#w328occ3, the_ragnarok/the_250#w328occ4, the_ragnarok/the_250#w328occ5, the_ragnarok/the_250#w328occ6 …
+- **dragon armor** ×5 (lines 16, 24, 38, 88): the_ragnarok/the_250#w9129, the_ragnarok/the_250#w9129occ2, the_ragnarok/the_250#w9129occ3, the_ragnarok/the_250#w9129occ4, the_ragnarok/the_250#w9129occ5
+- **Armor** ×1 (lines 16) [variant of armor]: the_ragnarok/the_250#w8921
+- **deep** ×9 (lines 16, 24, 30, 36, 38, 42, 46, 70, 72): the_ragnarok/the_250#w494occ2, the_ragnarok/the_250#w494occ3, the_ragnarok/the_250#w494occ4, the_ragnarok/the_250#w494occ5, the_ragnarok/the_250#w494occ6, the_ragnarok/the_250#w494occ7 …
+- **bedrock** ×2 (lines 16, 42): the_ragnarok/the_250#w350, the_ragnarok/the_250#w350occ2
+- **ice wall** ×1 (lines 18): the_ragnarok/the_250#w1030occ4
+- **screeching** ×1 (lines 18): the_ragnarok/the_250#w11158
+- **Mika** ×17 (lines 18, 20, 28, 32, 34, 42, 52, 56, 70, 72, 76, 78, 80, 82, 86, 90) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/the_250#w7362, the_ragnarok/the_250#w7362occ2, the_ragnarok/the_250#w7362occ3, the_ragnarok/the_250#w7362occ4, the_ragnarok/the_250#w7362occ5, the_ragnarok/the_250#w7362occ6 …
+- **Five** ×9 (lines 18, 20, 32, 34, 70, 78, 80, 82) [capitalised mid-sentence]: the_ragnarok/the_250#w2023, the_ragnarok/the_250#w2023occ2, the_ragnarok/the_250#w2023occ3, the_ragnarok/the_250#w2023occ4, the_ragnarok/the_250#w2023occ5, the_ragnarok/the_250#w2023occ6 …
+- **Harbinger** ×5 (lines 18, 20, 32, 82, 84) [capitalised mid-sentence]: the_ragnarok/the_250#w10249, the_ragnarok/the_250#w10249occ2, the_ragnarok/the_250#w10249occ3, the_ragnarok/the_250#w10249occ4, the_ragnarok/the_250#w10249occ5
+- **tunnel** ×11 (lines 18, 20, 22, 42, 46, 48, 56, 58): the_ragnarok/the_250#w2838, the_ragnarok/the_250#w2838occ2, the_ragnarok/the_250#w2838occ3, the_ragnarok/the_250#w2838occ4, the_ragnarok/the_250#w2838occ5, the_ragnarok/the_250#w2838occ6 …
+- **the unmaking point** ×2 (lines 18, 78): the_ragnarok/the_250#w20occ51, the_ragnarok/the_250#w20occ323
+- **Temporal Guardian essence** ×1 (lines 18): the_ragnarok/the_250#w6535
+- **anchor** ×18 (lines 18, 30, 32, 34, 36, 42, 44, 56, 58, 60, 74, 76, 88, 90): the_ragnarok/the_250#w278, the_ragnarok/the_250#w278occ2, the_ragnarok/the_250#w278occ3, the_ragnarok/the_250#w278occ4, the_ragnarok/the_250#w278occ5, the_ragnarok/the_250#w278occ6 …
+- **temporal arts** ×1 (lines 18): the_ragnarok/the_250#w133occ3
+- **pocket** ×3 (lines 18, 74, 76): the_ragnarok/the_250#w6139, the_ragnarok/the_250#w6139occ2, the_ragnarok/the_250#w6139occ3
+- **250** ×13 (lines 18, 20, 32, 34, 70, 72, 78, 80, 82, 86, 92) [capitalised mid-sentence]: the_ragnarok/the_250#w11511occ2, the_ragnarok/the_250#w11511occ3, the_ragnarok/the_250#w11511occ4, the_ragnarok/the_250#w11511occ5, the_ragnarok/the_250#w11511occ6, the_ragnarok/the_250#w11511occ7 …
+- **stabilized nodes** ×1 (lines 20): the_ragnarok/the_250#w1073occ2
+- **path** ×11 (lines 20, 26, 30, 34, 46, 62, 66, 72, 74, 84): the_ragnarok/the_250#w5188, the_ragnarok/the_250#w5188occ2, the_ragnarok/the_250#w5188occ3, the_ragnarok/the_250#w5188occ4, the_ragnarok/the_250#w5188occ5, the_ragnarok/the_250#w5188occ6 …
+- **thermal gradients** ×1 (lines 22): the_ragnarok/the_250#w229
+- **Ice** ×1 (lines 22) [variant of ice]: the_ragnarok/the_250#w5820
+- **sheer drop** ×1 (lines 22): the_ragnarok/the_250#w1322occ2
+- **bio-luminescent glow** ×1 (lines 22): the_ragnarok/the_250#w3034
+- **colossal fungi** ×1 (lines 22): the_ragnarok/the_250#w11571
+- **city** ×5 (lines 22, 24, 26, 50, 52): the_ragnarok/the_250#w2632, the_ragnarok/the_250#w2632occ2, the_ragnarok/the_250#w2632occ3, the_ragnarok/the_250#w2632occ4, the_ragnarok/the_250#w2632occ5
+- **Crumbling towers** ×1 (lines 22): the_ragnarok/the_250#w11572
+- **air** ×14 (lines 22, 30, 42, 46, 50, 52, 58, 62, 66, 70, 72, 76, 80, 88): the_ragnarok/the_250#w1245, the_ragnarok/the_250#w1245occ2, the_ragnarok/the_250#w1245occ3, the_ragnarok/the_250#w1245occ4, the_ragnarok/the_250#w1245occ5, the_ragnarok/the_250#w1245occ6 …
+- **dust** ×2 (lines 22, 62): the_ragnarok/the_250#w2508, the_ragnarok/the_250#w2508occ3
+- **chroniton sinkhole** ×1 (lines 24): the_ragnarok/the_250#w10964occ3
+- **sinkhole** ×12 (lines 24, 26, 28, 30, 34, 36, 42, 44, 46): the_ragnarok/the_250#w11029, the_ragnarok/the_250#w11029occ2, the_ragnarok/the_250#w11029occ3, the_ragnarok/the_250#w11029occ4, the_ragnarok/the_250#w11029occ5, the_ragnarok/the_250#w11029occ6 …
+- **drip of meltwater** ×1 (lines 24): the_ragnarok/the_250#w7417
+- **Time** ×5 (lines 24, 30, 56, 74, 90) [variant of time]: the_ragnarok/the_250#w15, the_ragnarok/the_250#w15occ2, the_ragnarok/the_250#w15occ3, the_ragnarok/the_250#w15occ4, the_ragnarok/the_250#w15occ5
+- **Chroniton saturation** ×1 (lines 24): the_ragnarok/the_250#w11004
+- **Temporal inertia** ×1 (lines 24) [variant of temporal inertia]: the_ragnarok/the_250#w6535occ2
+- **sluggish pulse** ×1 (lines 24): the_ragnarok/the_250#w4057
+- **external drag** ×1 (lines 26): the_ragnarok/the_250#w2117
+- **drag** ×10 (lines 26, 30, 34, 36, 38, 42, 44): the_ragnarok/the_250#w11580, the_ragnarok/the_250#w11580occ2, the_ragnarok/the_250#w11580occ3, the_ragnarok/the_250#w11580occ4, the_ragnarok/the_250#w11580occ5, the_ragnarok/the_250#w11580occ6 …
+- **vine** ×1 (lines 26): the_ragnarok/the_250#w11297
+- **sickly green light** ×3 (lines 26, 34, 38): the_ragnarok/the_250#w11127, the_ragnarok/the_250#w11127occ2, the_ragnarok/the_250#w11127occ3
+- **green light** ×3 (lines 26, 34, 38): the_ragnarok/the_250#w1119occ2, the_ragnarok/the_250#w1119occ3, the_ragnarok/the_250#w1119occ4
+- **temporal current** ×1 (lines 26): the_ragnarok/the_250#w133occ4
+- **core** ×17 (lines 28, 30, 34, 36, 38, 42, 44, 50, 72, 74, 80): the_ragnarok/the_250#w104, the_ragnarok/the_250#w104occ2, the_ragnarok/the_250#w104occ3, the_ragnarok/the_250#w104occ4, the_ragnarok/the_250#w104occ5, the_ragnarok/the_250#w104occ6 …
+- **intent** ×1 (lines 28): the_ragnarok/the_250#w3915
+- **chroniton sludge** ×1 (lines 28): the_ragnarok/the_250#w10964occ5
+- **internal rhythm** ×1 (lines 28): the_ragnarok/the_250#w2116occ2
+- **heartbeat** ×1 (lines 28): the_ragnarok/the_250#w1450
+- **dust motes** ×1 (lines 30): the_ragnarok/the_250#w2508occ2
+- **thick air** ×1 (lines 30): the_ragnarok/the_250#w6862occ5
+- **temporal sludge** ×1 (lines 30): the_ragnarok/the_250#w133occ5
+- **oblivion** ×1 (lines 32): the_ragnarok/the_250#w11593
+- **Ragnarok** ×1 (lines 32) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/the_250#w8560
+- **chains** ×1 (lines 32): the_ragnarok/the_250#w427
+- **physics** ×1 (lines 32): the_ragnarok/the_250#w2997
+- **cold light** ×1 (lines 32): the_ragnarok/the_250#w2268occ2
+- **reptilian scales** ×1 (lines 32): the_ragnarok/the_250#w6990
+- **alien suns** ×1 (lines 32): the_ragnarok/the_250#w3010
+- **shields** ×1 (lines 32): the_ragnarok/the_250#w9578
+- **temporal tar** ×2 (lines 32, 42): the_ragnarok/the_250#w133occ6, the_ragnarok/the_250#w133occ9
+- **collapsed archway** ×1 (lines 34): the_ragnarok/the_250#w1910
+- **glowing ice-vines** ×1 (lines 34) [variant of Glowing ice-vines]: the_ragnarok/the_250#w1837
+- **rubble** ×3 (lines 34, 38): the_ragnarok/the_250#w2514, the_ragnarok/the_250#w2514occ2, the_ragnarok/the_250#w2514occ4
+- **jagged fissure** ×1 (lines 34): the_ragnarok/the_250#w11110occ4
+- **fissure** ×7 (lines 34, 36, 38, 44): the_ragnarok/the_250#w11114, the_ragnarok/the_250#w11114occ2, the_ragnarok/the_250#w11114occ3, the_ragnarok/the_250#w11114occ4, the_ragnarok/the_250#w11114occ5, the_ragnarok/the_250#w11114occ6 …
+- **tripartite core** ×3 (lines 34, 50, 80): the_ragnarok/the_250#w10934occ4, the_ragnarok/the_250#w10934occ7, the_ragnarok/the_250#w10934occ10
+- **applicator structure** ×1 (lines 34): the_ragnarok/the_250#w10896occ13
+- **armor power** ×1 (lines 34): the_ragnarok/the_250#w7457occ12
+- **iron will** ×1 (lines 34): the_ragnarok/the_250#w3390
+- **Resonance spike** ×1 (lines 36): the_ragnarok/the_250#w6556
+- **rubble pile** ×1 (lines 36): the_ragnarok/the_250#w2514occ3
+- **Glowing ice-vines** ×1 (lines 36) [variant of glowing ice-vines]: the_ragnarok/the_250#w11603
+- **stasis** ×7 (lines 36, 38, 42): the_ragnarok/the_250#w388, the_ragnarok/the_250#w388occ2, the_ragnarok/the_250#w388occ3, the_ragnarok/the_250#w388occ4, the_ragnarok/the_250#w388occ5, the_ragnarok/the_250#w388occ6 …
+- **counter-harmony** ×3 (lines 38, 42, 70): the_ragnarok/the_250#w10150, the_ragnarok/the_250#w10150occ2, the_ragnarok/the_250#w10150occ3
+- **blade** ×5 (lines 38, 48, 50, 52): the_ragnarok/the_250#w4553, the_ragnarok/the_250#w4553occ2, the_ragnarok/the_250#w4553occ3, the_ragnarok/the_250#w4553occ4, the_ragnarok/the_250#w4553occ5
+- **plunge** ×1 (lines 42): the_ragnarok/the_250#w1086
+- **Spire’s core** ×1 (lines 42): the_ragnarok/the_250#w11128occ12
+- **corrupted chroniton engine** ×1 (lines 42): the_ragnarok/the_250#w4792occ5
+- **corruption** ×6 (lines 42, 44): the_ragnarok/the_250#w5265, the_ragnarok/the_250#w5265occ2, the_ragnarok/the_250#w5265occ3, the_ragnarok/the_250#w5265occ4, the_ragnarok/the_250#w5265occ5, the_ragnarok/the_250#w5265occ6
+- **obsidian platform** ×1 (lines 42): the_ragnarok/the_250#w4603
+- **Spire housing** ×1 (lines 42): the_ragnarok/the_250#w11128occ14
+- **Assimilation** ×1 (lines 42): the_ragnarok/the_250#w11617
+- **golden light** ×5 (lines 42, 44, 64, 72, 82): the_ragnarok/the_250#w3008, the_ragnarok/the_250#w3008occ3, the_ragnarok/the_250#w3008occ5, the_ragnarok/the_250#w3008occ6, the_ragnarok/the_250#w3008occ7
+- **fracture locus** ×2 (lines 44, 48): the_ragnarok/the_250#w4355occ2, the_ragnarok/the_250#w4355occ5
+- **pitch-black tunnel** ×1 (lines 46): the_ragnarok/the_250#w8042
+- **ancient ice** ×1 (lines 46): the_ragnarok/the_250#w821occ2
+- **temporal light** ×2 (lines 46, 48): the_ragnarok/the_250#w133occ10, the_ragnarok/the_250#w133occ11
+- **ice walls** ×1 (lines 46): the_ragnarok/the_250#w1030occ14
+- **locus fracture** ×5 (lines 46, 50, 54, 68): the_ragnarok/the_250#w11542occ3, the_ragnarok/the_250#w11542occ5, the_ragnarok/the_250#w11542occ6, the_ragnarok/the_250#w11542occ7, the_ragnarok/the_250#w11542occ8
+- **Chroniton readings** ×1 (lines 46): the_ragnarok/the_250#w11004occ2
+- **paradox** ×7 (lines 46, 48, 52, 54, 56): the_ragnarok/the_250#w10148, the_ragnarok/the_250#w10148occ2, the_ragnarok/the_250#w10148occ3, the_ragnarok/the_250#w10148occ4, the_ragnarok/the_250#w10148occ5, the_ragnarok/the_250#w10148occ6 …
+- **cavernous ice chamber** ×1 (lines 48): the_ragnarok/the_250#w11625
+- **slick floor** ×1 (lines 48): the_ragnarok/the_250#w11165occ3
+- **wolf cubs** ×1 (lines 48): the_ragnarok/the_250#w11627
+- **frost-coated fur** ×1 (lines 48): the_ragnarok/the_250#w2137
+- **claw mark** ×1 (lines 48): the_ragnarok/the_250#w11629
+- **crude archway** ×1 (lines 48): the_ragnarok/the_250#w614
+- **unstable light** ×1 (lines 48): the_ragnarok/the_250#w4425occ3
+- **the frozen cubs** ×3 (lines 48, 54, 56): the_ragnarok/the_250#w20occ176, the_ragnarok/the_250#w20occ210, the_ragnarok/the_250#w20occ214
+- **grivet** ×6 (lines 50, 58, 60, 62): the_ragnarok/the_250#w11645, the_ragnarok/the_250#w11645occ2, the_ragnarok/the_250#w11645occ4, the_ragnarok/the_250#w11645occ5, the_ragnarok/the_250#w11645occ6, the_ragnarok/the_250#w11645occ7
+- **vortex** ×11 (lines 50, 54, 74, 76, 78, 86, 88): the_ragnarok/the_250#w1942, the_ragnarok/the_250#w1942occ2, the_ragnarok/the_250#w1942occ3, the_ragnarok/the_250#w1942occ4, the_ragnarok/the_250#w1942occ5, the_ragnarok/the_250#w1942occ6 …
+- **the vortex** ×5 (lines 50, 74, 76, 78, 88) [variant of The vortex]: the_ragnarok/the_250#w20occ187, the_ragnarok/the_250#w20occ303, the_ragnarok/the_250#w20occ317, the_ragnarok/the_250#w20occ331, the_ragnarok/the_250#w20occ356
+- **temporal sigil** ×1 (lines 52): the_ragnarok/the_250#w133occ14
+- **stolen city street scene** ×1 (lines 52): the_ragnarok/the_250#w8140occ4
+- **lion’s roar** ×1 (lines 54): the_ragnarok/the_250#w11638occ2
+- **raindrop** ×1 (lines 54): the_ragnarok/the_250#w11663
+- **sealed fracture point** ×1 (lines 56): the_ragnarok/the_250#w5138occ2
+- **gold light** ×1 (lines 56): the_ragnarok/the_250#w7454
+- **echo** ×12 (lines 56, 60, 66, 68, 72, 78, 80): the_ragnarok/the_250#w3708, the_ragnarok/the_250#w3708occ2, the_ragnarok/the_250#w3708occ3, the_ragnarok/the_250#w3708occ4, the_ragnarok/the_250#w3708occ5, the_ragnarok/the_250#w3708occ6 …
+- **settlement** ×11 (lines 56, 58, 60, 64): the_ragnarok/the_250#w10750, the_ragnarok/the_250#w10750occ2, the_ragnarok/the_250#w10750occ3, the_ragnarok/the_250#w10750occ4, the_ragnarok/the_250#w10750occ5, the_ragnarok/the_250#w10750occ6 …
+- **ice tunnel** ×1 (lines 56): the_ragnarok/the_250#w1030occ18
+- **golden glow** ×1 (lines 56): the_ragnarok/the_250#w3008occ4
+- **windswept plateau** ×1 (lines 58): the_ragnarok/the_250#w11683
+- **plateau** ×2 (lines 58, 68): the_ragnarok/the_250#w11402, the_ragnarok/the_250#w11402occ2
+- **valley** ×5 (lines 58, 66, 68, 70, 72): the_ragnarok/the_250#w2643, the_ragnarok/the_250#w2643occ2, the_ragnarok/the_250#w2643occ3, the_ragnarok/the_250#w2643occ4, the_ragnarok/the_250#w2643occ5
+- **dense, alien forest** ×1 (lines 58): the_ragnarok/the_250#w3098
+- **forest** ×4 (lines 58, 74, 76, 88): the_ragnarok/the_250#w1413, the_ragnarok/the_250#w1413occ2, the_ragnarok/the_250#w1413occ3, the_ragnarok/the_250#w1413occ4
+- **crude stone huts** ×1 (lines 58): the_ragnarok/the_250#w614occ3
+- **central plaza** ×1 (lines 58): the_ragnarok/the_250#w2636occ2
+- **plaza** ×3 (lines 58, 60, 64): the_ragnarok/the_250#w11686, the_ragnarok/the_250#w11686occ2, the_ragnarok/the_250#w11686occ3
+- **Smoke** ×1 (lines 58): the_ragnarok/the_250#w11687
+- **chimneys** ×1 (lines 58): the_ragnarok/the_250#w11689
+- **pine resin** ×1 (lines 58): the_ragnarok/the_250#w11691
+- **damp earth** ×1 (lines 58): the_ragnarok/the_250#w11693
+- **chroniton perception** ×1 (lines 58): the_ragnarok/the_250#w10964occ10
+- **temporal boundary** ×2 (lines 58, 60): the_ragnarok/the_250#w133occ17, the_ragnarok/the_250#w133occ18
+- **ghost-images** ×2 (lines 58, 64) [variant of Ghost-images]: the_ragnarok/the_250#w10957, the_ragnarok/the_250#w10957occ2
+- **farmer** ×2 (lines 58, 60): the_ragnarok/the_250#w8610, the_ragnarok/the_250#w8610occ2
+- **grivet team** ×1 (lines 58): the_ragnarok/the_250#w11645occ3
+- **hut** ×1 (lines 58): the_ragnarok/the_250#w8105
+- **children** ×1 (lines 58): the_ragnarok/the_250#w640
+- **leather ball** ×1 (lines 58): the_ragnarok/the_250#w11251
+- **stone carving** ×2 (lines 58, 64): the_ragnarok/the_250#w340occ5, the_ragnarok/the_250#w340occ9
+- **stylized grivet mother** ×1 (lines 58): the_ragnarok/the_250#w10760
+- **chroniton shard** ×3 (lines 60, 62, 64): the_ragnarok/the_250#w10964occ11, the_ragnarok/the_250#w10964occ12, the_ragnarok/the_250#w10964occ13
+- **external timeline** ×1 (lines 60): the_ragnarok/the_250#w2117occ2
+- **shimmering boundary** ×1 (lines 60): the_ragnarok/the_250#w4844occ3
+- **Xal'Zirith** ×8 (lines 60, 66, 68, 70, 72, 80, 84, 86) [capitalised mid-sentence]: the_ragnarok/the_250#w10250, the_ragnarok/the_250#w10250occ2, the_ragnarok/the_250#w10250occ3, the_ragnarok/the_250#w10250occ4, the_ragnarok/the_250#w10250occ5, the_ragnarok/the_250#w10250occ7 …
+- **glowing shard** ×1 (lines 60): the_ragnarok/the_250#w1837occ3
+- **overshirt** ×1 (lines 60): the_ragnarok/the_250#w11706
+- **stone kits** ×2 (lines 60, 64): the_ragnarok/the_250#w340occ6, the_ragnarok/the_250#w340occ10
+- **Sully** ×12 (lines 60, 62, 64, 66) [capitalised mid-sentence]: the_ragnarok/the_250#w11709, the_ragnarok/the_250#w11709occ2, the_ragnarok/the_250#w11709occ3, the_ragnarok/the_250#w11709occ4, the_ragnarok/the_250#w11709occ5, the_ragnarok/the_250#w11709occ6 …
+- **carved grivet kit** ×1 (lines 62): the_ragnarok/the_250#w443occ2
+- **sun-warmed rocks** ×2 (lines 62): the_ragnarok/the_250#w797occ2, the_ragnarok/the_250#w797occ3
+- **stone mother** ×1 (lines 62): the_ragnarok/the_250#w340occ8
+- **Ghost-images** ×1 (lines 64) [variant of ghost-images]: the_ragnarok/the_250#w11719
+- **sun-warmth** ×1 (lines 64): the_ragnarok/the_250#w797occ4
+- **settlers** ×1 (lines 66): the_ragnarok/the_250#w11723
+- **memories** ×1 (lines 66): the_ragnarok/the_250#w542
+- **cliff path** ×1 (lines 66): the_ragnarok/the_250#w624occ3
+- **obsidian archway** ×1 (lines 68): the_ragnarok/the_250#w4603occ2
+- **obsidian arch** ×2 (lines 70, 72): the_ragnarok/the_250#w4603occ3, the_ragnarok/the_250#w4603occ4
+- **peaks** ×3 (lines 72, 74): the_ragnarok/the_250#w2577, the_ragnarok/the_250#w2577occ2, the_ragnarok/the_250#w2577occ3
+- **Fracture Nexus** ×2 (lines 72, 74) [capitalised mid-sentence]: the_ragnarok/the_250#w3946, the_ragnarok/the_250#w3946occ2
+- **Nexus** ×9 (lines 72, 74, 84, 88, 90) [capitalised mid-sentence]: the_ragnarok/the_250#w2766, the_ragnarok/the_250#w2766occ2, the_ragnarok/the_250#w2766occ3, the_ragnarok/the_250#w2766occ4, the_ragnarok/the_250#w2766occ5, the_ragnarok/the_250#w2766occ6 …
+- **Chroniton winds** ×1 (lines 74): the_ragnarok/the_250#w11004occ3
+- **warship** ×1 (lines 74): the_ragnarok/the_250#w11745
+- **city street** ×2 (lines 74, 76): the_ragnarok/the_250#w2632occ6, the_ragnarok/the_250#w2632occ7
+- **chroniton streams** ×2 (lines 74, 76): the_ragnarok/the_250#w10964occ14, the_ragnarok/the_250#w10964occ15
+- **filing pocket** ×2 (lines 74, 76): the_ragnarok/the_250#w7127, the_ragnarok/the_250#w7127occ2
+- **temporal shard** ×1 (lines 76): the_ragnarok/the_250#w133occ20
+- **warship deck** ×1 (lines 76): the_ragnarok/the_250#w11745occ2
+- **temporal inertia** ×2 (lines 76, 90) [variant of Temporal inertia]: the_ragnarok/the_250#w133occ21, the_ragnarok/the_250#w133occ26
+- **rain-locked street** ×2 (lines 76, 86): the_ragnarok/the_250#w2740occ3, the_ragnarok/the_250#w2740occ5
+- **The vortex** ×3 (lines 76, 78, 86) [variant of the vortex]: the_ragnarok/the_250#w10occ123, the_ragnarok/the_250#w10occ125, the_ragnarok/the_250#w10occ144
+- **Xal'Zirith’s scar** ×1 (lines 78): the_ragnarok/the_250#w10250occ6
+- **the echo of the 250** ×1 (lines 78): the_ragnarok/the_250#w20occ324
+- **the scar** ×6 (lines 78, 82, 84): the_ragnarok/the_250#w20occ326, the_ragnarok/the_250#w20occ330, the_ragnarok/the_250#w20occ335, the_ragnarok/the_250#w20occ341, the_ragnarok/the_250#w20occ343, the_ragnarok/the_250#w20occ347
+- **the armor’s fire** ×1 (lines 78): the_ragnarok/the_250#w20occ327
+- **the applicator’s precision** ×1 (lines 78): the_ragnarok/the_250#w20occ328
+- **cold iron** ×1 (lines 90): the_ragnarok/the_250#w2268occ8
+- **Star Needle spire** ×1 (lines 90): the_ragnarok/the_250#w6579
+- **harmonic lattice** ×1 (lines 90): the_ragnarok/the_250#w112occ2
+- **Void Spires** ×1 (lines 90) [capitalised mid-sentence]: the_ragnarok/the_250#w5570
+- **Resonant Keepers** ×1 (lines 90) [capitalised mid-sentence]: the_ragnarok/the_250#w11796
+- **Luminaire** ×3 (lines 90) [capitalised mid-sentence]: the_ragnarok/the_250#w11797, the_ragnarok/the_250#w11797occ2, the_ragnarok/the_250#w11797occ3
+- **First** ×1 (lines 90) [capitalised mid-sentence]: the_ragnarok/the_250#w1678
+- **resonance signature** ×1 (lines 90): the_ragnarok/the_250#w496occ8
+- **temporary anchor point** ×1 (lines 90): the_ragnarok/the_250#w2437
+
+## Not found in the cited line (kept for review)
+
+- L10: applicator
+- L10: armor
+- L12: applicator
+- L12: armor
+- L14: applicator
+- L14: armor
+- L16: applic,ator
+- L22: metal
+- L26: internal chroniton flow
+- L30: chroniton sludge
+- L36: temporal inertia
+- L36: dragon armor
+- L40: 
+- L46: frigid water
+- L46: narrow tunnel
+- L48: small furry corpses
+- L49: sun-drenched savannah
+- L49: rain-lashed city street
+- L49: frozen cavern
+- L49: chroniton threads
+- L49: locus fracture
+- L49: jagged ice spire
+- L49: frozen grivet kit
+- L49: skeletal tromino
+- L49: mismatched bones
+- L49: single eye
+- L49: swirling vortex of stolen screams
+- L50: applicator
+- L50: armor
+- L50: chroniton claws
+- L54: predator's leg-bone
+- L58: grivet kits
+- L59: chroniton shard
+- L62: grivet carving
+- L62: stone kits
+- L66: armor
+- L66: obsidian archway
+- L72: chroniton winds
+- L72: vortex
+- L78: the tripartite core
+- L78: the applicator structure
+- L78: the armor power
+- L78: the tripartite harmony
+- L78: the broken applicator
+- L78: the scorched armor
+- L78: the bleeding will
+- L78: the negation
+- L78: the anti-presence
+- L78: the jagged wound in reality
+- L78: the 250 ghosts
+- L78: the temporal shockwave
+- L78: the scar’s edge
+- L78: the golden light
+- L78: the scar recoiled
+- L78: the scar pulsed
+- L78: the 250 were clear
+- L78: the scar still pulsed
+- L78: the scar was weakened
+- L78: the scar was alive
+- L78: the Harbinger’s fingerprint
+- L78: the negation
+- L78: the anti-light
+- L78: the tripartite harmony
+- L78: the scar convulsed
+- L78: the conceptual stain
+- L78: the scar shattered
+- L78: the Nexus
+- L78: the vortex collapsed
+- L78: the probability vectors
+- L78: the chroniton streams
+- L78: the Nexus basin
+- L78: the chroniton cascade
+- L78: the fracture points
+- L78: the violet pulse
+- L78: the violet light
+- L78: the petrified forest shard
+- L78: the dragon armor
+- L78: the applicator spitting static
+- L78: the violet pulse
+- L78: the fracture pulsing sickly violet
+- L78: the chroniton cascade
+- L78: the stabilizing
+- L78: the anchor point
+- L78: the signature
+- L78: the frayed signature
+- L78: the scar’s edge
+- L78: the golden light
+- L78: the scar recoiled
+- L78: the scar pulsed
+- L78: the scar was weakened
+- L78: the scar was alive
+- L78: the Harbinger’s fingerprint
+- L78: the negation
+- L78: the anti-light
+- L78: the tripartite harmony
+- L78: the scar convulsed
+- L78: the conceptual stain
+- L78: the scar shattered
+- L78: the Nexus
+- L78: the vortex collapsed
+- L78: the probability vectors
+- L78: the chroniton streams
+- L78: the Nexus basin
+- L78: the chroniton cascade
+- L78: the fracture points
+- L78: the violet pulse
+- L78: the violet light
+- L78: the petrified forest shard
+- L78: the dragon armor
+- L78: the applicator spitting static
+- L78: the violet pulse
+- L78: the fracture pulsing sickly violet
+- L78: the chroniton cascade
+- L78: the stabilizing
+- L78: the anchor point
+- L78: the signature
+- L78: the frayed signature

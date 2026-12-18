@@ -1,0 +1,308 @@
+---
+chapter_number: '055'
+chapter: bureaucratic_debt/the_anchors_forge
+index_kind: objects
+source: book_09_bureaucratic_debt/055_the_anchors_forge.md
+source_sha256: 77f3b14799e41830f8de74e355d6e28e1ca9faadd2593f4b9d8e1a8e196eebe4
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/the_anchors_forge
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Geralt** ×38 (lines 16, 24, 41, 59, 71, 85, 91, 93, 103, 117, 119, 121, 129, 131, 133, 136, 144, 158, 171, 179, 185, 191, 195, 197, 200, 204, 208, 212, 220, 228, 244, 262, 270, 274, 282, 306, 316) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/the_anchors_forge#w6822, bureaucratic_debt/the_anchors_forge#w6822occ2, bureaucratic_debt/the_anchors_forge#w6822occ3, bureaucratic_debt/the_anchors_forge#w6822occ5, bureaucratic_debt/the_anchors_forge#w6822occ6, bureaucratic_debt/the_anchors_forge#w6822occ7 …
+- **cold, heavy ore** ×1 (lines 16): bureaucratic_debt/the_anchors_forge#w2268
+- **Kyh’s shadowy hands** ×1 (lines 16): bureaucratic_debt/the_anchors_forge#w15603
+- **Queen** ×6 (lines 16, 183, 195, 234, 264, 312) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w2978, bureaucratic_debt/the_anchors_forge#w2978occ4, bureaucratic_debt/the_anchors_forge#w2978occ6, bureaucratic_debt/the_anchors_forge#w2978occ7, bureaucratic_debt/the_anchors_forge#w2978occ8, bureaucratic_debt/the_anchors_forge#w2978occ9
+- **Kaelen** ×7 (lines 18, 32, 39, 43, 51, 55, 69) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w10929, bureaucratic_debt/the_anchors_forge#w10929occ2, bureaucratic_debt/the_anchors_forge#w10929occ3, bureaucratic_debt/the_anchors_forge#w10929occ4, bureaucratic_debt/the_anchors_forge#w10929occ5, bureaucratic_debt/the_anchors_forge#w10929occ6 …
+- **Queen’s ambition** ×1 (lines 20): bureaucratic_debt/the_anchors_forge#w2978occ2
+- **his own resolve** ×1 (lines 20): bureaucratic_debt/the_anchors_forge#w136
+- **Kyh** ×18 (lines 22, 83, 93, 103, 166, 173, 183, 200, 246, 262, 264, 268, 270, 276, 282, 294, 304, 309) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w15603occ2, bureaucratic_debt/the_anchors_forge#w15603occ3, bureaucratic_debt/the_anchors_forge#w15603occ4, bureaucratic_debt/the_anchors_forge#w15603occ5, bureaucratic_debt/the_anchors_forge#w15603occ6, bureaucratic_debt/the_anchors_forge#w15603occ7 …
+- **place** ×5 (lines 26, 32, 79, 125, 183): bureaucratic_debt/the_anchors_forge#w2711, bureaucratic_debt/the_anchors_forge#w2711occ2, bureaucratic_debt/the_anchors_forge#w2711occ3, bureaucratic_debt/the_anchors_forge#w2711occ4, bureaucratic_debt/the_anchors_forge#w2711occ5
+- **timeless gold** ×1 (lines 32): bureaucratic_debt/the_anchors_forge#w16237
+- **eyes** ×7 (lines 32, 49, 109, 117, 166, 179, 240): bureaucratic_debt/the_anchors_forge#w1180, bureaucratic_debt/the_anchors_forge#w1180occ2, bureaucratic_debt/the_anchors_forge#w1180occ3, bureaucratic_debt/the_anchors_forge#w1180occ4, bureaucratic_debt/the_anchors_forge#w1180occ5, bureaucratic_debt/the_anchors_forge#w1180occ6 …
+- **LEVEL III — CAUSAL INERTIA CONTROL (MASTERY)** ×1 (lines 37) [all caps]: bureaucratic_debt/the_anchors_forge#w16059
+- **stars** ×2 (lines 39, 204): bureaucratic_debt/the_anchors_forge#w1133, bureaucratic_debt/the_anchors_forge#w1133occ2
+- **leaves** ×1 (lines 39): bureaucratic_debt/the_anchors_forge#w5373
+- **phantom version of the compound** ×1 (lines 41): bureaucratic_debt/the_anchors_forge#w11750
+- **Mika** ×3 (lines 41, 45, 49) [capitalised mid-sentence, also a Codex name: character Mika]: bureaucratic_debt/the_anchors_forge#w7362, bureaucratic_debt/the_anchors_forge#w7362occ2, bureaucratic_debt/the_anchors_forge#w7362occ3
+- **the Five** ×4 (lines 41, 45, 49, 220): bureaucratic_debt/the_anchors_forge#w20occ24, bureaucratic_debt/the_anchors_forge#w20occ29, bureaucratic_debt/the_anchors_forge#w20occ33, bureaucratic_debt/the_anchors_forge#w20occ190
+- **Anunnaki hunters** ×1 (lines 41): bureaucratic_debt/the_anchors_forge#w2976
+- **telekinetic power** ×1 (lines 41): bureaucratic_debt/the_anchors_forge#w6961
+- **slaves** ×10 (lines 41, 49, 87, 171, 179, 189, 224, 262, 282, 304) [variant of Slaves]: bureaucratic_debt/the_anchors_forge#w3584, bureaucratic_debt/the_anchors_forge#w3584occ2, bureaucratic_debt/the_anchors_forge#w3584occ3, bureaucratic_debt/the_anchors_forge#w3584occ4, bureaucratic_debt/the_anchors_forge#w3584occ5, bureaucratic_debt/the_anchors_forge#w3584occ6 …
+- **Geralt’s mind** ×1 (lines 45): bureaucratic_debt/the_anchors_forge#w6822occ4
+- **tears of frustration** ×1 (lines 49): bureaucratic_debt/the_anchors_forge#w6463
+- **The slaves** ×3 (lines 49, 87, 224): bureaucratic_debt/the_anchors_forge#w10occ8, bureaucratic_debt/the_anchors_forge#w10occ15, bureaucratic_debt/the_anchors_forge#w10occ55
+- **scream** ×5 (lines 49, 158, 166, 185, 234): bureaucratic_debt/the_anchors_forge#w3638, bureaucratic_debt/the_anchors_forge#w3638occ2, bureaucratic_debt/the_anchors_forge#w3638occ3, bureaucratic_debt/the_anchors_forge#w3638occ4, bureaucratic_debt/the_anchors_forge#w3638occ5
+- **choice** ×2 (lines 49, 198): bureaucratic_debt/the_anchors_forge#w294, bureaucratic_debt/the_anchors_forge#w294occ2
+- **structure** ×2 (lines 51, 168): bureaucratic_debt/the_anchors_forge#w1594, bureaucratic_debt/the_anchors_forge#w1594occ2
+- **numbness** ×5 (lines 51, 53, 136, 171, 312): bureaucratic_debt/the_anchors_forge#w16244, bureaucratic_debt/the_anchors_forge#w16244occ2, bureaucratic_debt/the_anchors_forge#w16244occ3, bureaucratic_debt/the_anchors_forge#w16244occ4, bureaucratic_debt/the_anchors_forge#w16244occ5
+- **Anchor** ×3 (lines 51, 312, 316) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w11030, bureaucratic_debt/the_anchors_forge#w11030occ2, bureaucratic_debt/the_anchors_forge#w11030occ3
+- **load** ×3 (lines 53, 117, 185): bureaucratic_debt/the_anchors_forge#w15120, bureaucratic_debt/the_anchors_forge#w15120occ2, bureaucratic_debt/the_anchors_forge#w15120occ3
+- **single, perfect drop of water** ×1 (lines 55): bureaucratic_debt/the_anchors_forge#w1201
+- **drop of water** ×2 (lines 55, 63): bureaucratic_debt/the_anchors_forge#w8419, bureaucratic_debt/the_anchors_forge#w8419occ3
+- **golden space** ×1 (lines 55): bureaucratic_debt/the_anchors_forge#w3008
+- **stone chamber** ×1 (lines 69): bureaucratic_debt/the_anchors_forge#w340
+- **dark** ×5 (lines 69, 79, 224, 252, 298): bureaucratic_debt/the_anchors_forge#w1698, bureaucratic_debt/the_anchors_forge#w1698occ2, bureaucratic_debt/the_anchors_forge#w1698occ3, bureaucratic_debt/the_anchors_forge#w1698occ4, bureaucratic_debt/the_anchors_forge#w1698occ5
+- **milky-white eye** ×1 (lines 73): bureaucratic_debt/the_anchors_forge#w13449
+- **the door** ×3 (lines 73, 280, 304) [variant of The door]: bureaucratic_debt/the_anchors_forge#w20occ63, bureaucratic_debt/the_anchors_forge#w20occ238, bureaucratic_debt/the_anchors_forge#w20occ253
+- **door** ×8 (lines 73, 105, 250, 264, 266, 272, 280, 304): bureaucratic_debt/the_anchors_forge#w6984, bureaucratic_debt/the_anchors_forge#w6984occ2, bureaucratic_debt/the_anchors_forge#w6984occ3, bureaucratic_debt/the_anchors_forge#w6984occ4, bureaucratic_debt/the_anchors_forge#w6984occ5, bureaucratic_debt/the_anchors_forge#w6984occ6 …
+- **ACT 3: REGROUP — THE CALM AND THE STORM** ×1 (lines 77) [all caps]: bureaucratic_debt/the_anchors_forge#w13674occ3
+- **Oreck** ×14 (lines 79, 87, 93, 103, 115, 121, 133, 170, 200, 220, 262, 266, 282, 304) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/the_anchors_forge#w8879, bureaucratic_debt/the_anchors_forge#w8879occ2, bureaucratic_debt/the_anchors_forge#w8879occ3, bureaucratic_debt/the_anchors_forge#w8879occ4, bureaucratic_debt/the_anchors_forge#w8879occ5, bureaucratic_debt/the_anchors_forge#w8879occ6 …
+- **Guild’s material vestibule** ×1 (lines 79): bureaucratic_debt/the_anchors_forge#w16135
+- **solid stone** ×1 (lines 79): bureaucratic_debt/the_anchors_forge#w4777
+- **rushing geothermal waters** ×1 (lines 79): bureaucratic_debt/the_anchors_forge#w6060
+- **Orion remnant** ×1 (lines 81): bureaucratic_debt/the_anchors_forge#w16132
+- **docks** ×1 (lines 81): bureaucratic_debt/the_anchors_forge#w16253
+- **slaver convoy** ×1 (lines 81): bureaucratic_debt/the_anchors_forge#w14602
+- **old Sirian jump-ships** ×1 (lines 81): bureaucratic_debt/the_anchors_forge#w2286
+- **cargo** ×2 (lines 81): bureaucratic_debt/the_anchors_forge#w3304, bureaucratic_debt/the_anchors_forge#w3304occ2
+- **subterranean hangars** ×1 (lines 81): bureaucratic_debt/the_anchors_forge#w5430
+- **shadows** ×2 (lines 83, 200): bureaucratic_debt/the_anchors_forge#w2068, bureaucratic_debt/the_anchors_forge#w2068occ2
+- **network’s nascent connection** ×1 (lines 83): bureaucratic_debt/the_anchors_forge#w2800
+- **the asteroid** ×7 (lines 83, 121, 187, 234, 248, 254, 256): bureaucratic_debt/the_anchors_forge#w20occ69, bureaucratic_debt/the_anchors_forge#w20occ97, bureaucratic_debt/the_anchors_forge#w20occ165, bureaucratic_debt/the_anchors_forge#w20occ195, bureaucratic_debt/the_anchors_forge#w20occ206, bureaucratic_debt/the_anchors_forge#w20occ211 …
+- **asteroid belt** ×4 (lines 83, 121, 142, 156): bureaucratic_debt/the_anchors_forge#w16113, bureaucratic_debt/the_anchors_forge#w16113occ2, bureaucratic_debt/the_anchors_forge#w16113occ3, bureaucratic_debt/the_anchors_forge#w16113occ4
+- **mining operation** ×2 (lines 83, 85): bureaucratic_debt/the_anchors_forge#w7046, bureaucratic_debt/the_anchors_forge#w7046occ2
+- **the Shattered Mind** ×3 (lines 85, 125, 183): bureaucratic_debt/the_anchors_forge#w20occ72, bureaucratic_debt/the_anchors_forge#w20occ104, bureaucratic_debt/the_anchors_forge#w20occ158
+- **Shattered Mind** ×3 (lines 85, 125, 183) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w10922, bureaucratic_debt/the_anchors_forge#w10922occ2, bureaucratic_debt/the_anchors_forge#w10922occ3
+- **tools** ×1 (lines 87): bureaucratic_debt/the_anchors_forge#w2862
+- **Human bridges** ×1 (lines 87): bureaucratic_debt/the_anchors_forge#w6400
+- **crude gravity tethers** ×1 (lines 87): bureaucratic_debt/the_anchors_forge#w614
+- **gravity tethers** ×3 (lines 87, 173, 224) [variant of Gravity tethers]: bureaucratic_debt/the_anchors_forge#w1274, bureaucratic_debt/the_anchors_forge#w1274occ2, bureaucratic_debt/the_anchors_forge#w1274occ3
+- **living bodies** ×1 (lines 89): bureaucratic_debt/the_anchors_forge#w470occ2
+- **bodies** ×2 (lines 89, 168): bureaucratic_debt/the_anchors_forge#w316, bureaucratic_debt/the_anchors_forge#w316occ2
+- **dead god’s skull** ×1 (lines 89): bureaucratic_debt/the_anchors_forge#w3669occ2
+- **mad queen** ×1 (lines 89): bureaucratic_debt/the_anchors_forge#w13654
+- **that shuttle** ×1 (lines 91): bureaucratic_debt/the_anchors_forge#w60occ6
+- **The slaver captain** ×1 (lines 93): bureaucratic_debt/the_anchors_forge#w10occ20
+- **pit-fights** ×1 (lines 93): bureaucratic_debt/the_anchors_forge#w7444
+- **lower lunar taverns** ×1 (lines 93): bureaucratic_debt/the_anchors_forge#w194
+- **the ship’s systems** ×1 (lines 93): bureaucratic_debt/the_anchors_forge#w20occ81
+- **cosmic time-weaving** ×1 (lines 95): bureaucratic_debt/the_anchors_forge#w58occ3
+- **ACT 4: THE CLAY HEART — ENTER KULLA** ×1 (lines 99) [all caps]: bureaucratic_debt/the_anchors_forge#w13674occ4
+- **The heist** ×1 (lines 101): bureaucratic_debt/the_anchors_forge#w10occ22
+- **going wrong** ×1 (lines 101): bureaucratic_debt/the_anchors_forge#w1993
+- **the shuttle** ×5 (lines 103, 125, 133, 164, 166) [variant of The shuttle]: bureaucratic_debt/the_anchors_forge#w20occ84, bureaucratic_debt/the_anchors_forge#w20occ100, bureaucratic_debt/the_anchors_forge#w20occ107, bureaucratic_debt/the_anchors_forge#w20occ129, bureaucratic_debt/the_anchors_forge#w20occ130
+- **The hangar** ×1 (lines 105): bureaucratic_debt/the_anchors_forge#w10occ23
+- **a service shaft** ×1 (lines 107): bureaucratic_debt/the_anchors_forge#w27occ39
+- **a man of clay and brick** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w27occ40
+- **A grotesque, asymmetical patchwork of fired earth, mortar, and rusted rebar** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w233occ7
+- **mortar** ×5 (lines 109, 123, 164, 304): bureaucratic_debt/the_anchors_forge#w5024, bureaucratic_debt/the_anchors_forge#w5024occ2, bureaucratic_debt/the_anchors_forge#w5024occ3, bureaucratic_debt/the_anchors_forge#w5024occ4, bureaucratic_debt/the_anchors_forge#w5024occ5
+- **One leg** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w621occ2
+- **a crumbling mix of mud and wire** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w27occ41
+- **Cracks** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w16285
+- **its torso** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w265occ4
+- **fine dust** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w1758
+- **Its face** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w1403
+- **a crude impression in clay** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w27occ42
+- **thumb-sockets for eyes** ×1 (lines 109): bureaucratic_debt/the_anchors_forge#w12337
+- **That ship** ×1 (lines 113): bureaucratic_debt/the_anchors_forge#w721occ3
+- **Its thrust harmonics** ×1 (lines 113): bureaucratic_debt/the_anchors_forge#w1403occ2
+- **local tectonics** ×1 (lines 113): bureaucratic_debt/the_anchors_forge#w5624
+- **a kilometer down** ×1 (lines 113): bureaucratic_debt/the_anchors_forge#w27occ47
+- **Kulla** ×15 (lines 117, 123, 129, 133, 138, 164, 185, 200, 236, 252, 260, 262, 282, 304) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w16289, bureaucratic_debt/the_anchors_forge#w16289occ2, bureaucratic_debt/the_anchors_forge#w16289occ3, bureaucratic_debt/the_anchors_forge#w16289occ4, bureaucratic_debt/the_anchors_forge#w16289occ5, bureaucratic_debt/the_anchors_forge#w16289occ6 …
+- **Dragon Mail** ×2 (lines 117, 276) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w4535, bureaucratic_debt/the_anchors_forge#w4535occ2
+- **foundation** ×5 (lines 117, 129, 136, 185, 236): bureaucratic_debt/the_anchors_forge#w1992, bureaucratic_debt/the_anchors_forge#w1992occ2, bureaucratic_debt/the_anchors_forge#w1992occ3, bureaucratic_debt/the_anchors_forge#w1992occ4, bureaucratic_debt/the_anchors_forge#w1992occ5
+- **cosmic power** ×1 (lines 119): bureaucratic_debt/the_anchors_forge#w58occ4
+- **vast consciousness** ×1 (lines 119): bureaucratic_debt/the_anchors_forge#w2181occ2
+- **consciousness** ×3 (lines 119, 189, 204): bureaucratic_debt/the_anchors_forge#w30, bureaucratic_debt/the_anchors_forge#w30occ2, bureaucratic_debt/the_anchors_forge#w30occ3
+- **a deep, specific, and intensely physical grievance** ×1 (lines 119): bureaucratic_debt/the_anchors_forge#w27occ53
+- **a forgotten tool** ×1 (lines 119): bureaucratic_debt/the_anchors_forge#w27occ55
+- **keystone** ×2 (lines 123, 185): bureaucratic_debt/the_anchors_forge#w16297, bureaucratic_debt/the_anchors_forge#w16297occ2
+- **the memory of correct angles** ×1 (lines 125): bureaucratic_debt/the_anchors_forge#w20occ103
+- **The belt** ×1 (lines 125): bureaucratic_debt/the_anchors_forge#w10occ26
+- **A mud-man** ×1 (lines 127): bureaucratic_debt/the_anchors_forge#w233occ9
+- **a mirror** ×1 (lines 129): bureaucratic_debt/the_anchors_forge#w27occ66
+- **another being** ×1 (lines 129): bureaucratic_debt/the_anchors_forge#w1484occ3
+- **a purpose** ×1 (lines 129): bureaucratic_debt/the_anchors_forge#w27occ67
+- **progress** ×1 (lines 129): bureaucratic_debt/the_anchors_forge#w2433
+- **a fact** ×2 (lines 129, 212): bureaucratic_debt/the_anchors_forge#w27occ68, bureaucratic_debt/the_anchors_forge#w27occ109
+- **A mud man** ×1 (lines 135): bureaucratic_debt/the_anchors_forge#w233occ11
+- **A foundation** ×1 (lines 136): bureaucratic_debt/the_anchors_forge#w233occ12
+- **The shuttle** ×2 (lines 138, 158) [variant of the shuttle]: bureaucratic_debt/the_anchors_forge#w10occ28, bureaucratic_debt/the_anchors_forge#w10occ33
+- **stolen engines** ×1 (lines 138): bureaucratic_debt/the_anchors_forge#w8140
+- **regolith** ×3 (lines 138, 252, 292): bureaucratic_debt/the_anchors_forge#w13027, bureaucratic_debt/the_anchors_forge#w13027occ2, bureaucratic_debt/the_anchors_forge#w13027occ3
+- **The journey to the asteroid belt** ×1 (lines 142): bureaucratic_debt/the_anchors_forge#w10occ29
+- **the asteroid belt** ×1 (lines 142) [variant of The asteroid belt]: bureaucratic_debt/the_anchors_forge#w20occ114
+- **the ghosts of his past** ×1 (lines 144): bureaucratic_debt/the_anchors_forge#w20occ116
+- **The Five Mikas** ×2 (lines 144, 320): bureaucratic_debt/the_anchors_forge#w10occ31, bureaucratic_debt/the_anchors_forge#w10occ84
+- **Epic 2 THE KEYSTONE AND THE DOOR** ×1 (lines 148): bureaucratic_debt/the_anchors_forge#w15440
+- **a machine of gods** ×1 (lines 150): bureaucratic_debt/the_anchors_forge#w27occ70
+- **a collapsing reality** ×1 (lines 150): bureaucratic_debt/the_anchors_forge#w27occ71
+- **ACT 5: THE BRIDGE OF BONES** ×1 (lines 154) [all caps]: bureaucratic_debt/the_anchors_forge#w13674occ5
+- **The asteroid belt** ×1 (lines 156) [variant of the asteroid belt]: bureaucratic_debt/the_anchors_forge#w10occ32
+- **a wound** ×1 (lines 156): bureaucratic_debt/the_anchors_forge#w27occ73
+- **the void** ×3 (lines 158, 162, 238): bureaucratic_debt/the_anchors_forge#w20occ118, bureaucratic_debt/the_anchors_forge#w20occ124, bureaucratic_debt/the_anchors_forge#w20occ198
+- **psychic scream** ×1 (lines 158): bureaucratic_debt/the_anchors_forge#w4646occ2
+- **gravitational eddies** ×1 (lines 158): bureaucratic_debt/the_anchors_forge#w4124
+- **recursive time-loops** ×1 (lines 158): bureaucratic_debt/the_anchors_forge#w4506
+- **Queen’s work** ×1 (lines 160): bureaucratic_debt/the_anchors_forge#w2978occ3
+- **Organic, Anunnaki-grown support structures** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w9110
+- **metallic coral** ×2 (lines 162, 234): bureaucratic_debt/the_anchors_forge#w7271, bureaucratic_debt/the_anchors_forge#w7271occ3
+- **largest asteroid** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w1422
+- **sick, violet light** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w3785
+- **Amygdala Analogue** ×1 (lines 162) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w16207
+- **lines of living light** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w1176
+- **Gravity tethers** ×1 (lines 162) [variant of gravity tethers]: bureaucratic_debt/the_anchors_forge#w10828
+- **figures** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w6892
+- **Slaves** ×1 (lines 162) [variant of slaves]: bureaucratic_debt/the_anchors_forge#w4298
+- **neural spikes** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w1037
+- **telekinetic will** ×1 (lines 162): bureaucratic_debt/the_anchors_forge#w6961occ2
+- **clay fingers** ×1 (lines 164): bureaucratic_debt/the_anchors_forge#w4620occ5
+- **stress fractures** ×1 (lines 164): bureaucratic_debt/the_anchors_forge#w1023
+- **shuttle’s hull** ×1 (lines 164): bureaucratic_debt/the_anchors_forge#w16265occ8
+- **network** ×9 (lines 166, 240, 242, 246, 256, 270, 296, 309, 314): bureaucratic_debt/the_anchors_forge#w2800occ2, bureaucratic_debt/the_anchors_forge#w2800occ3, bureaucratic_debt/the_anchors_forge#w2800occ4, bureaucratic_debt/the_anchors_forge#w2800occ5, bureaucratic_debt/the_anchors_forge#w2800occ6, bureaucratic_debt/the_anchors_forge#w2800occ7 …
+- **The Spire** ×5 (lines 166, 187, 222, 226, 240): bureaucratic_debt/the_anchors_forge#w10occ34, bureaucratic_debt/the_anchors_forge#w10occ40, bureaucratic_debt/the_anchors_forge#w10occ50, bureaucratic_debt/the_anchors_forge#w10occ56, bureaucratic_debt/the_anchors_forge#w10occ65
+- **Spire** ×17 (lines 166, 181, 187, 195, 204, 206, 212, 222, 224, 226, 234, 240, 246, 252, 296, 308) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w11128, bureaucratic_debt/the_anchors_forge#w11128occ2, bureaucratic_debt/the_anchors_forge#w11128occ3, bureaucratic_debt/the_anchors_forge#w11128occ5, bureaucratic_debt/the_anchors_forge#w11128occ6, bureaucratic_debt/the_anchors_forge#w11128occ7 …
+- **stolen slaver shuttle** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w8140occ2
+- **void-suited armor** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w1123occ3
+- **exhausted, hollow-eyed people** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w5187
+- **holding dock** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w2162occ3
+- **psychic backlash** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w4646occ3
+- **vacuum exposure** ×1 (lines 168): bureaucratic_debt/the_anchors_forge#w13054
+- **deck** ×1 (lines 170): bureaucratic_debt/the_anchors_forge#w10953
+- **bridge** ×4 (lines 171, 268, 270, 282): bureaucratic_debt/the_anchors_forge#w283, bureaucratic_debt/the_anchors_forge#w283occ3, bureaucratic_debt/the_anchors_forge#w283occ4, bureaucratic_debt/the_anchors_forge#w283occ5
+- **secondary fragment** ×1 (lines 173): bureaucratic_debt/the_anchors_forge#w3988
+- **shadow-weaving** ×1 (lines 173): bureaucratic_debt/the_anchors_forge#w799occ3
+- **bridge of suffering** ×1 (lines 173): bureaucratic_debt/the_anchors_forge#w283occ2
+- **psychic residue** ×1 (lines 179): bureaucratic_debt/the_anchors_forge#w4646occ4
+- **agony** ×1 (lines 179): bureaucratic_debt/the_anchors_forge#w4850
+- **mouths** ×1 (lines 179): bureaucratic_debt/the_anchors_forge#w6995
+- **prayers** ×1 (lines 179): bureaucratic_debt/the_anchors_forge#w16317
+- **metallic coral growth** ×1 (lines 181): bureaucratic_debt/the_anchors_forge#w7271occ2
+- **Asteroid Spire** ×3 (lines 181, 224, 308) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w16318, bureaucratic_debt/the_anchors_forge#w16318occ2, bureaucratic_debt/the_anchors_forge#w16318occ3
+- **tower** ×2 (lines 181, 185): bureaucratic_debt/the_anchors_forge#w3501, bureaucratic_debt/the_anchors_forge#w3501occ2
+- **jagged, corrupted crystal** ×1 (lines 181): bureaucratic_debt/the_anchors_forge#w11110
+- **Anunnaki biotech** ×1 (lines 181): bureaucratic_debt/the_anchors_forge#w2976occ3
+- **Akashic echo** ×1 (lines 183): bureaucratic_debt/the_anchors_forge#w259occ2
+- **story** ×4 (lines 185, 220, 226): bureaucratic_debt/the_anchors_forge#w1966, bureaucratic_debt/the_anchors_forge#w1966occ2, bureaucratic_debt/the_anchors_forge#w1966occ3, bureaucratic_debt/the_anchors_forge#w1966occ4
+- **first lie** ×1 (lines 185): bureaucratic_debt/the_anchors_forge#w70occ4
+- **temporal distortion** ×1 (lines 187): bureaucratic_debt/the_anchors_forge#w133occ2
+- **psychic shielding** ×1 (lines 187): bureaucratic_debt/the_anchors_forge#w4646occ5
+- **Host** ×2 (lines 189, 268) [also a Codex name: character Geralt]: bureaucratic_debt/the_anchors_forge#w8296, bureaucratic_debt/the_anchors_forge#w8296occ2
+- **The Applicator** ×5 (lines 189, 195, 204, 208, 228) [variant of the Applicator]: bureaucratic_debt/the_anchors_forge#w10occ41, bureaucratic_debt/the_anchors_forge#w10occ42, bureaucratic_debt/the_anchors_forge#w10occ43, bureaucratic_debt/the_anchors_forge#w10occ44, bureaucratic_debt/the_anchors_forge#w10occ57
+- **Applicator** ×9 (lines 189, 195, 204, 208, 228, 268, 276, 312) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w7907, bureaucratic_debt/the_anchors_forge#w7907occ2, bureaucratic_debt/the_anchors_forge#w7907occ3, bureaucratic_debt/the_anchors_forge#w7907occ4, bureaucratic_debt/the_anchors_forge#w7907occ5, bureaucratic_debt/the_anchors_forge#w7907occ6 …
+- **Queen’s control interface** ×1 (lines 189): bureaucratic_debt/the_anchors_forge#w2978occ5
+- **bio-neural** ×1 (lines 189): bureaucratic_debt/the_anchors_forge#w3034
+- **Akashic stream** ×1 (lines 189): bureaucratic_debt/the_anchors_forge#w259occ3
+- **collective pain** ×1 (lines 189): bureaucratic_debt/the_anchors_forge#w405occ2
+- **tuning fork** ×1 (lines 189): bureaucratic_debt/the_anchors_forge#w13424
+- **Anunnaki control symbiote** ×1 (lines 193): bureaucratic_debt/the_anchors_forge#w2976occ4
+- **neural interface** ×1 (lines 193): bureaucratic_debt/the_anchors_forge#w1037occ3
+- **modulation** ×1 (lines 193): bureaucratic_debt/the_anchors_forge#w13937
+- **the Spire’s core** ×2 (lines 193, 212): bureaucratic_debt/the_anchors_forge#w20occ169, bureaucratic_debt/the_anchors_forge#w20occ187
+- **Spire’s core** ×1 (lines 193): bureaucratic_debt/the_anchors_forge#w11128occ4
+- **risk** ×2 (lines 195, 198): bureaucratic_debt/the_anchors_forge#w914, bureaucratic_debt/the_anchors_forge#w914occ2
+- **backdoor** ×1 (lines 195): bureaucratic_debt/the_anchors_forge#w16325
+- **core protocols** ×1 (lines 198): bureaucratic_debt/the_anchors_forge#w104occ2
+- **Zaron** ×1 (lines 198) [capitalised mid-sentence, also a Codex name: character Zaron]: bureaucratic_debt/the_anchors_forge#w8917
+- **partnership** ×1 (lines 198): bureaucratic_debt/the_anchors_forge#w3560
+- **slaver guards** ×1 (lines 200): bureaucratic_debt/the_anchors_forge#w14602occ4
+- **psychic barrage** ×1 (lines 200): bureaucratic_debt/the_anchors_forge#w4646occ6
+- **armored hands** ×1 (lines 202): bureaucratic_debt/the_anchors_forge#w9031
+- **neural pathways** ×1 (lines 204): bureaucratic_debt/the_anchors_forge#w1037occ4
+- **the Applicator** ×4 (lines 204, 268, 276, 312) [variant of The Applicator]: bureaucratic_debt/the_anchors_forge#w20occ182, bureaucratic_debt/the_anchors_forge#w20occ225, bureaucratic_debt/the_anchors_forge#w20occ233, bureaucratic_debt/the_anchors_forge#w20occ261
+- **The whip-hand** ×1 (lines 214): bureaucratic_debt/the_anchors_forge#w10occ47
+- **The slave** ×1 (lines 216): bureaucratic_debt/the_anchors_forge#w10occ48
+- **The chain** ×1 (lines 218): bureaucratic_debt/the_anchors_forge#w10occ49
+- **The gravity tethers** ×1 (lines 224): bureaucratic_debt/the_anchors_forge#w10occ54
+- **node** ×3 (lines 228, 270, 296): bureaucratic_debt/the_anchors_forge#w6219, bureaucratic_debt/the_anchors_forge#w6219occ2, bureaucratic_debt/the_anchors_forge#w6219occ3
+- **ACT 7 (REVISED): ESCAPE — THE SEED AND THE DOOR** ×1 (lines 232) [all caps]: bureaucratic_debt/the_anchors_forge#w13674occ7
+- **The Queen** ×1 (lines 234): bureaucratic_debt/the_anchors_forge#w10occ60
+- **Kyh’s eyes** ×1 (lines 240): bureaucratic_debt/the_anchors_forge#w15603occ10
+- **location** ×2 (lines 242, 309): bureaucratic_debt/the_anchors_forge#w5048, bureaucratic_debt/the_anchors_forge#w5048occ2
+- **web** ×2 (lines 246, 314): bureaucratic_debt/the_anchors_forge#w2815, bureaucratic_debt/the_anchors_forge#w2815occ2
+- **the mixture** ×1 (lines 256): bureaucratic_debt/the_anchors_forge#w20occ212
+- **the rock** ×1 (lines 258): bureaucratic_debt/the_anchors_forge#w20occ217
+- **the shimmering path** ×1 (lines 262): bureaucratic_debt/the_anchors_forge#w20occ218
+- **the Queen’s wrath** ×1 (lines 264): bureaucratic_debt/the_anchors_forge#w20occ221
+- **The door** ×1 (lines 266) [variant of the door]: bureaucratic_debt/the_anchors_forge#w10occ69
+- **The network node** ×1 (lines 270): bureaucratic_debt/the_anchors_forge#w10occ70
+- **the path** ×1 (lines 282): bureaucratic_debt/the_anchors_forge#w20occ242
+- **the moon** ×1 (lines 286): bureaucratic_debt/the_anchors_forge#w20occ243
+- **The seed** ×1 (lines 288): bureaucratic_debt/the_anchors_forge#w10occ71
+- **the Mages’ Guild atrium** ×1 (lines 292): bureaucratic_debt/the_anchors_forge#w20occ246
+- **Geralt’s arms** ×1 (lines 294): bureaucratic_debt/the_anchors_forge#w6822occ38
+- **Earth** ×3 (lines 296, 306, 314) [capitalised mid-sentence, also a Codex name: location Earth]: bureaucratic_debt/the_anchors_forge#w116, bureaucratic_debt/the_anchors_forge#w116occ2, bureaucratic_debt/the_anchors_forge#w116occ3
+- **sanctuary** ×1 (lines 296): bureaucratic_debt/the_anchors_forge#w4884
+- **Lunar Spire** ×1 (lines 296) [capitalised mid-sentence]: bureaucratic_debt/the_anchors_forge#w15279occ2
+- **shattered, collapsing god-fragment** ×1 (lines 298): bureaucratic_debt/the_anchors_forge#w307
+- **seed of clay and silence** ×1 (lines 298): bureaucratic_debt/the_anchors_forge#w970occ8
+- **Guild’s healers** ×1 (lines 304): bureaucratic_debt/the_anchors_forge#w16135occ4
+- **damaged leg** ×1 (lines 304): bureaucratic_debt/the_anchors_forge#w4366
+- **guild wall** ×1 (lines 304): bureaucratic_debt/the_anchors_forge#w16196
+- **crystalline window** ×1 (lines 306): bureaucratic_debt/the_anchors_forge#w36
+- **blue-green gem** ×1 (lines 306): bureaucratic_debt/the_anchors_forge#w449
+- **black** ×1 (lines 306): bureaucratic_debt/the_anchors_forge#w2923
+- **offline** ×1 (lines 308): bureaucratic_debt/the_anchors_forge#w8214
+- **Luminaire’s plan** ×1 (lines 314): bureaucratic_debt/the_anchors_forge#w11797occ7
+- **quiet war** ×1 (lines 324): bureaucratic_debt/the_anchors_forge#w1783occ4
+- **soldier** ×1 (lines 324): bureaucratic_debt/the_anchors_forge#w10453
+
+## Not found in the cited line (kept for review)
+
+- L22: Kyh’s voice
+- L24: Geralt’s voice
+- L34: Kaelen
+- L35: Kaelen
+- L43: Kaelen’s voice
+- L47: Kaelen
+- L49: Geralt’s mind
+- L49: Geralt’s eyes
+- L53: Geralt’s mind
+- L57: Kaelen
+- L59: Kaelen
+- L61: Geralt
+- L65: Geralt
+- L67: Geralt
+- L73: Kaelen
+- L75: Geralt
+- L81: Oreck
+- L93: the heist
+- L97: 
+- L105: the lunar ground
+- L109: another leg
+- L111: the hangar bay
+- L121: the shuttle
+- L123: the asteroid belt
+- L125: a support column
+- L125: the moon
+- L131: the shuttle
+- L138: the hangar
+- L138: a support column
+- L140: the shuttle
+- L146: 
+- L152: 
+- L166: transponder codes
+- L175: 
+- L179: ACT 6: TURNING OFF THE SPIRE — THE APPLICATOR'S GAMBIT
+- L193: Applicator
+- L195: Geralt’s mind
+- L198: Applicator
+- L206: Scream
+- L206: God-Mind
+- L210: Causal Inertia
+- L210: Geralt
+- L222: the Spire’s core
+- L230: 
+- L236: the shuttle
+- L242: the network
+- L244: the Spire Network
+- L246: Luminaire’s signal
+- L250: the door
+- L252: the clay
+- L254: the Spire’s neutralized core
+- L260: the ground
+- L268: the bridge
+- L272: the lunar anchor
+- L274: the Dragon Mail
+- L278: the seed-jump
+- L284: the seed-jump portal
+- L290: the Mages’ Guild atrium
+- L330: crystal
+- L330: window

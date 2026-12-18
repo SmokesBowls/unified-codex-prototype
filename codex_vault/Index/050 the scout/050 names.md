@@ -1,0 +1,244 @@
+---
+chapter_number: '050'
+chapter: bureaucratic_debt/the_scout
+index_kind: names
+source: book_09_bureaucratic_debt/050_the_scout.md
+source_sha256: c70b20c40b3e7ce14079e3b879341b4d8aa747ceb59aa77ad919ad9aab4d1325
+index_basis: mention
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Index · bureaucratic_debt/the_scout
+
+Names only: an occurrence is where a name stands in the text, not proof the character is present.
+
+## Characters
+
+- [[Characters/Geralt|Geralt]]: 59 mentions on 57 lines (as Geralt ×59)
+  - L8: w6822; L14: w6822occ2; L41: w6822occ3; L61: w6822occ4; L65: w6822occ5; L77: w6822occ6; L83: w6822occ7; L99: w6822occ8; L103: w6822occ9; L119: w6822occ10; L121: w6822occ11; L123: w6822occ12; L125: w6822occ13; L135: w6822occ14; L137: w6822occ15; L147: w6822occ16; L157: w6822occ17; L175: w6822occ18; L191: w6822occ19; L199: w6822occ20; L207: w6822occ21; L221: w6822occ22; L235: w6822occ23; L263: w6822occ24; L277: w6822occ25; L281: w6822occ26; L285: w6822occ27; L291: w6822occ28; L303: w6822occ29; L305: w6822occ30; L315: w6822occ31; L323: w6822occ32; L325: w6822occ33; L335: w6822occ34; L343: w6822occ35; L353: w6822occ36, w6822occ37; L363: w6822occ38; L377: w6822occ39; L389: w6822occ40; L405: w6822occ41; L407: w6822occ42; L411: w6822occ43; L417: w6822occ44; L421: w6822occ45; L423: w6822occ46; L435: w6822occ47; L445: w6822occ48; L451: w6822occ49; L455: w6822occ50; L469: w6822occ51; L471: w6822occ52; L491: w6822occ53, w6822occ54; L511: w6822occ55; L523: w6822occ56; L551: w6822occ57; L561: w6822occ58; L565: w6822occ59
+- [[Characters/Oreck|Oreck]]: 39 mentions on 36 lines (as Oreck ×39)
+  - L12: w8879; L18: w8879occ2; L22: w8879occ3; L55: w8879occ4; L59: w8879occ5; L61: w8879occ6; L73: w8879occ7; L79: w8879occ8; L81: w8879occ9, w8879occ10; L91: w8879occ11; L93: w8879occ12; L135: w8879occ13, w8879occ14; L147: w8879occ15; L157: w8879occ16; L177: w8879occ17; L197: w8879occ18; L233: w8879occ19; L271: w8879occ20; L273: w8879occ21; L311: w8879occ22; L315: w8879occ23; L335: w8879occ24; L339: w8879occ25; L355: w8879occ26; L367: w8879occ27; L373: w8879occ28; L405: w8879occ29; L411: w8879occ30; L423: w8879occ31; L425: w8879occ32; L437: w8879occ33; L451: w8879occ34; L491: w8879occ35, w8879occ36; L511: w8879occ37; L523: w8879occ38; L555: w8879occ39
+- [[Characters/Mika|Mika]]: 1 mentions on 1 lines (as Mika ×1)
+  - L235: w7362
+
+## Factions
+
+- [[Factions/Federation|Federation]]: 4 mentions on 4 lines (as Federation ×4)
+  - L10: w7822; L127: w7822occ2; L155: w7822occ3; L173: w7822occ4
+- [[Factions/Liberation movement (Geralt's)|Liberation movement (Geralt's)]]: 2 mentions on 2 lines (as the Legion ×2)
+  - L77: w20occ43; L93: w20occ56
+- [[Factions/Anunnaki|Anunnaki]]: 1 mentions on 1 lines (as Anunnaki ×1)
+  - L115: w2976
+
+## Names not in the Codex
+
+Capitalised and never written lowercase in the manuscript. Not classified.
+
+- Vek: 36 mentions
+  - L45: w15378; L59: w15378occ2; L63: w15378occ3; L65: w15378occ4; L73: w15378occ5; L75: w15378occ6; L79: w15378occ7; L85: w15378occ8; L91: w15378occ9; L95: w15378occ10; L101: w15378occ11; L105: w15378occ12; L117: w15378occ13; L121: w15378occ14; L135: w15378occ15; L137: w15378occ16; L139: w15378occ17; L151: w15378occ18; L157: w15378occ19; L187: w15378occ20; L231: w15378occ21; L327: w15378occ22; L335: w15378occ23; L357: w15378occ24; L375: w15378occ25; L401: w15378occ26; L413: w15378occ27; L421: w15378occ28; L421: w15378occ29; L427: w15378occ30; L445: w15378occ31; L459: w15378occ32; L505: w15378occ33; L513: w15378occ34; L525: w15378occ35; L537: w15378occ36
+- THE: 26 mentions
+  - L4: w5472; L28: w5472occ2; L38: w5472occ3; L51: w5472occ4; L71: w5472occ5; L89: w5472occ6; L131: w5472occ7; L143: w5472occ8; L143: w5472occ9; L143: w5472occ10; L167: w5472occ11; L205: w5472occ12; L227: w5472occ13; L249: w5472occ14; L269: w5472occ15; L289: w5472occ16; L319: w5472occ17; L349: w5472occ18; L351: w5472occ19; L381: w5472occ20; L441: w5472occ21; L461: w5472occ22; L477: w5472occ23; L519: w5472occ24; L529: w5472occ25; L543: w5472occ26
+- ACT: 23 mentions
+  - L4: w13674; L28: w13674occ2; L51: w13674occ3; L71: w13674occ4; L89: w13674occ5; L111: w13674occ6; L131: w13674occ7; L167: w13674occ8; L205: w13674occ9; L227: w13674occ10; L249: w13674occ11; L269: w13674occ12; L289: w13674occ13; L319: w13674occ14; L351: w13674occ15; L381: w13674occ16; L409: w13674occ17; L441: w13674occ18; L461: w13674occ19; L477: w13674occ20; L495: w13674occ21; L519: w13674occ22; L543: w13674occ23
+- Umbra: 17 mentions
+  - L8: w15262; L113: w15262occ2; L115: w15262occ3; L149: w15262occ4; L187: w15262occ5; L195: w15262occ6; L223: w15262occ7; L239: w15262occ8; L253: w15262occ9; L275: w15262occ10; L281: w15262occ11; L297: w15262occ12; L323: w15262occ13; L467: w15262occ14; L547: w15262occ15; L559: w15262occ16; L567: w15262occ17
+- Planes: 7 mentions
+  - L8: w15263; L113: w15263occ2; L149: w15263occ3; L253: w15263occ4; L275: w15263occ5; L297: w15263occ6; L567: w15263occ7
+- Herald: 5 mentions
+  - L223: w15460; L237: w15460occ2; L321: w15460occ3; L331: w15460occ4; L463: w15460occ5
+- Vaults: 5 mentions
+  - L297: w15479; L317: w15479occ2; L317: w15479occ3; L323: w15479occ4; L353: w15479occ5
+- BEGINS: 3 mentions
+  - L131: w15419; L319: w15419occ2; L499: w15419occ3
+- NEGOTIATION: 2 mentions
+  - L71: w15393; L269: w15393occ2
+- PROTOCOL: 2 mentions
+  - L143: w13224; L205: w13224occ2
+- COST: 2 mentions
+  - L167: w15441; L543: w15441occ2
+- ABSENCE: 2 mentions
+  - L205: w15452; L227: w15452occ2
+- SHARD: 2 mentions
+  - L369: w15503; L529: w15503occ2
+- MORE: 2 mentions
+  - L397: w14459; L397: w14459occ2
+- MINE: 2 mentions
+  - L529: w15536; L529: w15536occ2
+- EASTERN: 1 mentions
+  - L4: w13890
+- WASTES: 1 mentions
+  - L4: w15347
+- Fume: 1 mentions
+  - L6: w15340
+- TRACKING: 1 mentions
+  - L28: w15362
+- STOP: 1 mentions
+  - L36: w14523
+- FOLLOWING: 1 mentions
+  - L36: w15368
+- DONE: 1 mentions
+  - L37: w15370
+- WAR: 1 mentions
+  - L38: w14455
+- OVER: 1 mentions
+  - L38: w14456
+- STAY: 1 mentions
+  - L39: w15372
+- DEAD: 1 mentions
+  - L39: w15373
+- AMBUSH: 1 mentions
+  - L51: w15381
+- THAT: 1 mentions
+  - L51: w10274
+- WASN: 1 mentions
+  - L51: w15382
+- Strikers: 1 mentions
+  - L73: w15395
+- Xal: 1 mentions
+  - L73: w10250
+- OFFER: 1 mentions
+  - L89: w15403
+- Mir: 1 mentions
+  - L95: w15406
+- PLANES: 1 mentions
+  - L111: w15409
+- ETA: 1 mentions
+  - L127: w15140
+- CHASE: 1 mentions
+  - L131: w15418
+- Searchlights: 1 mentions
+  - L141: w15422
+- GERALT: 1 mentions
+  - L143: w12300
+- DRAGON: 1 mentions
+  - L143: w13722
+- YOU: 1 mentions
+  - L143: w5240
+- ARE: 1 mentions
+  - L143: w9304
+- VIOLATION: 1 mentions
+  - L143: w15028
+- FEDERATION: 1 mentions
+  - L143: w15059
+- CONTAINMENT: 1 mentions
+  - L143: w15423
+- ALPHA: 1 mentions
+  - L143: w15424
+- COORDINATES: 1 mentions
+  - L143: w15425
+- ACTIVATED: 1 mentions
+  - L143: w15426
+- SPIRE: 1 mentions
+  - L143: w15131
+- AND: 1 mentions
+  - L143: w8996
+- SUBMIT: 1 mentions
+  - L143: w15427
+- DETAINMENT: 1 mentions
+  - L143: w15428
+- RESISTANCE: 1 mentions
+  - L143: w15430
+- WILL: 1 mentions
+  - L143: w14371
+- MET: 1 mentions
+  - L143: w15432
+- WITH: 1 mentions
+  - L143: w14513
+- LETHAL: 1 mentions
+  - L143: w15433
+- FORCE: 1 mentions
+  - L143: w13529
+- THIS: 1 mentions
+  - L143: w14373
+- YOUR: 1 mentions
+  - L143: w15039
+- FINAL: 1 mentions
+  - L143: w6430
+- WARNING: 1 mentions
+  - L143: w13283
+- ARRIVAL: 1 mentions
+  - L167: w14809
+- PASSAGE: 1 mentions
+  - L167: w15442
+- WELCOME: 1 mentions
+  - L205: w15450
+- PARTY: 1 mentions
+  - L205: w15451
+- ENVIRONMENT: 1 mentions
+  - L209: w14632
+- PARSABLE: 1 mentions
+  - L209: w15454
+- ASSESSMENT: 1 mentions
+  - L209: w15038
+- THRONE: 1 mentions
+  - L227: w15462
+- ACCUSATION: 1 mentions
+  - L249: w15466
+- WHO: 1 mentions
+  - L265: w13632
+- CLAIMS: 1 mentions
+  - L265: w15472
+- FETCH: 1 mentions
+  - L289: w15476
+- QUEST: 1 mentions
+  - L289: w15477
+- DESCENT: 1 mentions
+  - L319: w15488
+- DEEP: 1 mentions
+  - L349: w6223
+- VAULTS: 1 mentions
+  - L349: w15496
+- LOST: 1 mentions
+  - L351: w15274
+- EXPEDITION: 1 mentions
+  - L351: w15497
+- LIES: 1 mentions
+  - L369: w15502
+- BAIT: 1 mentions
+  - L369: w15504
+- PRISON: 1 mentions
+  - L369: w10248
+- FOR: 1 mentions
+  - L369: w13512
+- GUARDIAN: 1 mentions
+  - L381: w15507
+- AWAKENS: 1 mentions
+  - L381: w15508
+- VESSELS: 1 mentions
+  - L397: w15512
+- LIGHT: 1 mentions
+  - L397: w15215
+- CONSUME: 1 mentions
+  - L397: w15513
+- SACRIFICE: 1 mentions
+  - L409: w6658
+- EMPTY: 1 mentions
+  - L441: w15520
+- VICTORY: 1 mentions
+  - L441: w15521
+- TRIUMPHANT: 1 mentions
+  - L461: w15522
+- RETURN: 1 mentions
+  - L461: w14668
+- BETRAYAL: 1 mentions
+  - L477: w15524
+- Zar: 1 mentions
+  - L487: w15257
+- ALL: 1 mentions
+  - L489: w5238
+- INTERVENTION: 1 mentions
+  - L495: w15531
+- WIN: 1 mentions
+  - L515: w8457
+- PURGE: 1 mentions
+  - L519: w13535
+- SCREAMED: 1 mentions
+  - L527: w10071
+- WAS: 1 mentions
+  - L529: w15535
+- BEFORE: 1 mentions
+  - L529: w15537
+- Pyroclast: 1 mentions
+  - L563: w15266

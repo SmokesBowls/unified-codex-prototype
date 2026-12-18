@@ -1,0 +1,294 @@
+---
+chapter_number: '017'
+chapter: sage_saga/niburu_shadow
+index_kind: objects
+source: book_04_sage_saga/017_niburu_shadow.md
+source_sha256: 55435d9f6b4b5b111f969cf4418935aae20b801aba111d91dc953f6c83e095c7
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/niburu_shadow
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year 14,000** ×2 (lines 7, 103): sage_saga/niburu_shadow#w2972, sage_saga/niburu_shadow#w2972occ2
+- **war-moon** ×3 (lines 9, 15, 20): L9, L15, sage_saga/niburu_shadow#w4695
+- **scene meta:** ×3 (lines 11, 107, 146): L11, L107, L146
+- **location** ×2 (lines 12, 108): L12, L108
+- **Anunnaki War-Moon** ×1 (lines 12) [capitalised mid-sentence]: L12
+- **Sol-3** ×8 (lines 12, 15, 71, 87, 111, 114, 147) [capitalised mid-sentence]: L12, L15, sage_saga/niburu_shadow#w5656, sage_saga/niburu_shadow#w5656occ2, L111, L111 …
+- **time** ×5 (lines 13, 39, 109, 118, 132): L13, sage_saga/niburu_shadow#w328, L109, sage_saga/niburu_shadow#w328occ2, sage_saga/niburu_shadow#w328occ3
+- **participants** ×2 (lines 14, 110): L14, L110
+- **Queen Eduhauana** ×2 (lines 14, 15) [capitalised mid-sentence]: L14, L15
+- **Lord Commander Enlil** ×2 (lines 14, 25) [capitalised mid-sentence]: L14, sage_saga/niburu_shadow#w5601
+- **Enlil** ×9 (lines 14, 25, 35, 43, 73, 79, 85, 91, 97) [capitalised mid-sentence]: L14, sage_saga/niburu_shadow#w3150, sage_saga/niburu_shadow#w3150occ2, sage_saga/niburu_shadow#w3150occ3, sage_saga/niburu_shadow#w3150occ4, sage_saga/niburu_shadow#w3150occ5 …
+- **War-Matron Tiamat** ×3 (lines 14, 33, 93) [capitalised mid-sentence]: L14, sage_saga/niburu_shadow#w5613, sage_saga/niburu_shadow#w5613occ4
+- **War-Sage Marduk** ×3 (lines 14, 39, 77) [capitalised mid-sentence]: L14, sage_saga/niburu_shadow#w5613occ2, sage_saga/niburu_shadow#w5613occ3
+- **Marduk** ×6 (lines 14, 39, 41, 54, 77, 89) [capitalised mid-sentence]: L14, sage_saga/niburu_shadow#w305, sage_saga/niburu_shadow#w305occ2, sage_saga/niburu_shadow#w305occ3, sage_saga/niburu_shadow#w305occ4, sage_saga/niburu_shadow#w305occ5
+- **Anunnaki leadership** ×1 (lines 15): L15
+- **Igigi** ×10 (lines 15, 16, 37, 62, 110, 120, 130, 159, 181, 187) [capitalised mid-sentence]: L15, L16, sage_saga/niburu_shadow#w3093occ2, sage_saga/niburu_shadow#w3093occ3, L110, sage_saga/niburu_shadow#w3093occ5 …
+- **quantum foam** ×4 (lines 15, 27, 167, 175): L15, sage_saga/niburu_shadow#w150, sage_saga/niburu_shadow#w150occ3, sage_saga/niburu_shadow#w150occ4
+- **Nibiru** ×8 (lines 15, 18, 79, 81, 83, 111, 124, 128) [capitalised mid-sentence]: L15, sage_saga/niburu_shadow#w4120, sage_saga/niburu_shadow#w4120occ2, sage_saga/niburu_shadow#w4120occ3, sage_saga/niburu_shadow#w4120occ4, L111 …
+- **planetary ice-age protocols** ×2 (lines 15, 18): L15, sage_saga/niburu_shadow#w103
+- **ice** ×8 (lines 15, 18, 114, 136, 144, 157, 173, 199): L15, sage_saga/niburu_shadow#w1030, sage_saga/niburu_shadow#w1030occ2, sage_saga/niburu_shadow#w1030occ3, L144, sage_saga/niburu_shadow#w1030occ4 …
+- **punishment** ×5 (lines 15, 69, 81, 95, 138): L15, sage_saga/niburu_shadow#w5651, sage_saga/niburu_shadow#w5651occ4, sage_saga/niburu_shadow#w5651occ5, sage_saga/niburu_shadow#w5651occ6
+- **indigenous resistance** ×1 (lines 15): L15
+- **refugee survival** ×2 (lines 15, 111): L15, L111
+- **survival** ×14 (lines 15, 89, 93, 111, 130, 136, 150, 167, 169, 173, 177): L15, sage_saga/niburu_shadow#w814, sage_saga/niburu_shadow#w814occ2, sage_saga/niburu_shadow#w814occ3, L111, sage_saga/niburu_shadow#w814occ4 …
+- **continuity** ×3 (lines 16, 112, 151): L16, L112, L151
+- **presentation** ×3 (lines 17, 113, 152): sage_saga/niburu_shadow#w2463, sage_saga/niburu_shadow#w2463occ2, sage_saga/niburu_shadow#w2463occ3
+- **cutscene** ×4 (lines 17, 18, 113, 152): sage_saga/niburu_shadow#w2827, sage_saga/niburu_shadow#w2827occ2, sage_saga/niburu_shadow#w2827occ3, sage_saga/niburu_shadow#w2827occ5
+- **Anunnaki** ×7 (lines 18, 37, 95, 126, 136, 181, 185) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: sage_saga/niburu_shadow#w2976, sage_saga/niburu_shadow#w2976occ2, sage_saga/niburu_shadow#w2976occ5, sage_saga/niburu_shadow#w2976occ6, sage_saga/niburu_shadow#w2976occ7, sage_saga/niburu_shadow#w2976occ8 …
+- **tactical display** ×3 (lines 20, 37, 87): sage_saga/niburu_shadow#w2992, sage_saga/niburu_shadow#w2992occ2, sage_saga/niburu_shadow#w2992occ4
+- **green dots** ×1 (lines 22): sage_saga/niburu_shadow#w1119
+- **distress signal** ×1 (lines 22): sage_saga/niburu_shadow#w3619
+- **combat data** ×1 (lines 22): sage_saga/niburu_shadow#w3380
+- **silence** ×1 (lines 22): sage_saga/niburu_shadow#w665
+- **presence** ×3 (lines 25, 122, 197): sage_saga/niburu_shadow#w863, sage_saga/niburu_shadow#w863occ2, sage_saga/niburu_shadow#w863occ3
+- **bio-mechanical perfection** ×1 (lines 25): sage_saga/niburu_shadow#w3034
+- **neural interfaces** ×2 (lines 25, 93): sage_saga/niburu_shadow#w1037, sage_saga/niburu_shadow#w1037occ2
+- **harvested consciousness** ×1 (lines 25): sage_saga/niburu_shadow#w3325
+- **consciousness** ×16 (lines 25, 37, 71, 83, 89, 91, 118, 132, 163, 167, 169, 173, 181, 185, 187, 197): sage_saga/niburu_shadow#w30, sage_saga/niburu_shadow#w30occ3, sage_saga/niburu_shadow#w30occ4, sage_saga/niburu_shadow#w30occ5, sage_saga/niburu_shadow#w30occ6, sage_saga/niburu_shadow#w30occ7 …
+- **extinct species** ×1 (lines 25): sage_saga/niburu_shadow#w5554
+- **Igigi scatter-protocol** ×1 (lines 27): sage_saga/niburu_shadow#w3093
+- **voice** ×2 (lines 27, 48): sage_saga/niburu_shadow#w1472, sage_saga/niburu_shadow#w1472occ2
+- **Seventy-three percent** ×1 (lines 27): sage_saga/niburu_shadow#w5061
+- **successful displacement** ×1 (lines 27): sage_saga/niburu_shadow#w1467
+- **war-lords** ×3 (lines 29, 81, 95): sage_saga/niburu_shadow#w4695occ2, sage_saga/niburu_shadow#w4695occ3, sage_saga/niburu_shadow#w4695occ4
+- **star-systems** ×1 (lines 29): sage_saga/niburu_shadow#w3013
+- **galactic arms** ×1 (lines 29): sage_saga/niburu_shadow#w3018
+- **harvesting grounds** ×1 (lines 29): sage_saga/niburu_shadow#w3062
+- **consciousness-fuel** ×1 (lines 29): sage_saga/niburu_shadow#w30occ2
+- **serpentine bio-form** ×1 (lines 33): sage_saga/niburu_shadow#w5615
+- **pillar of pure energy** ×1 (lines 33): sage_saga/niburu_shadow#w2559
+- **Zephyr** ×17 (lines 33, 110, 111, 118, 132, 136, 148, 149, 150, 153, 163, 169, 187, 191, 199) [capitalised mid-sentence]: sage_saga/niburu_shadow#w5480, L110, L111, sage_saga/niburu_shadow#w5480occ2, sage_saga/niburu_shadow#w5480occ3, sage_saga/niburu_shadow#w5480occ4 …
+- **planet** ×6 (lines 35, 46, 71, 77, 99, 111): sage_saga/niburu_shadow#w268, sage_saga/niburu_shadow#w268occ2, sage_saga/niburu_shadow#w268occ3, sage_saga/niburu_shadow#w268occ4, sage_saga/niburu_shadow#w268occ6, L111
+- **refugees** ×6 (lines 37, 75, 99, 110, 126, 130): sage_saga/niburu_shadow#w5349, sage_saga/niburu_shadow#w5349occ2, sage_saga/niburu_shadow#w5349occ3, L110, sage_saga/niburu_shadow#w5349occ4, sage_saga/niburu_shadow#w5349occ5
+- **Traditional pursuit protocols** ×1 (lines 39): sage_saga/niburu_shadow#w5625
+- **force projection** ×1 (lines 39): sage_saga/niburu_shadow#w620
+- **battle-fleets** ×1 (lines 39): sage_saga/niburu_shadow#w5483
+- **optimal concentration thresholds** ×1 (lines 39): sage_saga/niburu_shadow#w749
+- **Queen** ×4 (lines 41, 50, 54) [capitalised mid-sentence]: sage_saga/niburu_shadow#w2978, sage_saga/niburu_shadow#w2978occ2, sage_saga/niburu_shadow#w2978occ3, sage_saga/niburu_shadow#w2978occ4
+- **scouts** ×1 (lines 41): sage_saga/niburu_shadow#w5631
+- **telemetry** ×1 (lines 41): sage_saga/niburu_shadow#w5632
+- **bio-mechanical form** ×1 (lines 43): sage_saga/niburu_shadow#w3034occ3
+- **decision-matrix architecture** ×1 (lines 43): sage_saga/niburu_shadow#w844
+- **fingers** ×2 (lines 46, 66): sage_saga/niburu_shadow#w1757, sage_saga/niburu_shadow#w1757occ2
+- **patterns** ×3 (lines 46, 75, 161): sage_saga/niburu_shadow#w97, sage_saga/niburu_shadow#w97occ2, sage_saga/niburu_shadow#w97occ3
+- **arm of her throne** ×1 (lines 46): sage_saga/niburu_shadow#w4872
+- **cosmic forces** ×1 (lines 46): sage_saga/niburu_shadow#w58
+- **Southern colony** ×1 (lines 50): sage_saga/niburu_shadow#w4144
+- **defensive capabilities** ×1 (lines 50): sage_saga/niburu_shadow#w2081
+- **eyes** ×3 (lines 56, 199, 201): sage_saga/niburu_shadow#w1180, sage_saga/niburu_shadow#w1180occ2, sage_saga/niburu_shadow#w1180occ3
+- **viewing portal** ×1 (lines 58): sage_saga/niburu_shadow#w408
+- **void** ×3 (lines 58, 99, 126): sage_saga/niburu_shadow#w1123, sage_saga/niburu_shadow#w1123occ2, sage_saga/niburu_shadow#w1123occ3
+- **shadow** ×8 (lines 60, 105, 111, 114, 122, 128, 151, 209): sage_saga/niburu_shadow#w799occ2, L105, L111, sage_saga/niburu_shadow#w799occ6, sage_saga/niburu_shadow#w799occ7, sage_saga/niburu_shadow#w799occ8 …
+- **Full eclipse positioning** ×1 (lines 60): sage_saga/niburu_shadow#w5645
+- **Block the sun** ×1 (lines 60): sage_saga/niburu_shadow#w5646
+- **continents** ×4 (lines 60, 87, 126, 161): sage_saga/niburu_shadow#w568, sage_saga/niburu_shadow#w568occ2, sage_saga/niburu_shadow#w568occ3, sage_saga/niburu_shadow#w568occ4
+- **North and South** ×1 (lines 60): sage_saga/niburu_shadow#w5647
+- **Northern Igigi scatter** ×1 (lines 62): sage_saga/niburu_shadow#w4131
+- **winter** ×7 (lines 64, 85, 105, 126, 128, 185, 199): sage_saga/niburu_shadow#w5333, sage_saga/niburu_shadow#w5333occ2, L105, sage_saga/niburu_shadow#w5333occ3, sage_saga/niburu_shadow#w5333occ4, sage_saga/niburu_shadow#w5333occ5 …
+- **crystalline arm** ×1 (lines 66): sage_saga/niburu_shadow#w36
+- **Anunnaki punishment** ×1 (lines 69): sage_saga/niburu_shadow#w2976occ3
+- **retribution** ×1 (lines 69): sage_saga/niburu_shadow#w5653
+- **psychological warfare** ×1 (lines 69): sage_saga/niburu_shadow#w3809
+- **subject species** ×1 (lines 69): sage_saga/niburu_shadow#w5654
+- **orbital mechanics** ×1 (lines 71): sage_saga/niburu_shadow#w2977occ2
+- **primitive world** ×1 (lines 71): sage_saga/niburu_shadow#w1973
+- **refugee clusters** ×1 (lines 71): sage_saga/niburu_shadow#w5657
+- **Third planet** ×1 (lines 71): sage_saga/niburu_shadow#w5172
+- **predominantly water** ×1 (lines 71): sage_saga/niburu_shadow#w5658
+- **carbon-based biosphere** ×1 (lines 71): sage_saga/niburu_shadow#w5659
+- **technological development** ×1 (lines 71): sage_saga/niburu_shadow#w3007
+- **isolation matrix** ×1 (lines 71): sage_saga/niburu_shadow#w4161
+- **star system** ×1 (lines 75): sage_saga/niburu_shadow#w3013occ2
+- **galactic backwater sector** ×1 (lines 75): sage_saga/niburu_shadow#w3018occ4
+- **indigenous populations** ×2 (lines 75, 128): sage_saga/niburu_shadow#w3065, sage_saga/niburu_shadow#w3065occ4
+- **pre-technological** ×1 (lines 75): sage_saga/niburu_shadow#w3045
+- **punishment protocols** ×1 (lines 75): sage_saga/niburu_shadow#w5651occ2
+- **primitive shelters** ×2 (lines 75, 99): sage_saga/niburu_shadow#w1973occ2, sage_saga/niburu_shadow#w1973occ3
+- **northern landmasses** ×1 (lines 75): sage_saga/niburu_shadow#w958
+- **local ecosystem patterns** ×1 (lines 75): sage_saga/niburu_shadow#w5624occ2
+- **strategic archives** ×1 (lines 77): sage_saga/niburu_shadow#w3068occ2
+- **punishment precedents** ×1 (lines 77): sage_saga/niburu_shadow#w5651occ3
+- **shadow-world** ×1 (lines 81): sage_saga/niburu_shadow#w799occ3
+- **planet-killer** ×1 (lines 81): sage_saga/niburu_shadow#w268occ5
+- **Anunnaki technological supremacy** ×1 (lines 81): sage_saga/niburu_shadow#w2976occ4
+- **Orbital insertion parameters** ×1 (lines 83): sage_saga/niburu_shadow#w4123
+- **Permanent eclipse positioning** ×1 (lines 85): sage_saga/niburu_shadow#w2621
+- **Nibiru's projected orbital path** ×1 (lines 87): sage_saga/niburu_shadow#w4120occ5
+- **dark world** ×2 (lines 87, 122): sage_saga/niburu_shadow#w1698, sage_saga/niburu_shadow#w1698occ3
+- **star** ×3 (lines 87, 111, 122): sage_saga/niburu_shadow#w3013occ3, L111, sage_saga/niburu_shadow#w3013occ4
+- **shadow-zone** ×1 (lines 87): sage_saga/niburu_shadow#w799occ4
+- **cold** ×7 (lines 87, 91, 111, 122, 128, 134, 165): sage_saga/niburu_shadow#w2268, sage_saga/niburu_shadow#w2268occ2, L111, sage_saga/niburu_shadow#w2268occ3, sage_saga/niburu_shadow#w2268occ4, sage_saga/niburu_shadow#w2268occ5 …
+- **refugee populations** ×1 (lines 89): sage_saga/niburu_shadow#w5657occ2
+- **numbers** ×4 (lines 91, 132, 167, 169): sage_saga/niburu_shadow#w3427, sage_saga/niburu_shadow#w3427occ2, sage_saga/niburu_shadow#w3427occ3, sage_saga/niburu_shadow#w3427occ4
+- **psychological parameters** ×1 (lines 93): sage_saga/niburu_shadow#w3809occ2
+- **choice** ×3 (lines 93, 136, 191): sage_saga/niburu_shadow#w294, sage_saga/niburu_shadow#w294occ2, sage_saga/niburu_shadow#w294occ3
+- **crystalline walls** ×1 (lines 95): sage_saga/niburu_shadow#w36occ2
+- **Nibiru displacement protocols** ×1 (lines 97): sage_saga/niburu_shadow#w4120occ6
+- **shadow-positioning** ×1 (lines 97): sage_saga/niburu_shadow#w799occ5
+- **Duration** ×1 (lines 97): sage_saga/niburu_shadow#w5698
+- **indefinite** ×1 (lines 97): sage_saga/niburu_shadow#w4270
+- **dark planet** ×1 (lines 99): sage_saga/niburu_shadow#w1698occ2
+- **Igigi refugees** ×1 (lines 99): sage_saga/niburu_shadow#w3093occ4
+- **scene 017.2** ×2 (lines 105, 151): L105, L151
+- **nibiru's shadow** ×1 (lines 105) [variant of Nibiru's shadow]: L105
+- **engineered winter** ×1 (lines 105): L105
+- **Sol-3 Surface** ×2 (lines 108, 116) [capitalised mid-sentence]: L108, sage_saga/niburu_shadow#w5656occ4
+- **Northern Landmass** ×2 (lines 108, 116) [capitalised mid-sentence]: L108, sage_saga/niburu_shadow#w4131occ2
+- **indigenous surface populations** ×1 (lines 110): L110
+- **surface populations** ×2 (lines 110, 111): L110, L111
+- **shelter** ×4 (lines 111, 118, 120, 175): L111, sage_saga/niburu_shadow#w1734, sage_saga/niburu_shadow#w1734occ2, sage_saga/niburu_shadow#w1734occ3
+- **engineered** ×2 (lines 111, 122): L111, sage_saga/niburu_shadow#w4421
+- **Anunnaki orbital deployment** ×1 (lines 112): L112
+- **cutscene purpose** ×1 (lines 114): sage_saga/niburu_shadow#w2827occ4
+- **visual** ×1 (lines 114): sage_saga/niburu_shadow#w5699
+- **environmental** ×1 (lines 114): sage_saga/niburu_shadow#w3421
+- **Nibiru's shadow** ×2 (lines 114, 151) [variant of nibiru's shadow]: sage_saga/niburu_shadow#w4120occ7, L151
+- **perpetual ice age** ×1 (lines 114): sage_saga/niburu_shadow#w4539occ2
+- **indigenous materials** ×1 (lines 118): sage_saga/niburu_shadow#w3065occ2
+- **enhanced Igigi vision** ×1 (lines 120): sage_saga/niburu_shadow#w3189
+- **electromagnetic spectra** ×1 (lines 120): sage_saga/niburu_shadow#w5706
+- **primitive indigenous species** ×1 (lines 120): sage_saga/niburu_shadow#w1973occ4
+- **mathematical mind** ×3 (lines 120, 173, 199): sage_saga/niburu_shadow#w590occ3, sage_saga/niburu_shadow#w590occ7, sage_saga/niburu_shadow#w590occ10
+- **planet surface** ×1 (lines 122): sage_saga/niburu_shadow#w268occ7
+- **deliberate** ×1 (lines 122): sage_saga/niburu_shadow#w1852
+- **primitive bipedal mammals** ×1 (lines 128): sage_saga/niburu_shadow#w1973occ5
+- **crude stone-age technologies** ×1 (lines 128): sage_saga/niburu_shadow#w614occ2
+- **frozen wasteland** ×1 (lines 130): sage_saga/niburu_shadow#w1921
+- **mathematical consciousness** ×2 (lines 132, 163): sage_saga/niburu_shadow#w590occ4, sage_saga/niburu_shadow#w590occ5
+- **survival calculations** ×1 (lines 132): sage_saga/niburu_shadow#w814occ5
+- **Food production** ×1 (lines 132): sage_saga/niburu_shadow#w5723
+- **Energy requirements** ×1 (lines 132): sage_saga/niburu_shadow#w5725
+- **thermal maintenance** ×1 (lines 132): sage_saga/niburu_shadow#w229
+- **consciousness-reserves** ×1 (lines 132): sage_saga/niburu_shadow#w30occ10
+- **indigenous biosphere** ×1 (lines 132): sage_saga/niburu_shadow#w3065occ5
+- **integration** ×1 (lines 132): sage_saga/niburu_shadow#w1817
+- **symbiosis** ×1 (lines 132): sage_saga/niburu_shadow#w5728
+- **honorable battle** ×1 (lines 134): sage_saga/niburu_shadow#w5478
+- **starvation** ×1 (lines 134): sage_saga/niburu_shadow#w5731
+- **storm winds** ×1 (lines 136): sage_saga/niburu_shadow#w4716
+- **darkening landscape** ×1 (lines 136): sage_saga/niburu_shadow#w5733
+- **landscape** ×2 (lines 136, 157): sage_saga/niburu_shadow#w782, sage_saga/niburu_shadow#w782occ2
+- **blades of glass** ×1 (lines 136): sage_saga/niburu_shadow#w5734
+- **chains** ×1 (lines 136): sage_saga/niburu_shadow#w427
+- **Year 14,014** ×1 (lines 142) [capitalised mid-sentence]: sage_saga/niburu_shadow#w2972occ3
+- **scene 017.3 — fourteen years of ice: the storm encounter** ×1 (lines 144): L144
+- **storm** ×4 (lines 144, 185, 193, 197): L144, sage_saga/niburu_shadow#w4716occ2, sage_saga/niburu_shadow#w4716occ3, sage_saga/niburu_shadow#w4716occ4
+- **location: Sol-3 Surface (Frozen Northern Wilderness)** ×1 (lines 147): L147
+- **time: approximately year 14,014 / fourteenth year of Zephyr's isolation** ×1 (lines 148): L148
+- **participants: Zephyr, Tidecaller Giant** ×1 (lines 149): L149
+- **Tidecaller Giant** ×5 (lines 149, 150, 153, 199) [capitalised mid-sentence]: L149, L150, L150, sage_saga/niburu_shadow#w2699, sage_saga/niburu_shadow#w2699occ3
+- **Giant** ×7 (lines 149, 150, 153, 183, 199) [capitalised mid-sentence]: L149, L150, L150, sage_saga/niburu_shadow#w1399, sage_saga/niburu_shadow#w1399occ2, sage_saga/niburu_shadow#w1399occ3 …
+- **energy-optimization algorithms** ×1 (lines 150): L150
+- **blizzard** ×4 (lines 150, 153, 171, 189): L150, sage_saga/niburu_shadow#w5737, sage_saga/niburu_shadow#w5737occ2, sage_saga/niburu_shadow#w5737occ3
+- **emotional distress call** ×1 (lines 150): L150
+- **playable-cutscene** ×1 (lines 152): sage_saga/niburu_shadow#w4828
+- **cutscene purpose: Zephyr's near-fatal encounter in the blizzard, his distress call, and the rescue by a Tidecaller Giant that forms Zephyr's first direct bond with a Giant.** ×1 (lines 153): sage_saga/niburu_shadow#w2827occ6
+- **Years Pass** ×1 (lines 155) [capitalised mid-sentence]: sage_saga/niburu_shadow#w5739
+- **great forests** ×1 (lines 157): sage_saga/niburu_shadow#w261
+- **graveyards of frozen wood** ×1 (lines 157): sage_saga/niburu_shadow#w5741
+- **mighty rivers** ×1 (lines 157): sage_saga/niburu_shadow#w5742
+- **ribbons of ice** ×1 (lines 157): sage_saga/niburu_shadow#w5743
+- **primitive human settlements** ×1 (lines 157): sage_saga/niburu_shadow#w1973occ6
+- **consciousness-crafting abilities** ×1 (lines 161): sage_saga/niburu_shadow#w30occ11
+- **thermal regulation** ×1 (lines 161): sage_saga/niburu_shadow#w229occ2
+- **nutrition synthesis** ×1 (lines 161): sage_saga/niburu_shadow#w5748
+- **biological functions** ×1 (lines 161): sage_saga/niburu_shadow#w1040
+- **complex life** ×1 (lines 161): sage_saga/niburu_shadow#w1313
+- **survival algorithms** ×1 (lines 163): sage_saga/niburu_shadow#w814occ7
+- **energy expenditure** ×1 (lines 163): sage_saga/niburu_shadow#w375occ4
+- **equations** ×3 (lines 163, 177, 191): sage_saga/niburu_shadow#w3454, sage_saga/niburu_shadow#w3454occ2, sage_saga/niburu_shadow#w3454occ3
+- **star systems** ×1 (lines 163): sage_saga/niburu_shadow#w3013occ5
+- **mundane arithmetic** ×1 (lines 163): sage_saga/niburu_shadow#w5750
+- **loneliness** ×1 (lines 165): sage_saga/niburu_shadow#w5753
+- **others** ×1 (lines 167): sage_saga/niburu_shadow#w114
+- **calculation** ×3 (lines 167, 185, 197): sage_saga/niburu_shadow#w3464, sage_saga/niburu_shadow#w3464occ2, sage_saga/niburu_shadow#w3464occ3
+- **weather system** ×1 (lines 173): sage_saga/niburu_shadow#w3963
+- **Wind velocities** ×1 (lines 173): sage_saga/niburu_shadow#w1298
+- **Temperature drops** ×1 (lines 173): sage_saga/niburu_shadow#w1285
+- **survival thresholds** ×1 (lines 173): sage_saga/niburu_shadow#w814occ11
+- **maelstrom** ×1 (lines 173): sage_saga/niburu_shadow#w5765
+- **fury** ×1 (lines 173): sage_saga/niburu_shadow#w4809
+- **zero-point-zero-zero percent survival probability** ×1 (lines 177): sage_saga/niburu_shadow#w4789
+- **Unless...** ×1 (lines 179): sage_saga/niburu_shadow#w5770
+- **howling wind** ×2 (lines 181, 201): sage_saga/niburu_shadow#w5771, sage_saga/niburu_shadow#w5771occ2
+- **bio-signatures** ×1 (lines 181): sage_saga/niburu_shadow#w3034occ4
+- **primitive species** ×1 (lines 185): sage_saga/niburu_shadow#w1973occ7
+- **intuition** ×2 (lines 185, 187): sage_saga/niburu_shadow#w992, sage_saga/niburu_shadow#w992occ2
+- **ancient enmities** ×1 (lines 189): sage_saga/niburu_shadow#w821occ5
+- **thermal systems** ×1 (lines 191): sage_saga/niburu_shadow#w229occ4
+- **doom** ×1 (lines 191): sage_saga/niburu_shadow#w4002
+- **emotional frequencies** ×1 (lines 193): sage_saga/niburu_shadow#w1043
+- **Help.** ×1 (lines 195) [capitalised mid-sentence]: sage_saga/niburu_shadow#w1496
+- **force** ×1 (lines 197): sage_saga/niburu_shadow#w620occ2
+- **harmony** ×1 (lines 197): sage_saga/niburu_shadow#w720
+- **opposition** ×1 (lines 197): sage_saga/niburu_shadow#w5782
+- **massive form** ×1 (lines 199): sage_saga/niburu_shadow#w420occ2
+- **Eight feet tall** ×1 (lines 199): sage_saga/niburu_shadow#w5783
+- **fur** ×1 (lines 199): sage_saga/niburu_shadow#w5784
+- **depths** ×1 (lines 199): sage_saga/niburu_shadow#w1088
+- **species-lines** ×1 (lines 201): sage_saga/niburu_shadow#w1944occ6
+- **ancient hatreds** ×1 (lines 201): sage_saga/niburu_shadow#w821occ6
+- **killing them both** ×1 (lines 201): sage_saga/niburu_shadow#w5787
+- **next movement** ×1 (lines 207): sage_saga/niburu_shadow#w1869
+- **meeting** ×1 (lines 207): sage_saga/niburu_shadow#w1954
+- **magic itself** ×1 (lines 207): sage_saga/niburu_shadow#w288
+- **🌌⚡** ×1 (lines 207) [?]: sage_saga/niburu_shadow#p5788
+
+## Not found in the cited line (kept for review)
+
+- L13: Sol-3
+- L27: resource-cattle
+- L31: Igigi
+- L31: mathematical one
+- L31: Zephyr
+- L31: calculations
+- L31: strategic algorithms
+- L31: dangerous precedent
+- L35: War-Sage Marduk
+- L35: ancient mind
+- L35: probability matrices
+- L35: geological time
+- L46: Queen Eduhauana
+- L48: Queen Eduhauana
+- L50: technological development
+- L52: Queen Eduhauana
+- L56: Queen Eduhauana
+- L56: fingers
+- L56: patterns
+- L56: crystalline arm
+- L60: Queen Eduhauana
+- L64: Queen Eduhauana
+- L66: Queen Eduhauana
+- L66: patterns
+- L73: War-Sage Marduk
+- L91: consciousness-crafting abilities
+- L99: Sol-3
+- L110: scattered Ig. refugees
+- L120: Zephyr
+- L122: Sol-3
+- L130: Sol-3
+- L136: Saltwick ledger | ?
+- L140: 
+- L167: thought-patterns
+- L167: hope
+- L167: mathematical stubbornness
+- L169: survival probability
+- L175: equations
+- L175: survival probability
+- L181: equations
+- L185: Igigi
+- L185: consciousness-crafting
+- L185: mathematics
+- L185: mysticism
+- L185: logic
+- L185: structure
+- L185: chaos
+- L191: survival

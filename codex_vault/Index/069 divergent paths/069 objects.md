@@ -1,0 +1,285 @@
+---
+chapter_number: '069'
+chapter: forged_identity/divergent_paths
+index_kind: objects
+source: book_12_forged_identity/069_divergent_paths.md
+source_sha256: b958358a747f77c0475b3e4ee8963dc5bdd583d279f11975484b6b744e156fa4
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · forged_identity/divergent_paths
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **shared consciousness** ×7 (lines 8, 20, 38, 44, 46, 112, 158): forged_identity/divergent_paths#w509, forged_identity/divergent_paths#w509occ4, forged_identity/divergent_paths#w509occ5, forged_identity/divergent_paths#w509occ7, forged_identity/divergent_paths#w509occ8, forged_identity/divergent_paths#w509occ10 …
+- **consciousness** ×37 (lines 8, 12, 14, 18, 20, 22, 34, 36, 38, 44, 46, 48, 52, 54, 60, 64, 80, 82, 84, 86, 96, 98, 100, 112, 120, 126, 128, 132, 134, 136, 142, 158, 160): forged_identity/divergent_paths#w30, forged_identity/divergent_paths#w30occ2, forged_identity/divergent_paths#w30occ3, forged_identity/divergent_paths#w30occ4, forged_identity/divergent_paths#w30occ5, forged_identity/divergent_paths#w30occ6 …
+- **physical distance** ×3 (lines 8, 52, 112) [?]: forged_identity/divergent_paths#w192, forged_identity/divergent_paths#w192occ3, forged_identity/divergent_paths#w192occ6
+- **individual** ×14 (lines 8, 14, 18, 20, 22, 26, 48, 100, 118, 140, 142, 160): forged_identity/divergent_paths#w1336, forged_identity/divergent_paths#w1336occ2, forged_identity/divergent_paths#w1336occ3, forged_identity/divergent_paths#w1336occ4, forged_identity/divergent_paths#w1336occ5, forged_identity/divergent_paths#w1336occ6 …
+- **understanding** ×36 (lines 8, 12, 20, 22, 30, 34, 36, 38, 44, 48, 50, 54, 58, 60, 62, 66, 68, 72, 74, 82, 84, 110, 114, 116, 118, 120, 122, 130, 136, 140, 142, 144, 154, 162): forged_identity/divergent_paths#w638, forged_identity/divergent_paths#w638occ2, forged_identity/divergent_paths#w638occ3, forged_identity/divergent_paths#w638occ4, forged_identity/divergent_paths#w638occ5, forged_identity/divergent_paths#w638occ6 …
+- **bonding** ×4 (lines 8, 26, 48, 112) [?]: forged_identity/divergent_paths#w7327, forged_identity/divergent_paths#w7327occ2, forged_identity/divergent_paths#w7327occ3, forged_identity/divergent_paths#w7327occ4
+- **recognition** ×23 (lines 8, 22, 26, 28, 30, 44, 50, 56, 58, 70, 76, 86, 90, 108, 110, 122, 128, 134, 148, 158, 160, 164): forged_identity/divergent_paths#w89, forged_identity/divergent_paths#w89occ2, forged_identity/divergent_paths#w89occ3, forged_identity/divergent_paths#w89occ4, forged_identity/divergent_paths#w89occ5, forged_identity/divergent_paths#w89occ6 …
+- **capabilities** ×34 (lines 8, 20, 26, 38, 44, 54, 60, 64, 74, 76, 80, 82, 90, 94, 98, 100, 102, 106, 108, 112, 116, 118, 130, 132, 140, 142, 144, 146, 150, 158, 162, 164, 166): forged_identity/divergent_paths#w1740, forged_identity/divergent_paths#w1740occ2, forged_identity/divergent_paths#w1740occ3, forged_identity/divergent_paths#w1740occ4, forged_identity/divergent_paths#w1740occ5, forged_identity/divergent_paths#w1740occ6 …
+- **comprehension** ×5 (lines 8, 12, 58, 108, 136) [?]: forged_identity/divergent_paths#w2935, forged_identity/divergent_paths#w2935occ2, forged_identity/divergent_paths#w2935occ3, forged_identity/divergent_paths#w2935occ4, forged_identity/divergent_paths#w2935occ5
+- **cosmic forces** ×8 (lines 8, 48, 58, 96, 114, 120, 136, 166): forged_identity/divergent_paths#w58, forged_identity/divergent_paths#w58occ5, forged_identity/divergent_paths#w58occ8, forged_identity/divergent_paths#w58occ13, forged_identity/divergent_paths#w58occ16, forged_identity/divergent_paths#w58occ18 …
+- **forces** ×25 (lines 8, 12, 20, 22, 26, 34, 36, 38, 40, 44, 48, 50, 52, 58, 68, 94, 96, 106, 114, 116, 120, 132, 136, 166) [?]: forged_identity/divergent_paths#w476, forged_identity/divergent_paths#w476occ2, forged_identity/divergent_paths#w476occ3, forged_identity/divergent_paths#w476occ4, forged_identity/divergent_paths#w476occ5, forged_identity/divergent_paths#w476occ6 …
+- **trials** ×6 (lines 10, 22, 68, 132, 136, 164): forged_identity/divergent_paths#w9006, forged_identity/divergent_paths#w9006occ2, forged_identity/divergent_paths#w9006occ3, forged_identity/divergent_paths#w9006occ4, forged_identity/divergent_paths#w9006occ5, forged_identity/divergent_paths#w9006occ6
+- **Crimson Blood** ×4 (lines 10, 30, 72, 86) [capitalised mid-sentence]: forged_identity/divergent_paths#w2984, forged_identity/divergent_paths#w2984occ2, forged_identity/divergent_paths#w2984occ6, forged_identity/divergent_paths#w2984occ7
+- **transformation** ×2 (lines 10, 130): forged_identity/divergent_paths#w335, forged_identity/divergent_paths#w335occ2
+- **communication** ×15 (lines 12, 20, 46, 54, 58, 62, 64, 66, 78, 84, 142, 146, 154): forged_identity/divergent_paths#w996, forged_identity/divergent_paths#w996occ2, forged_identity/divergent_paths#w996occ3, forged_identity/divergent_paths#w996occ4, forged_identity/divergent_paths#w996occ5, forged_identity/divergent_paths#w996occ6 …
+- **Viên** ×13 (lines 12, 14, 18, 24, 34, 46, 52, 112, 114, 120, 156, 160, 164) [capitalised mid-sentence, ?]: forged_identity/divergent_paths#w5454, forged_identity/divergent_paths#w5454occ2, forged_identity/divergent_paths#w5454occ3, forged_identity/divergent_paths#w5454occ4, forged_identity/divergent_paths#w5454occ5, forged_identity/divergent_paths#w5454occ6 …
+- **frequencies** ×5 (lines 12, 32, 54, 62, 128): forged_identity/divergent_paths#w113, forged_identity/divergent_paths#w113occ2, forged_identity/divergent_paths#w113occ3, forged_identity/divergent_paths#w113occ4, forged_identity/divergent_paths#w113occ5
+- **principles** ×18 (lines 12, 14, 22, 34, 50, 66, 68, 84, 86, 114, 118, 126, 140, 142, 146, 152, 160): forged_identity/divergent_paths#w3863, forged_identity/divergent_paths#w3863occ2, forged_identity/divergent_paths#w3863occ3, forged_identity/divergent_paths#w3863occ4, forged_identity/divergent_paths#w3863occ5, forged_identity/divergent_paths#w3863occ6 …
+- **connection** ×8 (lines 12, 20, 38, 40, 48, 64, 112, 116) [?]: forged_identity/divergent_paths#w302, forged_identity/divergent_paths#w302occ2, forged_identity/divergent_paths#w302occ3, forged_identity/divergent_paths#w302occ4, forged_identity/divergent_paths#w302occ5, forged_identity/divergent_paths#w302occ6 …
+- **biological limitations** ×2 (lines 12, 132): forged_identity/divergent_paths#w1040, forged_identity/divergent_paths#w1040occ2
+- **limitations** ×11 (lines 12, 18, 36, 48, 68, 108, 118, 130, 132, 160, 164): forged_identity/divergent_paths#w6003, forged_identity/divergent_paths#w6003occ2, forged_identity/divergent_paths#w6003occ3, forged_identity/divergent_paths#w6003occ4, forged_identity/divergent_paths#w6003occ5, forged_identity/divergent_paths#w6003occ6 …
+- **streams of possibility** ×2 (lines 14, 24): forged_identity/divergent_paths#w528, forged_identity/divergent_paths#w528occ2
+- **information** ×9 (lines 14, 46, 54, 62, 64, 66, 106, 146, 148): forged_identity/divergent_paths#w1799, forged_identity/divergent_paths#w1799occ2, forged_identity/divergent_paths#w1799occ3, forged_identity/divergent_paths#w1799occ4, forged_identity/divergent_paths#w1799occ5, forged_identity/divergent_paths#w1799occ6 …
+- **networks** ×21 (lines 14, 18, 32, 50, 58, 60, 66, 68, 74, 78, 80, 82, 84, 102, 104, 106, 136, 144, 146, 158, 166): forged_identity/divergent_paths#w37, forged_identity/divergent_paths#w37occ2, forged_identity/divergent_paths#w37occ3, forged_identity/divergent_paths#w37occ4, forged_identity/divergent_paths#w37occ5, forged_identity/divergent_paths#w37occ6 …
+- **systems** ×36 (lines 14, 16, 18, 32, 50, 58, 60, 64, 68, 74, 78, 80, 82, 96, 98, 102, 106, 108, 116, 126, 130, 136, 140, 142, 144, 146, 148, 150, 154, 164, 166): forged_identity/divergent_paths#w2649, forged_identity/divergent_paths#w2649occ2, forged_identity/divergent_paths#w2649occ3, forged_identity/divergent_paths#w2649occ4, forged_identity/divergent_paths#w2649occ5, forged_identity/divergent_paths#w2649occ6 …
+- **Earth** ×3 (lines 14, 68, 106) [capitalised mid-sentence, also a Codex name: location Earth]: forged_identity/divergent_paths#w116, forged_identity/divergent_paths#w116occ2, forged_identity/divergent_paths#w116occ3
+- **network** ×17 (lines 16, 66, 96, 98, 102, 116, 124, 126, 136, 142, 150, 154, 164): forged_identity/divergent_paths#w2800, forged_identity/divergent_paths#w2800occ2, forged_identity/divergent_paths#w2800occ5, forged_identity/divergent_paths#w2800occ6, forged_identity/divergent_paths#w2800occ7, forged_identity/divergent_paths#w2800occ8 …
+- **enhanced perception** ×5 (lines 16, 42, 86, 126, 130): forged_identity/divergent_paths#w3189occ3, forged_identity/divergent_paths#w3189occ7, forged_identity/divergent_paths#w3189occ14, forged_identity/divergent_paths#w3189occ16, forged_identity/divergent_paths#w3189occ18
+- **ancient installations** ×1 (lines 16): forged_identity/divergent_paths#w821occ2
+- **installations** ×12 (lines 16, 18, 60, 66, 74, 82, 84, 86, 98, 124, 142) [?]: forged_identity/divergent_paths#w8265, forged_identity/divergent_paths#w8265occ2, forged_identity/divergent_paths#w8265occ3, forged_identity/divergent_paths#w8265occ4, forged_identity/divergent_paths#w8265occ5, forged_identity/divergent_paths#w8265occ6 …
+- **activation signals** ×3 (lines 16, 60, 82): forged_identity/divergent_paths#w5450, forged_identity/divergent_paths#w5450occ5, forged_identity/divergent_paths#w5450occ9
+- **purposes** ×5 (lines 16, 60, 122, 140, 164): forged_identity/divergent_paths#w1193, forged_identity/divergent_paths#w1193occ2, forged_identity/divergent_paths#w1193occ3, forged_identity/divergent_paths#w1193occ4, forged_identity/divergent_paths#w1193occ5
+- **responsibilities** ×20 (lines 16, 18, 40, 50, 60, 64, 68, 70, 74, 80, 102, 112, 120, 136, 140, 146, 154, 162, 166): forged_identity/divergent_paths#w6665, forged_identity/divergent_paths#w6665occ2, forged_identity/divergent_paths#w6665occ3, forged_identity/divergent_paths#w6665occ4, forged_identity/divergent_paths#w6665occ5, forged_identity/divergent_paths#w6665occ6 …
+- **scales** ×24 (lines 16, 40, 60, 68, 80, 86, 94, 96, 100, 106, 108, 118, 124, 126, 132, 136, 140, 144, 148, 152, 156, 162, 166): forged_identity/divergent_paths#w3225, forged_identity/divergent_paths#w3225occ2, forged_identity/divergent_paths#w3225occ3, forged_identity/divergent_paths#w3225occ4, forged_identity/divergent_paths#w3225occ5, forged_identity/divergent_paths#w3225occ6 …
+- **temporal currents** ×1 (lines 18): forged_identity/divergent_paths#w133
+- **dimensions** ×4 (lines 18, 34, 84, 126): forged_identity/divergent_paths#w250, forged_identity/divergent_paths#w250occ2, forged_identity/divergent_paths#w250occ3, forged_identity/divergent_paths#w250occ4
+- **falling** ×2 (lines 18, 126): forged_identity/divergent_paths#w1134, forged_identity/divergent_paths#w1134occ2
+- **activities** ×12 (lines 18, 58, 64, 82, 84, 86, 90, 92, 98, 100, 142, 144) [?]: forged_identity/divergent_paths#w2451, forged_identity/divergent_paths#w2451occ2, forged_identity/divergent_paths#w2451occ3, forged_identity/divergent_paths#w2451occ4, forged_identity/divergent_paths#w2451occ5, forged_identity/divergent_paths#w2451occ6 …
+- **civilizations** ×8 (lines 18, 40, 64, 68, 96, 106, 144, 166): forged_identity/divergent_paths#w2989, forged_identity/divergent_paths#w2989occ2, forged_identity/divergent_paths#w2989occ3, forged_identity/divergent_paths#w2989occ4, forged_identity/divergent_paths#w2989occ5, forged_identity/divergent_paths#w2989occ6 …
+- **cosmic revelation** ×6 (lines 20, 36, 52, 58, 68, 76): forged_identity/divergent_paths#w58occ2, forged_identity/divergent_paths#w58occ4, forged_identity/divergent_paths#w58occ6, forged_identity/divergent_paths#w58occ7, forged_identity/divergent_paths#w58occ9, forged_identity/divergent_paths#w58occ10
+- **revelation** ×8 (lines 20, 36, 52, 58, 68, 76, 108, 130): forged_identity/divergent_paths#w1250, forged_identity/divergent_paths#w1250occ2, forged_identity/divergent_paths#w1250occ3, forged_identity/divergent_paths#w1250occ4, forged_identity/divergent_paths#w1250occ5, forged_identity/divergent_paths#w1250occ6 …
+- **approaches** ×11 (lines 20, 26, 38, 44, 48, 78, 88, 114, 118, 160): forged_identity/divergent_paths#w5775, forged_identity/divergent_paths#w5775occ2, forged_identity/divergent_paths#w5775occ3, forged_identity/divergent_paths#w5775occ4, forged_identity/divergent_paths#w5775occ5, forged_identity/divergent_paths#w5775occ6 …
+- **implications** ×12 (lines 22, 40, 50, 58, 80, 94, 96, 108, 124, 136, 148, 152): forged_identity/divergent_paths#w2789, forged_identity/divergent_paths#w2789occ2, forged_identity/divergent_paths#w2789occ3, forged_identity/divergent_paths#w2789occ4, forged_identity/divergent_paths#w2789occ5, forged_identity/divergent_paths#w2789occ6 …
+- **transformations** ×2 (lines 22, 136): forged_identity/divergent_paths#w6133, forged_identity/divergent_paths#w6133occ2
+- **abilities** ×20 (lines 22, 28, 36, 40, 44, 50, 58, 74, 80, 82, 90, 92, 100, 102, 118, 124, 126, 144, 164) [?]: forged_identity/divergent_paths#w593, forged_identity/divergent_paths#w593occ2, forged_identity/divergent_paths#w593occ3, forged_identity/divergent_paths#w593occ4, forged_identity/divergent_paths#w593occ5, forged_identity/divergent_paths#w593occ6 …
+- **heritage** ×14 (lines 22, 32, 54, 58, 70, 72, 74, 82, 90, 102, 110, 124): forged_identity/divergent_paths#w4739, forged_identity/divergent_paths#w4739occ2, forged_identity/divergent_paths#w4739occ3, forged_identity/divergent_paths#w4739occ4, forged_identity/divergent_paths#w4739occ5, forged_identity/divergent_paths#w4739occ6 …
+- **three-dimensional space** ×4 (lines 24, 36, 86, 126): forged_identity/divergent_paths#w696, forged_identity/divergent_paths#w696occ2, forged_identity/divergent_paths#w696occ3, forged_identity/divergent_paths#w696occ4
+- **dimensional space** ×5 (lines 24, 36, 86, 124, 126): forged_identity/divergent_paths#w95, forged_identity/divergent_paths#w95occ2, forged_identity/divergent_paths#w95occ3, forged_identity/divergent_paths#w95occ4, forged_identity/divergent_paths#w95occ5
+- **paths** ×3 (lines 26, 42, 168): forged_identity/divergent_paths#w917occ2, forged_identity/divergent_paths#w917occ3, forged_identity/divergent_paths#w917occ4
+- **development** ×31 (lines 26, 32, 36, 40, 44, 58, 72, 74, 78, 80, 82, 90, 94, 96, 112, 114, 118, 120, 130, 136, 156, 164, 166): forged_identity/divergent_paths#w2794, forged_identity/divergent_paths#w2794occ2, forged_identity/divergent_paths#w2794occ3, forged_identity/divergent_paths#w2794occ4, forged_identity/divergent_paths#w2794occ5, forged_identity/divergent_paths#w2794occ6 …
+- **different approaches** ×2 (lines 26, 44): forged_identity/divergent_paths#w390occ4, forged_identity/divergent_paths#w390occ8
+- **training** ×31 (lines 26, 40, 42, 44, 50, 52, 72, 76, 80, 96, 112, 116, 122, 124, 128, 136, 140, 142, 146, 152, 154, 156, 158, 160, 164, 166): forged_identity/divergent_paths#w3387, forged_identity/divergent_paths#w3387occ2, forged_identity/divergent_paths#w3387occ3, forged_identity/divergent_paths#w3387occ4, forged_identity/divergent_paths#w3387occ5, forged_identity/divergent_paths#w3387occ6 …
+- **bond** ×9 (lines 26, 38, 44, 52, 112, 118, 120, 162, 164): forged_identity/divergent_paths#w5738, forged_identity/divergent_paths#w5738occ2, forged_identity/divergent_paths#w5738occ3, forged_identity/divergent_paths#w5738occ4, forged_identity/divergent_paths#w5738occ5, forged_identity/divergent_paths#w5738occ6 …
+- **Star Needle** ×13 (lines 28, 30, 32, 52, 54, 60, 68, 88, 124, 128, 140, 152, 154) [capitalised mid-sentence]: forged_identity/divergent_paths#w6579, forged_identity/divergent_paths#w6579occ2, forged_identity/divergent_paths#w6579occ3, forged_identity/divergent_paths#w6579occ4, forged_identity/divergent_paths#w6579occ5, forged_identity/divergent_paths#w6579occ6 …
+- **Needle** ×33 (lines 28, 30, 32, 52, 54, 56, 58, 60, 62, 64, 66, 68, 72, 74, 78, 80, 82, 84, 88, 94, 102, 106, 124, 128, 130, 140, 142, 146, 150, 152, 154) [capitalised mid-sentence]: forged_identity/divergent_paths#w3448, forged_identity/divergent_paths#w3448occ2, forged_identity/divergent_paths#w3448occ3, forged_identity/divergent_paths#w3448occ4, forged_identity/divergent_paths#w3448occ5, forged_identity/divergent_paths#w3448occ6 …
+- **Sundrift Valley** ×2 (lines 28, 52) [capitalised mid-sentence]: forged_identity/divergent_paths#w11361occ2, forged_identity/divergent_paths#w11361occ3
+- **crystalline structure** ×4 (lines 28, 30, 52, 54): forged_identity/divergent_paths#w36, forged_identity/divergent_paths#w36occ2, forged_identity/divergent_paths#w36occ3, forged_identity/divergent_paths#w36occ4
+- **childhood** ×3 (lines 28, 52, 58): forged_identity/divergent_paths#w17392, forged_identity/divergent_paths#w17392occ2, forged_identity/divergent_paths#w17392occ3
+- **installation** ×8 (lines 28, 32, 54, 60, 64, 68, 82, 146): forged_identity/divergent_paths#w7576, forged_identity/divergent_paths#w7576occ2, forged_identity/divergent_paths#w7576occ3, forged_identity/divergent_paths#w7576occ4, forged_identity/divergent_paths#w7576occ5, forged_identity/divergent_paths#w7576occ6 …
+- **technology** ×4 (lines 32, 64, 84, 116): forged_identity/divergent_paths#w4126, forged_identity/divergent_paths#w4126occ2, forged_identity/divergent_paths#w4126occ3, forged_identity/divergent_paths#w4126occ4
+- **interface** ×22 (lines 32, 54, 56, 60, 62, 72, 74, 80, 82, 84, 90, 92, 100, 104, 126, 130, 132, 136, 140): forged_identity/divergent_paths#w3206, forged_identity/divergent_paths#w3206occ2, forged_identity/divergent_paths#w3206occ3, forged_identity/divergent_paths#w3206occ4, forged_identity/divergent_paths#w3206occ5, forged_identity/divergent_paths#w3206occ6 …
+- **Crimson Blood heritage** ×2 (lines 32, 54): forged_identity/divergent_paths#w2984occ3, forged_identity/divergent_paths#w2984occ4
+- **genetic heritage** ×4 (lines 32, 72, 90, 102) [?]: forged_identity/divergent_paths#w3014occ2, forged_identity/divergent_paths#w3014occ3, forged_identity/divergent_paths#w3014occ4, forged_identity/divergent_paths#w3014occ5
+- **conscious development** ×5 (lines 32, 72, 90, 130, 136): forged_identity/divergent_paths#w2317occ2, forged_identity/divergent_paths#w2317occ5, forged_identity/divergent_paths#w2317occ7, forged_identity/divergent_paths#w2317occ8, forged_identity/divergent_paths#w2317occ9
+- **coordination** ×32 (lines 32, 66, 68, 72, 74, 80, 84, 88, 90, 98, 100, 106, 108, 112, 116, 128, 136, 140, 142, 144, 146, 150, 154, 158, 164) [?]: forged_identity/divergent_paths#w1551, forged_identity/divergent_paths#w1551occ3, forged_identity/divergent_paths#w1551occ4, forged_identity/divergent_paths#w1551occ5, forged_identity/divergent_paths#w1551occ6, forged_identity/divergent_paths#w1551occ7 …
+- **temporal streams** ×1 (lines 34): forged_identity/divergent_paths#w133occ3
+- **cause and effect** ×1 (lines 36): forged_identity/divergent_paths#w3885
+- **past and future** ×1 (lines 36): forged_identity/divergent_paths#w2282
+- **possibility and actuality** ×1 (lines 36): forged_identity/divergent_paths#w2419occ3
+- **education** ×4 (lines 36, 50, 140, 152): forged_identity/divergent_paths#w5982, forged_identity/divergent_paths#w5982occ2, forged_identity/divergent_paths#w5982occ3, forged_identity/divergent_paths#w5982occ4
+- **physical proximity** ×1 (lines 38): forged_identity/divergent_paths#w192occ2
+- **individual identity** ×1 (lines 38): forged_identity/divergent_paths#w1336occ7
+- **roles** ×4 (lines 40, 118, 122, 166): forged_identity/divergent_paths#w6061, forged_identity/divergent_paths#w6061occ3, forged_identity/divergent_paths#w6061occ4, forged_identity/divergent_paths#w6061occ6
+- **individual expertise** ×1 (lines 44): forged_identity/divergent_paths#w1336occ8
+- **separate approaches** ×1 (lines 44): forged_identity/divergent_paths#w1241occ3
+- **different teachers** ×1 (lines 44): forged_identity/divergent_paths#w390occ6
+- **different challenges** ×1 (lines 44): forged_identity/divergent_paths#w390occ7
+- **challenges** ×8 (lines 44, 48, 108, 148, 150, 158, 162, 166) [?]: forged_identity/divergent_paths#w6193, forged_identity/divergent_paths#w6193occ2, forged_identity/divergent_paths#w6193occ3, forged_identity/divergent_paths#w6193occ4, forged_identity/divergent_paths#w6193occ5, forged_identity/divergent_paths#w6193occ6 …
+- **psychic connection** ×1 (lines 48): forged_identity/divergent_paths#w4646
+- **individual consciousness** ×1 (lines 48): forged_identity/divergent_paths#w1336occ9
+- **unique individual natures** ×1 (lines 48): forged_identity/divergent_paths#w738occ2
+- **specific invitations** ×1 (lines 50): forged_identity/divergent_paths#w1206
+- **roles and responsibilities** ×1 (lines 50): forged_identity/divergent_paths#w6061occ2
+- **specialized education** ×1 (lines 50): forged_identity/divergent_paths#w132occ2
+- **recent experiences** ×3 (lines 52, 68, 130): forged_identity/divergent_paths#w5071occ3, forged_identity/divergent_paths#w5071occ5, forged_identity/divergent_paths#w5071occ6
+- **experiences** ×7 (lines 52, 60, 68, 76, 116, 130, 132): forged_identity/divergent_paths#w6190, forged_identity/divergent_paths#w6190occ2, forged_identity/divergent_paths#w6190occ3, forged_identity/divergent_paths#w6190occ4, forged_identity/divergent_paths#w6190occ5, forged_identity/divergent_paths#w6190occ6 …
+- **direct interface** ×5 (lines 54, 60, 62, 132, 136): forged_identity/divergent_paths#w647occ2, forged_identity/divergent_paths#w647occ3, forged_identity/divergent_paths#w647occ4, forged_identity/divergent_paths#w647occ6, forged_identity/divergent_paths#w647occ7
+- **Ancient protocols** ×1 (lines 56): forged_identity/divergent_paths#w3709
+- **Crimson Bearer** ×1 (lines 56): forged_identity/divergent_paths#w2984occ5
+- **Network interface** ×1 (lines 56): forged_identity/divergent_paths#w3171
+- **dormant systems** ×1 (lines 60): forged_identity/divergent_paths#w7394occ3
+- **power source** ×1 (lines 62): forged_identity/divergent_paths#w2566occ5
+- **coordination node** ×1 (lines 62): forged_identity/divergent_paths#w1551occ2
+- **partnership** ×6 (lines 64, 118, 122, 160, 162, 166): forged_identity/divergent_paths#w3560, forged_identity/divergent_paths#w3560occ2, forged_identity/divergent_paths#w3560occ3, forged_identity/divergent_paths#w3560occ4, forged_identity/divergent_paths#w3560occ5, forged_identity/divergent_paths#w3560occ6
+- **impossible distances** ×6 (lines 64, 66, 80, 136, 144, 164): forged_identity/divergent_paths#w802, forged_identity/divergent_paths#w802occ2, forged_identity/divergent_paths#w802occ3, forged_identity/divergent_paths#w802occ5, forged_identity/divergent_paths#w802occ6, forged_identity/divergent_paths#w802occ7
+- **resources** ×3 (lines 64, 78, 100) [?]: forged_identity/divergent_paths#w3222, forged_identity/divergent_paths#w3222occ2, forged_identity/divergent_paths#w3222occ3
+- **Nine primary installations** ×1 (lines 66): forged_identity/divergent_paths#w10505
+- **historical context** ×3 (lines 66, 102, 104) [?]: forged_identity/divergent_paths#w6188, forged_identity/divergent_paths#w6188occ2, forged_identity/divergent_paths#w6188occ3
+- **Continental network management** ×1 (lines 66): forged_identity/divergent_paths#w18197
+- **management** ×6 (lines 66, 80, 136, 140, 144, 164): forged_identity/divergent_paths#w3059, forged_identity/divergent_paths#w3059occ2, forged_identity/divergent_paths#w3059occ3, forged_identity/divergent_paths#w3059occ4, forged_identity/divergent_paths#w3059occ5, forged_identity/divergent_paths#w3059occ6
+- **Resource coordination** ×1 (lines 66): forged_identity/divergent_paths#w4258
+- **Transportation protocols** ×1 (lines 66): forged_identity/divergent_paths#w18198
+- **planetary defense** ×7 (lines 66, 68, 74, 80, 136, 146, 158): forged_identity/divergent_paths#w103, forged_identity/divergent_paths#w103occ2, forged_identity/divergent_paths#w103occ3, forged_identity/divergent_paths#w103occ4, forged_identity/divergent_paths#w103occ8, forged_identity/divergent_paths#w103occ10 …
+- **Sundering** ×3 (lines 66, 102, 104) [capitalised mid-sentence]: forged_identity/divergent_paths#w3810, forged_identity/divergent_paths#w3810occ2, forged_identity/divergent_paths#w3810occ3
+- **activation sequence** ×1 (lines 66): forged_identity/divergent_paths#w5450occ6
+- **human limitations** ×2 (lines 68, 130): forged_identity/divergent_paths#w5447occ2, forged_identity/divergent_paths#w5447occ5
+- **activation key** ×1 (lines 70): forged_identity/divergent_paths#w5450occ7
+- **multi-point interface** ×2 (lines 72, 100) [?]: forged_identity/divergent_paths#w4830, forged_identity/divergent_paths#w4830occ2
+- **resource allocation** ×2 (lines 72, 140): forged_identity/divergent_paths#w3025, forged_identity/divergent_paths#w3025occ4
+- **network systems** ×2 (lines 74, 140): forged_identity/divergent_paths#w2800occ3, forged_identity/divergent_paths#w2800occ18
+- **determination** ×3 (lines 76, 110, 120): forged_identity/divergent_paths#w735, forged_identity/divergent_paths#w735occ2, forged_identity/divergent_paths#w735occ3
+- **Source** ×1 (lines 78): forged_identity/divergent_paths#w11912
+- **standard intervals** ×1 (lines 78): forged_identity/divergent_paths#w3058
+- **instruction** ×11 (lines 80, 112, 136, 140, 152, 158, 160, 164, 166): forged_identity/divergent_paths#w1933, forged_identity/divergent_paths#w1933occ2, forged_identity/divergent_paths#w1933occ3, forged_identity/divergent_paths#w1933occ4, forged_identity/divergent_paths#w1933occ5, forged_identity/divergent_paths#w1933occ6 …
+- **resource management** ×4 (lines 80, 136, 144, 164): forged_identity/divergent_paths#w3025occ2, forged_identity/divergent_paths#w3025occ3, forged_identity/divergent_paths#w3025occ5, forged_identity/divergent_paths#w3025occ6
+- **teacher** ×5 (lines 82, 134, 136, 140, 152): forged_identity/divergent_paths#w5098, forged_identity/divergent_paths#w5098occ2, forged_identity/divergent_paths#w5098occ3, forged_identity/divergent_paths#w5098occ4, forged_identity/divergent_paths#w5098occ5
+- **awakening activities** ×2 (lines 82, 90): forged_identity/divergent_paths#w6039occ4, forged_identity/divergent_paths#w6039occ5
+- **physical space** ×1 (lines 84): forged_identity/divergent_paths#w192occ4
+- **coordinates** ×1 (lines 86): forged_identity/divergent_paths#w1149
+- **Primary Teacher** ×2 (lines 88, 128): forged_identity/divergent_paths#w2998, forged_identity/divergent_paths#w2998occ2
+- **Network coordination** ×2 (lines 88, 128) [variant of network coordination]: forged_identity/divergent_paths#w3171occ3, forged_identity/divergent_paths#w3171occ6
+- **Training authorization** ×1 (lines 88): forged_identity/divergent_paths#w8453occ2
+- **manifestation of abilities** ×2 (lines 90, 124): forged_identity/divergent_paths#w751, forged_identity/divergent_paths#w751occ2
+- **network activities** ×1 (lines 92): forged_identity/divergent_paths#w2800occ4
+- **cosmic scope** ×2 (lines 94, 106) [?]: forged_identity/divergent_paths#w58occ12, forged_identity/divergent_paths#w58occ15
+- **Cosmic schedule acceleration** ×1 (lines 94) [?]: forged_identity/divergent_paths#w6809
+- **Fifth Coming protocols** ×2 (lines 94, 166) [?]: forged_identity/divergent_paths#w4405, forged_identity/divergent_paths#w4405occ3
+- **Network preparation** ×1 (lines 94) [?]: forged_identity/divergent_paths#w3171occ4
+- **Fifth Coming** ×1 (lines 96) [?]: forged_identity/divergent_paths#w4405occ2
+- **planetary activity** ×2 (lines 96, 132) [?]: forged_identity/divergent_paths#w103occ5, forged_identity/divergent_paths#w103occ7
+- **cycles** ×1 (lines 96) [?]: forged_identity/divergent_paths#w2583
+- **star systems** ×3 (lines 96, 106, 166) [?]: forged_identity/divergent_paths#w3013, forged_identity/divergent_paths#w3013occ2, forged_identity/divergent_paths#w3013occ3
+- **geometric water channels** ×1 (lines 98) [?]: forged_identity/divergent_paths#w1175occ2
+- **coordinated decision-making capabilities** ×1 (lines 100) [?]: forged_identity/divergent_paths#w2099occ2
+- **threats** ×4 (lines 100, 106, 108, 142) [?]: forged_identity/divergent_paths#w3359, forged_identity/divergent_paths#w3359occ2, forged_identity/divergent_paths#w3359occ3, forged_identity/divergent_paths#w3359occ4
+- **ancestral memories** ×2 (lines 102, 104) [?]: forged_identity/divergent_paths#w2287, forged_identity/divergent_paths#w2287occ2
+- **memories** ×4 (lines 102, 104, 134): forged_identity/divergent_paths#w542, forged_identity/divergent_paths#w542occ2, forged_identity/divergent_paths#w542occ3, forged_identity/divergent_paths#w542occ4
+- **network records** ×1 (lines 104) [?]: forged_identity/divergent_paths#w2800occ9
+- **preserved** ×2 (lines 104, 134): forged_identity/divergent_paths#w4390, forged_identity/divergent_paths#w4390occ2
+- **isolation** ×2 (lines 106) [?]: forged_identity/divergent_paths#w4161, forged_identity/divergent_paths#w4161occ2
+- **Planetary quarantine** ×1 (lines 106) [?]: forged_identity/divergent_paths#w3001
+- **Coordination infrastructure** ×1 (lines 106) [?]: forged_identity/divergent_paths#w8884
+- **human civilization** ×1 (lines 108) [?]: forged_identity/divergent_paths#w5447occ4
+- **inability** ×1 (lines 108) [?]: forged_identity/divergent_paths#w5417
+- **large distances** ×1 (lines 108) [?]: forged_identity/divergent_paths#w2123
+- **defensive efforts** ×1 (lines 108) [?]: forged_identity/divergent_paths#w2081
+- **difficulties** ×1 (lines 108) [?]: forged_identity/divergent_paths#w18206
+- **destruction** ×1 (lines 108) [?]: forged_identity/divergent_paths#w553
+- **communications** ×1 (lines 112) [?]: forged_identity/divergent_paths#w6304
+- **emotional support** ×1 (lines 112) [?]: forged_identity/divergent_paths#w1043
+- **strategic coordination** ×1 (lines 112) [?]: forged_identity/divergent_paths#w3068
+- **specialized training** ×3 (lines 112, 122, 160): forged_identity/divergent_paths#w132occ5, forged_identity/divergent_paths#w132occ7, forged_identity/divergent_paths#w132occ8
+- **distant mental voice** ×1 (lines 114) [?]: forged_identity/divergent_paths#w1707occ4
+- **Learning flow** ×1 (lines 114) [?]: forged_identity/divergent_paths#w6633
+- **physical locations** ×1 (lines 114) [?]: forged_identity/divergent_paths#w192occ7
+- **chaos** ×1 (lines 114) [?]: forged_identity/divergent_paths#w67
+- **control** ×2 (lines 114, 116) [?]: forged_identity/divergent_paths#w687, forged_identity/divergent_paths#w687occ2
+- **river** ×1 (lines 114) [?]: forged_identity/divergent_paths#w1361
+- **dam** ×1 (lines 114) [?]: forged_identity/divergent_paths#w14104
+- **language** ×1 (lines 116): forged_identity/divergent_paths#w645
+- **specialized capabilities** ×2 (lines 118, 162): forged_identity/divergent_paths#w132occ6, forged_identity/divergent_paths#w132occ9
+- **foundation** ×1 (lines 118): forged_identity/divergent_paths#w1992
+- **cooperation** ×2 (lines 118, 156): forged_identity/divergent_paths#w931, forged_identity/divergent_paths#w931occ2
+- **cosmic conflicts** ×2 (lines 118, 162): forged_identity/divergent_paths#w58occ17, forged_identity/divergent_paths#w58occ23
+- **confidence** ×2 (lines 120, 160): forged_identity/divergent_paths#w2108, forged_identity/divergent_paths#w2108occ2
+- **temporary nature of their separation** ×2 (lines 122, 162): forged_identity/divergent_paths#w2437occ3, forged_identity/divergent_paths#w2437occ4
+- **reunion** ×3 (lines 122, 156, 162): forged_identity/divergent_paths#w12075, forged_identity/divergent_paths#w12075occ2, forged_identity/divergent_paths#w12075occ3
+- **disturbance** ×1 (lines 124): forged_identity/divergent_paths#w1503
+- **awakening installations** ×1 (lines 124): forged_identity/divergent_paths#w6039occ8
+- **shock wave** ×1 (lines 124): forged_identity/divergent_paths#w482
+- **impact** ×3 (lines 124, 126, 130): forged_identity/divergent_paths#w534, forged_identity/divergent_paths#w534occ2, forged_identity/divergent_paths#w534occ3
+- **figure** ×3 (lines 126, 132, 138): forged_identity/divergent_paths#w6896, forged_identity/divergent_paths#w6896occ2, forged_identity/divergent_paths#w6896occ3
+- **impossible heights** ×1 (lines 126): forged_identity/divergent_paths#w802occ4
+- **descending** ×1 (lines 126): forged_identity/divergent_paths#w2966
+- **location** ×1 (lines 130): forged_identity/divergent_paths#w5048
+- **cosmic enhancement** ×1 (lines 130): forged_identity/divergent_paths#w58occ20
+- **individual capabilities** ×1 (lines 130): forged_identity/divergent_paths#w1336occ15
+- **solar fire** ×1 (lines 132): forged_identity/divergent_paths#w3083
+- **stellar forces** ×1 (lines 132): forged_identity/divergent_paths#w3071
+- **cosmic energies** ×1 (lines 132): forged_identity/divergent_paths#w58occ21
+- **destroy normal beings** ×1 (lines 132): forged_identity/divergent_paths#w2835
+- **injuries** ×1 (lines 132): forged_identity/divergent_paths#w2666
+- **healing** ×3 (lines 132, 138, 152): forged_identity/divergent_paths#w417, forged_identity/divergent_paths#w417occ2, forged_identity/divergent_paths#w417occ3
+- **regenerative capabilities** ×1 (lines 132): forged_identity/divergent_paths#w18213
+- **young age** ×1 (lines 134): forged_identity/divergent_paths#w321
+- **encounter** ×1 (lines 134): forged_identity/divergent_paths#w5736
+- **coordination responsibilities** ×1 (lines 136): forged_identity/divergent_paths#w1551occ23
+- **advanced practitioner** ×1 (lines 136): forged_identity/divergent_paths#w3036occ7
+- **experienced manager** ×1 (lines 136): forged_identity/divergent_paths#w396occ3
+- **technological systems** ×1 (lines 136): forged_identity/divergent_paths#w3007occ4
+- **Patience** ×1 (lines 138): forged_identity/divergent_paths#w2029
+- **facilities** ×1 (lines 138): forged_identity/divergent_paths#w3097
+- **recovery** ×4 (lines 138, 140, 146, 152): forged_identity/divergent_paths#w2669, forged_identity/divergent_paths#w2669occ2, forged_identity/divergent_paths#w2669occ3, forged_identity/divergent_paths#w2669occ4
+- **network coordination** ×1 (lines 140) [variant of Network coordination]: forged_identity/divergent_paths#w2800occ17
+- **advanced capabilities** ×1 (lines 140): forged_identity/divergent_paths#w3036occ8
+- **planetary defense systems** ×2 (lines 140, 164): forged_identity/divergent_paths#w103occ9, forged_identity/divergent_paths#w103occ14
+- **continental distances** ×2 (lines 140, 142): forged_identity/divergent_paths#w217occ3, forged_identity/divergent_paths#w217occ4
+- **technical interface** ×1 (lines 140): forged_identity/divergent_paths#w4727
+- **strategic understanding** ×1 (lines 140): forged_identity/divergent_paths#w3068occ2
+- **coordination efforts** ×1 (lines 140): forged_identity/divergent_paths#w1551occ26
+- **local community requirements** ×1 (lines 140): forged_identity/divergent_paths#w5624occ6
+- **Network security protocols** ×1 (lines 142): forged_identity/divergent_paths#w3171occ7
+- **Emergency communication systems** ×1 (lines 142): forged_identity/divergent_paths#w7959
+- **Resource allocation during crisis conditions** ×1 (lines 142): forged_identity/divergent_paths#w4258occ2
+- **Multi-point coordination** ×1 (lines 142): forged_identity/divergent_paths#w6715
+- **communication systems** ×1 (lines 144): forged_identity/divergent_paths#w996occ14
+- **advanced resource management platforms** ×1 (lines 144): forged_identity/divergent_paths#w3036occ9
+- **consciousness integration systems** ×1 (lines 144): forged_identity/divergent_paths#w30occ36
+- **Dragon Mail fragments** ×1 (lines 146): forged_identity/divergent_paths#w4535
+- **ancient defense systems** ×1 (lines 146): forged_identity/divergent_paths#w821occ6
+- **Five components of ancient defense system** ×1 (lines 146): forged_identity/divergent_paths#w2023
+- **Current locations: scattered across dangerous territories** ×1 (lines 146): forged_identity/divergent_paths#w9531occ2
+- **Recovery mission** ×1 (lines 146): forged_identity/divergent_paths#w18215
+- **Coordination requirements** ×1 (lines 146): forged_identity/divergent_paths#w8884occ2
+- **expeditions** ×2 (lines 148): forged_identity/divergent_paths#w18016, forged_identity/divergent_paths#w18016occ2
+- **Dangerous ones** ×1 (lines 148): forged_identity/divergent_paths#w5617
+- **places where normal travel won't work** ×1 (lines 148): forged_identity/divergent_paths#w951
+- **Network transportation protocols** ×1 (lines 150): forged_identity/divergent_paths#w3171occ8
+- **Geometric channel access** ×1 (lines 150): forged_identity/divergent_paths#w17669
+- **Support team coordination** ×1 (lines 150): forged_identity/divergent_paths#w14164
+- **advanced instruction** ×3 (lines 152, 158, 166): forged_identity/divergent_paths#w3036occ10, forged_identity/divergent_paths#w3036occ13, forged_identity/divergent_paths#w3036occ15
+- **cottage** ×2 (lines 152, 164): forged_identity/divergent_paths#w17176, forged_identity/divergent_paths#w17176occ2
+- **figure who had fallen from stellar heights** ×1 (lines 152): forged_identity/divergent_paths#w6896occ4
+- **Primary coordination role** ×1 (lines 154): forged_identity/divergent_paths#w2998occ3
+- **Mission authority** ×1 (lines 154): forged_identity/divergent_paths#w14407
+- **Network support** ×1 (lines 154): forged_identity/divergent_paths#w3171occ9
+- **bond with Viên** ×1 (lines 156): forged_identity/divergent_paths#w5738occ8
+- **cooperation and partnership** ×1 (lines 160): forged_identity/divergent_paths#w931occ3
+- **distinct expertise and approaches** ×1 (lines 160): forged_identity/divergent_paths#w3599occ7
+- **roles they were destined to fulfill** ×1 (lines 160): forged_identity/divergent_paths#w6061occ5
+- **planetary defense requirements** ×1 (lines 162): forged_identity/divergent_paths#w103occ13
+- **foundation training** ×1 (lines 164): forged_identity/divergent_paths#w1992occ2
+- **revelations** ×1 (lines 164): forged_identity/divergent_paths#w6213
+- **specialized development** ×1 (lines 164): forged_identity/divergent_paths#w132occ10
+- **unified purposes** ×1 (lines 164): forged_identity/divergent_paths#w870occ8
+- **individual limitations** ×1 (lines 164): forged_identity/divergent_paths#w1336occ19
+- **distinct expertise** ×1 (lines 164): forged_identity/divergent_paths#w3599occ8
+- **separated but parallel training** ×1 (lines 164): forged_identity/divergent_paths#w851occ3
+- **galactic conflicts** ×1 (lines 166): forged_identity/divergent_paths#w3018
+- **foundation preparation** ×1 (lines 166): forged_identity/divergent_paths#w1992occ3
+- **planetary welfare** ×1 (lines 166): forged_identity/divergent_paths#w103occ15
+- **cosmic justice** ×1 (lines 166): forged_identity/divergent_paths#w58occ25
+
+## Not found in the cited line (kept for review)
+
+- L12: Crimson Blood
+- L14: ancient geometric channels
+- L28: Crimson Blood
+- L40: three-dimensional space
+- L40: cause and effect
+- L40: past and future
+- L40: possibility and actuality
+- L42: Crimson Blood
+- L46: physical presence
+- L72: network systems
+- L76: Needle
+- L80: installations
+- L82: continental activities
+- L86: Needle
+- L90: Needle
+- L90: installations
+- L92: Needle
+- L108: artificial | ?
+- L122: temporary separation
+- L122: principles
+- L122: complementary expertise
+- L122: duplication of abilities
+- L138: arrangement

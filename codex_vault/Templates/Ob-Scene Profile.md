@@ -2,6 +2,8 @@
 sheet-layout: Ob-Scene Profile
 ---
 
+![[Codex.base#Mentioned in chapters]]
+
 ## Identity
 
 ## resource.hp

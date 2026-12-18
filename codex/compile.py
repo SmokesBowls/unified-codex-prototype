@@ -16,7 +16,7 @@ from . import evidence as ev
 from .model import (BASIS, BLUEPRINTS, CATEGORIES, CONNECTED, ENTITY_CATEGORIES, LINK_FIELDS, RECORD_META, SCOPES,
                     admitted)
 from .notes import LinkIndex, NoteError, links_in, read_vault
-from .sheet import sheet_properties
+from .sheet import PROFILE_REF_COLUMNS, sheet_properties
 
 CONTRACT = "codex.export.v0-prototype"
 # Asset references are asset identities, not engine paths: "<pack>:<path relative to the pack root>".
@@ -122,6 +122,12 @@ def compile_vault(vault: str, manuscript_root: str | None = None, asset_packs: d
             if k.endswith("_basis") and v not in BASIS:
                 E(n, f"{k}: basis must be one of {sorted(BASIS)}")
             rec["properties"][k] = ref_of(n, v)
+        if isinstance(p.get("profile"), dict):  # Profile reference columns ([[horn bow]]) -> record references
+            rec["properties"]["profile"] = {
+                label: {row: {col: ref_of(n, val) if col in PROFILE_REF_COLUMNS else val for col, val in cells.items()}
+                        for row, cells in data.items()}
+                if isinstance(data, dict) and all(isinstance(r, dict) for r in data.values()) and data else data
+                for label, data in p["profile"].items()}
         for k, v in p.items():  # every *_basis world_fact must have evidence
             if k.endswith("_basis") and v == "world_fact" and not p.get(k[:-6] + "_evidence"):
                 E(n, f"{k[:-6]}: world_fact without evidence")

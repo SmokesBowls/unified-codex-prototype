@@ -1,0 +1,825 @@
+---
+chapter_number: '063'
+chapter: blood_and_legacy/the_iron_hand
+index_kind: objects
+source: book_11_blood_and_legacy/063_the_iron_hand.md
+source_sha256: 5cffead10bcb0673fc28f2a9eeb7de5cd38093c2535a3722db7d61095006b973
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/the_iron_hand
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **morning** ×3 (lines 6, 89, 131): blood_and_legacy/the_iron_hand#w1671, blood_and_legacy/the_iron_hand#w1671occ3, blood_and_legacy/the_iron_hand#w1671occ5
+- **weight** ×11 (lines 6, 83, 115, 151, 203, 207, 245, 305, 309, 325, 335): blood_and_legacy/the_iron_hand#w343, blood_and_legacy/the_iron_hand#w343occ2, blood_and_legacy/the_iron_hand#w343occ3, blood_and_legacy/the_iron_hand#w343occ4, blood_and_legacy/the_iron_hand#w343occ5, blood_and_legacy/the_iron_hand#w343occ6 …
+- **transformations** ×2 (lines 6, 52): blood_and_legacy/the_iron_hand#w6133, blood_and_legacy/the_iron_hand#w6133occ2
+- **reshape** ×5 (lines 6, 71, 339, 359, 369): blood_and_legacy/the_iron_hand#w2954, blood_and_legacy/the_iron_hand#w2954occ2, blood_and_legacy/the_iron_hand#w2954occ3, blood_and_legacy/the_iron_hand#w2954occ4, blood_and_legacy/the_iron_hand#w2954occ5
+- **reality** ×12 (lines 6, 8, 18, 87, 249, 259, 333, 339, 345, 347, 357, 369): blood_and_legacy/the_iron_hand#w62, blood_and_legacy/the_iron_hand#w62occ2, blood_and_legacy/the_iron_hand#w62occ3, blood_and_legacy/the_iron_hand#w62occ4, blood_and_legacy/the_iron_hand#w62occ5, blood_and_legacy/the_iron_hand#w62occ6 …
+- **Nibiru** ×2 (lines 6, 355) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w4120, blood_and_legacy/the_iron_hand#w4120occ2
+- **approach** ×4 (lines 6, 97, 101, 355) [?]: blood_and_legacy/the_iron_hand#w560, blood_and_legacy/the_iron_hand#w560occ2, blood_and_legacy/the_iron_hand#w560occ3, blood_and_legacy/the_iron_hand#w560occ4
+- **twilight hues** ×1 (lines 6) [?]: blood_and_legacy/the_iron_hand#w7891
+- **light** ×9 (lines 6, 22, 30, 155, 227, 355): blood_and_legacy/the_iron_hand#w1136, blood_and_legacy/the_iron_hand#w1136occ2, blood_and_legacy/the_iron_hand#w1136occ3, blood_and_legacy/the_iron_hand#w1136occ4, blood_and_legacy/the_iron_hand#w1136occ5, blood_and_legacy/the_iron_hand#w1136occ6 …
+- **deeper** ×7 (lines 6, 32, 58, 213, 291, 301, 347): blood_and_legacy/the_iron_hand#w847, blood_and_legacy/the_iron_hand#w847occ2, blood_and_legacy/the_iron_hand#w847occ4, blood_and_legacy/the_iron_hand#w847occ5, blood_and_legacy/the_iron_hand#w847occ6, blood_and_legacy/the_iron_hand#w847occ7 …
+- **cosmic forces** ×7 (lines 6, 42, 223, 267, 317, 363, 373): blood_and_legacy/the_iron_hand#w58, blood_and_legacy/the_iron_hand#w58occ2, blood_and_legacy/the_iron_hand#w58occ10, blood_and_legacy/the_iron_hand#w58occ13, blood_and_legacy/the_iron_hand#w58occ18, blood_and_legacy/the_iron_hand#w58occ23 …
+- **forces** ×30 (lines 6, 24, 42, 69, 77, 87, 89, 97, 103, 117, 133, 145, 201, 217, 223, 247, 259, 267, 277, 313, 315, 317, 325, 333, 343, 347, 359, 363, 371, 373): blood_and_legacy/the_iron_hand#w476, blood_and_legacy/the_iron_hand#w476occ2, blood_and_legacy/the_iron_hand#w476occ3, blood_and_legacy/the_iron_hand#w476occ4, blood_and_legacy/the_iron_hand#w476occ5, blood_and_legacy/the_iron_hand#w476occ6 …
+- **awakened** ×11 (lines 6, 18, 48, 50, 183, 221, 249, 251, 261, 317, 363): blood_and_legacy/the_iron_hand#w3114, blood_and_legacy/the_iron_hand#w3114occ2, blood_and_legacy/the_iron_hand#w3114occ3, blood_and_legacy/the_iron_hand#w3114occ4, blood_and_legacy/the_iron_hand#w3114occ6, blood_and_legacy/the_iron_hand#w3114occ7 …
+- **landscape** ×6 (lines 6, 48, 261, 303, 327, 343): blood_and_legacy/the_iron_hand#w782, blood_and_legacy/the_iron_hand#w782occ2, blood_and_legacy/the_iron_hand#w782occ3, blood_and_legacy/the_iron_hand#w782occ4, blood_and_legacy/the_iron_hand#w782occ5, blood_and_legacy/the_iron_hand#w782occ6
+- **survivors** ×9 (lines 8, 145, 163, 179, 193, 245, 271, 285, 289): blood_and_legacy/the_iron_hand#w903, blood_and_legacy/the_iron_hand#w903occ2, blood_and_legacy/the_iron_hand#w903occ3, blood_and_legacy/the_iron_hand#w903occ4, blood_and_legacy/the_iron_hand#w903occ5, blood_and_legacy/the_iron_hand#w903occ6 …
+- **Sundrift** ×5 (lines 8, 133, 185, 209, 271) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w11361, blood_and_legacy/the_iron_hand#w11361occ2, blood_and_legacy/the_iron_hand#w11361occ4, blood_and_legacy/the_iron_hand#w11361occ5, blood_and_legacy/the_iron_hand#w11361occ6
+- **awakening** ×19 (lines 8, 30, 46, 83, 87, 173, 245, 267, 281, 291, 295, 299, 301, 325, 345, 349, 351, 365): blood_and_legacy/the_iron_hand#w6039, blood_and_legacy/the_iron_hand#w6039occ2, blood_and_legacy/the_iron_hand#w6039occ3, blood_and_legacy/the_iron_hand#w6039occ5, blood_and_legacy/the_iron_hand#w6039occ6, blood_and_legacy/the_iron_hand#w6039occ7 …
+- **wounds** ×2 (lines 8, 18) [?]: blood_and_legacy/the_iron_hand#w3672, blood_and_legacy/the_iron_hand#w3672occ2
+- **vast** ×5 (lines 8, 28, 42, 48, 349): blood_and_legacy/the_iron_hand#w2181, blood_and_legacy/the_iron_hand#w2181occ2, blood_and_legacy/the_iron_hand#w2181occ3, blood_and_legacy/the_iron_hand#w2181occ4, blood_and_legacy/the_iron_hand#w2181occ6
+- **knowledge** ×19 (lines 8, 50, 52, 69, 129, 179, 183, 189, 201, 215, 227, 235, 261, 265, 293, 295, 303, 339, 345) [variant of Knowledge]: blood_and_legacy/the_iron_hand#w270, blood_and_legacy/the_iron_hand#w270occ2, blood_and_legacy/the_iron_hand#w270occ3, blood_and_legacy/the_iron_hand#w270occ4, blood_and_legacy/the_iron_hand#w270occ5, blood_and_legacy/the_iron_hand#w270occ6 …
+- **EXPANSION** ×23 (lines 10, 16, 20, 26, 34, 44, 54, 67, 73, 79, 99, 113, 127, 143, 161, 177, 187, 199, 237, 329, 337, 353, 361) [all caps]: blood_and_legacy/the_iron_hand#w17524, blood_and_legacy/the_iron_hand#w17524occ2, blood_and_legacy/the_iron_hand#w17524occ3, blood_and_legacy/the_iron_hand#w17524occ4, blood_and_legacy/the_iron_hand#w17524occ5, blood_and_legacy/the_iron_hand#w17524occ6 …
+- **air** ×7 (lines 12, 111, 157, 165, 219, 335, 357): blood_and_legacy/the_iron_hand#w1245, blood_and_legacy/the_iron_hand#w1245occ2, blood_and_legacy/the_iron_hand#w1245occ3, blood_and_legacy/the_iron_hand#w1245occ4, blood_and_legacy/the_iron_hand#w1245occ5, blood_and_legacy/the_iron_hand#w1245occ6 …
+- **copper pennies** ×2 (lines 12, 333) [?]: blood_and_legacy/the_iron_hand#w1386, blood_and_legacy/the_iron_hand#w1386occ2
+- **ozone** ×3 (lines 12, 61, 333) [?]: blood_and_legacy/the_iron_hand#w9894, blood_and_legacy/the_iron_hand#w9894occ3, blood_and_legacy/the_iron_hand#w9894occ4
+- **moment** ×4 (lines 12, 309, 349, 359): blood_and_legacy/the_iron_hand#w573, blood_and_legacy/the_iron_hand#w573occ2, blood_and_legacy/the_iron_hand#w573occ3, blood_and_legacy/the_iron_hand#w573occ4
+- **microscopic traces** ×1 (lines 12) [?]: blood_and_legacy/the_iron_hand#w2561
+- **crystalline dust** ×1 (lines 12) [?]: blood_and_legacy/the_iron_hand#w36
+- **lungs** ×1 (lines 12) [?]: blood_and_legacy/the_iron_hand#w1358
+- **energy** ×9 (lines 12, 36, 48, 52, 61, 123, 231, 331, 341) [?]: blood_and_legacy/the_iron_hand#w375, blood_and_legacy/the_iron_hand#w375occ2, blood_and_legacy/the_iron_hand#w375occ3, blood_and_legacy/the_iron_hand#w375occ4, blood_and_legacy/the_iron_hand#w375occ5, blood_and_legacy/the_iron_hand#w375occ6 …
+- **morning dew** ×1 (lines 12) [?]: blood_and_legacy/the_iron_hand#w1671occ2
+- **grass** ×2 (lines 12, 109) [?]: blood_and_legacy/the_iron_hand#w11897, blood_and_legacy/the_iron_hand#w11897occ2
+- **purple** ×1 (lines 12) [?]: blood_and_legacy/the_iron_hand#w1617
+- **appeared** ×5 (lines 12, 30, 69, 203, 273): blood_and_legacy/the_iron_hand#w1877, blood_and_legacy/the_iron_hand#w1877occ2, blood_and_legacy/the_iron_hand#w1877occ3, blood_and_legacy/the_iron_hand#w1877occ4, blood_and_legacy/the_iron_hand#w1877occ5
+- **observation** ×4 (lines 12, 32, 189, 201) [?]: blood_and_legacy/the_iron_hand#w137, blood_and_legacy/the_iron_hand#w137occ2, blood_and_legacy/the_iron_hand#w137occ3, blood_and_legacy/the_iron_hand#w137occ4
+- **Mara Stoneheart** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w17530
+- **hands** ×8 (lines 14, 38, 46, 48, 63, 155, 339) [?]: blood_and_legacy/the_iron_hand#w570, blood_and_legacy/the_iron_hand#w570occ2, blood_and_legacy/the_iron_hand#w570occ3, blood_and_legacy/the_iron_hand#w570occ4, blood_and_legacy/the_iron_hand#w570occ5, blood_and_legacy/the_iron_hand#w570occ6 …
+- **kneaded countless loaves** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w16606
+- **palms** ×2 (lines 14, 36) [?]: blood_and_legacy/the_iron_hand#w1335, blood_and_legacy/the_iron_hand#w1335occ2
+- **wet clothing** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w1152
+- **fingers** ×3 (lines 14, 75, 189) [?]: blood_and_legacy/the_iron_hand#w1757, blood_and_legacy/the_iron_hand#w1757occ2, blood_and_legacy/the_iron_hand#w1757occ3
+- **Jorik the blacksmith** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w12089
+- **hammer-callused hands** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w8594
+- **metal** ×5 (lines 14, 22, 61, 123, 155) [?]: blood_and_legacy/the_iron_hand#w6899, blood_and_legacy/the_iron_hand#w6899occ2, blood_and_legacy/the_iron_hand#w6899occ3, blood_and_legacy/the_iron_hand#w6899occ4, blood_and_legacy/the_iron_hand#w6899occ5
+- **stone** ×5 (lines 14, 32, 40, 331, 355) [?]: blood_and_legacy/the_iron_hand#w340, blood_and_legacy/the_iron_hand#w340occ2, blood_and_legacy/the_iron_hand#w340occ3, blood_and_legacy/the_iron_hand#w340occ4, blood_and_legacy/the_iron_hand#w340occ5
+- **young Petra** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w321
+- **thrown objects** ×1 (lines 14) [?]: blood_and_legacy/the_iron_hand#w7352
+- **END EXPANSION** ×15 (lines 16, 26, 44, 67, 79, 99, 113, 127, 143, 161, 177, 199, 237, 337, 361) [all caps]: blood_and_legacy/the_iron_hand#w10872, blood_and_legacy/the_iron_hand#w10872occ2, blood_and_legacy/the_iron_hand#w10872occ3, blood_and_legacy/the_iron_hand#w10872occ4, blood_and_legacy/the_iron_hand#w10872occ5, blood_and_legacy/the_iron_hand#w10872occ6 …
+- **Keen** ×19 (lines 18, 20, 83, 135, 137, 139, 175, 183, 221, 239, 245, 257, 293, 297, 315, 317, 323, 327, 355) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w6613, blood_and_legacy/the_iron_hand#w6613occ2, blood_and_legacy/the_iron_hand#w6613occ3, blood_and_legacy/the_iron_hand#w6613occ4, blood_and_legacy/the_iron_hand#w6613occ5, blood_and_legacy/the_iron_hand#w6613occ6 …
+- **hope** ×2 (lines 18, 309): blood_and_legacy/the_iron_hand#w3297, blood_and_legacy/the_iron_hand#w3297occ2
+- **expanded awareness** ×5 (lines 18, 30, 247, 297, 323) [?]: blood_and_legacy/the_iron_hand#w2483, blood_and_legacy/the_iron_hand#w2483occ2, blood_and_legacy/the_iron_hand#w2483occ5, blood_and_legacy/the_iron_hand#w2483occ7, blood_and_legacy/the_iron_hand#w2483occ8
+- **awareness** ×20 (lines 18, 30, 46, 69, 85, 183, 215, 221, 247, 259, 269, 275, 283, 287, 291, 297, 315, 323, 327, 343): blood_and_legacy/the_iron_hand#w83, blood_and_legacy/the_iron_hand#w83occ2, blood_and_legacy/the_iron_hand#w83occ3, blood_and_legacy/the_iron_hand#w83occ4, blood_and_legacy/the_iron_hand#w83occ5, blood_and_legacy/the_iron_hand#w83occ6 …
+- **dimensions** ×7 (lines 18, 28, 69, 215, 291, 305, 317): blood_and_legacy/the_iron_hand#w250, blood_and_legacy/the_iron_hand#w250occ2, blood_and_legacy/the_iron_hand#w250occ3, blood_and_legacy/the_iron_hand#w250occ4, blood_and_legacy/the_iron_hand#w250occ5, blood_and_legacy/the_iron_hand#w250occ6 …
+- **words** ×19 (lines 18, 50, 115, 131, 137, 145, 155, 179, 209, 211, 233, 239, 265, 287, 299, 305, 321, 325, 365): blood_and_legacy/the_iron_hand#w1130, blood_and_legacy/the_iron_hand#w1130occ2, blood_and_legacy/the_iron_hand#w1130occ3, blood_and_legacy/the_iron_hand#w1130occ4, blood_and_legacy/the_iron_hand#w1130occ5, blood_and_legacy/the_iron_hand#w1130occ6 …
+- **harmonics of power** ×1 (lines 18) [?]: blood_and_legacy/the_iron_hand#w998
+- **power** ×15 (lines 18, 32, 52, 133, 157, 165, 215, 219, 291, 295, 313, 351, 367, 369, 371) [variant of Power]: blood_and_legacy/the_iron_hand#w2566, blood_and_legacy/the_iron_hand#w2566occ2, blood_and_legacy/the_iron_hand#w2566occ3, blood_and_legacy/the_iron_hand#w2566occ4, blood_and_legacy/the_iron_hand#w2566occ5, blood_and_legacy/the_iron_hand#w2566occ6 …
+- **presence** ×5 (lines 18, 48, 77, 307, 339): blood_and_legacy/the_iron_hand#w863, blood_and_legacy/the_iron_hand#w863occ2, blood_and_legacy/the_iron_hand#w863occ3, blood_and_legacy/the_iron_hand#w863occ4, blood_and_legacy/the_iron_hand#w863occ5
+- **connection** ×6 (lines 18, 22, 30, 223, 247, 347): blood_and_legacy/the_iron_hand#w302, blood_and_legacy/the_iron_hand#w302occ2, blood_and_legacy/the_iron_hand#w302occ3, blood_and_legacy/the_iron_hand#w302occ4, blood_and_legacy/the_iron_hand#w302occ5, blood_and_legacy/the_iron_hand#w302occ6
+- **structures** ×3 (lines 18, 50, 347): blood_and_legacy/the_iron_hand#w779, blood_and_legacy/the_iron_hand#w779occ2, blood_and_legacy/the_iron_hand#w779occ3
+- **crown** ×3 (lines 22, 83, 137): blood_and_legacy/the_iron_hand#w8888, blood_and_legacy/the_iron_hand#w8888occ3, blood_and_legacy/the_iron_hand#w8888occ4
+- **forehead** ×3 (lines 22, 30, 77) [?]: blood_and_legacy/the_iron_hand#w8880, blood_and_legacy/the_iron_hand#w8880occ2, blood_and_legacy/the_iron_hand#w8880occ3
+- **eyes** ×8 (lines 22, 65, 77, 83, 101, 125, 163, 217): blood_and_legacy/the_iron_hand#w1180, blood_and_legacy/the_iron_hand#w1180occ2, blood_and_legacy/the_iron_hand#w1180occ3, blood_and_legacy/the_iron_hand#w1180occ4, blood_and_legacy/the_iron_hand#w1180occ5, blood_and_legacy/the_iron_hand#w1180occ6 …
+- **gossamer threads** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w16983
+- **threads** ×4 (lines 22, 24) [?]: blood_and_legacy/the_iron_hand#w5093, blood_and_legacy/the_iron_hand#w5093occ2, blood_and_legacy/the_iron_hand#w5093occ3, blood_and_legacy/the_iron_hand#w5093occ4
+- **grandmother to grandchild** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w17172
+- **lover to lover** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w15172
+- **friend to friend** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w5901
+- **friend** ×2 (lines 22, 245): blood_and_legacy/the_iron_hand#w5901occ2, blood_and_legacy/the_iron_hand#w5901occ3
+- **pulsed** ×6 (lines 22, 63, 69, 215, 331, 347): blood_and_legacy/the_iron_hand#w2167, blood_and_legacy/the_iron_hand#w2167occ2, blood_and_legacy/the_iron_hand#w2167occ3, blood_and_legacy/the_iron_hand#w2167occ4, blood_and_legacy/the_iron_hand#w2167occ5, blood_and_legacy/the_iron_hand#w2167occ6
+- **warm gold light** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w2261occ2
+- **others** ×7 (lines 22, 56, 71, 255, 257, 285, 309): blood_and_legacy/the_iron_hand#w114, blood_and_legacy/the_iron_hand#w114occ2, blood_and_legacy/the_iron_hand#w114occ3, blood_and_legacy/the_iron_hand#w114occ4, blood_and_legacy/the_iron_hand#w114occ5, blood_and_legacy/the_iron_hand#w114occ6 …
+- **dim orange of obligation** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w2901
+- **sickly green of fear** ×1 (lines 22) [?]: blood_and_legacy/the_iron_hand#w11127
+- **steel-gray cords** ×1 (lines 24) [?]: blood_and_legacy/the_iron_hand#w8619
+- **vanished** ×3 (lines 24, 107, 111) [?]: blood_and_legacy/the_iron_hand#w5599, blood_and_legacy/the_iron_hand#w5599occ2, blood_and_legacy/the_iron_hand#w5599occ3
+- **Ironspire** ×21 (lines 24, 56, 65, 129, 149, 179, 207, 209, 211, 229, 251, 285, 293, 295, 315, 327, 335, 355) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w2635, blood_and_legacy/the_iron_hand#w2635occ2, blood_and_legacy/the_iron_hand#w2635occ3, blood_and_legacy/the_iron_hand#w2635occ6, blood_and_legacy/the_iron_hand#w2635occ8, blood_and_legacy/the_iron_hand#w2635occ9 …
+- **individuals** ×17 (lines 24, 83, 149, 151, 175, 239, 255, 267, 269, 273, 275, 287, 291, 349, 357) [?]: blood_and_legacy/the_iron_hand#w1785, blood_and_legacy/the_iron_hand#w1785occ2, blood_and_legacy/the_iron_hand#w1785occ3, blood_and_legacy/the_iron_hand#w1785occ4, blood_and_legacy/the_iron_hand#w1785occ5, blood_and_legacy/the_iron_hand#w1785occ6 …
+- **known** ×2 (lines 24, 175) [emphasis]: blood_and_legacy/the_iron_hand#w2772, blood_and_legacy/the_iron_hand#w2772occ2
+- **subsonic note** ×1 (lines 24) [?]: blood_and_legacy/the_iron_hand#w12913
+- **teeth** ×1 (lines 24) [?]: blood_and_legacy/the_iron_hand#w7008
+- **spirit-walking** ×3 (lines 28, 183, 249) [?]: blood_and_legacy/the_iron_hand#w1803occ2, blood_and_legacy/the_iron_hand#w1803occ4, blood_and_legacy/the_iron_hand#w1803occ5
+- **Herald's assault** ×1 (lines 28) [?]: blood_and_legacy/the_iron_hand#w15460
+- **consciousness** ×20 (lines 28, 48, 50, 56, 69, 137, 139, 183, 215, 217, 239, 249, 303, 317, 321, 349, 363, 365, 371): blood_and_legacy/the_iron_hand#w30, blood_and_legacy/the_iron_hand#w30occ2, blood_and_legacy/the_iron_hand#w30occ3, blood_and_legacy/the_iron_hand#w30occ4, blood_and_legacy/the_iron_hand#w30occ5, blood_and_legacy/the_iron_hand#w30occ6 …
+- **currents of possibility** ×1 (lines 28) [?]: blood_and_legacy/the_iron_hand#w93
+- **paths** ×7 (lines 28, 221, 301, 319, 355, 357, 371): blood_and_legacy/the_iron_hand#w917, blood_and_legacy/the_iron_hand#w917occ2, blood_and_legacy/the_iron_hand#w917occ3, blood_and_legacy/the_iron_hand#w917occ4, blood_and_legacy/the_iron_hand#w917occ5, blood_and_legacy/the_iron_hand#w917occ6 …
+- **rivers** ×1 (lines 28) [?]: blood_and_legacy/the_iron_hand#w442
+- **delta** ×1 (lines 28) [?]: blood_and_legacy/the_iron_hand#w17538
+- **potential** ×10 (lines 28, 83, 201, 281, 291, 307, 349, 351, 363, 373): blood_and_legacy/the_iron_hand#w40, blood_and_legacy/the_iron_hand#w40occ2, blood_and_legacy/the_iron_hand#w40occ5, blood_and_legacy/the_iron_hand#w40occ6, blood_and_legacy/the_iron_hand#w40occ7, blood_and_legacy/the_iron_hand#w40occ8 …
+- **outcomes** ×4 (lines 28, 203, 239, 247): blood_and_legacy/the_iron_hand#w5433, blood_and_legacy/the_iron_hand#w5433occ2, blood_and_legacy/the_iron_hand#w5433occ3, blood_and_legacy/the_iron_hand#w5433occ4
+- **choice** ×10 (lines 28, 30, 203, 221, 223, 293, 297, 301, 367, 373): blood_and_legacy/the_iron_hand#w294, blood_and_legacy/the_iron_hand#w294occ2, blood_and_legacy/the_iron_hand#w294occ3, blood_and_legacy/the_iron_hand#w294occ4, blood_and_legacy/the_iron_hand#w294occ5, blood_and_legacy/the_iron_hand#w294occ6 …
+- **community** ×11 (lines 28, 107, 171, 183, 185, 207, 221, 251, 311, 327, 345): blood_and_legacy/the_iron_hand#w1967, blood_and_legacy/the_iron_hand#w1967occ2, blood_and_legacy/the_iron_hand#w1967occ3, blood_and_legacy/the_iron_hand#w1967occ4, blood_and_legacy/the_iron_hand#w1967occ5, blood_and_legacy/the_iron_hand#w1967occ7 …
+- **ripples** ×4 (lines 28, 159, 163, 245): blood_and_legacy/the_iron_hand#w2387, blood_and_legacy/the_iron_hand#w2387occ2, blood_and_legacy/the_iron_hand#w2387occ3, blood_and_legacy/the_iron_hand#w2387occ4
+- **destinies** ×5 (lines 28, 46, 245, 305, 343) [?]: blood_and_legacy/the_iron_hand#w3015, blood_and_legacy/the_iron_hand#w3015occ2, blood_and_legacy/the_iron_hand#w3015occ3, blood_and_legacy/the_iron_hand#w3015occ4, blood_and_legacy/the_iron_hand#w3015occ5
+- **existence** ×2 (lines 28, 305): blood_and_legacy/the_iron_hand#w377, blood_and_legacy/the_iron_hand#w377occ2
+- **responsibility** ×7 (lines 30, 71, 193, 203, 297, 299, 309): blood_and_legacy/the_iron_hand#w295, blood_and_legacy/the_iron_hand#w295occ2, blood_and_legacy/the_iron_hand#w295occ3, blood_and_legacy/the_iron_hand#w295occ4, blood_and_legacy/the_iron_hand#w295occ5, blood_and_legacy/the_iron_hand#w295occ6 …
+- **decision** ×7 (lines 30, 281, 285, 291, 295, 297, 305): blood_and_legacy/the_iron_hand#w844, blood_and_legacy/the_iron_hand#w844occ2, blood_and_legacy/the_iron_hand#w844occ3, blood_and_legacy/the_iron_hand#w844occ4, blood_and_legacy/the_iron_hand#w844occ5, blood_and_legacy/the_iron_hand#w844occ6 …
+- **determine** ×7 (lines 30, 69, 205, 215, 289, 363, 373): blood_and_legacy/the_iron_hand#w5985, blood_and_legacy/the_iron_hand#w5985occ2, blood_and_legacy/the_iron_hand#w5985occ3, blood_and_legacy/the_iron_hand#w5985occ4, blood_and_legacy/the_iron_hand#w5985occ5, blood_and_legacy/the_iron_hand#w5985occ6 …
+- **fate** ×3 (lines 30, 309, 363): blood_and_legacy/the_iron_hand#w5541, blood_and_legacy/the_iron_hand#w5541occ2, blood_and_legacy/the_iron_hand#w5541occ3
+- **civilizations** ×2 (lines 30, 217) [?]: blood_and_legacy/the_iron_hand#w2989, blood_and_legacy/the_iron_hand#w2989occ2
+- **crown of silver light** ×1 (lines 30) [?]: blood_and_legacy/the_iron_hand#w8888occ2
+- **networks of authority** ×1 (lines 30) [?]: blood_and_legacy/the_iron_hand#w37
+- **authority** ×19 (lines 30, 117, 131, 151, 163, 217, 223, 229, 243, 255, 279, 281, 287, 299, 311, 313, 327, 345, 351): blood_and_legacy/the_iron_hand#w1523, blood_and_legacy/the_iron_hand#w1523occ2, blood_and_legacy/the_iron_hand#w1523occ3, blood_and_legacy/the_iron_hand#w1523occ6, blood_and_legacy/the_iron_hand#w1523occ7, blood_and_legacy/the_iron_hand#w1523occ8 …
+- **cosmos** ×1 (lines 30) [?]: blood_and_legacy/the_iron_hand#w6808
+- **duties** ×1 (lines 30) [?]: blood_and_legacy/the_iron_hand#w7596
+- **future** ×7 (lines 30, 211, 287, 345, 351, 363, 371): blood_and_legacy/the_iron_hand#w2638, blood_and_legacy/the_iron_hand#w2638occ2, blood_and_legacy/the_iron_hand#w2638occ3, blood_and_legacy/the_iron_hand#w2638occ5, blood_and_legacy/the_iron_hand#w2638occ6, blood_and_legacy/the_iron_hand#w2638occ7 …
+- **destiny** ×6 (lines 30, 69, 215, 323, 325, 351): blood_and_legacy/the_iron_hand#w5542, blood_and_legacy/the_iron_hand#w5542occ2, blood_and_legacy/the_iron_hand#w5542occ3, blood_and_legacy/the_iron_hand#w5542occ4, blood_and_legacy/the_iron_hand#w5542occ5, blood_and_legacy/the_iron_hand#w5542occ6
+- **beings** ×7 (lines 30, 65, 69, 213, 215, 219, 251): blood_and_legacy/the_iron_hand#w325, blood_and_legacy/the_iron_hand#w325occ2, blood_and_legacy/the_iron_hand#w325occ3, blood_and_legacy/the_iron_hand#w325occ4, blood_and_legacy/the_iron_hand#w325occ5, blood_and_legacy/the_iron_hand#w325occ6 …
+- **ancient stone formations** ×1 (lines 32) [?]: blood_and_legacy/the_iron_hand#w821occ2
+- **natural shelter** ×1 (lines 32) [?]: blood_and_legacy/the_iron_hand#w1888
+- **wind** ×2 (lines 32, 333) [?]: blood_and_legacy/the_iron_hand#w579, blood_and_legacy/the_iron_hand#w579occ2
+- **Tran** ×17 (lines 32, 36, 153, 155, 157, 175, 181, 245, 249, 301, 313, 327, 331, 343, 347, 355) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w5453, blood_and_legacy/the_iron_hand#w5453occ3, blood_and_legacy/the_iron_hand#w5453occ4, blood_and_legacy/the_iron_hand#w5453occ5, blood_and_legacy/the_iron_hand#w5453occ6, blood_and_legacy/the_iron_hand#w5453occ7 …
+- **quiet contemplation** ×2 (lines 32, 131): blood_and_legacy/the_iron_hand#w1783occ3, blood_and_legacy/the_iron_hand#w1783occ4
+- **transformation** ×5 (lines 32, 247, 307, 345, 373): blood_and_legacy/the_iron_hand#w335, blood_and_legacy/the_iron_hand#w335occ2, blood_and_legacy/the_iron_hand#w335occ3, blood_and_legacy/the_iron_hand#w335occ4, blood_and_legacy/the_iron_hand#w335occ5
+- **crimson pulse** ×1 (lines 32) [?]: blood_and_legacy/the_iron_hand#w7797
+- **blood** ×11 (lines 32, 36, 48, 52, 63, 69, 109, 213, 217, 307, 347) [?]: blood_and_legacy/the_iron_hand#w3611, blood_and_legacy/the_iron_hand#w3611occ2, blood_and_legacy/the_iron_hand#w3611occ3, blood_and_legacy/the_iron_hand#w3611occ4, blood_and_legacy/the_iron_hand#w3611occ5, blood_and_legacy/the_iron_hand#w3611occ6 …
+- **something** ×17 (lines 32, 46, 56, 58, 69, 159, 213, 271, 285, 297, 301, 333, 347, 359) [variant of Something]: blood_and_legacy/the_iron_hand#w128, blood_and_legacy/the_iron_hand#w128occ2, blood_and_legacy/the_iron_hand#w128occ3, blood_and_legacy/the_iron_hand#w128occ4, blood_and_legacy/the_iron_hand#w128occ5, blood_and_legacy/the_iron_hand#w128occ6 …
+- **Tran's Channel Resistance** ×1 (lines 34) [?]: blood_and_legacy/the_iron_hand#w5453occ2
+- **geometric channels** ×6 (lines 36, 269, 327, 341, 349, 355) [?]: blood_and_legacy/the_iron_hand#w1175, blood_and_legacy/the_iron_hand#w1175occ4, blood_and_legacy/the_iron_hand#w1175occ6, blood_and_legacy/the_iron_hand#w1175occ7, blood_and_legacy/the_iron_hand#w1175occ8, blood_and_legacy/the_iron_hand#w1175occ9
+- **lodestone** ×1 (lines 36) [?]: blood_and_legacy/the_iron_hand#w11058
+- **earth** ×4 (lines 36, 63, 331, 339) [?, variant of Earth, also a Codex name: location Earth]: blood_and_legacy/the_iron_hand#w1717, blood_and_legacy/the_iron_hand#w1717occ2, blood_and_legacy/the_iron_hand#w1717occ3, blood_and_legacy/the_iron_hand#w1717occ4
+- **boots** ×2 (lines 36, 331) [?]: blood_and_legacy/the_iron_hand#w11037, blood_and_legacy/the_iron_hand#w11037occ2
+- **hillside** ×3 (lines 36, 48, 331): blood_and_legacy/the_iron_hand#w14726, blood_and_legacy/the_iron_hand#w14726occ2, blood_and_legacy/the_iron_hand#w14726occ3
+- **Viên** ×17 (lines 38, 52, 63, 65, 213, 259, 261, 263, 265, 269, 305, 321, 327, 331, 341, 347, 355) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w5454, blood_and_legacy/the_iron_hand#w5454occ2, blood_and_legacy/the_iron_hand#w5454occ4, blood_and_legacy/the_iron_hand#w5454occ5, blood_and_legacy/the_iron_hand#w5454occ6, blood_and_legacy/the_iron_hand#w5454occ7 …
+- **wet stone** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w1152occ2
+- **ozone stench** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w9894occ2
+- **nostrils** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w7021
+- **boot** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w11002
+- **channel's edge** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w3502
+- **glowing fractals** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w1837
+- **luminous lichen** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w4545
+- **mathematical patterns** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w590
+- **patterns** ×15 (lines 40, 42, 50, 183, 207, 239, 273, 303, 313, 331, 341, 347, 349, 357): blood_and_legacy/the_iron_hand#w97, blood_and_legacy/the_iron_hand#w97occ2, blood_and_legacy/the_iron_hand#w97occ3, blood_and_legacy/the_iron_hand#w97occ4, blood_and_legacy/the_iron_hand#w97occ5, blood_and_legacy/the_iron_hand#w97occ6 …
+- **subsonic hum** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w12913occ2
+- **molars** ×1 (lines 40) [?]: blood_and_legacy/the_iron_hand#w16475
+- **Stargate calibration grids** ×1 (lines 42) [?]: blood_and_legacy/the_iron_hand#w17541
+- **Earth's hidden infrastructure** ×1 (lines 42) [?]: blood_and_legacy/the_iron_hand#w116
+- **geometric patterns** ×1 (lines 42) [?]: blood_and_legacy/the_iron_hand#w1175occ2
+- **dimensional space** ×1 (lines 42) [?]: blood_and_legacy/the_iron_hand#w95
+- **right** ×4 (lines 46, 69, 215, 271): blood_and_legacy/the_iron_hand#w943, blood_and_legacy/the_iron_hand#w943occ2, blood_and_legacy/the_iron_hand#w943occ3, blood_and_legacy/the_iron_hand#w943occ4
+- **scythe** ×3 (lines 46, 155, 173): blood_and_legacy/the_iron_hand#w17161, blood_and_legacy/the_iron_hand#w17161occ2, blood_and_legacy/the_iron_hand#w17161occ3
+- **simple** ×16 (lines 46, 69, 85, 145, 149, 159, 207, 221, 257, 263, 267, 295, 299, 305, 341, 359): blood_and_legacy/the_iron_hand#w985, blood_and_legacy/the_iron_hand#w985occ2, blood_and_legacy/the_iron_hand#w985occ3, blood_and_legacy/the_iron_hand#w985occ4, blood_and_legacy/the_iron_hand#w985occ5, blood_and_legacy/the_iron_hand#w985occ6 …
+- **farming tool** ×1 (lines 46): blood_and_legacy/the_iron_hand#w17202
+- **emergency defense** ×1 (lines 46): blood_and_legacy/the_iron_hand#w5565
+- **defense** ×3 (lines 46, 69, 215): blood_and_legacy/the_iron_hand#w2083, blood_and_legacy/the_iron_hand#w2083occ2, blood_and_legacy/the_iron_hand#w2083occ3
+- **become** ×8 (lines 46, 69, 141, 245, 281, 357, 371): blood_and_legacy/the_iron_hand#w363, blood_and_legacy/the_iron_hand#w363occ2, blood_and_legacy/the_iron_hand#w363occ3, blood_and_legacy/the_iron_hand#w363occ4, blood_and_legacy/the_iron_hand#w363occ5, blood_and_legacy/the_iron_hand#w363occ6 …
+- **weapon** ×2 (lines 46, 155): blood_and_legacy/the_iron_hand#w3144, blood_and_legacy/the_iron_hand#w3144occ2
+- **cosmic fires** ×2 (lines 46, 305): blood_and_legacy/the_iron_hand#w58occ3, blood_and_legacy/the_iron_hand#w58occ17
+- **will** ×8 (lines 46, 77, 103, 117, 151, 167, 175, 319): blood_and_legacy/the_iron_hand#w872, blood_and_legacy/the_iron_hand#w872occ2, blood_and_legacy/the_iron_hand#w872occ3, blood_and_legacy/the_iron_hand#w872occ4, blood_and_legacy/the_iron_hand#w872occ5, blood_and_legacy/the_iron_hand#w872occ6 …
+- **connected** ×8 (lines 46, 69, 215, 219, 265, 301, 325, 343): blood_and_legacy/the_iron_hand#w1007, blood_and_legacy/the_iron_hand#w1007occ2, blood_and_legacy/the_iron_hand#w1007occ3, blood_and_legacy/the_iron_hand#w1007occ4, blood_and_legacy/the_iron_hand#w1007occ5, blood_and_legacy/the_iron_hand#w1007occ6 …
+- **legends** ×3 (lines 46, 343, 369): blood_and_legacy/the_iron_hand#w14881, blood_and_legacy/the_iron_hand#w14881occ2, blood_and_legacy/the_iron_hand#w14881occ3
+- **scope** ×7 (lines 46, 87, 109, 171, 303, 343, 369): blood_and_legacy/the_iron_hand#w6051, blood_and_legacy/the_iron_hand#w6051occ2, blood_and_legacy/the_iron_hand#w6051occ3, blood_and_legacy/the_iron_hand#w6051occ4, blood_and_legacy/the_iron_hand#w6051occ5, blood_and_legacy/the_iron_hand#w6051occ6 …
+- **geometric water channels** ×2 (lines 48, 303): blood_and_legacy/the_iron_hand#w1175occ3, blood_and_legacy/the_iron_hand#w1175occ5
+- **water channels** ×3 (lines 48, 261, 303) [?]: blood_and_legacy/the_iron_hand#w571, blood_and_legacy/the_iron_hand#w571occ2, blood_and_legacy/the_iron_hand#w571occ3
+- **veins** ×3 (lines 48, 217, 303): blood_and_legacy/the_iron_hand#w1423, blood_and_legacy/the_iron_hand#w1423occ2, blood_and_legacy/the_iron_hand#w1423occ3
+- **lifeblood** ×2 (lines 48, 303): blood_and_legacy/the_iron_hand#w17544, blood_and_legacy/the_iron_hand#w17544occ2
+- **slumbering consciousness** ×1 (lines 48): blood_and_legacy/the_iron_hand#w425
+- **precise lines** ×2 (lines 48, 339): blood_and_legacy/the_iron_hand#w699occ3, blood_and_legacy/the_iron_hand#w699occ4
+- **lines** ×4 (lines 48, 193, 309, 339): blood_and_legacy/the_iron_hand#w1176, blood_and_legacy/the_iron_hand#w1176occ2, blood_and_legacy/the_iron_hand#w1176occ3, blood_and_legacy/the_iron_hand#w1176occ4
+- **ancient hands** ×1 (lines 48): blood_and_legacy/the_iron_hand#w821occ4
+- **responded** ×4 (lines 48, 52, 65, 155): blood_and_legacy/the_iron_hand#w347, blood_and_legacy/the_iron_hand#w347occ2, blood_and_legacy/the_iron_hand#w347occ3, blood_and_legacy/the_iron_hand#w347occ4
+- **voice** ×28 (lines 50, 61, 81, 103, 109, 131, 147, 151, 157, 165, 175, 181, 191, 207, 219, 223, 229, 241, 245, 253, 261, 279, 285, 293, 301, 311, 319, 343): blood_and_legacy/the_iron_hand#w1472, blood_and_legacy/the_iron_hand#w1472occ2, blood_and_legacy/the_iron_hand#w1472occ3, blood_and_legacy/the_iron_hand#w1472occ4, blood_and_legacy/the_iron_hand#w1472occ5, blood_and_legacy/the_iron_hand#w1472occ6 …
+- **harmonics** ×8 (lines 50, 157, 165, 219, 303, 319, 339, 357): blood_and_legacy/the_iron_hand#w998occ2, blood_and_legacy/the_iron_hand#w998occ3, blood_and_legacy/the_iron_hand#w998occ4, blood_and_legacy/the_iron_hand#w998occ5, blood_and_legacy/the_iron_hand#w998occ6, blood_and_legacy/the_iron_hand#w998occ7 …
+- **answers** ×3 (lines 50, 293, 303): blood_and_legacy/the_iron_hand#w6915, blood_and_legacy/the_iron_hand#w6915occ2, blood_and_legacy/the_iron_hand#w6915occ3
+- **questions** ×3 (lines 50, 255, 303): blood_and_legacy/the_iron_hand#w6109, blood_and_legacy/the_iron_hand#w6109occ2, blood_and_legacy/the_iron_hand#w6109occ3
+- **potentials** ×4 (lines 50, 303, 345, 357): blood_and_legacy/the_iron_hand#w17546, blood_and_legacy/the_iron_hand#w17546occ2, blood_and_legacy/the_iron_hand#w17546occ3, blood_and_legacy/the_iron_hand#w17546occ4
+- **wisdom** ×10 (lines 50, 215, 219, 247, 291, 303, 309, 363, 367, 371): blood_and_legacy/the_iron_hand#w3432, blood_and_legacy/the_iron_hand#w3432occ2, blood_and_legacy/the_iron_hand#w3432occ3, blood_and_legacy/the_iron_hand#w3432occ4, blood_and_legacy/the_iron_hand#w3432occ5, blood_and_legacy/the_iron_hand#w3432occ6 …
+- **challenges** ×10 (lines 50, 89, 115, 291, 293, 303, 307, 345, 363, 365): blood_and_legacy/the_iron_hand#w6193, blood_and_legacy/the_iron_hand#w6193occ2, blood_and_legacy/the_iron_hand#w6193occ3, blood_and_legacy/the_iron_hand#w6193occ4, blood_and_legacy/the_iron_hand#w6193occ5, blood_and_legacy/the_iron_hand#w6193occ6 …
+- **newfound brother** ×1 (lines 52): blood_and_legacy/the_iron_hand#w6533
+- **events** ×4 (lines 52, 129, 253, 257): blood_and_legacy/the_iron_hand#w6023, blood_and_legacy/the_iron_hand#w6023occ2, blood_and_legacy/the_iron_hand#w6023occ3, blood_and_legacy/the_iron_hand#w6023occ4
+- **previous night** ×6 (lines 52, 183, 249, 257, 267, 295): blood_and_legacy/the_iron_hand#w6268, blood_and_legacy/the_iron_hand#w6268occ5, blood_and_legacy/the_iron_hand#w6268occ6, blood_and_legacy/the_iron_hand#w6268occ7, blood_and_legacy/the_iron_hand#w6268occ8, blood_and_legacy/the_iron_hand#w6268occ9
+- **multiple levels** ×2 (lines 52, 259): blood_and_legacy/the_iron_hand#w1860occ2, blood_and_legacy/the_iron_hand#w1860occ8
+- **healing** ×1 (lines 52): blood_and_legacy/the_iron_hand#w417
+- **performed** ×1 (lines 52): blood_and_legacy/the_iron_hand#w372
+- **injury** ×1 (lines 52): blood_and_legacy/the_iron_hand#w10308
+- **suffering** ×1 (lines 52): blood_and_legacy/the_iron_hand#w3645
+- **certainty** ×2 (lines 52, 233): blood_and_legacy/the_iron_hand#w2147, blood_and_legacy/the_iron_hand#w2147occ2
+- **effectiveness** ×1 (lines 52): blood_and_legacy/the_iron_hand#w3750
+- **deeper implications** ×1 (lines 52): blood_and_legacy/the_iron_hand#w847occ3
+- **implications** ×8 (lines 52, 145, 181, 209, 217, 281, 283, 299): blood_and_legacy/the_iron_hand#w2789, blood_and_legacy/the_iron_hand#w2789occ2, blood_and_legacy/the_iron_hand#w2789occ3, blood_and_legacy/the_iron_hand#w2789occ4, blood_and_legacy/the_iron_hand#w2789occ5, blood_and_legacy/the_iron_hand#w2789occ6 …
+- **abilities** ×12 (lines 52, 56, 71, 211, 215, 249, 255, 261, 313, 315, 347, 367): blood_and_legacy/the_iron_hand#w593, blood_and_legacy/the_iron_hand#w593occ2, blood_and_legacy/the_iron_hand#w593occ3, blood_and_legacy/the_iron_hand#w593occ4, blood_and_legacy/the_iron_hand#w593occ5, blood_and_legacy/the_iron_hand#w593occ6 …
+- **sources** ×7 (lines 52, 89, 129, 149, 171, 275, 301): blood_and_legacy/the_iron_hand#w2077, blood_and_legacy/the_iron_hand#w2077occ2, blood_and_legacy/the_iron_hand#w2077occ3, blood_and_legacy/the_iron_hand#w2077occ4, blood_and_legacy/the_iron_hand#w2077occ5, blood_and_legacy/the_iron_hand#w2077occ6 …
+- **understanding** ×11 (lines 52, 87, 207, 245, 265, 293, 295, 313, 339, 351, 369): blood_and_legacy/the_iron_hand#w638, blood_and_legacy/the_iron_hand#w638occ2, blood_and_legacy/the_iron_hand#w638occ3, blood_and_legacy/the_iron_hand#w638occ4, blood_and_legacy/the_iron_hand#w638occ5, blood_and_legacy/the_iron_hand#w638occ6 …
+- **Viên's Trauma Response** ×1 (lines 54): blood_and_legacy/the_iron_hand#w5454occ3
+- **confusion** ×7 (lines 56, 139, 181, 245, 253, 257, 269): blood_and_legacy/the_iron_hand#w1489, blood_and_legacy/the_iron_hand#w1489occ2, blood_and_legacy/the_iron_hand#w1489occ3, blood_and_legacy/the_iron_hand#w1489occ4, blood_and_legacy/the_iron_hand#w1489occ5, blood_and_legacy/the_iron_hand#w1489occ6 …
+- **conversation** ×2 (lines 56, 85): blood_and_legacy/the_iron_hand#w4037, blood_and_legacy/the_iron_hand#w4037occ2
+- **chains** ×4 (lines 56, 207, 213, 265): blood_and_legacy/the_iron_hand#w427, blood_and_legacy/the_iron_hand#w427occ2, blood_and_legacy/the_iron_hand#w427occ3, blood_and_legacy/the_iron_hand#w427occ4
+- **captivity** ×2 (lines 56, 211): blood_and_legacy/the_iron_hand#w3235, blood_and_legacy/the_iron_hand#w3235occ2
+- **facilities** ×7 (lines 56, 58, 65, 111, 137, 209, 213) [emphasis]: blood_and_legacy/the_iron_hand#w3097, blood_and_legacy/the_iron_hand#w3097occ2, blood_and_legacy/the_iron_hand#w3097occ3, blood_and_legacy/the_iron_hand#w3097occ4, blood_and_legacy/the_iron_hand#w3097occ5, blood_and_legacy/the_iron_hand#w3097occ6 …
+- **studying** ×2 (lines 56, 83): blood_and_legacy/the_iron_hand#w1649, blood_and_legacy/the_iron_hand#w1649occ2
+- **controlling** ×1 (lines 56): blood_and_legacy/the_iron_hand#w3451
+- **magical abilities** ×2 (lines 56, 211): blood_and_legacy/the_iron_hand#w374, blood_and_legacy/the_iron_hand#w374occ8
+- **word** ×4 (lines 58, 103, 147, 219): blood_and_legacy/the_iron_hand#w2569, blood_and_legacy/the_iron_hand#w2569occ2, blood_and_legacy/the_iron_hand#w2569occ3, blood_and_legacy/the_iron_hand#w2569occ4
+- **conscious memory** ×1 (lines 58): blood_and_legacy/the_iron_hand#w2317occ2
+- **SENSORY FLASHBACK** ×1 (lines 60) [all caps]: blood_and_legacy/the_iron_hand#w17550
+- **Cold metal** ×1 (lines 61): blood_and_legacy/the_iron_hand#w5153
+- **cheek** ×1 (lines 61): blood_and_legacy/the_iron_hand#w11718
+- **Blue energy** ×1 (lines 61): blood_and_legacy/the_iron_hand#w7953
+- **restraints** ×2 (lines 61, 65): blood_and_legacy/the_iron_hand#w6898, blood_and_legacy/the_iron_hand#w6898occ2
+- **humming** ×1 (lines 61): blood_and_legacy/the_iron_hand#w6827
+- **angry wasps** ×1 (lines 61): blood_and_legacy/the_iron_hand#w11314
+- **Igigi** ×1 (lines 61) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w3093
+- **Subject Seven** ×1 (lines 61): blood_and_legacy/the_iron_hand#w5871
+- **resisting** ×1 (lines 61): blood_and_legacy/the_iron_hand#w5083
+- **neural calibration** ×1 (lines 61): blood_and_legacy/the_iron_hand#w1037
+- **smell** ×2 (lines 61, 333): blood_and_legacy/the_iron_hand#w10882, blood_and_legacy/the_iron_hand#w10882occ2
+- **voided bowels** ×1 (lines 61): blood_and_legacy/the_iron_hand#w15921
+- **needle** ×1 (lines 61): blood_and_legacy/the_iron_hand#w3481
+- **bite** ×1 (lines 61): blood_and_legacy/the_iron_hand#w10383
+- **neck** ×1 (lines 61): blood_and_legacy/the_iron_hand#w9152
+- **collapsed** ×1 (lines 63): blood_and_legacy/the_iron_hand#w1910
+- **streaming** ×1 (lines 63): blood_and_legacy/the_iron_hand#w6464
+- **nose** ×1 (lines 63): blood_and_legacy/the_iron_hand#w7275
+- **thawing earth** ×1 (lines 63): blood_and_legacy/the_iron_hand#w17552
+- **mark** ×3 (lines 63, 69, 215): blood_and_legacy/the_iron_hand#w1075, blood_and_legacy/the_iron_hand#w1075occ2, blood_and_legacy/the_iron_hand#w1075occ3
+- **Garric** ×6 (lines 65, 101, 187, 189, 203, 309) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17151, blood_and_legacy/the_iron_hand#w17151occ2, blood_and_legacy/the_iron_hand#w17151occ3, blood_and_legacy/the_iron_hand#w17151occ4, blood_and_legacy/the_iron_hand#w17151occ5, blood_and_legacy/the_iron_hand#w17151occ6
+- **vision** ×1 (lines 65): blood_and_legacy/the_iron_hand#w2717
+- **swam** ×1 (lines 65): blood_and_legacy/the_iron_hand#w11454
+- **afterimages** ×1 (lines 65): blood_and_legacy/the_iron_hand#w13058
+- **smooth** ×1 (lines 65): blood_and_legacy/the_iron_hand#w2732
+- **black tables** ×1 (lines 65): blood_and_legacy/the_iron_hand#w2923
+- **research wings** ×1 (lines 65): blood_and_legacy/the_iron_hand#w6302
+- **white coats** ×1 (lines 65): blood_and_legacy/the_iron_hand#w2131
+- **thought** ×4 (lines 65, 307, 321, 339): blood_and_legacy/the_iron_hand#w23, blood_and_legacy/the_iron_hand#w23occ2, blood_and_legacy/the_iron_hand#w23occ3, blood_and_legacy/the_iron_hand#w23occ4
+- **movement** ×3 (lines 65, 93, 97): blood_and_legacy/the_iron_hand#w1276, blood_and_legacy/the_iron_hand#w1276occ2, blood_and_legacy/the_iron_hand#w1276occ3
+- **research facilities** ×1 (lines 65): blood_and_legacy/the_iron_hand#w6302occ2
+- **design principles** ×1 (lines 65): blood_and_legacy/the_iron_hand#w1897
+- **seen** ×4 (lines 65, 257, 265, 365): blood_and_legacy/the_iron_hand#w1376, blood_and_legacy/the_iron_hand#w1376occ2, blood_and_legacy/the_iron_hand#w1376occ3, blood_and_legacy/the_iron_hand#w1376occ4
+- **memories** ×7 (lines 69, 107, 213, 217, 219, 257, 307): blood_and_legacy/the_iron_hand#w542, blood_and_legacy/the_iron_hand#w542occ2, blood_and_legacy/the_iron_hand#w542occ3, blood_and_legacy/the_iron_hand#w542occ4, blood_and_legacy/the_iron_hand#w542occ5, blood_and_legacy/the_iron_hand#w542occ6 …
+- **conscious mind** ×2 (lines 69, 259): blood_and_legacy/the_iron_hand#w2317occ3, blood_and_legacy/the_iron_hand#w2317occ6
+- **access** ×3 (lines 69, 129, 229): blood_and_legacy/the_iron_hand#w2032, blood_and_legacy/the_iron_hand#w2032occ2, blood_and_legacy/the_iron_hand#w2032occ3
+- **experiences** ×5 (lines 69, 219, 265, 291, 347): blood_and_legacy/the_iron_hand#w6190, blood_and_legacy/the_iron_hand#w6190occ2, blood_and_legacy/the_iron_hand#w6190occ3, blood_and_legacy/the_iron_hand#w6190occ4, blood_and_legacy/the_iron_hand#w6190occ5
+- **struggles** ×2 (lines 69, 213): blood_and_legacy/the_iron_hand#w1339, blood_and_legacy/the_iron_hand#w1339occ2
+- **reduce** ×1 (lines 69): blood_and_legacy/the_iron_hand#w4315
+- **servitude** ×1 (lines 69): blood_and_legacy/the_iron_hand#w17519
+- **battles** ×2 (lines 69, 215): blood_and_legacy/the_iron_hand#w9733, blood_and_legacy/the_iron_hand#w9733occ2
+- **multiple dimensions** ×3 (lines 69, 215, 305): blood_and_legacy/the_iron_hand#w1860occ3, blood_and_legacy/the_iron_hand#w1860occ4, blood_and_legacy/the_iron_hand#w1860occ9
+- **awakening ceremony** ×1 (lines 69): blood_and_legacy/the_iron_hand#w6039occ4
+- **energies** ×1 (lines 69): blood_and_legacy/the_iron_hand#w6055
+- **healing traditions** ×1 (lines 69): blood_and_legacy/the_iron_hand#w417occ2
+- **traditions** ×2 (lines 69, 215): blood_and_legacy/the_iron_hand#w3601, blood_and_legacy/the_iron_hand#w3601occ2
+- **dawn** ×2 (lines 69, 215): blood_and_legacy/the_iron_hand#w1674, blood_and_legacy/the_iron_hand#w1674occ2
+- **responsibilities** ×4 (lines 69, 281, 291, 369): blood_and_legacy/the_iron_hand#w6665, blood_and_legacy/the_iron_hand#w6665occ2, blood_and_legacy/the_iron_hand#w6665occ3, blood_and_legacy/the_iron_hand#w6665occ4
+- **village healer** ×1 (lines 69): blood_and_legacy/the_iron_hand#w17149
+- **camp's perimeter** ×1 (lines 71): blood_and_legacy/the_iron_hand#w9436occ5
+- **security** ×1 (lines 71): blood_and_legacy/the_iron_hand#w1821
+- **awakened abilities** ×3 (lines 71, 313, 347): blood_and_legacy/the_iron_hand#w3114occ5, blood_and_legacy/the_iron_hand#w3114occ14, blood_and_legacy/the_iron_hand#w3114occ16
+- **detecting** ×2 (lines 71, 335): blood_and_legacy/the_iron_hand#w5064, blood_and_legacy/the_iron_hand#w5064occ2
+- **responding** ×3 (lines 71, 339, 347): blood_and_legacy/the_iron_hand#w1952, blood_and_legacy/the_iron_hand#w1952occ2, blood_and_legacy/the_iron_hand#w1952occ3
+- **threats** ×8 (lines 71, 149, 163, 201, 207, 271, 281, 313): blood_and_legacy/the_iron_hand#w3359, blood_and_legacy/the_iron_hand#w3359occ2, blood_and_legacy/the_iron_hand#w3359occ3, blood_and_legacy/the_iron_hand#w3359occ4, blood_and_legacy/the_iron_hand#w3359occ5, blood_and_legacy/the_iron_hand#w3359occ6 …
+- **Thang** ×10 (lines 71, 77, 81, 163, 211, 217, 249, 259, 263, 269) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17125, blood_and_legacy/the_iron_hand#w17125occ3, blood_and_legacy/the_iron_hand#w17125occ4, blood_and_legacy/the_iron_hand#w17125occ6, blood_and_legacy/the_iron_hand#w17125occ7, blood_and_legacy/the_iron_hand#w17125occ8 …
+- **Rongtai** ×8 (lines 71, 73, 75, 83, 211, 249, 259, 269) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17130, blood_and_legacy/the_iron_hand#w17130occ2, blood_and_legacy/the_iron_hand#w17130occ3, blood_and_legacy/the_iron_hand#w17130occ4, blood_and_legacy/the_iron_hand#w17130occ5, blood_and_legacy/the_iron_hand#w17130occ6 …
+- **disguise** ×1 (lines 71): blood_and_legacy/the_iron_hand#w17390
+- **refugees** ×8 (lines 71, 133, 159, 201, 261, 273, 283, 359): blood_and_legacy/the_iron_hand#w5349, blood_and_legacy/the_iron_hand#w5349occ2, blood_and_legacy/the_iron_hand#w5349occ3, blood_and_legacy/the_iron_hand#w5349occ4, blood_and_legacy/the_iron_hand#w5349occ5, blood_and_legacy/the_iron_hand#w5349occ6 …
+- **happened** ×2 (lines 71, 301): blood_and_legacy/the_iron_hand#w575, blood_and_legacy/the_iron_hand#w575occ2
+- **possess** ×2 (lines 71, 133): blood_and_legacy/the_iron_hand#w652, blood_and_legacy/the_iron_hand#w652occ2
+- **unusual capabilities** ×1 (lines 71): blood_and_legacy/the_iron_hand#w1847occ2
+- **capabilities** ×11 (lines 71, 129, 149, 151, 251, 275, 283, 285, 287, 315, 365) [?]: blood_and_legacy/the_iron_hand#w1740, blood_and_legacy/the_iron_hand#w1740occ2, blood_and_legacy/the_iron_hand#w1740occ3, blood_and_legacy/the_iron_hand#w1740occ4, blood_and_legacy/the_iron_hand#w1740occ5, blood_and_legacy/the_iron_hand#w1740occ6 …
+- **cosmic entities** ×1 (lines 71): blood_and_legacy/the_iron_hand#w58occ4
+- **entities** ×3 (lines 71, 201, 219): blood_and_legacy/the_iron_hand#w3031, blood_and_legacy/the_iron_hand#w3031occ2, blood_and_legacy/the_iron_hand#w3031occ3
+- **true nature** ×5 (lines 71, 75, 85, 183, 209): blood_and_legacy/the_iron_hand#w923, blood_and_legacy/the_iron_hand#w923occ2, blood_and_legacy/the_iron_hand#w923occ3, blood_and_legacy/the_iron_hand#w923occ4, blood_and_legacy/the_iron_hand#w923occ6
+- **situation** ×9 (lines 71, 85, 179, 201, 203, 239, 271, 277, 359): blood_and_legacy/the_iron_hand#w1557, blood_and_legacy/the_iron_hand#w1557occ2, blood_and_legacy/the_iron_hand#w1557occ3, blood_and_legacy/the_iron_hand#w1557occ4, blood_and_legacy/the_iron_hand#w1557occ5, blood_and_legacy/the_iron_hand#w1557occ6 …
+- **Thang/Rongtai Disguise Strain** ×1 (lines 73) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17125occ2
+- **bled** ×1 (lines 75): blood_and_legacy/the_iron_hand#w3572
+- **clenched** ×1 (lines 75): blood_and_legacy/the_iron_hand#w7639
+- **cosmic aura** ×1 (lines 75): blood_and_legacy/the_iron_hand#w58occ5
+- **instinct** ×2 (lines 75, 277): blood_and_legacy/the_iron_hand#w636, blood_and_legacy/the_iron_hand#w636occ2
+- **shadow-step** ×1 (lines 75): blood_and_legacy/the_iron_hand#w799occ2
+- **approaching** ×1 (lines 75): blood_and_legacy/the_iron_hand#w168
+- **military force** ×2 (lines 75, 129): blood_and_legacy/the_iron_hand#w3049, blood_and_legacy/the_iron_hand#w3049occ6
+- **force** ×8 (lines 75, 77, 117, 123, 129, 131, 151, 235): blood_and_legacy/the_iron_hand#w620, blood_and_legacy/the_iron_hand#w620occ2, blood_and_legacy/the_iron_hand#w620occ3, blood_and_legacy/the_iron_hand#w620occ4, blood_and_legacy/the_iron_hand#w620occ5, blood_and_legacy/the_iron_hand#w620occ6 …
+- **revealing** ×2 (lines 75, 179): blood_and_legacy/the_iron_hand#w4195, blood_and_legacy/the_iron_hand#w4195occ2
+- **doom** ×1 (lines 75): blood_and_legacy/the_iron_hand#w4002
+- **chance** ×2 (lines 75, 367): blood_and_legacy/the_iron_hand#w855, blood_and_legacy/the_iron_hand#w855occ2
+- **heir** ×4 (lines 75, 85, 299): blood_and_legacy/the_iron_hand#w16226, blood_and_legacy/the_iron_hand#w16226occ2, blood_and_legacy/the_iron_hand#w16226occ3, blood_and_legacy/the_iron_hand#w16226occ4
+- **locate** ×3 (lines 75, 85, 255): blood_and_legacy/the_iron_hand#w11543, blood_and_legacy/the_iron_hand#w11543occ2, blood_and_legacy/the_iron_hand#w11543occ3
+- **train** ×2 (lines 75, 85): blood_and_legacy/the_iron_hand#w8967, blood_and_legacy/the_iron_hand#w8967occ2
+- **golden eyes** ×3 (lines 77, 163, 217): blood_and_legacy/the_iron_hand#w3008, blood_and_legacy/the_iron_hand#w3008occ2, blood_and_legacy/the_iron_hand#w3008occ3
+- **dimmed** ×2 (lines 77, 139): blood_and_legacy/the_iron_hand#w1822, blood_and_legacy/the_iron_hand#w1822occ2
+- **brown** ×1 (lines 77): blood_and_legacy/the_iron_hand#w1120
+- **trembling** ×1 (lines 77): blood_and_legacy/the_iron_hand#w1957
+- **Phoenix fire** ×1 (lines 77): blood_and_legacy/the_iron_hand#w17348
+- **blaze** ×1 (lines 77): blood_and_legacy/the_iron_hand#w17303
+- **threatened** ×1 (lines 77): blood_and_legacy/the_iron_hand#w5229
+- **protect** ×1 (lines 77): blood_and_legacy/the_iron_hand#w3463
+- **Sweat** ×1 (lines 77): blood_and_legacy/the_iron_hand#w11040
+- **beaded** ×1 (lines 77): blood_and_legacy/the_iron_hand#w12688
+- **strain** ×2 (lines 77, 205): blood_and_legacy/the_iron_hand#w7276, blood_and_legacy/the_iron_hand#w7276occ2
+- **containing** ×1 (lines 77): blood_and_legacy/the_iron_hand#w1115
+- **solar radiance** ×1 (lines 77): blood_and_legacy/the_iron_hand#w3083
+- **expression** ×1 (lines 77): blood_and_legacy/the_iron_hand#w1756
+- **asked** ×7 (lines 81, 165, 245, 257, 263, 321, 341): blood_and_legacy/the_iron_hand#w878, blood_and_legacy/the_iron_hand#w878occ2, blood_and_legacy/the_iron_hand#w878occ3, blood_and_legacy/the_iron_hand#w878occ4, blood_and_legacy/the_iron_hand#w878occ5, blood_and_legacy/the_iron_hand#w878occ6 …
+- **quietly** ×5 (lines 81, 147, 185, 223, 261): blood_and_legacy/the_iron_hand#w820, blood_and_legacy/the_iron_hand#w820occ2, blood_and_legacy/the_iron_hand#w820occ3, blood_and_legacy/the_iron_hand#w820occ4, blood_and_legacy/the_iron_hand#w820occ5
+- **pitched** ×2 (lines 81, 261): blood_and_legacy/the_iron_hand#w2204, blood_and_legacy/the_iron_hand#w2204occ2
+- **carry** ×4 (lines 81, 131, 355, 357): blood_and_legacy/the_iron_hand#w2728, blood_and_legacy/the_iron_hand#w2728occ2, blood_and_legacy/the_iron_hand#w2728occ3, blood_and_legacy/the_iron_hand#w2728occ4
+- **companion** ×1 (lines 81): blood_and_legacy/the_iron_hand#w3618
+- **enhanced hearing** ×1 (lines 81): blood_and_legacy/the_iron_hand#w3189
+- **farmers** ×2 (lines 81, 257): blood_and_legacy/the_iron_hand#w6752, blood_and_legacy/the_iron_hand#w6752occ2
+- **nobility** ×1 (lines 81): blood_and_legacy/the_iron_hand#w9228
+- **girls** ×1 (lines 81): blood_and_legacy/the_iron_hand#w17556
+- **response** ×11 (lines 83, 139, 145, 167, 179, 213, 245, 247, 255, 263, 313): blood_and_legacy/the_iron_hand#w581, blood_and_legacy/the_iron_hand#w581occ2, blood_and_legacy/the_iron_hand#w581occ3, blood_and_legacy/the_iron_hand#w581occ4, blood_and_legacy/the_iron_hand#w581occ5, blood_and_legacy/the_iron_hand#w581occ6 …
+- **centuries** ×1 (lines 83): blood_and_legacy/the_iron_hand#w2340
+- **searching** ×1 (lines 83): blood_and_legacy/the_iron_hand#w5824
+- **bloodlines** ×2 (lines 83, 349): blood_and_legacy/the_iron_hand#w17201, blood_and_legacy/the_iron_hand#w17201occ2
+- **cosmic awakening** ×1 (lines 83): blood_and_legacy/the_iron_hand#w58occ6
+- **possibilities** ×4 (lines 83, 221, 239, 247): blood_and_legacy/the_iron_hand#w6041, blood_and_legacy/the_iron_hand#w6041occ2, blood_and_legacy/the_iron_hand#w6041occ3, blood_and_legacy/the_iron_hand#w6041occ4
+- **regal** ×1 (lines 83): blood_and_legacy/the_iron_hand#w17361
+- **takes** ×2 (lines 83): blood_and_legacy/the_iron_hand#w7406, blood_and_legacy/the_iron_hand#w7406occ2
+- **safety** ×5 (lines 83, 245, 263, 299, 327): blood_and_legacy/the_iron_hand#w1065, blood_and_legacy/the_iron_hand#w1065occ2, blood_and_legacy/the_iron_hand#w1065occ3, blood_and_legacy/the_iron_hand#w1065occ4, blood_and_legacy/the_iron_hand#w1065occ5
+- **numbers** ×1 (lines 83): blood_and_legacy/the_iron_hand#w3427
+- **See** ×1 (lines 83): blood_and_legacy/the_iron_hand#w1644
+- **group** ×5 (lines 83, 173, 189, 273, 357): blood_and_legacy/the_iron_hand#w606, blood_and_legacy/the_iron_hand#w606occ2, blood_and_legacy/the_iron_hand#w606occ3, blood_and_legacy/the_iron_hand#w606occ5, blood_and_legacy/the_iron_hand#w606occ6
+- **us** ×9 (lines 83, 175, 181, 257, 263, 265, 293, 343): blood_and_legacy/the_iron_hand#w361, blood_and_legacy/the_iron_hand#w361occ2, blood_and_legacy/the_iron_hand#w361occ3, blood_and_legacy/the_iron_hand#w361occ4, blood_and_legacy/the_iron_hand#w361occ5, blood_and_legacy/the_iron_hand#w361occ6 …
+- **prophesied heir** ×1 (lines 85) [?]: blood_and_legacy/the_iron_hand#w17416
+- **Queen's final command** ×1 (lines 85) [?]: blood_and_legacy/the_iron_hand#w2978
+- **command** ×5 (lines 85, 117, 131, 155, 279): blood_and_legacy/the_iron_hand#w892, blood_and_legacy/the_iron_hand#w892occ2, blood_and_legacy/the_iron_hand#w892occ3, blood_and_legacy/the_iron_hand#w892occ4, blood_and_legacy/the_iron_hand#w892occ5
+- **prepare** ×2 (lines 85, 115) [?]: blood_and_legacy/the_iron_hand#w1659, blood_and_legacy/the_iron_hand#w1659occ2
+- **discovered** ×2 (lines 85, 215): blood_and_legacy/the_iron_hand#w648, blood_and_legacy/the_iron_hand#w648occ2
+- **Earth** ×3 (lines 85, 87, 369) [capitalised mid-sentence, variant of earth, also a Codex name: location Earth]: blood_and_legacy/the_iron_hand#w116occ2, blood_and_legacy/the_iron_hand#w116occ3, blood_and_legacy/the_iron_hand#w116occ4
+- **people** ×6 (lines 87, 205, 207, 275, 279, 297): blood_and_legacy/the_iron_hand#w3259, blood_and_legacy/the_iron_hand#w3259occ2, blood_and_legacy/the_iron_hand#w3259occ3, blood_and_legacy/the_iron_hand#w3259occ4, blood_and_legacy/the_iron_hand#w3259occ5, blood_and_legacy/the_iron_hand#w3259occ6
+- **cosmic scope of the conflict** ×1 (lines 87) [?]: blood_and_legacy/the_iron_hand#w58occ7
+- **timing** ×2 (lines 87, 273) [?]: blood_and_legacy/the_iron_hand#w750, blood_and_legacy/the_iron_hand#w750occ2
+- **minds** ×2 (lines 87, 239): blood_and_legacy/the_iron_hand#w3228, blood_and_legacy/the_iron_hand#w3228occ2
+- **magical awakening** ×1 (lines 87) [?]: blood_and_legacy/the_iron_hand#w374occ2
+- **magical** ×10 (lines 87, 151, 179, 221, 251, 281, 289, 315, 345): blood_and_legacy/the_iron_hand#w374occ3, blood_and_legacy/the_iron_hand#w374occ6, blood_and_legacy/the_iron_hand#w374occ7, blood_and_legacy/the_iron_hand#w374occ10, blood_and_legacy/the_iron_hand#w374occ11, blood_and_legacy/the_iron_hand#w374occ12 …
+- **delicate balance of their deception** ×1 (lines 89) [?]: blood_and_legacy/the_iron_hand#w384
+- **deception** ×3 (lines 89, 249, 259): blood_and_legacy/the_iron_hand#w13928, blood_and_legacy/the_iron_hand#w13928occ2, blood_and_legacy/the_iron_hand#w13928occ3
+- **previous night's battle** ×1 (lines 89) [?]: blood_and_legacy/the_iron_hand#w6268occ3
+- **attention** ×5 (lines 89, 131, 149, 269, 311): blood_and_legacy/the_iron_hand#w454, blood_and_legacy/the_iron_hand#w454occ2, blood_and_legacy/the_iron_hand#w454occ3, blood_and_legacy/the_iron_hand#w454occ4, blood_and_legacy/the_iron_hand#w454occ5
+- **distant rumble** ×1 (lines 89) [?]: blood_and_legacy/the_iron_hand#w1707
+- **organized forces** ×1 (lines 89) [?]: blood_and_legacy/the_iron_hand#w129
+- **military precision** ×1 (lines 89) [?]: blood_and_legacy/the_iron_hand#w3049occ2
+- **terrain** ×3 (lines 89, 93, 277) [?]: blood_and_legacy/the_iron_hand#w3128, blood_and_legacy/the_iron_hand#w3128occ2, blood_and_legacy/the_iron_hand#w3128occ3
+- **EXPANSION: Military Approach Details** ×1 (lines 91) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w17524occ11
+- **vibration in the soles of their feet** ×1 (lines 93) [?]: blood_and_legacy/the_iron_hand#w1473
+- **rhythmic** ×1 (lines 93) [?]: blood_and_legacy/the_iron_hand#w6900
+- **mechanical** ×1 (lines 93) [?]: blood_and_legacy/the_iron_hand#w5604
+- **non-natural** ×1 (lines 93) [?]: blood_and_legacy/the_iron_hand#w1850
+- **Joriic Longbow** ×2 (lines 93, 115) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w17508, blood_and_legacy/the_iron_hand#w17508occ2
+- **hunting** ×2 (lines 93, 115) [?]: blood_and_legacy/the_iron_hand#w9673, blood_and_legacy/the_iron_hand#w9673occ2
+- **Twenty riders** ×1 (lines 95) [?]: blood_and_legacy/the_iron_hand#w2719
+- **military kit** ×1 (lines 95) [?]: blood_and_legacy/the_iron_hand#w3049occ3
+- **river road** ×1 (lines 95) [?]: blood_and_legacy/the_iron_hand#w1361
+- **rushed** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w2704
+- **chaotic** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w1911
+- **raiders** ×3 (lines 97, 115, 117) [?]: blood_and_legacy/the_iron_hand#w6695, blood_and_legacy/the_iron_hand#w6695occ2, blood_and_legacy/the_iron_hand#w6695occ3
+- **plunder** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w17561
+- **methodical** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w4664
+- **professional** ×6 (lines 97, 255, 271, 275, 277, 281) [?]: blood_and_legacy/the_iron_hand#w4475, blood_and_legacy/the_iron_hand#w4475occ3, blood_and_legacy/the_iron_hand#w4475occ4, blood_and_legacy/the_iron_hand#w4475occ5, blood_and_legacy/the_iron_hand#w4475occ6, blood_and_legacy/the_iron_hand#w4475occ7
+- **organized** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w129occ2
+- **specific objectives** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w1206
+- **objectives** ×5 (lines 97, 249, 269, 273, 281): blood_and_legacy/the_iron_hand#w3082, blood_and_legacy/the_iron_hand#w3082occ2, blood_and_legacy/the_iron_hand#w3082occ3, blood_and_legacy/the_iron_hand#w3082occ4, blood_and_legacy/the_iron_hand#w3082occ5
+- **predetermined plans** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w6367
+- **Dust clouds** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w2497
+- **intervals** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w7708
+- **column** ×2 (lines 97, 117) [?]: blood_and_legacy/the_iron_hand#w7062, blood_and_legacy/the_iron_hand#w7062occ2
+- **disciplined precision** ×2 (lines 97, 117) [?]: blood_and_legacy/the_iron_hand#w5757, blood_and_legacy/the_iron_hand#w5757occ2
+- **coordinated operations** ×1 (lines 97) [?]: blood_and_legacy/the_iron_hand#w2099
+- **decades** ×2 (lines 101, 309): blood_and_legacy/the_iron_hand#w2544, blood_and_legacy/the_iron_hand#w2544occ2
+- **giants** ×2 (lines 103, 253): blood_and_legacy/the_iron_hand#w1126, blood_and_legacy/the_iron_hand#w1126occ2
+- **creatures** ×2 (lines 103, 253): blood_and_legacy/the_iron_hand#w1436, blood_and_legacy/the_iron_hand#w1436occ2
+- **EXPANSION: Thalia's Memory Trigger** ×1 (lines 105) [?]: blood_and_legacy/the_iron_hand#w17524occ13
+- **Thalia** ×6 (lines 105, 107, 187, 189, 193, 207) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17510, blood_and_legacy/the_iron_hand#w17510occ2, blood_and_legacy/the_iron_hand#w17510occ4, blood_and_legacy/the_iron_hand#w17510occ5, blood_and_legacy/the_iron_hand#w17510occ6, blood_and_legacy/the_iron_hand#w17510occ7
+- **knuckles** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w12672
+- **blade hilts** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w4553
+- **Old Man Hemlock** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w15147
+- **Ironspire enforcers** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w2635occ4
+- **herbalism evaluations** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w17566
+- **healing teas** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w417occ3
+- **Westfold settlement** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w17569
+- **farming community** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w17202occ2
+- **agricultural yields** ×1 (lines 107) [?]: blood_and_legacy/the_iron_hand#w5716
+- **saliva** ×1 (lines 109) [?]: blood_and_legacy/the_iron_hand#w17570
+- **frost-crusted grass** ×1 (lines 109) [?]: blood_and_legacy/the_iron_hand#w2137
+- **farmer** ×2 (lines 111, 195) [?]: blood_and_legacy/the_iron_hand#w8610, blood_and_legacy/the_iron_hand#w8610occ2
+- **Belden** ×1 (lines 111) [capitalised mid-sentence, ?]: blood_and_legacy/the_iron_hand#w17571
+- **wife** ×1 (lines 111) [?]: blood_and_legacy/the_iron_hand#w13580
+- **Ironspire's medical facilities** ×1 (lines 111) [?]: blood_and_legacy/the_iron_hand#w2635occ5
+- **Westfold** ×2 (lines 111, 195) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17569occ2, blood_and_legacy/the_iron_hand#w17569occ3
+- **years** ×4 (lines 115, 207, 273, 325) [?]: blood_and_legacy/the_iron_hand#w144, blood_and_legacy/the_iron_hand#w144occ2, blood_and_legacy/the_iron_hand#w144occ3, blood_and_legacy/the_iron_hand#w144occ4
+- **options** ×2 (lines 115, 261) [?]: blood_and_legacy/the_iron_hand#w3926, blood_and_legacy/the_iron_hand#w3926occ2
+- **source** ×1 (lines 117) [?]: blood_and_legacy/the_iron_hand#w1477
+- **approaching sounds** ×1 (lines 117) [?]: blood_and_legacy/the_iron_hand#w168occ2
+- **armed soldiers** ×1 (lines 117) [?]: blood_and_legacy/the_iron_hand#w9476
+- **professional military forces** ×1 (lines 117) [?]: blood_and_legacy/the_iron_hand#w4475occ2
+- **opportunistic raiders** ×1 (lines 117) [?]: blood_and_legacy/the_iron_hand#w17573
+- **EXPANSION: Ulric's Arrival Description** ×1 (lines 119) [?]: blood_and_legacy/the_iron_hand#w17524occ15
+- **Ulric** ×25 (lines 119, 121, 129, 137, 139, 141, 149, 155, 167, 169, 171, 179, 183, 197, 217, 227, 231, 241, 243, 249, 255, 259, 271, 335, 359) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17574, blood_and_legacy/the_iron_hand#w17574occ2, blood_and_legacy/the_iron_hand#w17574occ3, blood_and_legacy/the_iron_hand#w17574occ4, blood_and_legacy/the_iron_hand#w17574occ5, blood_and_legacy/the_iron_hand#w17574occ6 …
+- **Captain Ulric Ironward** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w11015
+- **morning mist** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w1671occ4
+- **military parade** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w3049occ5
+- **polished armor** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w2731
+- **armor** ×3 (lines 121, 123, 129): blood_and_legacy/the_iron_hand#w7457, blood_and_legacy/the_iron_hand#w7457occ2, blood_and_legacy/the_iron_hand#w7457occ3
+- **dim sunlight** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w2901occ2
+- **mount** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w16459
+- **hooves** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w16759
+- **rhythmic precision** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w6900occ2
+- **long training** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w2024occ3
+- **training** ×3 (lines 121, 171, 359): blood_and_legacy/the_iron_hand#w3387, blood_and_legacy/the_iron_hand#w3387occ2, blood_and_legacy/the_iron_hand#w3387occ3
+- **absolute discipline** ×1 (lines 121) [?]: blood_and_legacy/the_iron_hand#w972
+- **Iron Guard** ×3 (lines 121, 129, 159) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w16741occ2, blood_and_legacy/the_iron_hand#w16741occ3, blood_and_legacy/the_iron_hand#w16741occ4
+- **technological advances** ×2 (lines 121, 129): blood_and_legacy/the_iron_hand#w3007, blood_and_legacy/the_iron_hand#w3007occ2
+- **composite material** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w17579
+- **color** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w1504
+- **camouflage** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w4642
+- **Weapon hilts** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w9850
+- **scanner arrays** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w12575
+- **helmets** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w12709
+- **systematic thoroughness** ×1 (lines 123) [?]: blood_and_legacy/the_iron_hand#w4474
+- **chemical sterility** ×1 (lines 125) [?]: blood_and_legacy/the_iron_hand#w1925
+- **polished equipment** ×1 (lines 125) [?]: blood_and_legacy/the_iron_hand#w2731occ2
+- **iron-and-oil scent** ×1 (lines 125) [?]: blood_and_legacy/the_iron_hand#w3390occ2
+- **weapons** ×2 (lines 125, 129) [?]: blood_and_legacy/the_iron_hand#w3042, blood_and_legacy/the_iron_hand#w3042occ2
+- **olfactory signature** ×1 (lines 125) [?]: blood_and_legacy/the_iron_hand#w3822
+- **predator** ×1 (lines 125) [emphasis, ?]: blood_and_legacy/the_iron_hand#w5709
+- **horses** ×3 (lines 125, 159, 335): blood_and_legacy/the_iron_hand#w16761, blood_and_legacy/the_iron_hand#w16761occ2, blood_and_legacy/the_iron_hand#w16761occ3
+- **intelligence** ×8 (lines 125, 129, 149, 179, 275, 349, 371): blood_and_legacy/the_iron_hand#w2173, blood_and_legacy/the_iron_hand#w2173occ2, blood_and_legacy/the_iron_hand#w2173occ3, blood_and_legacy/the_iron_hand#w2173occ5, blood_and_legacy/the_iron_hand#w2173occ6, blood_and_legacy/the_iron_hand#w2173occ9 …
+- **Captain** ×4 (lines 129, 195, 257, 335) [capitalised mid-sentence, variant of captain]: blood_and_legacy/the_iron_hand#w11015occ2, blood_and_legacy/the_iron_hand#w11015occ3, blood_and_legacy/the_iron_hand#w11015occ5, blood_and_legacy/the_iron_hand#w11015occ6
+- **rural communities** ×1 (lines 129): blood_and_legacy/the_iron_hand#w6730
+- **previous night's events** ×1 (lines 129): blood_and_legacy/the_iron_hand#w6268occ4
+- **instructions** ×1 (lines 129): blood_and_legacy/the_iron_hand#w900
+- **magical capabilities** ×1 (lines 129): blood_and_legacy/the_iron_hand#w374occ4
+- **crisis** ×5 (lines 131, 181, 249, 267, 289): blood_and_legacy/the_iron_hand#w5423, blood_and_legacy/the_iron_hand#w5423occ2, blood_and_legacy/the_iron_hand#w5423occ3, blood_and_legacy/the_iron_hand#w5423occ4, blood_and_legacy/the_iron_hand#w5423occ5
+- **decisions** ×3 (lines 131, 205, 367): blood_and_legacy/the_iron_hand#w7498, blood_and_legacy/the_iron_hand#w7498occ2, blood_and_legacy/the_iron_hand#w7498occ3
+- **captain's voice** ×1 (lines 131): blood_and_legacy/the_iron_hand#w13670
+- **battlefields** ×1 (lines 131): blood_and_legacy/the_iron_hand#w17583
+- **immediate attention** ×1 (lines 131): blood_and_legacy/the_iron_hand#w888occ2
+- **obedience** ×1 (lines 131): blood_and_legacy/the_iron_hand#w3194
+- **treated** ×2 (lines 131, 175): blood_and_legacy/the_iron_hand#w3428, blood_and_legacy/the_iron_hand#w3428occ2
+- **law** ×1 (lines 131): blood_and_legacy/the_iron_hand#w3020
+- **Survivors of Sundrift** ×1 (lines 133): blood_and_legacy/the_iron_hand#w1481
+- **tone** ×5 (lines 133, 175, 233, 243, 255): blood_and_legacy/the_iron_hand#w2377, blood_and_legacy/the_iron_hand#w2377occ2, blood_and_legacy/the_iron_hand#w2377occ3, blood_and_legacy/the_iron_hand#w2377occ4, blood_and_legacy/the_iron_hand#w2377occ5
+- **himself** ×2 (lines 133, 167): blood_and_legacy/the_iron_hand#w3219, blood_and_legacy/the_iron_hand#w3219occ2
+- **authority of Lord Stormhelm** ×1 (lines 133): blood_and_legacy/the_iron_hand#w1523occ4
+- **Ironspire Council** ×1 (lines 133) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w2635occ7
+- **escort** ×1 (lines 133): blood_and_legacy/the_iron_hand#w17586
+- **protection** ×9 (lines 133, 139, 205, 211, 217, 243, 251, 285, 297) [variant of Protection]: blood_and_legacy/the_iron_hand#w1747, blood_and_legacy/the_iron_hand#w1747occ2, blood_and_legacy/the_iron_hand#w1747occ3, blood_and_legacy/the_iron_hand#w1747occ4, blood_and_legacy/the_iron_hand#w1747occ5, blood_and_legacy/the_iron_hand#w1747occ6 …
+- **EXPANSION: Keen's Deception Preparation** ×1 (lines 135): blood_and_legacy/the_iron_hand#w17524occ17
+- **Overseer's crystalline monotone** ×1 (lines 137): blood_and_legacy/the_iron_hand#w3087
+- **Compliance = Safety** ×1 (lines 137): blood_and_legacy/the_iron_hand#w8406
+- **Anunnaki re-education camps** ×1 (lines 137): blood_and_legacy/the_iron_hand#w2976
+- **modern detention facilities** ×1 (lines 137): blood_and_legacy/the_iron_hand#w17589
+- **detention** ×2 (lines 137, 151): blood_and_legacy/the_iron_hand#w9518, blood_and_legacy/the_iron_hand#w9518occ2
+- **fundamental sovereignty** ×1 (lines 137): blood_and_legacy/the_iron_hand#w755occ3
+- **prism** ×1 (lines 139): blood_and_legacy/the_iron_hand#w12881
+- **layer** ×4 (lines 139, 201): blood_and_legacy/the_iron_hand#w1233, blood_and_legacy/the_iron_hand#w1233occ2, blood_and_legacy/the_iron_hand#w1233occ3, blood_and_legacy/the_iron_hand#w1233occ4
+- **wide-eyed trauma** ×1 (lines 139): blood_and_legacy/the_iron_hand#w5862
+- **frightened refugee** ×1 (lines 139): blood_and_legacy/the_iron_hand#w15291
+- **Thang's escaping aura** ×1 (lines 139): blood_and_legacy/the_iron_hand#w17125occ5
+- **interference** ×1 (lines 139): blood_and_legacy/the_iron_hand#w1948
+- **scanners** ×1 (lines 139): blood_and_legacy/the_iron_hand#w8427
+- **escape routes** ×1 (lines 139): blood_and_legacy/the_iron_hand#w3329
+- **probabilities** ×1 (lines 139): blood_and_legacy/the_iron_hand#w3326
+- **spirit-walker** ×1 (lines 141): blood_and_legacy/the_iron_hand#w1803occ3
+- **scanner** ×2 (lines 141, 173): blood_and_legacy/the_iron_hand#w12575occ2, blood_and_legacy/the_iron_hand#w12575occ3
+- **helmet** ×2 (lines 141, 173): blood_and_legacy/the_iron_hand#w8403, blood_and_legacy/the_iron_hand#w8403occ2
+- **electromagnetic fields** ×1 (lines 141): blood_and_legacy/the_iron_hand#w5706
+- **magical resonance** ×1 (lines 141): blood_and_legacy/the_iron_hand#w374occ5
+- **invisible** ×3 (lines 141, 247, 355): blood_and_legacy/the_iron_hand#w2263, blood_and_legacy/the_iron_hand#w2263occ2, blood_and_legacy/the_iron_hand#w2263occ3
+- **technology** ×2 (lines 141, 335): blood_and_legacy/the_iron_hand#w4126, blood_and_legacy/the_iron_hand#w4126occ2
+- **human perception** ×1 (lines 141): blood_and_legacy/the_iron_hand#w5447
+- **offers of assistance** ×2 (lines 145, 207): blood_and_legacy/the_iron_hand#w6406, blood_and_legacy/the_iron_hand#w6406occ2
+- **assistance** ×6 (lines 145, 149, 207, 259, 263, 285): blood_and_legacy/the_iron_hand#w2755, blood_and_legacy/the_iron_hand#w2755occ2, blood_and_legacy/the_iron_hand#w2755occ3, blood_and_legacy/the_iron_hand#w2755occ4, blood_and_legacy/the_iron_hand#w2755occ5, blood_and_legacy/the_iron_hand#w2755occ6
+- **Thalia's immediate response** ×1 (lines 145): blood_and_legacy/the_iron_hand#w17510occ3
+- **skepticism** ×1 (lines 145): blood_and_legacy/the_iron_hand#w5036
+- **authority figures** ×1 (lines 145): blood_and_legacy/the_iron_hand#w1523occ5
+- **armed forces** ×1 (lines 145): blood_and_legacy/the_iron_hand#w9476occ2
+- **requested** ×1 (lines 145): blood_and_legacy/the_iron_hand#w400
+- **Protection** ×1 (lines 147) [variant of protection]: blood_and_legacy/the_iron_hand#w5012
+- **sarcasm** ×1 (lines 147): blood_and_legacy/the_iron_hand#w17593
+- **mission** ×6 (lines 149, 167, 255, 275, 277, 279): blood_and_legacy/the_iron_hand#w1106, blood_and_legacy/the_iron_hand#w1106occ2, blood_and_legacy/the_iron_hand#w1106occ3, blood_and_legacy/the_iron_hand#w1106occ4, blood_and_legacy/the_iron_hand#w1106occ5, blood_and_legacy/the_iron_hand#w1106occ6
+- **humanitarian assistance** ×1 (lines 149): blood_and_legacy/the_iron_hand#w17595
+- **potential threats** ×1 (lines 149): blood_and_legacy/the_iron_hand#w40occ3
+- **established order** ×1 (lines 149): blood_and_legacy/the_iron_hand#w941
+- **Unknown individuals** ×1 (lines 151): blood_and_legacy/the_iron_hand#w7771
+- **unauthorized magical capabilities** ×1 (lines 151): blood_and_legacy/the_iron_hand#w7873
+- **evaluation** ×1 (lines 151): blood_and_legacy/the_iron_hand#w9611
+- **processing** ×1 (lines 151): blood_and_legacy/the_iron_hand#w2074
+- **EXPANSION: Tran's Scythe Response** ×1 (lines 153): blood_and_legacy/the_iron_hand#w17524occ19
+- **crimson light** ×1 (lines 155): blood_and_legacy/the_iron_hand#w7797occ3
+- **ancient enchantments** ×1 (lines 155): blood_and_legacy/the_iron_hand#w821occ5
+- **language of oppression** ×1 (lines 155): blood_and_legacy/the_iron_hand#w645
+- **instinctive defiance** ×1 (lines 155): blood_and_legacy/the_iron_hand#w2332occ2
+- **crimson fire** ×1 (lines 155): blood_and_legacy/the_iron_hand#w7797occ4
+- **handle** ×1 (lines 155): blood_and_legacy/the_iron_hand#w7186
+- **concentrated starlight** ×1 (lines 155): blood_and_legacy/the_iron_hand#w1362
+- **Unauthorized?** ×1 (lines 157) [emphasis]: blood_and_legacy/the_iron_hand#w9513
+- **primal instincts** ×1 (lines 159): blood_and_legacy/the_iron_hand#w6939occ2
+- **farming tools** ×1 (lines 159): blood_and_legacy/the_iron_hand#w17202occ3
+- **challenge** ×3 (lines 163, 289, 357): blood_and_legacy/the_iron_hand#w4627, blood_and_legacy/the_iron_hand#w4627occ2, blood_and_legacy/the_iron_hand#w4627occ3
+- **cosmic nature** ×3 (lines 163, 217, 263): blood_and_legacy/the_iron_hand#w58occ8, blood_and_legacy/the_iron_hand#w58occ9, blood_and_legacy/the_iron_hand#w58occ12
+- **inner fire** ×2 (lines 163, 217): blood_and_legacy/the_iron_hand#w5954, blood_and_legacy/the_iron_hand#w5954occ2
+- **face** ×6 (lines 163, 193, 205, 307, 309, 363): blood_and_legacy/the_iron_hand#w625, blood_and_legacy/the_iron_hand#w625occ2, blood_and_legacy/the_iron_hand#w625occ3, blood_and_legacy/the_iron_hand#w625occ4, blood_and_legacy/the_iron_hand#w625occ5, blood_and_legacy/the_iron_hand#w625occ6
+- **captain** ×2 (lines 163, 269) [variant of Captain]: blood_and_legacy/the_iron_hand#w13670occ2, blood_and_legacy/the_iron_hand#w13670occ3
+- **mortal authority** ×1 (lines 163): blood_and_legacy/the_iron_hand#w3011
+- **if we decline** ×1 (lines 165): blood_and_legacy/the_iron_hand#w75occ3
+- **generous offer** ×1 (lines 165): blood_and_legacy/the_iron_hand#w10603
+- **personal courage** ×1 (lines 167): blood_and_legacy/the_iron_hand#w2107
+- **commitment** ×1 (lines 167): blood_and_legacy/the_iron_hand#w6507
+- **potential consequences** ×1 (lines 167): blood_and_legacy/the_iron_hand#w40occ4
+- **men** ×1 (lines 167): blood_and_legacy/the_iron_hand#w7768
+- **pommel** ×1 (lines 167): blood_and_legacy/the_iron_hand#w14296
+- **sword** ×1 (lines 167): blood_and_legacy/the_iron_hand#w11229
+- **ceremonial purposes** ×1 (lines 167): blood_and_legacy/the_iron_hand#w7458
+- **EXPANSION: Ulric's Knowledge Reveal** ×1 (lines 169): blood_and_legacy/the_iron_hand#w17524occ21
+- **Knowledge** ×2 (lines 169, 235) [capitalised mid-sentence, variant of knowledge]: blood_and_legacy/the_iron_hand#w3711, blood_and_legacy/the_iron_hand#w3711occ2
+- **jaw** ×1 (lines 171): blood_and_legacy/the_iron_hand#w8071
+- **responses** ×2 (lines 171, 273) [?]: blood_and_legacy/the_iron_hand#w4153, blood_and_legacy/the_iron_hand#w4153occ2
+- **scenarios** ×1 (lines 171): blood_and_legacy/the_iron_hand#w3244
+- **intelligence sources** ×1 (lines 171): blood_and_legacy/the_iron_hand#w2173occ4
+- **underestimated** ×2 (lines 171, 275): blood_and_legacy/the_iron_hand#w15447, blood_and_legacy/the_iron_hand#w15447occ2
+- **threat assessments** ×1 (lines 173): blood_and_legacy/the_iron_hand#w788
+- **real-time** ×1 (lines 173): blood_and_legacy/the_iron_hand#w2053
+- **redhead** ×1 (lines 173): blood_and_legacy/the_iron_hand#w17598
+- **probability of violence** ×1 (lines 173): blood_and_legacy/the_iron_hand#w85
+- **energy readings** ×1 (lines 173): blood_and_legacy/the_iron_hand#w375occ7
+- **young man** ×1 (lines 173): blood_and_legacy/the_iron_hand#w321occ2
+- **spiking** ×1 (lines 173): blood_and_legacy/the_iron_hand#w13066
+- **normal parameters** ×1 (lines 173): blood_and_legacy/the_iron_hand#w5638occ2
+- **anomalous signatures** ×1 (lines 173): blood_and_legacy/the_iron_hand#w8428
+- **isolated incidents** ×1 (lines 173): blood_and_legacy/the_iron_hand#w2157
+- **Solis Ranch** ×1 (lines 175) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17601
+- **Isla** ×8 (lines 175, 225, 227, 235, 293, 315, 327, 355) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w17249, blood_and_legacy/the_iron_hand#w17249occ2, blood_and_legacy/the_iron_hand#w17249occ3, blood_and_legacy/the_iron_hand#w17249occ4, blood_and_legacy/the_iron_hand#w17249occ5, blood_and_legacy/the_iron_hand#w17249occ6 …
+- **safe** ×1 (lines 175): blood_and_legacy/the_iron_hand#w2408
+- **Step forward** ×1 (lines 175): blood_and_legacy/the_iron_hand#w10946
+- **respect** ×2 (lines 175, 275): blood_and_legacy/the_iron_hand#w3905, blood_and_legacy/the_iron_hand#w3905occ2
+- **citizens** ×1 (lines 175): blood_and_legacy/the_iron_hand#w17414
+- **good standing** ×1 (lines 175): blood_and_legacy/the_iron_hand#w7277
+- **confrontation** ×3 (lines 179, 221, 289): blood_and_legacy/the_iron_hand#w3928, blood_and_legacy/the_iron_hand#w3928occ2, blood_and_legacy/the_iron_hand#w3928occ3
+- **Sundrift survivors** ×1 (lines 179): blood_and_legacy/the_iron_hand#w11361occ3
+- **connections** ×6 (lines 183, 267, 305, 309, 317, 323): blood_and_legacy/the_iron_hand#w7968, blood_and_legacy/the_iron_hand#w7968occ2, blood_and_legacy/the_iron_hand#w7968occ3, blood_and_legacy/the_iron_hand#w7968occ4, blood_and_legacy/the_iron_hand#w7968occ5, blood_and_legacy/the_iron_hand#w7968occ6
+- **information** ×5 (lines 185, 257, 259, 291, 295) [?, variant of Information]: blood_and_legacy/the_iron_hand#w1799, blood_and_legacy/the_iron_hand#w1799occ2, blood_and_legacy/the_iron_hand#w1799occ3, blood_and_legacy/the_iron_hand#w1799occ4, blood_and_legacy/the_iron_hand#w1799occ5
+- **steel** ×2 (lines 189, 235): blood_and_legacy/the_iron_hand#w8619occ2, blood_and_legacy/the_iron_hand#w8619occ3
+- **emotion** ×2 (lines 191, 251): blood_and_legacy/the_iron_hand#w5280, blood_and_legacy/the_iron_hand#w5280occ2
+- **Belden the farmer** ×1 (lines 195): blood_and_legacy/the_iron_hand#w17571occ2
+- **traders** ×1 (lines 195): blood_and_legacy/the_iron_hand#w7731
+- **true intentions** ×2 (lines 201, 273) [?]: blood_and_legacy/the_iron_hand#w923occ5, blood_and_legacy/the_iron_hand#w923occ7
+- **assumption** ×2 (lines 201, 239): blood_and_legacy/the_iron_hand#w6512, blood_and_legacy/the_iron_hand#w6512occ2
+- **benevolent authorities** ×2 (lines 201, 251): blood_and_legacy/the_iron_hand#w7518, blood_and_legacy/the_iron_hand#w7518occ2
+- **authorities** ×3 (lines 201, 211, 251): blood_and_legacy/the_iron_hand#w10865, blood_and_legacy/the_iron_hand#w10865occ2, blood_and_legacy/the_iron_hand#w10865occ3
+- **survival** ×8 (lines 201, 211, 221, 223, 239, 247, 271, 289): blood_and_legacy/the_iron_hand#w814, blood_and_legacy/the_iron_hand#w814occ2, blood_and_legacy/the_iron_hand#w814occ3, blood_and_legacy/the_iron_hand#w814occ4, blood_and_legacy/the_iron_hand#w814occ5, blood_and_legacy/the_iron_hand#w814occ6 …
+- **freedom** ×3 (lines 201, 203, 221): blood_and_legacy/the_iron_hand#w3413, blood_and_legacy/the_iron_hand#w3413occ2, blood_and_legacy/the_iron_hand#w3413occ3
+- **community's welfare** ×1 (lines 203): blood_and_legacy/the_iron_hand#w1967occ6
+- **practical needs** ×1 (lines 203): blood_and_legacy/the_iron_hand#w1487occ2
+- **needs** ×4 (lines 203, 221, 223, 239): blood_and_legacy/the_iron_hand#w3962, blood_and_legacy/the_iron_hand#w3962occ2, blood_and_legacy/the_iron_hand#w3962occ3, blood_and_legacy/the_iron_hand#w3962occ4
+- **philosophical considerations** ×1 (lines 203): blood_and_legacy/the_iron_hand#w1608
+- **dignity** ×2 (lines 203, 243): blood_and_legacy/the_iron_hand#w7885, blood_and_legacy/the_iron_hand#w7885occ2
+- **weathered face** ×2 (lines 205, 309): blood_and_legacy/the_iron_hand#w1396occ3, blood_and_legacy/the_iron_hand#w1396occ4
+- **leadership decisions** ×1 (lines 205): blood_and_legacy/the_iron_hand#w8020occ3
+- **life or death** ×1 (lines 205): blood_and_legacy/the_iron_hand#w452occ4
+- **judgment** ×1 (lines 205): blood_and_legacy/the_iron_hand#w5341
+- **resources** ×4 (lines 205, 211, 315): blood_and_legacy/the_iron_hand#w3222, blood_and_legacy/the_iron_hand#w3222occ2, blood_and_legacy/the_iron_hand#w3222occ3, blood_and_legacy/the_iron_hand#w3222occ4
+- **warrior's instincts** ×1 (lines 207): blood_and_legacy/the_iron_hand#w4326
+- **defending** ×1 (lines 207): blood_and_legacy/the_iron_hand#w2946
+- **various threats** ×1 (lines 207): blood_and_legacy/the_iron_hand#w1343
+- **control** ×3 (lines 207, 213, 219): blood_and_legacy/the_iron_hand#w687, blood_and_legacy/the_iron_hand#w687occ2, blood_and_legacy/the_iron_hand#w687occ3
+- **Joriic** ×1 (lines 209): blood_and_legacy/the_iron_hand#w17508occ3
+- **wider world** ×1 (lines 209): blood_and_legacy/the_iron_hand#w7852
+- **reputation** ×1 (lines 209): blood_and_legacy/the_iron_hand#w7733
+- **methods** ×1 (lines 209): blood_and_legacy/the_iron_hand#w5122
+- **experimentation** ×2 (lines 211, 219): blood_and_legacy/the_iron_hand#w17615, blood_and_legacy/the_iron_hand#w17615occ2
+- **interrogation** ×1 (lines 211): blood_and_legacy/the_iron_hand#w17616
+- **torture** ×1 (lines 211): blood_and_legacy/the_iron_hand#w5159
+- **magical beings** ×1 (lines 213): blood_and_legacy/the_iron_hand#w374occ9
+- **study** ×2 (lines 213, 231): blood_and_legacy/the_iron_hand#w6234, blood_and_legacy/the_iron_hand#w6234occ2
+- **fundamental right** ×1 (lines 215): blood_and_legacy/the_iron_hand#w755occ5
+- **conscious beings** ×2 (lines 215, 251): blood_and_legacy/the_iron_hand#w2317occ4, blood_and_legacy/the_iron_hand#w2317occ5
+- **healing power** ×1 (lines 215): blood_and_legacy/the_iron_hand#w417occ4
+- **service** ×1 (lines 215): blood_and_legacy/the_iron_hand#w6445
+- **sacrifice** ×1 (lines 215): blood_and_legacy/the_iron_hand#w2895
+- **phoenix blood** ×1 (lines 217): blood_and_legacy/the_iron_hand#w17355
+- **laboratories** ×1 (lines 219): blood_and_legacy/the_iron_hand#w7952
+- **interrogation chambers** ×1 (lines 219): blood_and_legacy/the_iron_hand#w17616occ2
+- **binary choice** ×1 (lines 221): blood_and_legacy/the_iron_hand#w4971
+- **acceptance** ×2 (lines 221, 283): blood_and_legacy/the_iron_hand#w4797, blood_and_legacy/the_iron_hand#w4797occ2
+- **refusal** ×1 (lines 221): blood_and_legacy/the_iron_hand#w3652
+- **intention** ×3 (lines 221, 251, 343): blood_and_legacy/the_iron_hand#w582, blood_and_legacy/the_iron_hand#w582occ2, blood_and_legacy/the_iron_hand#w582occ3
+- **consequence** ×2 (lines 221, 239): blood_and_legacy/the_iron_hand#w2626, blood_and_legacy/the_iron_hand#w2626occ2
+- **local politics** ×1 (lines 223): blood_and_legacy/the_iron_hand#w5624
+- **immediate survival needs** ×1 (lines 223): blood_and_legacy/the_iron_hand#w888occ8
+- **EXPANSION: Isla's Bargaining** ×1 (lines 225): blood_and_legacy/the_iron_hand#w17524occ25
+- **separation** ×8 (lines 227, 267, 307, 323, 327, 357, 367, 369): blood_and_legacy/the_iron_hand#w6008, blood_and_legacy/the_iron_hand#w6008occ2, blood_and_legacy/the_iron_hand#w6008occ3, blood_and_legacy/the_iron_hand#w6008occ4, blood_and_legacy/the_iron_hand#w6008occ5, blood_and_legacy/the_iron_hand#w6008occ6 …
+- **scholar's confidence** ×1 (lines 227): blood_and_legacy/the_iron_hand#w12528
+- **tome** ×3 (lines 227, 231, 295): blood_and_legacy/the_iron_hand#w14761, blood_and_legacy/the_iron_hand#w14761occ2, blood_and_legacy/the_iron_hand#w14761occ3
+- **inner light** ×1 (lines 227): blood_and_legacy/the_iron_hand#w5954occ3
+- **value** ×1 (lines 229): blood_and_legacy/the_iron_hand#w3918
+- **archive access** ×1 (lines 229): blood_and_legacy/the_iron_hand#w8280
+- **scanner readings** ×1 (lines 231): blood_and_legacy/the_iron_hand#w12575occ4
+- **superiors** ×1 (lines 231): blood_and_legacy/the_iron_hand#w9660
+- **smile** ×1 (lines 235): blood_and_legacy/the_iron_hand#w3957
+- **winter steel** ×1 (lines 235): blood_and_legacy/the_iron_hand#w5333occ2
+- **researchers** ×1 (lines 235): blood_and_legacy/the_iron_hand#w17627
+- **group's survival** ×1 (lines 239): blood_and_legacy/the_iron_hand#w606occ4
+- **staying together** ×1 (lines 239): blood_and_legacy/the_iron_hand#w5752
+- **expanded consciousness** ×1 (lines 239): blood_and_legacy/the_iron_hand#w2483occ4
+- **flows** ×1 (lines 239): blood_and_legacy/the_iron_hand#w358
+- **probability** ×1 (lines 239): blood_and_legacy/the_iron_hand#w85occ2
+- **choices** ×2 (lines 239, 289): blood_and_legacy/the_iron_hand#w1699, blood_and_legacy/the_iron_hand#w1699occ2
+- **calm confidence** ×1 (lines 241): blood_and_legacy/the_iron_hand#w3914
+- **awakened intuition** ×1 (lines 241): blood_and_legacy/the_iron_hand#w3114occ8
+- **strategic thinking** ×1 (lines 241): blood_and_legacy/the_iron_hand#w3068
+- **Captain Ulric** ×2 (lines 243, 359) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w11015occ4, blood_and_legacy/the_iron_hand#w11015occ7
+- **respectful acknowledgment** ×1 (lines 243): blood_and_legacy/the_iron_hand#w4371
+- **acknowledgment** ×2 (lines 243, 287): blood_and_legacy/the_iron_hand#w334, blood_and_legacy/the_iron_hand#w334occ2
+- **awakening status** ×1 (lines 243): blood_and_legacy/the_iron_hand#w6039occ8
+- **announcement** ×1 (lines 245): blood_and_legacy/the_iron_hand#w2065
+- **shock** ×2 (lines 245, 253): blood_and_legacy/the_iron_hand#w482, blood_and_legacy/the_iron_hand#w482occ2
+- **concern** ×2 (lines 245, 263): blood_and_legacy/the_iron_hand#w3729, blood_and_legacy/the_iron_hand#w3729occ2
+- **neighbor** ×1 (lines 245): blood_and_legacy/the_iron_hand#w17629
+- **sister** ×1 (lines 245): blood_and_legacy/the_iron_hand#w14475
+- **shared awakening** ×2 (lines 245, 325): blood_and_legacy/the_iron_hand#w509, blood_and_legacy/the_iron_hand#w509occ4
+- **mutual recognition** ×2 (lines 245, 325): blood_and_legacy/the_iron_hand#w4215, blood_and_legacy/the_iron_hand#w4215occ3
+- **scales** ×2 (lines 247, 325): blood_and_legacy/the_iron_hand#w3225, blood_and_legacy/the_iron_hand#w3225occ2
+- **individual survival** ×1 (lines 247): blood_and_legacy/the_iron_hand#w1336occ2
+- **cosmic perspective** ×1 (lines 247): blood_and_legacy/the_iron_hand#w58occ11
+- **complex deception** ×1 (lines 249): blood_and_legacy/the_iron_hand#w1313occ4
+- **escape** ×5 (lines 249, 261, 269, 283, 287): blood_and_legacy/the_iron_hand#w3329occ2, blood_and_legacy/the_iron_hand#w3329occ4, blood_and_legacy/the_iron_hand#w3329occ5, blood_and_legacy/the_iron_hand#w3329occ6, blood_and_legacy/the_iron_hand#w3329occ7
+- **cooperation** ×4 (lines 249, 251, 271, 273): blood_and_legacy/the_iron_hand#w931, blood_and_legacy/the_iron_hand#w931occ2, blood_and_legacy/the_iron_hand#w931occ3, blood_and_legacy/the_iron_hand#w931occ4
+- **perceptual abilities** ×1 (lines 249): blood_and_legacy/the_iron_hand#w17630
+- **multiple levels of reality** ×1 (lines 249): blood_and_legacy/the_iron_hand#w1860occ7
+- **aspects** ×4 (lines 249, 277, 291, 307): blood_and_legacy/the_iron_hand#w3153, blood_and_legacy/the_iron_hand#w3153occ2, blood_and_legacy/the_iron_hand#w3153occ3, blood_and_legacy/the_iron_hand#w3153occ4
+- **descent** ×2 (lines 251, 269): blood_and_legacy/the_iron_hand#w1682, blood_and_legacy/the_iron_hand#w1682occ2
+- **Iron Guard's position** ×1 (lines 251): blood_and_legacy/the_iron_hand#w16741occ5
+- **performance** ×3 (lines 251, 259, 273): blood_and_legacy/the_iron_hand#w3371, blood_and_legacy/the_iron_hand#w3371occ2, blood_and_legacy/the_iron_hand#w3371occ3
+- **traumatized refugee** ×1 (lines 251): blood_and_legacy/the_iron_hand#w2406
+- **acting skills** ×1 (lines 251): blood_and_legacy/the_iron_hand#w8946
+- **subtle currents** ×1 (lines 251): blood_and_legacy/the_iron_hand#w1451occ4
+- **intelligence operatives** ×1 (lines 251): blood_and_legacy/the_iron_hand#w2173occ7
+- **genuine** ×2 (lines 251, 273): blood_and_legacy/the_iron_hand#w2435, blood_and_legacy/the_iron_hand#w2435occ2
+- **impossible events** ×1 (lines 253): blood_and_legacy/the_iron_hand#w802occ5
+- **nowhere** ×1 (lines 253): blood_and_legacy/the_iron_hand#w6064
+- **capture** ×4 (lines 255, 259, 275, 277) [?]: blood_and_legacy/the_iron_hand#w8815, blood_and_legacy/the_iron_hand#w8815occ2, blood_and_legacy/the_iron_hand#w8815occ3, blood_and_legacy/the_iron_hand#w8815occ4
+- **unusual abilities** ×1 (lines 255) [?]: blood_and_legacy/the_iron_hand#w1847occ4
+- **real magic** ×1 (lines 257) [?]: blood_and_legacy/the_iron_hand#w2053occ2
+- **escape plan** ×1 (lines 259) [?]: blood_and_legacy/the_iron_hand#w3329occ3
+- **awakened awareness** ×1 (lines 259) [?]: blood_and_legacy/the_iron_hand#w3114occ11
+- **bonds** ×5 (lines 267, 305, 307, 317, 325): blood_and_legacy/the_iron_hand#w2533, blood_and_legacy/the_iron_hand#w2533occ2, blood_and_legacy/the_iron_hand#w2533occ3, blood_and_legacy/the_iron_hand#w2533occ4, blood_and_legacy/the_iron_hand#w2533occ5
+- **departure** ×2 (lines 269, 309): blood_and_legacy/the_iron_hand#w3522, blood_and_legacy/the_iron_hand#w3522occ2
+- **controlled chaos** ×1 (lines 269) [?]: blood_and_legacy/the_iron_hand#w3197occ2
+- **community's descent** ×1 (lines 269) [?]: blood_and_legacy/the_iron_hand#w1967occ10
+- **Ulric's position** ×1 (lines 269) [?]: blood_and_legacy/the_iron_hand#w17574occ23
+- **military commander** ×1 (lines 271) [?]: blood_and_legacy/the_iron_hand#w3049occ7
+- **intelligence professional** ×1 (lines 271) [?]: blood_and_legacy/the_iron_hand#w2173occ8
+- **read situations** ×1 (lines 271) [?]: blood_and_legacy/the_iron_hand#w149occ4
+- **trained instincts** ×1 (lines 273) [?]: blood_and_legacy/the_iron_hand#w5935occ2
+- **stated objectives** ×1 (lines 273) [?]: blood_and_legacy/the_iron_hand#w4010
+- **positioning** ×1 (lines 273) [?]: blood_and_legacy/the_iron_hand#w4009
+- **eye contact** ×1 (lines 273) [?]: blood_and_legacy/the_iron_hand#w2211occ2
+- **communication** ×1 (lines 273) [?]: blood_and_legacy/the_iron_hand#w996
+- **absence** ×1 (lines 275) [?]: blood_and_legacy/the_iron_hand#w1703
+- **order pursuit** ×1 (lines 277) [?]: blood_and_legacy/the_iron_hand#w3229occ2
+- **track down** ×1 (lines 277) [?]: blood_and_legacy/the_iron_hand#w7256
+- **search and seizure operations** ×1 (lines 277) [?]: blood_and_legacy/the_iron_hand#w6125
+- **Stand down** ×1 (lines 279) [?]: blood_and_legacy/the_iron_hand#w3591
+- **Secure the perimeter** ×1 (lines 279) [?]: blood_and_legacy/the_iron_hand#w4574
+- **original mission** ×1 (lines 279) [?]: blood_and_legacy/the_iron_hand#w2227
+- **established authority** ×4 (lines 281, 287, 327, 345): blood_and_legacy/the_iron_hand#w941occ2, blood_and_legacy/the_iron_hand#w941occ3, blood_and_legacy/the_iron_hand#w941occ5, blood_and_legacy/the_iron_hand#w941occ6
+- **humanitarian responsibilities** ×1 (lines 281) [?]: blood_and_legacy/the_iron_hand#w17595occ3
+- **Ironspire's awareness** ×1 (lines 283) [?]: blood_and_legacy/the_iron_hand#w2635occ16
+- **warning** ×1 (lines 287): blood_and_legacy/the_iron_hand#w1410
+- **awakened individuals** ×1 (lines 287): blood_and_legacy/the_iron_hand#w3114occ13
+- **complex relationships** ×1 (lines 289): blood_and_legacy/the_iron_hand#w1313occ5
+- **non-magical communities** ×1 (lines 289): blood_and_legacy/the_iron_hand#w1850occ2
+- **future development** ×1 (lines 289): blood_and_legacy/the_iron_hand#w2638occ4
+- **pressure** ×1 (lines 291): blood_and_legacy/the_iron_hand#w527
+- **incomplete information** ×1 (lines 291): blood_and_legacy/the_iron_hand#w3836
+- **cosmic awareness** ×1 (lines 291): blood_and_legacy/the_iron_hand#w58occ14
+- **marked individuals** ×1 (lines 291): blood_and_legacy/the_iron_hand#w2125occ3
+- **libraries** ×1 (lines 293): blood_and_legacy/the_iron_hand#w4683
+- **records** ×1 (lines 293): blood_and_legacy/the_iron_hand#w4391
+- **Information** ×1 (lines 293) [variant of information]: blood_and_legacy/the_iron_hand#w8276
+- **passages** ×1 (lines 295): blood_and_legacy/the_iron_hand#w2737
+- **insights** ×2 (lines 295): blood_and_legacy/the_iron_hand#w6269, blood_and_legacy/the_iron_hand#w6269occ2
+- **cosmologies** ×1 (lines 295): blood_and_legacy/the_iron_hand#w17481
+- **conflicts** ×1 (lines 295): blood_and_legacy/the_iron_hand#w2637
+- **eons** ×4 (lines 295, 307, 325, 349): blood_and_legacy/the_iron_hand#w3137, blood_and_legacy/the_iron_hand#w3137occ2, blood_and_legacy/the_iron_hand#w3137occ3, blood_and_legacy/the_iron_hand#w3137occ4
+- **repositories** ×1 (lines 295): blood_and_legacy/the_iron_hand#w17436
+- **necessity** ×2 (lines 297, 309): blood_and_legacy/the_iron_hand#w936, blood_and_legacy/the_iron_hand#w936occ2
+- **calling** ×1 (lines 297): blood_and_legacy/the_iron_hand#w3447
+- **Something** ×2 (lines 297, 301) [variant of something]: blood_and_legacy/the_iron_hand#w392, blood_and_legacy/the_iron_hand#w392occ2
+- **important** ×1 (lines 297): blood_and_legacy/the_iron_hand#w4104
+- **support** ×3 (lines 299, 309, 357): blood_and_legacy/the_iron_hand#w2349, blood_and_legacy/the_iron_hand#w2349occ2, blood_and_legacy/the_iron_hand#w2349occ3
+- **cosmic authority** ×1 (lines 299): blood_and_legacy/the_iron_hand#w58occ16
+- **obligations** ×1 (lines 299): blood_and_legacy/the_iron_hand#w17647
+- **influence** ×1 (lines 299): blood_and_legacy/the_iron_hand#w5435
+- **old paths** ×1 (lines 301): blood_and_legacy/the_iron_hand#w2286occ2
+- **vast consciousness** ×1 (lines 303): blood_and_legacy/the_iron_hand#w2181occ5
+- **human civilization** ×2 (lines 303, 331): blood_and_legacy/the_iron_hand#w5447occ3, blood_and_legacy/the_iron_hand#w5447occ5
+- **dormant** ×2 (lines 303, 345): blood_and_legacy/the_iron_hand#w7394, blood_and_legacy/the_iron_hand#w7394occ2
+- **brotherhood** ×1 (lines 305): blood_and_legacy/the_iron_hand#w9025
+- **individual awakenings** ×1 (lines 307): blood_and_legacy/the_iron_hand#w1336occ5
+- **larger transformation** ×1 (lines 307): blood_and_legacy/the_iron_hand#w1452
+- **combined presence** ×1 (lines 307): blood_and_legacy/the_iron_hand#w3134occ2
+- **full potential** ×1 (lines 307): blood_and_legacy/the_iron_hand#w1819occ3
+- **partnerships** ×1 (lines 307): blood_and_legacy/the_iron_hand#w6757
+- **alliances** ×1 (lines 307): blood_and_legacy/the_iron_hand#w4456
+- **unpredictable nature** ×1 (lines 309): blood_and_legacy/the_iron_hand#w3527
+- **strength** ×2 (lines 309, 363): blood_and_legacy/the_iron_hand#w167, blood_and_legacy/the_iron_hand#w167occ2
+- **Watch over** ×1 (lines 311): blood_and_legacy/the_iron_hand#w5464
+- **each other** ×1 (lines 311): blood_and_legacy/the_iron_hand#w198
+- **Power** ×1 (lines 311) [variant of power]: blood_and_legacy/the_iron_hand#w6711
+- **draws** ×1 (lines 311): blood_and_legacy/the_iron_hand#w11656
+- **friendly** ×1 (lines 311): blood_and_legacy/the_iron_hand#w11228
+- **dangers** ×2 (lines 313, 315): blood_and_legacy/the_iron_hand#w17276, blood_and_legacy/the_iron_hand#w17276occ2
+- **established patterns** ×1 (lines 313): blood_and_legacy/the_iron_hand#w941occ4
+- **frequencies** ×2 (lines 319, 357): blood_and_legacy/the_iron_hand#w113, blood_and_legacy/the_iron_hand#w113occ2
+- **mortal consciousness** ×1 (lines 321): blood_and_legacy/the_iron_hand#w3011occ2
+- **prophecy** ×3 (lines 325, 365, 367): blood_and_legacy/the_iron_hand#w9708, blood_and_legacy/the_iron_hand#w9708occ2, blood_and_legacy/the_iron_hand#w9708occ3
+- **Environmental Response to Separation** ×1 (lines 329): blood_and_legacy/the_iron_hand#w5671
+- **ancient patterns** ×1 (lines 331): blood_and_legacy/the_iron_hand#w821occ8
+- **morning sun** ×1 (lines 355): blood_and_legacy/the_iron_hand#w1671occ6
+- **crystalline quality** ×1 (lines 355): blood_and_legacy/the_iron_hand#w36occ4
+- **technological surfaces** ×1 (lines 355): blood_and_legacy/the_iron_hand#w3007occ3
+- **ancient symbols** ×1 (lines 355): blood_and_legacy/the_iron_hand#w821occ10
+- **galaxy** ×2 (lines 363, 367): blood_and_legacy/the_iron_hand#w5508, blood_and_legacy/the_iron_hand#w5508occ2
+- **Herald** ×1 (lines 365) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w15460occ2
+- **Protocol** ×2 (lines 365) [capitalised mid-sentence]: blood_and_legacy/the_iron_hand#w15080, blood_and_legacy/the_iron_hand#w15080occ2
+- **humanity** ×2 (lines 367): blood_and_legacy/the_iron_hand#w7416, blood_and_legacy/the_iron_hand#w7416occ2
+- **cosmic game** ×1 (lines 369): blood_and_legacy/the_iron_hand#w58occ26
+- **board** ×1 (lines 369): blood_and_legacy/the_iron_hand#w4303
+- **crucible** ×1 (lines 369): blood_and_legacy/the_iron_hand#w9437
+- **destination** ×1 (lines 371): blood_and_legacy/the_iron_hand#w5795
+- **cosmic inheritance** ×1 (lines 371): blood_and_legacy/the_iron_hand#w58occ27
+- **species** ×1 (lines 371): blood_and_legacy/the_iron_hand#w1944
+- **universe** ×1 (lines 371): blood_and_legacy/the_iron_hand#w3472
+- **love** ×1 (lines 371): blood_and_legacy/the_iron_hand#w6068
+- **faith** ×1 (lines 373): blood_and_legacy/the_iron_hand#w2257
+- **end of chapter 063-the iron hand** ×1 (lines 375): blood_and_legacy/the_iron_hand#w1091
+
+## Not found in the cited line (kept for review)
+
+- L8: the unnatural shadow | ?
+- L8: Nibiru's approach | ?
+- L20: crown of silver light | ?
+- L28: choices | ?
+- L30: obligations | ?
+- L50: aspects
+- L77: swore
+- L81: crown
+- L81: safety
+- L81: numbers
+- L81: group
+- L81: takes
+- L81: us
+- L83: take
+- L95: movement in formation | ?
+- L103: trouble | ?
+- L103: leadership | ?
+- L103: decades | ?
+- L103: ridge's highest point | ?
+- L103: valley | ?
+- L103: eyes | ?
+- L103: landscapes | ?
+- L103: opportunity | ?
+- L103: danger | ?
+- L113: EXPANSION: Joriic Longbow's Perspective | ?
+- L123: Iron Guard | ?
+- L127: EXPANSION: Ulric's Arrival Description | ?
+- L137: systems
+- L143: EXPANSION: Keen's Deception Preparation
+- L137: help
+- L157: vibration
+- L159: tension
+- L159: gathered survivors
+- L159: threats
+- L161: demand
+- L161: tension
+- L161: gathered survivors
+- L161: Thang
+- L161: cosmic nature
+- L161: confidence
+- L161: threats
+- L161: mortal authority
+- L163: response
+- L165: hostile combatants
+- L165: dealt with accordingly
+- L177: EXPANSION: Ulric's Knowledge Reveal
+- L191: Garric
+- L191: Thalia
+- L199: 
+- L201: Ironspire
+- L205: Garric
+- L215: Viên
+- L215: blood
+- L215: struggles
+- L215: oppression
+- L243: cooperation
+- L239: destinies
+- L249: existence
+- L251: perception
+- L251: manipulation
+- L261: ancient geometric channels | ?
+- L265: awakening | ?
+- L277: deploy forces | ?
+- L239: tend to the wounded | ?
+- L293: tome
+- L297: Ironspire
+- L299: position
+- L305: partnerships
+- L305: alliances
+- L305: struggles
+- L305: challenges
+- L307: struggles
+- L319: cosmic forces
+- L323: cosmic forces
+- L325: cosmic forces
+- L343: geometric channels
+- L351: geometric channels
+- L361: cosmic forces
+- L369: mortality

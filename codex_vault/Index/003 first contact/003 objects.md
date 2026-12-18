@@ -1,0 +1,487 @@
+---
+chapter_number: '003'
+chapter: book_of_genesis/first_contact
+index_kind: objects
+source: book_01_book_of_genesis/003_first_contact.md
+source_sha256: 8da065dbf77ff91fded1430907d7319d841dbf2d8f42a7cf208bc84b52e976d4
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · book_of_genesis/first_contact
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **because** ×3 (lines 4, 100): book_of_genesis/first_contact#w1686, book_of_genesis/first_contact#w1686occ2, book_of_genesis/first_contact#w1686occ3
+- **physical time** ×1 (lines 4): book_of_genesis/first_contact#w192
+- **time** ×10 (lines 4, 46, 59, 67, 80, 93, 142, 159, 170, 176): book_of_genesis/first_contact#w328, L46, book_of_genesis/first_contact#w328occ2, L67, L80, L93 …
+- **felt** ×4 (lines 4, 6, 30, 170): book_of_genesis/first_contact#w1077, book_of_genesis/first_contact#w1077occ2, book_of_genesis/first_contact#w1077occ3, book_of_genesis/first_contact#w1077occ4
+- **ethereal existence** ×2 (lines 4, 34): book_of_genesis/first_contact#w191, book_of_genesis/first_contact#w191occ2
+- **but** ×12 (lines 4, 30, 48, 55, 69, 108, 120, 128, 130, 149, 164, 176) [variant of But]: book_of_genesis/first_contact#w55, book_of_genesis/first_contact#w55occ2, L48, book_of_genesis/first_contact#w55occ3, L69, book_of_genesis/first_contact#w55occ4 …
+- **weight** ×2 (lines 4, 170): book_of_genesis/first_contact#w343, book_of_genesis/first_contact#w343occ2
+- **tried** ×2 (lines 4, 85): book_of_genesis/first_contact#w1324, book_of_genesis/first_contact#w1324occ2
+- **darkness** ×4 (lines 4, 6, 26, 36): book_of_genesis/first_contact#w1694, book_of_genesis/first_contact#w1694occ2, book_of_genesis/first_contact#w1694occ3, book_of_genesis/first_contact#w1694occ4
+- **light** ×5 (lines 6, 10, 46, 48, 53): book_of_genesis/first_contact#w1136, book_of_genesis/first_contact#w1136occ2, L46, L48, book_of_genesis/first_contact#w1136occ3
+- **dark** ×1 (lines 6): book_of_genesis/first_contact#w1698
+- **dimensional frequencies** ×1 (lines 6): book_of_genesis/first_contact#w95
+- **consciousness** ×9 (lines 6, 22, 30, 32, 34, 53, 122, 170): book_of_genesis/first_contact#w30, book_of_genesis/first_contact#w30occ2, book_of_genesis/first_contact#w30occ3, book_of_genesis/first_contact#w30occ4, book_of_genesis/first_contact#w30occ5, book_of_genesis/first_contact#w30occ6 …
+- **But** ×8 (lines 6, 12, 20, 24, 85, 108, 116, 170) [variant of but]: book_of_genesis/first_contact#w285, book_of_genesis/first_contact#w285occ2, book_of_genesis/first_contact#w285occ3, book_of_genesis/first_contact#w285occ4, book_of_genesis/first_contact#w285occ5, book_of_genesis/first_contact#w285occ6 …
+- **absence** ×1 (lines 6): book_of_genesis/first_contact#w1703
+- **new eyes** ×2 (lines 6, 178): book_of_genesis/first_contact#w523, book_of_genesis/first_contact#w523occ4
+- **made** ×6 (lines 6, 12, 36, 55, 151): book_of_genesis/first_contact#w393, book_of_genesis/first_contact#w393occ2, book_of_genesis/first_contact#w393occ3, book_of_genesis/first_contact#w393occ4, book_of_genesis/first_contact#w393occ5, book_of_genesis/first_contact#w393occ6
+- **ocean sounds** ×1 (lines 6): book_of_genesis/first_contact#w1255
+- **distant tree line** ×1 (lines 6): book_of_genesis/first_contact#w1707
+- **tree line** ×6 (lines 6, 36, 53, 72, 85, 147): book_of_genesis/first_contact#w1371, book_of_genesis/first_contact#w1371occ2, book_of_genesis/first_contact#w1371occ3, book_of_genesis/first_contact#w1371occ4, book_of_genesis/first_contact#w1371occ5, book_of_genesis/first_contact#w1371occ6
+- **Giants** ×15 (lines 8, 12, 16, 36, 47, 48, 55, 81, 82, 95, 134, 143, 147, 161, 164) [capitalised mid-sentence]: book_of_genesis/first_contact#w1378, book_of_genesis/first_contact#w1378occ2, book_of_genesis/first_contact#w1378occ3, book_of_genesis/first_contact#w1378occ4, L47, L48 …
+- **Torhh** ×16 (lines 8, 55, 94, 95, 102, 108, 110, 122, 124, 143, 144, 147, 149, 160, 166) [capitalised mid-sentence]: book_of_genesis/first_contact#w1711, book_of_genesis/first_contact#w1711occ2, L94, L95, book_of_genesis/first_contact#w1711occ3, book_of_genesis/first_contact#w1711occ4 …
+- **jade-green** ×1 (lines 8): book_of_genesis/first_contact#w1384
+- **green** ×4 (lines 8, 94, 102, 147): book_of_genesis/first_contact#w1119, L94, book_of_genesis/first_contact#w1119occ2, book_of_genesis/first_contact#w1119occ3
+- **curiosity** ×2 (lines 8, 20) [variant of Curiosity]: book_of_genesis/first_contact#w906, book_of_genesis/first_contact#w906occ2
+- **retreated** ×5 (lines 8, 34, 55, 85, 124): book_of_genesis/first_contact#w546, book_of_genesis/first_contact#w546occ2, book_of_genesis/first_contact#w546occ3, book_of_genesis/first_contact#w546occ4, book_of_genesis/first_contact#w546occ5
+- **forest** ×7 (lines 8, 55, 102, 124, 147): book_of_genesis/first_contact#w1413, book_of_genesis/first_contact#w1413occ2, book_of_genesis/first_contact#w1413occ3, book_of_genesis/first_contact#w1413occ4, book_of_genesis/first_contact#w1413occ5, book_of_genesis/first_contact#w1413occ6 …
+- **Senareth** ×22 (lines 8, 20, 22, 24, 28, 30, 32, 36, 38, 47, 53, 94, 126, 130, 143, 149, 160, 161, 166, 170, 176, 178) [capitalised mid-sentence]: book_of_genesis/first_contact#w1097occ2, book_of_genesis/first_contact#w1097occ3, book_of_genesis/first_contact#w1097occ4, book_of_genesis/first_contact#w1097occ5, book_of_genesis/first_contact#w1097occ6, book_of_genesis/first_contact#w1097occ7 …
+- **massive** ×3 (lines 8, 102, 110): book_of_genesis/first_contact#w420, book_of_genesis/first_contact#w420occ4, book_of_genesis/first_contact#w420occ5
+- **trees** ×1 (lines 8) [variant of Trees]: book_of_genesis/first_contact#w1714
+- **came** ×5 (lines 8, 98, 114, 174, 180): book_of_genesis/first_contact#w849, book_of_genesis/first_contact#w849occ2, book_of_genesis/first_contact#w849occ3, book_of_genesis/first_contact#w849occ4, book_of_genesis/first_contact#w849occ5
+- **earth** ×1 (lines 8) [variant of Earth, also a Codex name: location Earth]: book_of_genesis/first_contact#w1717
+- **Nephoretti** ×14 (lines 10, 20, 22, 34, 48, 53, 57, 95, 126, 161, 164, 166, 178) [capitalised mid-sentence]: book_of_genesis/first_contact#w688, book_of_genesis/first_contact#w688occ2, book_of_genesis/first_contact#w688occ3, book_of_genesis/first_contact#w688occ4, L48, book_of_genesis/first_contact#w688occ5 …
+- **beach** ×10 (lines 10, 45, 49, 59, 66, 79, 92, 141, 149, 158): book_of_genesis/first_contact#w1342, L45, L49, book_of_genesis/first_contact#w1342occ2, L66, L79 …
+- **bioluminescent skin** ×1 (lines 10): book_of_genesis/first_contact#w1720
+- **starshine** ×1 (lines 10): book_of_genesis/first_contact#w1721
+- **They** ×20 (lines 10, 14, 18, 30, 32, 55, 85, 102, 106, 118, 122, 128, 130, 147, 151, 164, 180): book_of_genesis/first_contact#w257, book_of_genesis/first_contact#w257occ2, book_of_genesis/first_contact#w257occ3, book_of_genesis/first_contact#w257occ4, book_of_genesis/first_contact#w257occ5, book_of_genesis/first_contact#w257occ6 …
+- **blues** ×1 (lines 10): book_of_genesis/first_contact#w1724
+- **greens** ×1 (lines 10): book_of_genesis/first_contact#w1725
+- **purples** ×1 (lines 10): book_of_genesis/first_contact#w1726
+- **residual vrill-energy** ×1 (lines 10): book_of_genesis/first_contact#w1261
+- **vrill** ×2 (lines 10, 128): book_of_genesis/first_contact#w92, book_of_genesis/first_contact#w92occ4
+- **manifestation** ×2 (lines 10, 116): book_of_genesis/first_contact#w751, book_of_genesis/first_contact#w751occ2
+- **visible radiance** ×1 (lines 10): book_of_genesis/first_contact#w1552
+- **living auroras** ×1 (lines 10): book_of_genesis/first_contact#w470
+- **scattered** ×3 (lines 10, 85, 120): book_of_genesis/first_contact#w783, book_of_genesis/first_contact#w783occ2, book_of_genesis/first_contact#w783occ3
+- **sand** ×7 (lines 10, 18, 34, 102, 144, 149): book_of_genesis/first_contact#w1312, book_of_genesis/first_contact#w1312occ2, book_of_genesis/first_contact#w1312occ3, book_of_genesis/first_contact#w1312occ4, L144, book_of_genesis/first_contact#w1312occ5 …
+- **Targets** ×1 (lines 12): book_of_genesis/first_contact#w1732
+- **shelter** ×1 (lines 14) [variant of Shelter]: book_of_genesis/first_contact#w1734
+- **Vairis** ×6 (lines 14, 47, 53, 59, 94, 132) [capitalised mid-sentence]: book_of_genesis/first_contact#w1486, L47, book_of_genesis/first_contact#w1486occ2, book_of_genesis/first_contact#w1486occ3, L94, book_of_genesis/first_contact#w1486occ4
+- **practical nature** ×1 (lines 14): book_of_genesis/first_contact#w1487
+- **exhaustion** ×1 (lines 14): book_of_genesis/first_contact#w1736
+- **afternoon** ×3 (lines 14, 142, 149): book_of_genesis/first_contact#w1738, L142, book_of_genesis/first_contact#w1738occ2
+- **new body** ×1 (lines 14): book_of_genesis/first_contact#w523occ2
+- **arms** ×2 (lines 14, 72): book_of_genesis/first_contact#w1221, book_of_genesis/first_contact#w1221occ2
+- **knees** ×1 (lines 14): book_of_genesis/first_contact#w1742
+- **warmth** ×2 (lines 14, 34): book_of_genesis/first_contact#w1744, book_of_genesis/first_contact#w1744occ2
+- **Shelter** ×1 (lines 16) [variant of shelter]: book_of_genesis/first_contact#w1749
+- **Elyraen** ×12 (lines 16, 28, 30, 47, 53, 68, 69, 72, 94, 128, 160, 166) [capitalised mid-sentence]: book_of_genesis/first_contact#w1352, book_of_genesis/first_contact#w1352occ2, book_of_genesis/first_contact#w1352occ3, L47, book_of_genesis/first_contact#w1352occ4, L68 …
+- **still** ×4 (lines 16, 18, 85, 102): book_of_genesis/first_contact#w428, book_of_genesis/first_contact#w428occ2, book_of_genesis/first_contact#w428occ3, book_of_genesis/first_contact#w428occ4
+- **focused** ×2 (lines 16, 118): book_of_genesis/first_contact#w404, book_of_genesis/first_contact#w404occ3
+- **territorial markers** ×1 (lines 16): book_of_genesis/first_contact#w505
+- **yet** ×2 (lines 16, 124): book_of_genesis/first_contact#w557, book_of_genesis/first_contact#w557occ2
+- **structures** ×1 (lines 16): book_of_genesis/first_contact#w779
+- **land** ×2 (lines 16, 18): book_of_genesis/first_contact#w460, book_of_genesis/first_contact#w460occ2
+- **already** ×5 (lines 18, 100, 130, 132): book_of_genesis/first_contact#w858, book_of_genesis/first_contact#w858occ2, book_of_genesis/first_contact#w858occ3, book_of_genesis/first_contact#w858occ4, book_of_genesis/first_contact#w858occ5
+- **Olythae** ×10 (lines 18, 81, 82, 85, 143, 144, 149, 151, 160, 166) [capitalised mid-sentence]: book_of_genesis/first_contact#w1532, L81, L82, book_of_genesis/first_contact#w1532occ2, L143, L144 …
+- **patterns** ×9 (lines 18, 85, 120, 122, 147, 149, 161, 166, 178): book_of_genesis/first_contact#w97, book_of_genesis/first_contact#w97occ2, book_of_genesis/first_contact#w97occ3, book_of_genesis/first_contact#w97occ4, book_of_genesis/first_contact#w97occ5, book_of_genesis/first_contact#w97occ6 …
+- **expression** ×2 (lines 18, 120): book_of_genesis/first_contact#w1756, book_of_genesis/first_contact#w1756occ2
+- **flowing** ×3 (lines 18, 100, 149): book_of_genesis/first_contact#w94, book_of_genesis/first_contact#w94occ2, book_of_genesis/first_contact#w94occ3
+- **learning** ×3 (lines 18, 100, 122): book_of_genesis/first_contact#w1581, book_of_genesis/first_contact#w1581occ2, book_of_genesis/first_contact#w1581occ3
+- **presence** ×2 (lines 18, 106): book_of_genesis/first_contact#w863, book_of_genesis/first_contact#w863occ2
+- **dialogue** ×5 (lines 20, 138, 144, 161, 164): book_of_genesis/first_contact#w1768, L138, L144, L161, book_of_genesis/first_contact#w1768occ2
+- **briefing** ×1 (lines 20): book_of_genesis/first_contact#w1492
+- **understanding** ×2 (lines 20, 168): book_of_genesis/first_contact#w638, book_of_genesis/first_contact#w638occ2
+- **purpose** ×1 (lines 20): book_of_genesis/first_contact#w292
+- **maybe** ×2 (lines 20, 100): book_of_genesis/first_contact#w1774, book_of_genesis/first_contact#w1774occ2
+- **terror** ×3 (lines 20, 106, 164): book_of_genesis/first_contact#w1520, book_of_genesis/first_contact#w1520occ2, book_of_genesis/first_contact#w1520occ3
+- **day** ×21 (lines 22, 40, 46, 61, 67, 70, 74, 80, 83, 87, 93, 96, 136, 142, 145, 153, 159, 161, 162, 164, 174) [variant of Day]: book_of_genesis/first_contact#w792, L40, L46, L61, L67, L70 …
+- **Aeon Keepers** ×3 (lines 22, 30, 174) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: book_of_genesis/first_contact#w45, book_of_genesis/first_contact#w45occ2, book_of_genesis/first_contact#w45occ3
+- **Tomorrow** ×5 (lines 24, 38, 178): book_of_genesis/first_contact#w1781, book_of_genesis/first_contact#w1781occ2, book_of_genesis/first_contact#w1781occ3, book_of_genesis/first_contact#w1781occ4, book_of_genesis/first_contact#w1781occ5
+- **approached** ×3 (lines 24, 102, 116): book_of_genesis/first_contact#w1579, book_of_genesis/first_contact#w1579occ2, book_of_genesis/first_contact#w1579occ3
+- **collective** ×1 (lines 24): book_of_genesis/first_contact#w405
+- **two hundred beings** ×1 (lines 24): book_of_genesis/first_contact#w212occ2
+- **moving** ×2 (lines 24, 72): book_of_genesis/first_contact#w789, book_of_genesis/first_contact#w789occ2
+- **individuals** ×1 (lines 24): book_of_genesis/first_contact#w1785
+- **Small groups** ×1 (lines 24): book_of_genesis/first_contact#w1786
+- **engage** ×2 (lines 24, 161): book_of_genesis/first_contact#w1789, L161
+- **Direction** ×1 (lines 28): book_of_genesis/first_contact#w1793
+- **speed** ×1 (lines 28): book_of_genesis/first_contact#w1794
+- **hesitate** ×1 (lines 28): book_of_genesis/first_contact#w1796
+- **reaction** ×2 (lines 28, 57): book_of_genesis/first_contact#w1798, book_of_genesis/first_contact#w1798occ2
+- **Prime connection** ×4 (lines 30, 38, 114, 174): book_of_genesis/first_contact#w1439, book_of_genesis/first_contact#w1439occ2, book_of_genesis/first_contact#w1439occ3, book_of_genesis/first_contact#w1439occ4
+- **Sleep** ×1 (lines 32): book_of_genesis/first_contact#w1813
+- **shutdown** ×1 (lines 32): book_of_genesis/first_contact#w1815
+- **repair** ×1 (lines 32): book_of_genesis/first_contact#w1816
+- **integration** ×1 (lines 32): book_of_genesis/first_contact#w1817
+- **clusters** ×1 (lines 34): book_of_genesis/first_contact#w1512
+- **security** ×1 (lines 34): book_of_genesis/first_contact#w1821
+- **bioluminescence** ×3 (lines 34, 166, 180): book_of_genesis/first_contact#w1655, book_of_genesis/first_contact#w1655occ2, book_of_genesis/first_contact#w1655occ3
+- **living stone** ×1 (lines 36): book_of_genesis/first_contact#w470occ2
+- **stone** ×2 (lines 36, 100): book_of_genesis/first_contact#w340, book_of_genesis/first_contact#w340occ3
+- **watching** ×4 (lines 36, 102, 151, 166) [variant of Watching]: book_of_genesis/first_contact#w1453, book_of_genesis/first_contact#w1453occ2, book_of_genesis/first_contact#w1453occ3, book_of_genesis/first_contact#w1453occ4
+- **scene** ×13 (lines 42, 49, 63, 70, 76, 83, 89, 96, 138, 140, 145, 155, 157): L42, L49, L63, L70, L76, L83 …
+- **scene meta** ×4 (lines 44, 65, 78, 91): L44, L65, L78, L91
+- **location** ×6 (lines 45, 66, 79, 92, 141, 158): L45, L66, L79, L92, L141, L158
+- **Earth coastline landing beach** ×3 (lines 45, 66, 79): L45, L66, L79
+- **coastline** ×6 (lines 45, 66, 79, 92, 141, 158): L45, L66, L79, L92, L141, L158
+- **landing** ×4 (lines 45, 66, 79, 102): L45, L66, L79, book_of_genesis/first_contact#w1251
+- **treeline boundary** ×3 (lines 45, 66, 79): L45, L66, L79
+- **boundary** ×5 (lines 45, 66, 79, 102, 149): L45, L66, L79, book_of_genesis/first_contact#w1047, book_of_genesis/first_contact#w1047occ2
+- **first light** ×3 (lines 46, 48, 53): L46, L48, book_of_genesis/first_contact#w70occ2
+- **participants** ×6 (lines 47, 68, 81, 94, 143, 160): L47, L68, L81, L94, L143, L160
+- **Kyreth** ×17 (lines 47, 53, 94, 95, 100, 106, 108, 112, 116, 122, 124, 143, 144, 147, 160, 166) [capitalised mid-sentence]: L47, book_of_genesis/first_contact#w1846, L94, L95, book_of_genesis/first_contact#w1846occ2, book_of_genesis/first_contact#w1846occ3 …
+- **burnt-red Giant** ×5 (lines 47, 48, 68, 69, 72): L47, L48, L68, L69, book_of_genesis/first_contact#w1385occ2
+- **Giant** ×17 (lines 47, 48, 55, 68, 69, 72, 94, 102, 112, 143, 144, 149, 160, 166) [capitalised mid-sentence]: L47, L48, book_of_genesis/first_contact#w1399, L68, L69, book_of_genesis/first_contact#w1399occ2 …
+- **transformed Pelagor** ×2 (lines 47, 81): L47, L81
+- **focus** ×6 (lines 48, 69, 82, 95, 144, 161): L48, L69, L82, L95, L144, L161
+- **approaches** ×2 (lines 48, 95): L48, L95
+- **treeline** ×2 (lines 48, 82): L48, L82
+- **forest Giants** ×2 (lines 48, 143): L48, L143
+- **continuity** ×6 (lines 49, 70, 83, 96, 145, 162): L49, L70, L83, L96, L145, L162
+- **Follows** ×6 (lines 49, 70, 83, 96, 145, 162) [capitalised mid-sentence]: L49, L70, L83, L96, L145, L162
+- **first night** ×1 (lines 49): L49
+- **Day** ×2 (lines 51, 147) [variant of day]: book_of_genesis/first_contact#w1841, book_of_genesis/first_contact#w1841occ5
+- **three Nephoretti** ×2 (lines 53, 57): book_of_genesis/first_contact#w696, book_of_genesis/first_contact#w696occ2
+- **observation skills** ×1 (lines 53): book_of_genesis/first_contact#w137occ2
+- **practical thinking** ×1 (lines 53): book_of_genesis/first_contact#w1487occ2
+- **gentleness** ×1 (lines 53): book_of_genesis/first_contact#w1848
+- **plan** ×1 (lines 53): book_of_genesis/first_contact#w1849
+- **move** ×1 (lines 53): book_of_genesis/first_contact#w578
+- **slowly** ×5 (lines 53, 57, 72, 116, 170) [variant of Slowly]: book_of_genesis/first_contact#w1122, book_of_genesis/first_contact#w1122occ2, book_of_genesis/first_contact#w1122occ3, book_of_genesis/first_contact#w1122occ4, book_of_genesis/first_contact#w1122occ5
+- **non-threatening postures** ×1 (lines 53): book_of_genesis/first_contact#w1850
+- **vulnerability** ×1 (lines 53): book_of_genesis/first_contact#w1631
+- **deliberate exposure** ×1 (lines 53): book_of_genesis/first_contact#w1852
+- **thirty yards** ×1 (lines 55): book_of_genesis/first_contact#w466
+- **emerged** ×2 (lines 55, 147): book_of_genesis/first_contact#w1236, book_of_genesis/first_contact#w1236occ2
+- **stone-flesh** ×2 (lines 55, 149): book_of_genesis/first_contact#w340occ2, book_of_genesis/first_contact#w340occ4
+- **coloration** ×2 (lines 55, 147): book_of_genesis/first_contact#w1854, book_of_genesis/first_contact#w1854occ2
+- **desert minerals** ×1 (lines 55): book_of_genesis/first_contact#w1508
+- **warning rumble** ×1 (lines 55): book_of_genesis/first_contact#w1410
+- **ground** ×2 (lines 55, 72): book_of_genesis/first_contact#w196, book_of_genesis/first_contact#w196occ2
+- **Trees** ×1 (lines 55) [variant of trees]: book_of_genesis/first_contact#w1858
+- **massive forms** ×1 (lines 55): book_of_genesis/first_contact#w420occ2
+- **creating** ×5 (lines 55, 95, 120, 122, 149): book_of_genesis/first_contact#w588, L95, book_of_genesis/first_contact#w588occ2, book_of_genesis/first_contact#w588occ3, book_of_genesis/first_contact#w588occ4
+- **motion** ×3 (lines 55, 100, 120): book_of_genesis/first_contact#w1861, book_of_genesis/first_contact#w1861occ2, book_of_genesis/first_contact#w1861occ3
+- **birds** ×1 (lines 55): book_of_genesis/first_contact#w1862
+- **dawn sky** ×1 (lines 55): book_of_genesis/first_contact#w1674
+- **pursuing** ×1 (lines 57): book_of_genesis/first_contact#w1866
+- **Smaller group** ×1 (lines 59): book_of_genesis/first_contact#w1868
+- **returned** ×2 (lines 59, 147): book_of_genesis/first_contact#w272, book_of_genesis/first_contact#w272occ2
+- **3** ×5 (lines 61, 63, 67, 83) [capitalised mid-sentence]: L61, L63, L67, L83, L83
+- **003.3** ×2 (lines 63, 83) [capitalised mid-sentence]: L63, L83
+- **solo approach** ×3 (lines 63, 69, 83): L63, L69, L83
+- **attempts** ×1 (lines 69): L69
+- **submissive gestures** ×1 (lines 69): L69
+- **driven back** ×1 (lines 69): L69
+- **aggressive warnings** ×1 (lines 69): L69
+- **Day three** ×1 (lines 72): book_of_genesis/first_contact#w1841occ2
+- **went alone** ×1 (lines 72): book_of_genesis/first_contact#w540
+- **stopping** ×1 (lines 72): book_of_genesis/first_contact#w1872
+- **every few yards** ×1 (lines 72): book_of_genesis/first_contact#w1116
+- **kneel** ×1 (lines 72): book_of_genesis/first_contact#w1873
+- **submissive gesture** ×1 (lines 72): book_of_genesis/first_contact#w1875
+- **same burnt-red Giant** ×1 (lines 72): book_of_genesis/first_contact#w1018
+- **appeared** ×1 (lines 72): book_of_genesis/first_contact#w1877
+- **drove them back** ×1 (lines 72): book_of_genesis/first_contact#w1878
+- **threatening gestures** ×1 (lines 72): book_of_genesis/first_contact#w1428occ4
+- **massive arms** ×1 (lines 72): book_of_genesis/first_contact#w420occ3
+- **fists** ×1 (lines 72): book_of_genesis/first_contact#w1880
+- **4** ×5 (lines 74, 76, 80, 96) [capitalised mid-sentence]: L74, L76, L80, L96, L96
+- **003.4** ×2 (lines 76, 96) [capitalised mid-sentence]: L76, L96
+- **art offering** ×3 (lines 76, 96, 144): L76, L96, L144
+- **daytime** ×3 (lines 80, 93, 159): L80, L93, L159
+- **sunset** ×7 (lines 80, 82, 85, 93, 126, 159, 178): L80, L82, book_of_genesis/first_contact#w1654, L93, book_of_genesis/first_contact#w1654occ2, L159 …
+- **leaves** ×1 (lines 82): L82
+- **stone pattern** ×1 (lines 82): L82
+- **offerings** ×2 (lines 82, 85): L82, book_of_genesis/first_contact#w1890
+- **Day four** ×1 (lines 85): book_of_genesis/first_contact#w1841occ3
+- **different approach** ×1 (lines 85): book_of_genesis/first_contact#w390occ2
+- **bringing** ×1 (lines 85): book_of_genesis/first_contact#w1882
+- **art** ×2 (lines 85, 170): book_of_genesis/first_contact#w1883, book_of_genesis/first_contact#w1883occ2
+- **arranged** ×2 (lines 85, 149): book_of_genesis/first_contact#w1884, book_of_genesis/first_contact#w1884occ2
+- **colored stones** ×1 (lines 85): book_of_genesis/first_contact#w1885
+- **stones** ×2 (lines 85): book_of_genesis/first_contact#w1886, book_of_genesis/first_contact#w1886occ2
+- **spirals** ×4 (lines 85, 95, 100, 149): book_of_genesis/first_contact#w591, L95, book_of_genesis/first_contact#w591occ2, book_of_genesis/first_contact#w591occ3
+- **waves** ×2 (lines 85, 106): book_of_genesis/first_contact#w1350, book_of_genesis/first_contact#w1350occ2
+- **natural formations** ×1 (lines 85): book_of_genesis/first_contact#w1888
+- **Left them** ×1 (lines 85): book_of_genesis/first_contact#w1889
+- **untouched** ×1 (lines 85): book_of_genesis/first_contact#w1891
+- **destroyed** ×1 (lines 85): book_of_genesis/first_contact#w1892
+- **something** ×3 (lines 85, 110, 168): book_of_genesis/first_contact#w128, book_of_genesis/first_contact#w128occ2, book_of_genesis/first_contact#w128occ3
+- **5** ×5 (lines 87, 89, 93, 145) [capitalised mid-sentence]: L87, L89, L93, L145, L145
+- **003.5** ×2 (lines 89, 145) [capitalised mid-sentence]: L89, L145
+- **water breakthrough** ×1 (lines 89): L89
+- **breakthrough** ×5 (lines 89, 95, 98, 145, 168): L89, L95, book_of_genesis/first_contact#w1895, L145, book_of_genesis/first_contact#w1895occ2
+- **Earth coastline shallows** ×1 (lines 92): L92
+- **shallows** ×9 (lines 92, 95, 100, 110, 118, 124, 141, 147, 158): L92, L95, book_of_genesis/first_contact#w1354, book_of_genesis/first_contact#w1354occ2, book_of_genesis/first_contact#w1354occ3, book_of_genesis/first_contact#w1354occ4 …
+- **jade-green Giant** ×2 (lines 94, 102): L94, book_of_genesis/first_contact#w1384occ2
+- **Nephoretti assembly** ×3 (lines 94, 151, 160): L94, book_of_genesis/first_contact#w688occ8, L160
+- **shapes** ×1 (lines 95): L95
+- **water spirals** ×1 (lines 95): L95
+- **responds** ×1 (lines 95): L95
+- **reciprocal water ripples** ×1 (lines 95): L95
+- **water** ×8 (lines 95, 100, 108, 116, 120, 122, 145, 149): L95, book_of_genesis/first_contact#w571, book_of_genesis/first_contact#w571occ3, book_of_genesis/first_contact#w571occ5, book_of_genesis/first_contact#w571occ6, book_of_genesis/first_contact#w571occ8 …
+- **non-verbal breakthrough** ×1 (lines 95): L95
+- **Day five** ×1 (lines 98): book_of_genesis/first_contact#w1841occ4
+- **accident** ×1 (lines 98): book_of_genesis/first_contact#w1896
+- **design** ×1 (lines 98): book_of_genesis/first_contact#w1897
+- **practicing** ×1 (lines 100): book_of_genesis/first_contact#w1898
+- **vrill-manipulation** ×2 (lines 100, 116): book_of_genesis/first_contact#w92occ2, book_of_genesis/first_contact#w92occ3
+- **sense** ×1 (lines 100): book_of_genesis/first_contact#w611
+- **currents** ×2 (lines 100, 118): book_of_genesis/first_contact#w93, book_of_genesis/first_contact#w93occ2
+- **ocean's surface** ×1 (lines 100): book_of_genesis/first_contact#w1255occ2
+- **The water** ×2 (lines 100, 120) [variant of the water]: book_of_genesis/first_contact#w10occ11, book_of_genesis/first_contact#w10occ12
+- **responded** ×3 (lines 100, 120, 149): book_of_genesis/first_contact#w347, book_of_genesis/first_contact#w347occ2, book_of_genesis/first_contact#w347occ3
+- **consciousness-touch** ×3 (lines 100, 118, 149): book_of_genesis/first_contact#w30occ7, book_of_genesis/first_contact#w30occ8, book_of_genesis/first_contact#w30occ11
+- **touch** ×4 (lines 100, 116, 118, 149): book_of_genesis/first_contact#w597, book_of_genesis/first_contact#w597occ2, book_of_genesis/first_contact#w597occ3, book_of_genesis/first_contact#w597occ4
+- **readily** ×1 (lines 100): book_of_genesis/first_contact#w1899
+- **air** ×1 (lines 100): book_of_genesis/first_contact#w1245
+- **small whirlpools** ×1 (lines 100): book_of_genesis/first_contact#w1634occ2
+- **spun** ×1 (lines 100): book_of_genesis/first_contact#w1901
+- **focused intention** ×1 (lines 100): book_of_genesis/first_contact#w404occ2
+- **hadn't noticed** ×1 (lines 102): book_of_genesis/first_contact#w98occ19
+- **emerge** ×1 (lines 102): book_of_genesis/first_contact#w1903
+- **Hadn't realized** ×1 (lines 102): book_of_genesis/first_contact#w1904
+- **within forty feet** ×1 (lines 102): book_of_genesis/first_contact#w258occ2
+- **closer** ×1 (lines 102): book_of_genesis/first_contact#w1640
+- **any Giant** ×1 (lines 102): book_of_genesis/first_contact#w254
+- **ventured** ×1 (lines 102): book_of_genesis/first_contact#w502
+- **since** ×1 (lines 102): book_of_genesis/first_contact#w140
+- **stood** ×3 (lines 102, 124, 166): book_of_genesis/first_contact#w464, book_of_genesis/first_contact#w464occ4, book_of_genesis/first_contact#w464occ5
+- **Watching** ×1 (lines 104) [variant of watching]: book_of_genesis/first_contact#w1621
+- **the water** ×5 (lines 104, 108, 116, 120, 122) [variant of The water]: book_of_genesis/first_contact#w20occ55, book_of_genesis/first_contact#w20occ58, book_of_genesis/first_contact#w20occ64, book_of_genesis/first_contact#w20occ71, book_of_genesis/first_contact#w20occ72
+- **water spiral** ×1 (lines 104): book_of_genesis/first_contact#w571occ2
+- **When** ×2 (lines 106, 124): book_of_genesis/first_contact#w543, book_of_genesis/first_contact#w543occ2
+- **finally sensed** ×1 (lines 106): book_of_genesis/first_contact#w669occ2
+- **turned** ×1 (lines 106): book_of_genesis/first_contact#w793
+- **flooded** ×1 (lines 106): book_of_genesis/first_contact#w1907
+- **newly-formed nervous system** ×1 (lines 106): book_of_genesis/first_contact#w1252occ2
+- **stumbled backward** ×1 (lines 106): book_of_genesis/first_contact#w1908
+- **lost concentration** ×1 (lines 106): book_of_genesis/first_contact#w314
+- **whirlpool** ×1 (lines 106): book_of_genesis/first_contact#w1909
+- **collapsed** ×1 (lines 106): book_of_genesis/first_contact#w1910
+- **chaotic waves** ×1 (lines 106): book_of_genesis/first_contact#w1911
+- **didn't advance** ×1 (lines 108): book_of_genesis/first_contact#w695occ2
+- **Didn't threaten** ×1 (lines 108): book_of_genesis/first_contact#w1913
+- **stood there** ×1 (lines 108): book_of_genesis/first_contact#w464occ2
+- **Slowly** ×1 (lines 110) [variant of slowly]: book_of_genesis/first_contact#w1917
+- **movements** ×1 (lines 110): book_of_genesis/first_contact#w477
+- **impossible** ×1 (lines 110): book_of_genesis/first_contact#w802
+- **knelt** ×2 (lines 110, 149): book_of_genesis/first_contact#w564, book_of_genesis/first_contact#w564occ2
+- **Placed** ×1 (lines 110): book_of_genesis/first_contact#w1918
+- **enormous hand** ×1 (lines 110): book_of_genesis/first_contact#w823
+- **waited** ×1 (lines 110): book_of_genesis/first_contact#w1920
+- **stood frozen** ×1 (lines 112): book_of_genesis/first_contact#w464occ3
+- **heart** ×2 (lines 112): book_of_genesis/first_contact#w1922, book_of_genesis/first_contact#w1922occ2
+- **physical organ** ×1 (lines 112): book_of_genesis/first_contact#w192occ3
+- **pounded** ×1 (lines 112): book_of_genesis/first_contact#w1924
+- **chemical fear** ×1 (lines 112): book_of_genesis/first_contact#w1925
+- **chest** ×1 (lines 112): book_of_genesis/first_contact#w1927
+- **Show them** ×1 (lines 114): book_of_genesis/first_contact#w1932
+- **faint impression** ×2 (lines 114, 174): book_of_genesis/first_contact#w1839occ2, book_of_genesis/first_contact#w1839occ3
+- **Senareth's Prime connection** ×1 (lines 114): book_of_genesis/first_contact#w1097occ12
+- **instruction** ×1 (lines 114): book_of_genesis/first_contact#w1933
+- **suggestion** ×1 (lines 114): book_of_genesis/first_contact#w1934
+- **Encouragement** ×1 (lines 114): book_of_genesis/first_contact#w1935
+- **swallowed** ×1 (lines 116): book_of_genesis/first_contact#w1936
+- **new sensation** ×1 (lines 116): book_of_genesis/first_contact#w523occ3
+- **physical manifestation** ×1 (lines 116): book_of_genesis/first_contact#w192occ4
+- **decision-making** ×1 (lines 116): book_of_genesis/first_contact#w844
+- **water's edge** ×1 (lines 116): book_of_genesis/first_contact#w571occ4
+- **edge** ×2 (lines 116, 166): book_of_genesis/first_contact#w561, book_of_genesis/first_contact#w561occ2
+- **close enough** ×2 (lines 116): book_of_genesis/first_contact#w1937, book_of_genesis/first_contact#w1937occ2
+- **Giant's hand** ×1 (lines 116): book_of_genesis/first_contact#w1399occ6
+- **reach** ×2 (lines 116, 170): book_of_genesis/first_contact#w1938, book_of_genesis/first_contact#w1938occ2
+- **same water** ×1 (lines 116): book_of_genesis/first_contact#w1018occ2
+- **Extended** ×1 (lines 118): book_of_genesis/first_contact#w1939
+- **Found** ×1 (lines 118): book_of_genesis/first_contact#w1940
+- **flows** ×1 (lines 118): book_of_genesis/first_contact#w358
+- **quantum potential** ×1 (lines 118): book_of_genesis/first_contact#w150
+- **potential** ×2 (lines 118, 130): book_of_genesis/first_contact#w40, book_of_genesis/first_contact#w40occ2
+- **liquid form** ×1 (lines 118): book_of_genesis/first_contact#w33
+- **gently** ×1 (lines 118): book_of_genesis/first_contact#w1941
+- **carefully** ×1 (lines 118): book_of_genesis/first_contact#w486
+- **created** ×1 (lines 118): book_of_genesis/first_contact#w661
+- **another spiral** ×1 (lines 118): book_of_genesis/first_contact#w1484occ2
+- **spinning** ×1 (lines 120): book_of_genesis/first_contact#w1121
+- **slow vortex** ×1 (lines 120): book_of_genesis/first_contact#w473
+- **Kyreth's position** ×1 (lines 120): book_of_genesis/first_contact#w1846occ8
+- **Torhh's hand** ×1 (lines 120): book_of_genesis/first_contact#w1711occ7
+- **Giant's eyes** ×1 (lines 120): book_of_genesis/first_contact#w1399occ7
+- **widened** ×1 (lines 120): book_of_genesis/first_contact#w1943
+- **transcended species** ×1 (lines 120): book_of_genesis/first_contact#w1658
+- **pure recognition** ×1 (lines 120): book_of_genesis/first_contact#w39
+- **recognition** ×2 (lines 120, 151): book_of_genesis/first_contact#w89, book_of_genesis/first_contact#w89occ2
+- **massive fingers** ×1 (lines 120): book_of_genesis/first_contact#w420occ6
+- **spread** ×1 (lines 120): book_of_genesis/first_contact#w440
+- **water's motion** ×1 (lines 120): book_of_genesis/first_contact#w571occ7
+- **changed** ×1 (lines 120): book_of_genesis/first_contact#w99
+- **spiraling** ×1 (lines 120): book_of_genesis/first_contact#w1945
+- **rippling** ×1 (lines 120): book_of_genesis/first_contact#w1946
+- **outward** ×1 (lines 120): book_of_genesis/first_contact#w589
+- **concentric circles** ×1 (lines 120): book_of_genesis/first_contact#w1257
+- **intersected** ×1 (lines 120): book_of_genesis/first_contact#w1947
+- **Kyreth's vortex** ×1 (lines 120): book_of_genesis/first_contact#w1846occ9
+- **interference patterns** ×1 (lines 120): book_of_genesis/first_contact#w1948
+- **caught** ×1 (lines 120): book_of_genesis/first_contact#w1652
+- **sunlight** ×2 (lines 120, 149): book_of_genesis/first_contact#w1400, book_of_genesis/first_contact#w1400occ2
+- **rainbow fragments** ×1 (lines 120): book_of_genesis/first_contact#w1949
+- **worked** ×2 (lines 122, 147): book_of_genesis/first_contact#w765, book_of_genesis/first_contact#w765occ2
+- **together** ×2 (lines 122, 147): book_of_genesis/first_contact#w1230, book_of_genesis/first_contact#w1230occ2
+- **responding** ×1 (lines 122): book_of_genesis/first_contact#w1952
+- **different ones** ×1 (lines 122): book_of_genesis/first_contact#w390occ3
+- **other** ×1 (lines 122): book_of_genesis/first_contact#w199
+- **flow** ×1 (lines 122): book_of_genesis/first_contact#w287
+- **finally stood** ×1 (lines 124): book_of_genesis/first_contact#w669occ3
+- **remained kneeling** ×1 (lines 124): book_of_genesis/first_contact#w286occ3
+- **trembling** ×1 (lines 124): book_of_genesis/first_contact#w1957
+- **emotions** ×1 (lines 124): book_of_genesis/first_contact#w1958
+- **couldn't name** ×1 (lines 124): book_of_genesis/first_contact#w78occ4
+- **Wonder** ×1 (lines 124): book_of_genesis/first_contact#w1959
+- **Triumph** ×1 (lines 124): book_of_genesis/first_contact#w1960
+- **Relief** ×1 (lines 124): book_of_genesis/first_contact#w1961
+- **Hope** ×1 (lines 124): book_of_genesis/first_contact#w1962
+- **By sunset** ×1 (lines 126): book_of_genesis/first_contact#w1668
+- **heard** ×1 (lines 126): book_of_genesis/first_contact#w1475
+- **full account** ×1 (lines 126): book_of_genesis/first_contact#w1819occ2
+- **five different Nephoretti** ×1 (lines 126): book_of_genesis/first_contact#w1670occ2
+- **witnessed** ×1 (lines 126): book_of_genesis/first_contact#w1964
+- **interaction** ×1 (lines 126): book_of_genesis/first_contact#w1048
+- **various distances** ×1 (lines 126): book_of_genesis/first_contact#w1343
+- **story** ×1 (lines 126): book_of_genesis/first_contact#w1966
+- **rippled** ×1 (lines 126): book_of_genesis/first_contact#w87
+- **report** ×1 (lines 126): book_of_genesis/first_contact#w1969
+- **revelation** ×1 (lines 126): book_of_genesis/first_contact#w1250
+- **manipulate** ×2 (lines 128, 144): book_of_genesis/first_contact#w610, L144
+- **civilizing** ×1 (lines 132): book_of_genesis/first_contact#w1979
+- **Partnership** ×1 (lines 134): book_of_genesis/first_contact#w1483
+- **tutelage** ×1 (lines 134): book_of_genesis/first_contact#w1984
+- **teachers** ×1 (lines 134): book_of_genesis/first_contact#w1989
+- **pupils** ×1 (lines 134): book_of_genesis/first_contact#w1991
+- **Earth** ×2 (lines 141, 158) [capitalised mid-sentence, variant of earth, also a Codex name: location Earth]: L141, L158
+- **dawn** ×3 (lines 142, 144, 147): L142, L144, book_of_genesis/first_contact#w1674occ2
+- **copper-toned Giant** ×3 (lines 143, 160, 166): L143, L160, book_of_genesis/first_contact#w1386occ2
+- **returns** ×1 (lines 144): L144
+- **water-shaping** ×1 (lines 144): L144
+- **shaping** ×3 (lines 144, 149, 166): L144, book_of_genesis/first_contact#w2002, book_of_genesis/first_contact#w2002occ2
+- **second copper-toned Giant** ×1 (lines 144): L144
+- **copper-toned** ×2 (lines 144, 149): L144, book_of_genesis/first_contact#w1386
+- **beach sand** ×1 (lines 144): L144
+- **initial water breakthrough** ×1 (lines 145): L145
+- **water-patterns** ×2 (lines 147, 166): book_of_genesis/first_contact#w571occ9, book_of_genesis/first_contact#w571occ11
+- **communication** ×2 (lines 147, 151): book_of_genesis/first_contact#w996, book_of_genesis/first_contact#w996occ2
+- **non-verbal** ×2 (lines 147, 162): book_of_genesis/first_contact#w1850occ2, L162
+- **Other Giants** ×1 (lines 147): book_of_genesis/first_contact#w1412
+- **burnt-red one** ×1 (lines 147): book_of_genesis/first_contact#w1385occ3
+- **charcoal-grey forms** ×1 (lines 147): book_of_genesis/first_contact#w1387
+- **brown** ×1 (lines 147): book_of_genesis/first_contact#w1120
+- **By** ×2 (lines 149, 164): book_of_genesis/first_contact#w1668occ2, book_of_genesis/first_contact#w1668occ3
+- **second Giant** ×1 (lines 149): book_of_genesis/first_contact#w1449
+- **shimmer** ×1 (lines 149): book_of_genesis/first_contact#w1237
+- **wet sand** ×1 (lines 149): book_of_genesis/first_contact#w1152
+- **dry** ×1 (lines 149): book_of_genesis/first_contact#w2001
+- **recognized** ×1 (lines 149): book_of_genesis/first_contact#w935
+- **days** ×4 (lines 149, 162, 168, 172): book_of_genesis/first_contact#w2003, L162, book_of_genesis/first_contact#w2003occ2, book_of_genesis/first_contact#w2003occ3
+- **small sound** ×1 (lines 151): book_of_genesis/first_contact#w1634occ3
+- **charcoal-grey Giant** ×2 (lines 160, 166): L160, book_of_genesis/first_contact#w1387occ2
+- **Five Giants** ×1 (lines 161) [capitalised mid-sentence, variant of five Giants]: L161
+- **non-verbal dialogue** ×1 (lines 161): L161
+- **six days** ×1 (lines 162): L162
+- **expanding non-verbal contact** ×1 (lines 162): L162
+- **sets up** ×1 (lines 162): L162
+- **planned sound/language attempt** ×1 (lines 162): L162
+- **five Giants** ×1 (lines 164) [variant of Five Giants]: book_of_genesis/first_contact#w1670occ4
+- **participating** ×1 (lines 164): book_of_genesis/first_contact#w2007
+- **wordless dialogue** ×1 (lines 164): book_of_genesis/first_contact#w2009
+- **maintained** ×1 (lines 164): book_of_genesis/first_contact#w47
+- **distance** ×1 (lines 164): book_of_genesis/first_contact#w1516
+- **approaching** ×1 (lines 164): book_of_genesis/first_contact#w168
+- **twenty feet** ×1 (lines 164): book_of_genesis/first_contact#w465occ3
+- **barrier** ×1 (lines 164): book_of_genesis/first_contact#w1240
+- **cracked** ×1 (lines 164): book_of_genesis/first_contact#w2010
+- **Curiosity** ×1 (lines 164) [variant of curiosity]: book_of_genesis/first_contact#w2011
+- **winning** ×1 (lines 164): book_of_genesis/first_contact#w2012
+- **cluster** ×1 (lines 166): book_of_genesis/first_contact#w2013
+- **increasingly complex** ×1 (lines 166): book_of_genesis/first_contact#w2014
+- **engaged** ×1 (lines 166): book_of_genesis/first_contact#w2015
+- **sand-shaping** ×1 (lines 166): book_of_genesis/first_contact#w1312occ7
+- **exercises** ×1 (lines 166): book_of_genesis/first_contact#w2016
+- **nearby** ×1 (lines 166): book_of_genesis/first_contact#w2017
+- **fascinated** ×1 (lines 166): book_of_genesis/first_contact#w2019
+- **intensified** ×1 (lines 166): book_of_genesis/first_contact#w2020
+- **emotional states** ×1 (lines 166): book_of_genesis/first_contact#w1043
+- **Seven days** ×1 (lines 168): book_of_genesis/first_contact#w2021
+- **One breakthrough** ×1 (lines 168): book_of_genesis/first_contact#w621
+- **beginning** ×1 (lines 168): book_of_genesis/first_contact#w859
+- **eventually** ×1 (lines 168): book_of_genesis/first_contact#w1351
+- **pressing** ×1 (lines 170): book_of_genesis/first_contact#w2022
+- **Rome** ×2 (lines 174, 176) [capitalised mid-sentence]: book_of_genesis/first_contact#w2031, book_of_genesis/first_contact#w2031occ2
+- **measure** ×2 (lines 176, 180): book_of_genesis/first_contact#w2042, book_of_genesis/first_contact#w2042occ2
+- **Around** ×1 (lines 180): book_of_genesis/first_contact#w1207
+- **flickered** ×1 (lines 180): book_of_genesis/first_contact#w2048
+- **anticipation** ×1 (lines 180): book_of_genesis/first_contact#w2049
+- **trepidation** ×1 (lines 180): book_of_genesis/first_contact#w691
+- **equal** ×1 (lines 180): book_of_genesis/first_contact#w2050
+- **crossed** ×1 (lines 180): book_of_genesis/first_contact#w2051
+- **first threshold** ×1 (lines 180): book_of_genesis/first_contact#w70occ6
+- **real work** ×1 (lines 180): book_of_genesis/first_contact#w2053
+- **end** ×1 (lines 182): book_of_genesis/first_contact#w1091
+- **chapter** ×1 (lines 182): book_of_genesis/first_contact#w1092
+- **003-first contact** ×1 (lines 182): book_of_genesis/first_contact#w2054
+
+## Not found in the cited line (kept for review)
+
+- L26: tomorrow
+- L26: fled
+- L36: communication
+- L36: understanding
+- L48: tree line
+- L69: massive arms
+- L69: fists
+- L69: ground
+- L100: created
+- L108: massive body
+- L108: perfectly still
+- L108: watching
+- L108: water spiral
+- L120: created
+- L122: manipulate
+- L161: engaged
+- L166: worked
+- L170: Prime connection
+- L172: Patience
+- L172: Aeon Keepers
+- L172: guidance
+- L172: Rome
+- L172: built
+- L172: day
+- L174: Senareth
+- L174: didn't know
+- L174: reference
+- L174: knowledge-space
+- L174: access
+- L174: meaning
+- L174: clear
+- L174: Great works
+- L174: time
+- L174: Gardens
+- L174: bloom
+- L174: overnight
+- L174: Trust
+- L174: earned
+- L174: increments
+- L174: small
+- L174: measure
+- L174: accumulated
+- L174: transform
+- L174: uncertainty
+- L174: alliance
+- L176: said
+- L176: assembled
+- L176: Nephoretti
+- L176: tomorrow
+- L176: try
+- L176: language
+- L176: sound-patterns
+- L176: interpret
+- L176: first words
+- L176: First Tongue

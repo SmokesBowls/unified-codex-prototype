@@ -1,0 +1,328 @@
+---
+chapter_number: '042'
+chapter: the_vigil_of_the_anchor/the_verdant_crossing
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/042_the_verdant_crossing.md
+source_sha256: 6f0816975657c8d64a341556a8da547538c93b06e0c2594096bbebfb78d01d91
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/the_verdant_crossing
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **north** ×4 (lines 6, 16, 190, 362): the_vigil_of_the_anchor/the_verdant_crossing#w6226, the_vigil_of_the_anchor/the_verdant_crossing#w6226occ2, the_vigil_of_the_anchor/the_verdant_crossing#w6226occ3, the_vigil_of_the_anchor/the_verdant_crossing#w6226occ4
+- **Luminaire** ×11 (lines 8, 18, 56, 92, 100, 156, 252, 280, 284, 286, 300) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w11797, the_vigil_of_the_anchor/the_verdant_crossing#w11797occ2, the_vigil_of_the_anchor/the_verdant_crossing#w11797occ3, the_vigil_of_the_anchor/the_verdant_crossing#w11797occ4, the_vigil_of_the_anchor/the_verdant_crossing#w11797occ5, the_vigil_of_the_anchor/the_verdant_crossing#w11797occ6 …
+- **the Legion** ×7 (lines 8, 44, 74, 194, 268, 298, 356) [variant of The Legion, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/the_verdant_crossing#w20occ5, the_vigil_of_the_anchor/the_verdant_crossing#w20occ39, the_vigil_of_the_anchor/the_verdant_crossing#w20occ61, the_vigil_of_the_anchor/the_verdant_crossing#w20occ113, the_vigil_of_the_anchor/the_verdant_crossing#w20occ137, the_vigil_of_the_anchor/the_verdant_crossing#w20occ157 …
+- **Legion** ×12 (lines 8, 44, 64, 74, 116, 118, 152, 194, 268, 298, 314, 356) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/the_verdant_crossing#w10923, the_vigil_of_the_anchor/the_verdant_crossing#w10923occ2, the_vigil_of_the_anchor/the_verdant_crossing#w10923occ3, the_vigil_of_the_anchor/the_verdant_crossing#w10923occ4, the_vigil_of_the_anchor/the_verdant_crossing#w10923occ5, the_vigil_of_the_anchor/the_verdant_crossing#w10923occ6 …
+- **dead** ×14 (lines 8, 24, 38, 70, 90, 140, 164, 188, 222, 250, 296, 314, 316, 344): the_vigil_of_the_anchor/the_verdant_crossing#w3669, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ5, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ6 …
+- **world** ×4 (lines 8, 52, 100, 218): the_vigil_of_the_anchor/the_verdant_crossing#w510, the_vigil_of_the_anchor/the_verdant_crossing#w510occ2, the_vigil_of_the_anchor/the_verdant_crossing#w510occ3, the_vigil_of_the_anchor/the_verdant_crossing#w510occ4
+- **Geralt** ×36 (lines 10, 18, 28, 36, 42, 46, 54, 56, 76, 84, 92, 98, 104, 112, 120, 132, 144, 146, 156, 162, 166, 174, 194, 196, 204, 212, 226, 228, 280, 286, 292, 300, 350, 362, 370) [capitalised mid-sentence, also a Codex name: character Geralt]: the_vigil_of_the_anchor/the_verdant_crossing#w6822, the_vigil_of_the_anchor/the_verdant_crossing#w6822occ2, the_vigil_of_the_anchor/the_verdant_crossing#w6822occ3, the_vigil_of_the_anchor/the_verdant_crossing#w6822occ4, the_vigil_of_the_anchor/the_verdant_crossing#w6822occ5, the_vigil_of_the_anchor/the_verdant_crossing#w6822occ6 …
+- **Mika** ×20 (lines 10, 14, 26, 38, 54, 84, 88, 108, 154, 162, 172, 190, 318, 338, 340, 344, 348, 362, 364, 372) [capitalised mid-sentence, also a Codex name: character Mika]: the_vigil_of_the_anchor/the_verdant_crossing#w7362, the_vigil_of_the_anchor/the_verdant_crossing#w7362occ2, the_vigil_of_the_anchor/the_verdant_crossing#w7362occ3, the_vigil_of_the_anchor/the_verdant_crossing#w7362occ4, the_vigil_of_the_anchor/the_verdant_crossing#w7362occ5, the_vigil_of_the_anchor/the_verdant_crossing#w7362occ6 …
+- **forest** ×30 (lines 10, 24, 36, 38, 50, 62, 72, 76, 88, 110, 118, 168, 178, 180, 188, 194, 226, 246, 250, 296, 302, 316, 326, 327, 340, 348, 352, 356, 364): the_vigil_of_the_anchor/the_verdant_crossing#w1413, the_vigil_of_the_anchor/the_verdant_crossing#w1413occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1413occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1413occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1413occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1413occ6 …
+- **ash** ×4 (lines 10, 72, 130, 160): the_vigil_of_the_anchor/the_verdant_crossing#w447, the_vigil_of_the_anchor/the_verdant_crossing#w447occ2, the_vigil_of_the_anchor/the_verdant_crossing#w447occ3, the_vigil_of_the_anchor/the_verdant_crossing#w447occ4
+- **Jorik** ×11 (lines 12, 16, 58, 110, 142, 194, 212, 226, 230, 290, 352) [capitalised mid-sentence, also a Codex name: character Jorik]: the_vigil_of_the_anchor/the_verdant_crossing#w12089, the_vigil_of_the_anchor/the_verdant_crossing#w12089occ2, the_vigil_of_the_anchor/the_verdant_crossing#w12089occ3, the_vigil_of_the_anchor/the_verdant_crossing#w12089occ4, the_vigil_of_the_anchor/the_verdant_crossing#w12089occ5, the_vigil_of_the_anchor/the_verdant_crossing#w12089occ6 …
+- **her map** ×9 (lines 14, 16, 26, 54, 154, 162, 190, 318, 372): the_vigil_of_the_anchor/the_verdant_crossing#w109, the_vigil_of_the_anchor/the_verdant_crossing#w109occ3, the_vigil_of_the_anchor/the_verdant_crossing#w109occ4, the_vigil_of_the_anchor/the_verdant_crossing#w109occ8, the_vigil_of_the_anchor/the_verdant_crossing#w109occ19, the_vigil_of_the_anchor/the_verdant_crossing#w109occ21 …
+- **map** ×9 (lines 14, 16, 26, 54, 154, 162, 190, 318, 372) [variant of Map]: the_vigil_of_the_anchor/the_verdant_crossing#w4589, the_vigil_of_the_anchor/the_verdant_crossing#w4589occ2, the_vigil_of_the_anchor/the_verdant_crossing#w4589occ3, the_vigil_of_the_anchor/the_verdant_crossing#w4589occ4, the_vigil_of_the_anchor/the_verdant_crossing#w4589occ5, the_vigil_of_the_anchor/the_verdant_crossing#w4589occ6 …
+- **a flat stone** ×1 (lines 14): the_vigil_of_the_anchor/the_verdant_crossing#w27occ4
+- **dawn** ×2 (lines 14, 46): the_vigil_of_the_anchor/the_verdant_crossing#w1674, the_vigil_of_the_anchor/the_verdant_crossing#w1674occ2
+- **charcoal** ×5 (lines 14, 38, 54, 318, 372): the_vigil_of_the_anchor/the_verdant_crossing#w1387, the_vigil_of_the_anchor/the_verdant_crossing#w1387occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1387occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1387occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1387occ5
+- **corruption** ×17 (lines 14, 20, 24, 54, 56, 62, 88, 104, 108, 120, 140, 156, 278, 286, 296, 338, 350): the_vigil_of_the_anchor/the_verdant_crossing#w5265, the_vigil_of_the_anchor/the_verdant_crossing#w5265occ2, the_vigil_of_the_anchor/the_verdant_crossing#w5265occ3, the_vigil_of_the_anchor/the_verdant_crossing#w5265occ4, the_vigil_of_the_anchor/the_verdant_crossing#w5265occ5, the_vigil_of_the_anchor/the_verdant_crossing#w5265occ6 …
+- **a line** ×1 (lines 16): the_vigil_of_the_anchor/the_verdant_crossing#w27occ5
+- **line** ×7 (lines 16, 52, 120, 152, 210, 286): the_vigil_of_the_anchor/the_verdant_crossing#w1372, the_vigil_of_the_anchor/the_verdant_crossing#w1372occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1372occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1372occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1372occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1372occ6 …
+- **trees** ×8 (lines 16, 120, 140, 150, 284, 296, 370): the_vigil_of_the_anchor/the_verdant_crossing#w1714, the_vigil_of_the_anchor/the_verdant_crossing#w1714occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1714occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1714occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1714occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1714occ6 …
+- **The Needle** ×3 (lines 20, 294, 316) [variant of the Needle]: the_vigil_of_the_anchor/the_verdant_crossing#w10occ3, the_vigil_of_the_anchor/the_verdant_crossing#w10occ44, the_vigil_of_the_anchor/the_verdant_crossing#w10occ50
+- **Needle** ×20 (lines 20, 28, 40, 88, 112, 140, 154, 164, 186, 214, 226, 294, 296, 316, 321, 336, 350, 356, 362, 370) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w3448, the_vigil_of_the_anchor/the_verdant_crossing#w3448occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3448occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3448occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3448occ5, the_vigil_of_the_anchor/the_verdant_crossing#w3448occ6 …
+- **land** ×4 (lines 20, 54, 106, 368): the_vigil_of_the_anchor/the_verdant_crossing#w460, the_vigil_of_the_anchor/the_verdant_crossing#w460occ2, the_vigil_of_the_anchor/the_verdant_crossing#w460occ3, the_vigil_of_the_anchor/the_verdant_crossing#w460occ4
+- **the Dragon Mail** ×4 (lines 22, 100, 146, 280): the_vigil_of_the_anchor/the_verdant_crossing#w20occ19, the_vigil_of_the_anchor/the_verdant_crossing#w20occ66, the_vigil_of_the_anchor/the_verdant_crossing#w20occ88, the_vigil_of_the_anchor/the_verdant_crossing#w20occ139
+- **Dragon Mail** ×4 (lines 22, 100, 146, 280) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w4535, the_vigil_of_the_anchor/the_verdant_crossing#w4535occ2, the_vigil_of_the_anchor/the_verdant_crossing#w4535occ3, the_vigil_of_the_anchor/the_verdant_crossing#w4535occ4
+- **skin** ×4 (lines 22, 70, 130, 314): the_vigil_of_the_anchor/the_verdant_crossing#w1045, the_vigil_of_the_anchor/the_verdant_crossing#w1045occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1045occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1045occ4
+- **the forest** ×6 (lines 24, 36, 110, 178, 296, 348) [variant of The forest]: the_vigil_of_the_anchor/the_verdant_crossing#w20occ21, the_vigil_of_the_anchor/the_verdant_crossing#w20occ32, the_vigil_of_the_anchor/the_verdant_crossing#w20occ76, the_vigil_of_the_anchor/the_verdant_crossing#w20occ104, the_vigil_of_the_anchor/the_verdant_crossing#w20occ148, the_vigil_of_the_anchor/the_verdant_crossing#w20occ169
+- **the farmlands** ×1 (lines 24): the_vigil_of_the_anchor/the_verdant_crossing#w20occ23
+- **the rivers** ×1 (lines 24): the_vigil_of_the_anchor/the_verdant_crossing#w20occ24
+- **the things your people need to live** ×1 (lines 24): the_vigil_of_the_anchor/the_verdant_crossing#w20occ25
+- **people** ×11 (lines 24, 36, 70, 106, 116, 120, 166, 176, 178, 366): the_vigil_of_the_anchor/the_verdant_crossing#w3259, the_vigil_of_the_anchor/the_verdant_crossing#w3259occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3259occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3259occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3259occ5, the_vigil_of_the_anchor/the_verdant_crossing#w3259occ6 …
+- **eyes** ×14 (lines 26, 42, 52, 62, 72, 82, 102, 116, 136, 172, 180, 204, 226, 352): the_vigil_of_the_anchor/the_verdant_crossing#w1180, the_vigil_of_the_anchor/the_verdant_crossing#w1180occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1180occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1180occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1180occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1180occ6 …
+- **shadowed** ×2 (lines 26, 172): the_vigil_of_the_anchor/the_verdant_crossing#w11727, the_vigil_of_the_anchor/the_verdant_crossing#w11727occ2
+- **the Needle** ×10 (lines 28, 40, 112, 140, 154, 164, 186, 214, 226, 296) [variant of The Needle]: the_vigil_of_the_anchor/the_verdant_crossing#w20occ26, the_vigil_of_the_anchor/the_verdant_crossing#w20occ37, the_vigil_of_the_anchor/the_verdant_crossing#w20occ77, the_vigil_of_the_anchor/the_verdant_crossing#w20occ83, the_vigil_of_the_anchor/the_verdant_crossing#w20occ93, the_vigil_of_the_anchor/the_verdant_crossing#w20occ102 …
+- **the broadcast** ×4 (lines 28, 32, 286, 298): the_vigil_of_the_anchor/the_verdant_crossing#w20occ28, the_vigil_of_the_anchor/the_verdant_crossing#w20occ31, the_vigil_of_the_anchor/the_verdant_crossing#w20occ143, the_vigil_of_the_anchor/the_verdant_crossing#w20occ156
+- **march** ×5 (lines 30, 40, 356, 362, 374): the_vigil_of_the_anchor/the_verdant_crossing#w3392, the_vigil_of_the_anchor/the_verdant_crossing#w3392occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3392occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3392occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3392occ5
+- **terrain** ×3 (lines 30, 162, 362): the_vigil_of_the_anchor/the_verdant_crossing#w3128, the_vigil_of_the_anchor/the_verdant_crossing#w3128occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3128occ3
+- **shield** ×4 (lines 30, 216, 220): the_vigil_of_the_anchor/the_verdant_crossing#w3634, the_vigil_of_the_anchor/the_verdant_crossing#w3634occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3634occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3634occ5
+- **armor** ×15 (lines 30, 32, 132, 140, 196, 198, 202, 204, 216, 220, 222, 238, 242, 324): the_vigil_of_the_anchor/the_verdant_crossing#w7457, the_vigil_of_the_anchor/the_verdant_crossing#w7457occ2, the_vigil_of_the_anchor/the_verdant_crossing#w7457occ3, the_vigil_of_the_anchor/the_verdant_crossing#w7457occ4, the_vigil_of_the_anchor/the_verdant_crossing#w7457occ5, the_vigil_of_the_anchor/the_verdant_crossing#w7457occ6 …
+- **Oreck** ×13 (lines 32, 132, 136, 146, 194, 196, 198, 204, 206, 216, 220, 222, 314) [capitalised mid-sentence, also a Codex name: character Oreck]: the_vigil_of_the_anchor/the_verdant_crossing#w8879, the_vigil_of_the_anchor/the_verdant_crossing#w8879occ2, the_vigil_of_the_anchor/the_verdant_crossing#w8879occ3, the_vigil_of_the_anchor/the_verdant_crossing#w8879occ4, the_vigil_of_the_anchor/the_verdant_crossing#w8879occ5, the_vigil_of_the_anchor/the_verdant_crossing#w8879occ6 …
+- **salvaged Anunnaki armor** ×2 (lines 32, 238): the_vigil_of_the_anchor/the_verdant_crossing#w9823, the_vigil_of_the_anchor/the_verdant_crossing#w9823occ2
+- **Anunnaki** ×4 (lines 32, 62, 138, 350) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_vigil_of_the_anchor/the_verdant_crossing#w2976, the_vigil_of_the_anchor/the_verdant_crossing#w2976occ2, the_vigil_of_the_anchor/the_verdant_crossing#w2976occ3, the_vigil_of_the_anchor/the_verdant_crossing#w2976occ6
+- **Lyra** ×8 (lines 34, 66, 128, 130, 154, 194, 226, 314) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w10622, the_vigil_of_the_anchor/the_verdant_crossing#w10622occ2, the_vigil_of_the_anchor/the_verdant_crossing#w10622occ3, the_vigil_of_the_anchor/the_verdant_crossing#w10622occ4, the_vigil_of_the_anchor/the_verdant_crossing#w10622occ5, the_vigil_of_the_anchor/the_verdant_crossing#w10622occ6 …
+- **bandages** ×1 (lines 34): the_vigil_of_the_anchor/the_verdant_crossing#w13671
+- **casualties** ×3 (lines 34, 162, 246): the_vigil_of_the_anchor/the_verdant_crossing#w3633, the_vigil_of_the_anchor/the_verdant_crossing#w3633occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3633occ3
+- **air** ×9 (lines 34, 52, 56, 128, 156, 188, 210, 278, 296): the_vigil_of_the_anchor/the_verdant_crossing#w1245, the_vigil_of_the_anchor/the_verdant_crossing#w1245occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1245occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1245occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1245occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1245occ6 …
+- **the farms** ×1 (lines 36): the_vigil_of_the_anchor/the_verdant_crossing#w20occ33
+- **the people living on those farms** ×1 (lines 36): the_vigil_of_the_anchor/the_verdant_crossing#w20occ34
+- **her voice** ×3 (lines 40, 74, 340): the_vigil_of_the_anchor/the_verdant_crossing#w109occ6, the_vigil_of_the_anchor/the_verdant_crossing#w109occ11, the_vigil_of_the_anchor/the_verdant_crossing#w109occ37
+- **two hundred souls** ×1 (lines 44): the_vigil_of_the_anchor/the_verdant_crossing#w212
+- **move** ×3 (lines 46, 78, 110): the_vigil_of_the_anchor/the_verdant_crossing#w578, the_vigil_of_the_anchor/the_verdant_crossing#w578occ2, the_vigil_of_the_anchor/the_verdant_crossing#w578occ3
+- **ACT 1: THE DYING FOREST** ×1 (lines 48) [all caps]: the_vigil_of_the_anchor/the_verdant_crossing#w13674
+- **The forest** ×6 (lines 50, 118, 250, 302, 316, 352) [variant of the forest]: the_vigil_of_the_anchor/the_verdant_crossing#w10occ5, the_vigil_of_the_anchor/the_verdant_crossing#w10occ20, the_vigil_of_the_anchor/the_verdant_crossing#w10occ36, the_vigil_of_the_anchor/the_verdant_crossing#w10occ47, the_vigil_of_the_anchor/the_verdant_crossing#w10occ49, the_vigil_of_the_anchor/the_verdant_crossing#w10occ53
+- **tree line** ×2 (lines 52, 210): the_vigil_of_the_anchor/the_verdant_crossing#w1371, the_vigil_of_the_anchor/the_verdant_crossing#w1371occ2
+- **Leaves** ×1 (lines 52): the_vigil_of_the_anchor/the_verdant_crossing#w13678
+- **The ground** ×2 (lines 52, 130): the_vigil_of_the_anchor/the_verdant_crossing#w10occ6, the_vigil_of_the_anchor/the_verdant_crossing#w10occ23
+- **ground** ×6 (lines 52, 100, 116, 130, 212): the_vigil_of_the_anchor/the_verdant_crossing#w196, the_vigil_of_the_anchor/the_verdant_crossing#w196occ2, the_vigil_of_the_anchor/the_verdant_crossing#w196occ3, the_vigil_of_the_anchor/the_verdant_crossing#w196occ4, the_vigil_of_the_anchor/the_verdant_crossing#w196occ5, the_vigil_of_the_anchor/the_verdant_crossing#w196occ6
+- **a sphere** ×1 (lines 56): the_vigil_of_the_anchor/the_verdant_crossing#w27occ15
+- **wood** ×4 (lines 58, 160, 316, 338): the_vigil_of_the_anchor/the_verdant_crossing#w2127, the_vigil_of_the_anchor/the_verdant_crossing#w2127occ2, the_vigil_of_the_anchor/the_verdant_crossing#w2127occ3, the_vigil_of_the_anchor/the_verdant_crossing#w2127occ4
+- **The first skirmish** ×1 (lines 60): the_vigil_of_the_anchor/the_verdant_crossing#w10occ11
+- **wolves** ×1 (lines 62): the_vigil_of_the_anchor/the_verdant_crossing#w13684
+- **bears** ×1 (lines 62): the_vigil_of_the_anchor/the_verdant_crossing#w6123
+- **a great stag** ×1 (lines 62): the_vigil_of_the_anchor/the_verdant_crossing#w27occ19
+- **The Legion** ×3 (lines 64, 118, 152) [variant of the Legion, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/the_verdant_crossing#w10occ12, the_vigil_of_the_anchor/the_verdant_crossing#w10occ19, the_vigil_of_the_anchor/the_verdant_crossing#w10occ27
+- **soldiers** ×3 (lines 66, 130, 180) [variant of Soldiers]: the_vigil_of_the_anchor/the_verdant_crossing#w4818, the_vigil_of_the_anchor/the_verdant_crossing#w4818occ2, the_vigil_of_the_anchor/the_verdant_crossing#w4818occ3
+- **tincture** ×2 (lines 66, 128): the_vigil_of_the_anchor/the_verdant_crossing#w13689, the_vigil_of_the_anchor/the_verdant_crossing#w13689occ2
+- **a gully** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w27occ22
+- **gully** ×4 (lines 70, 90, 120, 166): the_vigil_of_the_anchor/the_verdant_crossing#w13691, the_vigil_of_the_anchor/the_verdant_crossing#w13691occ2, the_vigil_of_the_anchor/the_verdant_crossing#w13691occ3, the_vigil_of_the_anchor/the_verdant_crossing#w13691occ4
+- **a stream** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w27occ23
+- **Twenty-three people** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w2719
+- **half-Giants** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w1208
+- **hunting spears** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w9673
+- **spears** ×2 (lines 70, 88): the_vigil_of_the_anchor/the_verdant_crossing#w3590, the_vigil_of_the_anchor/the_verdant_crossing#w3590occ2
+- **knives** ×1 (lines 70): the_vigil_of_the_anchor/the_verdant_crossing#w10818
+- **a young woman** ×1 (lines 72): the_vigil_of_the_anchor/the_verdant_crossing#w27occ25
+- **Marek** ×15 (lines 86, 88, 90, 102, 106, 112, 120, 166, 194, 336, 346, 350, 352, 354, 356) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w13695, the_vigil_of_the_anchor/the_verdant_crossing#w13695occ2, the_vigil_of_the_anchor/the_verdant_crossing#w13695occ3, the_vigil_of_the_anchor/the_verdant_crossing#w13695occ4, the_vigil_of_the_anchor/the_verdant_crossing#w13695occ5, the_vigil_of_the_anchor/the_verdant_crossing#w13695occ6 …
+- **weapon** ×2 (lines 90, 108): the_vigil_of_the_anchor/the_verdant_crossing#w3144, the_vigil_of_the_anchor/the_verdant_crossing#w3144occ2
+- **vrill** ×2 (lines 100, 140): the_vigil_of_the_anchor/the_verdant_crossing#w92, the_vigil_of_the_anchor/the_verdant_crossing#w92occ3
+- **energy** ×8 (lines 100, 104, 142, 214, 220, 226, 238, 350): the_vigil_of_the_anchor/the_verdant_crossing#w375, the_vigil_of_the_anchor/the_verdant_crossing#w375occ2, the_vigil_of_the_anchor/the_verdant_crossing#w375occ3, the_vigil_of_the_anchor/the_verdant_crossing#w375occ5, the_vigil_of_the_anchor/the_verdant_crossing#w375occ6, the_vigil_of_the_anchor/the_verdant_crossing#w375occ7 …
+- **pulled** ×3 (lines 100, 130, 242): the_vigil_of_the_anchor/the_verdant_crossing#w6885, the_vigil_of_the_anchor/the_verdant_crossing#w6885occ2, the_vigil_of_the_anchor/the_verdant_crossing#w6885occ3
+- **vrill manipulation** ×1 (lines 104): the_vigil_of_the_anchor/the_verdant_crossing#w92occ2
+- **pulse** ×2 (lines 106, 350): the_vigil_of_the_anchor/the_verdant_crossing#w1838, the_vigil_of_the_anchor/the_verdant_crossing#w1838occ2
+- **observation** ×1 (lines 108): the_vigil_of_the_anchor/the_verdant_crossing#w137
+- **Map** ×1 (lines 108) [variant of map]: the_vigil_of_the_anchor/the_verdant_crossing#w13697
+- **Track** ×1 (lines 108): the_vigil_of_the_anchor/the_verdant_crossing#w13698
+- **Knowledge** ×1 (lines 108): the_vigil_of_the_anchor/the_verdant_crossing#w3711
+- **forest craft** ×1 (lines 110): the_vigil_of_the_anchor/the_verdant_crossing#w1413occ11
+- **silently** ×1 (lines 110): the_vigil_of_the_anchor/the_verdant_crossing#w11371
+- **find** ×1 (lines 110): the_vigil_of_the_anchor/the_verdant_crossing#w981
+- **clean water** ×1 (lines 110): the_vigil_of_the_anchor/the_verdant_crossing#w4719occ4
+- **listen** ×2 (lines 110, 352): the_vigil_of_the_anchor/the_verdant_crossing#w836, the_vigil_of_the_anchor/the_verdant_crossing#w836occ2
+- **say** ×3 (lines 110, 250): the_vigil_of_the_anchor/the_verdant_crossing#w4093, the_vigil_of_the_anchor/the_verdant_crossing#w4093occ2, the_vigil_of_the_anchor/the_verdant_crossing#w4093occ3
+- **fighters** ×2 (lines 118, 194): the_vigil_of_the_anchor/the_verdant_crossing#w10020, the_vigil_of_the_anchor/the_verdant_crossing#w10020occ2
+- **ACT** ×2 (lines 124, 184) [all caps]: the_vigil_of_the_anchor/the_verdant_crossing#w13674occ2, the_vigil_of_the_anchor/the_verdant_crossing#w13674occ3
+- **day** ×3 (lines 126, 162, 186): the_vigil_of_the_anchor/the_verdant_crossing#w792, the_vigil_of_the_anchor/the_verdant_crossing#w792occ2, the_vigil_of_the_anchor/the_verdant_crossing#w792occ3
+- **Soldiers** ×2 (lines 128, 160) [variant of soldiers]: the_vigil_of_the_anchor/the_verdant_crossing#w8368, the_vigil_of_the_anchor/the_verdant_crossing#w8368occ2
+- **coughing** ×1 (lines 128): the_vigil_of_the_anchor/the_verdant_crossing#w1357
+- **lungs** ×1 (lines 128): the_vigil_of_the_anchor/the_verdant_crossing#w1358
+- **cloth masks** ×1 (lines 128): the_vigil_of_the_anchor/the_verdant_crossing#w8489
+- **sinkhole** ×1 (lines 130): the_vigil_of_the_anchor/the_verdant_crossing#w11029
+- **warning** ×2 (lines 130, 132): the_vigil_of_the_anchor/the_verdant_crossing#w1410, the_vigil_of_the_anchor/the_verdant_crossing#w1410occ2
+- **choking** ×1 (lines 130): the_vigil_of_the_anchor/the_verdant_crossing#w8044
+- **blistering** ×1 (lines 130): the_vigil_of_the_anchor/the_verdant_crossing#w13702
+- **her face** ×2 (lines 130, 314): the_vigil_of_the_anchor/the_verdant_crossing#w109occ18, the_vigil_of_the_anchor/the_verdant_crossing#w109occ32
+- **dusk** ×2 (lines 138, 312): the_vigil_of_the_anchor/the_verdant_crossing#w5256, the_vigil_of_the_anchor/the_verdant_crossing#w5256occ2
+- **Igigi** ×6 (lines 140, 146, 150, 188, 226, 298) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w3093, the_vigil_of_the_anchor/the_verdant_crossing#w3093occ2, the_vigil_of_the_anchor/the_verdant_crossing#w3093occ3, the_vigil_of_the_anchor/the_verdant_crossing#w3093occ4, the_vigil_of_the_anchor/the_verdant_crossing#w3093occ5, the_vigil_of_the_anchor/the_verdant_crossing#w3093occ6
+- **device** ×1 (lines 140): the_vigil_of_the_anchor/the_verdant_crossing#w5561
+- **canisters** ×1 (lines 140): the_vigil_of_the_anchor/the_verdant_crossing#w13705
+- **arrow** ×2 (lines 142, 230): the_vigil_of_the_anchor/the_verdant_crossing#w12112, the_vigil_of_the_anchor/the_verdant_crossing#w12112occ2
+- **harvester** ×1 (lines 142): the_vigil_of_the_anchor/the_verdant_crossing#w12219
+- **neck joint** ×1 (lines 142): the_vigil_of_the_anchor/the_verdant_crossing#w9152
+- **armored fist** ×1 (lines 146): the_vigil_of_the_anchor/the_verdant_crossing#w9031
+- **chest plate** ×1 (lines 146): the_vigil_of_the_anchor/the_verdant_crossing#w1927
+- **noise** ×1 (lines 148): the_vigil_of_the_anchor/the_verdant_crossing#w1153
+- **shapes** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w2934
+- **corrupted** ×4 (lines 150, 152, 188, 298): the_vigil_of_the_anchor/the_verdant_crossing#w4792, the_vigil_of_the_anchor/the_verdant_crossing#w4792occ2, the_vigil_of_the_anchor/the_verdant_crossing#w4792occ3, the_vigil_of_the_anchor/the_verdant_crossing#w4792occ4
+- **forest dwellers** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w1413occ14
+- **bodies** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w316
+- **melted** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w4843
+- **environment** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w5874
+- **twitching** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w7884
+- **grace** ×1 (lines 150): the_vigil_of_the_anchor/the_verdant_crossing#w778
+- **shields** ×4 (lines 152, 188, 196, 210): the_vigil_of_the_anchor/the_verdant_crossing#w9578, the_vigil_of_the_anchor/the_verdant_crossing#w9578occ2, the_vigil_of_the_anchor/the_verdant_crossing#w9578occ3, the_vigil_of_the_anchor/the_verdant_crossing#w9578occ4
+- **night** ×1 (lines 160): the_vigil_of_the_anchor/the_verdant_crossing#w1683
+- **dead oaks** ×1 (lines 160): the_vigil_of_the_anchor/the_verdant_crossing#w3669occ7
+- **burn** ×2 (lines 160, 202): the_vigil_of_the_anchor/the_verdant_crossing#w3247, the_vigil_of_the_anchor/the_verdant_crossing#w3247occ2
+- **warmth** ×1 (lines 160): the_vigil_of_the_anchor/the_verdant_crossing#w1744
+- **breath** ×1 (lines 160): the_vigil_of_the_anchor/the_verdant_crossing#w2163
+- **progress** ×1 (lines 162): the_vigil_of_the_anchor/the_verdant_crossing#w2433
+- **saved** ×5 (lines 166, 316, 326, 336, 364): the_vigil_of_the_anchor/the_verdant_crossing#w808, the_vigil_of_the_anchor/the_verdant_crossing#w808occ2, the_vigil_of_the_anchor/the_verdant_crossing#w808occ3, the_vigil_of_the_anchor/the_verdant_crossing#w808occ4, the_vigil_of_the_anchor/the_verdant_crossing#w808occ5
+- **dying forest** ×3 (lines 168, 246, 356): the_vigil_of_the_anchor/the_verdant_crossing#w1620occ8, the_vigil_of_the_anchor/the_verdant_crossing#w1620occ9, the_vigil_of_the_anchor/the_verdant_crossing#w1620occ11
+- **head** ×1 (lines 176): the_vigil_of_the_anchor/the_verdant_crossing#w1224
+- **shoulder** ×1 (lines 176): the_vigil_of_the_anchor/the_verdant_crossing#w3469
+- **arm** ×1 (lines 178): the_vigil_of_the_anchor/the_verdant_crossing#w4872
+- **obsidian spike** ×1 (lines 188): the_vigil_of_the_anchor/the_verdant_crossing#w4603
+- **violet light** ×3 (lines 188, 278, 292): the_vigil_of_the_anchor/the_verdant_crossing#w7233occ2, the_vigil_of_the_anchor/the_verdant_crossing#w7233occ5, the_vigil_of_the_anchor/the_verdant_crossing#w7233occ6
+- **energy shields** ×1 (lines 188): the_vigil_of_the_anchor/the_verdant_crossing#w375occ4
+- **guard towers** ×1 (lines 188): the_vigil_of_the_anchor/the_verdant_crossing#w3614
+- **patrols of corrupted Igigi** ×1 (lines 188): the_vigil_of_the_anchor/the_verdant_crossing#w4378
+- **spyglass** ×1 (lines 190): the_vigil_of_the_anchor/the_verdant_crossing#w13714
+- **strike team** ×2 (lines 194, 212): the_vigil_of_the_anchor/the_verdant_crossing#w5019occ2, the_vigil_of_the_anchor/the_verdant_crossing#w5019occ3
+- **Anunnaki systems** ×1 (lines 198): the_vigil_of_the_anchor/the_verdant_crossing#w2976occ4
+- **Energy bolts** ×1 (lines 210): the_vigil_of_the_anchor/the_verdant_crossing#w5725
+- **dead ground** ×1 (lines 212): the_vigil_of_the_anchor/the_verdant_crossing#w3669occ10
+- **crumbling ruins** ×1 (lines 212): the_vigil_of_the_anchor/the_verdant_crossing#w3718
+- **shield generator** ×1 (lines 214): the_vigil_of_the_anchor/the_verdant_crossing#w3634occ2
+- **crystalline structure** ×1 (lines 214): the_vigil_of_the_anchor/the_verdant_crossing#w36
+- **dome of violet energy** ×1 (lines 214): the_vigil_of_the_anchor/the_verdant_crossing#w10372
+- **front lines** ×1 (lines 224): the_vigil_of_the_anchor/the_verdant_crossing#w4831
+- **dark archway** ×1 (lines 226): the_vigil_of_the_anchor/the_verdant_crossing#w1698
+- **door** ×2 (lines 228, 288): the_vigil_of_the_anchor/the_verdant_crossing#w6984, the_vigil_of_the_anchor/the_verdant_crossing#w6984occ2
+- **DRAGON COUNCIL CUTAWAY** ×1 (lines 234) [all caps]: the_vigil_of_the_anchor/the_verdant_crossing#w13722
+- **temporal feed** ×1 (lines 236): the_vigil_of_the_anchor/the_verdant_crossing#w133
+- **Anunnaki armor** ×1 (lines 238): the_vigil_of_the_anchor/the_verdant_crossing#w2976occ5
+- **Oreck’s vitals** ×1 (lines 242): the_vigil_of_the_anchor/the_verdant_crossing#w8879occ13
+- **burns** ×2 (lines 252, 314): the_vigil_of_the_anchor/the_verdant_crossing#w5513, the_vigil_of_the_anchor/the_verdant_crossing#w5513occ2
+- **Needles** ×2 (lines 262, 332) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_verdant_crossing#w4176, the_vigil_of_the_anchor/the_verdant_crossing#w4176occ2
+- **Holographic interfaces** ×1 (lines 278): the_vigil_of_the_anchor/the_verdant_crossing#w13741
+- **alien mathematics** ×1 (lines 278): the_vigil_of_the_anchor/the_verdant_crossing#w3010
+- **central crystal** ×1 (lines 278): the_vigil_of_the_anchor/the_verdant_crossing#w2636
+- **crystal** ×6 (lines 278, 284, 286, 292, 350, 354): the_vigil_of_the_anchor/the_verdant_crossing#w1113, the_vigil_of_the_anchor/the_verdant_crossing#w1113occ2, the_vigil_of_the_anchor/the_verdant_crossing#w1113occ3, the_vigil_of_the_anchor/the_verdant_crossing#w1113occ4, the_vigil_of_the_anchor/the_verdant_crossing#w1113occ5, the_vigil_of_the_anchor/the_verdant_crossing#w1113occ6
+- **protocols** ×2 (lines 282, 286): the_vigil_of_the_anchor/the_verdant_crossing#w3057, the_vigil_of_the_anchor/the_verdant_crossing#w3057occ2
+- **the crystal** ×3 (lines 284, 292, 354): the_vigil_of_the_anchor/the_verdant_crossing#w20occ141, the_vigil_of_the_anchor/the_verdant_crossing#w20occ146, the_vigil_of_the_anchor/the_verdant_crossing#w20occ173
+- **dead trees** ×2 (lines 296, 370): the_vigil_of_the_anchor/the_verdant_crossing#w3669occ13, the_vigil_of_the_anchor/the_verdant_crossing#w3669occ18
+- **gray advance** ×1 (lines 296): the_vigil_of_the_anchor/the_verdant_crossing#w13555occ5
+- **lost** ×4 (lines 298, 316, 327, 366): the_vigil_of_the_anchor/the_verdant_crossing#w314, the_vigil_of_the_anchor/the_verdant_crossing#w314occ2, the_vigil_of_the_anchor/the_verdant_crossing#w314occ3, the_vigil_of_the_anchor/the_verdant_crossing#w314occ4
+- **the console** ×1 (lines 300): the_vigil_of_the_anchor/the_verdant_crossing#w20occ158
+- **ACT 4: AFTERMATH** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_verdant_crossing#w13674occ4
+- **his scaled skin** ×1 (lines 314): the_vigil_of_the_anchor/the_verdant_crossing#w136occ27
+- **the victory** ×1 (lines 316): the_vigil_of_the_anchor/the_verdant_crossing#w20occ162
+- **[Sketch of Needle Spire]** ×1 (lines 321): the_vigil_of_the_anchor/the_verdant_crossing#p10871
+- **Day 3 - The Silent Tower** ×1 (lines 322): the_vigil_of_the_anchor/the_verdant_crossing#w1841
+- **Reconfigured** ×1 (lines 323): the_vigil_of_the_anchor/the_verdant_crossing#w13752
+- **Corruption halted** ×1 (lines 323): the_vigil_of_the_anchor/the_verdant_crossing#w13032occ2
+- **23 down** ×1 (lines 324): the_vigil_of_the_anchor/the_verdant_crossing#w5439occ2
+- **Oreck's armor** ×1 (lines 324): the_vigil_of_the_anchor/the_verdant_crossing#w8879occ15
+- **Eastern forest** ×1 (lines 326): the_vigil_of_the_anchor/the_verdant_crossing#w4137
+- **Western forest** ×1 (lines 327): the_vigil_of_the_anchor/the_verdant_crossing#w4150
+- **40% victory** ×1 (lines 329): the_vigil_of_the_anchor/the_verdant_crossing#w13739occ4
+- **Can't think about that now** ×1 (lines 331): the_vigil_of_the_anchor/the_verdant_crossing#w2087occ2
+- **Two more Needles** ×1 (lines 332): the_vigil_of_the_anchor/the_verdant_crossing#w215occ3
+- **to go** ×1 (lines 332): the_vigil_of_the_anchor/the_verdant_crossing#w71occ41
+- **Maybe three** ×1 (lines 333): the_vigil_of_the_anchor/the_verdant_crossing#w1871occ3
+- **her Rangers** ×1 (lines 336): the_vigil_of_the_anchor/the_verdant_crossing#w109occ35
+- **the golden Needle** ×2 (lines 336, 370): the_vigil_of_the_anchor/the_verdant_crossing#w20occ163, the_vigil_of_the_anchor/the_verdant_crossing#w20occ178
+- **leather cord** ×1 (lines 338): the_vigil_of_the_anchor/the_verdant_crossing#w11251
+- **carved leaf** ×1 (lines 338): the_vigil_of_the_anchor/the_verdant_crossing#w443
+- **survived the corruption** ×1 (lines 338): the_vigil_of_the_anchor/the_verdant_crossing#w485
+- **chosen to live** ×1 (lines 338): the_vigil_of_the_anchor/the_verdant_crossing#w918
+- **placed the cord** ×1 (lines 342): the_vigil_of_the_anchor/the_verdant_crossing#w569occ3
+- **Marek’s neck** ×1 (lines 342): the_vigil_of_the_anchor/the_verdant_crossing#w13695occ11
+- **The leaf** ×1 (lines 342): the_vigil_of_the_anchor/the_verdant_crossing#w10occ52
+- **her chest** ×1 (lines 342): the_vigil_of_the_anchor/the_verdant_crossing#w109occ38
+- **small crystal** ×1 (lines 350): the_vigil_of_the_anchor/the_verdant_crossing#w1634occ2
+- **salvaged Anunnaki tech** ×1 (lines 350): the_vigil_of_the_anchor/the_verdant_crossing#w9823occ3
+- **repurposed** ×1 (lines 350): the_vigil_of_the_anchor/the_verdant_crossing#w4532
+- **the Needle’s energy** ×1 (lines 350): the_vigil_of_the_anchor/the_verdant_crossing#w20occ170
+- **his bow** ×1 (lines 352): the_vigil_of_the_anchor/the_verdant_crossing#w136occ28
+- **pile of gifts** ×1 (lines 352): the_vigil_of_the_anchor/the_verdant_crossing#w11602
+- **the Needle’s base** ×1 (lines 356): the_vigil_of_the_anchor/the_verdant_crossing#w20occ175
+- **Twelve souls** ×1 (lines 356): the_vigil_of_the_anchor/the_verdant_crossing#w6415
+- **rebirth** ×1 (lines 356): the_vigil_of_the_anchor/the_verdant_crossing#w6108
+- **Three thousand years** ×1 (lines 358): the_vigil_of_the_anchor/the_verdant_crossing#w142occ5
+- **their descendants** ×1 (lines 358): the_vigil_of_the_anchor/the_verdant_crossing#w48occ17
+- **next Needle** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w1869
+- **Scout reports** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w13661occ2
+- **badlands** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w13758
+- **volcanic region** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w1511
+- **three days’ march** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w696occ9
+- **Worse terrain** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w10089
+- **Worse defenses** ×1 (lines 362): the_vigil_of_the_anchor/the_verdant_crossing#w10089occ2
+- **new page** ×1 (lines 372): the_vigil_of_the_anchor/the_verdant_crossing#w523occ4
+- **the march** ×1 (lines 374): the_vigil_of_the_anchor/the_verdant_crossing#w20occ181
+- **end of chapter 042-the verdant crossing** ×1 (lines 376): the_vigil_of_the_anchor/the_verdant_crossing#w1091
+
+## Not found in the cited line (kept for review)
+
+- L12: the Great Green Swamp
+- L18: the Dragon Mail
+- L26: a map
+- L30: a march
+- L40: a march
+- L42: the Legion
+- L54: a map
+- L58: a trunk
+- L68: a makeshift camp
+- L70: a Nephoretti
+- L74: a spear
+- L76: the Legion
+- L78: Halvar
+- L80: Marek
+- L106: breath
+- L106: ask
+- L106: take
+- L108: spread
+- L108: hesitate
+- L112: Dragon Mail
+- L112: vrill
+- L114: Needle
+- L116: fighters
+- L122: gully
+- L128: breath
+- L130: fall
+- L134: broadcast
+- L136: armor
+- L136: metal
+- L136: calling
+- L140: siphon
+- L146: energy blades
+- L150: move
+- L154: soldier
+- L154: corrupted bear
+- L154: fur
+- L154: sloughing
+- L156: Mika
+- L156: map
+- L156: casualties
+- L156: terrain
+- L158: Lyra
+- L158: work
+- L158: Mika
+- L158: map
+- L158: update
+- L158: map
+- L160: huddle
+- L162: sketch
+- L170: Geralt
+- L176: Mika
+- L178: Geralt
+- L180: Mika
+- L180: close
+- L182: Geralt
+- L200: armor
+- L206: armor
+- L230: door
+- L240: Anunnaki armor
+- L244: Dragon Mail
+- L246: Luminaire
+- L248: Luminaire
+- L250: Luminaire
+- L254: Luminaire
+- L256: Luminaire
+- L258: Luminaire
+- L260: Luminaire
+- L264: Needles
+- L266: Needles
+- L270: Legion
+- L272: Legion
+- L274: INSIDE THE NEEDLE
+- L290: door
+- L292: door
+- L304: the forest
+- L306: the forest
+- L314: the Legion
+- L314: armor
+- L320: 
+- L329: 6,0% failure
+- L334: 
+- L342: Mika
+- L344: her smile
+- L346: the crystal
+- L346: salvaged Anunnaki tech
+- L346: repurposed
+- L348: Jorik
+- L348: his bow
+- L348: pile of gifts
+- L348: First Ranger bow
+- L348: this one’s earned
+- L360: 
+- L366: Geralt
+- L368: Mika

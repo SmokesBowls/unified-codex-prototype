@@ -1,0 +1,364 @@
+---
+chapter_number: '043'
+chapter: the_vigil_of_the_anchor/the_badlands_crucible
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/043_the_badlands_crucible.md
+source_sha256: 6a285d65d233c6b2348bb11d40c1fa899d37a3fc005274d552cc33c88a34beb1
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/the_badlands_crucible
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The Plains** ×4 (lines 6, 12, 132, 361) [variant of the Plains]: the_vigil_of_the_anchor/the_badlands_crucible#w10, the_vigil_of_the_anchor/the_badlands_crucible#w10occ4, the_vigil_of_the_anchor/the_badlands_crucible#w10occ30, the_vigil_of_the_anchor/the_badlands_crucible#w10occ76
+- **Forest Needle** ×3 (lines 8, 12, 168) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w2444, the_vigil_of_the_anchor/the_badlands_crucible#w2444occ2, the_vigil_of_the_anchor/the_badlands_crucible#w2444occ5
+- **Needle** ×19 (lines 8, 12, 20, 108, 132, 168, 196, 234, 240, 268, 322, 344, 359, 367, 374, 398, 412) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w3448, the_vigil_of_the_anchor/the_badlands_crucible#w3448occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3448occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3448occ4, the_vigil_of_the_anchor/the_badlands_crucible#w3448occ5, the_vigil_of_the_anchor/the_badlands_crucible#w3448occ6 …
+- **Legion** ×10 (lines 8, 14, 122, 138, 224, 230, 240, 359, 365, 416) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/the_badlands_crucible#w10923, the_vigil_of_the_anchor/the_badlands_crucible#w10923occ2, the_vigil_of_the_anchor/the_badlands_crucible#w10923occ3, the_vigil_of_the_anchor/the_badlands_crucible#w10923occ4, the_vigil_of_the_anchor/the_badlands_crucible#w10923occ5, the_vigil_of_the_anchor/the_badlands_crucible#w10923occ6 …
+- **air** ×7 (lines 8, 28, 54, 78, 128, 250, 298) [variant of Air]: the_vigil_of_the_anchor/the_badlands_crucible#w1245, the_vigil_of_the_anchor/the_badlands_crucible#w1245occ2, the_vigil_of_the_anchor/the_badlands_crucible#w1245occ3, the_vigil_of_the_anchor/the_badlands_crucible#w1245occ4, the_vigil_of_the_anchor/the_badlands_crucible#w1245occ5, the_vigil_of_the_anchor/the_badlands_crucible#w1245occ6 …
+- **ground** ×9 (lines 8, 20, 28, 30, 38, 116, 132, 198, 357): the_vigil_of_the_anchor/the_badlands_crucible#w196, the_vigil_of_the_anchor/the_badlands_crucible#w196occ2, the_vigil_of_the_anchor/the_badlands_crucible#w196occ3, the_vigil_of_the_anchor/the_badlands_crucible#w196occ4, the_vigil_of_the_anchor/the_badlands_crucible#w196occ5, the_vigil_of_the_anchor/the_badlands_crucible#w196occ6 …
+- **soldiers** ×12 (lines 8, 14, 54, 68, 96, 152, 172, 174, 176, 200, 224, 230): the_vigil_of_the_anchor/the_badlands_crucible#w4818, the_vigil_of_the_anchor/the_badlands_crucible#w4818occ2, the_vigil_of_the_anchor/the_badlands_crucible#w4818occ3, the_vigil_of_the_anchor/the_badlands_crucible#w4818occ4, the_vigil_of_the_anchor/the_badlands_crucible#w4818occ5, the_vigil_of_the_anchor/the_badlands_crucible#w4818occ6 …
+- **Lyra** ×13 (lines 8, 14, 22, 42, 92, 148, 262, 266, 268, 296, 304, 336, 356) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w10622, the_vigil_of_the_anchor/the_badlands_crucible#w10622occ2, the_vigil_of_the_anchor/the_badlands_crucible#w10622occ3, the_vigil_of_the_anchor/the_badlands_crucible#w10622occ4, the_vigil_of_the_anchor/the_badlands_crucible#w10622occ5, the_vigil_of_the_anchor/the_badlands_crucible#w10622occ6 …
+- **wounded** ×5 (lines 8, 88, 90, 96, 356): the_vigil_of_the_anchor/the_badlands_crucible#w1538, the_vigil_of_the_anchor/the_badlands_crucible#w1538occ2, the_vigil_of_the_anchor/the_badlands_crucible#w1538occ3, the_vigil_of_the_anchor/the_badlands_crucible#w1538occ4, the_vigil_of_the_anchor/the_badlands_crucible#w1538occ5
+- **Mika** ×12 (lines 10, 20, 92, 98, 114, 138, 152, 176, 224, 238, 252, 254) [capitalised mid-sentence, also a Codex name: character Mika]: the_vigil_of_the_anchor/the_badlands_crucible#w7362, the_vigil_of_the_anchor/the_badlands_crucible#w7362occ2, the_vigil_of_the_anchor/the_badlands_crucible#w7362occ3, the_vigil_of_the_anchor/the_badlands_crucible#w7362occ4, the_vigil_of_the_anchor/the_badlands_crucible#w7362occ5, the_vigil_of_the_anchor/the_badlands_crucible#w7362occ6 …
+- **data-slate** ×1 (lines 10): the_vigil_of_the_anchor/the_badlands_crucible#w1804
+- **ash** ×9 (lines 12, 24, 26, 56, 68, 108, 138, 162, 238): the_vigil_of_the_anchor/the_badlands_crucible#w447, the_vigil_of_the_anchor/the_badlands_crucible#w447occ2, the_vigil_of_the_anchor/the_badlands_crucible#w447occ3, the_vigil_of_the_anchor/the_badlands_crucible#w447occ5, the_vigil_of_the_anchor/the_badlands_crucible#w447occ6, the_vigil_of_the_anchor/the_badlands_crucible#w447occ7 …
+- **Water** ×2 (lines 12, 148): the_vigil_of_the_anchor/the_badlands_crucible#w208, the_vigil_of_the_anchor/the_badlands_crucible#w208occ2
+- **healer’s robes** ×1 (lines 14): the_vigil_of_the_anchor/the_badlands_crucible#w12756
+- **eyes** ×7 (lines 14, 48, 58, 248, 274, 354, 371): the_vigil_of_the_anchor/the_badlands_crucible#w1180, the_vigil_of_the_anchor/the_badlands_crucible#w1180occ2, the_vigil_of_the_anchor/the_badlands_crucible#w1180occ3, the_vigil_of_the_anchor/the_badlands_crucible#w1180occ4, the_vigil_of_the_anchor/the_badlands_crucible#w1180occ5, the_vigil_of_the_anchor/the_badlands_crucible#w1180occ6 …
+- **the Plains** ×3 (lines 16, 332, 342) [variant of The Plains]: the_vigil_of_the_anchor/the_badlands_crucible#w20occ14, the_vigil_of_the_anchor/the_badlands_crucible#w20occ195, the_vigil_of_the_anchor/the_badlands_crucible#w20occ201
+- **The mathematics** ×2 (lines 18, 392): the_vigil_of_the_anchor/the_badlands_crucible#w10occ5, the_vigil_of_the_anchor/the_badlands_crucible#w10occ80
+- **Luminaire** ×20 (lines 18, 60, 66, 76, 84, 94, 162, 184, 206, 214, 242, 288, 300, 306, 310, 314, 334, 338, 363, 387) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w11797, the_vigil_of_the_anchor/the_badlands_crucible#w11797occ2, the_vigil_of_the_anchor/the_badlands_crucible#w11797occ3, the_vigil_of_the_anchor/the_badlands_crucible#w11797occ4, the_vigil_of_the_anchor/the_badlands_crucible#w11797occ5, the_vigil_of_the_anchor/the_badlands_crucible#w11797occ6 …
+- **starlight** ×2 (lines 18, 166): the_vigil_of_the_anchor/the_badlands_crucible#w2749, the_vigil_of_the_anchor/the_badlands_crucible#w2749occ2
+- **armored forearm** ×1 (lines 20): the_vigil_of_the_anchor/the_badlands_crucible#w9031
+- **Jorik** ×15 (lines 20, 22, 30, 48, 82, 110, 138, 142, 152, 262, 268, 276, 280, 298, 336) [capitalised mid-sentence, also a Codex name: character Jorik]: the_vigil_of_the_anchor/the_badlands_crucible#w12089, the_vigil_of_the_anchor/the_badlands_crucible#w12089occ2, the_vigil_of_the_anchor/the_badlands_crucible#w12089occ3, the_vigil_of_the_anchor/the_badlands_crucible#w12089occ4, the_vigil_of_the_anchor/the_badlands_crucible#w12089occ5, the_vigil_of_the_anchor/the_badlands_crucible#w12089occ6 …
+- **body** ×4 (lines 22, 86, 338, 354): the_vigil_of_the_anchor/the_badlands_crucible#w565, the_vigil_of_the_anchor/the_badlands_crucible#w565occ2, the_vigil_of_the_anchor/the_badlands_crucible#w565occ3, the_vigil_of_the_anchor/the_badlands_crucible#w565occ4
+- **Tharn** ×9 (lines 22, 138, 194, 196, 204, 214, 216, 354, 386) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w13780, the_vigil_of_the_anchor/the_badlands_crucible#w13780occ2, the_vigil_of_the_anchor/the_badlands_crucible#w13780occ3, the_vigil_of_the_anchor/the_badlands_crucible#w13780occ4, the_vigil_of_the_anchor/the_badlands_crucible#w13780occ5, the_vigil_of_the_anchor/the_badlands_crucible#w13780occ6 …
+- **Giant** ×2 (lines 22, 194) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w1399, the_vigil_of_the_anchor/the_badlands_crucible#w1399occ2
+- **shield** ×7 (lines 24, 40, 214, 234, 240, 242, 254): the_vigil_of_the_anchor/the_badlands_crucible#w3634, the_vigil_of_the_anchor/the_badlands_crucible#w3634occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3634occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3634occ4, the_vigil_of_the_anchor/the_badlands_crucible#w3634occ5, the_vigil_of_the_anchor/the_badlands_crucible#w3634occ6 …
+- **dead** ×9 (lines 26, 90, 120, 254, 336, 356, 365, 418): the_vigil_of_the_anchor/the_badlands_crucible#w3669, the_vigil_of_the_anchor/the_badlands_crucible#w3669occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3669occ4, the_vigil_of_the_anchor/the_badlands_crucible#w3669occ5, the_vigil_of_the_anchor/the_badlands_crucible#w3669occ6, the_vigil_of_the_anchor/the_badlands_crucible#w3669occ7 …
+- **trees** ×1 (lines 26): the_vigil_of_the_anchor/the_badlands_crucible#w1714
+- **Geysers** ×2 (lines 28, 128): the_vigil_of_the_anchor/the_badlands_crucible#w13787, the_vigil_of_the_anchor/the_badlands_crucible#w13787occ2
+- **steam** ×1 (lines 28): the_vigil_of_the_anchor/the_badlands_crucible#w1553
+- **crust** ×2 (lines 28, 38): the_vigil_of_the_anchor/the_badlands_crucible#w11497, the_vigil_of_the_anchor/the_badlands_crucible#w11497occ2
+- **depths** ×1 (lines 28): the_vigil_of_the_anchor/the_badlands_crucible#w1088
+- **patterns** ×1 (lines 28): the_vigil_of_the_anchor/the_badlands_crucible#w97
+- **lakebed** ×1 (lines 28): the_vigil_of_the_anchor/the_badlands_crucible#w12997
+- **face** ×7 (lines 30, 92, 106, 116, 142, 196, 238): the_vigil_of_the_anchor/the_badlands_crucible#w625, the_vigil_of_the_anchor/the_badlands_crucible#w625occ2, the_vigil_of_the_anchor/the_badlands_crucible#w625occ3, the_vigil_of_the_anchor/the_badlands_crucible#w625occ4, the_vigil_of_the_anchor/the_badlands_crucible#w625occ5, the_vigil_of_the_anchor/the_badlands_crucible#w625occ6 …
+- **damp cloth** ×1 (lines 30): the_vigil_of_the_anchor/the_badlands_crucible#w11693
+- **magma** ×7 (lines 30, 38, 58, 82, 214, 264, 354): the_vigil_of_the_anchor/the_badlands_crucible#w4489, the_vigil_of_the_anchor/the_badlands_crucible#w4489occ2, the_vigil_of_the_anchor/the_badlands_crucible#w4489occ3, the_vigil_of_the_anchor/the_badlands_crucible#w4489occ4, the_vigil_of_the_anchor/the_badlands_crucible#w4489occ7, the_vigil_of_the_anchor/the_badlands_crucible#w4489occ8 …
+- **scream** ×5 (lines 30, 38, 78, 92, 264): the_vigil_of_the_anchor/the_badlands_crucible#w3638, the_vigil_of_the_anchor/the_badlands_crucible#w3638occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3638occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3638occ4, the_vigil_of_the_anchor/the_badlands_crucible#w3638occ5
+- **hour** ×3 (lines 30, 104, 268): the_vigil_of_the_anchor/the_badlands_crucible#w1545, the_vigil_of_the_anchor/the_badlands_crucible#w1545occ2, the_vigil_of_the_anchor/the_badlands_crucible#w1545occ3
+- **ACT 2: THE SCORCHED DRAKE ENCOUNTER** ×1 (lines 34) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ2
+- **deaths** ×3 (lines 36, 70, 192): the_vigil_of_the_anchor/the_badlands_crucible#w5503, the_vigil_of_the_anchor/the_badlands_crucible#w5503occ2, the_vigil_of_the_anchor/the_badlands_crucible#w5503occ3
+- **fissure** ×2 (lines 38, 82): the_vigil_of_the_anchor/the_badlands_crucible#w11114, the_vigil_of_the_anchor/the_badlands_crucible#w11114occ2
+- **Panic** ×2 (lines 40, 302): the_vigil_of_the_anchor/the_badlands_crucible#w11405, the_vigil_of_the_anchor/the_badlands_crucible#w11405occ2
+- **formation** ×1 (lines 40): the_vigil_of_the_anchor/the_badlands_crucible#w152
+- **water skin** ×1 (lines 42): the_vigil_of_the_anchor/the_badlands_crucible#w571
+- **Heat** ×2 (lines 42, 262): the_vigil_of_the_anchor/the_badlands_crucible#w5150, the_vigil_of_the_anchor/the_badlands_crucible#w5150occ2
+- **ash cloud** ×1 (lines 44): the_vigil_of_the_anchor/the_badlands_crucible#w447occ4
+- **left flank** ×1 (lines 50): the_vigil_of_the_anchor/the_badlands_crucible#w1064occ2
+- **deaf** ×2 (lines 54, 96): the_vigil_of_the_anchor/the_badlands_crucible#w13805, the_vigil_of_the_anchor/the_badlands_crucible#w13805occ2
+- **draconic** ×2 (lines 58, 60): the_vigil_of_the_anchor/the_badlands_crucible#w9285, the_vigil_of_the_anchor/the_badlands_crucible#w9285occ2
+- **wings** ×2 (lines 58): the_vigil_of_the_anchor/the_badlands_crucible#w4537, the_vigil_of_the_anchor/the_badlands_crucible#w4537occ2
+- **tail** ×2 (lines 58, 84): the_vigil_of_the_anchor/the_badlands_crucible#w4779, the_vigil_of_the_anchor/the_badlands_crucible#w4779occ2
+- **serpentine neck** ×1 (lines 58): the_vigil_of_the_anchor/the_badlands_crucible#w5615
+- **neck** ×3 (lines 58, 82, 354): the_vigil_of_the_anchor/the_badlands_crucible#w9152, the_vigil_of_the_anchor/the_badlands_crucible#w9152occ2, the_vigil_of_the_anchor/the_badlands_crucible#w9152occ3
+- **scales** ×1 (lines 58): the_vigil_of_the_anchor/the_badlands_crucible#w3225
+- **cracks** ×3 (lines 58, 86, 250): the_vigil_of_the_anchor/the_badlands_crucible#w629, the_vigil_of_the_anchor/the_badlands_crucible#w629occ2, the_vigil_of_the_anchor/the_badlands_crucible#w629occ3
+- **rage** ×3 (lines 58, 94, 310): the_vigil_of_the_anchor/the_badlands_crucible#w3706, the_vigil_of_the_anchor/the_badlands_crucible#w3706occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3706occ3
+- **form** ×7 (lines 60, 92, 166, 176, 298, 365): the_vigil_of_the_anchor/the_badlands_crucible#w25, the_vigil_of_the_anchor/the_badlands_crucible#w25occ2, the_vigil_of_the_anchor/the_badlands_crucible#w25occ3, the_vigil_of_the_anchor/the_badlands_crucible#w25occ4, the_vigil_of_the_anchor/the_badlands_crucible#w25occ5, the_vigil_of_the_anchor/the_badlands_crucible#w25occ6 …
+- **instincts** ×1 (lines 62): the_vigil_of_the_anchor/the_badlands_crucible#w2288
+- **survivors** ×5 (lines 64, 104, 216, 354, 412): the_vigil_of_the_anchor/the_badlands_crucible#w903, the_vigil_of_the_anchor/the_badlands_crucible#w903occ2, the_vigil_of_the_anchor/the_badlands_crucible#w903occ3, the_vigil_of_the_anchor/the_badlands_crucible#w903occ4, the_vigil_of_the_anchor/the_badlands_crucible#w903occ5
+- **Zaron** ×9 (lines 65, 76, 182, 184, 305, 310, 314, 338) [capitalised mid-sentence, also a Codex name: character Zaron]: the_vigil_of_the_anchor/the_badlands_crucible#w8917, the_vigil_of_the_anchor/the_badlands_crucible#w8917occ2, the_vigil_of_the_anchor/the_badlands_crucible#w8917occ3, the_vigil_of_the_anchor/the_badlands_crucible#w8917occ4, the_vigil_of_the_anchor/the_badlands_crucible#w8917occ5, the_vigil_of_the_anchor/the_badlands_crucible#w8917occ6 …
+- **dragon** ×3 (lines 65, 182, 186): the_vigil_of_the_anchor/the_badlands_crucible#w9129, the_vigil_of_the_anchor/the_badlands_crucible#w9129occ2, the_vigil_of_the_anchor/the_badlands_crucible#w9129occ3
+- **Sonic attack frequency** ×1 (lines 66): the_vigil_of_the_anchor/the_badlands_crucible#w13814
+- **terahertz** ×1 (lines 66): the_vigil_of_the_anchor/the_badlands_crucible#w13815
+- **counter-harmonic generation** ×1 (lines 66): the_vigil_of_the_anchor/the_badlands_crucible#w10150
+- **obsidian-clawed foot** ×1 (lines 68): the_vigil_of_the_anchor/the_badlands_crucible#w4603
+- **tripartite consciousness** ×1 (lines 74): the_vigil_of_the_anchor/the_badlands_crucible#w10934
+- **primordial fury** ×1 (lines 76): the_vigil_of_the_anchor/the_badlands_crucible#w66
+- **weapon** ×1 (lines 76): the_vigil_of_the_anchor/the_badlands_crucible#w3144
+- **cosmic calculus** ×1 (lines 76): the_vigil_of_the_anchor/the_badlands_crucible#w58
+- **fracture** ×1 (lines 76): the_vigil_of_the_anchor/the_badlands_crucible#w4355
+- **sonic frequency** ×1 (lines 76): the_vigil_of_the_anchor/the_badlands_crucible#w4541
+- **sword** ×3 (lines 78, 298, 320): the_vigil_of_the_anchor/the_badlands_crucible#w11229, the_vigil_of_the_anchor/the_badlands_crucible#w11229occ2, the_vigil_of_the_anchor/the_badlands_crucible#w11229occ3
+- **golden energy** ×1 (lines 78): the_vigil_of_the_anchor/the_badlands_crucible#w3008
+- **blade** ×4 (lines 78, 82, 84, 280): the_vigil_of_the_anchor/the_badlands_crucible#w4553, the_vigil_of_the_anchor/the_badlands_crucible#w4553occ2, the_vigil_of_the_anchor/the_badlands_crucible#w4553occ3, the_vigil_of_the_anchor/the_badlands_crucible#w4553occ4
+- **bellowed** ×2 (lines 80, 196): the_vigil_of_the_anchor/the_badlands_crucible#w4668, the_vigil_of_the_anchor/the_badlands_crucible#w4668occ2
+- **arrow** ×5 (lines 82, 276, 280, 298, 336): the_vigil_of_the_anchor/the_badlands_crucible#w12112, the_vigil_of_the_anchor/the_badlands_crucible#w12112occ2, the_vigil_of_the_anchor/the_badlands_crucible#w12112occ3, the_vigil_of_the_anchor/the_badlands_crucible#w12112occ4, the_vigil_of_the_anchor/the_badlands_crucible#w12112occ5
+- **glowing fissure** ×1 (lines 82): the_vigil_of_the_anchor/the_badlands_crucible#w1837occ3
+- **axe** ×2 (lines 82, 150): the_vigil_of_the_anchor/the_badlands_crucible#w13247, the_vigil_of_the_anchor/the_badlands_crucible#w13247occ2
+- **armor** ×6 (lines 82, 106, 200, 262, 274, 316): the_vigil_of_the_anchor/the_badlands_crucible#w7457, the_vigil_of_the_anchor/the_badlands_crucible#w7457occ2, the_vigil_of_the_anchor/the_badlands_crucible#w7457occ3, the_vigil_of_the_anchor/the_badlands_crucible#w7457occ4, the_vigil_of_the_anchor/the_badlands_crucible#w7457occ5, the_vigil_of_the_anchor/the_badlands_crucible#w7457occ6
+- **smoldering wing** ×1 (lines 84): the_vigil_of_the_anchor/the_badlands_crucible#w13829
+- **wing** ×1 (lines 84): the_vigil_of_the_anchor/the_badlands_crucible#w3184
+- **base of its skull** ×1 (lines 84): the_vigil_of_the_anchor/the_badlands_crucible#w2480
+- **corrupted control nexus** ×1 (lines 84): the_vigil_of_the_anchor/the_badlands_crucible#w4792occ4
+- **magma-light** ×1 (lines 86): the_vigil_of_the_anchor/the_badlands_crucible#w4489occ5
+- **light** ×15 (lines 86, 132, 166, 180, 184, 198, 254, 308, 316, 320, 322, 342, 365, 367, 420): the_vigil_of_the_anchor/the_badlands_crucible#w1136, the_vigil_of_the_anchor/the_badlands_crucible#w1136occ2, the_vigil_of_the_anchor/the_badlands_crucible#w1136occ3, the_vigil_of_the_anchor/the_badlands_crucible#w1136occ4, the_vigil_of_the_anchor/the_badlands_crucible#w1136occ5, the_vigil_of_the_anchor/the_badlands_crucible#w1136occ6 …
+- **black, volcanic glass** ×1 (lines 86): the_vigil_of_the_anchor/the_badlands_crucible#w2923occ2
+- **Aftermath** ×1 (lines 90): the_vigil_of_the_anchor/the_badlands_crucible#w10545
+- **prototype** ×1 (lines 90): the_vigil_of_the_anchor/the_badlands_crucible#w13832
+- **cooling obsidian form** ×1 (lines 92): the_vigil_of_the_anchor/the_badlands_crucible#w2915occ3
+- **obsidian** ×2 (lines 92, 132): the_vigil_of_the_anchor/the_badlands_crucible#w4603occ2, the_vigil_of_the_anchor/the_badlands_crucible#w4603occ3
+- **Queen** ×2 (lines 94, 274) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w2978, the_vigil_of_the_anchor/the_badlands_crucible#w2978occ2
+- **cruelty** ×1 (lines 94): the_vigil_of_the_anchor/the_badlands_crucible#w2342
+- **design philosophy** ×1 (lines 94): the_vigil_of_the_anchor/the_badlands_crucible#w1897
+- **weapons** ×4 (lines 94, 106, 120, 278): the_vigil_of_the_anchor/the_badlands_crucible#w3042, the_vigil_of_the_anchor/the_badlands_crucible#w3042occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3042occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3042occ4
+- **power** ×3 (lines 94, 234, 314): the_vigil_of_the_anchor/the_badlands_crucible#w2566, the_vigil_of_the_anchor/the_badlands_crucible#w2566occ2, the_vigil_of_the_anchor/the_badlands_crucible#w2566occ3
+- **dead Drake** ×1 (lines 96): the_vigil_of_the_anchor/the_badlands_crucible#w3669occ3
+- **dread** ×1 (lines 96): the_vigil_of_the_anchor/the_badlands_crucible#w4607
+- **ACT 3: THE NEW ALLIANCE** ×1 (lines 102) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ3
+- **men and women** ×1 (lines 106): the_vigil_of_the_anchor/the_badlands_crucible#w7768occ2
+- **skeletal remains** ×1 (lines 106): the_vigil_of_the_anchor/the_badlands_crucible#w1033
+- **volcanic crater** ×1 (lines 106): the_vigil_of_the_anchor/the_badlands_crucible#w1511occ3
+- **Kael** ×12 (lines 106, 108, 112, 116, 120, 138, 140, 154, 156, 194, 354, 412) [capitalised mid-sentence, also a Codex name: character Kael]: the_vigil_of_the_anchor/the_badlands_crucible#w8998, the_vigil_of_the_anchor/the_badlands_crucible#w8998occ2, the_vigil_of_the_anchor/the_badlands_crucible#w8998occ3, the_vigil_of_the_anchor/the_badlands_crucible#w8998occ4, the_vigil_of_the_anchor/the_badlands_crucible#w8998occ5, the_vigil_of_the_anchor/the_badlands_crucible#w8998occ6 …
+- **Veterans** ×1 (lines 108): the_vigil_of_the_anchor/the_badlands_crucible#w13839
+- **Southern Schism** ×1 (lines 108) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w4144
+- **The Needle** ×3 (lines 108, 196, 344): the_vigil_of_the_anchor/the_badlands_crucible#w10occ25, the_vigil_of_the_anchor/the_badlands_crucible#w10occ39, the_vigil_of_the_anchor/the_badlands_crucible#w10occ72
+- **east** ×4 (lines 108, 138, 202, 218): the_vigil_of_the_anchor/the_badlands_crucible#w8963, the_vigil_of_the_anchor/the_badlands_crucible#w8963occ2, the_vigil_of_the_anchor/the_badlands_crucible#w8963occ3, the_vigil_of_the_anchor/the_badlands_crucible#w8963occ4
+- **volcanic wasteland** ×1 (lines 108): the_vigil_of_the_anchor/the_badlands_crucible#w1511occ4
+- **Red Hand** ×10 (lines 120, 138, 192, 196, 200, 216, 226, 354, 412) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w3506, the_vigil_of_the_anchor/the_badlands_crucible#w3506occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3506occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3506occ4, the_vigil_of_the_anchor/the_badlands_crucible#w3506occ5, the_vigil_of_the_anchor/the_badlands_crucible#w3506occ6 …
+- **ACT 4: THE APPROACH - ASHEN CONSTRUCTS** ×1 (lines 126) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ4
+- **sulphur** ×1 (lines 128): the_vigil_of_the_anchor/the_badlands_crucible#w13849
+- **throat** ×2 (lines 128, 280): the_vigil_of_the_anchor/the_badlands_crucible#w6875, the_vigil_of_the_anchor/the_badlands_crucible#w6875occ2
+- **volcanic activity** ×1 (lines 128): the_vigil_of_the_anchor/the_badlands_crucible#w1511occ5
+- **Ash storms** ×1 (lines 128): the_vigil_of_the_anchor/the_badlands_crucible#w4450
+- **vents** ×3 (lines 128, 138, 266): the_vigil_of_the_anchor/the_badlands_crucible#w230, the_vigil_of_the_anchor/the_badlands_crucible#w230occ2, the_vigil_of_the_anchor/the_badlands_crucible#w230occ3
+- **Plains Needle** ×3 (lines 132, 359, 374) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w13762occ4, the_vigil_of_the_anchor/the_badlands_crucible#w13762occ7, the_vigil_of_the_anchor/the_badlands_crucible#w13762occ9
+- **heat distortion** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w536occ4
+- **violet light** ×2 (lines 132, 198) [variant of Violet light]: the_vigil_of_the_anchor/the_badlands_crucible#w7233occ2, the_vigil_of_the_anchor/the_badlands_crucible#w7233occ3
+- **corruption** ×6 (lines 132, 144, 146, 296, 332, 342): the_vigil_of_the_anchor/the_badlands_crucible#w5265, the_vigil_of_the_anchor/the_badlands_crucible#w5265occ2, the_vigil_of_the_anchor/the_badlands_crucible#w5265occ3, the_vigil_of_the_anchor/the_badlands_crucible#w5265occ4, the_vigil_of_the_anchor/the_badlands_crucible#w5265occ5, the_vigil_of_the_anchor/the_badlands_crucible#w5265occ6
+- **ports and apertures** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w13362
+- **weapon systems** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w3144occ2
+- **fortified trenches** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w9772
+- **revetments** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w13851
+- **shielded bunkers** ×1 (lines 132): the_vigil_of_the_anchor/the_badlands_crucible#w11824
+- **Skarreth** ×4 (lines 134, 262, 264, 356) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w13853, the_vigil_of_the_anchor/the_badlands_crucible#w13853occ2, the_vigil_of_the_anchor/the_badlands_crucible#w13853occ3, the_vigil_of_the_anchor/the_badlands_crucible#w13853occ4
+- **engineer** ×2 (lines 134, 264): the_vigil_of_the_anchor/the_badlands_crucible#w3859, the_vigil_of_the_anchor/the_badlands_crucible#w3859occ2
+- **council of war** ×1 (lines 136): the_vigil_of_the_anchor/the_badlands_crucible#w2785
+- **garrison** ×4 (lines 138, 154, 216, 270): the_vigil_of_the_anchor/the_badlands_crucible#w4187, the_vigil_of_the_anchor/the_badlands_crucible#w4187occ2, the_vigil_of_the_anchor/the_badlands_crucible#w4187occ3, the_vigil_of_the_anchor/the_badlands_crucible#w4187occ4
+- **strike team** ×1 (lines 138) [variant of Strike Team]: the_vigil_of_the_anchor/the_badlands_crucible#w5019
+- **volcanic vents** ×1 (lines 138): the_vigil_of_the_anchor/the_badlands_crucible#w1511occ6
+- **core** ×4 (lines 138, 282, 288, 320): the_vigil_of_the_anchor/the_badlands_crucible#w104, the_vigil_of_the_anchor/the_badlands_crucible#w104occ3, the_vigil_of_the_anchor/the_badlands_crucible#w104occ4, the_vigil_of_the_anchor/the_badlands_crucible#w104occ6
+- **his death sentence** ×1 (lines 140): the_vigil_of_the_anchor/the_badlands_crucible#w136occ18
+- **death sentence** ×1 (lines 140): the_vigil_of_the_anchor/the_badlands_crucible#w2988occ2
+- **final scout** ×1 (lines 142): the_vigil_of_the_anchor/the_badlands_crucible#w1046occ2
+- **scout team** ×1 (lines 144): the_vigil_of_the_anchor/the_badlands_crucible#w4991occ2
+- **shattered limb** ×1 (lines 144): the_vigil_of_the_anchor/the_badlands_crucible#w307occ2
+- **forearm of pitted basalt** ×1 (lines 144): the_vigil_of_the_anchor/the_badlands_crucible#w4873occ2
+- **core of crystalline corruption** ×1 (lines 144): the_vigil_of_the_anchor/the_badlands_crucible#w104occ2
+- **geodes** ×1 (lines 144): the_vigil_of_the_anchor/the_badlands_crucible#w13858
+- **Kessa** ×6 (lines 146, 236, 262, 264, 336, 356) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w13859, the_vigil_of_the_anchor/the_badlands_crucible#w13859occ2, the_vigil_of_the_anchor/the_badlands_crucible#w13859occ3, the_vigil_of_the_anchor/the_badlands_crucible#w13859occ4, the_vigil_of_the_anchor/the_badlands_crucible#w13859occ5, the_vigil_of_the_anchor/the_badlands_crucible#w13859occ6
+- **technomancer** ×2 (lines 146, 264): the_vigil_of_the_anchor/the_badlands_crucible#w13860, the_vigil_of_the_anchor/the_badlands_crucible#w13860occ2
+- **math** ×1 (lines 152): the_vigil_of_the_anchor/the_badlands_crucible#w10673
+- **constructs** ×4 (lines 154, 204, 226, 230): the_vigil_of_the_anchor/the_badlands_crucible#w3399, the_vigil_of_the_anchor/the_badlands_crucible#w3399occ2, the_vigil_of_the_anchor/the_badlands_crucible#w3399occ3, the_vigil_of_the_anchor/the_badlands_crucible#w3399occ4
+- **walking stones** ×1 (lines 154): the_vigil_of_the_anchor/the_badlands_crucible#w4673occ3
+- **ACT 5: THE TRIPARTITE STRAIN** ×1 (lines 160) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ5
+- **sky** ×1 (lines 162): the_vigil_of_the_anchor/the_badlands_crucible#w445
+- **basalt column** ×1 (lines 164): the_vigil_of_the_anchor/the_badlands_crucible#w4604occ2
+- **mist** ×1 (lines 166): the_vigil_of_the_anchor/the_badlands_crucible#w1363
+- **code** ×2 (lines 168, 340): the_vigil_of_the_anchor/the_badlands_crucible#w3186, the_vigil_of_the_anchor/the_badlands_crucible#w3186occ2
+- **harmonic shields** ×1 (lines 172): the_vigil_of_the_anchor/the_badlands_crucible#w112occ2
+- **sonic attacks** ×1 (lines 172): the_vigil_of_the_anchor/the_badlands_crucible#w4541occ2
+- **ACT 6: THE BATTLE - WESTERN FRONT** ×1 (lines 190) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ6
+- **death-song** ×1 (lines 194): the_vigil_of_the_anchor/the_badlands_crucible#w2988occ4
+- **lost homeland** ×1 (lines 194): the_vigil_of_the_anchor/the_badlands_crucible#w314occ3
+- **voices** ×1 (lines 194): the_vigil_of_the_anchor/the_badlands_crucible#w2284
+- **massive frame** ×1 (lines 194): the_vigil_of_the_anchor/the_badlands_crucible#w420occ3
+- **western face** ×1 (lines 196): the_vigil_of_the_anchor/the_badlands_crucible#w13877
+- **Plasma turrets** ×2 (lines 196, 240): the_vigil_of_the_anchor/the_badlands_crucible#w13878, the_vigil_of_the_anchor/the_badlands_crucible#w13878occ2
+- **Ashen Constructs** ×1 (lines 198) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w13880
+- **fifteen** ×2 (lines 198, 230): the_vigil_of_the_anchor/the_badlands_crucible#w5328, the_vigil_of_the_anchor/the_badlands_crucible#w5328occ2
+- **Lava-cooled shells** ×1 (lines 198): the_vigil_of_the_anchor/the_badlands_crucible#w13856occ2
+- **limbs of articulated stone** ×1 (lines 198): the_vigil_of_the_anchor/the_badlands_crucible#w1319
+- **cores of violet light** ×1 (lines 198): the_vigil_of_the_anchor/the_badlands_crucible#w12473
+- **The Red Hand** ×3 (lines 200, 216, 354) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w10occ41, the_vigil_of_the_anchor/the_badlands_crucible#w10occ45, the_vigil_of_the_anchor/the_badlands_crucible#w10occ74
+- **magma-fist** ×1 (lines 200): the_vigil_of_the_anchor/the_badlands_crucible#w4489occ6
+- **picks** ×1 (lines 200): the_vigil_of_the_anchor/the_badlands_crucible#w13883
+- **hammers** ×2 (lines 200, 240) [variant of Hammers]: the_vigil_of_the_anchor/the_badlands_crucible#w13884, the_vigil_of_the_anchor/the_badlands_crucible#w13884occ2
+- **automated turret** ×1 (lines 202): the_vigil_of_the_anchor/the_badlands_crucible#w10500occ2
+- **reptilian guard** ×1 (lines 202): the_vigil_of_the_anchor/the_badlands_crucible#w6990
+- **causeway** ×1 (lines 204): the_vigil_of_the_anchor/the_badlands_crucible#w2744
+- **harmonic shield** ×1 (lines 214): the_vigil_of_the_anchor/the_badlands_crucible#w112occ3
+- **bodies** ×3 (lines 216, 282): the_vigil_of_the_anchor/the_badlands_crucible#w316, the_vigil_of_the_anchor/the_badlands_crucible#w316occ2, the_vigil_of_the_anchor/the_badlands_crucible#w316occ3
+- **shattered stone** ×1 (lines 216): the_vigil_of_the_anchor/the_badlands_crucible#w307occ3
+- **broken bodies** ×1 (lines 216): the_vigil_of_the_anchor/the_badlands_crucible#w2530occ2
+- **ACT 7: EASTERN ASSAULT - MIKA'S FRONT** ×1 (lines 222) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ7
+- **Three hundred Legion soldiers** ×1 (lines 224): the_vigil_of_the_anchor/the_badlands_crucible#w142occ4
+- **five constructs** ×1 (lines 226): the_vigil_of_the_anchor/the_badlands_crucible#w1670occ4
+- **Hammers** ×1 (lines 230) [variant of hammers]: the_vigil_of_the_anchor/the_badlands_crucible#w13893
+- **axes** ×2 (lines 230, 240): the_vigil_of_the_anchor/the_badlands_crucible#w13894, the_vigil_of_the_anchor/the_badlands_crucible#w13894occ2
+- **lava-shell** ×1 (lines 230): the_vigil_of_the_anchor/the_badlands_crucible#w4590occ3
+- **energy shield** ×1 (lines 234): the_vigil_of_the_anchor/the_badlands_crucible#w375occ3
+- **plasma fire** ×1 (lines 236): the_vigil_of_the_anchor/the_badlands_crucible#w10801occ2
+- **kinetic blasts** ×1 (lines 240): the_vigil_of_the_anchor/the_badlands_crucible#w9908
+- **rune-casters** ×1 (lines 240): the_vigil_of_the_anchor/the_badlands_crucible#w13354
+- **resonant chime** ×1 (lines 250): the_vigil_of_the_anchor/the_badlands_crucible#w1409occ2
+- **eastern approach** ×1 (lines 254): the_vigil_of_the_anchor/the_badlands_crucible#w8015occ3
+- **ACT 8: UNDERGROUND - STRIKE TEAM** ×1 (lines 258) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ8
+- **volcanic tunnels** ×1 (lines 260): the_vigil_of_the_anchor/the_badlands_crucible#w1511occ8
+- **Air** ×1 (lines 262) [variant of air]: the_vigil_of_the_anchor/the_badlands_crucible#w6845
+- **Wet rags** ×1 (lines 262): the_vigil_of_the_anchor/the_badlands_crucible#w2596
+- **ceiling** ×1 (lines 264): the_vigil_of_the_anchor/the_badlands_crucible#w4928
+- **floor** ×1 (lines 264): the_vigil_of_the_anchor/the_badlands_crucible#w3710
+- **antidote herbs** ×1 (lines 266): the_vigil_of_the_anchor/the_badlands_crucible#w13914
+- **kilometers** ×1 (lines 268): the_vigil_of_the_anchor/the_badlands_crucible#w3165
+- **service corridor** ×1 (lines 268): the_vigil_of_the_anchor/the_badlands_crucible#w6445
+- **maintenance shafts** ×1 (lines 270): the_vigil_of_the_anchor/the_badlands_crucible#w673
+- **intersection** ×1 (lines 274): the_vigil_of_the_anchor/the_badlands_crucible#w2358
+- **rebel armor** ×1 (lines 274): the_vigil_of_the_anchor/the_badlands_crucible#w3639
+- **cairn** ×1 (lines 282): the_vigil_of_the_anchor/the_badlands_crucible#w13922
+- **ACT 9: THE CORE - NODE GAMMA RETURNS** ×1 (lines 286) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13674occ9
+- **Staircases** ×1 (lines 288): the_vigil_of_the_anchor/the_badlands_crucible#w13926
+- **Gravity** ×1 (lines 288): the_vigil_of_the_anchor/the_badlands_crucible#w10828
+- **architecture** ×1 (lines 288): the_vigil_of_the_anchor/the_badlands_crucible#w1186
+- **core chamber** ×1 (lines 290): the_vigil_of_the_anchor/the_badlands_crucible#w104occ5
+- **transit corridor** ×1 (lines 292): the_vigil_of_the_anchor/the_badlands_crucible#w5095
+- **three consciousnesses** ×1 (lines 312): the_vigil_of_the_anchor/the_badlands_crucible#w696occ12
+- **Understanding** ×1 (lines 314): the_vigil_of_the_anchor/the_badlands_crucible#w2319
+- **counter-frequency** ×1 (lines 314): the_vigil_of_the_anchor/the_badlands_crucible#w10150occ2
+- **broadcast** ×1 (lines 314): the_vigil_of_the_anchor/the_badlands_crucible#w7870
+- **Geralt’s armor** ×1 (lines 316): the_vigil_of_the_anchor/the_badlands_crucible#w6822occ38
+- **gold** ×3 (lines 316, 320, 342): the_vigil_of_the_anchor/the_badlands_crucible#w7454, the_vigil_of_the_anchor/the_badlands_crucible#w7454occ2, the_vigil_of_the_anchor/the_badlands_crucible#w7454occ3
+- **the true Vrill resonance** ×1 (lines 316): the_vigil_of_the_anchor/the_badlands_crucible#w20occ190
+- **the energy of creation itself** ×1 (lines 316): the_vigil_of_the_anchor/the_badlands_crucible#w20occ191
+- **His sword** ×1 (lines 320): the_vigil_of_the_anchor/the_badlands_crucible#w3129occ6
+- **the same gold light** ×1 (lines 320): the_vigil_of_the_anchor/the_badlands_crucible#w20occ192
+- **The Node** ×1 (lines 322): the_vigil_of_the_anchor/the_badlands_crucible#w10occ67
+- **data-streams** ×1 (lines 322): the_vigil_of_the_anchor/the_badlands_crucible#w1804occ3
+- **fragmented whispers** ×1 (lines 322): the_vigil_of_the_anchor/the_badlands_crucible#w3295occ2
+- **a shard of its intelligence** ×1 (lines 322): the_vigil_of_the_anchor/the_badlands_crucible#w27occ119
+- **the Needle’s systems** ×1 (lines 322): the_vigil_of_the_anchor/the_badlands_crucible#w20occ193
+- **The Core Chamber** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w10occ68
+- **a cathedral of madness** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w27occ122
+- **holographic interfaces** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w7302
+- **two other regions** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w212occ7
+- **a frozen tundra** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w27occ123
+- **a churning ocean** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w27occ124
+- **their corruption levels** ×1 (lines 332): the_vigil_of_the_anchor/the_badlands_crucible#w48occ30
+- **The protocols** ×1 (lines 334): the_vigil_of_the_anchor/the_badlands_crucible#w10occ69
+- **Geralt’s hands** ×1 (lines 336): the_vigil_of_the_anchor/the_badlands_crucible#w6822occ40
+- **defensive protocol** ×1 (lines 340): the_vigil_of_the_anchor/the_badlands_crucible#w2081
+- **Violet light** ×1 (lines 342) [variant of violet light]: the_vigil_of_the_anchor/the_badlands_crucible#w7220
+- **broadcast of corruption** ×1 (lines 342): the_vigil_of_the_anchor/the_badlands_crucible#w7870occ2
+- **A new, clean pulse** ×1 (lines 342): the_vigil_of_the_anchor/the_badlands_crucible#w233occ9
+- **a wave of purification** ×1 (lines 342): the_vigil_of_the_anchor/the_badlands_crucible#w27occ130
+- **the 30% of the Plains** ×1 (lines 342): the_vigil_of_the_anchor/the_badlands_crucible#w20occ200
+- **Luminaire’s presence** ×1 (lines 346): the_vigil_of_the_anchor/the_badlands_crucible#w11797occ19
+- **Eastern Front** ×1 (lines 355): the_vigil_of_the_anchor/the_badlands_crucible#w4137
+- **Strike Team** ×1 (lines 356) [variant of strike team]: the_vigil_of_the_anchor/the_badlands_crucible#w9739
+- **Environmental** ×1 (lines 357): the_vigil_of_the_anchor/the_badlands_crucible#w5671
+- **Total Campaign Casualties (Plains Needle)** ×1 (lines 359): the_vigil_of_the_anchor/the_badlands_crucible#w6025
+- **The Hub** ×1 (lines 367): the_vigil_of_the_anchor/the_badlands_crucible#w10occ77
+- **The source** ×1 (lines 367): the_vigil_of_the_anchor/the_badlands_crucible#w10occ78
+- **Mika’s final map entry** ×1 (lines 371): the_vigil_of_the_anchor/the_badlands_crucible#w7362occ13
+- **Day 9 - The Burning Tower** ×1 (lines 376): the_vigil_of_the_anchor/the_badlands_crucible#w1841
+- **KIA: 109 names** ×1 (lines 378): the_vigil_of_the_anchor/the_badlands_crucible#w13956
+- **Red Hand: 32 (80% casualties)** ×1 (lines 379): the_vigil_of_the_anchor/the_badlands_crucible#w3506occ10
+- **Eastern assault: 65** ×1 (lines 380): the_vigil_of_the_anchor/the_badlands_crucible#w4137occ2
+- **Strike team: 2** ×1 (lines 381): the_vigil_of_the_anchor/the_badlands_crucible#w9739occ2
+- **Environmental: 10** ×1 (lines 382) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_badlands_crucible#w5671occ2
+- **WIA: 78** ×1 (lines 384) [all caps]: the_vigil_of_the_anchor/the_badlands_crucible#w13958
+- **Plains saved: 30% (estimated)** ×1 (lines 389): the_vigil_of_the_anchor/the_badlands_crucible#w13762occ10
+- **Plains lost: 70% (permanent scars)** ×1 (lines 390): the_vigil_of_the_anchor/the_badlands_crucible#w13762occ11
+- **We're dying faster than we're saving** ×1 (lines 393): the_vigil_of_the_anchor/the_badlands_crucible#w354occ28
+- **But if we stop** ×1 (lines 395): the_vigil_of_the_anchor/the_badlands_crucible#w285occ9
+- **Everyone dies. Just slower** ×1 (lines 396): the_vigil_of_the_anchor/the_badlands_crucible#w1524
+- **One more Needle confirmed** ×1 (lines 398): the_vigil_of_the_anchor/the_badlands_crucible#w621occ6
+- **The Hub. Mountain fortress** ×1 (lines 399): the_vigil_of_the_anchor/the_badlands_crucible#w10occ81
+- **Most defended. Final target** ×1 (lines 400): the_vigil_of_the_anchor/the_badlands_crucible#w3350occ2
+- **We're going to lose more** ×1 (lines 402): the_vigil_of_the_anchor/the_badlands_crucible#w354occ29
+- **Maybe everyone** ×1 (lines 403): the_vigil_of_the_anchor/the_badlands_crucible#w1871occ2
+- **But we're going anyway** ×1 (lines 405): the_vigil_of_the_anchor/the_badlands_crucible#w285occ10
+- **Because that's what we do** ×1 (lines 407): the_vigil_of_the_anchor/the_badlands_crucible#w2947occ2
+- **We see impossible odds** ×1 (lines 408): the_vigil_of_the_anchor/the_badlands_crucible#w354occ30
+- **And we march toward them singing** ×1 (lines 409): the_vigil_of_the_anchor/the_badlands_crucible#w658occ7
+- **The eight survivors of the Red Hand** ×1 (lines 412): the_vigil_of_the_anchor/the_badlands_crucible#w10occ82
+- **A second Ranger group** ×1 (lines 414): the_vigil_of_the_anchor/the_badlands_crucible#w233occ10
+- **Three days of desperate, precious rest** ×1 (lines 416): the_vigil_of_the_anchor/the_badlands_crucible#w142occ5
+- **Luminaire’s light** ×1 (lines 420): the_vigil_of_the_anchor/the_badlands_crucible#w11797occ22
+- **end of chapter 043-the badlands crucible** ×1 (lines 424): the_vigil_of_the_anchor/the_badlands_crucible#w1091
+
+## Not found in the cited line (kept for review)
+
+- L12: data-slate
+- L16: armor
+- L24: armor
+- L36: fissure
+- L46: wind
+- L48: ash cloud
+- L52: air
+- L56: air
+- L60: ash
+- L60: hunter
+- L60: wings
+- L60: tail
+- L60: serpentine neck
+- L60: scales
+- L60: magma
+- L60: cracks
+- L60: eyes
+- L64: armor
+- L65: armor
+- L72: sword
+- L90: deaf
+- L92: hands
+- L100: 
+- L110: Needle
+- L112: Needle
+- L116: Red Hand
+- L118: Legion
+- L124: 
+- L130: Plains Needle
+- L156: death-song
+- L158: 
+- L170: 
+- L174: dragon
+- L174: ancient dragon consciousness
+- L176: mindspace
+- L178: 
+- L180: 
+- L184: 
+- L188: 
+- L196: western trench line
+- L200: constructs
+- L202: constructs
+- L206: harmonic shield
+- L208: 
+- L210: 
+- L212: 
+- L216: causeway
+- L220: 
+- L228: fifteen soldiers
+- L242: plasma turrets
+- L244: light
+- L246: light
+- L256: 
+- L272: garrison
+- L278: arrow
+- L284: 
+- L294: Node Gamma
+- L296: arrow
+- L300: walls
+- L304: breastplate
+- L310: chest
+- L314: aim
+- L318: Node Gamma
+- L336: an alien console
+- L340: Geralt
+- L340: Luminaire
+- L340: corruption
+- L348: ACT 11: AFTERMATH
+- L350: The cost
+- L352: Western Front
+- L365: Luminaire
+- L369: Mika’s final map entry
+- L373: [Detailed sketch of Plains Needle + battlefield]
+- L410: 
+- L418: The remnants of the Legion of the Sun
+- L422: Geralt

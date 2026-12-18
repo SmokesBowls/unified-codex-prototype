@@ -35,6 +35,10 @@ def main(argv=None) -> int:
             p.add_argument("--player", required=True, help="character record_ref the player controls")
             p.add_argument("--kit", required=True, help="host res:// folder holding codex_piece.tscn and codex_player.tscn")
             p.add_argument("--out-dir", required=True)
+            p.add_argument("--cast", action="append", default=[], metavar="CAST_JSON",
+                           help="a chapter run's cast.json: adds a cast scene with one capsule per character")
+            p.add_argument("--cast-ground-from", metavar="ENV_RECORD_REF",
+                           help="environment whose ground structure the cast scenes copy as their floor")
     p = sub.add_parser("legacy")
     p.add_argument("files", nargs="+")
     a = ap.parse_args(argv)
@@ -59,7 +63,8 @@ def main(argv=None) -> int:
         if not v["ok"]:
             print("\n".join("ERROR " + e for e in v["errors"][:40]))
             return 1
-        res = emit_scenes(out, a.player, a.kit.rstrip("/"), a.out_dir)
+        casts = [json.load(open(f, encoding="utf-8")) for f in a.cast]
+        res = emit_scenes(out, a.player, a.kit.rstrip("/"), a.out_dir, casts, a.cast_ground_from)
         print(json.dumps(res, indent=1, ensure_ascii=False))
         return 0 if res["ok"] else 1
     if a.cmd == "compile" and a.out:

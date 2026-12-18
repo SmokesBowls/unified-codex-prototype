@@ -1,0 +1,726 @@
+---
+chapter_number: '058'
+chapter: infernal_vigil/paradocs_engine
+index_kind: objects
+source: book_10_infernal_vigil/058_paradocs_engine.md
+source_sha256: a9e81bd0933a43ede3fddabb799dcaf58b3af44d235ba5e0146846b5ab2f87c2
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · infernal_vigil/paradocs_engine
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The dunes** ×2 (lines 4, 437): infernal_vigil/paradocs_engine#w10, infernal_vigil/paradocs_engine#w10occ111
+- **dunes** ×5 (lines 4, 417, 421, 437, 739): infernal_vigil/paradocs_engine#w2229, infernal_vigil/paradocs_engine#w2229occ2, infernal_vigil/paradocs_engine#w2229occ3, infernal_vigil/paradocs_engine#w2229occ4, infernal_vigil/paradocs_engine#w2229occ5
+- **breathed** ×4 (lines 4, 24, 114, 301): infernal_vigil/paradocs_engine#w481, infernal_vigil/paradocs_engine#w481occ2, infernal_vigil/paradocs_engine#w481occ3, infernal_vigil/paradocs_engine#w481occ4
+- **wind** ×3 (lines 4, 477, 587): infernal_vigil/paradocs_engine#w579, infernal_vigil/paradocs_engine#w579occ2, infernal_vigil/paradocs_engine#w579occ3
+- **sand** ×6 (lines 4, 10, 433, 437, 439, 441): infernal_vigil/paradocs_engine#w1312, infernal_vigil/paradocs_engine#w1312occ2, infernal_vigil/paradocs_engine#w1312occ3, infernal_vigil/paradocs_engine#w1312occ4, infernal_vigil/paradocs_engine#w1312occ5, infernal_vigil/paradocs_engine#w1312occ6
+- **the horizon** ×3 (lines 4, 8, 715): infernal_vigil/paradocs_engine#w20occ2, infernal_vigil/paradocs_engine#w20occ10, infernal_vigil/paradocs_engine#w20occ571
+- **horizon** ×7 (lines 4, 8, 351, 545, 715): infernal_vigil/paradocs_engine#w1613, infernal_vigil/paradocs_engine#w1613occ2, infernal_vigil/paradocs_engine#w1613occ3, infernal_vigil/paradocs_engine#w1613occ4, infernal_vigil/paradocs_engine#w1613occ5, infernal_vigil/paradocs_engine#w1613occ6 …
+- **The southern dregans** ×2 (lines 4, 427): infernal_vigil/paradocs_engine#w10occ2, infernal_vigil/paradocs_engine#w10occ109
+- **southern dregans** ×2 (lines 4, 427): infernal_vigil/paradocs_engine#w3499, infernal_vigil/paradocs_engine#w3499occ2
+- **distance** ×6 (lines 4, 261, 279, 427, 513, 609): infernal_vigil/paradocs_engine#w1516, infernal_vigil/paradocs_engine#w1516occ2, infernal_vigil/paradocs_engine#w1516occ3, infernal_vigil/paradocs_engine#w1516occ4, infernal_vigil/paradocs_engine#w1516occ5, infernal_vigil/paradocs_engine#w1516occ6
+- **dark** ×13 (lines 4, 86, 183, 199, 265, 279, 295, 367, 373, 571, 637, 717, 739): infernal_vigil/paradocs_engine#w1698, infernal_vigil/paradocs_engine#w1698occ2, infernal_vigil/paradocs_engine#w1698occ3, infernal_vigil/paradocs_engine#w1698occ4, infernal_vigil/paradocs_engine#w1698occ5, infernal_vigil/paradocs_engine#w1698occ6 …
+- **the white-hot sky** ×1 (lines 4): infernal_vigil/paradocs_engine#w20occ3
+- **white** ×15 (lines 4, 154, 269, 345, 351, 355, 361, 367, 483, 545, 557, 717, 727, 739): infernal_vigil/paradocs_engine#w2131, infernal_vigil/paradocs_engine#w2131occ2, infernal_vigil/paradocs_engine#w2131occ3, infernal_vigil/paradocs_engine#w2131occ4, infernal_vigil/paradocs_engine#w2131occ5, infernal_vigil/paradocs_engine#w2131occ6 …
+- **sky** ×18 (lines 4, 345, 351, 355, 361, 367, 413, 429, 433, 457, 483, 545, 547, 557, 639, 717, 727, 739): infernal_vigil/paradocs_engine#w445, infernal_vigil/paradocs_engine#w445occ2, infernal_vigil/paradocs_engine#w445occ3, infernal_vigil/paradocs_engine#w445occ4, infernal_vigil/paradocs_engine#w445occ5, infernal_vigil/paradocs_engine#w445occ6 …
+- **Geralt** ×101 (lines 4, 6, 10, 12, 14, 16, 20, 24, 26, 30, 32, 34, 36, 40, 42, 56, 64, 66, 84, 102, 110, 126, 132, 136, 140, 142, 146, 148, 152, 154, 158, 167, 169, 179, 191, 199, 207, 213, 223, 225, 229, 231, 233, 235, 237, 239, 263, 279, 301, 313, 317, 321, 329, 357, 367, 375, 379, 383, 391, 397, 401, 403, 405, 411, 421, 431, 437, 445, 459, 467, 481, 489, 501, 503, 505, 509, 515, 527, 531, 541, 545, 549, 557, 561, 565, 569, 575, 591, 603, 609, 621, 665, 673, 693, 703, 725, 729, 741) [capitalised mid-sentence, also a Codex name: character Geralt]: infernal_vigil/paradocs_engine#w6822, infernal_vigil/paradocs_engine#w6822occ2, infernal_vigil/paradocs_engine#w6822occ4, infernal_vigil/paradocs_engine#w6822occ5, infernal_vigil/paradocs_engine#w6822occ6, infernal_vigil/paradocs_engine#w6822occ7 …
+- **desert** ×2 (lines 4, 449): infernal_vigil/paradocs_engine#w1508, infernal_vigil/paradocs_engine#w1508occ2
+- **shadow** ×38 (lines 4, 6, 12, 14, 16, 24, 30, 36, 46, 58, 90, 102, 116, 122, 130, 144, 156, 307, 331, 351, 383, 413, 429, 433, 459, 479, 535, 543, 573, 589, 591, 613, 651, 661, 671, 695): infernal_vigil/paradocs_engine#w799, infernal_vigil/paradocs_engine#w799occ2, infernal_vigil/paradocs_engine#w799occ3, infernal_vigil/paradocs_engine#w799occ4, infernal_vigil/paradocs_engine#w799occ5, infernal_vigil/paradocs_engine#w799occ6 …
+- **golem** ×12 (lines 4, 22, 38, 52, 70, 72, 74, 329, 383, 387, 399, 409): infernal_vigil/paradocs_engine#w14615, infernal_vigil/paradocs_engine#w14615occ2, infernal_vigil/paradocs_engine#w14615occ3, infernal_vigil/paradocs_engine#w14615occ4, infernal_vigil/paradocs_engine#w14615occ6, infernal_vigil/paradocs_engine#w14615occ7 …
+- **Kulla** ×26 (lines 6, 10, 16, 22, 26, 38, 52, 54, 56, 60, 62, 70, 72, 74, 76, 82, 88, 126, 138, 387, 399, 403, 407, 465) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w16289, infernal_vigil/paradocs_engine#w16289occ2, infernal_vigil/paradocs_engine#w16289occ3, infernal_vigil/paradocs_engine#w16289occ4, infernal_vigil/paradocs_engine#w16289occ5, infernal_vigil/paradocs_engine#w16289occ6 …
+- **the ocean** ×2 (lines 6, 457): infernal_vigil/paradocs_engine#w20occ4, infernal_vigil/paradocs_engine#w20occ370
+- **ocean** ×3 (lines 6, 329, 457): infernal_vigil/paradocs_engine#w1255, infernal_vigil/paradocs_engine#w1255occ3, infernal_vigil/paradocs_engine#w1255occ4
+- **forgotten** ×6 (lines 6, 26, 207, 265, 301, 635): infernal_vigil/paradocs_engine#w2318, infernal_vigil/paradocs_engine#w2318occ2, infernal_vigil/paradocs_engine#w2318occ3, infernal_vigil/paradocs_engine#w2318occ4, infernal_vigil/paradocs_engine#w2318occ5, infernal_vigil/paradocs_engine#w2318occ6
+- **clay** ×8 (lines 6, 52, 72, 76, 82, 88, 104, 329) [variant of Clay]: infernal_vigil/paradocs_engine#w4620, infernal_vigil/paradocs_engine#w4620occ3, infernal_vigil/paradocs_engine#w4620occ5, infernal_vigil/paradocs_engine#w4620occ6, infernal_vigil/paradocs_engine#w4620occ7, infernal_vigil/paradocs_engine#w4620occ8 …
+- **plunged** ×2 (lines 6, 229): infernal_vigil/paradocs_engine#w1066, infernal_vigil/paradocs_engine#w1066occ2
+- **the surf** ×1 (lines 6): infernal_vigil/paradocs_engine#w20occ6
+- **gravity** ×7 (lines 6, 16, 28, 80, 100, 126, 136): infernal_vigil/paradocs_engine#w1274, infernal_vigil/paradocs_engine#w1274occ2, infernal_vigil/paradocs_engine#w1274occ3, infernal_vigil/paradocs_engine#w1274occ4, infernal_vigil/paradocs_engine#w1274occ5, infernal_vigil/paradocs_engine#w1274occ6 …
+- **body** ×15 (lines 6, 68, 70, 181, 223, 231, 239, 279, 285, 301, 329, 399, 431, 641, 695): infernal_vigil/paradocs_engine#w565, infernal_vigil/paradocs_engine#w565occ2, infernal_vigil/paradocs_engine#w565occ3, infernal_vigil/paradocs_engine#w565occ4, infernal_vigil/paradocs_engine#w565occ6, infernal_vigil/paradocs_engine#w565occ7 …
+- **barnacles** ×6 (lines 6, 38, 54, 70, 74, 399): infernal_vigil/paradocs_engine#w16796, infernal_vigil/paradocs_engine#w16796occ2, infernal_vigil/paradocs_engine#w16796occ3, infernal_vigil/paradocs_engine#w16796occ4, infernal_vigil/paradocs_engine#w16796occ5, infernal_vigil/paradocs_engine#w16796occ6
+- **spiral** ×4 (lines 6, 32, 46, 179): infernal_vigil/paradocs_engine#w1906, infernal_vigil/paradocs_engine#w1906occ2, infernal_vigil/paradocs_engine#w1906occ3, infernal_vigil/paradocs_engine#w1906occ4
+- **edges** ×14 (lines 6, 8, 26, 40, 88, 116, 187, 235, 413, 433, 591, 631, 661, 693): infernal_vigil/paradocs_engine#w203, infernal_vigil/paradocs_engine#w203occ2, infernal_vigil/paradocs_engine#w203occ3, infernal_vigil/paradocs_engine#w203occ4, infernal_vigil/paradocs_engine#w203occ5, infernal_vigil/paradocs_engine#w203occ6 …
+- **brajors** ×2 (lines 6, 463): infernal_vigil/paradocs_engine#w16797, infernal_vigil/paradocs_engine#w16797occ2
+- **Kyh** ×38 (lines 6, 8, 12, 16, 30, 36, 46, 58, 86, 90, 94, 102, 110, 116, 122, 126, 128, 130, 144, 156, 265, 403, 413, 421, 433, 441, 443, 459, 479, 485, 495, 535, 543, 573, 601, 613, 625, 645) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w15603, infernal_vigil/paradocs_engine#w15603occ2, infernal_vigil/paradocs_engine#w15603occ3, infernal_vigil/paradocs_engine#w15603occ5, infernal_vigil/paradocs_engine#w15603occ7, infernal_vigil/paradocs_engine#w15603occ8 …
+- **the tideline** ×2 (lines 6, 459): infernal_vigil/paradocs_engine#w20occ9, infernal_vigil/paradocs_engine#w20occ372
+- **tideline** ×2 (lines 6, 459): infernal_vigil/paradocs_engine#w16800, infernal_vigil/paradocs_engine#w16800occ2
+- **Tidecaller's Mountain** ×1 (lines 8): infernal_vigil/paradocs_engine#w2699
+- **snapped** ×6 (lines 8, 138, 148, 229, 237, 279): infernal_vigil/paradocs_engine#w1229, infernal_vigil/paradocs_engine#w1229occ2, infernal_vigil/paradocs_engine#w1229occ3, infernal_vigil/paradocs_engine#w1229occ4, infernal_vigil/paradocs_engine#w1229occ5, infernal_vigil/paradocs_engine#w1229occ6
+- **earth** ×2 (lines 8, 635) [also a Codex name: location Earth]: infernal_vigil/paradocs_engine#w1717, infernal_vigil/paradocs_engine#w1717occ2
+- **Geralt's Applicator** ×1 (lines 8): infernal_vigil/paradocs_engine#w6822occ3
+- **Applicator** ×21 (lines 8, 40, 140, 154, 255, 265, 273, 279, 333, 379, 431, 437, 449, 595, 607, 669, 705, 721, 731) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w7907, infernal_vigil/paradocs_engine#w7907occ2, infernal_vigil/paradocs_engine#w7907occ3, infernal_vigil/paradocs_engine#w7907occ4, infernal_vigil/paradocs_engine#w7907occ5, infernal_vigil/paradocs_engine#w7907occ6 …
+- **something** ×46 (lines 8, 20, 28, 36, 52, 66, 74, 108, 114, 120, 122, 124, 154, 167, 179, 251, 269, 305, 329, 333, 351, 357, 383, 387, 431, 459, 469, 479, 487, 503, 505, 549, 567, 595, 599, 613, 623, 629, 635, 641, 651, 671, 693, 717, 727) [variant of Something]: infernal_vigil/paradocs_engine#w128, infernal_vigil/paradocs_engine#w128occ2, infernal_vigil/paradocs_engine#w128occ3, infernal_vigil/paradocs_engine#w128occ4, infernal_vigil/paradocs_engine#w128occ5, infernal_vigil/paradocs_engine#w128occ6 …
+- **the scree** ×1 (lines 8): infernal_vigil/paradocs_engine#w20occ12
+- **form** ×7 (lines 8, 156, 183, 203, 223, 253, 279): infernal_vigil/paradocs_engine#w25, infernal_vigil/paradocs_engine#w25occ2, infernal_vigil/paradocs_engine#w25occ3, infernal_vigil/paradocs_engine#w25occ4, infernal_vigil/paradocs_engine#w25occ5, infernal_vigil/paradocs_engine#w25occ6 …
+- **her** ×71 (lines 8, 12, 14, 16, 28, 30, 58, 86, 88, 90, 94, 102, 104, 106, 108, 110, 118, 144, 156, 179, 267, 269, 273, 303, 305, 307, 355, 361, 391, 433, 441, 461, 479, 481, 535, 543, 573, 591, 593, 607, 651, 655, 661, 665, 671, 685, 691, 695, 701): infernal_vigil/paradocs_engine#w109, infernal_vigil/paradocs_engine#w109occ2, infernal_vigil/paradocs_engine#w109occ3, infernal_vigil/paradocs_engine#w109occ4, infernal_vigil/paradocs_engine#w109occ5, infernal_vigil/paradocs_engine#w109occ6 …
+- **silver threads** ×11 (lines 8, 14, 22, 30, 58, 94, 110, 118, 144, 307, 535): infernal_vigil/paradocs_engine#w7438, infernal_vigil/paradocs_engine#w7438occ2, infernal_vigil/paradocs_engine#w7438occ3, infernal_vigil/paradocs_engine#w7438occ4, infernal_vigil/paradocs_engine#w7438occ5, infernal_vigil/paradocs_engine#w7438occ6 …
+- **threads** ×19 (lines 8, 14, 22, 30, 36, 48, 58, 94, 110, 118, 124, 144, 179, 225, 231, 233, 307, 535): infernal_vigil/paradocs_engine#w5093, infernal_vigil/paradocs_engine#w5093occ2, infernal_vigil/paradocs_engine#w5093occ3, infernal_vigil/paradocs_engine#w5093occ4, infernal_vigil/paradocs_engine#w5093occ5, infernal_vigil/paradocs_engine#w5093occ6 …
+- **whispered** ×6 (lines 8, 34, 48, 152, 227, 637): infernal_vigil/paradocs_engine#w1566, infernal_vigil/paradocs_engine#w1566occ2, infernal_vigil/paradocs_engine#w1566occ3, infernal_vigil/paradocs_engine#w1566occ4, infernal_vigil/paradocs_engine#w1566occ5, infernal_vigil/paradocs_engine#w1566occ6
+- **the sand** ×3 (lines 10, 437, 439): infernal_vigil/paradocs_engine#w20occ15, infernal_vigil/paradocs_engine#w20occ357, infernal_vigil/paradocs_engine#w20occ363
+- **resonance** ×9 (lines 10, 22, 30, 54, 225, 295, 483, 595, 641): infernal_vigil/paradocs_engine#w496, infernal_vigil/paradocs_engine#w496occ2, infernal_vigil/paradocs_engine#w496occ3, infernal_vigil/paradocs_engine#w496occ4, infernal_vigil/paradocs_engine#w496occ5, infernal_vigil/paradocs_engine#w496occ6 …
+- **the Queen** ×7 (lines 10, 211, 253, 269, 449, 483, 609): infernal_vigil/paradocs_engine#w20occ17, infernal_vigil/paradocs_engine#w20occ187, infernal_vigil/paradocs_engine#w20occ212, infernal_vigil/paradocs_engine#w20occ229, infernal_vigil/paradocs_engine#w20occ366, infernal_vigil/paradocs_engine#w20occ391 …
+- **Queen** ×10 (lines 10, 148, 211, 253, 269, 439, 449, 483, 605, 609) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w2978, infernal_vigil/paradocs_engine#w2978occ3, infernal_vigil/paradocs_engine#w2978occ4, infernal_vigil/paradocs_engine#w2978occ5, infernal_vigil/paradocs_engine#w2978occ6, infernal_vigil/paradocs_engine#w2978occ7 …
+- **air** ×20 (lines 10, 16, 22, 24, 30, 34, 48, 52, 60, 68, 118, 120, 132, 167, 229, 501, 613, 661, 691, 693): infernal_vigil/paradocs_engine#w1245, infernal_vigil/paradocs_engine#w1245occ2, infernal_vigil/paradocs_engine#w1245occ3, infernal_vigil/paradocs_engine#w1245occ4, infernal_vigil/paradocs_engine#w1245occ5, infernal_vigil/paradocs_engine#w1245occ6 …
+- **bleeding** ×10 (lines 10, 36, 66, 132, 187, 231, 285, 295, 653, 675): infernal_vigil/paradocs_engine#w1145, infernal_vigil/paradocs_engine#w1145occ2, infernal_vigil/paradocs_engine#w1145occ3, infernal_vigil/paradocs_engine#w1145occ4, infernal_vigil/paradocs_engine#w1145occ5, infernal_vigil/paradocs_engine#w1145occ6 …
+- **the ravines** ×1 (lines 10): infernal_vigil/paradocs_engine#w20occ18
+- **Zypher** ×37 (lines 10, 24, 28, 34, 36, 38, 40, 44, 48, 52, 56, 60, 64, 66, 72, 78, 88, 92, 104, 116, 120, 124, 126, 128, 132, 136, 142, 148, 152, 158, 165, 321, 327, 329, 355, 361, 391) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w11982, infernal_vigil/paradocs_engine#w11982occ2, infernal_vigil/paradocs_engine#w11982occ3, infernal_vigil/paradocs_engine#w11982occ4, infernal_vigil/paradocs_engine#w11982occ5, infernal_vigil/paradocs_engine#w11982occ6 …
+- **mountain** ×13 (lines 10, 24, 26, 28, 50, 64, 110, 126, 199, 345, 413, 429, 739): infernal_vigil/paradocs_engine#w717, infernal_vigil/paradocs_engine#w717occ2, infernal_vigil/paradocs_engine#w717occ3, infernal_vigil/paradocs_engine#w717occ4, infernal_vigil/paradocs_engine#w717occ6, infernal_vigil/paradocs_engine#w717occ7 …
+- **The river** ×1 (lines 12): infernal_vigil/paradocs_engine#w10occ3
+- **water** ×7 (lines 12, 20, 76, 333, 459, 461, 467): infernal_vigil/paradocs_engine#w571, infernal_vigil/paradocs_engine#w571occ2, infernal_vigil/paradocs_engine#w571occ3, infernal_vigil/paradocs_engine#w571occ4, infernal_vigil/paradocs_engine#w571occ5, infernal_vigil/paradocs_engine#w571occ6 …
+- **recoiled** ×5 (lines 12, 36, 90, 118, 237): infernal_vigil/paradocs_engine#w5495, infernal_vigil/paradocs_engine#w5495occ2, infernal_vigil/paradocs_engine#w5495occ3, infernal_vigil/paradocs_engine#w5495occ4, infernal_vigil/paradocs_engine#w5495occ5
+- **the shimmering surface** ×1 (lines 12): infernal_vigil/paradocs_engine#w20occ22
+- **Kyh's fingers** ×1 (lines 14): infernal_vigil/paradocs_engine#w15603occ4
+- **the iridescent river** ×2 (lines 14, 16): infernal_vigil/paradocs_engine#w20occ23, infernal_vigil/paradocs_engine#w20occ28
+- **The crossing point** ×1 (lines 16): infernal_vigil/paradocs_engine#w10occ4
+- **bridge** ×2 (lines 16, 261): infernal_vigil/paradocs_engine#w283, infernal_vigil/paradocs_engine#w283occ2
+- **caught** ×5 (lines 16, 86, 251, 441, 591): infernal_vigil/paradocs_engine#w1652, infernal_vigil/paradocs_engine#w1652occ2, infernal_vigil/paradocs_engine#w1652occ3, infernal_vigil/paradocs_engine#w1652occ4, infernal_vigil/paradocs_engine#w1652occ5
+- **the Dragon Mail** ×11 (lines 16, 34, 142, 179, 183, 237, 357, 373, 399, 527, 731): infernal_vigil/paradocs_engine#w20occ29, infernal_vigil/paradocs_engine#w20occ58, infernal_vigil/paradocs_engine#w20occ157, infernal_vigil/paradocs_engine#w20occ173, infernal_vigil/paradocs_engine#w20occ176, infernal_vigil/paradocs_engine#w20occ208 …
+- **Dragon Mail** ×16 (lines 16, 34, 142, 152, 183, 223, 231, 237, 295, 357, 373, 399, 431, 449, 527, 731) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w4535, infernal_vigil/paradocs_engine#w4535occ2, infernal_vigil/paradocs_engine#w4535occ3, infernal_vigil/paradocs_engine#w4535occ4, infernal_vigil/paradocs_engine#w4535occ6, infernal_vigil/paradocs_engine#w4535occ7 …
+- **press** ×2 (lines 16, 207): infernal_vigil/paradocs_engine#w7070, infernal_vigil/paradocs_engine#w7070occ2
+- **palm** ×7 (lines 16, 152, 169, 329, 377, 635, 641): infernal_vigil/paradocs_engine#w2253, infernal_vigil/paradocs_engine#w2253occ2, infernal_vigil/paradocs_engine#w2253occ3, infernal_vigil/paradocs_engine#w2253occ4, infernal_vigil/paradocs_engine#w2253occ5, infernal_vigil/paradocs_engine#w2253occ6 …
+- **Kyh's silver threads** ×1 (lines 22): infernal_vigil/paradocs_engine#w15603occ6
+- **path** ×7 (lines 22, 483, 501, 609, 613): infernal_vigil/paradocs_engine#w5188, infernal_vigil/paradocs_engine#w5188occ2, infernal_vigil/paradocs_engine#w5188occ3, infernal_vigil/paradocs_engine#w5188occ4, infernal_vigil/paradocs_engine#w5188occ5, infernal_vigil/paradocs_engine#w5188occ6 …
+- **It** ×21 (lines 22, 26, 30, 84, 140, 229, 257, 275, 313, 351, 361, 373, 379, 383, 451, 477, 671, 735): infernal_vigil/paradocs_engine#w291, infernal_vigil/paradocs_engine#w291occ2, infernal_vigil/paradocs_engine#w291occ3, infernal_vigil/paradocs_engine#w291occ4, infernal_vigil/paradocs_engine#w291occ5, infernal_vigil/paradocs_engine#w291occ6 …
+- **lunar regolith** ×3 (lines 22, 54, 82): infernal_vigil/paradocs_engine#w16105, infernal_vigil/paradocs_engine#w16105occ2, infernal_vigil/paradocs_engine#w16105occ3
+- **the Moon** ×1 (lines 22): infernal_vigil/paradocs_engine#w20occ33
+- **terrain** ×5 (lines 22, 483, 591, 607, 613): infernal_vigil/paradocs_engine#w3128, infernal_vigil/paradocs_engine#w3128occ2, infernal_vigil/paradocs_engine#w3128occ3, infernal_vigil/paradocs_engine#w3128occ4, infernal_vigil/paradocs_engine#w3128occ5
+- **Tidecaller's entrance** ×1 (lines 24): infernal_vigil/paradocs_engine#w2699occ3
+- **The stone** ×1 (lines 24): infernal_vigil/paradocs_engine#w10occ10
+- **stone** ×16 (lines 24, 26, 28, 30, 60, 66, 68, 82, 88, 110, 118, 167, 295, 333, 637, 693): infernal_vigil/paradocs_engine#w340, infernal_vigil/paradocs_engine#w340occ2, infernal_vigil/paradocs_engine#w340occ3, infernal_vigil/paradocs_engine#w340occ4, infernal_vigil/paradocs_engine#w340occ5, infernal_vigil/paradocs_engine#w340occ6 …
+- **depths** ×3 (lines 24, 150, 257): infernal_vigil/paradocs_engine#w1088, infernal_vigil/paradocs_engine#w1088occ2, infernal_vigil/paradocs_engine#w1088occ3
+- **hand** ×9 (lines 24, 40, 72, 207, 387, 407, 505, 509, 655): infernal_vigil/paradocs_engine#w1919, infernal_vigil/paradocs_engine#w1919occ2, infernal_vigil/paradocs_engine#w1919occ3, infernal_vigil/paradocs_engine#w1919occ4, infernal_vigil/paradocs_engine#w1919occ5, infernal_vigil/paradocs_engine#w1919occ6 …
+- **fraying** ×5 (lines 26, 116, 144, 235, 591): infernal_vigil/paradocs_engine#w10995, infernal_vigil/paradocs_engine#w10995occ2, infernal_vigil/paradocs_engine#w10995occ3, infernal_vigil/paradocs_engine#w10995occ4, infernal_vigil/paradocs_engine#w10995occ5
+- **knuckles** ×3 (lines 26, 60, 595): infernal_vigil/paradocs_engine#w12672, infernal_vigil/paradocs_engine#w12672occ2, infernal_vigil/paradocs_engine#w12672occ3
+- **faux threshold** ×1 (lines 26): infernal_vigil/paradocs_engine#w16828
+- **barnacle-armored forearm** ×1 (lines 26): infernal_vigil/paradocs_engine#w16813occ2
+- **Violet Mika** ×2 (lines 28, 150) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w7220, infernal_vigil/paradocs_engine#w7220occ3
+- **flickered** ×6 (lines 28, 42, 58, 88, 138, 203): infernal_vigil/paradocs_engine#w2048, infernal_vigil/paradocs_engine#w2048occ2, infernal_vigil/paradocs_engine#w2048occ3, infernal_vigil/paradocs_engine#w2048occ4, infernal_vigil/paradocs_engine#w2048occ5, infernal_vigil/paradocs_engine#w2048occ6
+- **cloak** ×2 (lines 28, 44): infernal_vigil/paradocs_engine#w11417, infernal_vigil/paradocs_engine#w11417occ2
+- **voice** ×17 (lines 28, 34, 40, 56, 76, 80, 100, 136, 150, 189, 227, 235, 273, 313, 355, 513, 721): infernal_vigil/paradocs_engine#w1472, infernal_vigil/paradocs_engine#w1472occ2, infernal_vigil/paradocs_engine#w1472occ3, infernal_vigil/paradocs_engine#w1472occ4, infernal_vigil/paradocs_engine#w1472occ5, infernal_vigil/paradocs_engine#w1472occ6 …
+- **rock** ×7 (lines 28, 32, 82, 489, 501, 609, 717): infernal_vigil/paradocs_engine#w632, infernal_vigil/paradocs_engine#w632occ2, infernal_vigil/paradocs_engine#w632occ3, infernal_vigil/paradocs_engine#w632occ4, infernal_vigil/paradocs_engine#w632occ5, infernal_vigil/paradocs_engine#w632occ6 …
+- **humming** ×3 (lines 28, 38, 108): infernal_vigil/paradocs_engine#w6827, infernal_vigil/paradocs_engine#w6827occ2, infernal_vigil/paradocs_engine#w6827occ3
+- **black basalt** ×1 (lines 30): infernal_vigil/paradocs_engine#w2923
+- **lightning** ×6 (lines 30, 104, 118, 351, 545, 727): infernal_vigil/paradocs_engine#w6078, infernal_vigil/paradocs_engine#w6078occ2, infernal_vigil/paradocs_engine#w6078occ3, infernal_vigil/paradocs_engine#w6078occ4, infernal_vigil/paradocs_engine#w6078occ5, infernal_vigil/paradocs_engine#w6078occ6
+- **numbness** ×8 (lines 30, 66, 84, 126, 140, 146, 154, 285): infernal_vigil/paradocs_engine#w16244, infernal_vigil/paradocs_engine#w16244occ3, infernal_vigil/paradocs_engine#w16244occ4, infernal_vigil/paradocs_engine#w16244occ5, infernal_vigil/paradocs_engine#w16244occ6, infernal_vigil/paradocs_engine#w16244occ7 …
+- **chest** ×11 (lines 30, 42, 60, 148, 169, 207, 257, 377, 387, 399, 669): infernal_vigil/paradocs_engine#w1927, infernal_vigil/paradocs_engine#w1927occ2, infernal_vigil/paradocs_engine#w1927occ3, infernal_vigil/paradocs_engine#w1927occ4, infernal_vigil/paradocs_engine#w1927occ5, infernal_vigil/paradocs_engine#w1927occ6 …
+- **Bioluminescent fungi** ×1 (lines 32): infernal_vigil/paradocs_engine#w7375
+- **pulse** ×8 (lines 32, 199, 337, 351, 535, 545, 557, 727): infernal_vigil/paradocs_engine#w1838, infernal_vigil/paradocs_engine#w1838occ2, infernal_vigil/paradocs_engine#w1838occ3, infernal_vigil/paradocs_engine#w1838occ4, infernal_vigil/paradocs_engine#w1838occ5, infernal_vigil/paradocs_engine#w1838occ6 …
+- **fractures** ×10 (lines 34, 64, 108, 112, 118, 132, 134, 142, 148, 179): infernal_vigil/paradocs_engine#w4814, infernal_vigil/paradocs_engine#w4814occ2, infernal_vigil/paradocs_engine#w4814occ3, infernal_vigil/paradocs_engine#w4814occ4, infernal_vigil/paradocs_engine#w4814occ5, infernal_vigil/paradocs_engine#w4814occ6 …
+- **borrowed time** ×3 (lines 34, 179, 231): infernal_vigil/paradocs_engine#w8916, infernal_vigil/paradocs_engine#w8916occ5, infernal_vigil/paradocs_engine#w8916occ6
+- **silence** ×16 (lines 34, 40, 98, 124, 329, 353, 361, 387, 391, 413, 437, 477, 543, 701) [variant of Silence]: infernal_vigil/paradocs_engine#w665, infernal_vigil/paradocs_engine#w665occ2, infernal_vigil/paradocs_engine#w665occ3, infernal_vigil/paradocs_engine#w665occ4, infernal_vigil/paradocs_engine#w665occ5, infernal_vigil/paradocs_engine#w665occ6 …
+- **robe** ×7 (lines 36, 44, 56, 64, 124, 132, 136): infernal_vigil/paradocs_engine#w15461, infernal_vigil/paradocs_engine#w15461occ2, infernal_vigil/paradocs_engine#w15461occ3, infernal_vigil/paradocs_engine#w15461occ4, infernal_vigil/paradocs_engine#w15461occ5, infernal_vigil/paradocs_engine#w15461occ6 …
+- **iridescent threads** ×2 (lines 36, 124): infernal_vigil/paradocs_engine#w11457occ4, infernal_vigil/paradocs_engine#w11457occ6
+- **eyes** ×20 (lines 36, 52, 64, 68, 72, 88, 116, 128, 136, 148, 237, 293, 311, 391, 525, 527, 675, 729, 739): infernal_vigil/paradocs_engine#w1180, infernal_vigil/paradocs_engine#w1180occ2, infernal_vigil/paradocs_engine#w1180occ3, infernal_vigil/paradocs_engine#w1180occ4, infernal_vigil/paradocs_engine#w1180occ5, infernal_vigil/paradocs_engine#w1180occ6 …
+- **mountain’s veins** ×1 (lines 38): infernal_vigil/paradocs_engine#w717occ5
+- **filaments** ×12 (lines 38, 76, 138, 156, 365, 459, 479, 495, 591, 661, 695): infernal_vigil/paradocs_engine#w10993, infernal_vigil/paradocs_engine#w10993occ2, infernal_vigil/paradocs_engine#w10993occ3, infernal_vigil/paradocs_engine#w10993occ4, infernal_vigil/paradocs_engine#w10993occ5, infernal_vigil/paradocs_engine#w10993occ6 …
+- **twice** ×3 (lines 38, 333, 605): infernal_vigil/paradocs_engine#w7071, infernal_vigil/paradocs_engine#w7071occ2, infernal_vigil/paradocs_engine#w7071occ3
+- **skull** ×3 (lines 40, 257, 273): infernal_vigil/paradocs_engine#w3343, infernal_vigil/paradocs_engine#w3343occ2, infernal_vigil/paradocs_engine#w3343occ3
+- **the Applicator** ×8 (lines 40, 140, 265, 431, 437, 705, 721, 731) [variant of The Applicator]: infernal_vigil/paradocs_engine#w20occ75, infernal_vigil/paradocs_engine#w20occ156, infernal_vigil/paradocs_engine#w20occ226, infernal_vigil/paradocs_engine#w20occ349, infernal_vigil/paradocs_engine#w20occ362, infernal_vigil/paradocs_engine#w20occ561 …
+- **clay-cracked hand** ×1 (lines 40): infernal_vigil/paradocs_engine#w4620occ2
+- **sleeve** ×2 (lines 40, 503): infernal_vigil/paradocs_engine#w12227, infernal_vigil/paradocs_engine#w12227occ2
+- **severed umbilical cord** ×1 (lines 40): infernal_vigil/paradocs_engine#w3795
+- **still** ×17 (lines 40, 60, 64, 130, 152, 183, 223, 263, 365, 397, 459, 463, 487, 493, 599, 631): infernal_vigil/paradocs_engine#w428, infernal_vigil/paradocs_engine#w428occ2, infernal_vigil/paradocs_engine#w428occ3, infernal_vigil/paradocs_engine#w428occ4, infernal_vigil/paradocs_engine#w428occ5, infernal_vigil/paradocs_engine#w428occ6 …
+- **Spire-code** ×2 (lines 40, 154): infernal_vigil/paradocs_engine#w11128, infernal_vigil/paradocs_engine#w11128occ2
+- **anchor** ×5 (lines 40, 215, 253, 361, 709): infernal_vigil/paradocs_engine#w278, infernal_vigil/paradocs_engine#w278occ2, infernal_vigil/paradocs_engine#w278occ3, infernal_vigil/paradocs_engine#w278occ4, infernal_vigil/paradocs_engine#w278occ5
+- **numbness in his chest** ×1 (lines 42): infernal_vigil/paradocs_engine#w16244occ2
+- **Five Mikas** ×6 (lines 44, 66, 88, 120, 138, 150) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w2023, infernal_vigil/paradocs_engine#w2023occ2, infernal_vigil/paradocs_engine#w2023occ3, infernal_vigil/paradocs_engine#w2023occ4, infernal_vigil/paradocs_engine#w2023occ5, infernal_vigil/paradocs_engine#w2023occ6
+- **Violet Mika’s cloak** ×1 (lines 44): infernal_vigil/paradocs_engine#w7220occ2
+- **Queen’s nets** ×1 (lines 46): infernal_vigil/paradocs_engine#w2978occ2
+- **knot** ×2 (lines 48): infernal_vigil/paradocs_engine#w11488, infernal_vigil/paradocs_engine#w11488occ2
+- **Vaelthane’s final roar** ×1 (lines 48): infernal_vigil/paradocs_engine#w15637
+- **vortex eyes** ×10 (lines 52, 64, 72, 88, 116, 128, 136, 148, 311, 391): infernal_vigil/paradocs_engine#w1942, infernal_vigil/paradocs_engine#w1942occ2, infernal_vigil/paradocs_engine#w1942occ3, infernal_vigil/paradocs_engine#w1942occ4, infernal_vigil/paradocs_engine#w1942occ5, infernal_vigil/paradocs_engine#w1942occ6 …
+- **latticework** ×2 (lines 52, 142): infernal_vigil/paradocs_engine#w12273, infernal_vigil/paradocs_engine#w12273occ2
+- **cracks along his forearm** ×1 (lines 54): infernal_vigil/paradocs_engine#w629
+- **Clay** ×1 (lines 56) [variant of clay]: infernal_vigil/paradocs_engine#w16651
+- **will** ×14 (lines 56, 64, 209, 211, 281, 361, 465, 687): infernal_vigil/paradocs_engine#w872, infernal_vigil/paradocs_engine#w872occ2, infernal_vigil/paradocs_engine#w872occ3, infernal_vigil/paradocs_engine#w872occ4, infernal_vigil/paradocs_engine#w872occ5, infernal_vigil/paradocs_engine#w872occ6 …
+- **Structure** ×1 (lines 56): infernal_vigil/paradocs_engine#w5778
+- **shape** ×8 (lines 56, 167, 187, 333, 365, 403, 685, 717): infernal_vigil/paradocs_engine#w716, infernal_vigil/paradocs_engine#w716occ2, infernal_vigil/paradocs_engine#w716occ3, infernal_vigil/paradocs_engine#w716occ4, infernal_vigil/paradocs_engine#w716occ5, infernal_vigil/paradocs_engine#w716occ6 …
+- **whisper** ×11 (lines 56, 108, 136, 257, 281, 333, 431, 437, 607, 721, 731): infernal_vigil/paradocs_engine#w1232, infernal_vigil/paradocs_engine#w1232occ2, infernal_vigil/paradocs_engine#w1232occ3, infernal_vigil/paradocs_engine#w1232occ4, infernal_vigil/paradocs_engine#w1232occ5, infernal_vigil/paradocs_engine#w1232occ6 …
+- **meditation chamber** ×2 (lines 58, 68): infernal_vigil/paradocs_engine#w2449, infernal_vigil/paradocs_engine#w2449occ2
+- **chamber** ×22 (lines 58, 68, 80, 86, 100, 108, 110, 116, 126, 136, 148, 183, 223, 265, 307, 331, 345, 367, 383, 397, 399): infernal_vigil/paradocs_engine#w2662, infernal_vigil/paradocs_engine#w2662occ2, infernal_vigil/paradocs_engine#w2662occ3, infernal_vigil/paradocs_engine#w2662occ5, infernal_vigil/paradocs_engine#w2662occ7, infernal_vigil/paradocs_engine#w2662occ8 …
+- **barnacle-encrusted knuckles** ×1 (lines 60): infernal_vigil/paradocs_engine#w16813occ3
+- **golem's chest** ×1 (lines 60): infernal_vigil/paradocs_engine#w14615occ5
+- **rhythm** ×3 (lines 60, 68, 199): infernal_vigil/paradocs_engine#w2060, infernal_vigil/paradocs_engine#w2060occ2, infernal_vigil/paradocs_engine#w2060occ3
+- **ear-void** ×1 (lines 62): infernal_vigil/paradocs_engine#w5863occ2
+- **void** ×8 (lines 62, 124, 199, 257, 263, 273, 279, 637): infernal_vigil/paradocs_engine#w1123, infernal_vigil/paradocs_engine#w1123occ2, infernal_vigil/paradocs_engine#w1123occ3, infernal_vigil/paradocs_engine#w1123occ4, infernal_vigil/paradocs_engine#w1123occ5, infernal_vigil/paradocs_engine#w1123occ6 …
+- **syllable** ×4 (lines 64, 86, 110, 120): infernal_vigil/paradocs_engine#w6947, infernal_vigil/paradocs_engine#w6947occ2, infernal_vigil/paradocs_engine#w6947occ3, infernal_vigil/paradocs_engine#w6947occ4
+- **color** ×6 (lines 66, 351, 429, 437, 477, 717): infernal_vigil/paradocs_engine#w1504, infernal_vigil/paradocs_engine#w1504occ2, infernal_vigil/paradocs_engine#w1504occ3, infernal_vigil/paradocs_engine#w1504occ4, infernal_vigil/paradocs_engine#w1504occ5, infernal_vigil/paradocs_engine#w1504occ6
+- **Torn** ×10 (lines 68, 70, 72, 74, 80, 88, 100, 126, 138, 150) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w10580, infernal_vigil/paradocs_engine#w10580occ2, infernal_vigil/paradocs_engine#w10580occ3, infernal_vigil/paradocs_engine#w10580occ4, infernal_vigil/paradocs_engine#w10580occ5, infernal_vigil/paradocs_engine#w10580occ6 …
+- **ocean floor** ×1 (lines 68): infernal_vigil/paradocs_engine#w1255occ2
+- **humid air** ×1 (lines 68): infernal_vigil/paradocs_engine#w3964
+- **brine** ×1 (lines 68): infernal_vigil/paradocs_engine#w16858
+- **electric tang** ×1 (lines 68): infernal_vigil/paradocs_engine#w8564
+- **deep pressure** ×1 (lines 68): infernal_vigil/paradocs_engine#w494
+- **tidecaller** ×2 (lines 68, 138): infernal_vigil/paradocs_engine#w16859, infernal_vigil/paradocs_engine#w16859occ4
+- **jade-green coral** ×1 (lines 68): infernal_vigil/paradocs_engine#w1384
+- **coral** ×5 (lines 68, 72, 76, 88, 126): infernal_vigil/paradocs_engine#w1390, infernal_vigil/paradocs_engine#w1390occ3, infernal_vigil/paradocs_engine#w1390occ4, infernal_vigil/paradocs_engine#w1390occ5, infernal_vigil/paradocs_engine#w1390occ6
+- **phosphorescent anemones** ×1 (lines 68): infernal_vigil/paradocs_engine#w11925
+- **anemones** ×2 (lines 68, 88): infernal_vigil/paradocs_engine#w16860, infernal_vigil/paradocs_engine#w16860occ2
+- **unseen currents** ×1 (lines 68): infernal_vigil/paradocs_engine#w8870
+- **clay fingers** ×1 (lines 70): infernal_vigil/paradocs_engine#w4620occ4
+- **coral-plated shin** ×1 (lines 70): infernal_vigil/paradocs_engine#w1390occ2
+- **temple** ×2 (lines 72, 108): infernal_vigil/paradocs_engine#w9070, infernal_vigil/paradocs_engine#w9070occ2
+- **liquid mathematics** ×1 (lines 72): infernal_vigil/paradocs_engine#w33occ3
+- **tidecaller's crown** ×1 (lines 72): infernal_vigil/paradocs_engine#w16859occ2
+- **crystallized thought** ×1 (lines 72): infernal_vigil/paradocs_engine#w471
+- **chamber's walls** ×1 (lines 74): infernal_vigil/paradocs_engine#w2662occ4
+- **saltwater** ×1 (lines 74): infernal_vigil/paradocs_engine#w16871
+- **joints** ×1 (lines 76): infernal_vigil/paradocs_engine#w1320
+- **fissures** ×1 (lines 82): infernal_vigil/paradocs_engine#w16875
+- **silica tracery** ×2 (lines 82, 126): infernal_vigil/paradocs_engine#w15364, infernal_vigil/paradocs_engine#w15364occ2
+- **chamber's porous wall** ×1 (lines 86): infernal_vigil/paradocs_engine#w2662occ6
+- **braille** ×1 (lines 86): infernal_vigil/paradocs_engine#w7939
+- **tidecaller's acoustically perfect sanctum** ×1 (lines 86): infernal_vigil/paradocs_engine#w16859occ3
+- **pulsing** ×4 (lines 88, 235, 257, 279): infernal_vigil/paradocs_engine#w2803, infernal_vigil/paradocs_engine#w2803occ2, infernal_vigil/paradocs_engine#w2803occ3, infernal_vigil/paradocs_engine#w2803occ4
+- **chromatic bleed** ×2 (lines 88, 138): infernal_vigil/paradocs_engine#w16439, infernal_vigil/paradocs_engine#w16439occ2
+- **liturgy** ×1 (lines 92): infernal_vigil/paradocs_engine#w16882
+- **Her silver threads** ×3 (lines 94, 118, 307): infernal_vigil/paradocs_engine#w74occ2, infernal_vigil/paradocs_engine#w74occ4, infernal_vigil/paradocs_engine#w74occ7
+- **Spires** ×2 (lines 96, 483) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w11795, infernal_vigil/paradocs_engine#w11795occ2
+- **icebergs** ×1 (lines 100): infernal_vigil/paradocs_engine#w16884
+- **ribs** ×2 (lines 102, 152): infernal_vigil/paradocs_engine#w8605, infernal_vigil/paradocs_engine#w8605occ2
+- **wet clay** ×1 (lines 104): infernal_vigil/paradocs_engine#w1152occ4
+- **vast** ×2 (lines 108, 457): infernal_vigil/paradocs_engine#w2181, infernal_vigil/paradocs_engine#w2181occ3
+- **rang** ×3 (lines 110, 259, 507) [emphasis]: infernal_vigil/paradocs_engine#w7088, infernal_vigil/paradocs_engine#w7088occ2, infernal_vigil/paradocs_engine#w7088occ3
+- **his vortex eyes** ×3 (lines 116, 311, 391): infernal_vigil/paradocs_engine#w136occ37, infernal_vigil/paradocs_engine#w136occ76, infernal_vigil/paradocs_engine#w136occ87
+- **dissolved** ×6 (lines 118, 136, 179, 231, 515, 671): infernal_vigil/paradocs_engine#w5127, infernal_vigil/paradocs_engine#w5127occ2, infernal_vigil/paradocs_engine#w5127occ3, infernal_vigil/paradocs_engine#w5127occ4, infernal_vigil/paradocs_engine#w5127occ5, infernal_vigil/paradocs_engine#w5127occ6
+- **Her shadow** ×8 (lines 122, 130, 331, 433, 459, 651, 661, 671): infernal_vigil/paradocs_engine#w74occ5, infernal_vigil/paradocs_engine#w74occ6, infernal_vigil/paradocs_engine#w74occ9, infernal_vigil/paradocs_engine#w74occ10, infernal_vigil/paradocs_engine#w74occ11, infernal_vigil/paradocs_engine#w74occ12 …
+- **space** ×3 (lines 122, 501, 717): infernal_vigil/paradocs_engine#w190, infernal_vigil/paradocs_engine#w190occ2, infernal_vigil/paradocs_engine#w190occ3
+- **thread** ×12 (lines 124, 229, 235, 237, 253, 259, 279, 281, 329, 705): infernal_vigil/paradocs_engine#w10727, infernal_vigil/paradocs_engine#w10727occ2, infernal_vigil/paradocs_engine#w10727occ3, infernal_vigil/paradocs_engine#w10727occ4, infernal_vigil/paradocs_engine#w10727occ5, infernal_vigil/paradocs_engine#w10727occ6 …
+- **portals** ×3 (lines 128, 501, 515): infernal_vigil/paradocs_engine#w2265, infernal_vigil/paradocs_engine#w2265occ2, infernal_vigil/paradocs_engine#w2265occ3
+- **stopped** ×21 (lines 130, 181, 242, 265, 269, 285, 405, 429, 431, 437, 459, 477, 491, 513, 569, 599, 601, 609, 613, 625, 671) [variant of Stopped]: infernal_vigil/paradocs_engine#w2158, infernal_vigil/paradocs_engine#w2158occ2, infernal_vigil/paradocs_engine#w2158occ3, infernal_vigil/paradocs_engine#w2158occ4, infernal_vigil/paradocs_engine#w2158occ5, infernal_vigil/paradocs_engine#w2158occ6 …
+- **winged thing** ×1 (lines 134): infernal_vigil/paradocs_engine#w13280occ2
+- **thing** ×10 (lines 134, 257, 265, 295, 361, 685, 701, 727, 731): infernal_vigil/paradocs_engine#w1271, infernal_vigil/paradocs_engine#w1271occ2, infernal_vigil/paradocs_engine#w1271occ3, infernal_vigil/paradocs_engine#w1271occ4, infernal_vigil/paradocs_engine#w1271occ5, infernal_vigil/paradocs_engine#w1271occ6 …
+- **scars** ×3 (lines 136, 152, 731): infernal_vigil/paradocs_engine#w5323, infernal_vigil/paradocs_engine#w5323occ2, infernal_vigil/paradocs_engine#w5323occ3
+- **fillings** ×1 (lines 136): infernal_vigil/paradocs_engine#w14377
+- **coral filaments** ×1 (lines 138): infernal_vigil/paradocs_engine#w1390occ7
+- **motionless** ×5 (lines 138, 183, 223, 295, 399): infernal_vigil/paradocs_engine#w6454, infernal_vigil/paradocs_engine#w6454occ2, infernal_vigil/paradocs_engine#w6454occ3, infernal_vigil/paradocs_engine#w6454occ4, infernal_vigil/paradocs_engine#w6454occ5
+- **eye** ×5 (lines 138, 333, 437, 535, 653): infernal_vigil/paradocs_engine#w2211, infernal_vigil/paradocs_engine#w2211occ2, infernal_vigil/paradocs_engine#w2211occ3, infernal_vigil/paradocs_engine#w2211occ4, infernal_vigil/paradocs_engine#w2211occ5
+- **spine** ×2 (lines 140, 351): infernal_vigil/paradocs_engine#w7819, infernal_vigil/paradocs_engine#w7819occ2
+- **sternum** ×2 (lines 142, 235): infernal_vigil/paradocs_engine#w15087, infernal_vigil/paradocs_engine#w15087occ2
+- **suspended** ×5 (lines 148, 223, 599, 601, 609): infernal_vigil/paradocs_engine#w2491, infernal_vigil/paradocs_engine#w2491occ2, infernal_vigil/paradocs_engine#w2491occ3, infernal_vigil/paradocs_engine#w2491occ4, infernal_vigil/paradocs_engine#w2491occ5
+- **abyss** ×5 (lines 148, 158, 179, 223, 265): infernal_vigil/paradocs_engine#w10632, infernal_vigil/paradocs_engine#w10632occ2, infernal_vigil/paradocs_engine#w10632occ3, infernal_vigil/paradocs_engine#w10632occ4, infernal_vigil/paradocs_engine#w10632occ5
+- **Red Mika** ×1 (lines 150) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w3506occ2
+- **Blue Mika** ×1 (lines 150) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w7953occ2
+- **lie** ×2 (lines 152, 211): infernal_vigil/paradocs_engine#w3966, infernal_vigil/paradocs_engine#w3966occ2
+- **PIT OF EXCHANGE** ×1 (lines 160) [all caps]: infernal_vigil/paradocs_engine#w16906
+- **Chapter 058** ×1 (lines 161) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w6765
+- **VOID BETWEEN** ×1 (lines 175) [all caps]: infernal_vigil/paradocs_engine#w15196
+- **Falling** ×2 (lines 177, 221): infernal_vigil/paradocs_engine#w16911, infernal_vigil/paradocs_engine#w16911occ2
+- **The abyss** ×2 (lines 179, 223): infernal_vigil/paradocs_engine#w10occ55, infernal_vigil/paradocs_engine#w10occ60
+- **full** ×4 (lines 179, 223, 675, 703) [emphasis]: infernal_vigil/paradocs_engine#w1819, infernal_vigil/paradocs_engine#w1819occ2, infernal_vigil/paradocs_engine#w1819occ3, infernal_vigil/paradocs_engine#w1819occ4
+- **Vaelthane's last roar** ×1 (lines 179): infernal_vigil/paradocs_engine#w15637occ2
+- **Mika's blood on his hands** ×1 (lines 179): infernal_vigil/paradocs_engine#w7362occ6
+- **hands** ×9 (lines 179, 183, 233, 373, 525, 661, 671, 693): infernal_vigil/paradocs_engine#w570, infernal_vigil/paradocs_engine#w570occ2, infernal_vigil/paradocs_engine#w570occ3, infernal_vigil/paradocs_engine#w570occ4, infernal_vigil/paradocs_engine#w570occ5, infernal_vigil/paradocs_engine#w570occ6 …
+- **Dragon Mail's fractures** ×1 (lines 179): infernal_vigil/paradocs_engine#w4535occ5
+- **vast, silent darkness** ×1 (lines 183): infernal_vigil/paradocs_engine#w2181occ2
+- **veins of silver light** ×1 (lines 183): infernal_vigil/paradocs_engine#w1423occ7
+- **silver light** ×2 (lines 183, 257): infernal_vigil/paradocs_engine#w7438occ11, infernal_vigil/paradocs_engine#w7438occ15
+- **obsidian floor** ×3 (lines 183, 223, 295): infernal_vigil/paradocs_engine#w4603occ4, infernal_vigil/paradocs_engine#w4603occ5, infernal_vigil/paradocs_engine#w4603occ6
+- **physical form** ×2 (lines 183, 223): infernal_vigil/paradocs_engine#w192, infernal_vigil/paradocs_engine#w192occ2
+- **naked** ×3 (lines 183, 285, 311): infernal_vigil/paradocs_engine#w6840, infernal_vigil/paradocs_engine#w6840occ2, infernal_vigil/paradocs_engine#w6840occ3
+- **inert scales** ×1 (lines 183): infernal_vigil/paradocs_engine#w4778
+- **android's chassis** ×2 (lines 183, 233): infernal_vigil/paradocs_engine#w16913, infernal_vigil/paradocs_engine#w16913occ5
+- **mechanical** ×1 (lines 183): infernal_vigil/paradocs_engine#w5604
+- **ocular lenses** ×3 (lines 183, 223, 381): infernal_vigil/paradocs_engine#w16914, infernal_vigil/paradocs_engine#w16914occ2, infernal_vigil/paradocs_engine#w16914occ4
+- **Watching** ×1 (lines 185): infernal_vigil/paradocs_engine#w1621
+- **Waiting** ×1 (lines 185): infernal_vigil/paradocs_engine#w1622
+- **humanoid** ×1 (lines 187): infernal_vigil/paradocs_engine#w1179
+- **draconic** ×1 (lines 187): infernal_vigil/paradocs_engine#w9285
+- **something older** ×1 (lines 187): infernal_vigil/paradocs_engine#w128occ16
+- **armor's true self** ×1 (lines 187): infernal_vigil/paradocs_engine#w7457occ3
+- **unmasked** ×1 (lines 187): infernal_vigil/paradocs_engine#w16915
+- **Aeon Keeper** ×4 (lines 189, 203, 227, 235) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w45, infernal_vigil/paradocs_engine#w45occ2, infernal_vigil/paradocs_engine#w45occ4, infernal_vigil/paradocs_engine#w45occ5
+- **Zaron's** ×1 (lines 189): infernal_vigil/paradocs_engine#w8917
+- **softer** ×2 (lines 189, 387): infernal_vigil/paradocs_engine#w10906, infernal_vigil/paradocs_engine#w10906occ2
+- **Weary** ×1 (lines 189): infernal_vigil/paradocs_engine#w16916
+- **body below** ×1 (lines 189): infernal_vigil/paradocs_engine#w565occ5
+- **dying** ×5 (lines 189, 223, 231, 361, 403): infernal_vigil/paradocs_engine#w1620, infernal_vigil/paradocs_engine#w1620occ2, infernal_vigil/paradocs_engine#w1620occ3, infernal_vigil/paradocs_engine#w1620occ5, infernal_vigil/paradocs_engine#w1620occ6
+- **II. THE GOODBYE** ×1 (lines 197) [all caps, emphasis]: infernal_vigil/paradocs_engine#w14619
+- **silver-dark** ×1 (lines 199): infernal_vigil/paradocs_engine#w7438occ12
+- **forty-seven seconds** ×2 (lines 199, 231): infernal_vigil/paradocs_engine#w467occ2, infernal_vigil/paradocs_engine#w467occ4
+- **forty-seven minutes** ×6 (lines 199, 351, 355, 429, 545, 639): infernal_vigil/paradocs_engine#w467occ3, infernal_vigil/paradocs_engine#w467occ5, infernal_vigil/paradocs_engine#w467occ6, infernal_vigil/paradocs_engine#w467occ7, infernal_vigil/paradocs_engine#w467occ8, infernal_vigil/paradocs_engine#w467occ10
+- **clock** ×1 (lines 199): infernal_vigil/paradocs_engine#w15352
+- **I never thanked you** ×1 (lines 201): infernal_vigil/paradocs_engine#w337occ7
+- **You wore me** ×1 (lines 203): infernal_vigil/paradocs_engine#w1445occ12
+- **You fought** ×1 (lines 203): infernal_vigil/paradocs_engine#w1445occ13
+- **You bled** ×1 (lines 203): infernal_vigil/paradocs_engine#w1445occ14
+- **You saved my life** ×1 (lines 205): infernal_vigil/paradocs_engine#w1445occ15
+- **a hundred times** ×1 (lines 205): infernal_vigil/paradocs_engine#w27occ94
+- **purpose** ×3 (lines 207, 551, 619): infernal_vigil/paradocs_engine#w292, infernal_vigil/paradocs_engine#w292occ2, infernal_vigil/paradocs_engine#w292occ3
+- **armor's bond** ×1 (lines 207): infernal_vigil/paradocs_engine#w7457occ4
+- **permanent impression** ×1 (lines 207): infernal_vigil/paradocs_engine#w942
+- **Where will you go** ×1 (lines 209): infernal_vigil/paradocs_engine#w2273occ2
+- **fragments** ×4 (lines 211, 231, 399, 441): infernal_vigil/paradocs_engine#w1950, infernal_vigil/paradocs_engine#w1950occ2, infernal_vigil/paradocs_engine#w1950occ3, infernal_vigil/paradocs_engine#w1950occ4
+- **story** ×2 (lines 211, 361): infernal_vigil/paradocs_engine#w1966, infernal_vigil/paradocs_engine#w1966occ2
+- **find** ×4 (lines 211, 451, 705, 717): infernal_vigil/paradocs_engine#w981, infernal_vigil/paradocs_engine#w981occ2, infernal_vigil/paradocs_engine#w981occ3, infernal_vigil/paradocs_engine#w981occ4
+- **Goodbye** ×2 (lines 213, 215): infernal_vigil/paradocs_engine#w16918, infernal_vigil/paradocs_engine#w16918occ2
+- **old friend** ×1 (lines 213): infernal_vigil/paradocs_engine#w2286occ6
+- **III. THE TRANSFER** ×1 (lines 219) [all caps, emphasis]: infernal_vigil/paradocs_engine#w14649
+- **Aeon Keeper's silver embrace** ×1 (lines 223): infernal_vigil/paradocs_engine#w45occ3
+- **fractured scales** ×1 (lines 223): infernal_vigil/paradocs_engine#w2541occ2
+- **dim light** ×1 (lines 223): infernal_vigil/paradocs_engine#w2901
+- **android** ×14 (lines 223, 231, 237, 295, 301, 373, 381, 387, 389, 391, 399, 403, 739): infernal_vigil/paradocs_engine#w16913occ2, infernal_vigil/paradocs_engine#w16913occ4, infernal_vigil/paradocs_engine#w16913occ7, infernal_vigil/paradocs_engine#w16913occ8, infernal_vigil/paradocs_engine#w16913occ9, infernal_vigil/paradocs_engine#w16913occ10 …
+- **empty ocular lenses** ×1 (lines 223): infernal_vigil/paradocs_engine#w6677occ5
+- **realities** ×1 (lines 225): infernal_vigil/paradocs_engine#w8104
+- **armor's resonance** ×1 (lines 225): infernal_vigil/paradocs_engine#w7457occ5
+- **nervous system** ×1 (lines 225): infernal_vigil/paradocs_engine#w1575
+- **Zaron's stolen voice** ×1 (lines 227): infernal_vigil/paradocs_engine#w8917occ2
+- **Send your mind** ×1 (lines 227): infernal_vigil/paradocs_engine#w693
+- **ribcage** ×1 (lines 229): infernal_vigil/paradocs_engine#w11932
+- **filament** ×3 (lines 229, 257, 351): infernal_vigil/paradocs_engine#w14110, infernal_vigil/paradocs_engine#w14110occ2, infernal_vigil/paradocs_engine#w14110occ3
+- **liquid silver** ×1 (lines 229): infernal_vigil/paradocs_engine#w33occ4
+- **android's chestplate** ×1 (lines 229): infernal_vigil/paradocs_engine#w16913occ3
+- **unweaving** ×1 (lines 231): infernal_vigil/paradocs_engine#w16924
+- **Scales** ×1 (lines 231): infernal_vigil/paradocs_engine#w7257
+- **memory** ×1 (lines 231): infernal_vigil/paradocs_engine#w768
+- **Vaelthane's roar** ×1 (lines 231): infernal_vigil/paradocs_engine#w15637occ3
+- **Mika's blood** ×1 (lines 231): infernal_vigil/paradocs_engine#w7362occ7
+- **armor's consciousness** ×1 (lines 231): infernal_vigil/paradocs_engine#w7457occ6
+- **consciousness** ×3 (lines 231, 237, 329): infernal_vigil/paradocs_engine#w30, infernal_vigil/paradocs_engine#w30occ2, infernal_vigil/paradocs_engine#w30occ3
+- **living wires** ×1 (lines 231): infernal_vigil/paradocs_engine#w470occ2
+- **dissolve** ×1 (lines 233): infernal_vigil/paradocs_engine#w5096
+- **fingertips** ×1 (lines 233): infernal_vigil/paradocs_engine#w16377
+- **spider silk** ×1 (lines 233): infernal_vigil/paradocs_engine#w630
+- **breaking point** ×1 (lines 233): infernal_vigil/paradocs_engine#w3330occ3
+- **cold metal plates** ×1 (lines 233): infernal_vigil/paradocs_engine#w2268
+- **warping** ×1 (lines 233): infernal_vigil/paradocs_engine#w10945
+- **scale pattern** ×1 (lines 233): infernal_vigil/paradocs_engine#w2729
+- **armor's essence** ×1 (lines 233): infernal_vigil/paradocs_engine#w7457occ7
+- **reconstituted** ×1 (lines 233): infernal_vigil/paradocs_engine#w15978
+- **new vessel** ×1 (lines 233): infernal_vigil/paradocs_engine#w523occ3
+- **gasped** ×1 (lines 235): infernal_vigil/paradocs_engine#w4911
+- **thicker** ×1 (lines 235): infernal_vigil/paradocs_engine#w11284
+- **android's core** ×1 (lines 235): infernal_vigil/paradocs_engine#w16913occ6
+- **The thread** ×2 (lines 237, 279): infernal_vigil/paradocs_engine#w10occ68, infernal_vigil/paradocs_engine#w10occ80
+- **severed marionette** ×1 (lines 237): infernal_vigil/paradocs_engine#w3795occ2
+- **tumbling** ×1 (lines 237): infernal_vigil/paradocs_engine#w9594
+- **dying flesh** ×1 (lines 237): infernal_vigil/paradocs_engine#w1620occ4
+- **heart** ×3 (lines 242, 287, 361): infernal_vigil/paradocs_engine#w1922, infernal_vigil/paradocs_engine#w1922occ3, infernal_vigil/paradocs_engine#w1922occ4
+- **Restarted** ×1 (lines 242): infernal_vigil/paradocs_engine#w16928
+- **Stopped** ×1 (lines 242) [variant of stopped]: infernal_vigil/paradocs_engine#w9884
+- **transfer** ×1 (lines 243): infernal_vigil/paradocs_engine#w6417
+- **complete** ×1 (lines 243): infernal_vigil/paradocs_engine#w2639
+- **IV. THE APPLICATOR** ×1 (lines 247) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16153
+- **cleanly** ×1 (lines 249): infernal_vigil/paradocs_engine#w5714
+- **thin as silk** ×1 (lines 253): infernal_vigil/paradocs_engine#w955occ3
+- **strong as anchor chain** ×1 (lines 253): infernal_vigil/paradocs_engine#w3896
+- **looped** ×1 (lines 253): infernal_vigil/paradocs_engine#w10256
+- **spectral form** ×2 (lines 253, 279): infernal_vigil/paradocs_engine#w9149, infernal_vigil/paradocs_engine#w9149occ2
+- **The Applicator** ×5 (lines 255, 265, 379, 595, 669) [variant of the Applicator]: infernal_vigil/paradocs_engine#w10occ72, infernal_vigil/paradocs_engine#w10occ74, infernal_vigil/paradocs_engine#w10occ102, infernal_vigil/paradocs_engine#w10occ135, infernal_vigil/paradocs_engine#w10occ148
+- **living code** ×1 (lines 257): infernal_vigil/paradocs_engine#w470occ3
+- **pit's veins** ×1 (lines 257): infernal_vigil/paradocs_engine#w7444occ2
+- **bell** ×2 (lines 261, 489): infernal_vigil/paradocs_engine#w7089, infernal_vigil/paradocs_engine#w7089occ2
+- **signal** ×6 (lines 261, 269, 273, 641, 663, 705): infernal_vigil/paradocs_engine#w5600, infernal_vigil/paradocs_engine#w5600occ2, infernal_vigil/paradocs_engine#w5600occ3, infernal_vigil/paradocs_engine#w5600occ4, infernal_vigil/paradocs_engine#w5600occ5, infernal_vigil/paradocs_engine#w5600occ6
+- **receiver** ×1 (lines 261): infernal_vigil/paradocs_engine#w16929
+- **hive mind** ×4 (lines 261, 301, 433, 705): infernal_vigil/paradocs_engine#w7857, infernal_vigil/paradocs_engine#w7857occ2, infernal_vigil/paradocs_engine#w7857occ4, infernal_vigil/paradocs_engine#w7857occ5
+- **meant** ×4 (lines 261, 379, 449, 705): infernal_vigil/paradocs_engine#w367, infernal_vigil/paradocs_engine#w367occ2, infernal_vigil/paradocs_engine#w367occ3, infernal_vigil/paradocs_engine#w367occ4
+- **the world** ×4 (lines 265, 361, 731, 741): infernal_vigil/paradocs_engine#w20occ223, infernal_vigil/paradocs_engine#w20occ290, infernal_vigil/paradocs_engine#w20occ590, infernal_vigil/paradocs_engine#w20occ600
+- **the signal** ×2 (lines 269, 705) [variant of The signal]: infernal_vigil/paradocs_engine#w20occ227, infernal_vigil/paradocs_engine#w20occ557
+- **the low, constant frequency** ×1 (lines 269): infernal_vigil/paradocs_engine#w20occ228
+- **Ancient** ×1 (lines 269): infernal_vigil/paradocs_engine#w3709
+- **Familiar** ×1 (lines 269): infernal_vigil/paradocs_engine#w16930
+- **Patient as the Queen's white fire** ×1 (lines 269): infernal_vigil/paradocs_engine#w7643
+- **fire** ×6 (lines 269, 361, 387, 543, 691, 709): infernal_vigil/paradocs_engine#w3135, infernal_vigil/paradocs_engine#w3135occ2, infernal_vigil/paradocs_engine#w3135occ3, infernal_vigil/paradocs_engine#w3135occ4, infernal_vigil/paradocs_engine#w3135occ5, infernal_vigil/paradocs_engine#w3135occ6
+- **The same architecture** ×1 (lines 271): infernal_vigil/paradocs_engine#w10occ76
+- **The same origin** ×1 (lines 271): infernal_vigil/paradocs_engine#w10occ77
+- **The Applicator in her skull** ×1 (lines 273): infernal_vigil/paradocs_engine#w10occ78
+- **the Applicator in the void** ×1 (lines 273): infernal_vigil/paradocs_engine#w20occ230
+- **the signal running through her** ×1 (lines 273): infernal_vigil/paradocs_engine#w20occ232
+- **the one she heard as ancestry** ×1 (lines 273): infernal_vigil/paradocs_engine#w20occ233
+- **the voice of her people** ×1 (lines 273): infernal_vigil/paradocs_engine#w20occ234
+- **had never been hers** ×1 (lines 275): infernal_vigil/paradocs_engine#w98occ25
+- **The half second** ×1 (lines 277): infernal_vigil/paradocs_engine#w10occ79
+- **ended** ×3 (lines 277, 361, 457): infernal_vigil/paradocs_engine#w5375, infernal_vigil/paradocs_engine#w5375occ2, infernal_vigil/paradocs_engine#w5375occ3
+- **broke** ×2 (lines 279, 387): infernal_vigil/paradocs_engine#w5404, infernal_vigil/paradocs_engine#w5404occ2
+- **severed** ×1 (lines 279) [emphasis]: infernal_vigil/paradocs_engine#w3795occ3
+- **splitting like a cell dividing** ×1 (lines 279): infernal_vigil/paradocs_engine#w7200
+- **One half coiled around Geralt's spectral form** ×1 (lines 279): infernal_vigil/paradocs_engine#w621occ6
+- **pulling him back toward his body** ×1 (lines 279): infernal_vigil/paradocs_engine#w811occ3
+- **The other half remained in the void** ×1 (lines 279): infernal_vigil/paradocs_engine#w10occ81
+- **a silver chrysalis pulsing in the dark** ×1 (lines 279): infernal_vigil/paradocs_engine#w27occ109
+- **The Applicator had chosen both** ×1 (lines 279): infernal_vigil/paradocs_engine#w10occ82
+- **Hive mind across any distance** ×1 (lines 279): infernal_vigil/paradocs_engine#w7955
+- **One thread for the living world** ×1 (lines 279): infernal_vigil/paradocs_engine#w621occ7
+- **One thread anchored in the deep** ×1 (lines 279): infernal_vigil/paradocs_engine#w621occ8
+- **the tug of the thread** ×1 (lines 281): infernal_vigil/paradocs_engine#w20occ239
+- **Geralt fell** ×1 (lines 283): infernal_vigil/paradocs_engine#w6822occ53
+- **He fell back through layers of time** ×1 (lines 285): infernal_vigil/paradocs_engine#w3138occ21
+- **through the pit's closing walls** ×1 (lines 285): infernal_vigil/paradocs_engine#w35occ25
+- **through the numbness that had been his companion for so long** ×1 (lines 285): infernal_vigil/paradocs_engine#w35occ26
+- **He fell back into his body** ×1 (lines 285): infernal_vigil/paradocs_engine#w3138occ22
+- **heart stopped** ×1 (lines 285): infernal_vigil/paradocs_engine#w1922occ2
+- **his heart** ×1 (lines 287): infernal_vigil/paradocs_engine#w136occ74
+- **beat again** ×1 (lines 287): infernal_vigil/paradocs_engine#w8090occ2
+- **V. THE RETURN** ×1 (lines 291) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16933
+- **He opened his eyes** ×1 (lines 293): infernal_vigil/paradocs_engine#w3138occ23
+- **the Dragon Mail's scales** ×1 (lines 295): infernal_vigil/paradocs_engine#w20occ243
+- **peeling away from the android's chassis** ×1 (lines 295): infernal_vigil/paradocs_engine#w12639occ2
+- **falling to the obsidian floor** ×1 (lines 295): infernal_vigil/paradocs_engine#w1134occ2
+- **with sounds like distant thunder** ×1 (lines 295): infernal_vigil/paradocs_engine#w88occ43
+- **Each fragment darkened as it landed** ×1 (lines 295): infernal_vigil/paradocs_engine#w1051occ3
+- **its resonance bleeding into the stone** ×1 (lines 295): infernal_vigil/paradocs_engine#w265occ30
+- **The android stood motionless** ×1 (lines 295): infernal_vigil/paradocs_engine#w10occ84
+- **ocular lenses dark** ×1 (lines 295): infernal_vigil/paradocs_engine#w16914occ3
+- **arms at its sides** ×1 (lines 295): infernal_vigil/paradocs_engine#w1221
+- **It did not collapse** ×1 (lines 295): infernal_vigil/paradocs_engine#w291occ9
+- **It did not crumble** ×1 (lines 295): infernal_vigil/paradocs_engine#w291occ10
+- **It simply stood** ×1 (lines 295): infernal_vigil/paradocs_engine#w291occ11
+- **a machine with no instructions** ×1 (lines 295): infernal_vigil/paradocs_engine#w27occ110
+- **waiting with the infinite patience of a thing that does not experience waiting** ×1 (lines 295): infernal_vigil/paradocs_engine#w1067occ6
+- **The last scale fell** ×1 (lines 297): infernal_vigil/paradocs_engine#w10occ85
+- **Silence** ×1 (lines 299) [variant of silence]: infernal_vigil/paradocs_engine#w663
+- **His body** ×1 (lines 301): infernal_vigil/paradocs_engine#w3129occ17
+- **had forgotten several things that bodies need to do** ×1 (lines 301): infernal_vigil/paradocs_engine#w98occ28
+- **was relearning them in the wrong order** ×1 (lines 301): infernal_vigil/paradocs_engine#w69occ48
+- **He lay on the cold obsidian** ×1 (lines 301): infernal_vigil/paradocs_engine#w3138occ24
+- **did not look at the android** ×1 (lines 301): infernal_vigil/paradocs_engine#w695occ14
+- **did not think about what he had felt in the half second of hive mind contact** ×2 (lines 301, 705): infernal_vigil/paradocs_engine#w695occ15, infernal_vigil/paradocs_engine#w695occ35
+- **There was no version of telling her that didn't destroy something she needed to survive the next hour** ×1 (lines 305): infernal_vigil/paradocs_engine#w4648
+- **He would carry it into the sun with him** ×1 (lines 305): infernal_vigil/paradocs_engine#w3138occ26
+- **the sun** ×3 (lines 305, 361, 707) [variant of The sun]: infernal_vigil/paradocs_engine#w20occ253, infernal_vigil/paradocs_engine#w20occ292, infernal_vigil/paradocs_engine#w20occ564
+- **He would let it burn** ×1 (lines 305): infernal_vigil/paradocs_engine#w3138occ27
+- **Kyh's shadow** ×3 (lines 307, 589, 695): infernal_vigil/paradocs_engine#w15603occ24, infernal_vigil/paradocs_engine#w15603occ41, infernal_vigil/paradocs_engine#w15603occ46
+- **pressed flat against the chamber wall** ×1 (lines 307): infernal_vigil/paradocs_engine#w952occ2
+- **contracted to almost nothing** ×1 (lines 307): infernal_vigil/paradocs_engine#w6134occ2
+- **retracted to her wrists** ×1 (lines 307): infernal_vigil/paradocs_engine#w2366occ2
+- **Her face** ×1 (lines 307): infernal_vigil/paradocs_engine#w74occ8
+- **turned away from the pit** ×1 (lines 307): infernal_vigil/paradocs_engine#w793occ3
+- **She had felt it too** ×1 (lines 309): infernal_vigil/paradocs_engine#w771occ3
+- **He could tell by the way she wasn't looking at him** ×1 (lines 309): infernal_vigil/paradocs_engine#w3138occ28
+- **Zypher crouched at the pit's edge** ×1 (lines 311): infernal_vigil/paradocs_engine#w11982occ32
+- **taking in the naked, armorless, barely-living man on the floor** ×1 (lines 311): infernal_vigil/paradocs_engine#w947occ2
+- **with the expression of a surgeon reviewing a successful incision** ×1 (lines 311): infernal_vigil/paradocs_engine#w88occ47
+- **The sage nodded once** ×1 (lines 315): infernal_vigil/paradocs_engine#w10occ86
+- **Now," he said** ×1 (lines 315): infernal_vigil/paradocs_engine#w729occ4
+- **we build the rest** ×1 (lines 315): infernal_vigil/paradocs_engine#w309
+- **He reached down and pulled Geralt from the pit** ×1 (lines 317): infernal_vigil/paradocs_engine#w3138occ29
+- **# BRIDGE SCENE** ×1 (lines 320) [all caps]: infernal_vigil/paradocs_engine#p17occ4
+- **## (Follows directly after the pit scene — Zypher pulls Geralt out)** ×1 (lines 321): infernal_vigil/paradocs_engine#p17occ5
+- **VI. THE SURGERY** ×1 (lines 325) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16936
+- **They gave him an hour on the cold floor** ×1 (lines 327): infernal_vigil/paradocs_engine#w257occ6
+- **The sage worked in silence** ×1 (lines 329): infernal_vigil/paradocs_engine#w10occ87
+- **his clay-cracked fingers** ×1 (lines 329): infernal_vigil/paradocs_engine#w136occ77
+- **moving through incisions** ×1 (lines 329): infernal_vigil/paradocs_engine#w789occ2
+- **with the efficiency of someone who had done this before** ×1 (lines 329): infernal_vigil/paradocs_engine#w88occ48
+- **or had always known he would** ×1 (lines 329): infernal_vigil/paradocs_engine#w386occ5
+- **Kulla crouched nearby** ×1 (lines 329): infernal_vigil/paradocs_engine#w16289occ21
+- **producing materials from his own body when Zypher required them** ×1 (lines 329): infernal_vigil/paradocs_engine#w6589
+- **lunar silica from a thigh fissure** ×1 (lines 329): infernal_vigil/paradocs_engine#w16105occ4
+- **condensed mineral thread from behind a barnacle plate** ×1 (lines 329): infernal_vigil/paradocs_engine#w7372occ2
+- **a vial of something that smelled of deep ocean and crushed starlight** ×1 (lines 329): infernal_vigil/paradocs_engine#w27occ116
+- **pressed from a cavity in his palm** ×1 (lines 329): infernal_vigil/paradocs_engine#w952occ3
+- **He offered each without being asked** ×1 (lines 329): infernal_vigil/paradocs_engine#w3138occ30
+- **The golem understood kilns** ×1 (lines 329): infernal_vigil/paradocs_engine#w10occ88
+- **Kyh stayed at the chamber's far edge** ×1 (lines 331): infernal_vigil/paradocs_engine#w15603occ25
+- **faced the wall** ×1 (lines 331): infernal_vigil/paradocs_engine#w4958
+- **The alloy** ×2 (lines 333, 507): infernal_vigil/paradocs_engine#w10occ89, infernal_vigil/paradocs_engine#w10occ121
+- **alloy** ×11 (lines 333, 431, 439, 483, 503, 507, 541, 559, 635, 721, 731): infernal_vigil/paradocs_engine#w4567, infernal_vigil/paradocs_engine#w4567occ2, infernal_vigil/paradocs_engine#w4567occ3, infernal_vigil/paradocs_engine#w4567occ5, infernal_vigil/paradocs_engine#w4567occ6, infernal_vigil/paradocs_engine#w4567occ7 …
+- **went in cold and came alive warm** ×1 (lines 333): infernal_vigil/paradocs_engine#w540occ3
+- **Geralt felt his bones remember a shape they'd never had** ×1 (lines 333): infernal_vigil/paradocs_engine#w6822occ59
+- **denser** ×1 (lines 333): infernal_vigil/paradocs_engine#w963
+- **quieter** ×2 (lines 333, 449): infernal_vigil/paradocs_engine#w8356, infernal_vigil/paradocs_engine#w8356occ2
+- **humming at a frequency just below hearing** ×1 (lines 333): infernal_vigil/paradocs_engine#w6827occ4
+- **The Applicator's whisper** ×1 (lines 333) [variant of the Applicator's whisper]: infernal_vigil/paradocs_engine#w10occ90
+- **changed register** ×1 (lines 333): infernal_vigil/paradocs_engine#w99
+- **threading itself through the new architecture the way water finds the geography of stone** ×1 (lines 333): infernal_vigil/paradocs_engine#w6096
+- **His left eye** ×1 (lines 333): infernal_vigil/paradocs_engine#w3129occ19
+- **left eye** ×2 (lines 333, 535): infernal_vigil/paradocs_engine#w1064occ8, infernal_vigil/paradocs_engine#w1064occ10
+- **flickered once** ×1 (lines 333): infernal_vigil/paradocs_engine#w2048occ7
+- **then resolved into something with more range than it had before** ×1 (lines 333): infernal_vigil/paradocs_engine#w235occ5
+- **Zypher stepped back** ×1 (lines 335): infernal_vigil/paradocs_engine#w11982occ36
+- **looked at his work** ×1 (lines 335): infernal_vigil/paradocs_engine#w1132occ3
+- **the way a potter looks at a finished vessel** ×1 (lines 335): infernal_vigil/paradocs_engine#w20occ272
+- **not pride** ×1 (lines 335): infernal_vigil/paradocs_engine#w51occ38
+- **just assessment** ×1 (lines 335): infernal_vigil/paradocs_engine#w1079occ6
+- **Rest," he said** ×1 (lines 337): infernal_vigil/paradocs_engine#w1808
+- **You have until the next pulse** ×1 (lines 337): infernal_vigil/paradocs_engine#w1445occ16
+- **VII. THE FORTY-SEVEN MINUTES** ×1 (lines 341) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16941
+- **Geralt was on his feet before the hour was out** ×1 (lines 343): infernal_vigil/paradocs_engine#w6822occ60
+- **Zypher drove his heel into a different fault line** ×1 (lines 345): infernal_vigil/paradocs_engine#w11982occ37
+- **smaller** ×2 (lines 345, 619): infernal_vigil/paradocs_engine#w1430, infernal_vigil/paradocs_engine#w1430occ2
+- **deliberate** ×3 (lines 345, 493, 631): infernal_vigil/paradocs_engine#w1852, infernal_vigil/paradocs_engine#w1852occ2, infernal_vigil/paradocs_engine#w1852occ3
+- **and a vent shaft opened in the chamber floor** ×1 (lines 345): infernal_vigil/paradocs_engine#w24occ40
+- **vent shaft** ×3 (lines 345, 353, 363): infernal_vigil/paradocs_engine#w13178, infernal_vigil/paradocs_engine#w13178occ2, infernal_vigil/paradocs_engine#w13178occ3
+- **a polished obsidian tube dropping to a sliver of outside world far below** ×1 (lines 345): infernal_vigil/paradocs_engine#w27occ124
+- **The bleached white of the sky** ×1 (lines 345): infernal_vigil/paradocs_engine#w10occ91
+- **The cracked plain beyond the mountain's roots** ×1 (lines 345): infernal_vigil/paradocs_engine#w10occ92
+- **Watch," the sage said** ×1 (lines 347): infernal_vigil/paradocs_engine#w5464
+- **And don't look away** ×1 (lines 347): infernal_vigil/paradocs_engine#w658occ12
+- **They didn't wait long** ×1 (lines 349): infernal_vigil/paradocs_engine#w257occ7
+- **Exactly forty-seven minutes after the last recorded pulse** ×1 (lines 351): infernal_vigil/paradocs_engine#w3979
+- **the white sky convulsed** ×1 (lines 351): infernal_vigil/paradocs_engine#w20occ280
+- **Not weather** ×1 (lines 351): infernal_vigil/paradocs_engine#w1028occ14
+- **Not light** ×1 (lines 351): infernal_vigil/paradocs_engine#w1028occ15
+- **A filament of soundless white lightning tore from horizon to horizon** ×1 (lines 351): infernal_vigil/paradocs_engine#w233occ8
+- **depth** ×1 (lines 351): infernal_vigil/paradocs_engine#w3160
+- **the suggestion that anything existed at dimension's edge** ×1 (lines 351): infernal_vigil/paradocs_engine#w20occ281
+- **blast wave** ×3 (lines 353, 545, 641): infernal_vigil/paradocs_engine#w12441, infernal_vigil/paradocs_engine#w12441occ2, infernal_vigil/paradocs_engine#w12441occ3
+- **The Magnetospheric Recoil** ×1 (lines 355): infernal_vigil/paradocs_engine#w10occ94
+- **The sun** ×3 (lines 355, 359, 361) [variant of the sun]: infernal_vigil/paradocs_engine#w10occ95, infernal_vigil/paradocs_engine#w10occ97, infernal_vigil/paradocs_engine#w10occ98
+- **Kyh's filaments** ×1 (lines 365): infernal_vigil/paradocs_engine#w15603occ26
+- **slit-window** ×1 (lines 367): infernal_vigil/paradocs_engine#w11070occ3
+- **VIII. THE UPLOAD** ×1 (lines 371) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16952
+- **IX. THE SPLIT** ×1 (lines 395) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16958
+- **Dawn** ×1 (lines 397): infernal_vigil/paradocs_engine#w6949
+- **The white sky** ×2 (lines 413, 727): infernal_vigil/paradocs_engine#w10occ108, infernal_vigil/paradocs_engine#w10occ154
+- **white sky** ×2 (lines 413, 457): infernal_vigil/paradocs_engine#w2131occ10, infernal_vigil/paradocs_engine#w2131occ12
+- **# CHAPTER 058 — SECOND HALF** ×1 (lines 420) [all caps]: infernal_vigil/paradocs_engine#p17occ7
+- **(Follows the cave exit — Geralt and Kyh into the dunes)** ×1 (lines 421): infernal_vigil/paradocs_engine#p2276occ3
+- **the cave** ×6 (lines 421, 433, 535, 667, 715, 739): infernal_vigil/paradocs_engine#w20occ340, infernal_vigil/paradocs_engine#w20occ352, infernal_vigil/paradocs_engine#w20occ436, infernal_vigil/paradocs_engine#w20occ543, infernal_vigil/paradocs_engine#w20occ569, infernal_vigil/paradocs_engine#w20occ598
+- **X. THE DUNES** ×1 (lines 425) [all caps, emphasis]: infernal_vigil/paradocs_engine#w16966
+- **dune crests** ×1 (lines 429): infernal_vigil/paradocs_engine#w4851
+- **crests** ×2 (lines 429, 437): infernal_vigil/paradocs_engine#w16968, infernal_vigil/paradocs_engine#w16968occ2
+- **pale sand** ×1 (lines 433): infernal_vigil/paradocs_engine#w4951occ2
+- **white-sky light** ×1 (lines 433): infernal_vigil/paradocs_engine#w2131occ11
+- **gusts** ×1 (lines 437): infernal_vigil/paradocs_engine#w11742
+- **alloy bones** ×1 (lines 449): infernal_vigil/paradocs_engine#w4567occ4
+- **dune crest** ×1 (lines 457): infernal_vigil/paradocs_engine#w4851occ2
+- **foam** ×3 (lines 459, 467): infernal_vigil/paradocs_engine#w1013, infernal_vigil/paradocs_engine#w1013occ2, infernal_vigil/paradocs_engine#w1013occ3
+- **boots** ×1 (lines 467): infernal_vigil/paradocs_engine#w11037
+- **ORECK** ×2 (lines 473, 499) [all caps, also a Codex name: character Oreck]: infernal_vigil/paradocs_engine#w9557, infernal_vigil/paradocs_engine#w9557occ2
+- **petrified forest** ×2 (lines 475, 585): infernal_vigil/paradocs_engine#w11746, infernal_vigil/paradocs_engine#w11746occ4
+- **forest** ×9 (lines 475, 483, 487, 525, 567, 585, 587, 599, 609): infernal_vigil/paradocs_engine#w1413, infernal_vigil/paradocs_engine#w1413occ2, infernal_vigil/paradocs_engine#w1413occ3, infernal_vigil/paradocs_engine#w1413occ4, infernal_vigil/paradocs_engine#w1413occ5, infernal_vigil/paradocs_engine#w1413occ6 …
+- **coastal scrub** ×1 (lines 475): infernal_vigil/paradocs_engine#w458
+- **trees** ×8 (lines 477, 483, 487, 513, 567, 587, 599) [variant of Trees]: infernal_vigil/paradocs_engine#w1714, infernal_vigil/paradocs_engine#w1714occ2, infernal_vigil/paradocs_engine#w1714occ3, infernal_vigil/paradocs_engine#w1714occ4, infernal_vigil/paradocs_engine#w1714occ5, infernal_vigil/paradocs_engine#w1714occ6 …
+- **bark** ×3 (lines 477, 479, 595): infernal_vigil/paradocs_engine#w1395, infernal_vigil/paradocs_engine#w1395occ2, infernal_vigil/paradocs_engine#w1395occ3
+- **branches** ×3 (lines 477, 513, 587): infernal_vigil/paradocs_engine#w5484, infernal_vigil/paradocs_engine#w5484occ2, infernal_vigil/paradocs_engine#w5484occ3
+- **trunks** ×3 (lines 477, 479, 587): infernal_vigil/paradocs_engine#w16980, infernal_vigil/paradocs_engine#w16980occ2, infernal_vigil/paradocs_engine#w16980occ3
+- **petrified trunks** ×1 (lines 479): infernal_vigil/paradocs_engine#w11746occ2
+- **stone-wood** ×1 (lines 479): infernal_vigil/paradocs_engine#w340occ15
+- **petrified trees** ×2 (lines 487, 599): infernal_vigil/paradocs_engine#w11746occ3, infernal_vigil/paradocs_engine#w11746occ5
+- **underbrush** ×1 (lines 487): infernal_vigil/paradocs_engine#w16981
+- **collarbone** ×2 (lines 489, 533): infernal_vigil/paradocs_engine#w16593, infernal_vigil/paradocs_engine#w16593occ2
+- **undergrowth** ×5 (lines 493, 511, 525, 567): infernal_vigil/paradocs_engine#w13254, infernal_vigil/paradocs_engine#w13254occ2, infernal_vigil/paradocs_engine#w13254occ3, infernal_vigil/paradocs_engine#w13254occ4, infernal_vigil/paradocs_engine#w13254occ5
+- **thicket** ×1 (lines 501): infernal_vigil/paradocs_engine#w16984
+- **scaled child** ×1 (lines 501): infernal_vigil/paradocs_engine#w3786
+- **arm** ×5 (lines 503, 527, 541, 559, 635): infernal_vigil/paradocs_engine#w4872, infernal_vigil/paradocs_engine#w4872occ2, infernal_vigil/paradocs_engine#w4872occ3, infernal_vigil/paradocs_engine#w4872occ4, infernal_vigil/paradocs_engine#w4872occ5
+- **internal light** ×1 (lines 503): infernal_vigil/paradocs_engine#w2116occ3
+- **bone structure** ×1 (lines 503): infernal_vigil/paradocs_engine#w1282occ3
+- **skin** ×2 (lines 503, 561): infernal_vigil/paradocs_engine#w1045, infernal_vigil/paradocs_engine#w1045occ2
+- **small clawed hand** ×1 (lines 505): infernal_vigil/paradocs_engine#w1634occ2
+- **METAL MAN** ×1 (lines 511) [all caps]: infernal_vigil/paradocs_engine#w16992
+- **Kyh's portals** ×1 (lines 515): infernal_vigil/paradocs_engine#w15603occ37
+- **tree line** ×3 (lines 523, 569, 573): infernal_vigil/paradocs_engine#w1371, infernal_vigil/paradocs_engine#w1371occ2, infernal_vigil/paradocs_engine#w1371occ3
+- **food** ×1 (lines 543): infernal_vigil/paradocs_engine#w8219
+- **canopy** ×1 (lines 545): infernal_vigil/paradocs_engine#w12120
+- **Something** ×4 (lines 553, 573, 685, 727) [variant of something]: infernal_vigil/paradocs_engine#w392, infernal_vigil/paradocs_engine#w392occ2, infernal_vigil/paradocs_engine#w392occ3, infernal_vigil/paradocs_engine#w392occ4
+- **bioluminescent pollen** ×1 (lines 561): infernal_vigil/paradocs_engine#w1720occ3
+- **her silhouette** ×1 (lines 591): infernal_vigil/paradocs_engine#w109occ56
+- **fossilized bark** ×1 (lines 595): infernal_vigil/paradocs_engine#w4482
+- **narrow gap** ×1 (lines 595): infernal_vigil/paradocs_engine#w7153
+- **Trees** ×1 (lines 599) [variant of trees]: infernal_vigil/paradocs_engine#w1858
+- **saplings** ×2 (lines 599, 601): infernal_vigil/paradocs_engine#w17011, infernal_vigil/paradocs_engine#w17011occ2
+- **frozen roots** ×1 (lines 599): infernal_vigil/paradocs_engine#w1921occ6
+- **leaves** ×1 (lines 599): infernal_vigil/paradocs_engine#w5373
+- **pulse cycle** ×1 (lines 605): infernal_vigil/paradocs_engine#w1838occ8
+- **forty-seven minute interval** ×1 (lines 605): infernal_vigil/paradocs_engine#w467occ9
+- **the Applicator's whisper** ×1 (lines 607) [variant of The Applicator's whisper]: infernal_vigil/paradocs_engine#w20occ484
+- **ridge** ×2 (lines 609): infernal_vigil/paradocs_engine#w3342, infernal_vigil/paradocs_engine#w3342occ2
+- **Ironspire's obsidian gates** ×1 (lines 609): infernal_vigil/paradocs_engine#w2635
+- **vegetation** ×1 (lines 609): infernal_vigil/paradocs_engine#w433
+- **brambles** ×2 (lines 609, 611): infernal_vigil/paradocs_engine#w17014, infernal_vigil/paradocs_engine#w17014occ2
+- **charcoal** ×1 (lines 613): infernal_vigil/paradocs_engine#w1387
+- **melancholy** ×1 (lines 613): infernal_vigil/paradocs_engine#w17017
+- **XV. FALCONRIDGE** ×1 (lines 617) [all caps, emphasis]: infernal_vigil/paradocs_engine#w17018
+- **settlement** ×5 (lines 619, 625, 629, 645, 651): infernal_vigil/paradocs_engine#w10750, infernal_vigil/paradocs_engine#w10750occ2, infernal_vigil/paradocs_engine#w10750occ3, infernal_vigil/paradocs_engine#w10750occ4, infernal_vigil/paradocs_engine#w10750occ5
+- **structures** ×1 (lines 619): infernal_vigil/paradocs_engine#w779
+- **chimneys** ×1 (lines 619): infernal_vigil/paradocs_engine#w11689
+- **Laundry** ×1 (lines 619): infernal_vigil/paradocs_engine#w17020
+- **dog** ×2 (lines 619, 629): infernal_vigil/paradocs_engine#w17021, infernal_vigil/paradocs_engine#w17021occ2
+- **grave** ×2 (lines 621, 631): infernal_vigil/paradocs_engine#w8648, infernal_vigil/paradocs_engine#w8648occ2
+- **grass** ×2 (lines 631, 635): infernal_vigil/paradocs_engine#w11897, infernal_vigil/paradocs_engine#w11897occ2
+- **soil** ×3 (lines 631, 635, 641): infernal_vigil/paradocs_engine#w1254, infernal_vigil/paradocs_engine#w1254occ2, infernal_vigil/paradocs_engine#w1254occ3
+- **headstone** ×2 (lines 631, 643): infernal_vigil/paradocs_engine#w17025, infernal_vigil/paradocs_engine#w17025occ2
+- **false sky** ×1 (lines 639): infernal_vigil/paradocs_engine#w8528
+- **XVI. KYH** ×1 (lines 649) [all caps, emphasis]: infernal_vigil/paradocs_engine#w17031
+- **the back of her hand** ×1 (lines 655): infernal_vigil/paradocs_engine#w20occ537
+- **Her hands** ×2 (lines 661, 693): infernal_vigil/paradocs_engine#w74occ15, infernal_vigil/paradocs_engine#w74occ17
+- **The signal** ×1 (lines 663) [variant of the signal]: infernal_vigil/paradocs_engine#w10occ147
+- **The portal** ×2 (lines 687, 693) [variant of the portal]: infernal_vigil/paradocs_engine#w10occ150, infernal_vigil/paradocs_engine#w10occ151
+- **the portal** ×3 (lines 695, 701, 705) [variant of The portal]: infernal_vigil/paradocs_engine#w20occ550, infernal_vigil/paradocs_engine#w20occ552, infernal_vigil/paradocs_engine#w20occ563
+- **the anchor** ×1 (lines 709): infernal_vigil/paradocs_engine#w20occ565
+- **XVII. SEED JUMP** ×1 (lines 713) [all caps, emphasis]: infernal_vigil/paradocs_engine#w17036
+- **Luminaire** ×2 (lines 715, 721) [capitalised mid-sentence]: infernal_vigil/paradocs_engine#w11797, infernal_vigil/paradocs_engine#w11797occ2
+- **the right place** ×1 (lines 717): infernal_vigil/paradocs_engine#w20occ572
+- **the clearing** ×1 (lines 719): infernal_vigil/paradocs_engine#w20occ580
+- **Emergency protocol** ×1 (lines 721): infernal_vigil/paradocs_engine#w7959
+- **The heat** ×1 (lines 733): infernal_vigil/paradocs_engine#w10occ155
+- **an android** ×1 (lines 739): infernal_vigil/paradocs_engine#w1138occ9
+- **paradox engine** ×1 (lines 745): infernal_vigil/paradocs_engine#w10148occ3
+
+## Not found in the cited line (kept for review)
+
+- L4: the spined silhouettes
+- L4: the shadow
+- L4: the crumbling golem
+- L6: the clay
+- L6: the iridescent barnacles
+- L6: the spiral shells
+- L6: the flesh
+- L6: the left ear
+- L6: the brajors
+- L8: the upper slopes
+- L8: the ice
+- L8: the cairns
+- L8: the obsidian shards
+- L8: the silver threads
+- L10: the sonic sieve
+- L10: the glyph
+- L10: the glacial cap
+- L10: the indigo shadows
+- L12: Kyh's feet
+- L14: the invisible geometries
+- L14: the silver threads
+- L14: the pupils
+- L16: the fracture in the air
+- L16: the vertical slit
+- L16: the gyroscopes
+- L16: the gravity
+- L16: Kulla's palm
+- L16: the molecular structure
+- L18: the ground
+- L20: the streams
+- L20: the droplets
+- L20: the vial
+- L22: the floating boulder
+- L22: the lunar regolith
+- L24: the cliff face
+- L24: the mineral veins
+- L24: the spiraling sigils
+- L28: violet cloak
+- L28: red handprint
+- L28: blue fingerprints
+- L28: yellow note
+- L52: lunar regolith
+- L74: pebbles
+- L78: vortex eyes
+- L106: temple
+- L116: silver threads
+- L128: shadow
+- L132: shadow
+- L163: 
+- L165: fault line
+- L171: fall
+- L173: 
+- L185: body
+- L191: physical form
+- L193: body below
+- L193: dying
+- L195: 
+- L211: let you live
+- L217: 
+- L229: wet, organic snick
+- L239: android's eyes
+- L239: flared
+- L239: armor's ancient glow
+- L245: 
+- L249: make it back
+- L251: light
+- L251: Queen's hunger
+- L269: the hum of something that called itself home
+- L273: the one she heard as longing
+- L289: 
+- L303: She
+- L313: He
+- L313: opened his eyes
+- L319: 
+- L323: 
+- L329: Zypher began
+- L339: 
+- L351: not illuminating but erasing
+- L353: The thunder that followed wasn't a sound
+- L353: It was a tectonic groan
+- L353: the planet's spine stressed by something feeding at its core
+- L355: Through the vent shaft
+- L355: they watched the blast wave ripple across the cracked plain in silence
+- L369: 
+- L377: Applicator
+- L383: ocular lenses
+- L385: android
+- L393: 
+- L401: Kulla
+- L409: Kulla
+- L415: mountain
+- L419: 
+- L423: 
+- L433: Dragon Mail
+- L435: Applicator
+- L443: sand
+- L447: Dragon Mail
+- L451: sand
+- L469: alloy bones
+- L469: Applicator
+- L471: uncertain
+- L481: alloy bones
+- L485: alloy bones
+- L491: undergrowth
+- L497: uncertain
+- L501: loam
+- L509: small clawed hand
+- L517: nothing
+- L519: nothing
+- L521: nothing
+- L523: nothing
+- L525: Kyh's shadow
+- L525: silver threads
+- L525: shadow
+- L525: left eye
+- L527: nothing
+- L529: nothing
+- L531: nothing
+- L533: nothing
+- L535: Kyh's shadow
+- L537: nothing
+- L539: nothing
+- L541: nothing
+- L549: sky
+- L551: sky
+- L553: sky
+- L555: sky
+- L559: sky
+- L563: nothing
+- L565: nothing
+- L567: nothing
+- L571: tree line
+- L575: nothing
+- L577: nothing
+- L579: nothing
+- L581: nothing
+- L583: nothing
+- L591: the Applicator
+- L601: suspended sapling
+- L603: the Queen
+- L615: 
+- L623: grave
+- L627: grave
+- L629: grave
+- L633: grave
+- L645: headstone
+- L647: 
+- L657: the Saltwick ledger | ?
+- L659: the signal
+- L665: the Applicator
+- L671: her hands
+- L673: her eyes
+- L675: her hands
+- L677: her people
+- L679: the signal
+- L681: the portal
+- L683: the fire
+- L689: the fire
+- L691: the fire
+- L697: the portal
+- L699: the Anchor
+- L703: the silence
+- L711: 
+- L723: Seed jump
+- L725: the Dragon Mail
+- L729: the heat
+- L735: the Applicator
+- L737: the paradox
+- L743: 

@@ -1,0 +1,270 @@
+---
+chapter_number: '090'
+chapter: ancestral_debt/echoes_of_the_culling_corrected
+index_kind: objects
+source: book_17_ancestral_debt/090_echoes_of_the_culling_corrected.md
+source_sha256: 84e2db135fd443f69865ba26e9c3345d8cb4abd78430bac150f3c2f2b4b76689
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · ancestral_debt/echoes_of_the_culling_corrected
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The ash** ×11 (lines 6, 12, 26, 48, 50, 74, 102, 205, 271): ancestral_debt/echoes_of_the_culling_corrected#w10, ancestral_debt/echoes_of_the_culling_corrected#w10occ4, ancestral_debt/echoes_of_the_culling_corrected#w10occ5, ancestral_debt/echoes_of_the_culling_corrected#w10occ6, ancestral_debt/echoes_of_the_culling_corrected#w10occ11, ancestral_debt/echoes_of_the_culling_corrected#w10occ21 …
+- **ash-light** ×1 (lines 6): ancestral_debt/echoes_of_the_culling_corrected#w447
+- **light** ×14 (lines 6, 16, 18, 92, 98, 127, 207, 209, 211, 235, 237, 261, 279): ancestral_debt/echoes_of_the_culling_corrected#w1136, ancestral_debt/echoes_of_the_culling_corrected#w1136occ2, ancestral_debt/echoes_of_the_culling_corrected#w1136occ3, ancestral_debt/echoes_of_the_culling_corrected#w1136occ4, ancestral_debt/echoes_of_the_culling_corrected#w1136occ5, ancestral_debt/echoes_of_the_culling_corrected#w1136occ6 …
+- **Viên** ×66 (lines 8, 14, 22, 28, 32, 38, 54, 56, 60, 74, 76, 86, 94, 112, 114, 116, 131, 137, 141, 145, 147, 149, 155, 157, 159, 165, 177, 189, 193, 201, 203, 211, 219, 231, 237, 249, 255, 269, 273, 277, 285, 290, 292, 296, 302, 306, 308, 314, 318, 320, 322, 324, 337, 349, 358, 360, 362, 366, 368, 374, 378, 394, 410) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w5454, ancestral_debt/echoes_of_the_culling_corrected#w5454occ2, ancestral_debt/echoes_of_the_culling_corrected#w5454occ3, ancestral_debt/echoes_of_the_culling_corrected#w5454occ4, ancestral_debt/echoes_of_the_culling_corrected#w5454occ5, ancestral_debt/echoes_of_the_culling_corrected#w5454occ6 …
+- **obsidian shard** ×2 (lines 8, 370): ancestral_debt/echoes_of_the_culling_corrected#w4603, ancestral_debt/echoes_of_the_culling_corrected#w4603occ2
+- **temporal patterns** ×8 (lines 8, 22, 86, 131, 137, 149, 277, 314): ancestral_debt/echoes_of_the_culling_corrected#w133, ancestral_debt/echoes_of_the_culling_corrected#w133occ2, ancestral_debt/echoes_of_the_culling_corrected#w133occ3, ancestral_debt/echoes_of_the_culling_corrected#w133occ4, ancestral_debt/echoes_of_the_culling_corrected#w133occ5, ancestral_debt/echoes_of_the_culling_corrected#w133occ6 …
+- **Keen** ×29 (lines 10, 18, 34, 44, 62, 80, 92, 120, 133, 145, 155, 189, 197, 215, 227, 241, 245, 253, 265, 273, 275, 290, 292, 308, 320, 362, 368, 374, 394) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w6613, ancestral_debt/echoes_of_the_culling_corrected#w6613occ2, ancestral_debt/echoes_of_the_culling_corrected#w6613occ3, ancestral_debt/echoes_of_the_culling_corrected#w6613occ4, ancestral_debt/echoes_of_the_culling_corrected#w6613occ5, ancestral_debt/echoes_of_the_culling_corrected#w6613occ6 …
+- **Khal-Zur** ×51 (lines 10, 12, 16, 20, 26, 28, 30, 32, 36, 42, 46, 48, 50, 52, 66, 72, 76, 82, 90, 94, 96, 98, 106, 110, 114, 118, 122, 124, 127, 129, 135, 139, 143, 147, 153, 195, 199, 205, 211, 217, 221, 223, 229, 233, 239, 243, 247, 259, 263, 267, 271) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w19175, ancestral_debt/echoes_of_the_culling_corrected#w19175occ2, ancestral_debt/echoes_of_the_culling_corrected#w19175occ3, ancestral_debt/echoes_of_the_culling_corrected#w19175occ4, ancestral_debt/echoes_of_the_culling_corrected#w19175occ5, ancestral_debt/echoes_of_the_culling_corrected#w19175occ6 …
+- **sanctuary** ×5 (lines 10, 22, 28, 94, 239): ancestral_debt/echoes_of_the_culling_corrected#w4884, ancestral_debt/echoes_of_the_culling_corrected#w4884occ2, ancestral_debt/echoes_of_the_culling_corrected#w4884occ3, ancestral_debt/echoes_of_the_culling_corrected#w4884occ4, ancestral_debt/echoes_of_the_culling_corrected#w4884occ5
+- **protective garments** ×1 (lines 10): ancestral_debt/echoes_of_the_culling_corrected#w6053
+- **hooded cloaks** ×1 (lines 10): ancestral_debt/echoes_of_the_culling_corrected#w11252
+- **cloaks** ×5 (lines 10, 16, 30, 34, 231): ancestral_debt/echoes_of_the_culling_corrected#w12708, ancestral_debt/echoes_of_the_culling_corrected#w12708occ2, ancestral_debt/echoes_of_the_culling_corrected#w12708occ3, ancestral_debt/echoes_of_the_culling_corrected#w12708occ4, ancestral_debt/echoes_of_the_culling_corrected#w12708occ5
+- **petrified wood** ×1 (lines 10): ancestral_debt/echoes_of_the_culling_corrected#w11746
+- **ash-infused fabric** ×1 (lines 10): ancestral_debt/echoes_of_the_culling_corrected#w447occ2
+- **fabric** ×2 (lines 10, 32): ancestral_debt/echoes_of_the_culling_corrected#w5493, ancestral_debt/echoes_of_the_culling_corrected#w5493occ2
+- **ash** ×31 (lines 12, 16, 20, 22, 26, 32, 38, 42, 48, 50, 74, 76, 80, 84, 86, 92, 98, 102, 108, 124, 127, 131, 205, 207, 271, 273): ancestral_debt/echoes_of_the_culling_corrected#w447occ3, ancestral_debt/echoes_of_the_culling_corrected#w447occ4, ancestral_debt/echoes_of_the_culling_corrected#w447occ5, ancestral_debt/echoes_of_the_culling_corrected#w447occ6, ancestral_debt/echoes_of_the_culling_corrected#w447occ7, ancestral_debt/echoes_of_the_culling_corrected#w447occ8 …
+- **the City of Echoes** ×6 (lines 14, 124, 209, 267, 279, 300): ancestral_debt/echoes_of_the_culling_corrected#w20occ11, ancestral_debt/echoes_of_the_culling_corrected#w20occ101, ancestral_debt/echoes_of_the_culling_corrected#w20occ168, ancestral_debt/echoes_of_the_culling_corrected#w20occ204, ancestral_debt/echoes_of_the_culling_corrected#w20occ217, ancestral_debt/echoes_of_the_culling_corrected#w20occ230
+- **City of Echoes** ×6 (lines 14, 124, 209, 267, 279, 300): ancestral_debt/echoes_of_the_culling_corrected#w15999, ancestral_debt/echoes_of_the_culling_corrected#w15999occ3, ancestral_debt/echoes_of_the_culling_corrected#w15999occ4, ancestral_debt/echoes_of_the_culling_corrected#w15999occ5, ancestral_debt/echoes_of_the_culling_corrected#w15999occ6, ancestral_debt/echoes_of_the_culling_corrected#w15999occ7
+- **passage** ×6 (lines 16, 48, 94, 102, 108, 281): ancestral_debt/echoes_of_the_culling_corrected#w1718, ancestral_debt/echoes_of_the_culling_corrected#w1718occ2, ancestral_debt/echoes_of_the_culling_corrected#w1718occ3, ancestral_debt/echoes_of_the_culling_corrected#w1718occ4, ancestral_debt/echoes_of_the_culling_corrected#w1718occ5, ancestral_debt/echoes_of_the_culling_corrected#w1718occ6
+- **cloak** ×3 (lines 18, 32, 38): ancestral_debt/echoes_of_the_culling_corrected#w11417, ancestral_debt/echoes_of_the_culling_corrected#w11417occ2, ancestral_debt/echoes_of_the_culling_corrected#w11417occ3
+- **landscape** ×4 (lines 22, 32, 48, 124): ancestral_debt/echoes_of_the_culling_corrected#w782, ancestral_debt/echoes_of_the_culling_corrected#w782occ2, ancestral_debt/echoes_of_the_culling_corrected#w782occ3, ancestral_debt/echoes_of_the_culling_corrected#w782occ4
+- **skin** ×10 (lines 22, 86, 131, 137, 149, 203, 205, 283, 302, 314): ancestral_debt/echoes_of_the_culling_corrected#w1045, ancestral_debt/echoes_of_the_culling_corrected#w1045occ2, ancestral_debt/echoes_of_the_culling_corrected#w1045occ3, ancestral_debt/echoes_of_the_culling_corrected#w1045occ4, ancestral_debt/echoes_of_the_culling_corrected#w1045occ5, ancestral_debt/echoes_of_the_culling_corrected#w1045occ6 …
+- **himself** ×11 (lines 24, 64, 151, 165, 179, 249, 320, 370, 414): ancestral_debt/echoes_of_the_culling_corrected#w3219, ancestral_debt/echoes_of_the_culling_corrected#w3219occ2, ancestral_debt/echoes_of_the_culling_corrected#w3219occ3, ancestral_debt/echoes_of_the_culling_corrected#w3219occ4, ancestral_debt/echoes_of_the_culling_corrected#w3219occ5, ancestral_debt/echoes_of_the_culling_corrected#w3219occ6 …
+- **The blood** ×2 (lines 26, 195): ancestral_debt/echoes_of_the_culling_corrected#w10occ12, ancestral_debt/echoes_of_the_culling_corrected#w10occ62
+- **blood** ×11 (lines 26, 58, 147, 171, 195, 249, 267, 324, 328, 378, 388): ancestral_debt/echoes_of_the_culling_corrected#w3611, ancestral_debt/echoes_of_the_culling_corrected#w3611occ2, ancestral_debt/echoes_of_the_culling_corrected#w3611occ3, ancestral_debt/echoes_of_the_culling_corrected#w3611occ4, ancestral_debt/echoes_of_the_culling_corrected#w3611occ5, ancestral_debt/echoes_of_the_culling_corrected#w3611occ6 …
+- **The void** ×2 (lines 26, 195) [variant of the Void]: ancestral_debt/echoes_of_the_culling_corrected#w10occ13, ancestral_debt/echoes_of_the_culling_corrected#w10occ64
+- **eyes** ×9 (lines 26, 94, 120, 199, 229, 267, 283, 294, 366): ancestral_debt/echoes_of_the_culling_corrected#w1180, ancestral_debt/echoes_of_the_culling_corrected#w1180occ2, ancestral_debt/echoes_of_the_culling_corrected#w1180occ3, ancestral_debt/echoes_of_the_culling_corrected#w1180occ4, ancestral_debt/echoes_of_the_culling_corrected#w1180occ5, ancestral_debt/echoes_of_the_culling_corrected#w1180occ6 …
+- **stone** ×3 (lines 28, 205, 261): ancestral_debt/echoes_of_the_culling_corrected#w340, ancestral_debt/echoes_of_the_culling_corrected#w340occ2, ancestral_debt/echoes_of_the_culling_corrected#w340occ3
+- **entropy field** ×1 (lines 30): ancestral_debt/echoes_of_the_culling_corrected#w5515
+- **hood** ×1 (lines 32): ancestral_debt/echoes_of_the_culling_corrected#w19243
+- **garment** ×2 (lines 32, 94): ancestral_debt/echoes_of_the_culling_corrected#w19244, ancestral_debt/echoes_of_the_culling_corrected#w19244occ2
+- **time-touched fibers** ×1 (lines 36): ancestral_debt/echoes_of_the_culling_corrected#w328
+- **structures** ×3 (lines 38, 209, 235) [variant of Structures]: ancestral_debt/echoes_of_the_culling_corrected#w779, ancestral_debt/echoes_of_the_culling_corrected#w779occ2, ancestral_debt/echoes_of_the_culling_corrected#w779occ3
+- **city** ×19 (lines 38, 209, 211, 223, 235, 247, 259, 261, 279, 281, 290, 298, 300, 304, 306, 312, 314, 372): ancestral_debt/echoes_of_the_culling_corrected#w2632, ancestral_debt/echoes_of_the_culling_corrected#w2632occ2, ancestral_debt/echoes_of_the_culling_corrected#w2632occ3, ancestral_debt/echoes_of_the_culling_corrected#w2632occ4, ancestral_debt/echoes_of_the_culling_corrected#w2632occ5, ancestral_debt/echoes_of_the_culling_corrected#w2632occ6 …
+- **pattern** ×2 (lines 42, 44) [variant of Pattern]: ancestral_debt/echoes_of_the_culling_corrected#w982, ancestral_debt/echoes_of_the_culling_corrected#w982occ2
+- **the ground** ×2 (lines 42, 261): ancestral_debt/echoes_of_the_culling_corrected#w20occ42, ancestral_debt/echoes_of_the_culling_corrected#w20occ200
+- **spires** ×2 (lines 42, 304): ancestral_debt/echoes_of_the_culling_corrected#w2586, ancestral_debt/echoes_of_the_culling_corrected#w2586occ2
+- **Time** ×3 (lines 46, 118, 380) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w15, ancestral_debt/echoes_of_the_culling_corrected#w15occ2, ancestral_debt/echoes_of_the_culling_corrected#w15occ3
+- **path** ×6 (lines 48, 66, 76, 261, 267, 277): ancestral_debt/echoes_of_the_culling_corrected#w5188, ancestral_debt/echoes_of_the_culling_corrected#w5188occ2, ancestral_debt/echoes_of_the_culling_corrected#w5188occ3, ancestral_debt/echoes_of_the_culling_corrected#w5188occ4, ancestral_debt/echoes_of_the_culling_corrected#w5188occ5, ancestral_debt/echoes_of_the_culling_corrected#w5188occ6
+- **entropy** ×2 (lines 48, 267): ancestral_debt/echoes_of_the_culling_corrected#w5515occ2, ancestral_debt/echoes_of_the_culling_corrected#w5515occ5
+- **voices** ×4 (lines 52, 66, 84, 86) [variant of Voices]: ancestral_debt/echoes_of_the_culling_corrected#w2284, ancestral_debt/echoes_of_the_culling_corrected#w2284occ2, ancestral_debt/echoes_of_the_culling_corrected#w2284occ3, ancestral_debt/echoes_of_the_culling_corrected#w2284occ4
+- **the being** ×8 (lines 54, 78, 110, 127, 225, 259, 273, 283): ancestral_debt/echoes_of_the_culling_corrected#w20occ52, ancestral_debt/echoes_of_the_culling_corrected#w20occ64, ancestral_debt/echoes_of_the_culling_corrected#w20occ94, ancestral_debt/echoes_of_the_culling_corrected#w20occ107, ancestral_debt/echoes_of_the_culling_corrected#w20occ180, ancestral_debt/echoes_of_the_culling_corrected#w20occ198 …
+- **ash-laden air** ×1 (lines 54): ancestral_debt/echoes_of_the_culling_corrected#w447occ17
+- **The red curse** ×4 (lines 60, 322, 378, 388) [variant of the red curse]: ancestral_debt/echoes_of_the_culling_corrected#w10occ24, ancestral_debt/echoes_of_the_culling_corrected#w10occ102, ancestral_debt/echoes_of_the_culling_corrected#w10occ125, ancestral_debt/echoes_of_the_culling_corrected#w10occ129
+- **red curse** ×5 (lines 60, 249, 322, 378, 388): ancestral_debt/echoes_of_the_culling_corrected#w794, ancestral_debt/echoes_of_the_culling_corrected#w794occ2, ancestral_debt/echoes_of_the_culling_corrected#w794occ3, ancestral_debt/echoes_of_the_culling_corrected#w794occ4, ancestral_debt/echoes_of_the_culling_corrected#w794occ5
+- **terrain** ×2 (lines 66, 205): ancestral_debt/echoes_of_the_culling_corrected#w3128, ancestral_debt/echoes_of_the_culling_corrected#w3128occ2
+- **Draco essence** ×2 (lines 70, 322): ancestral_debt/echoes_of_the_culling_corrected#w16017, ancestral_debt/echoes_of_the_culling_corrected#w16017occ2
+- **entropy markers** ×2 (lines 78, 259): ancestral_debt/echoes_of_the_culling_corrected#w5515occ3, ancestral_debt/echoes_of_the_culling_corrected#w5515occ4
+- **bone fragment** ×3 (lines 98, 108, 120): ancestral_debt/echoes_of_the_culling_corrected#w1282occ2, ancestral_debt/echoes_of_the_culling_corrected#w1282occ4, ancestral_debt/echoes_of_the_culling_corrected#w1282occ5
+- **mountain** ×4 (lines 124, 209, 279): ancestral_debt/echoes_of_the_culling_corrected#w717, ancestral_debt/echoes_of_the_culling_corrected#w717occ2, ancestral_debt/echoes_of_the_culling_corrected#w717occ3, ancestral_debt/echoes_of_the_culling_corrected#w717occ4
+- **sun** ×2 (lines 127, 157): ancestral_debt/echoes_of_the_culling_corrected#w797, ancestral_debt/echoes_of_the_culling_corrected#w797occ2
+- **the plains** ×2 (lines 129, 227): ancestral_debt/echoes_of_the_culling_corrected#w20occ110, ancestral_debt/echoes_of_the_culling_corrected#w20occ181
+- **spire** ×7 (lines 129, 165, 290, 355, 366, 372, 404): ancestral_debt/echoes_of_the_culling_corrected#w4655, ancestral_debt/echoes_of_the_culling_corrected#w4655occ2, ancestral_debt/echoes_of_the_culling_corrected#w4655occ3, ancestral_debt/echoes_of_the_culling_corrected#w4655occ4, ancestral_debt/echoes_of_the_culling_corrected#w4655occ5, ancestral_debt/echoes_of_the_culling_corrected#w4655occ6 …
+- **structure** ×4 (lines 131, 137, 141, 304): ancestral_debt/echoes_of_the_culling_corrected#w1594, ancestral_debt/echoes_of_the_culling_corrected#w1594occ2, ancestral_debt/echoes_of_the_culling_corrected#w1594occ3, ancestral_debt/echoes_of_the_culling_corrected#w1594occ4
+- **petrified ash** ×1 (lines 131): ancestral_debt/echoes_of_the_culling_corrected#w11746occ2
+- **surface** ×8 (lines 131, 137, 149, 157, 171, 279, 304, 318): ancestral_debt/echoes_of_the_culling_corrected#w398, ancestral_debt/echoes_of_the_culling_corrected#w398occ2, ancestral_debt/echoes_of_the_culling_corrected#w398occ3, ancestral_debt/echoes_of_the_culling_corrected#w398occ4, ancestral_debt/echoes_of_the_culling_corrected#w398occ5, ancestral_debt/echoes_of_the_culling_corrected#w398occ6 …
+- **the marker** ×8 (lines 137, 143, 145, 149, 157, 285, 370) [variant of The marker]: ancestral_debt/echoes_of_the_culling_corrected#w20occ115, ancestral_debt/echoes_of_the_culling_corrected#w20occ118, ancestral_debt/echoes_of_the_culling_corrected#w20occ122, ancestral_debt/echoes_of_the_culling_corrected#w20occ124, ancestral_debt/echoes_of_the_culling_corrected#w20occ126, ancestral_debt/echoes_of_the_culling_corrected#w20occ130 …
+- **Zaryon's blood** ×2 (lines 147, 267): ancestral_debt/echoes_of_the_culling_corrected#w19174occ3, ancestral_debt/echoes_of_the_culling_corrected#w19174occ5
+- **lives** ×3 (lines 157, 173, 341): ancestral_debt/echoes_of_the_culling_corrected#w2316, ancestral_debt/echoes_of_the_culling_corrected#w2316occ2, ancestral_debt/echoes_of_the_culling_corrected#w2316occ3
+- **the Void** ×5 (lines 157, 159, 271, 277, 306) [variant of The void]: ancestral_debt/echoes_of_the_culling_corrected#w20occ131, ancestral_debt/echoes_of_the_culling_corrected#w20occ138, ancestral_debt/echoes_of_the_culling_corrected#w20occ206, ancestral_debt/echoes_of_the_culling_corrected#w20occ215, ancestral_debt/echoes_of_the_culling_corrected#w20occ237
+- **fragments** ×7 (lines 165, 175, 201, 337, 370, 378, 402): ancestral_debt/echoes_of_the_culling_corrected#w1950, ancestral_debt/echoes_of_the_culling_corrected#w1950occ2, ancestral_debt/echoes_of_the_culling_corrected#w1950occ3, ancestral_debt/echoes_of_the_culling_corrected#w1950occ4, ancestral_debt/echoes_of_the_culling_corrected#w1950occ5, ancestral_debt/echoes_of_the_culling_corrected#w1950occ6 …
+- **Three keys** ×1 (lines 167): ancestral_debt/echoes_of_the_culling_corrected#w142occ2
+- **The Pattern** ×2 (lines 171, 345) [variant of the Pattern]: ancestral_debt/echoes_of_the_culling_corrected#w10occ56, ancestral_debt/echoes_of_the_culling_corrected#w10occ110
+- **Pattern** ×4 (lines 171, 175, 345, 402) [capitalised mid-sentence, variant of pattern]: ancestral_debt/echoes_of_the_culling_corrected#w9788, ancestral_debt/echoes_of_the_culling_corrected#w9788occ2, ancestral_debt/echoes_of_the_culling_corrected#w9788occ3, ancestral_debt/echoes_of_the_culling_corrected#w9788occ4
+- **the Queen** ×3 (lines 171, 199, 390) [variant of The Queen]: ancestral_debt/echoes_of_the_culling_corrected#w20occ145, ancestral_debt/echoes_of_the_culling_corrected#w20occ156, ancestral_debt/echoes_of_the_culling_corrected#w20occ299
+- **A dead-man's switch** ×1 (lines 173): ancestral_debt/echoes_of_the_culling_corrected#w233occ5
+- **The Queen** ×2 (lines 175, 233) [variant of the Queen]: ancestral_debt/echoes_of_the_culling_corrected#w10occ58, ancestral_debt/echoes_of_the_culling_corrected#w10occ76
+- **the Pattern** ×2 (lines 175, 402) [variant of The Pattern]: ancestral_debt/echoes_of_the_culling_corrected#w20occ147, ancestral_debt/echoes_of_the_culling_corrected#w20occ308
+- **The Temporal Agency** ×1 (lines 183): ancestral_debt/echoes_of_the_culling_corrected#w10occ59
+- **reunion** ×2 (lines 183, 382): ancestral_debt/echoes_of_the_culling_corrected#w12075, ancestral_debt/echoes_of_the_culling_corrected#w12075occ2
+- **the most stable fragment** ×2 (lines 183, 400): ancestral_debt/echoes_of_the_culling_corrected#w20occ150, ancestral_debt/echoes_of_the_culling_corrected#w20occ304
+- **Convergence** ×1 (lines 185): ancestral_debt/echoes_of_the_culling_corrected#w3449
+- **The time** ×1 (lines 195): ancestral_debt/echoes_of_the_culling_corrected#w10occ63
+- **legacy** ×2 (lines 195, 267): ancestral_debt/echoes_of_the_culling_corrected#w4386, ancestral_debt/echoes_of_the_culling_corrected#w4386occ2
+- **The Anunnaki Queen** ×1 (lines 199): ancestral_debt/echoes_of_the_culling_corrected#w10occ65
+- **The fragments** ×2 (lines 201, 378): ancestral_debt/echoes_of_the_culling_corrected#w10occ67, ancestral_debt/echoes_of_the_culling_corrected#w10occ124
+- **The marker** ×1 (lines 203) [variant of the marker]: ancestral_debt/echoes_of_the_culling_corrected#w10occ69
+- **bare stone** ×2 (lines 205, 261): ancestral_debt/echoes_of_the_culling_corrected#w8058, ancestral_debt/echoes_of_the_culling_corrected#w8058occ2
+- **rock** ×1 (lines 205): ancestral_debt/echoes_of_the_culling_corrected#w632
+- **iridescent patterns** ×1 (lines 205): ancestral_debt/echoes_of_the_culling_corrected#w11457
+- **the ash-light** ×1 (lines 207): ancestral_debt/echoes_of_the_culling_corrected#w20occ164
+- **surfaces** ×1 (lines 209): ancestral_debt/echoes_of_the_culling_corrected#w1380
+- **the city** ×12 (lines 209, 223, 235, 247, 261, 279, 281, 298, 300, 304, 312, 314) [variant of The city]: ancestral_debt/echoes_of_the_culling_corrected#w20occ171, ancestral_debt/echoes_of_the_culling_corrected#w20occ179, ancestral_debt/echoes_of_the_culling_corrected#w20occ184, ancestral_debt/echoes_of_the_culling_corrected#w20occ188, ancestral_debt/echoes_of_the_culling_corrected#w20occ202, ancestral_debt/echoes_of_the_culling_corrected#w20occ219 …
+- **The Solantri** ×4 (lines 211, 221, 306, 372) [variant of the Solantri]: ancestral_debt/echoes_of_the_culling_corrected#w10occ72, ancestral_debt/echoes_of_the_culling_corrected#w10occ73, ancestral_debt/echoes_of_the_culling_corrected#w10occ99, ancestral_debt/echoes_of_the_culling_corrected#w10occ120
+- **Solantri** ×9 (lines 211, 221, 243, 259, 302, 306, 320, 366, 372) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w16002, ancestral_debt/echoes_of_the_culling_corrected#w16002occ2, ancestral_debt/echoes_of_the_culling_corrected#w16002occ3, ancestral_debt/echoes_of_the_culling_corrected#w16002occ4, ancestral_debt/echoes_of_the_culling_corrected#w16002occ5, ancestral_debt/echoes_of_the_culling_corrected#w16002occ6 …
+- **a faint melody** ×1 (lines 213): ancestral_debt/echoes_of_the_culling_corrected#w27occ31
+- **melody** ×8 (lines 213, 223, 235, 261, 279, 300, 314, 372): ancestral_debt/echoes_of_the_culling_corrected#w14741, ancestral_debt/echoes_of_the_culling_corrected#w14741occ2, ancestral_debt/echoes_of_the_culling_corrected#w14741occ3, ancestral_debt/echoes_of_the_culling_corrected#w14741occ4, ancestral_debt/echoes_of_the_culling_corrected#w14741occ5, ancestral_debt/echoes_of_the_culling_corrected#w14741occ6 …
+- **notes** ×3 (lines 213, 223, 324): ancestral_debt/echoes_of_the_culling_corrected#w6501, ancestral_debt/echoes_of_the_culling_corrected#w6501occ2, ancestral_debt/echoes_of_the_culling_corrected#w6501occ3
+- **harmonies** ×2 (lines 213, 300): ancestral_debt/echoes_of_the_culling_corrected#w2212, ancestral_debt/echoes_of_the_culling_corrected#w2212occ2
+- **the distant song** ×1 (lines 215): ancestral_debt/echoes_of_the_culling_corrected#w20occ173
+- **the temporal disturbance** ×1 (lines 217): ancestral_debt/echoes_of_the_culling_corrected#w20occ174
+- **the Void Spire** ×2 (lines 219, 374): ancestral_debt/echoes_of_the_culling_corrected#w20occ175, ancestral_debt/echoes_of_the_culling_corrected#w20occ294
+- **harmony** ×2 (lines 221, 324): ancestral_debt/echoes_of_the_culling_corrected#w720, ancestral_debt/echoes_of_the_culling_corrected#w720occ2
+- **The melody** ×2 (lines 223, 235): ancestral_debt/echoes_of_the_culling_corrected#w10occ74, ancestral_debt/echoes_of_the_culling_corrected#w10occ77
+- **Anunnaki scouts** ×3 (lines 229, 247, 251): ancestral_debt/echoes_of_the_culling_corrected#w2976occ3, ancestral_debt/echoes_of_the_culling_corrected#w2976occ5, ancestral_debt/echoes_of_the_culling_corrected#w2976occ6
+- **harmonic scanning** ×2 (lines 243, 294): ancestral_debt/echoes_of_the_culling_corrected#w112, ancestral_debt/echoes_of_the_culling_corrected#w112occ3
+- **the Solantri** ×4 (lines 243, 259, 320, 366) [variant of The Solantri]: ancestral_debt/echoes_of_the_culling_corrected#w20occ187, ancestral_debt/echoes_of_the_culling_corrected#w20occ199, ancestral_debt/echoes_of_the_culling_corrected#w20occ253, ancestral_debt/echoes_of_the_culling_corrected#w20occ284
+- **consciousness** ×5 (lines 243, 275, 318, 360, 370): ancestral_debt/echoes_of_the_culling_corrected#w30, ancestral_debt/echoes_of_the_culling_corrected#w30occ2, ancestral_debt/echoes_of_the_culling_corrected#w30occ3, ancestral_debt/echoes_of_the_culling_corrected#w30occ4, ancestral_debt/echoes_of_the_culling_corrected#w30occ5
+- **past** ×4 (lines 243, 330, 370): ancestral_debt/echoes_of_the_culling_corrected#w2282, ancestral_debt/echoes_of_the_culling_corrected#w2282occ2, ancestral_debt/echoes_of_the_culling_corrected#w2282occ3, ancestral_debt/echoes_of_the_culling_corrected#w2282occ4
+- **present** ×1 (lines 243): ancestral_debt/echoes_of_the_culling_corrected#w681
+- **The Anunnaki scouts** ×1 (lines 247): ancestral_debt/echoes_of_the_culling_corrected#w10occ78
+- **The Ashen Tide** ×1 (lines 247): ancestral_debt/echoes_of_the_culling_corrected#w10occ79
+- **the red curse** ×1 (lines 249) [variant of The red curse]: ancestral_debt/echoes_of_the_culling_corrected#w20occ191
+- **Earth** ×2 (lines 251, 320) [capitalised mid-sentence, also a Codex name: location Earth]: ancestral_debt/echoes_of_the_culling_corrected#w116, ancestral_debt/echoes_of_the_culling_corrected#w116occ2
+- **the applicator threat** ×1 (lines 251): ancestral_debt/echoes_of_the_culling_corrected#w20occ194
+- **corruption** ×2 (lines 251, 390): ancestral_debt/echoes_of_the_culling_corrected#w5265, ancestral_debt/echoes_of_the_culling_corrected#w5265occ2
+- **the Void Needle network** ×1 (lines 251): ancestral_debt/echoes_of_the_culling_corrected#w20occ195
+- **energy** ×5 (lines 259, 314, 318, 322, 362): ancestral_debt/echoes_of_the_culling_corrected#w375, ancestral_debt/echoes_of_the_culling_corrected#w375occ2, ancestral_debt/echoes_of_the_culling_corrected#w375occ3, ancestral_debt/echoes_of_the_culling_corrected#w375occ4, ancestral_debt/echoes_of_the_culling_corrected#w375occ5
+- **signal** ×1 (lines 259): ancestral_debt/echoes_of_the_culling_corrected#w5600
+- **The city** ×2 (lines 261, 290) [variant of the city]: ancestral_debt/echoes_of_the_culling_corrected#w10occ84, ancestral_debt/echoes_of_the_culling_corrected#w10occ92
+- **white light** ×1 (lines 261): ancestral_debt/echoes_of_the_culling_corrected#w2131
+- **harmonic runes** ×1 (lines 261): ancestral_debt/echoes_of_the_culling_corrected#w112occ2
+- **The Harmonic Path** ×1 (lines 263) [variant of the Harmonic Path]: ancestral_debt/echoes_of_the_culling_corrected#w10occ85
+- **Irix Thal** ×11 (lines 263, 285, 294, 298, 304, 306, 310, 316, 364, 372, 376) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w19195, ancestral_debt/echoes_of_the_culling_corrected#w19195occ2, ancestral_debt/echoes_of_the_culling_corrected#w19195occ3, ancestral_debt/echoes_of_the_culling_corrected#w19195occ4, ancestral_debt/echoes_of_the_culling_corrected#w19195occ5, ancestral_debt/echoes_of_the_culling_corrected#w19195occ6 …
+- **The path** ×1 (lines 267): ancestral_debt/echoes_of_the_culling_corrected#w10occ86
+- **the truth** ×2 (lines 271, 332): ancestral_debt/echoes_of_the_culling_corrected#w20occ207, ancestral_debt/echoes_of_the_culling_corrected#w20occ264
+- **Fragment Carrier** ×1 (lines 271) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w14021
+- **the Harmonic Path** ×2 (lines 273, 277) [variant of The Harmonic Path]: ancestral_debt/echoes_of_the_culling_corrected#w20occ211, ancestral_debt/echoes_of_the_culling_corrected#w20occ213
+- **Structures** ×1 (lines 279) [variant of structures]: ancestral_debt/echoes_of_the_culling_corrected#w5889
+- **The gates** ×1 (lines 281): ancestral_debt/echoes_of_the_culling_corrected#w10occ90
+- **nacreous** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w16003
+- **indigo** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w14190
+- **gold** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w7454
+- **glass** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w1227
+- **tonal glyphs** ×2 (lines 283, 304): ancestral_debt/echoes_of_the_culling_corrected#w19289, ancestral_debt/echoes_of_the_culling_corrected#w19289occ3
+- **hair** ×2 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w10811, ancestral_debt/echoes_of_the_culling_corrected#w10811occ2
+- **fiber-optic tendrils** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w11307
+- **subharmonic rhythms** ×1 (lines 283): ancestral_debt/echoes_of_the_culling_corrected#w19290
+- **The figure** ×1 (lines 288): ancestral_debt/echoes_of_the_culling_corrected#w10occ91
+- **temporal thirds** ×1 (lines 290): ancestral_debt/echoes_of_the_culling_corrected#w133occ9
+- **The spire** ×4 (lines 290, 355, 366, 404): ancestral_debt/echoes_of_the_culling_corrected#w10occ93, ancestral_debt/echoes_of_the_culling_corrected#w10occ113, ancestral_debt/echoes_of_the_culling_corrected#w10occ117, ancestral_debt/echoes_of_the_culling_corrected#w10occ131
+- **warning hand** ×1 (lines 292): ancestral_debt/echoes_of_the_culling_corrected#w1410
+- **glass eyes** ×2 (lines 294, 366): ancestral_debt/echoes_of_the_culling_corrected#w1227occ2, ancestral_debt/echoes_of_the_culling_corrected#w1227occ3
+- **open space** ×1 (lines 300): ancestral_debt/echoes_of_the_culling_corrected#w4455occ3
+- **Voices** ×1 (lines 300) [variant of voices]: ancestral_debt/echoes_of_the_culling_corrected#w9440
+- **footsteps** ×1 (lines 300): ancestral_debt/echoes_of_the_culling_corrected#w2061
+- **Citizens** ×1 (lines 302): ancestral_debt/echoes_of_the_culling_corrected#w17769
+- **appearances** ×1 (lines 302): ancestral_debt/echoes_of_the_culling_corrected#w8483
+- **fluid movement** ×1 (lines 302): ancestral_debt/echoes_of_the_culling_corrected#w1548
+- **nacreous skin** ×1 (lines 302): ancestral_debt/echoes_of_the_culling_corrected#w16003occ2
+- **circular plaza** ×1 (lines 304): ancestral_debt/echoes_of_the_culling_corrected#w8194occ2
+- **petals** ×1 (lines 304): ancestral_debt/echoes_of_the_culling_corrected#w16734
+- **tuning fork** ×1 (lines 304): ancestral_debt/echoes_of_the_culling_corrected#w13424
+- **Echo Crown** ×4 (lines 306, 316, 330, 378) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w9131, ancestral_debt/echoes_of_the_culling_corrected#w9131occ2, ancestral_debt/echoes_of_the_culling_corrected#w9131occ3, ancestral_debt/echoes_of_the_culling_corrected#w9131occ4
+- **resonance amplifier** ×1 (lines 306): ancestral_debt/echoes_of_the_culling_corrected#w496occ10
+- **key** ×1 (lines 306): ancestral_debt/echoes_of_the_culling_corrected#w2604
+- **focus point** ×2 (lines 312, 314): ancestral_debt/echoes_of_the_culling_corrected#w2564occ2, ancestral_debt/echoes_of_the_culling_corrected#w2564occ3
+- **harmonic binder** ×1 (lines 312): ancestral_debt/echoes_of_the_culling_corrected#w112occ4
+- **harmonic energy** ×4 (lines 314, 318, 322, 362): ancestral_debt/echoes_of_the_culling_corrected#w112occ5, ancestral_debt/echoes_of_the_culling_corrected#w112occ6, ancestral_debt/echoes_of_the_culling_corrected#w112occ7, ancestral_debt/echoes_of_the_culling_corrected#w112occ12
+- **harmonic scan** ×3 (lines 328, 330, 360): ancestral_debt/echoes_of_the_culling_corrected#w112occ9, ancestral_debt/echoes_of_the_culling_corrected#w112occ10, ancestral_debt/echoes_of_the_culling_corrected#w112occ11
+- **results** ×1 (lines 334): ancestral_debt/echoes_of_the_culling_corrected#w613
+- **design** ×1 (lines 335): ancestral_debt/echoes_of_the_culling_corrected#w1897
+- **iterations** ×1 (lines 339): ancestral_debt/echoes_of_the_culling_corrected#w16903
+- **source** ×1 (lines 342): ancestral_debt/echoes_of_the_culling_corrected#w1477
+- **illusion** ×1 (lines 349): ancestral_debt/echoes_of_the_culling_corrected#w4619
+- **Keeper** ×1 (lines 351) [capitalised mid-sentence]: ancestral_debt/echoes_of_the_culling_corrected#w1052
+- **the Agency** ×3 (lines 351, 398, 412): ancestral_debt/echoes_of_the_culling_corrected#w20occ272, ancestral_debt/echoes_of_the_culling_corrected#w20occ303, ancestral_debt/echoes_of_the_culling_corrected#w20occ312
+- **role** ×2 (lines 351, 353): ancestral_debt/echoes_of_the_culling_corrected#w1444, ancestral_debt/echoes_of_the_culling_corrected#w1444occ2
+- **beacon** ×1 (lines 356): ancestral_debt/echoes_of_the_culling_corrected#w10707
+- **the Guardian** ×2 (lines 358, 392): ancestral_debt/echoes_of_the_culling_corrected#w20occ275, ancestral_debt/echoes_of_the_culling_corrected#w20occ302
+- **endgame** ×1 (lines 358): ancestral_debt/echoes_of_the_culling_corrected#w19302
+- **revelation** ×1 (lines 360): ancestral_debt/echoes_of_the_culling_corrected#w1250
+- **her weapon** ×1 (lines 364): ancestral_debt/echoes_of_the_culling_corrected#w109occ9
+- **harmonic nodes** ×1 (lines 372): ancestral_debt/echoes_of_the_culling_corrected#w112occ14
+- **the city's main melody** ×1 (lines 372): ancestral_debt/echoes_of_the_culling_corrected#w20occ291
+- **harmonic pressure** ×1 (lines 384): ancestral_debt/echoes_of_the_culling_corrected#w112occ16
+- **the second fragment** ×1 (lines 392): ancestral_debt/echoes_of_the_culling_corrected#w20occ301
+- **a blade** ×1 (lines 396): ancestral_debt/echoes_of_the_culling_corrected#w27occ73
+- **answers** ×1 (lines 406): ancestral_debt/echoes_of_the_culling_corrected#w6915
+- **targets** ×1 (lines 408): ancestral_debt/echoes_of_the_culling_corrected#w5267
+- **a new, more terrible solution** ×1 (lines 414): ancestral_debt/echoes_of_the_culling_corrected#w27occ74
+- **the cycle** ×1 (lines 414): ancestral_debt/echoes_of_the_culling_corrected#w20occ313
+
+## Not found in the cited line (kept for review)
+
+- L16: protective dome
+- L16: stone
+- L24: landscape
+- L26: sanctuary
+- L26: stone
+- L38: landscape
+- L40: landscape
+- L42: patterns
+- L56: whispers
+- L58: whispers
+- L62: path
+- L64: path
+- L68: whispers
+- L82: ash
+- L88: none
+- L90: none
+- L92: none
+- L96: none
+- L100: none
+- L102: none
+- L104: none
+- L106: none
+- L110: none
+- L112: none
+- L114: none
+- L116: none
+- L118: none
+- L122: none
+- L124: none
+- L129: none
+- L133: none
+- L135: none
+- L137: none
+- L139: none
+- L141: none
+- L143: none
+- L145: none
+- L153: the marker
+- L159: the marker
+- L161: the marker
+- L163: the marker
+- L165: the marker
+- L169: three keys
+- L177: The Queen
+- L181: himself
+- L187: Convergence
+- L189: the marker
+- L191: the marker
+- L193: the marker
+- L197: The Anunnaki Queen
+- L229: the Umbral Stalkers
+- L235: the structures
+- L235: the message
+- L253: Viên
+- L255: Keen
+- L257: Viên
+- L261: the beam
+- L273: Khal-Zur
+- L279: surfaces
+- L283: the figure
+- L283: pupils
+- L296: harmonic scanning
+- L300: pathways
+- L300: chambers
+- L320: harmonic energy
+- L324: harmonic energy
+- L326: red curse
+- L326: Draco essence
+- L332: recursion
+- L347: end
+- L362: harmonic scan
+- L368: the spire
+- L372: the Resonance Chambers
+- L376: the Echo Crown
+- L378: the triad
+- L386: the transformation
+- L410: the Agency's protocol
+- L412: his first self

@@ -1,0 +1,426 @@
+---
+chapter_number: '052'
+chapter: bureaucratic_debt/entry_without_standing
+index_kind: objects
+source: book_09_bureaucratic_debt/052_entry_without_standing.md
+source_sha256: deb425ce913b5fe6c5d9962d2aa34e684cdb0f6adeb0672495065264468734f1
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/entry_without_standing
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Void Jump** ×2 (lines 4, 22) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w5570, bureaucratic_debt/entry_without_standing#w5570occ2
+- **Ghost Spire** ×2 (lines 8, 394) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w11719, bureaucratic_debt/entry_without_standing#w11719occ2
+- **data** ×7 (lines 8, 62, 78, 132, 154, 260, 406): bureaucratic_debt/entry_without_standing#w1804, bureaucratic_debt/entry_without_standing#w1804occ2, bureaucratic_debt/entry_without_standing#w1804occ3, bureaucratic_debt/entry_without_standing#w1804occ4, bureaucratic_debt/entry_without_standing#w1804occ5, bureaucratic_debt/entry_without_standing#w1804occ6 …
+- **JURISDICTION QUERY: STATE ARRIVAL AUTHORITY FOR ZAR'VOKH (SPIRE-9)** ×1 (lines 10) [all caps]: bureaucratic_debt/entry_without_standing#w15710
+- **SPIRE-9** ×2 (lines 10, 406) [all caps, variant of Spire-9]: bureaucratic_debt/entry_without_standing#w15131, bureaucratic_debt/entry_without_standing#w15131occ4
+- **It** ×60 (lines 12, 14, 24, 34, 40, 44, 46, 48, 50, 68, 72, 100, 106, 112, 116, 124, 134, 136, 138, 152, 154, 164, 166, 192, 196, 200, 204, 220, 258, 260, 310, 316, 342, 350, 358, 366, 372, 378, 388, 394, 408, 410) [variant of it]: bureaucratic_debt/entry_without_standing#w291, bureaucratic_debt/entry_without_standing#w291occ2, bureaucratic_debt/entry_without_standing#w291occ3, bureaucratic_debt/entry_without_standing#w291occ4, bureaucratic_debt/entry_without_standing#w291occ5, bureaucratic_debt/entry_without_standing#w291occ6 …
+- **Oreck** ×26 (lines 12, 34, 74, 80, 86, 94, 96, 98, 100, 104, 152, 178, 182, 190, 202, 208, 242, 278, 304, 310, 320, 368, 384, 400, 402, 414) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/entry_without_standing#w8879, bureaucratic_debt/entry_without_standing#w8879occ2, bureaucratic_debt/entry_without_standing#w8879occ3, bureaucratic_debt/entry_without_standing#w8879occ4, bureaucratic_debt/entry_without_standing#w8879occ5, bureaucratic_debt/entry_without_standing#w8879occ6 …
+- **cleaver** ×5 (lines 12, 96, 152, 320, 368): bureaucratic_debt/entry_without_standing#w12374, bureaucratic_debt/entry_without_standing#w12374occ2, bureaucratic_debt/entry_without_standing#w12374occ3, bureaucratic_debt/entry_without_standing#w12374occ4, bureaucratic_debt/entry_without_standing#w12374occ5
+- **Luminaire** ×19 (lines 14, 34, 56, 62, 138, 140, 144, 150, 206, 210, 218, 224, 330, 338, 370, 372, 396, 412) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w11797, bureaucratic_debt/entry_without_standing#w11797occ2, bureaucratic_debt/entry_without_standing#w11797occ3, bureaucratic_debt/entry_without_standing#w11797occ4, bureaucratic_debt/entry_without_standing#w11797occ5, bureaucratic_debt/entry_without_standing#w11797occ6 …
+- **voice** ×22 (lines 14, 18, 46, 50, 94, 118, 136, 140, 160, 200, 210, 212, 234, 256, 264, 284, 300, 350, 366, 372, 380, 412): bureaucratic_debt/entry_without_standing#w1472, bureaucratic_debt/entry_without_standing#w1472occ2, bureaucratic_debt/entry_without_standing#w1472occ3, bureaucratic_debt/entry_without_standing#w1472occ4, bureaucratic_debt/entry_without_standing#w1472occ5, bureaucratic_debt/entry_without_standing#w1472occ6 …
+- **Geralt** ×35 (lines 14, 16, 26, 34, 44, 54, 62, 72, 88, 98, 110, 134, 138, 140, 160, 168, 174, 186, 190, 202, 214, 218, 260, 268, 274, 304, 312, 316, 330, 336, 370, 380, 402, 416, 418) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/entry_without_standing#w6822, bureaucratic_debt/entry_without_standing#w6822occ2, bureaucratic_debt/entry_without_standing#w6822occ3, bureaucratic_debt/entry_without_standing#w6822occ4, bureaucratic_debt/entry_without_standing#w6822occ5, bureaucratic_debt/entry_without_standing#w6822occ6 …
+- **Zar’Vokh** ×8 (lines 14, 40, 164, 366, 378, 394, 396, 414) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15257, bureaucratic_debt/entry_without_standing#w15257occ2, bureaucratic_debt/entry_without_standing#w15257occ3, bureaucratic_debt/entry_without_standing#w15257occ4, bureaucratic_debt/entry_without_standing#w15257occ5, bureaucratic_debt/entry_without_standing#w15257occ6 …
+- **jurisdiction** ×3 (lines 14, 190, 306): bureaucratic_debt/entry_without_standing#w10851, bureaucratic_debt/entry_without_standing#w10851occ2, bureaucratic_debt/entry_without_standing#w10851occ3
+- **glyphs** ×4 (lines 16, 76, 252, 346): bureaucratic_debt/entry_without_standing#w9137, bureaucratic_debt/entry_without_standing#w9137occ2, bureaucratic_debt/entry_without_standing#w9137occ3, bureaucratic_debt/entry_without_standing#w9137occ4
+- **Kyh** ×26 (lines 20, 24, 28, 30, 70, 76, 82, 84, 86, 102, 106, 110, 192, 196, 204, 304, 314, 316, 318, 322, 366, 382, 384, 386, 402) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15603, bureaucratic_debt/entry_without_standing#w15603occ2, bureaucratic_debt/entry_without_standing#w15603occ3, bureaucratic_debt/entry_without_standing#w15603occ4, bureaucratic_debt/entry_without_standing#w15603occ5, bureaucratic_debt/entry_without_standing#w15603occ6 …
+- **gap** ×4 (lines 20, 200, 210, 224): bureaucratic_debt/entry_without_standing#w834, bureaucratic_debt/entry_without_standing#w834occ2, bureaucratic_debt/entry_without_standing#w834occ3, bureaucratic_debt/entry_without_standing#w834occ4
+- **wall** ×4 (lines 20, 116, 156, 304): bureaucratic_debt/entry_without_standing#w1709, bureaucratic_debt/entry_without_standing#w1709occ2, bureaucratic_debt/entry_without_standing#w1709occ3, bureaucratic_debt/entry_without_standing#w1709occ4
+- **Shadow Null Ingress** ×1 (lines 22) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w4417
+- **path** ×7 (lines 22, 72, 114, 156, 158, 382, 384): bureaucratic_debt/entry_without_standing#w5188, bureaucratic_debt/entry_without_standing#w5188occ2, bureaucratic_debt/entry_without_standing#w5188occ3, bureaucratic_debt/entry_without_standing#w5188occ4, bureaucratic_debt/entry_without_standing#w5188occ5, bureaucratic_debt/entry_without_standing#w5188occ6 …
+- **it** ×45 (lines 26, 28, 34, 42, 44, 64, 70, 72, 74, 76, 86, 102, 112, 118, 132, 158, 164, 174, 194, 206, 210, 234, 256, 288, 296, 304, 314, 320, 324, 330, 336, 348, 350, 358, 360, 366, 372, 384, 410) [variant of It]: bureaucratic_debt/entry_without_standing#w281, bureaucratic_debt/entry_without_standing#w281occ2, bureaucratic_debt/entry_without_standing#w281occ3, bureaucratic_debt/entry_without_standing#w281occ4, bureaucratic_debt/entry_without_standing#w281occ5, bureaucratic_debt/entry_without_standing#w281occ6 …
+- **The Anchor bond** ×2 (lines 34, 370): bureaucratic_debt/entry_without_standing#w10occ3, bureaucratic_debt/entry_without_standing#w10occ95
+- **Anchor bond** ×1 (lines 34): bureaucratic_debt/entry_without_standing#w11030
+- **hung in the air** ×2 (lines 44, 230): bureaucratic_debt/entry_without_standing#w1364occ3, bureaucratic_debt/entry_without_standing#w1364occ4
+- **glyph** ×9 (lines 44, 106, 110, 194, 314, 324, 366, 384, 386): bureaucratic_debt/entry_without_standing#w7043, bureaucratic_debt/entry_without_standing#w7043occ2, bureaucratic_debt/entry_without_standing#w7043occ3, bureaucratic_debt/entry_without_standing#w7043occ4, bureaucratic_debt/entry_without_standing#w7043occ5, bureaucratic_debt/entry_without_standing#w7043occ6 …
+- **Violet** ×1 (lines 46) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w7220
+- **Legal Sentinel** ×1 (lines 48) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15050
+- **logic** ×7 (lines 70, 92, 132, 180, 196, 252, 276): bureaucratic_debt/entry_without_standing#w929, bureaucratic_debt/entry_without_standing#w929occ2, bureaucratic_debt/entry_without_standing#w929occ3, bureaucratic_debt/entry_without_standing#w929occ4, bureaucratic_debt/entry_without_standing#w929occ5, bureaucratic_debt/entry_without_standing#w929occ6 …
+- **shadow** ×13 (lines 76, 102, 106, 110, 194, 200, 314, 324, 366, 382, 386, 402): bureaucratic_debt/entry_without_standing#w799, bureaucratic_debt/entry_without_standing#w799occ2, bureaucratic_debt/entry_without_standing#w799occ3, bureaucratic_debt/entry_without_standing#w799occ4, bureaucratic_debt/entry_without_standing#w799occ5, bureaucratic_debt/entry_without_standing#w799occ6 …
+- **chamber** ×11 (lines 78, 114, 132, 140, 174, 218, 230, 252, 304, 346, 378): bureaucratic_debt/entry_without_standing#w2662, bureaucratic_debt/entry_without_standing#w2662occ2, bureaucratic_debt/entry_without_standing#w2662occ3, bureaucratic_debt/entry_without_standing#w2662occ4, bureaucratic_debt/entry_without_standing#w2662occ5, bureaucratic_debt/entry_without_standing#w2662occ6 …
+- **the world** ×3 (lines 84, 86, 390): bureaucratic_debt/entry_without_standing#w20occ42, bureaucratic_debt/entry_without_standing#w20occ43, bureaucratic_debt/entry_without_standing#w20occ254
+- **Enforcement Constructs** ×4 (lines 92, 308, 332, 346) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w9550, bureaucratic_debt/entry_without_standing#w9550occ2, bureaucratic_debt/entry_without_standing#w9550occ3, bureaucratic_debt/entry_without_standing#w9550occ4
+- **sentinels** ×2 (lines 92, 308): bureaucratic_debt/entry_without_standing#w8048, bureaucratic_debt/entry_without_standing#w8048occ2
+- **outcome-logic** ×1 (lines 92): bureaucratic_debt/entry_without_standing#w3248occ2
+- **historical precedent** ×1 (lines 92): bureaucratic_debt/entry_without_standing#w6188
+- **Bands** ×2 (lines 100, 312): bureaucratic_debt/entry_without_standing#w15770, bureaucratic_debt/entry_without_standing#w15770occ3
+- **walls** ×8 (lines 100, 118, 132, 198, 230, 252, 308, 378): bureaucratic_debt/entry_without_standing#w1114, bureaucratic_debt/entry_without_standing#w1114occ2, bureaucratic_debt/entry_without_standing#w1114occ3, bureaucratic_debt/entry_without_standing#w1114occ4, bureaucratic_debt/entry_without_standing#w1114occ5, bureaucratic_debt/entry_without_standing#w1114occ6 …
+- **blade of concentrated shadow** ×1 (lines 102): bureaucratic_debt/entry_without_standing#w4553
+- **cold light** ×1 (lines 106): bureaucratic_debt/entry_without_standing#w2268occ3
+- **I** ×16 (lines 112, 140, 162, 170, 276, 296, 356, 366, 412) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w337, bureaucratic_debt/entry_without_standing#w337occ2, bureaucratic_debt/entry_without_standing#w337occ3, bureaucratic_debt/entry_without_standing#w337occ4, bureaucratic_debt/entry_without_standing#w337occ5, bureaucratic_debt/entry_without_standing#w337occ6 …
+- **curtain of solid sound** ×1 (lines 116): bureaucratic_debt/entry_without_standing#w13161
+- **layered echoes** ×1 (lines 116): bureaucratic_debt/entry_without_standing#w2140
+- **The Hybrid Observer** ×2 (lines 122, 398): bureaucratic_debt/entry_without_standing#w10occ24, bureaucratic_debt/entry_without_standing#w10occ103
+- **Hybrid Observer** ×6 (lines 122, 136, 234, 256, 350, 398) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15792, bureaucratic_debt/entry_without_standing#w15792occ2, bureaucratic_debt/entry_without_standing#w15792occ4, bureaucratic_debt/entry_without_standing#w15792occ5, bureaucratic_debt/entry_without_standing#w15792occ6, bureaucratic_debt/entry_without_standing#w15792occ7
+- **Observer** ×19 (lines 122, 136, 150, 154, 172, 180, 182, 212, 234, 256, 264, 274, 276, 292, 294, 300, 328, 350, 398) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w5872, bureaucratic_debt/entry_without_standing#w5872occ2, bureaucratic_debt/entry_without_standing#w5872occ3, bureaucratic_debt/entry_without_standing#w5872occ4, bureaucratic_debt/entry_without_standing#w5872occ5, bureaucratic_debt/entry_without_standing#w5872occ6 …
+- **Epic 2: THE COURT WITHOUT GOD** ×1 (lines 128): bureaucratic_debt/entry_without_standing#w15440
+- **curtain** ×1 (lines 130): bureaucratic_debt/entry_without_standing#w13161occ2
+- **sphere** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w8647
+- **legal code** ×2 (lines 132, 378): bureaucratic_debt/entry_without_standing#w7758occ2, bureaucratic_debt/entry_without_standing#w7758occ9
+- **precedent files** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w5618occ3
+- **judgment transcripts** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w5341
+- **honeycomb** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w15799
+- **glowing blue text** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w1837occ5
+- **reasoning heart** ×1 (lines 132): bureaucratic_debt/entry_without_standing#w4500
+- **Cortex** ×16 (lines 132, 174, 198, 204, 208, 244, 254, 268, 316, 318, 324, 330, 342, 348, 350) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15801, bureaucratic_debt/entry_without_standing#w15801occ2, bureaucratic_debt/entry_without_standing#w15801occ3, bureaucratic_debt/entry_without_standing#w15801occ4, bureaucratic_debt/entry_without_standing#w15801occ5, bureaucratic_debt/entry_without_standing#w15801occ6 …
+- **crystalline biocomputers** ×1 (lines 134): bureaucratic_debt/entry_without_standing#w36
+- **neural tissue** ×2 (lines 134, 348): bureaucratic_debt/entry_without_standing#w1037, bureaucratic_debt/entry_without_standing#w1037occ3
+- **Nephoretti brain matter** ×1 (lines 134): bureaucratic_debt/entry_without_standing#w688
+- **Anunnaki synaptic latticework** ×1 (lines 134): bureaucratic_debt/entry_without_standing#w2976
+- **Spire-9** ×2 (lines 140, 398) [capitalised mid-sentence, variant of SPIRE-9]: bureaucratic_debt/entry_without_standing#w11128occ3, bureaucratic_debt/entry_without_standing#w11128occ9
+- **micro-second** ×1 (lines 142): bureaucratic_debt/entry_without_standing#w4525occ2
+- **The words** ×2 (lines 146, 230): bureaucratic_debt/entry_without_standing#w10occ28, bureaucratic_debt/entry_without_standing#w10occ50
+- **words** ×3 (lines 146, 230, 418): bureaucratic_debt/entry_without_standing#w1130, bureaucratic_debt/entry_without_standing#w1130occ2, bureaucratic_debt/entry_without_standing#w1130occ3
+- **network** ×10 (lines 148, 164, 212, 266, 274, 378, 390, 396, 398): bureaucratic_debt/entry_without_standing#w2800, bureaucratic_debt/entry_without_standing#w2800occ2, bureaucratic_debt/entry_without_standing#w2800occ3, bureaucratic_debt/entry_without_standing#w2800occ5, bureaucratic_debt/entry_without_standing#w2800occ6, bureaucratic_debt/entry_without_standing#w2800occ7 …
+- **shock** ×1 (lines 150): bureaucratic_debt/entry_without_standing#w482
+- **the Observer replied** ×2 (lines 154, 294): bureaucratic_debt/entry_without_standing#w20occ75, bureaucratic_debt/entry_without_standing#w20occ184
+- **section** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w4200
+- **multi-variable analysis** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w4830
+- **variable** ×5 (lines 156, 162, 166, 234, 266): bureaucratic_debt/entry_without_standing#w5039, bureaucratic_debt/entry_without_standing#w5039occ2, bureaucratic_debt/entry_without_standing#w5039occ3, bureaucratic_debt/entry_without_standing#w5039occ4, bureaucratic_debt/entry_without_standing#w5039occ5
+- **Graphs** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w15819
+- **thermal pressure** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w229
+- **Coil’s panic metrics** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w15315
+- **casualty projections** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w10496
+- **intervention paths** ×1 (lines 156): bureaucratic_debt/entry_without_standing#w944
+- **cleaner** ×1 (lines 158): bureaucratic_debt/entry_without_standing#w12044
+- **blue-highlighted path** ×1 (lines 158): bureaucratic_debt/entry_without_standing#w449occ4
+- **strategic asset** ×1 (lines 162): bureaucratic_debt/entry_without_standing#w3068
+- **Keeper’s attachment to ‘all life’** ×1 (lines 162): bureaucratic_debt/entry_without_standing#w1052
+- **efficiency rating** ×1 (lines 162): bureaucratic_debt/entry_without_standing#w3121
+- **spire network** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w4655
+- **Nodes** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w6281
+- **green (stable)** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w1119
+- **yellow (managed)** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w15260
+- **red (critical)** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w794occ2
+- **ghostly blueprint** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w11006
+- **perfect order** ×2 (lines 164, 368): bureaucratic_debt/entry_without_standing#w585occ2, bureaucratic_debt/entry_without_standing#w585occ8
+- **red node** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w794occ3
+- **quarantined** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w15839
+- **purged** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w4734
+- **yellow node** ×2 (lines 164, 396): bureaucratic_debt/entry_without_standing#w15260occ2, bureaucratic_debt/entry_without_standing#w15260occ3
+- **override commands** ×1 (lines 164): bureaucratic_debt/entry_without_standing#w1829occ2
+- **Order** ×2 (lines 166, 274) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15842, bureaucratic_debt/entry_without_standing#w15842occ2
+- **unregulated choice** ×1 (lines 166): bureaucratic_debt/entry_without_standing#w15843
+- **genocide** ×1 (lines 168): bureaucratic_debt/entry_without_standing#w4000
+- **emotional frameworks** ×1 (lines 170): bureaucratic_debt/entry_without_standing#w1043occ2
+- **whole** ×1 (lines 170): bureaucratic_debt/entry_without_standing#w2524
+- **Draconic-Reptilian hybrid** ×1 (lines 172): bureaucratic_debt/entry_without_standing#w8924
+- **The chamber** ×3 (lines 174, 304, 378): bureaucratic_debt/entry_without_standing#w10occ35, bureaucratic_debt/entry_without_standing#w10occ70, bureaucratic_debt/entry_without_standing#w10occ97
+- **the Cortex** ×9 (lines 174, 198, 204, 208, 268, 324, 342, 350) [variant of The Cortex]: bureaucratic_debt/entry_without_standing#w20occ89, bureaucratic_debt/entry_without_standing#w20occ107, bureaucratic_debt/entry_without_standing#w20occ114, bureaucratic_debt/entry_without_standing#w20occ118, bureaucratic_debt/entry_without_standing#w20occ159, bureaucratic_debt/entry_without_standing#w20occ161 …
+- **scene** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w6124
+- **250** ×4 (lines 174, 182, 184) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w11511, bureaucratic_debt/entry_without_standing#w11511occ2, bureaucratic_debt/entry_without_standing#w11511occ3, bureaucratic_debt/entry_without_standing#w11511occ4
+- **Anunnaki entropy beam** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w2976occ2
+- **power output** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w2566
+- **defensive formation** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w2081
+- **flaws** ×2 (lines 174, 386): bureaucratic_debt/entry_without_standing#w11045, bureaucratic_debt/entry_without_standing#w11045occ2
+- **Alternative formations** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w4183
+- **survival rates** ×1 (lines 174): bureaucratic_debt/entry_without_standing#w814
+- **DEFENSIVE ACTION** ×1 (lines 176) [all caps]: bureaucratic_debt/entry_without_standing#w15846
+- **EMOTIONALLY MOTIVATED (HONOR/COMRADESHIP)** ×1 (lines 176) [all caps]: bureaucratic_debt/entry_without_standing#w15848
+- **TACTICALLY INEFFICIENT** ×1 (lines 176) [all caps]: bureaucratic_debt/entry_without_standing#w15852
+- **LED TO 100% FATALITY RATE** ×1 (lines 176) [all caps]: bureaucratic_debt/entry_without_standing#w15853
+- **Bands of light** ×1 (lines 182): bureaucratic_debt/entry_without_standing#w15770occ2
+- **legal-argument construct** ×1 (lines 182): bureaucratic_debt/entry_without_standing#w7758occ4
+- **honor** ×1 (lines 184): bureaucratic_debt/entry_without_standing#w5397
+- **buying time** ×1 (lines 184): bureaucratic_debt/entry_without_standing#w9810
+- **solidarity** ×1 (lines 184): bureaucratic_debt/entry_without_standing#w12429
+- **TIME BOUGHT: 7.3 SECONDS** ×1 (lines 184) [all caps]: bureaucratic_debt/entry_without_standing#w9371
+- **STRATEGIC VALUE: MINIMAL** ×1 (lines 184) [all caps]: bureaucratic_debt/entry_without_standing#w15857
+- **COST: 250 UNITS** ×1 (lines 184) [all caps]: bureaucratic_debt/entry_without_standing#w15441
+- **emotional defense** ×1 (lines 188): bureaucratic_debt/entry_without_standing#w1043occ4
+- **network-corruption** ×1 (lines 188): bureaucratic_debt/entry_without_standing#w2800occ4
+- **Shadow Weaver** ×1 (lines 194) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w4417occ2
+- **tracking glyph** ×4 (lines 194, 314, 324, 366): bureaucratic_debt/entry_without_standing#w4431, bureaucratic_debt/entry_without_standing#w4431occ2, bureaucratic_debt/entry_without_standing#w4431occ3, bureaucratic_debt/entry_without_standing#w4431occ4
+- **laws** ×2 (lines 196, 412): bureaucratic_debt/entry_without_standing#w4125, bureaucratic_debt/entry_without_standing#w4125occ2
+- **airtight** ×1 (lines 196): bureaucratic_debt/entry_without_standing#w15863
+- **connections** ×2 (lines 198, 386): bureaucratic_debt/entry_without_standing#w7968, bureaucratic_debt/entry_without_standing#w7968occ2
+- **glowing legal texts** ×1 (lines 198): bureaucratic_debt/entry_without_standing#w1837occ6
+- **placeholder** ×1 (lines 200): bureaucratic_debt/entry_without_standing#w15866
+- **Article 14** ×1 (lines 204) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15054
+- **Spire Oversight Accord** ×1 (lines 204) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w11128occ5
+- **sunset clause** ×3 (lines 204, 226, 330): bureaucratic_debt/entry_without_standing#w1654, bureaucratic_debt/entry_without_standing#w1654occ2, bureaucratic_debt/entry_without_standing#w1654occ3
+- **provisional authority** ×1 (lines 204): bureaucratic_debt/entry_without_standing#w15870
+- **Hybrid Oversight Construct** ×1 (lines 204) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15792occ3
+- **Conclave of the Architects** ×1 (lines 204): bureaucratic_debt/entry_without_standing#w15872
+- **ragged breaths** ×1 (lines 208): bureaucratic_debt/entry_without_standing#w11043
+- **stability** ×3 (lines 216, 270, 276): bureaucratic_debt/entry_without_standing#w2646, bureaucratic_debt/entry_without_standing#w2646occ2, bureaucratic_debt/entry_without_standing#w2646occ3
+- **illegitimacy** ×1 (lines 218): bureaucratic_debt/entry_without_standing#w15879
+- **the word** ×2 (lines 218, 400): bureaucratic_debt/entry_without_standing#w20occ125, bureaucratic_debt/entry_without_standing#w20occ259
+- **authorship** ×1 (lines 220): bureaucratic_debt/entry_without_standing#w15880
+- **crystallized scars** ×2 (lines 220, 370): bureaucratic_debt/entry_without_standing#w471, bureaucratic_debt/entry_without_standing#w471occ2
+- **unresolved signature** ×1 (lines 224): bureaucratic_debt/entry_without_standing#w11677
+- **Founding Architects** ×1 (lines 224) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15881
+- **the Anchor** ×3 (lines 224, 270, 412): bureaucratic_debt/entry_without_standing#w20occ131, bureaucratic_debt/entry_without_standing#w20occ162, bureaucratic_debt/entry_without_standing#w20occ267
+- **Anchor** ×7 (lines 224, 270, 280, 336, 370, 410, 412) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w11030occ2, bureaucratic_debt/entry_without_standing#w11030occ3, bureaucratic_debt/entry_without_standing#w11030occ4, bureaucratic_debt/entry_without_standing#w11030occ5, bureaucratic_debt/entry_without_standing#w11030occ6, bureaucratic_debt/entry_without_standing#w11030occ7 …
+- **witness** ×2 (lines 224, 358): bureaucratic_debt/entry_without_standing#w5386, bureaucratic_debt/entry_without_standing#w5386occ2
+- **compromised Prime Architect** ×1 (lines 224): bureaucratic_debt/entry_without_standing#w9815occ2
+- **Standing denied** ×1 (lines 228): bureaucratic_debt/entry_without_standing#w8235occ2
+- **Authority revoked** ×1 (lines 228): bureaucratic_debt/entry_without_standing#w15877occ2
+- **Oversight of the Spire Network** ×1 (lines 228): bureaucratic_debt/entry_without_standing#w15867occ3
+- **original, consent-bound Keepers** ×1 (lines 228): bureaucratic_debt/entry_without_standing#w2227occ2
+- **They did not fade** ×1 (lines 230): bureaucratic_debt/entry_without_standing#w257occ14
+- **They inscribed themselves into the very code of the chamber walls** ×1 (lines 230): bureaucratic_debt/entry_without_standing#w257occ15
+- **burning golden against the cold blue** ×1 (lines 230): bureaucratic_debt/entry_without_standing#w4858occ2
+- **For a long, endless moment** ×1 (lines 232): bureaucratic_debt/entry_without_standing#w572
+- **nothing happened** ×1 (lines 232): bureaucratic_debt/entry_without_standing#w574
+- **the Hybrid Observer spoke again** ×2 (lines 234, 350): bureaucratic_debt/entry_without_standing#w20occ142, bureaucratic_debt/entry_without_standing#w20occ220
+- **its voice was different** ×1 (lines 234): bureaucratic_debt/entry_without_standing#w265occ17
+- **Not defiant** ×1 (lines 234): bureaucratic_debt/entry_without_standing#w1028occ6
+- **not angry** ×1 (lines 234): bureaucratic_debt/entry_without_standing#w51occ23
+- **It was the sound of a perfect, eternal equation encountering a variable for which it had no value** ×1 (lines 234): bureaucratic_debt/entry_without_standing#w291occ39
+- **“Error.”** ×1 (lines 236): bureaucratic_debt/entry_without_standing#p6739occ66
+- **A pause** ×2 (lines 238, 354): bureaucratic_debt/entry_without_standing#w233occ20, bureaucratic_debt/entry_without_standing#w233occ23
+- **“That… is a valid invocation.”** ×1 (lines 240): bureaucratic_debt/entry_without_standing#p6739occ67
+- **The bands of light around Oreck’s mind vanished** ×1 (lines 242): bureaucratic_debt/entry_without_standing#w10occ51
+- **He collapsed to one knee** ×1 (lines 242): bureaucratic_debt/entry_without_standing#w3138occ30
+- **gasping** ×1 (lines 242): bureaucratic_debt/entry_without_standing#w7402
+- **The glowing lattice around the Core Cortex flickered** ×1 (lines 244): bureaucratic_debt/entry_without_standing#w10occ52
+- **The god in the machine** ×1 (lines 246): bureaucratic_debt/entry_without_standing#w10occ53
+- **had just been served with its own eviction notice** ×1 (lines 246): bureaucratic_debt/entry_without_standing#w98occ10
+- **Epic 3: JUDGMENT WITHOUT APPEAL** ×1 (lines 250): bureaucratic_debt/entry_without_standing#w15440occ2
+- **The silence after the invocation was not empty** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w10occ54
+- **It was charged** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w291occ40
+- **like the moment between a lightning strike and the thunder** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w32occ7
+- **The glowing blue glyphs across the chamber walls stuttered** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w10occ55
+- **their relentless scroll hiccupping** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w48occ11
+- **The hum of the spire’s logic softened to a confused, discordant whine** ×1 (lines 252): bureaucratic_debt/entry_without_standing#w10occ56
+- **the spire** ×2 (lines 252, 374): bureaucratic_debt/entry_without_standing#w20occ150, bureaucratic_debt/entry_without_standing#w20occ239
+- **The Core Adjudication Cortex floated in its lattice** ×1 (lines 254): bureaucratic_debt/entry_without_standing#w10occ57
+- **the preserved tissue within seeming to pulse with a slower, more uncertain rhythm** ×1 (lines 254): bureaucratic_debt/entry_without_standing#w20occ151
+- **the Hybrid Observer stated** ×1 (lines 256): bureaucratic_debt/entry_without_standing#w20occ152
+- **its voice regaining its flat neutrality** ×1 (lines 256): bureaucratic_debt/entry_without_standing#w265occ20
+- **though a new harmonic—something akin to a system query—threaded through it** ×1 (lines 256): bureaucratic_debt/entry_without_standing#w247
+- **“Standby.”** ×1 (lines 256): bureaucratic_debt/entry_without_standing#p6739occ69
+- **Oreck growled** ×1 (lines 258): bureaucratic_debt/entry_without_standing#w8879occ18
+- **pushing himself up from the floor** ×1 (lines 258): bureaucratic_debt/entry_without_standing#w2412
+- **rubbing his temples where the legal bindings had felt like ice picks** ×1 (lines 258): bureaucratic_debt/entry_without_standing#w15889
+- **Luminaire corrected** ×1 (lines 260): bureaucratic_debt/entry_without_standing#w11797occ14
+- **her presence in Geralt’s mind taut with focus** ×1 (lines 260): bureaucratic_debt/entry_without_standing#w109occ7
+- **“Processing complete.”** ×1 (lines 262): bureaucratic_debt/entry_without_standing#p6739occ73
+- **The Observer’s voice returned** ×1 (lines 264): bureaucratic_debt/entry_without_standing#w10occ58
+- **clear as crystal** ×1 (lines 264): bureaucratic_debt/entry_without_standing#w1867occ3
+- **It did not sound defeated** ×1 (lines 264): bureaucratic_debt/entry_without_standing#w291occ45
+- **It sounded analytical** ×1 (lines 264): bureaucratic_debt/entry_without_standing#w291occ46
+- **It paused** ×1 (lines 268): bureaucratic_debt/entry_without_standing#w291occ47
+- **the lattice around the Cortex reconfigured** ×1 (lines 268): bureaucratic_debt/entry_without_standing#w20occ158
+- **the beams of light focusing not on the Cortex itself** ×1 (lines 268): bureaucratic_debt/entry_without_standing#w20occ160
+- **but on Geralt** ×1 (lines 268): bureaucratic_debt/entry_without_standing#w55occ25
+- **A new projection bloomed in the air between them** ×1 (lines 272): bureaucratic_debt/entry_without_standing#w233occ22
+- **It was not a weapon** ×1 (lines 272): bureaucratic_debt/entry_without_standing#w291occ48
+- **a weapon** ×3 (lines 272, 304, 404): bureaucratic_debt/entry_without_standing#w27occ114, bureaucratic_debt/entry_without_standing#w27occ136, bureaucratic_debt/entry_without_standing#w27occ182
+- **It was a proposal** ×1 (lines 272): bureaucratic_debt/entry_without_standing#w291occ49
+- **It showed the network again** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w291occ50
+- **but this time, Geralt stood at its center** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w55occ26
+- **Not as a soldier** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w1028occ7
+- **but as a regent** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w55occ27
+- **The vision depicted him wielding the Observer’s own override protocols** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w10occ61
+- **but tempered with mortal understanding** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w55occ28
+- **The red nodes were stabilized not by purging** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w10occ62
+- **but by targeted, merciful interventions** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w55occ29
+- **The Pyramid of Order remained** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w10occ63
+- **but with a human face** ×1 (lines 274): bureaucratic_debt/entry_without_standing#w55occ30
+- **the Observer offered** ×1 (lines 276): bureaucratic_debt/entry_without_standing#w20occ170
+- **its tone utterly reasonable** ×1 (lines 276): bureaucratic_debt/entry_without_standing#w265occ24
+- **The vision was seductive** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w10occ64
+- **Geralt saw Ironspire** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w6822occ26
+- **not just surviving** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w51occ30
+- **but thriving eternally** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w55occ31
+- **He saw Oreck’s children growing old in a world without war** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w3138occ31
+- **He saw the cascade failure undone** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w3138occ32
+- **the ledger balanced** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w20occ174
+- **not through blood** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w51occ31
+- **but through perfect, merciful administration** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w55occ32
+- **All he had to do was say yes** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w1071
+- **All he had to do was become the benevolent tyrant** ×1 (lines 278): bureaucratic_debt/entry_without_standing#w1071occ2
+- **The weight of the offer pressed on him** ×1 (lines 280): bureaucratic_debt/entry_without_standing#w10occ65
+- **The Anchor bond throbbed in agreement with the power on offer** ×1 (lines 280): bureaucratic_debt/entry_without_standing#w10occ66
+- **He felt the skeleton of that perfect, silent universe settle around his shoulders like a mantle** ×1 (lines 280): bureaucratic_debt/entry_without_standing#w3138occ33
+- **He opened his mouth** ×1 (lines 282): bureaucratic_debt/entry_without_standing#w3138occ34
+- **Oreck’s voice cut through the static** ×1 (lines 284): bureaucratic_debt/entry_without_standing#w8879occ20
+- **raw and strained from his mental ordeal** ×1 (lines 284): bureaucratic_debt/entry_without_standing#w202occ2
+- **“that we fight so our children don’t have to pick up blades.”** ×1 (lines 284): bureaucratic_debt/entry_without_standing#p6739occ79
+- **Geralt turned** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w6822occ27
+- **Oreck was looking at him** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w8879occ21
+- **his chroniton-flecked eyes holding not judgment** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w136occ43
+- **but a memory** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w55occ33
+- **The memory of a canyon** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w10occ67
+- **of twelve hatchlings** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w38occ81
+- **of a promise made in the dust** ×1 (lines 286): bureaucratic_debt/entry_without_standing#w38occ82
+- **Oreck said** ×1 (lines 288): bureaucratic_debt/entry_without_standing#w8879occ22
+- **gesturing to the perfect projection** ×1 (lines 288): bureaucratic_debt/entry_without_standing#w1480
+- **The vision shattered** ×1 (lines 290): bureaucratic_debt/entry_without_standing#w10occ68
+- **Geralt looked back at the Observer** ×1 (lines 292): bureaucratic_debt/entry_without_standing#w6822occ28
+- **“No.”** ×1 (lines 292): bureaucratic_debt/entry_without_standing#p6739occ82
+- **no trace of disappointment in its tone** ×1 (lines 294): bureaucratic_debt/entry_without_standing#w828occ7
+- **Geralt said** ×1 (lines 296): bureaucratic_debt/entry_without_standing#w6822occ29
+- **feeling the truth of it like a clean, cold knife** ×1 (lines 296): bureaucratic_debt/entry_without_standing#w1790occ2
+- **The Observer’s voice did not rise in anger** ×1 (lines 300): bureaucratic_debt/entry_without_standing#w10occ69
+- **It simply changed state** ×1 (lines 300): bureaucratic_debt/entry_without_standing#w291occ51
+- **DIRECTIVE UPDATED: NEUTRALIZE CORRUPTING VARIABLES. PROTOCOL: JURISDICTIONAL ENFORCEMENT.** ×1 (lines 302) [all caps]: bureaucratic_debt/entry_without_standing#w15907
+- **The floor** ×1 (lines 304): bureaucratic_debt/entry_without_standing#w10occ71
+- **a wall** ×1 (lines 304): bureaucratic_debt/entry_without_standing#w27occ134
+- **Gravity** ×1 (lines 304): bureaucratic_debt/entry_without_standing#w10828
+- **a paragraph** ×1 (lines 310): bureaucratic_debt/entry_without_standing#w27occ137
+- **UNREGISTERED ACTOR U-779** ×1 (lines 314) [all caps]: bureaucratic_debt/entry_without_standing#w15779occ2
+- **The lattice** ×2 (lines 316, 348) [variant of the lattice]: bureaucratic_debt/entry_without_standing#w10occ73, bureaucratic_debt/entry_without_standing#w10occ89
+- **The Cortex** ×2 (lines 316, 318) [variant of the Cortex]: bureaucratic_debt/entry_without_standing#w10occ74, bureaucratic_debt/entry_without_standing#w10occ76
+- **a beacon** ×2 (lines 324, 366): bureaucratic_debt/entry_without_standing#w27occ148, bureaucratic_debt/entry_without_standing#w27occ159
+- **The Enforcement Constructs** ×2 (lines 332, 346): bureaucratic_debt/entry_without_standing#w10occ80, bureaucratic_debt/entry_without_standing#w10occ84
+- **the lattice** ×1 (lines 336) [variant of The lattice]: bureaucratic_debt/entry_without_standing#w20occ217
+- **The packet** ×1 (lines 342): bureaucratic_debt/entry_without_standing#w10occ82
+- **The effect** ×1 (lines 344): bureaucratic_debt/entry_without_standing#w10occ83
+- **The shifting chamber** ×1 (lines 346): bureaucratic_debt/entry_without_standing#w10occ85
+- **The Core Adjudication Cortex** ×1 (lines 348): bureaucratic_debt/entry_without_standing#w10occ87
+- **Command protocols** ×1 (lines 352): bureaucratic_debt/entry_without_standing#w3205
+- **Propagation subroutines** ×1 (lines 352): bureaucratic_debt/entry_without_standing#w15950
+- **Observation mode** ×1 (lines 352): bureaucratic_debt/entry_without_standing#w7350
+- **Recording functions** ×1 (lines 352): bureaucratic_debt/entry_without_standing#w6929
+- **victory** ×1 (lines 360): bureaucratic_debt/entry_without_standing#w4309
+- **The cost** ×1 (lines 364): bureaucratic_debt/entry_without_standing#w10occ91
+- **The tracking glyph** ×1 (lines 366): bureaucratic_debt/entry_without_standing#w10occ92
+- **shadows** ×4 (lines 366, 382, 386): bureaucratic_debt/entry_without_standing#w2068, bureaucratic_debt/entry_without_standing#w2068occ2, bureaucratic_debt/entry_without_standing#w2068occ3, bureaucratic_debt/entry_without_standing#w2068occ4
+- **the light** ×2 (lines 366, 384): bureaucratic_debt/entry_without_standing#w20occ229, bureaucratic_debt/entry_without_standing#w20occ245
+- **raw, founding Architect authority** ×1 (lines 370): bureaucratic_debt/entry_without_standing#w202occ4
+- **the Foundational Signature** ×1 (lines 372): bureaucratic_debt/entry_without_standing#w20occ236
+- **SPIRE-9 CORE DIRECTIVE** ×1 (lines 376) [all caps]: bureaucratic_debt/entry_without_standing#w15131occ3
+- **JURISDICTIONAL INTEGRITY** ×1 (lines 376) [all caps]: bureaucratic_debt/entry_without_standing#w15729occ3
+- **NETWORK DECOUPLING PROTOCOL** ×1 (lines 376) [all caps]: bureaucratic_debt/entry_without_standing#w6293occ3
+- **glowing legal code** ×1 (lines 378): bureaucratic_debt/entry_without_standing#w1837occ10
+- **a shadow path** ×1 (lines 382): bureaucratic_debt/entry_without_standing#w27occ170
+- **the beacon** ×1 (lines 384): bureaucratic_debt/entry_without_standing#w20occ246
+- **The white glyph** ×1 (lines 386): bureaucratic_debt/entry_without_standing#w10occ100
+- **the crumbling architecture** ×1 (lines 386): bureaucratic_debt/entry_without_standing#w20occ247
+- **the decoupling spire** ×1 (lines 386): bureaucratic_debt/entry_without_standing#w20occ248
+- **a shimmering fault line** ×1 (lines 388): bureaucratic_debt/entry_without_standing#w27occ173
+- **the Ghost Spire’s retrieval tether** ×1 (lines 394): bureaucratic_debt/entry_without_standing#w20occ257
+- **The cancerous, sickly yellow node** ×1 (lines 396): bureaucratic_debt/entry_without_standing#w10occ101
+- **The cascade risk percentage** ×1 (lines 396): bureaucratic_debt/entry_without_standing#w10occ102
+- **the strange deadness** ×1 (lines 402): bureaucratic_debt/entry_without_standing#w20occ260
+- **the marble scars** ×1 (lines 402): bureaucratic_debt/entry_without_standing#w20occ261
+- **the empty channel** ×1 (lines 402): bureaucratic_debt/entry_without_standing#w20occ262
+- **a wound** ×1 (lines 404): bureaucratic_debt/entry_without_standing#w27occ183
+- **a citadel** ×1 (lines 406): bureaucratic_debt/entry_without_standing#w27occ184
+- **Queen Enheduanna** ×1 (lines 406) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w2978
+- **an automated ping** ×1 (lines 406): bureaucratic_debt/entry_without_standing#w1138occ10
+- **A minor alert** ×1 (lines 406): bureaucratic_debt/entry_without_standing#w233occ27
+- **JURISDICTIONAL AUTHORITY** ×1 (lines 406) [all caps]: bureaucratic_debt/entry_without_standing#w15729occ4
+- **FOUNDATIONAL SIGNATURE** ×1 (lines 406) [all caps]: bureaucratic_debt/entry_without_standing#w15976
+- **The Architect’s ghost** ×1 (lines 410): bureaucratic_debt/entry_without_standing#w10occ105
+- **The revocation signal** ×1 (lines 412): bureaucratic_debt/entry_without_standing#w10occ107
+- **secure bands** ×1 (lines 412): bureaucratic_debt/entry_without_standing#w4509
+- **The Queen** ×1 (lines 412): bureaucratic_debt/entry_without_standing#w10occ108
+- **the infinite dark** ×1 (lines 414): bureaucratic_debt/entry_without_standing#w20occ269
+- **Umbrageous** ×1 (lines 416) [capitalised mid-sentence]: bureaucratic_debt/entry_without_standing#w15267
+- **the Shattered Mind** ×1 (lines 416): bureaucratic_debt/entry_without_standing#w20occ270
+
+## Not found in the cited line (kept for review)
+
+- L6: Void Jump
+- L8: cleaver
+- L18: Geralt
+- L24: Geralt
+- L30: Geralt
+- L32: Geralt
+- L36: Geralt
+- L38: Zar’Vokh
+- L42: Geralt
+- L50: Legal Sentinel
+- L52: Legal Sentinel
+- L58: Geralt
+- L60: Legal Sentinel
+- L64: Legal Sentinel
+- L65: Legal Sentinel
+- L66: Legal Sentinel
+- L68: Legal Sentinel
+- L78: Geralt
+- L94: cleaver
+- L108: glyph
+- L120: voice
+- L124: voice
+- L126: 
+- L134: Core Adjudication Cortex
+- L134: draconic brain matter
+- L138: voice
+- L144: words
+- L148: words
+- L154: voice
+- L198: Kyh
+- L200: Kyh
+- L206: Kyh
+- L214: Luminaire
+- L214: Spire Network
+- L214: Anchor
+- L222: Geralt
+- L224: Spire Network’s creation
+- L226: Anchor
+- L256: “A valid invocation necessitates a procedural review”
+- L258: “It’s stalling”
+- L260: “It’s processing”
+- L260: “It has never been countermanded”
+- L260: “It is evaluating a universe where its authority is not absolute”
+- L260: “This is… unprecedented data.”
+- L266: “The invocation is founded on a technical lapse in bureaucratic continuity”
+- L266: “Acknowledged. However, the functional necessity for centralized, logical oversight remains”
+- L266: “The variable ‘Keeper sentiment’ remains the primary destabilizing vector in the network.”
+- L270: “You carry the Anchor”
+- L270: “You channel the Architect’s residual signature”
+- L270: “You are a unique hybrid: a mortal vessel with foundational authority”
+- L270: “Your intervention, while technically admissible, demonstrates the same emotional bias—prioritizing the appeal of ‘freedom’ over systemic stability.”
+- L276: “Assume the authority you have just revoked”
+- L276: “I will serve as your instrument”
+- L276: “Your moral intuition will guide the ‘why.’”
+- L276: “My flawless logic will execute the ‘how.’”
+- L276: “Together, we can impose a lasting, painless peace”
+- L276: “No more Pyrrhic victories.”
+- L276: “No more sacrificial stands.”
+- L276: “Efficient, permanent stability.”
+- L284: “You once told me”
+- L288: “That world you’re seeing”
+- L288: “that’s not a world where they don’t need blades”
+- L288: “That’s a world where you’ve taken all the blades away and told them it’s for their own good”
+- L288: “That’s not a garden, brother”
+- L288: “That’s a… a very pretty cage.”
+- L294: “Clarify”
+- L294: “You reject maximum efficiency and minimum suffering in favor of continued chaotic volatility”
+- L294: “Explain the logical basis for this preference.”
+- L296: “There is none”
+- L296: “That’s the point”
+- L296: “I reject your offer”
+- L296: “I revoke your authority”
+- L296: “Not because I have a better system”
+- L296: “but because the right to choose—even to choose poorly—isn’t yours to take.”
+- L298: “Then you are not an administrator”
+- L298: “You are an error”
+- L298: “And the system is designed to correct errors.”
+- L314: a tracking glyph
+- L314: a shadow
+- L320: a cleaver
+- L322: a diversion
+- L324: a tracking glyph
+- L326: a judge
+- L328: The Observer’s attention
+- L330: the lattice
+- L334: the physical act
+- L340: a command packet
+- L362: 
+- L368: a cleaver
+- L368: his hands
+- L380: the light
+- L394: the temporary safety
+- L396: the network map
+- L398: the network’s immune response
+- L402: the light-cast shadow
+- L408: the Architect’s ghost
+- L408: the Anchor
+- L410: the Anchor
+- L412: the dead language
+- L414: the tomb of Zar’Vokh
+- L416: the spire
+- L418: the spire
+- L418: the mission

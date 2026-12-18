@@ -1,0 +1,522 @@
+---
+chapter_number: '046'
+chapter: the_vigil_of_the_anchor/not_like_this
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/046_not_like_this.md
+source_sha256: 4c20b8ae95dfe72d883cc8bbabb0559769acb277d8e0d02cd1ddec02808d6608
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/not_like_this
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Hub Needle** ×3 (lines 7, 13, 27) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w13950, the_vigil_of_the_anchor/not_like_this#w13950occ2, the_vigil_of_the_anchor/not_like_this#w13950occ3
+- **collapse** ×3 (lines 7, 141, 420): the_vigil_of_the_anchor/not_like_this#w2479, the_vigil_of_the_anchor/not_like_this#w2479occ2, the_vigil_of_the_anchor/not_like_this#w2479occ3
+- **souls** ×4 (lines 7, 13, 269, 428): the_vigil_of_the_anchor/not_like_this#w12335, the_vigil_of_the_anchor/not_like_this#w12335occ2, the_vigil_of_the_anchor/not_like_this#w12335occ3, the_vigil_of_the_anchor/not_like_this#w12335occ4
+- **dust** ×3 (lines 7, 209, 315): the_vigil_of_the_anchor/not_like_this#w2508, the_vigil_of_the_anchor/not_like_this#w2508occ2, the_vigil_of_the_anchor/not_like_this#w2508occ3
+- **the Legion** ×8 (lines 7, 25, 113, 121, 155, 269, 311, 374) [also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/not_like_this#w20occ7, the_vigil_of_the_anchor/not_like_this#w20occ16, the_vigil_of_the_anchor/not_like_this#w20occ101, the_vigil_of_the_anchor/not_like_this#w20occ105, the_vigil_of_the_anchor/not_like_this#w20occ148, the_vigil_of_the_anchor/not_like_this#w20occ223 …
+- **Legion** ×11 (lines 7, 25, 113, 121, 127, 155, 219, 257, 269, 311, 374) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/not_like_this#w10923, the_vigil_of_the_anchor/not_like_this#w10923occ2, the_vigil_of_the_anchor/not_like_this#w10923occ3, the_vigil_of_the_anchor/not_like_this#w10923occ4, the_vigil_of_the_anchor/not_like_this#w10923occ5, the_vigil_of_the_anchor/not_like_this#w10923occ6 …
+- **left** ×7 (lines 7, 9, 49, 133, 171, 183, 321): the_vigil_of_the_anchor/not_like_this#w1064, the_vigil_of_the_anchor/not_like_this#w1064occ2, the_vigil_of_the_anchor/not_like_this#w1064occ3, the_vigil_of_the_anchor/not_like_this#w1064occ4, the_vigil_of_the_anchor/not_like_this#w1064occ5, the_vigil_of_the_anchor/not_like_this#w1064occ6 …
+- **Geralt** ×54 (lines 9, 13, 21, 29, 35, 41, 57, 61, 79, 83, 89, 95, 101, 113, 123, 133, 141, 143, 157, 159, 163, 183, 189, 203, 205, 209, 215, 231, 243, 245, 251, 269, 273, 279, 301, 303, 315, 319, 331, 335, 339, 343, 345, 353, 362, 366, 386, 392, 396, 400, 422, 428) [capitalised mid-sentence, also a Codex name: character Geralt]: the_vigil_of_the_anchor/not_like_this#w6822, the_vigil_of_the_anchor/not_like_this#w6822occ2, the_vigil_of_the_anchor/not_like_this#w6822occ3, the_vigil_of_the_anchor/not_like_this#w6822occ4, the_vigil_of_the_anchor/not_like_this#w6822occ5, the_vigil_of_the_anchor/not_like_this#w6822occ6 …
+- **the dragon armor** ×5 (lines 9, 133, 159, 173, 183) [variant of The dragon armor]: the_vigil_of_the_anchor/not_like_this#w20occ8, the_vigil_of_the_anchor/not_like_this#w20occ119, the_vigil_of_the_anchor/not_like_this#w20occ151, the_vigil_of_the_anchor/not_like_this#w20occ163, the_vigil_of_the_anchor/not_like_this#w20occ167
+- **dragon armor** ×7 (lines 9, 41, 113, 133, 159, 173, 183): the_vigil_of_the_anchor/not_like_this#w9129, the_vigil_of_the_anchor/not_like_this#w9129occ2, the_vigil_of_the_anchor/not_like_this#w9129occ3, the_vigil_of_the_anchor/not_like_this#w9129occ4, the_vigil_of_the_anchor/not_like_this#w9129occ5, the_vigil_of_the_anchor/not_like_this#w9129occ6 …
+- **armor** ×18 (lines 9, 21, 41, 95, 113, 133, 139, 141, 159, 173, 183, 191, 213, 275, 353, 366): the_vigil_of_the_anchor/not_like_this#w7457, the_vigil_of_the_anchor/not_like_this#w7457occ2, the_vigil_of_the_anchor/not_like_this#w7457occ3, the_vigil_of_the_anchor/not_like_this#w7457occ4, the_vigil_of_the_anchor/not_like_this#w7457occ5, the_vigil_of_the_anchor/not_like_this#w7457occ6 …
+- **breastplate** ×4 (lines 9, 41, 175, 189): the_vigil_of_the_anchor/not_like_this#w10759, the_vigil_of_the_anchor/not_like_this#w10759occ2, the_vigil_of_the_anchor/not_like_this#w10759occ3, the_vigil_of_the_anchor/not_like_this#w10759occ4
+- **energy** ×17 (lines 9, 23, 25, 63, 81, 121, 151, 155, 197, 205, 235, 271, 382, 402, 406): the_vigil_of_the_anchor/not_like_this#w375, the_vigil_of_the_anchor/not_like_this#w375occ2, the_vigil_of_the_anchor/not_like_this#w375occ3, the_vigil_of_the_anchor/not_like_this#w375occ5, the_vigil_of_the_anchor/not_like_this#w375occ6, the_vigil_of_the_anchor/not_like_this#w375occ7 …
+- **fire** ×7 (lines 9, 77, 127, 131, 133, 139, 386): the_vigil_of_the_anchor/not_like_this#w3135, the_vigil_of_the_anchor/not_like_this#w3135occ2, the_vigil_of_the_anchor/not_like_this#w3135occ3, the_vigil_of_the_anchor/not_like_this#w3135occ4, the_vigil_of_the_anchor/not_like_this#w3135occ5, the_vigil_of_the_anchor/not_like_this#w3135occ6 …
+- **vestigial** ×2 (lines 9, 193): the_vigil_of_the_anchor/not_like_this#w4536, the_vigil_of_the_anchor/not_like_this#w4536occ4
+- **wing** ×7 (lines 9, 167, 231, 233, 235, 315, 372): the_vigil_of_the_anchor/not_like_this#w3184, the_vigil_of_the_anchor/not_like_this#w3184occ2, the_vigil_of_the_anchor/not_like_this#w3184occ3, the_vigil_of_the_anchor/not_like_this#w3184occ4, the_vigil_of_the_anchor/not_like_this#w3184occ5, the_vigil_of_the_anchor/not_like_this#w3184occ6 …
+- **Mika** ×32 (lines 9, 19, 33, 35, 37, 51, 55, 61, 67, 75, 85, 91, 101, 137, 141, 147, 165, 251, 261, 273, 311, 319, 321, 345, 353, 356, 370, 386, 392, 396, 402, 432) [capitalised mid-sentence, also a Codex name: character Mika]: the_vigil_of_the_anchor/not_like_this#w7362, the_vigil_of_the_anchor/not_like_this#w7362occ2, the_vigil_of_the_anchor/not_like_this#w7362occ3, the_vigil_of_the_anchor/not_like_this#w7362occ4, the_vigil_of_the_anchor/not_like_this#w7362occ5, the_vigil_of_the_anchor/not_like_this#w7362occ6 …
+- **sun** ×5 (lines 9, 41, 119, 382, 426): the_vigil_of_the_anchor/not_like_this#w797, the_vigil_of_the_anchor/not_like_this#w797occ2, the_vigil_of_the_anchor/not_like_this#w797occ3, the_vigil_of_the_anchor/not_like_this#w797occ4, the_vigil_of_the_anchor/not_like_this#w797occ5
+- **blood** ×4 (lines 9, 131, 187, 273): the_vigil_of_the_anchor/not_like_this#w3611, the_vigil_of_the_anchor/not_like_this#w3611occ2, the_vigil_of_the_anchor/not_like_this#w3611occ3, the_vigil_of_the_anchor/not_like_this#w3611occ4
+- **voice** ×15 (lines 11, 33, 73, 95, 123, 175, 187, 225, 275, 293, 325, 345, 364, 378, 400): the_vigil_of_the_anchor/not_like_this#w1472, the_vigil_of_the_anchor/not_like_this#w1472occ2, the_vigil_of_the_anchor/not_like_this#w1472occ3, the_vigil_of_the_anchor/not_like_this#w1472occ4, the_vigil_of_the_anchor/not_like_this#w1472occ5, the_vigil_of_the_anchor/not_like_this#w1472occ6 …
+- **Nibiru’s Grasp** ×5 (lines 13, 53, 129, 259, 424): the_vigil_of_the_anchor/not_like_this#w4120, the_vigil_of_the_anchor/not_like_this#w4120occ2, the_vigil_of_the_anchor/not_like_this#w4120occ3, the_vigil_of_the_anchor/not_like_this#w4120occ4, the_vigil_of_the_anchor/not_like_this#w4120occ7
+- **chains** ×4 (lines 13, 21, 107, 386): the_vigil_of_the_anchor/not_like_this#w427, the_vigil_of_the_anchor/not_like_this#w427occ2, the_vigil_of_the_anchor/not_like_this#w427occ3, the_vigil_of_the_anchor/not_like_this#w427occ4
+- **shattered** ×6 (lines 19, 121, 135, 269, 315, 408): the_vigil_of_the_anchor/not_like_this#w307, the_vigil_of_the_anchor/not_like_this#w307occ2, the_vigil_of_the_anchor/not_like_this#w307occ3, the_vigil_of_the_anchor/not_like_this#w307occ4, the_vigil_of_the_anchor/not_like_this#w307occ5, the_vigil_of_the_anchor/not_like_this#w307occ6
+- **Anunnaki drone** ×1 (lines 19): the_vigil_of_the_anchor/not_like_this#w2976
+- **over** ×12 (lines 19, 61, 81, 107, 159, 191, 233, 245, 257, 319, 426): the_vigil_of_the_anchor/not_like_this#w490, the_vigil_of_the_anchor/not_like_this#w490occ2, the_vigil_of_the_anchor/not_like_this#w490occ3, the_vigil_of_the_anchor/not_like_this#w490occ4, the_vigil_of_the_anchor/not_like_this#w490occ5, the_vigil_of_the_anchor/not_like_this#w490occ6 …
+- **hand** ×5 (lines 19, 107, 291, 382, 412): the_vigil_of_the_anchor/not_like_this#w1919, the_vigil_of_the_anchor/not_like_this#w1919occ2, the_vigil_of_the_anchor/not_like_this#w1919occ3, the_vigil_of_the_anchor/not_like_this#w1919occ4, the_vigil_of_the_anchor/not_like_this#w1919occ5
+- **exhausted** ×2 (lines 19, 422): the_vigil_of_the_anchor/not_like_this#w5187, the_vigil_of_the_anchor/not_like_this#w5187occ2
+- **The Five** ×2 (lines 19, 386): the_vigil_of_the_anchor/not_like_this#w10occ4, the_vigil_of_the_anchor/not_like_this#w10occ103
+- **scales** ×6 (lines 21, 159, 189, 191, 279, 430): the_vigil_of_the_anchor/not_like_this#w3225, the_vigil_of_the_anchor/not_like_this#w3225occ2, the_vigil_of_the_anchor/not_like_this#w3225occ3, the_vigil_of_the_anchor/not_like_this#w3225occ4, the_vigil_of_the_anchor/not_like_this#w3225occ5, the_vigil_of_the_anchor/not_like_this#w3225occ6
+- **mission** ×2 (lines 21, 426): the_vigil_of_the_anchor/not_like_this#w1106, the_vigil_of_the_anchor/not_like_this#w1106occ2
+- **promise** ×4 (lines 23, 41, 430, 432): the_vigil_of_the_anchor/not_like_this#w2467, the_vigil_of_the_anchor/not_like_this#w2467occ2, the_vigil_of_the_anchor/not_like_this#w2467occ3, the_vigil_of_the_anchor/not_like_this#w2467occ4
+- **free** ×4 (lines 23, 247, 392, 428): the_vigil_of_the_anchor/not_like_this#w3903, the_vigil_of_the_anchor/not_like_this#w3903occ2, the_vigil_of_the_anchor/not_like_this#w3903occ3, the_vigil_of_the_anchor/not_like_this#w3903occ5
+- **Weapons** ×2 (lines 25, 113): the_vigil_of_the_anchor/not_like_this#w3589, the_vigil_of_the_anchor/not_like_this#w3589occ2
+- **rations** ×1 (lines 25): the_vigil_of_the_anchor/not_like_this#w11199
+- **Medics** ×1 (lines 25): the_vigil_of_the_anchor/not_like_this#w14474
+- **boy** ×3 (lines 27, 31, 35): the_vigil_of_the_anchor/not_like_this#w14130, the_vigil_of_the_anchor/not_like_this#w14130occ2, the_vigil_of_the_anchor/not_like_this#w14130occ3
+- **order** ×5 (lines 41, 360, 366, 386, 418): the_vigil_of_the_anchor/not_like_this#w3229, the_vigil_of_the_anchor/not_like_this#w3229occ2, the_vigil_of_the_anchor/not_like_this#w3229occ3, the_vigil_of_the_anchor/not_like_this#w3229occ4, the_vigil_of_the_anchor/not_like_this#w3229occ5
+- **The dragon armor** ×2 (lines 41, 113) [variant of the dragon armor]: the_vigil_of_the_anchor/not_like_this#w10occ12, the_vigil_of_the_anchor/not_like_this#w10occ21
+- **dusk** ×2 (lines 41, 119): the_vigil_of_the_anchor/not_like_this#w5256, the_vigil_of_the_anchor/not_like_this#w5256occ2
+- **pylon** ×1 (lines 49): the_vigil_of_the_anchor/not_like_this#w14478
+- **the compound** ×8 (lines 51, 57, 119, 145, 149, 259, 269) [variant of The compound]: the_vigil_of_the_anchor/not_like_this#w20occ35, the_vigil_of_the_anchor/not_like_this#w20occ43, the_vigil_of_the_anchor/not_like_this#w20occ104, the_vigil_of_the_anchor/not_like_this#w20occ137, the_vigil_of_the_anchor/not_like_this#w20occ142, the_vigil_of_the_anchor/not_like_this#w20occ145 …
+- **compound** ×10 (lines 51, 57, 119, 131, 145, 149, 259, 269, 283): the_vigil_of_the_anchor/not_like_this#w6541, the_vigil_of_the_anchor/not_like_this#w6541occ2, the_vigil_of_the_anchor/not_like_this#w6541occ3, the_vigil_of_the_anchor/not_like_this#w6541occ4, the_vigil_of_the_anchor/not_like_this#w6541occ5, the_vigil_of_the_anchor/not_like_this#w6541occ6 …
+- **magnoculars** ×2 (lines 51, 57): the_vigil_of_the_anchor/not_like_this#w14479, the_vigil_of_the_anchor/not_like_this#w14479occ2
+- **fortress** ×1 (lines 53): the_vigil_of_the_anchor/not_like_this#w12526
+- **red stone** ×1 (lines 53): the_vigil_of_the_anchor/not_like_this#w794
+- **energy lattice** ×1 (lines 53): the_vigil_of_the_anchor/not_like_this#w375occ4
+- **Gun emplacements** ×1 (lines 53): the_vigil_of_the_anchor/not_like_this#w14484
+- **central tower** ×5 (lines 53, 65, 131, 271, 420): the_vigil_of_the_anchor/not_like_this#w2636, the_vigil_of_the_anchor/not_like_this#w2636occ2, the_vigil_of_the_anchor/not_like_this#w2636occ3, the_vigil_of_the_anchor/not_like_this#w2636occ6, the_vigil_of_the_anchor/not_like_this#w2636occ7
+- **dish** ×3 (lines 53, 149, 271): the_vigil_of_the_anchor/not_like_this#w14486, the_vigil_of_the_anchor/not_like_this#w14486occ2, the_vigil_of_the_anchor/not_like_this#w14486occ3
+- **combat drones** ×2 (lines 53, 131): the_vigil_of_the_anchor/not_like_this#w3380, the_vigil_of_the_anchor/not_like_this#w3380occ2
+- **drones** ×7 (lines 53, 59, 131, 143, 149, 163, 271): the_vigil_of_the_anchor/not_like_this#w14487, the_vigil_of_the_anchor/not_like_this#w14487occ2, the_vigil_of_the_anchor/not_like_this#w14487occ3, the_vigil_of_the_anchor/not_like_this#w14487occ4, the_vigil_of_the_anchor/not_like_this#w14487occ5, the_vigil_of_the_anchor/not_like_this#w14487occ6 …
+- **repulsors** ×1 (lines 53): the_vigil_of_the_anchor/not_like_this#w14488
+- **time** ×5 (lines 55, 171, 299, 307, 349): the_vigil_of_the_anchor/not_like_this#w328, the_vigil_of_the_anchor/not_like_this#w328occ2, the_vigil_of_the_anchor/not_like_this#w328occ3, the_vigil_of_the_anchor/not_like_this#w328occ4, the_vigil_of_the_anchor/not_like_this#w328occ5
+- **Kress** ×10 (lines 55, 61, 65, 73, 99, 139, 153, 225, 281, 317) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w11192, the_vigil_of_the_anchor/not_like_this#w11192occ2, the_vigil_of_the_anchor/not_like_this#w11192occ3, the_vigil_of_the_anchor/not_like_this#w11192occ4, the_vigil_of_the_anchor/not_like_this#w11192occ5, the_vigil_of_the_anchor/not_like_this#w11192occ6 …
+- **slave quarters** ×1 (lines 57): the_vigil_of_the_anchor/not_like_this#w3274
+- **sunken yard** ×1 (lines 57): the_vigil_of_the_anchor/not_like_this#w14490
+- **center** ×3 (lines 57, 183, 223): the_vigil_of_the_anchor/not_like_this#w2070, the_vigil_of_the_anchor/not_like_this#w2070occ2, the_vigil_of_the_anchor/not_like_this#w2070occ3
+- **high walls** ×1 (lines 57): the_vigil_of_the_anchor/not_like_this#w2758
+- **command huddle** ×1 (lines 61): the_vigil_of_the_anchor/not_like_this#w892
+- **squad leaders** ×1 (lines 61) [also a Codex name: character twenty-five squad leaders]: the_vigil_of_the_anchor/not_like_this#w9981
+- **wind** ×3 (lines 61, 197, 239): the_vigil_of_the_anchor/not_like_this#w579, the_vigil_of_the_anchor/not_like_this#w579occ2, the_vigil_of_the_anchor/not_like_this#w579occ3
+- **leader** ×3 (lines 63, 169, 392): the_vigil_of_the_anchor/not_like_this#w3430, the_vigil_of_the_anchor/not_like_this#w3430occ2, the_vigil_of_the_anchor/not_like_this#w3430occ3
+- **Grenn** ×5 (lines 63, 71, 319, 321, 370) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w14305, the_vigil_of_the_anchor/not_like_this#w14305occ2, the_vigil_of_the_anchor/not_like_this#w14305occ3, the_vigil_of_the_anchor/not_like_this#w14305occ4, the_vigil_of_the_anchor/not_like_this#w14305occ5
+- **the central tower** ×3 (lines 65, 131, 271): the_vigil_of_the_anchor/not_like_this#w20occ52, the_vigil_of_the_anchor/not_like_this#w20occ117, the_vigil_of_the_anchor/not_like_this#w20occ228
+- **map** ×2 (lines 65, 77): the_vigil_of_the_anchor/not_like_this#w4589, the_vigil_of_the_anchor/not_like_this#w4589occ2
+- **chaos** ×7 (lines 67, 149, 259, 271, 351, 374) [variant of Chaos]: the_vigil_of_the_anchor/not_like_this#w67, the_vigil_of_the_anchor/not_like_this#w67occ2, the_vigil_of_the_anchor/not_like_this#w67occ3, the_vigil_of_the_anchor/not_like_this#w67occ4, the_vigil_of_the_anchor/not_like_this#w67occ5, the_vigil_of_the_anchor/not_like_this#w67occ6 …
+- **slave** ×6 (lines 67, 81, 147, 331, 349, 372): the_vigil_of_the_anchor/not_like_this#w3274occ2, the_vigil_of_the_anchor/not_like_this#w3274occ3, the_vigil_of_the_anchor/not_like_this#w3274occ4, the_vigil_of_the_anchor/not_like_this#w3274occ5, the_vigil_of_the_anchor/not_like_this#w3274occ6, the_vigil_of_the_anchor/not_like_this#w3274occ7
+- **the diversion** ×4 (lines 75, 89, 99, 141): the_vigil_of_the_anchor/not_like_this#w20occ57, the_vigil_of_the_anchor/not_like_this#w20occ79, the_vigil_of_the_anchor/not_like_this#w20occ91, the_vigil_of_the_anchor/not_like_this#w20occ131
+- **the main gate** ×3 (lines 77, 121, 245): the_vigil_of_the_anchor/not_like_this#w20occ59, the_vigil_of_the_anchor/not_like_this#w20occ106, the_vigil_of_the_anchor/not_like_this#w20occ206
+- **main gate** ×5 (lines 77, 121, 151, 245, 257): the_vigil_of_the_anchor/not_like_this#w7435, the_vigil_of_the_anchor/not_like_this#w7435occ3, the_vigil_of_the_anchor/not_like_this#w7435occ4, the_vigil_of_the_anchor/not_like_this#w7435occ5, the_vigil_of_the_anchor/not_like_this#w7435occ6
+- **everything we have that’s loud and flashy** ×1 (lines 77): the_vigil_of_the_anchor/not_like_this#w649
+- **Every charge** ×1 (lines 77): the_vigil_of_the_anchor/not_like_this#w1797
+- **every bit of ranged fire** ×1 (lines 77): the_vigil_of_the_anchor/not_like_this#w1116
+- **all our remaining heavy weapons** ×1 (lines 77): the_vigil_of_the_anchor/not_like_this#w148
+- **furious** ×4 (lines 77, 125, 173, 269): the_vigil_of_the_anchor/not_like_this#w11946, the_vigil_of_the_anchor/not_like_this#w11946occ2, the_vigil_of_the_anchor/not_like_this#w11946occ3, the_vigil_of_the_anchor/not_like_this#w11946occ4
+- **the main force** ×1 (lines 81): the_vigil_of_the_anchor/not_like_this#w20occ62
+- **the northern wall** ×3 (lines 81, 137, 147): the_vigil_of_the_anchor/not_like_this#w20occ64, the_vigil_of_the_anchor/not_like_this#w20occ124, the_vigil_of_the_anchor/not_like_this#w20occ139
+- **northern wall** ×3 (lines 81, 137, 147): the_vigil_of_the_anchor/not_like_this#w958, the_vigil_of_the_anchor/not_like_this#w958occ2, the_vigil_of_the_anchor/not_like_this#w958occ3
+- **the slaves** ×3 (lines 81, 107, 281): the_vigil_of_the_anchor/not_like_this#w20occ74, the_vigil_of_the_anchor/not_like_this#w20occ97, the_vigil_of_the_anchor/not_like_this#w20occ235
+- **The team in the conduit** ×1 (lines 83): the_vigil_of_the_anchor/not_like_this#w10occ18
+- **the calculus of their war** ×1 (lines 87): the_vigil_of_the_anchor/not_like_this#w20occ77
+- **war** ×3 (lines 87, 309, 386): the_vigil_of_the_anchor/not_like_this#w4695, the_vigil_of_the_anchor/not_like_this#w4695occ2, the_vigil_of_the_anchor/not_like_this#w4695occ3
+- **real** ×3 (lines 91, 197, 209): the_vigil_of_the_anchor/not_like_this#w2053, the_vigil_of_the_anchor/not_like_this#w2053occ2, the_vigil_of_the_anchor/not_like_this#w2053occ3
+- **right** ×5 (lines 95, 97, 169, 183, 321): the_vigil_of_the_anchor/not_like_this#w943, the_vigil_of_the_anchor/not_like_this#w943occ2, the_vigil_of_the_anchor/not_like_this#w943occ3, the_vigil_of_the_anchor/not_like_this#w943occ4, the_vigil_of_the_anchor/not_like_this#w943occ5
+- **choice** ×5 (lines 95, 339, 374, 402): the_vigil_of_the_anchor/not_like_this#w294, the_vigil_of_the_anchor/not_like_this#w294occ2, the_vigil_of_the_anchor/not_like_this#w294occ3, the_vigil_of_the_anchor/not_like_this#w294occ4, the_vigil_of_the_anchor/not_like_this#w294occ5
+- **Thirty-seven seconds** ×2 (lines 101, 137): the_vigil_of_the_anchor/not_like_this#w6138, the_vigil_of_the_anchor/not_like_this#w6138occ2
+- **quiet valley** ×3 (lines 109, 386, 432): the_vigil_of_the_anchor/not_like_this#w1783occ2, the_vigil_of_the_anchor/not_like_this#w1783occ5, the_vigil_of_the_anchor/not_like_this#w1783occ6
+- **valley** ×4 (lines 109, 165, 386, 432): the_vigil_of_the_anchor/not_like_this#w2643, the_vigil_of_the_anchor/not_like_this#w2643occ2, the_vigil_of_the_anchor/not_like_this#w2643occ3, the_vigil_of_the_anchor/not_like_this#w2643occ4
+- **Letters to no one** ×1 (lines 113): the_vigil_of_the_anchor/not_like_this#w14507
+- **roar** ×3 (lines 119, 187, 239): the_vigil_of_the_anchor/not_like_this#w4626, the_vigil_of_the_anchor/not_like_this#w4626occ2, the_vigil_of_the_anchor/not_like_this#w4626occ3
+- **Every remaining explosive charge** ×1 (lines 121): the_vigil_of_the_anchor/not_like_this#w1797occ2
+- **every rocket** ×1 (lines 121): the_vigil_of_the_anchor/not_like_this#w1116occ2
+- **every concentrated energy blast** ×1 (lines 121): the_vigil_of_the_anchor/not_like_this#w1116occ3
+- **flickered violently** ×2 (lines 121, 376): the_vigil_of_the_anchor/not_like_this#w2048, the_vigil_of_the_anchor/not_like_this#w2048occ4
+- **world** ×7 (lines 121, 133, 181, 203, 215, 287, 329): the_vigil_of_the_anchor/not_like_this#w510, the_vigil_of_the_anchor/not_like_this#w510occ2, the_vigil_of_the_anchor/not_like_this#w510occ3, the_vigil_of_the_anchor/not_like_this#w510occ4, the_vigil_of_the_anchor/not_like_this#w510occ5, the_vigil_of_the_anchor/not_like_this#w510occ6 …
+- **bellowed** ×2 (lines 123, 422): the_vigil_of_the_anchor/not_like_this#w4668, the_vigil_of_the_anchor/not_like_this#w4668occ2
+- **ragged** ×4 (lines 125, 239, 247, 428): the_vigil_of_the_anchor/not_like_this#w11043, the_vigil_of_the_anchor/not_like_this#w11043occ2, the_vigil_of_the_anchor/not_like_this#w11043occ3, the_vigil_of_the_anchor/not_like_this#w11043occ4
+- **The defenders** ×2 (lines 127, 259): the_vigil_of_the_anchor/not_like_this#w10occ24, the_vigil_of_the_anchor/not_like_this#w10occ71
+- **the parapets** ×1 (lines 127): the_vigil_of_the_anchor/not_like_this#w20occ114
+- **The compound** ×2 (lines 131, 283) [variant of the compound]: the_vigil_of_the_anchor/not_like_this#w10occ26, the_vigil_of_the_anchor/not_like_this#w10occ74
+- **Blaster turrets** ×1 (lines 131): the_vigil_of_the_anchor/not_like_this#w14516
+- **Mines** ×1 (lines 131): the_vigil_of_the_anchor/not_like_this#w14519
+- **noise** ×3 (lines 133, 378): the_vigil_of_the_anchor/not_like_this#w1153, the_vigil_of_the_anchor/not_like_this#w1153occ2, the_vigil_of_the_anchor/not_like_this#w1153occ3
+- **energy staff** ×2 (lines 133, 372): the_vigil_of_the_anchor/not_like_this#w375occ9, the_vigil_of_the_anchor/not_like_this#w375occ21
+- **light** ×9 (lines 133, 155, 181, 197, 287, 309, 418, 428): the_vigil_of_the_anchor/not_like_this#w1136, the_vigil_of_the_anchor/not_like_this#w1136occ2, the_vigil_of_the_anchor/not_like_this#w1136occ3, the_vigil_of_the_anchor/not_like_this#w1136occ4, the_vigil_of_the_anchor/not_like_this#w1136occ5, the_vigil_of_the_anchor/not_like_this#w1136occ6 …
+- **low** ×3 (lines 135, 205, 249): the_vigil_of_the_anchor/not_like_this#w1365, the_vigil_of_the_anchor/not_like_this#w1365occ2, the_vigil_of_the_anchor/not_like_this#w1365occ3
+- **Legionnaires** ×5 (lines 135, 159, 239, 297, 428) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w12416, the_vigil_of_the_anchor/not_like_this#w12416occ2, the_vigil_of_the_anchor/not_like_this#w12416occ3, the_vigil_of_the_anchor/not_like_this#w12416occ4, the_vigil_of_the_anchor/not_like_this#w12416occ5
+- **shock troops** ×6 (lines 139, 141, 149, 151, 161, 219): the_vigil_of_the_anchor/not_like_this#w482, the_vigil_of_the_anchor/not_like_this#w482occ2, the_vigil_of_the_anchor/not_like_this#w482occ3, the_vigil_of_the_anchor/not_like_this#w482occ4, the_vigil_of_the_anchor/not_like_this#w482occ6, the_vigil_of_the_anchor/not_like_this#w482occ7
+- **secondary ridge** ×2 (lines 141, 145): the_vigil_of_the_anchor/not_like_this#w3988, the_vigil_of_the_anchor/not_like_this#w3988occ2
+- **vestigial wings** ×1 (lines 143): the_vigil_of_the_anchor/not_like_this#w4536occ2
+- **wings** ×21 (lines 143, 193, 197, 205, 209, 215, 219, 223, 229, 233, 235, 245, 253, 257, 269, 273, 301, 319, 356, 430): the_vigil_of_the_anchor/not_like_this#w4537, the_vigil_of_the_anchor/not_like_this#w4537occ2, the_vigil_of_the_anchor/not_like_this#w4537occ3, the_vigil_of_the_anchor/not_like_this#w4537occ4, the_vigil_of_the_anchor/not_like_this#w4537occ5, the_vigil_of_the_anchor/not_like_this#w4537occ6 …
+- **small explosion** ×1 (lines 147): the_vigil_of_the_anchor/not_like_this#w1634occ2
+- **inner yard wall** ×1 (lines 147): the_vigil_of_the_anchor/not_like_this#w5954occ2
+- **central tower dish** ×1 (lines 149): the_vigil_of_the_anchor/not_like_this#w2636occ4
+- **siren** ×1 (lines 149): the_vigil_of_the_anchor/not_like_this#w14533
+- **phalanx** ×2 (lines 151, 223): the_vigil_of_the_anchor/not_like_this#w14217, the_vigil_of_the_anchor/not_like_this#w14217occ2
+- **gleaming, golden automata** ×1 (lines 151): the_vigil_of_the_anchor/not_like_this#w7564
+- **automata** ×8 (lines 151, 155, 161, 169, 219, 223, 229): the_vigil_of_the_anchor/not_like_this#w14536, the_vigil_of_the_anchor/not_like_this#w14536occ2, the_vigil_of_the_anchor/not_like_this#w14536occ3, the_vigil_of_the_anchor/not_like_this#w14536occ4, the_vigil_of_the_anchor/not_like_this#w14536occ5, the_vigil_of_the_anchor/not_like_this#w14536occ6 …
+- **tall** ×1 (lines 151): the_vigil_of_the_anchor/not_like_this#w468
+- **faceless** ×2 (lines 151, 211): the_vigil_of_the_anchor/not_like_this#w14537, the_vigil_of_the_anchor/not_like_this#w14537occ2
+- **staves** ×3 (lines 151, 155, 229): the_vigil_of_the_anchor/not_like_this#w14538, the_vigil_of_the_anchor/not_like_this#w14538occ2, the_vigil_of_the_anchor/not_like_this#w14538occ3
+- **containment energy** ×1 (lines 151): the_vigil_of_the_anchor/not_like_this#w3056
+- **energy net** ×1 (lines 159): the_vigil_of_the_anchor/not_like_this#w375occ12
+- **vision** ×2 (lines 159, 386): the_vigil_of_the_anchor/not_like_this#w2717, the_vigil_of_the_anchor/not_like_this#w2717occ2
+- **clean-up shots** ×1 (lines 163): the_vigil_of_the_anchor/not_like_this#w4719
+- **mind** ×6 (lines 165, 249, 253, 297, 386, 392): the_vigil_of_the_anchor/not_like_this#w1750, the_vigil_of_the_anchor/not_like_this#w1750occ2, the_vigil_of_the_anchor/not_like_this#w1750occ3, the_vigil_of_the_anchor/not_like_this#w1750occ4, the_vigil_of_the_anchor/not_like_this#w1750occ5, the_vigil_of_the_anchor/not_like_this#w1750occ6
+- **energy bolt** ×1 (lines 167): the_vigil_of_the_anchor/not_like_this#w375occ13
+- **vestigial wing-nub** ×1 (lines 167): the_vigil_of_the_anchor/not_like_this#w4536occ3
+- **shoulder** ×3 (lines 167, 209, 315): the_vigil_of_the_anchor/not_like_this#w3469, the_vigil_of_the_anchor/not_like_this#w3469occ2, the_vigil_of_the_anchor/not_like_this#w3469occ3
+- **blasts** ×5 (lines 173, 183, 199, 205, 313): the_vigil_of_the_anchor/not_like_this#w12802, the_vigil_of_the_anchor/not_like_this#w12802occ2, the_vigil_of_the_anchor/not_like_this#w12802occ3, the_vigil_of_the_anchor/not_like_this#w12802occ4, the_vigil_of_the_anchor/not_like_this#w12802occ5
+- **something ancient** ×1 (lines 173): the_vigil_of_the_anchor/not_like_this#w128occ3
+- **proud** ×1 (lines 173): the_vigil_of_the_anchor/not_like_this#w4609
+- **NOT. LIKE. THIS.** ×2 (lines 177, 185) [all caps]: the_vigil_of_the_anchor/not_like_this#w8313, the_vigil_of_the_anchor/not_like_this#w8313occ2
+- **ACT 4: THE EVOLUTION** ×1 (lines 179) [all caps]: the_vigil_of_the_anchor/not_like_this#w13674occ4
+- **The world** ×3 (lines 181, 203, 329): the_vigil_of_the_anchor/not_like_this#w10occ48, the_vigil_of_the_anchor/not_like_this#w10occ52, the_vigil_of_the_anchor/not_like_this#w10occ83
+- **fury** ×2 (lines 181, 259): the_vigil_of_the_anchor/not_like_this#w4809, the_vigil_of_the_anchor/not_like_this#w4809occ2
+- **energy blasts** ×2 (lines 183, 199): the_vigil_of_the_anchor/not_like_this#w375occ14, the_vigil_of_the_anchor/not_like_this#w375occ16
+- **kill box** ×1 (lines 183): the_vigil_of_the_anchor/not_like_this#w3884
+- **seismic tremor** ×1 (lines 187): the_vigil_of_the_anchor/not_like_this#w2075
+- **soul** ×1 (lines 187): the_vigil_of_the_anchor/not_like_this#w4523
+- **primal defiance** ×1 (lines 187): the_vigil_of_the_anchor/not_like_this#w6939
+- **bones** ×1 (lines 187): the_vigil_of_the_anchor/not_like_this#w3286
+- **Zaron** ×2 (lines 187, 366) [capitalised mid-sentence, also a Codex name: character Zaron]: the_vigil_of_the_anchor/not_like_this#w8917, the_vigil_of_the_anchor/not_like_this#w8917occ3
+- **dormant scales** ×1 (lines 189): the_vigil_of_the_anchor/not_like_this#w7394occ2
+- **Metallic** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w7562
+- **sapphire-blue scales** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w12341
+- **central core** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w2636occ5
+- **shoulders** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w1391
+- **biceps** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w14552
+- **triceps** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w14553
+- **interlocking plates** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w2210
+- **thighs** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w14554
+- **kneecaps** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w14555
+- **limbs** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w1319
+- **articulated armor** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w670
+- **second skin** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w1449occ4
+- **ancient power** ×1 (lines 191): the_vigil_of_the_anchor/not_like_this#w821occ2
+- **the wings** ×6 (lines 193, 209, 215, 219, 245, 253) [variant of The wings]: the_vigil_of_the_anchor/not_like_this#w20occ169, the_vigil_of_the_anchor/not_like_this#w20occ178, the_vigil_of_the_anchor/not_like_this#w20occ184, the_vigil_of_the_anchor/not_like_this#w20occ189, the_vigil_of_the_anchor/not_like_this#w20occ207, the_vigil_of_the_anchor/not_like_this#w20occ213
+- **itching nubs** ×1 (lines 193): the_vigil_of_the_anchor/not_like_this#w14558
+- **unfurled** ×1 (lines 195): the_vigil_of_the_anchor/not_like_this#w8253
+- **great sails** ×1 (lines 197): the_vigil_of_the_anchor/not_like_this#w261occ2
+- **dragon wings** ×1 (lines 197): the_vigil_of_the_anchor/not_like_this#w9129occ8
+- **CRACK-BOOM-ZZZT!** ×1 (lines 201) [all caps]: the_vigil_of_the_anchor/not_like_this#w14560
+- **white** ×1 (lines 203): the_vigil_of_the_anchor/not_like_this#w2131
+- **protective arc** ×1 (lines 205): the_vigil_of_the_anchor/not_like_this#w6053
+- **The wings** ×3 (lines 205, 223, 233) [variant of the wings]: the_vigil_of_the_anchor/not_like_this#w10occ56, the_vigil_of_the_anchor/not_like_this#w10occ61, the_vigil_of_the_anchor/not_like_this#w10occ64
+- **residual energy** ×1 (lines 205): the_vigil_of_the_anchor/not_like_this#w1261
+- **angry hum** ×1 (lines 205): the_vigil_of_the_anchor/not_like_this#w11314
+- **Silence** ×1 (lines 207): the_vigil_of_the_anchor/not_like_this#w663
+- **heartbeat** ×1 (lines 207): the_vigil_of_the_anchor/not_like_this#w1450
+- **elbow** ×2 (lines 209): the_vigil_of_the_anchor/not_like_this#w12453, the_vigil_of_the_anchor/not_like_this#w12453occ2
+- **coughing** ×1 (lines 209): the_vigil_of_the_anchor/not_like_this#w1357
+- **Move** ×1 (lines 213): the_vigil_of_the_anchor/not_like_this#w7004
+- **the air** ×4 (lines 217, 223, 279, 285): the_vigil_of_the_anchor/not_like_this#w20occ185, the_vigil_of_the_anchor/not_like_this#w20occ193, the_vigil_of_the_anchor/not_like_this#w20occ233, the_vigil_of_the_anchor/not_like_this#w20occ240
+- **The automaton** ×1 (lines 217): the_vigil_of_the_anchor/not_like_this#w10occ58
+- **The battlefield** ×1 (lines 219): the_vigil_of_the_anchor/not_like_this#w10occ59
+- **the pinned Legion** ×1 (lines 219): the_vigil_of_the_anchor/not_like_this#w20occ190
+- **the advancing shock troops** ×1 (lines 219): the_vigil_of_the_anchor/not_like_this#w20occ191
+- **the gleaming automata** ×1 (lines 219): the_vigil_of_the_anchor/not_like_this#w20occ192
+- **Land** ×1 (lines 221): the_vigil_of_the_anchor/not_like_this#w14435
+- **the golden constructs** ×1 (lines 229): the_vigil_of_the_anchor/not_like_this#w20occ197
+- **the earth** ×1 (lines 229) [also a Codex name: location Earth]: the_vigil_of_the_anchor/not_like_this#w20occ200
+- **rising** ×4 (lines 229, 239, 259, 426): the_vigil_of_the_anchor/not_like_this#w1124, the_vigil_of_the_anchor/not_like_this#w1124occ2, the_vigil_of_the_anchor/not_like_this#w1124occ3, the_vigil_of_the_anchor/not_like_this#w1124occ4
+- **An energy net** ×1 (lines 235): the_vigil_of_the_anchor/not_like_this#w1702occ2
+- **a turret** ×1 (lines 235): the_vigil_of_the_anchor/not_like_this#w27occ100
+- **a shock trooper’s weapon** ×1 (lines 235): the_vigil_of_the_anchor/not_like_this#w27occ103
+- **The tide of battle** ×1 (lines 237): the_vigil_of_the_anchor/not_like_this#w10occ65
+- **The Legionnaires** ×1 (lines 239): the_vigil_of_the_anchor/not_like_this#w10occ66
+- **A shock trooper** ×1 (lines 245): the_vigil_of_the_anchor/not_like_this#w233occ17
+- **a heavy plasma cannon** ×1 (lines 245): the_vigil_of_the_anchor/not_like_this#w27occ110
+- **the powered chest plate** ×1 (lines 245): the_vigil_of_the_anchor/not_like_this#w20occ210
+- **His breath** ×1 (lines 247): the_vigil_of_the_anchor/not_like_this#w3129
+- **Zaron’s presence** ×1 (lines 249): the_vigil_of_the_anchor/not_like_this#w8917occ2
+- **Stage 1** ×2 (lines 253, 430) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w14588, the_vigil_of_the_anchor/not_like_this#w14588occ2
+- **a pile of rubble** ×1 (lines 257): the_vigil_of_the_anchor/not_like_this#w27occ115
+- **The interior of Nibiru’s Grasp** ×1 (lines 259): the_vigil_of_the_anchor/not_like_this#w10occ70
+- **ACT 5: THE LIBERATION & THE CHRONARCH** ×1 (lines 265) [all caps]: the_vigil_of_the_anchor/not_like_this#w13674occ5
+- **The tide** ×1 (lines 267) [variant of the tide]: the_vigil_of_the_anchor/not_like_this#w10occ72
+- **the tide** ×1 (lines 267) [variant of The tide]: the_vigil_of_the_anchor/not_like_this#w20occ220
+- **the shattered gateway** ×1 (lines 269): the_vigil_of_the_anchor/not_like_this#w20occ222
+- **new wings** ×2 (lines 269, 430): the_vigil_of_the_anchor/not_like_this#w523occ2, the_vigil_of_the_anchor/not_like_this#w523occ6
+- **the freed slaves** ×3 (lines 269, 374, 396): the_vigil_of_the_anchor/not_like_this#w20occ225, the_vigil_of_the_anchor/not_like_this#w20occ304, the_vigil_of_the_anchor/not_like_this#w20occ312
+- **freed slaves** ×5 (lines 269, 297, 374, 396, 428): the_vigil_of_the_anchor/not_like_this#w8012occ2, the_vigil_of_the_anchor/not_like_this#w8012occ3, the_vigil_of_the_anchor/not_like_this#w8012occ5, the_vigil_of_the_anchor/not_like_this#w8012occ6, the_vigil_of_the_anchor/not_like_this#w8012occ7
+- **the Anunnaki’s own architecture** ×1 (lines 269): the_vigil_of_the_anchor/not_like_this#w20occ227
+- **A silent, gleaming obsidian spike** ×1 (lines 271): the_vigil_of_the_anchor/not_like_this#w233occ19
+- **a maintenance conduit** ×1 (lines 273): the_vigil_of_the_anchor/not_like_this#w27occ121
+- **the tower** ×2 (lines 277, 279): the_vigil_of_the_anchor/not_like_this#w20occ232, the_vigil_of_the_anchor/not_like_this#w20occ234
+- **the Anunnaki guards** ×1 (lines 283): the_vigil_of_the_anchor/not_like_this#w20occ238
+- **A vertical slit of non-light** ×1 (lines 287): the_vigil_of_the_anchor/not_like_this#w233occ21
+- **the tower’s main entrance** ×1 (lines 287): the_vigil_of_the_anchor/not_like_this#w20occ242
+- **Ašar-Ku** ×12 (lines 289, 303, 307, 313, 321, 325, 335, 347, 386, 402, 412, 420) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w14595, the_vigil_of_the_anchor/not_like_this#w14595occ2, the_vigil_of_the_anchor/not_like_this#w14595occ3, the_vigil_of_the_anchor/not_like_this#w14595occ4, the_vigil_of_the_anchor/not_like_this#w14595occ5, the_vigil_of_the_anchor/not_like_this#w14595occ6 …
+- **Chronarch** ×4 (lines 289, 378, 382, 418) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w14597, the_vigil_of_the_anchor/not_like_this#w14597occ2, the_vigil_of_the_anchor/not_like_this#w14597occ3, the_vigil_of_the_anchor/not_like_this#w14597occ4
+- **glowing** ×2 (lines 291, 362): the_vigil_of_the_anchor/not_like_this#w1837, the_vigil_of_the_anchor/not_like_this#w1837occ2
+- **cuneiform** ×4 (lines 291, 303, 307, 412): the_vigil_of_the_anchor/not_like_this#w14600, the_vigil_of_the_anchor/not_like_this#w14600occ2, the_vigil_of_the_anchor/not_like_this#w14600occ3, the_vigil_of_the_anchor/not_like_this#w14600occ4
+- **a staff of intertwined timelines** ×1 (lines 291): the_vigil_of_the_anchor/not_like_this#w27occ133
+- **a sphere** ×1 (lines 291): the_vigil_of_the_anchor/not_like_this#w27occ134
+- **the Looking Glass Prime** ×2 (lines 291, 402): the_vigil_of_the_anchor/not_like_this#w20occ249, the_vigil_of_the_anchor/not_like_this#w20occ315
+- **Looking Glass Prime** ×3 (lines 291, 382, 402) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w2266, the_vigil_of_the_anchor/not_like_this#w2266occ2, the_vigil_of_the_anchor/not_like_this#w2266occ3
+- **vessels** ×1 (lines 295): the_vigil_of_the_anchor/not_like_this#w2948
+- **wine** ×1 (lines 295): the_vigil_of_the_anchor/not_like_this#w13315
+- **ears** ×1 (lines 297): the_vigil_of_the_anchor/not_like_this#w2271
+- **Phase I – The Architect Awakes** ×1 (lines 305): the_vigil_of_the_anchor/not_like_this#w2969
+- **blazed** ×2 (lines 307, 382): the_vigil_of_the_anchor/not_like_this#w7083, the_vigil_of_the_anchor/not_like_this#w7083occ2
+- **a Chrono-Shield** ×1 (lines 307): the_vigil_of_the_anchor/not_like_this#w27occ140
+- **a sphere of rippling, golden hourglass sand** ×1 (lines 307): the_vigil_of_the_anchor/not_like_this#w27occ141
+- **Glyphs of light** ×1 (lines 309): the_vigil_of_the_anchor/not_like_this#w14611
+- **Glyphs of Eridu** ×2 (lines 309, 362): the_vigil_of_the_anchor/not_like_this#w14611occ2, the_vigil_of_the_anchor/not_like_this#w14611occ3
+- **clay golems** ×1 (lines 309): the_vigil_of_the_anchor/not_like_this#w4620
+- **lapis lazuli eyes** ×1 (lines 309): the_vigil_of_the_anchor/not_like_this#w14612
+- **massive bronze axes** ×1 (lines 309): the_vigil_of_the_anchor/not_like_this#w420occ2
+- **a wing-assisted jump** ×1 (lines 315): the_vigil_of_the_anchor/not_like_this#w27occ143
+- **attack vectors** ×1 (lines 317): the_vigil_of_the_anchor/not_like_this#w1929occ4
+- **Phase II – Devourer of Timelines** ×1 (lines 327): the_vigil_of_the_anchor/not_like_this#w2969occ2
+- **a Legionnaire** ×2 (lines 331, 349): the_vigil_of_the_anchor/not_like_this#w27occ148, the_vigil_of_the_anchor/not_like_this#w27occ155
+- **a slave** ×1 (lines 331): the_vigil_of_the_anchor/not_like_this#w27occ149
+- **TIMELINE COLLAPSE** ×1 (lines 337) [all caps]: the_vigil_of_the_anchor/not_like_this#w14622
+- **A memory** ×1 (lines 339): the_vigil_of_the_anchor/not_like_this#w233occ25
+- **a choice** ×1 (lines 339): the_vigil_of_the_anchor/not_like_this#w27occ150
+- **freedom** ×2 (lines 343, 368): the_vigil_of_the_anchor/not_like_this#w3413, the_vigil_of_the_anchor/not_like_this#w3413occ2
+- **Echo Clones** ×3 (lines 347, 376, 382) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w9131, the_vigil_of_the_anchor/not_like_this#w9131occ4, the_vigil_of_the_anchor/not_like_this#w9131occ5
+- **ENVIRONMENT HAZARD: REALITY FRACTURE** ×1 (lines 349) [all caps]: the_vigil_of_the_anchor/not_like_this#w14632
+- **Gravity** ×1 (lines 349): the_vigil_of_the_anchor/not_like_this#w10828
+- **A freed slave** ×1 (lines 349): the_vigil_of_the_anchor/not_like_this#w233occ26
+- **a wall** ×1 (lines 349): the_vigil_of_the_anchor/not_like_this#w27occ153
+- **Chaos** ×1 (lines 351) [variant of chaos]: the_vigil_of_the_anchor/not_like_this#w10450
+- **dissonance** ×2 (lines 353, 378): the_vigil_of_the_anchor/not_like_this#w4834, the_vigil_of_the_anchor/not_like_this#w4834occ2
+- **stabilize** ×2 (lines 353, 376): the_vigil_of_the_anchor/not_like_this#w1675, the_vigil_of_the_anchor/not_like_this#w1675occ2
+- **Echo Clone** ×2 (lines 353, 372) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w9131occ2, the_vigil_of_the_anchor/not_like_this#w9131occ3
+- **seals** ×2 (lines 358, 360): the_vigil_of_the_anchor/not_like_this#w11665, the_vigil_of_the_anchor/not_like_this#w11665occ2
+- **Cylinder seals** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w14640
+- **ancient Sumerian administrative tools** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w821occ4
+- **ritual foci** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w4089
+- **Ašar-Ku’s shield** ×2 (lines 360, 376): the_vigil_of_the_anchor/not_like_this#w14595occ9, the_vigil_of_the_anchor/not_like_this#w14595occ11
+- **foundational, orderly principle** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w4676occ2
+- **chaotic reality fracture** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w1911occ2
+- **symmetry** ×1 (lines 360): the_vigil_of_the_anchor/not_like_this#w4944
+- **cylinder seal impressions** ×1 (lines 362): the_vigil_of_the_anchor/not_like_this#w12384occ2
+- **intricate patterns** ×1 (lines 362): the_vigil_of_the_anchor/not_like_this#w4742
+- **patterns** ×2 (lines 362, 370): the_vigil_of_the_anchor/not_like_this#w97, the_vigil_of_the_anchor/not_like_this#w97occ2
+- **story** ×3 (lines 362, 364, 366): the_vigil_of_the_anchor/not_like_this#w1966, the_vigil_of_the_anchor/not_like_this#w1966occ2, the_vigil_of_the_anchor/not_like_this#w1966occ3
+- **temporal distortion** ×1 (lines 364): the_vigil_of_the_anchor/not_like_this#w133occ4
+- **dragon spirit** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w9129occ13
+- **symbolic power** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w6491
+- **Knowledge** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w3711
+- **glyphs** ×4 (lines 366, 370, 374, 396): the_vigil_of_the_anchor/not_like_this#w9137, the_vigil_of_the_anchor/not_like_this#w9137occ2, the_vigil_of_the_anchor/not_like_this#w9137occ3, the_vigil_of_the_anchor/not_like_this#w9137occ4
+- **cosmic contract** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w58occ3
+- **Ašar-Ku’s story** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w14595occ10
+- **control** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w687
+- **pruning** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w14642
+- **enforced order** ×1 (lines 366): the_vigil_of_the_anchor/not_like_this#w7659
+- **narrative** ×1 (lines 368): the_vigil_of_the_anchor/not_like_this#w4008
+- **Everyone** ×1 (lines 370): the_vigil_of_the_anchor/not_like_this#w1524
+- **Scar** ×1 (lines 370): the_vigil_of_the_anchor/not_like_this#w14643
+- **Break** ×1 (lines 370): the_vigil_of_the_anchor/not_like_this#w7179
+- **alter** ×1 (lines 370): the_vigil_of_the_anchor/not_like_this#w5496
+- **swipe** ×1 (lines 372): the_vigil_of_the_anchor/not_like_this#w13828
+- **intricate design** ×1 (lines 372): the_vigil_of_the_anchor/not_like_this#w4742occ2
+- **wild, uncharted path** ×1 (lines 372): the_vigil_of_the_anchor/not_like_this#w6058
+- **piece of rubble** ×1 (lines 372): the_vigil_of_the_anchor/not_like_this#w2553occ2
+- **perfect, orderly glyphs** ×1 (lines 374): the_vigil_of_the_anchor/not_like_this#w585occ4
+- **wavered** ×1 (lines 376): the_vigil_of_the_anchor/not_like_this#w8699
+- **reality fractures** ×1 (lines 376): the_vigil_of_the_anchor/not_like_this#w62occ3
+- **strain** ×1 (lines 378): the_vigil_of_the_anchor/not_like_this#w7276
+- **entropy** ×1 (lines 378): the_vigil_of_the_anchor/not_like_this#w5515
+- **Phase III – God Beyond Fate** ×1 (lines 380): the_vigil_of_the_anchor/not_like_this#w2969occ3
+- **dissolved** ×1 (lines 382): the_vigil_of_the_anchor/not_like_this#w5127
+- **drew** ×1 (lines 382): the_vigil_of_the_anchor/not_like_this#w646
+- **temporal energy** ×1 (lines 382): the_vigil_of_the_anchor/not_like_this#w133occ5
+- **captured sun** ×1 (lines 382): the_vigil_of_the_anchor/not_like_this#w2748
+- **offer** ×2 (lines 384, 392): the_vigil_of_the_anchor/not_like_this#w3854, the_vigil_of_the_anchor/not_like_this#w3854occ2
+- **perfect future** ×1 (lines 384): the_vigil_of_the_anchor/not_like_this#w585occ5
+- **Geralt of the Dragon** ×1 (lines 384): the_vigil_of_the_anchor/not_like_this#w6822occ48
+- **clarity** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w2671
+- **whole and smiling** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w2524occ2
+- **alive and laughing** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w1304
+- **250** ×2 (lines 386, 428) [capitalised mid-sentence]: the_vigil_of_the_anchor/not_like_this#w11511, the_vigil_of_the_anchor/not_like_this#w11511occ2
+- **rescued** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w11336
+- **building homes** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w899
+- **Peace** ×1 (lines 386) [variant of peace]: the_vigil_of_the_anchor/not_like_this#w10614
+- **His peace** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w3129occ5
+- **peace** ×3 (lines 386, 392, 396) [variant of Peace]: the_vigil_of_the_anchor/not_like_this#w4310, the_vigil_of_the_anchor/not_like_this#w4310occ2, the_vigil_of_the_anchor/not_like_this#w4310occ3
+- **lay down his staff** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w1355occ2
+- **Stop fighting** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w7093
+- **Accept Ašar-Ku’s order** ×1 (lines 386): the_vigil_of_the_anchor/not_like_this#w3987
+- **golden cage** ×1 (lines 388): the_vigil_of_the_anchor/not_like_this#w3008occ7
+- **logical** ×1 (lines 390): the_vigil_of_the_anchor/not_like_this#w3685
+- **optimal** ×1 (lines 390): the_vigil_of_the_anchor/not_like_this#w749
+- **choose suffering** ×1 (lines 390): the_vigil_of_the_anchor/not_like_this#w916
+- **Ašar-Ku’s true weakness** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w14595occ13
+- **crystallized** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w471
+- **Geralt’s mind** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w6822occ50
+- **warrior** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w4326
+- **guilty** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w14652
+- **loves Mika** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w14653
+- **desires peace** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w14654
+- **perfect algorithm** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w585occ6
+- **neutralize** ×1 (lines 392): the_vigil_of_the_anchor/not_like_this#w9562
+- **free will** ×1 (lines 394): the_vigil_of_the_anchor/not_like_this#w3903occ4
+- **what you choose** ×1 (lines 394): the_vigil_of_the_anchor/not_like_this#w205occ5
+- **even against your own interests** ×1 (lines 394): the_vigil_of_the_anchor/not_like_this#w413
+- **vision of peace** ×1 (lines 396): the_vigil_of_the_anchor/not_like_this#w2717occ3
+- **real and bloody** ×1 (lines 396): the_vigil_of_the_anchor/not_like_this#w2053occ4
+- **fighting beside him** ×1 (lines 396): the_vigil_of_the_anchor/not_like_this#w1217occ2
+- **scar the glyphs** ×1 (lines 396): the_vigil_of_the_anchor/not_like_this#w7391
+- **messy** ×1 (lines 398): the_vigil_of_the_anchor/not_like_this#w12332
+- **painful** ×1 (lines 398): the_vigil_of_the_anchor/not_like_this#w1290
+- **uncertain present** ×1 (lines 398): the_vigil_of_the_anchor/not_like_this#w2420
+- **structural integrity** ×1 (lines 420): the_vigil_of_the_anchor/not_like_this#w2653
+- **GET CLEAR** ×1 (lines 422) [all caps]: the_vigil_of_the_anchor/not_like_this#w13543
+- **shepherding** ×1 (lines 422): the_vigil_of_the_anchor/not_like_this#w14663
+- **victorious crowd** ×1 (lines 422): the_vigil_of_the_anchor/not_like_this#w13646
+- **shattered gates** ×1 (lines 422): the_vigil_of_the_anchor/not_like_this#w307occ7
+- **bloodied plain** ×1 (lines 424): the_vigil_of_the_anchor/not_like_this#w7319
+- **imploded** ×1 (lines 424): the_vigil_of_the_anchor/not_like_this#w14415
+- **final tomb** ×1 (lines 424): the_vigil_of_the_anchor/not_like_this#w1046occ5
+- **combined force** ×1 (lines 428): the_vigil_of_the_anchor/not_like_this#w3134
+- **follow them** ×1 (lines 428): the_vigil_of_the_anchor/not_like_this#w3388
+- **dawn’s light** ×1 (lines 428): the_vigil_of_the_anchor/not_like_this#w1674
+- **cooling** ×1 (lines 430): the_vigil_of_the_anchor/not_like_this#w2915
+- **end of chapter 046-not like this** ×1 (lines 436): the_vigil_of_the_anchor/not_like_this#w1091occ2
+
+## Not found in the cited line (kept for review)
+
+- L7: dragon armor
+- L11: ?
+- L15: ?
+- L17: ?
+- L21: ?
+- L23: ?
+- L29: ?
+- L33: ?
+- L35: ?
+- L37: ?
+- L39: ?
+- L43: ?
+- L45: ?
+- L47: ?
+- L49: scout
+- L57: slave pens
+- L59: Geralt
+- L69: Grenn
+- L71: Kress
+- L81: the inner yard walls
+- L85: the team in the conduit
+- L91: the diversion
+- L93: the diversion
+- L95: the diversion
+- L97: the dragon armor
+- L105: thirty-seven seconds
+- L107: thirty-seven seconds
+- L111: the dragon armor
+- L123: the main gate
+- L125: the western sensors
+- L135: the dragon armor
+- L139: the sally port
+- L141: powered armor
+- L141: repeaters
+- L155: energy net
+- L167: dragon armor
+- L169: energy bolt
+- L171: automata
+- L171: leader
+- L171: stave
+- L171: energy
+- L175: dragon armor
+- L175: Zaron
+- L189: dragon armor
+- L191: dragon armor
+- L195: wings
+- L195: vestigial
+- L195: nubs
+- L211: Geralt
+- L211: arms
+- L211: plated
+- L211: shoulder
+- L211: elbow
+- L211: legs
+- L211: armored
+- L211: knee
+- L211: wings
+- L211: weight
+- L211: powerful
+- L211: real
+- L211: anchored
+- L211: back
+- L211: thrummed
+- L211: potential
+- L213: lead golden automaton
+- L213: faceless
+- L213: head
+- L213: recalibrated
+- L213: staff
+- L213: pulsed
+- L213: charging
+- L213: blast
+- L225: the automata phalanx
+- L227: the wings
+- L231: the wings
+- L231: the armored forearm
+- L235: the wings
+- L239: the commander
+- L239: the Legion
+- L241: the main gate
+- L251: the wings
+- L253: the muscles
+- L253: the conduits
+- L253: the weight-to-power ratio
+- L255: the wings
+- L257: the wings
+- L257: the Anunnaki squad
+- L259: the Anunnaki’s architecture
+- L269: the wings
+- L271: the energy dish
+- L275: the wings
+- L277: the core
+- L293: a voice
+- L297: minds
+- L301: a shadow
+- L303: a head
+- L303: a staff
+- L303: a sphere
+- L309: Sumerian war-constructs
+- L311: Energy staff blasts
+- L311: physical attacks
+- L313: a Chrono-Shield
+- L315: wings
+- L315: an armored fist
+- L319: a mark
+- L321: a dive
+- L323: a Chrono-Shield
+- L325: a sphere
+- L333: a past
+- L335: a staff
+- L341: a moment
+- L341: a legion
+- L341: a continent
+- L341: a cornerstone
+- L341: a legend
+- L341: a sacrifice
+- L341: a continent
+- L341: a source
+- L341: a guilt
+- L343: a scream
+- L345: a voice
+- L347: a head
+- L347: a battlefield
+- L353: a personal timeline
+- L355: a no
+- L356: a path
+- L356: a gravity field
+- L358: a shield
+- L358: a cylinder
+- L372: scratch
+- L374: deface
+- L400: energy staff
+- L404: energy beam
+- L404: imbued
+- L404: irrational spark
+- L404: connection
+- L404: moment
+- L404: first saw Mika
+- L404: soldier
+- L404: person
+- L404: choose
+- L404: trust
+- L404: tactical sense
+- L404: human choice
+- L406: fired
+- L408: energy beam
+- L410: perfect sphere
+- L410: cuneiform
+- L412: form
+- L412: destabilize
+- L412: overlapping timelines
+- L412: peeling apart
+- L412: unmade
+- L412: relevance
+- L414: Chronarch of Nibiru
+- L414: faded
+- L414: transparent
+- L414: ghostly afterimage
+- L414: prisoner
+- L414: flow of causality
+- L416: Anunnaki slavers
+- L434: quiet valley

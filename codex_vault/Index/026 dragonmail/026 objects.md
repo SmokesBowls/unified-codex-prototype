@@ -1,0 +1,526 @@
+---
+chapter_number: '026'
+chapter: the_nameless_one/dragonmail
+index_kind: objects
+source: book_05_the_nameless_one/026_dragonmail.md
+source_sha256: f80d6745ea90034d3eedeff77df6a4f1cf345ee996156ee658807b9eed6e95a0
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_nameless_one/dragonmail
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **sound** ×9 (lines 6, 12, 33, 49, 53, 55, 69, 83, 122): L6, the_nameless_one/dragonmail#w567, the_nameless_one/dragonmail#w567occ2, the_nameless_one/dragonmail#w567occ3, the_nameless_one/dragonmail#w567occ4, the_nameless_one/dragonmail#w567occ5 …
+- **water** ×13 (lines 6, 12, 47, 51, 53, 59, 81, 83, 87, 95, 97, 211): L6, the_nameless_one/dragonmail#w571, the_nameless_one/dragonmail#w571occ2, the_nameless_one/dragonmail#w571occ3, the_nameless_one/dragonmail#w571occ4, the_nameless_one/dragonmail#w571occ5 …
+- **scene meta** ×3 (lines 8, 107, 192): L8, L107, L192
+- **time: year 17,503** ×3 (lines 10, 109, 194): the_nameless_one/dragonmail#w328, the_nameless_one/dragonmail#w328occ4, the_nameless_one/dragonmail#w328occ5
+- **Three** ×8 (lines 10, 12, 13, 41, 111, 233, 378, 388) [capitalised mid-sentence, variant of three]: the_nameless_one/dragonmail#w142, the_nameless_one/dragonmail#w142occ2, the_nameless_one/dragonmail#w142occ3, the_nameless_one/dragonmail#w142occ4, the_nameless_one/dragonmail#w142occ5, the_nameless_one/dragonmail#w142occ6 …
+- **The Nameless One** ×19 (lines 11, 19, 29, 41, 53, 61, 69, 93, 110, 118, 124, 140, 156, 168, 178, 201, 223, 233, 239) [capitalised mid-sentence]: the_nameless_one/dragonmail#w10, the_nameless_one/dragonmail#w10occ3, the_nameless_one/dragonmail#w10occ9, the_nameless_one/dragonmail#w10occ11, the_nameless_one/dragonmail#w10occ15, the_nameless_one/dragonmail#w10occ18 …
+- **Geralt** ×25 (lines 11, 12, 15, 111, 195, 196, 199, 239, 254, 255, 258, 274, 284, 314, 332, 338, 342, 354, 364, 366, 368, 376, 388, 390, 428) [capitalised mid-sentence, also a Codex name: character Geralt]: the_nameless_one/dragonmail#w6822, the_nameless_one/dragonmail#w6822occ2, the_nameless_one/dragonmail#w6822occ3, the_nameless_one/dragonmail#w6822occ4, the_nameless_one/dragonmail#w6822occ5, the_nameless_one/dragonmail#w6822occ6 …
+- **Applicator** ×15 (lines 11, 19, 45, 55, 67, 87, 110, 162, 254, 255, 356, 364, 368, 372, 380) [capitalised mid-sentence]: the_nameless_one/dragonmail#w7907, the_nameless_one/dragonmail#w7907occ2, the_nameless_one/dragonmail#w7907occ3, the_nameless_one/dragonmail#w7907occ4, the_nameless_one/dragonmail#w7907occ5, the_nameless_one/dragonmail#w7907occ6 …
+- **portal** ×3 (lines 12, 15, 211): the_nameless_one/dragonmail#w2280, the_nameless_one/dragonmail#w2280occ2, the_nameless_one/dragonmail#w2280occ3
+- **pond** ×9 (lines 12, 15, 79, 93, 95, 97, 111, 156, 203): the_nameless_one/dragonmail#w8804, the_nameless_one/dragonmail#w8804occ2, the_nameless_one/dragonmail#w8804occ3, the_nameless_one/dragonmail#w8804occ4, the_nameless_one/dragonmail#w8804occ5, the_nameless_one/dragonmail#w8804occ6 …
+- **reality** ×8 (lines 12, 87, 211, 227, 245, 272, 284, 286) [variant of Reality]: the_nameless_one/dragonmail#w62, the_nameless_one/dragonmail#w62occ2, the_nameless_one/dragonmail#w62occ3, the_nameless_one/dragonmail#w62occ4, the_nameless_one/dragonmail#w62occ5, the_nameless_one/dragonmail#w62occ6 …
+- **presentation: cutscene** ×4 (lines 14, 113, 198, 257): the_nameless_one/dragonmail#w2463, the_nameless_one/dragonmail#w2463occ2, the_nameless_one/dragonmail#w2463occ3, the_nameless_one/dragonmail#w2463occ4
+- **cutscene** ×6 (lines 14, 15, 113, 114, 198, 257): the_nameless_one/dragonmail#w2827, the_nameless_one/dragonmail#w2827occ2, the_nameless_one/dragonmail#w2827occ3, the_nameless_one/dragonmail#w2827occ4, the_nameless_one/dragonmail#w2827occ5, the_nameless_one/dragonmail#w2827occ7
+- **language** ×11 (lines 15, 27, 33, 37, 124, 128, 144, 158, 170, 182, 390): the_nameless_one/dragonmail#w645, the_nameless_one/dragonmail#w645occ2, the_nameless_one/dragonmail#w645occ3, the_nameless_one/dragonmail#w645occ4, the_nameless_one/dragonmail#w645occ5, the_nameless_one/dragonmail#w645occ6 …
+- **pain** ×3 (lines 19, 41, 201): the_nameless_one/dragonmail#w1199, the_nameless_one/dragonmail#w1199occ2, the_nameless_one/dragonmail#w1199occ3
+- **brought** ×2 (lines 19, 328): the_nameless_one/dragonmail#w1695, the_nameless_one/dragonmail#w1695occ2
+- **ribs** ×1 (lines 19): the_nameless_one/dragonmail#w8605
+- **shattered** ×5 (lines 19, 120, 156, 314, 324): the_nameless_one/dragonmail#w307, the_nameless_one/dragonmail#w307occ2, the_nameless_one/dragonmail#w307occ3, the_nameless_one/dragonmail#w307occ4, the_nameless_one/dragonmail#w307occ5
+- **together** ×6 (lines 19, 27, 93, 328, 362, 420): the_nameless_one/dragonmail#w1230, the_nameless_one/dragonmail#w1230occ2, the_nameless_one/dragonmail#w1230occ3, the_nameless_one/dragonmail#w1230occ4, the_nameless_one/dragonmail#w1230occ5, the_nameless_one/dragonmail#w1230occ6
+- **need** ×7 (lines 21, 67, 176, 342, 350, 352, 430): the_nameless_one/dragonmail#w537, the_nameless_one/dragonmail#w537occ2, the_nameless_one/dragonmail#w537occ3, the_nameless_one/dragonmail#w537occ4, the_nameless_one/dragonmail#w537occ5, the_nameless_one/dragonmail#w537occ6 …
+- **host** ×4 (lines 21, 368, 378, 384) [also a Codex name: character Geralt]: the_nameless_one/dragonmail#w7909, the_nameless_one/dragonmail#w7909occ2, the_nameless_one/dragonmail#w7909occ3, the_nameless_one/dragonmail#w7909occ4
+- **when** ×25 (lines 21, 120, 128, 148, 178, 205, 217, 241, 308, 324, 336, 348, 350, 400, 404, 408, 428, 434): the_nameless_one/dragonmail#w722, the_nameless_one/dragonmail#w722occ2, the_nameless_one/dragonmail#w722occ3, the_nameless_one/dragonmail#w722occ4, the_nameless_one/dragonmail#w722occ5, the_nameless_one/dragonmail#w722occ6 …
+- **compound** ×7 (lines 23, 41, 47, 77, 342, 390, 400): the_nameless_one/dragonmail#w6541, the_nameless_one/dragonmail#w6541occ2, the_nameless_one/dragonmail#w6541occ3, the_nameless_one/dragonmail#w6541occ4, the_nameless_one/dragonmail#w6541occ5, the_nameless_one/dragonmail#w6541occ6 …
+- **he** ×19 (lines 23, 45, 47, 69, 124, 158, 160, 205, 211, 239, 282, 296, 300, 304, 326, 394) [variant of He, variant of HE]: the_nameless_one/dragonmail#w161, the_nameless_one/dragonmail#w161occ2, the_nameless_one/dragonmail#w161occ3, the_nameless_one/dragonmail#w161occ4, the_nameless_one/dragonmail#w161occ5, the_nameless_one/dragonmail#w161occ6 …
+- **choice** ×4 (lines 23, 156, 170, 332): the_nameless_one/dragonmail#w294, the_nameless_one/dragonmail#w294occ2, the_nameless_one/dragonmail#w294occ3, the_nameless_one/dragonmail#w294occ4
+- **memory** ×3 (lines 23, 116, 120): the_nameless_one/dragonmail#w768, the_nameless_one/dragonmail#w768occ2, the_nameless_one/dragonmail#w768occ3
+- **Gardens** ×1 (lines 25): the_nameless_one/dragonmail#w2035
+- **spaces** ×8 (lines 25, 81, 91, 146, 172, 180, 217, 221): the_nameless_one/dragonmail#w21, the_nameless_one/dragonmail#w21occ2, the_nameless_one/dragonmail#w21occ3, the_nameless_one/dragonmail#w21occ4, the_nameless_one/dragonmail#w21occ5, the_nameless_one/dragonmail#w21occ6 …
+- **existed** ×4 (lines 25, 77, 81, 209): the_nameless_one/dragonmail#w18, the_nameless_one/dragonmail#w18occ2, the_nameless_one/dragonmail#w18occ3, the_nameless_one/dragonmail#w18occ4
+- **sophisticated gesture-language** ×1 (lines 27): the_nameless_one/dragonmail#w983
+- **gesture** ×5 (lines 27, 33, 140, 170, 390): the_nameless_one/dragonmail#w1535, the_nameless_one/dragonmail#w1535occ2, the_nameless_one/dragonmail#w1535occ4, the_nameless_one/dragonmail#w1535occ6, the_nameless_one/dragonmail#w1535occ7
+- **speech** ×3 (lines 27, 111, 114) [variant of Speech]: the_nameless_one/dragonmail#w3866, the_nameless_one/dragonmail#w3866occ2, the_nameless_one/dragonmail#w3866occ3
+- **survival** ×5 (lines 27, 172, 310, 350): the_nameless_one/dragonmail#w814, the_nameless_one/dragonmail#w814occ2, the_nameless_one/dragonmail#w814occ3, the_nameless_one/dragonmail#w814occ4, the_nameless_one/dragonmail#w814occ5
+- **Gestures** ×1 (lines 29): the_nameless_one/dragonmail#w8612
+- **consciousness** ×22 (lines 29, 35, 95, 116, 120, 128, 150, 180, 221, 223, 233, 270, 282, 300, 314, 326, 344, 360, 366, 378, 384) [variant of Consciousness]: the_nameless_one/dragonmail#w30, the_nameless_one/dragonmail#w30occ2, the_nameless_one/dragonmail#w30occ3, the_nameless_one/dragonmail#w30occ4, the_nameless_one/dragonmail#w30occ5, the_nameless_one/dragonmail#w30occ6 …
+- **He** ×7 (lines 31, 47, 95, 170, 207, 217, 318) [variant of he, variant of HE]: the_nameless_one/dragonmail#w3138, the_nameless_one/dragonmail#w3138occ2, the_nameless_one/dragonmail#w3138occ3, the_nameless_one/dragonmail#w3138occ4, the_nameless_one/dragonmail#w3138occ5, the_nameless_one/dragonmail#w3138occ6 …
+- **form** ×12 (lines 33, 116, 132, 144, 178, 195, 223, 254, 280, 290, 316, 330): the_nameless_one/dragonmail#w25, the_nameless_one/dragonmail#w25occ2, the_nameless_one/dragonmail#w25occ3, the_nameless_one/dragonmail#w25occ4, the_nameless_one/dragonmail#w25occ5, the_nameless_one/dragonmail#w25occ7 …
+- **tongue** ×3 (lines 33, 144, 182): the_nameless_one/dragonmail#w6956, the_nameless_one/dragonmail#w6956occ2, the_nameless_one/dragonmail#w6956occ3
+- **teeth** ×2 (lines 33, 182): the_nameless_one/dragonmail#w7008, the_nameless_one/dragonmail#w7008occ2
+- **hands** ×3 (lines 33, 124, 174): the_nameless_one/dragonmail#w570, the_nameless_one/dragonmail#w570occ2, the_nameless_one/dragonmail#w570occ3
+- **power** ×10 (lines 35, 37, 235, 241, 276, 342, 362, 414, 432): the_nameless_one/dragonmail#w2566, the_nameless_one/dragonmail#w2566occ2, the_nameless_one/dragonmail#w2566occ3, the_nameless_one/dragonmail#w2566occ4, the_nameless_one/dragonmail#w2566occ5, the_nameless_one/dragonmail#w2566occ6 …
+- **resistance** ×2 (lines 35, 158): the_nameless_one/dragonmail#w1246, the_nameless_one/dragonmail#w1246occ2
+- **Anunnaki** ×14 (lines 41, 47, 63, 148, 235, 288, 342, 368, 374, 388, 400, 408, 420, 432) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_nameless_one/dragonmail#w2976, the_nameless_one/dragonmail#w2976occ2, the_nameless_one/dragonmail#w2976occ3, the_nameless_one/dragonmail#w2976occ4, the_nameless_one/dragonmail#w2976occ7, the_nameless_one/dragonmail#w2976occ8 …
+- **masters** ×2 (lines 43, 146): the_nameless_one/dragonmail#w4649, the_nameless_one/dragonmail#w4649occ2
+- **passages** ×2 (lines 43, 69): the_nameless_one/dragonmail#w2737, the_nameless_one/dragonmail#w2737occ2
+- **scarred one** ×2 (lines 45, 170): the_nameless_one/dragonmail#w4618, the_nameless_one/dragonmail#w4618occ2
+- **chamber** ×5 (lines 45, 59, 73, 79, 211): the_nameless_one/dragonmail#w2662, the_nameless_one/dragonmail#w2662occ2, the_nameless_one/dragonmail#w2662occ3, the_nameless_one/dragonmail#w2662occ4, the_nameless_one/dragonmail#w2662occ5
+- **the Applicator** ×8 (lines 45, 55, 67, 87, 162, 356, 368, 372): the_nameless_one/dragonmail#w20occ15, the_nameless_one/dragonmail#w20occ19, the_nameless_one/dragonmail#w20occ21, the_nameless_one/dragonmail#w20occ32, the_nameless_one/dragonmail#w20occ52, the_nameless_one/dragonmail#w20occ119 …
+- **purposes** ×5 (lines 45, 116, 219, 233, 364): the_nameless_one/dragonmail#w1193, the_nameless_one/dragonmail#w1193occ2, the_nameless_one/dragonmail#w1193occ3, the_nameless_one/dragonmail#w1193occ4, the_nameless_one/dragonmail#w1193occ5
+- **geological layers** ×1 (lines 47): the_nameless_one/dragonmail#w475
+- **the Anunnaki** ×5 (lines 47, 148, 235, 408, 432) [also a Codex name: faction Anunnaki]: the_nameless_one/dragonmail#w20occ17, the_nameless_one/dragonmail#w20occ46, the_nameless_one/dragonmail#w20occ71, the_nameless_one/dragonmail#w20occ127, the_nameless_one/dragonmail#w20occ139
+- **head** ×1 (lines 53): the_nameless_one/dragonmail#w1224
+- **someone** ×6 (lines 53, 172, 324, 328, 336, 374): the_nameless_one/dragonmail#w680, the_nameless_one/dragonmail#w680occ2, the_nameless_one/dragonmail#w680occ3, the_nameless_one/dragonmail#w680occ4, the_nameless_one/dragonmail#w680occ5, the_nameless_one/dragonmail#w680occ6
+- **crystalline formations** ×1 (lines 59): the_nameless_one/dragonmail#w36occ2
+- **The Nephoretti** ×5 (lines 61, 116, 142, 178, 400) [variant of the Nephoretti]: the_nameless_one/dragonmail#w10occ19, the_nameless_one/dragonmail#w10occ31, the_nameless_one/dragonmail#w10occ36, the_nameless_one/dragonmail#w10occ44, the_nameless_one/dragonmail#w10occ84
+- **Nephoretti** ×16 (lines 61, 110, 111, 114, 116, 126, 142, 168, 178, 180, 221, 233, 326, 342, 400) [capitalised mid-sentence]: the_nameless_one/dragonmail#w688, the_nameless_one/dragonmail#w688occ2, the_nameless_one/dragonmail#w688occ3, the_nameless_one/dragonmail#w688occ4, the_nameless_one/dragonmail#w688occ5, the_nameless_one/dragonmail#w688occ6 …
+- **gifts** ×9 (lines 67, 105, 114, 138, 140, 148, 150, 160, 176): the_nameless_one/dragonmail#w8794, L105, the_nameless_one/dragonmail#w8794occ2, the_nameless_one/dragonmail#w8794occ3, the_nameless_one/dragonmail#w8794occ4, the_nameless_one/dragonmail#w8794occ5 …
+- **transformation** ×2 (lines 67, 126): the_nameless_one/dragonmail#w335, the_nameless_one/dragonmail#w335occ2
+- **space** ×13 (lines 77, 87, 209, 217, 221, 227, 262, 276, 282, 284, 410, 426): the_nameless_one/dragonmail#w190, the_nameless_one/dragonmail#w190occ2, the_nameless_one/dragonmail#w190occ3, the_nameless_one/dragonmail#w190occ4, the_nameless_one/dragonmail#w190occ5, the_nameless_one/dragonmail#w190occ6 …
+- **living stone** ×1 (lines 77): the_nameless_one/dragonmail#w470
+- **architecture** ×5 (lines 77, 217, 223, 282, 414): the_nameless_one/dragonmail#w1186, the_nameless_one/dragonmail#w1186occ2, the_nameless_one/dragonmail#w1186occ3, the_nameless_one/dragonmail#w1186occ4, the_nameless_one/dragonmail#w1186occ5
+- **Bioluminescent growths** ×1 (lines 77) [variant of bioluminescent growths]: the_nameless_one/dragonmail#w7375
+- **scattered** ×3 (lines 77, 324, 340): the_nameless_one/dragonmail#w783, the_nameless_one/dragonmail#w783occ2, the_nameless_one/dragonmail#w783occ3
+- **across** ×5 (lines 77, 81, 282, 316, 324): the_nameless_one/dragonmail#w84, the_nameless_one/dragonmail#w84occ2, the_nameless_one/dragonmail#w84occ3, the_nameless_one/dragonmail#w84occ4, the_nameless_one/dragonmail#w84occ5
+- **aquifers** ×1 (lines 81): the_nameless_one/dragonmail#w3176
+- **underground rivers** ×1 (lines 81): the_nameless_one/dragonmail#w2146
+- **surface** ×3 (lines 83, 95, 97): the_nameless_one/dragonmail#w398, the_nameless_one/dragonmail#w398occ2, the_nameless_one/dragonmail#w398occ3
+- **reflection** ×2 (lines 83, 308): the_nameless_one/dragonmail#w4908, the_nameless_one/dragonmail#w4908occ2
+- **Beautiful** ×2 (lines 85, 268): the_nameless_one/dragonmail#w6596, the_nameless_one/dragonmail#w6596occ2
+- **physical laws** ×2 (lines 87, 209): the_nameless_one/dragonmail#w192occ2, the_nameless_one/dragonmail#w192occ14
+- **laws** ×8 (lines 87, 209, 235, 276, 292, 320, 404, 416): the_nameless_one/dragonmail#w4125, the_nameless_one/dragonmail#w4125occ2, the_nameless_one/dragonmail#w4125occ3, the_nameless_one/dragonmail#w4125occ4, the_nameless_one/dragonmail#w4125occ5, the_nameless_one/dragonmail#w4125occ6 …
+- **Surface tension** ×1 (lines 87): the_nameless_one/dragonmail#w5701
+- **threshold** ×2 (lines 91, 211): the_nameless_one/dragonmail#w2052, the_nameless_one/dragonmail#w2052occ2
+- **physical realm** ×3 (lines 91, 172, 326): the_nameless_one/dragonmail#w192occ3, the_nameless_one/dragonmail#w192occ11, the_nameless_one/dragonmail#w192occ22
+- **realm** ×4 (lines 91, 128, 172, 326): the_nameless_one/dragonmail#w5106, the_nameless_one/dragonmail#w5106occ2, the_nameless_one/dragonmail#w5106occ3, the_nameless_one/dragonmail#w5106occ4
+- **Ethereal Realm** ×2 (lines 91, 111) [capitalised mid-sentence]: the_nameless_one/dragonmail#w11, the_nameless_one/dragonmail#w11occ3
+- **the pond** ×5 (lines 93, 95, 111, 156, 203): the_nameless_one/dragonmail#w20occ33, the_nameless_one/dragonmail#w20occ35, the_nameless_one/dragonmail#w20occ38, the_nameless_one/dragonmail#w20occ49, the_nameless_one/dragonmail#w20occ62
+- **hand** ×3 (lines 95, 140, 178): the_nameless_one/dragonmail#w1919, the_nameless_one/dragonmail#w1919occ2, the_nameless_one/dragonmail#w1919occ3
+- **being** ×6 (lines 97, 118, 239, 284, 314, 320): the_nameless_one/dragonmail#w80, the_nameless_one/dragonmail#w80occ2, the_nameless_one/dragonmail#w80occ3, the_nameless_one/dragonmail#w80occ4, the_nameless_one/dragonmail#w80occ5, the_nameless_one/dragonmail#w80occ6
+- **ripples** ×1 (lines 97): the_nameless_one/dragonmail#w2387
+- **Waves** ×1 (lines 97): the_nameless_one/dragonmail#w583
+- **motion** ×1 (lines 97): the_nameless_one/dragonmail#w1861
+- **physical source** ×1 (lines 97): the_nameless_one/dragonmail#w192occ5
+- **Year 17,503** ×2 (lines 103, 188) [capitalised mid-sentence]: the_nameless_one/dragonmail#w2972, the_nameless_one/dragonmail#w2972occ2
+- **scene 026.2** ×4 (lines 105, 188, 194, 197): L105, the_nameless_one/dragonmail#w6124occ6, the_nameless_one/dragonmail#w6124occ7, the_nameless_one/dragonmail#w6124occ8
+- **the gifts** ×2 (lines 105, 176): L105, the_nameless_one/dragonmail#w20occ58
+- **Subterranean Cavern / Portal Pond** ×1 (lines 108) [capitalised mid-sentence]: the_nameless_one/dragonmail#w4155occ2
+- **Ethereal spirit-walking** ×1 (lines 111): the_nameless_one/dragonmail#w11occ2
+- **spirit** ×7 (lines 111, 195, 201, 223, 254): the_nameless_one/dragonmail#w1803, the_nameless_one/dragonmail#w1803occ2, the_nameless_one/dragonmail#w1803occ5, the_nameless_one/dragonmail#w1803occ6, the_nameless_one/dragonmail#w1803occ7, the_nameless_one/dragonmail#w1803occ8 …
+- **physical body** ×1 (lines 111): the_nameless_one/dragonmail#w192occ6
+- **body** ×4 (lines 111, 184, 203, 388): the_nameless_one/dragonmail#w565, the_nameless_one/dragonmail#w565occ2, the_nameless_one/dragonmail#w565occ3, the_nameless_one/dragonmail#w565occ4
+- **Depict** ×1 (lines 114) [capitalised mid-sentence]: the_nameless_one/dragonmail#w8122
+- **the Nephoretti** ×8 (lines 114, 126, 168, 221, 233, 326, 342) [variant of The Nephoretti]: the_nameless_one/dragonmail#w20occ40, the_nameless_one/dragonmail#w20occ41, the_nameless_one/dragonmail#w20occ54, the_nameless_one/dragonmail#w20occ65, the_nameless_one/dragonmail#w20occ70, the_nameless_one/dragonmail#w20occ104 …
+- **vocal speech** ×1 (lines 114): the_nameless_one/dragonmail#w4771
+- **spirit travel** ×1 (lines 114): the_nameless_one/dragonmail#w1803occ3
+- **mist** ×1 (lines 116): the_nameless_one/dragonmail#w1363
+- **shape** ×1 (lines 116): the_nameless_one/dragonmail#w716
+- **existence** ×3 (lines 116, 201, 360): the_nameless_one/dragonmail#w377, the_nameless_one/dragonmail#w377occ2, the_nameless_one/dragonmail#w377occ3
+- **three** ×11 (lines 118, 126, 150, 170, 270, 322, 390, 420, 424) [variant of Three]: the_nameless_one/dragonmail#w696, the_nameless_one/dragonmail#w696occ2, the_nameless_one/dragonmail#w696occ3, the_nameless_one/dragonmail#w696occ4, the_nameless_one/dragonmail#w696occ5, the_nameless_one/dragonmail#w696occ6 …
+- **liquid light** ×1 (lines 120): the_nameless_one/dragonmail#w33
+- **colors** ×1 (lines 120): the_nameless_one/dragonmail#w1382
+- **physical spectrum** ×1 (lines 120): the_nameless_one/dragonmail#w192occ7
+- **Gender** ×1 (lines 120): the_nameless_one/dragonmail#w8853
+- **Species** ×1 (lines 120) [variant of species]: the_nameless_one/dragonmail#w6384
+- **Tiamat** ×6 (lines 120, 286, 288, 300, 316, 324) [capitalised mid-sentence]: the_nameless_one/dragonmail#w308, the_nameless_one/dragonmail#w308occ3, the_nameless_one/dragonmail#w308occ4, the_nameless_one/dragonmail#w308occ5, the_nameless_one/dragonmail#w308occ6, the_nameless_one/dragonmail#w308occ7
+- **Child of Earth** ×1 (lines 122): the_nameless_one/dragonmail#w8854
+- **awareness** ×3 (lines 122, 201, 223): the_nameless_one/dragonmail#w83, the_nameless_one/dragonmail#w83occ2, the_nameless_one/dragonmail#w83occ3
+- **Daughter's son** ×1 (lines 122): the_nameless_one/dragonmail#w8855
+- **Tiamat's fragment** ×1 (lines 122): the_nameless_one/dragonmail#w308occ2
+- **fragment** ×4 (lines 122, 286, 314, 328): the_nameless_one/dragonmail#w975, the_nameless_one/dragonmail#w975occ2, the_nameless_one/dragonmail#w975occ3, the_nameless_one/dragonmail#w975occ4
+- **Survivor** ×1 (lines 122): the_nameless_one/dragonmail#w8857
+- **those who killed us** ×1 (lines 122): the_nameless_one/dragonmail#w407occ2
+- **killed** ×5 (lines 122, 126, 241, 374, 390): the_nameless_one/dragonmail#w3661, the_nameless_one/dragonmail#w3661occ2, the_nameless_one/dragonmail#w3661occ3, the_nameless_one/dragonmail#w3661occ4, the_nameless_one/dragonmail#w3661occ5
+- **gesture-language** ×2 (lines 124, 158): the_nameless_one/dragonmail#w1535occ3, the_nameless_one/dragonmail#w1535occ5
+- **flesh** ×6 (lines 128, 146, 201, 205, 221, 227): the_nameless_one/dragonmail#w790, the_nameless_one/dragonmail#w790occ2, the_nameless_one/dragonmail#w790occ3, the_nameless_one/dragonmail#w790occ4, the_nameless_one/dragonmail#w790occ5, the_nameless_one/dragonmail#w790occ6
+- **single** ×7 (lines 128, 233, 266, 280, 300, 314, 378): the_nameless_one/dragonmail#w1201, the_nameless_one/dragonmail#w1201occ2, the_nameless_one/dragonmail#w1201occ3, the_nameless_one/dragonmail#w1201occ4, the_nameless_one/dragonmail#w1201occ5, the_nameless_one/dragonmail#w1201occ6 …
+- **realms** ×5 (lines 128, 158, 211, 221, 282): the_nameless_one/dragonmail#w284, the_nameless_one/dragonmail#w284occ2, the_nameless_one/dragonmail#w284occ3, the_nameless_one/dragonmail#w284occ4, the_nameless_one/dragonmail#w284occ5
+- **facilitation** ×1 (lines 130): the_nameless_one/dragonmail#w8860
+- **figure** ×4 (lines 132, 178, 270, 274): the_nameless_one/dragonmail#w6896, the_nameless_one/dragonmail#w6896occ2, the_nameless_one/dragonmail#w6896occ3, the_nameless_one/dragonmail#w6896occ4
+- **The Aeon Keepers** ×2 (lines 134, 231) [variant of the Aeon Keepers, also a Codex name: faction Aeon Keepers]: the_nameless_one/dragonmail#w10occ34, the_nameless_one/dragonmail#w10occ60
+- **Aeon Keepers** ×9 (lines 134, 150, 160, 195, 196, 231, 254, 298, 416) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_nameless_one/dragonmail#w45, the_nameless_one/dragonmail#w45occ2, the_nameless_one/dragonmail#w45occ3, the_nameless_one/dragonmail#w45occ4, the_nameless_one/dragonmail#w45occ5, the_nameless_one/dragonmail#w45occ7 …
+- **Keepers** ×15 (lines 134, 150, 160, 195, 196, 199, 231, 254, 270, 274, 280, 298, 322, 416, 424) [capitalised mid-sentence]: the_nameless_one/dragonmail#w46, the_nameless_one/dragonmail#w46occ2, the_nameless_one/dragonmail#w46occ3, the_nameless_one/dragonmail#w46occ4, the_nameless_one/dragonmail#w46occ5, the_nameless_one/dragonmail#w46occ6 …
+- **wait** ×5 (lines 134, 328, 342, 432, 436): the_nameless_one/dragonmail#w1637, the_nameless_one/dragonmail#w1637occ2, the_nameless_one/dragonmail#w1637occ3, the_nameless_one/dragonmail#w1637occ4, the_nameless_one/dragonmail#w1637occ5
+- **Speech** ×2 (lines 144, 158) [variant of speech]: the_nameless_one/dragonmail#w8865, the_nameless_one/dragonmail#w8865occ2
+- **sight beyond sight** ×1 (lines 146): the_nameless_one/dragonmail#w6049occ2
+- **Movement beyond flesh** ×1 (lines 146): the_nameless_one/dragonmail#w1370
+- **spirit walking** ×1 (lines 146) [variant of Spirit walking]: the_nameless_one/dragonmail#w1803occ4
+- **ability** ×3 (lines 146, 182, 211): the_nameless_one/dragonmail#w825, the_nameless_one/dragonmail#w825occ2, the_nameless_one/dragonmail#w825occ3
+- **Ethereal spaces** ×1 (lines 146): the_nameless_one/dragonmail#w11occ4
+- **species** ×2 (lines 146, 148) [variant of Species]: the_nameless_one/dragonmail#w1944, the_nameless_one/dragonmail#w1944occ2
+- **forget** ×1 (lines 146): the_nameless_one/dragonmail#w8866
+- **The burden** ×2 (lines 150, 394): the_nameless_one/dragonmail#w10occ40, the_nameless_one/dragonmail#w10occ82
+- **the Aeon Keepers** ×3 (lines 150, 160, 199) [variant of The Aeon Keepers, also a Codex name: faction Aeon Keepers]: the_nameless_one/dragonmail#w20occ48, the_nameless_one/dragonmail#w20occ51, the_nameless_one/dragonmail#w20occ61
+- **Spirit walking** ×1 (lines 158) [variant of spirit walking]: the_nameless_one/dragonmail#w8871
+- **Abilities** ×1 (lines 158): the_nameless_one/dragonmail#w8872
+- **Tools** ×1 (lines 158): the_nameless_one/dragonmail#w8873
+- **complexities** ×1 (lines 158): the_nameless_one/dragonmail#w6236
+- **understand** ×4 (lines 160, 348, 350, 406): the_nameless_one/dragonmail#w737, the_nameless_one/dragonmail#w737occ2, the_nameless_one/dragonmail#w737occ3, the_nameless_one/dragonmail#w737occ4
+- **Irreversible** ×2 (lines 162, 336): the_nameless_one/dragonmail#w8875, the_nameless_one/dragonmail#w8875occ2
+- **the patient** ×1 (lines 168): the_nameless_one/dragonmail#w20occ55
+- **learning** ×2 (lines 170, 384): the_nameless_one/dragonmail#w1581, the_nameless_one/dragonmail#w1581occ2
+- **ruins** ×3 (lines 170, 342, 400): the_nameless_one/dragonmail#w1110, the_nameless_one/dragonmail#w1110occ2, the_nameless_one/dragonmail#w1110occ3
+- **answer** ×1 (lines 174): the_nameless_one/dragonmail#w1491
+- **three forms** ×1 (lines 178): the_nameless_one/dragonmail#w696occ7
+- **forehead** ×1 (lines 178): the_nameless_one/dragonmail#w8880
+- **Warmth** ×1 (lines 180): the_nameless_one/dragonmail#w8881
+- **essence** ×3 (lines 180, 296, 316): the_nameless_one/dragonmail#w497, the_nameless_one/dragonmail#w497occ2, the_nameless_one/dragonmail#w497occ3
+- **throat** ×1 (lines 182): the_nameless_one/dragonmail#w6875
+- **Vocal cords** ×1 (lines 182): the_nameless_one/dragonmail#w6953
+- **Coordination** ×1 (lines 182): the_nameless_one/dragonmail#w8884
+- **shape breath** ×1 (lines 182): the_nameless_one/dragonmail#w716occ2
+- **form words** ×1 (lines 182): the_nameless_one/dragonmail#w25occ6
+- **intention** ×1 (lines 182): the_nameless_one/dragonmail#w582
+- **scene 026.3** ×3 (lines 190, 253, 256): L190, the_nameless_one/dragonmail#w6124occ9, the_nameless_one/dragonmail#w6124occ10
+- **location: The Ethereal Library** ×2 (lines 193, 252): the_nameless_one/dragonmail#w5048occ3, the_nameless_one/dragonmail#w5048occ4
+- **Library** ×14 (lines 193, 196, 215, 221, 229, 252, 262, 272, 282, 326, 410, 414, 424) [capitalised mid-sentence]: the_nameless_one/dragonmail#w8886, the_nameless_one/dragonmail#w8886occ2, the_nameless_one/dragonmail#w8886occ3, the_nameless_one/dragonmail#w8886occ4, the_nameless_one/dragonmail#w8886occ5, the_nameless_one/dragonmail#w8886occ6 …
+- **participants: Geralt (spirit-form)** ×1 (lines 195): the_nameless_one/dragonmail#w6117occ3
+- **the Ethereal Library** ×1 (lines 196): the_nameless_one/dragonmail#w20occ59
+- **three Aeon Keepers** ×1 (lines 196): the_nameless_one/dragonmail#w696occ8
+- **fourteen worlds** ×1 (lines 196): the_nameless_one/dragonmail#w3004
+- **Anunnaki extraction** ×1 (lines 196): the_nameless_one/dragonmail#w2976occ5
+- **crown** ×1 (lines 196): the_nameless_one/dragonmail#w8888
+- **cutscene purpose** ×1 (lines 199): the_nameless_one/dragonmail#w2827occ6
+- **galactic scope** ×1 (lines 199): the_nameless_one/dragonmail#w3018
+- **Anunnaki planetary destruction** ×1 (lines 199): the_nameless_one/dragonmail#w2976occ6
+- **establish Geralt** ×1 (lines 199): the_nameless_one/dragonmail#w504
+- **Aeon Keepers' champion** ×1 (lines 199): the_nameless_one/dragonmail#w45occ6
+- **Consciousness** ×1 (lines 201) [variant of consciousness]: the_nameless_one/dragonmail#w596
+- **violence** ×1 (lines 201): the_nameless_one/dragonmail#w3107
+- **housing** ×1 (lines 201): the_nameless_one/dragonmail#w8891
+- **neural pathways** ×1 (lines 201): the_nameless_one/dragonmail#w1037
+- **physical anchoring** ×1 (lines 201): the_nameless_one/dragonmail#w192occ13
+- **HE** ×1 (lines 205) [all caps, variant of he, variant of He]: the_nameless_one/dragonmail#w8620
+- **floated** ×2 (lines 209, 266): the_nameless_one/dragonmail#w8893, the_nameless_one/dragonmail#w8893occ2
+- **stone walls** ×1 (lines 211): the_nameless_one/dragonmail#w340occ5
+- **bioluminescent growths** ×1 (lines 211) [variant of Bioluminescent growths]: the_nameless_one/dragonmail#w1720occ2
+- **pond's water** ×1 (lines 211): the_nameless_one/dragonmail#w8804occ10
+- **gateway** ×1 (lines 211): the_nameless_one/dragonmail#w8896
+- **The Library** ×4 (lines 215, 221, 262, 424): the_nameless_one/dragonmail#w10occ55, the_nameless_one/dragonmail#w10occ57, the_nameless_one/dragonmail#w10occ67, the_nameless_one/dragonmail#w10occ88
+- **Shelves** ×1 (lines 217) [variant of shelves]: the_nameless_one/dragonmail#w8898
+- **books** ×1 (lines 217): the_nameless_one/dragonmail#w8899
+- **librarians** ×1 (lines 219): the_nameless_one/dragonmail#w8904
+- **readers** ×1 (lines 219): the_nameless_one/dragonmail#w8905
+- **shelves** ×1 (lines 219) [variant of Shelves]: the_nameless_one/dragonmail#w4995
+- **the Ethereal aspect** ×1 (lines 221): the_nameless_one/dragonmail#w20occ64
+- **pure awareness** ×1 (lines 223): the_nameless_one/dragonmail#w39
+- **Why bring me here?** ×1 (lines 225): the_nameless_one/dragonmail#w1435
+- **physical limitations** ×2 (lines 227, 282): the_nameless_one/dragonmail#w192occ17, the_nameless_one/dragonmail#w192occ20
+- **starlight** ×2 (lines 233, 270): the_nameless_one/dragonmail#w2749, the_nameless_one/dragonmail#w2749occ2
+- **shadow** ×2 (lines 233, 274): the_nameless_one/dragonmail#w799, the_nameless_one/dragonmail#w799occ2
+- **civilizations** ×2 (lines 235, 284): the_nameless_one/dragonmail#w2989, the_nameless_one/dragonmail#w2989occ2
+- **now** ×7 (lines 237, 270, 330, 342, 382, 412, 416): the_nameless_one/dragonmail#w362, the_nameless_one/dragonmail#w362occ2, the_nameless_one/dragonmail#w362occ3, the_nameless_one/dragonmail#w362occ4, the_nameless_one/dragonmail#w362occ5, the_nameless_one/dragonmail#w362occ6 …
+- **identity** ×1 (lines 239): the_nameless_one/dragonmail#w986
+- **creation** ×1 (lines 241): the_nameless_one/dragonmail#w924
+- **defiance** ×1 (lines 241): the_nameless_one/dragonmail#w5276
+- **rebellion** ×1 (lines 241): the_nameless_one/dragonmail#w3327
+- **courage** ×3 (lines 241, 306, 350): the_nameless_one/dragonmail#w1085, the_nameless_one/dragonmail#w1085occ2, the_nameless_one/dragonmail#w1085occ3
+- **unexpected** ×1 (lines 243): the_nameless_one/dragonmail#w403
+- **scene 026.4 — the armor and the sacrifice** ×1 (lines 249): L249
+- **the armor** ×11 (lines 249, 270, 296, 314, 318, 330, 346, 348, 400, 402, 428): L249, the_nameless_one/dragonmail#w20occ80, the_nameless_one/dragonmail#w20occ96, the_nameless_one/dragonmail#w20occ101, the_nameless_one/dragonmail#w20occ103, the_nameless_one/dragonmail#w20occ108 …
+- **armor** ×24 (lines 249, 254, 255, 258, 270, 296, 304, 314, 318, 328, 330, 334, 336, 342, 346, 348, 354, 360, 370, 394, 400, 402, 414, 428) [variant of Armor]: L249, the_nameless_one/dragonmail#w7457, the_nameless_one/dragonmail#w7457occ2, the_nameless_one/dragonmail#w7457occ3, the_nameless_one/dragonmail#w7457occ4, the_nameless_one/dragonmail#w7457occ5 …
+- **scene meta:** ×1 (lines 251): L251
+- **time: year 17,503 (Immediately following scene 026.3)** ×1 (lines 253): the_nameless_one/dragonmail#w328occ6
+- **participants: Geralt (spirit-form), Aeon Keepers, Zaron (Aeon Keeper spirit bound to armor), Applicator** ×1 (lines 254): the_nameless_one/dragonmail#w6117occ4
+- **Zaron** ×20 (lines 254, 255, 258, 272, 274, 276, 286, 296, 316, 324, 330, 346, 352, 366, 374, 378, 382, 388, 398, 426) [capitalised mid-sentence, also a Codex name: character Zaron]: the_nameless_one/dragonmail#w8917, the_nameless_one/dragonmail#w8917occ2, the_nameless_one/dragonmail#w8917occ3, the_nameless_one/dragonmail#w8917occ4, the_nameless_one/dragonmail#w8917occ5, the_nameless_one/dragonmail#w8917occ6 …
+- **focus: Zaron reveals his sacrifice to create the Dragon Mail as an intervention loophole and agrees to let Geralt claim the complete armor whole with Applicator's help.** ×1 (lines 255): the_nameless_one/dragonmail#w2564occ5
+- **complete** ×6 (lines 255, 328, 336, 342, 400, 432): the_nameless_one/dragonmail#w2639, the_nameless_one/dragonmail#w2639occ2, the_nameless_one/dragonmail#w2639occ3, the_nameless_one/dragonmail#w2639occ4, the_nameless_one/dragonmail#w2639occ5, the_nameless_one/dragonmail#w2639occ6
+- **continuity: Immediately follows scene 026.3** ×1 (lines 256): the_nameless_one/dragonmail#w5573occ4
+- **cutscene purpose: Establish the origins of the Dragon Mail, Zaron's sacrifice, and Geralt's path to claiming the full armor.** ×1 (lines 258): the_nameless_one/dragonmail#w2827occ8
+- **The Armor and The Sacrifice** ×1 (lines 260): the_nameless_one/dragonmail#w10occ65
+- **Armor** ×2 (lines 260, 264) [capitalised mid-sentence, variant of armor]: the_nameless_one/dragonmail#w8921, the_nameless_one/dragonmail#w8921occ2
+- **Reality** ×1 (lines 262) [variant of reality]: the_nameless_one/dragonmail#w1157
+- **Scales** ×1 (lines 266): the_nameless_one/dragonmail#w7257
+- **metal** ×4 (lines 266, 270, 330, 404): the_nameless_one/dragonmail#w6899, the_nameless_one/dragonmail#w6899occ2, the_nameless_one/dragonmail#w6899occ3, the_nameless_one/dragonmail#w6899occ4
+- **Draconic aesthetics** ×1 (lines 266): the_nameless_one/dragonmail#w8924
+- **ridged spine** ×1 (lines 266): the_nameless_one/dragonmail#w8925
+- **wing-mounts** ×1 (lines 266): the_nameless_one/dragonmail#w3184
+- **helm** ×1 (lines 266): the_nameless_one/dragonmail#w8927
+- **reptilian features** ×1 (lines 266): the_nameless_one/dragonmail#w6990
+- **craftsmanship** ×1 (lines 266): the_nameless_one/dragonmail#w8928
+- **Aeon Keeper work** ×1 (lines 266): the_nameless_one/dragonmail#w45occ11
+- **energy** ×1 (lines 266): the_nameless_one/dragonmail#w375
+- **red glow** ×1 (lines 266): the_nameless_one/dragonmail#w794
+- **blue shimmer** ×1 (lines 266): the_nameless_one/dragonmail#w449
+- **green luminescence** ×1 (lines 266): the_nameless_one/dragonmail#w1119
+- **chest plate** ×1 (lines 266): the_nameless_one/dragonmail#w1927occ2
+- **Technology** ×1 (lines 266): the_nameless_one/dragonmail#w8930
+- **Terrible** ×1 (lines 268): the_nameless_one/dragonmail#w5260
+- **unmistakably occupied** ×1 (lines 268): the_nameless_one/dragonmail#w101
+- **wisdom** ×2 (lines 284, 308): the_nameless_one/dragonmail#w3432, the_nameless_one/dragonmail#w3432occ2
+- **Tore** ×2 (lines 288, 316): the_nameless_one/dragonmail#w8940, the_nameless_one/dragonmail#w8940occ2
+- **apart** ×2 (lines 288, 316): the_nameless_one/dragonmail#w1022, the_nameless_one/dragonmail#w1022occ2
+- **fury** ×3 (lines 290, 308, 420): the_nameless_one/dragonmail#w4809, the_nameless_one/dragonmail#w4809occ2, the_nameless_one/dragonmail#w4809occ3
+- **death** ×6 (lines 292, 336, 340, 344, 354, 428): the_nameless_one/dragonmail#w2988, the_nameless_one/dragonmail#w2988occ2, the_nameless_one/dragonmail#w2988occ3, the_nameless_one/dragonmail#w2988occ4, the_nameless_one/dragonmail#w2988occ5, the_nameless_one/dragonmail#w2988occ6
+- **merge** ×2 (lines 296, 348): the_nameless_one/dragonmail#w5867, the_nameless_one/dragonmail#w5867occ2
+- **fight** ×3 (lines 298, 376, 404): the_nameless_one/dragonmail#w1421, the_nameless_one/dragonmail#w1421occ2, the_nameless_one/dragonmail#w1421occ3
+- **weapon** ×4 (lines 298, 352, 410, 416): the_nameless_one/dragonmail#w3144, the_nameless_one/dragonmail#w3144occ2, the_nameless_one/dragonmail#w3144occ3, the_nameless_one/dragonmail#w3144occ4
+- **object** ×3 (lines 300, 314, 320) [variant of Object]: the_nameless_one/dragonmail#w3908, the_nameless_one/dragonmail#w3908occ2, the_nameless_one/dragonmail#w3908occ3
+- **fragmented** ×2 (lines 302, 360): the_nameless_one/dragonmail#w3295, the_nameless_one/dragonmail#w3295occ2
+- **myself** ×3 (lines 302, 316, 394): the_nameless_one/dragonmail#w5831, the_nameless_one/dragonmail#w5831occ2, the_nameless_one/dragonmail#w5831occ3
+- **pieces** ×5 (lines 304, 312, 316, 324, 340): the_nameless_one/dragonmail#w1228, the_nameless_one/dragonmail#w1228occ2, the_nameless_one/dragonmail#w1228occ3, the_nameless_one/dragonmail#w1228occ4, the_nameless_one/dragonmail#w1228occ5
+- **Blue** ×1 (lines 308): the_nameless_one/dragonmail#w7953
+- **depth** ×1 (lines 308): the_nameless_one/dragonmail#w3160
+- **strategy** ×1 (lines 308): the_nameless_one/dragonmail#w3504
+- **Green** ×1 (lines 310): the_nameless_one/dragonmail#w2149
+- **growth** ×1 (lines 310): the_nameless_one/dragonmail#w1997
+- **adaptation** ×1 (lines 310): the_nameless_one/dragonmail#w5685
+- **evolution** ×1 (lines 310): the_nameless_one/dragonmail#w2403
+- **final moments** ×1 (lines 316): the_nameless_one/dragonmail#w1046
+- **moments** ×2 (lines 316, 350): the_nameless_one/dragonmail#w1488, the_nameless_one/dragonmail#w1488occ2
+- **binding** ×2 (lines 316, 320): the_nameless_one/dragonmail#w2492, the_nameless_one/dragonmail#w2492occ2
+- **Distributed** ×1 (lines 316): the_nameless_one/dragonmail#w6578
+- **Object** ×1 (lines 320) [variant of object]: the_nameless_one/dragonmail#w8953
+- **fragments** ×6 (lines 324, 336, 342, 348, 428, 430): the_nameless_one/dragonmail#w1950, the_nameless_one/dragonmail#w1950occ2, the_nameless_one/dragonmail#w1950occ3, the_nameless_one/dragonmail#w1950occ4, the_nameless_one/dragonmail#w1950occ5, the_nameless_one/dragonmail#w1950occ6
+- **Lost** ×1 (lines 324): the_nameless_one/dragonmail#w8956
+- **realities** ×1 (lines 324): the_nameless_one/dragonmail#w8104
+- **reassembled** ×1 (lines 328): the_nameless_one/dragonmail#w8958
+- **hid** ×1 (lines 328): the_nameless_one/dragonmail#w8959
+- **worthy** ×3 (lines 328, 394, 436): the_nameless_one/dragonmail#w8781, the_nameless_one/dragonmail#w8781occ2, the_nameless_one/dragonmail#w8781occ3
+- **bonding** ×1 (lines 332): the_nameless_one/dragonmail#w7327
+- **unite** ×1 (lines 336): the_nameless_one/dragonmail#w8960
+- **bonds** ×1 (lines 336): the_nameless_one/dragonmail#w2533
+- **soul** ×3 (lines 336, 394, 436): the_nameless_one/dragonmail#w4523, the_nameless_one/dragonmail#w4523occ2, the_nameless_one/dragonmail#w4523occ3
+- **years** ×4 (lines 342, 352, 362, 384): the_nameless_one/dragonmail#w144, the_nameless_one/dragonmail#w144occ2, the_nameless_one/dragonmail#w144occ3, the_nameless_one/dragonmail#w144occ4
+- **decades** ×2 (lines 342, 352): the_nameless_one/dragonmail#w2544, the_nameless_one/dragonmail#w2544occ2
+- **waits** ×1 (lines 342): the_nameless_one/dragonmail#w7407
+- **east** ×1 (lines 342): the_nameless_one/dragonmail#w8963
+- **partner** ×2 (lines 344, 372) [variant of Partner]: the_nameless_one/dragonmail#w6210, the_nameless_one/dragonmail#w6210occ2
+- **unites** ×1 (lines 348): the_nameless_one/dragonmail#w8965
+- **becomes** ×2 (lines 348, 408): the_nameless_one/dragonmail#w3102, the_nameless_one/dragonmail#w3102occ2
+- **young** ×1 (lines 348): the_nameless_one/dragonmail#w321
+- **Adolescent** ×1 (lines 348): the_nameless_one/dragonmail#w8966
+- **creature** ×1 (lines 348): the_nameless_one/dragonmail#w563
+- **newly born** ×1 (lines 348): the_nameless_one/dragonmail#w1252
+- **learn** ×1 (lines 348): the_nameless_one/dragonmail#w984
+- **grow** ×2 (lines 348, 352): the_nameless_one/dragonmail#w781, the_nameless_one/dragonmail#w781occ2
+- **mature** ×2 (lines 348, 360): the_nameless_one/dragonmail#w3333, the_nameless_one/dragonmail#w3333occ2
+- **experience** ×2 (lines 348, 360): the_nameless_one/dragonmail#w769, the_nameless_one/dragonmail#w769occ2
+- **injured** ×1 (lines 350): the_nameless_one/dragonmail#w2511
+- **self-preservation** ×1 (lines 350): the_nameless_one/dragonmail#w994
+- **loyalty** ×1 (lines 350): the_nameless_one/dragonmail#w7673
+- **freeze** ×1 (lines 350): the_nameless_one/dragonmail#w2581
+- **afraid** ×1 (lines 350): the_nameless_one/dragonmail#w1438
+- **vulnerable** ×1 (lines 350): the_nameless_one/dragonmail#w1730
+- **critical** ×1 (lines 350): the_nameless_one/dragonmail#w3491
+- **teach** ×2 (lines 350, 422) [variant of Teach]: the_nameless_one/dragonmail#w685, the_nameless_one/dragonmail#w685occ2
+- **train** ×1 (lines 350): the_nameless_one/dragonmail#w8967
+- **trust** ×1 (lines 350): the_nameless_one/dragonmail#w1582
+- **reliable** ×1 (lines 352): the_nameless_one/dragonmail#w8968
+- **How** ×2 (lines 358, 382): the_nameless_one/dragonmail#w1606, the_nameless_one/dragonmail#w1606occ2
+- **reunited** ×1 (lines 360): the_nameless_one/dragonmail#w8973
+- **interface** ×2 (lines 360, 384): the_nameless_one/dragonmail#w3206, the_nameless_one/dragonmail#w3206occ2
+- **Teach** ×1 (lines 360) [variant of teach]: the_nameless_one/dragonmail#w1497
+- **Help** ×1 (lines 360): the_nameless_one/dragonmail#w1496
+- **faster** ×1 (lines 360): the_nameless_one/dragonmail#w1211
+- **combat** ×1 (lines 360): the_nameless_one/dragonmail#w3380
+- **parasite** ×2 (lines 364, 370): the_nameless_one/dragonmail#w7980, the_nameless_one/dragonmail#w7980occ2
+- **resource** ×1 (lines 364): the_nameless_one/dragonmail#w3025
+- **Partner** ×1 (lines 364) [variant of partner]: the_nameless_one/dragonmail#w8976
+- **Tool** ×1 (lines 364): the_nameless_one/dragonmail#w6975
+- **original** ×1 (lines 364): the_nameless_one/dragonmail#w2227
+- **design** ×1 (lines 364): the_nameless_one/dragonmail#w1897
+- **construct** ×3 (lines 368, 378, 388): the_nameless_one/dragonmail#w8978, the_nameless_one/dragonmail#w8978occ2, the_nameless_one/dragonmail#w8978occ3
+- **infected** ×1 (lines 370): the_nameless_one/dragonmail#w8091
+- **SLAVE** ×1 (lines 374) [all caps]: the_nameless_one/dragonmail#w8981
+- **CONTROL** ×1 (lines 374) [all caps]: the_nameless_one/dragonmail#w8302
+- **DEVICE** ×1 (lines 374) [all caps]: the_nameless_one/dragonmail#w8982
+- **bonded** ×1 (lines 374): the_nameless_one/dragonmail#w8983
+- **overseer** ×1 (lines 374): the_nameless_one/dragonmail#w3931
+- **irony** ×1 (lines 374): the_nameless_one/dragonmail#w4334
+- **predators** ×1 (lines 376): the_nameless_one/dragonmail#w4322
+- **cooperate** ×1 (lines 376): the_nameless_one/dragonmail#w4234
+- **Technical** ×1 (lines 384): the_nameless_one/dragonmail#w8992
+- **Data** ×1 (lines 384): the_nameless_one/dragonmail#w8277
+- **transfer** ×1 (lines 384): the_nameless_one/dragonmail#w6417
+- **armor-consciousness** ×1 (lines 384): the_nameless_one/dragonmail#w7457occ19
+- **experiences** ×1 (lines 384): the_nameless_one/dragonmail#w6190
+- **adapting** ×1 (lines 384): the_nameless_one/dragonmail#w3819
+- **The soul-bond** ×1 (lines 394): the_nameless_one/dragonmail#w10occ81
+- **The partnership** ×1 (lines 394): the_nameless_one/dragonmail#w10occ83
+- **the Library's architecture** ×1 (lines 414): the_nameless_one/dragonmail#w20occ130
+- **the three of us** ×1 (lines 420): the_nameless_one/dragonmail#w20occ132
+
+## Not found in the cited line (kept for review)
+
+- L21: ribs
+- L23: mining equipment
+- L31: tongue
+- L35: breath
+- L39: 
+- L57: water
+- L61: chamber
+- L63: Nephoretti
+- L65: technology
+- L69: passage
+- L71: claustrophobia
+- L81: pond
+- L85: water
+- L89: physical realm
+- L89: Ethereal Realm
+- L93: water
+- L99: water
+- L101: Year 17,503
+- L101: scene 026.1
+- L103: scene 026.2
+- L109: Subterranean Cavern / Portal Pond
+- L110: Subterranean Cavern / Portal Pond
+- L111: The Nameless One
+- L111: Applicator
+- L112: scene 026.2
+- L112: the nephoretti
+- L112: gifts
+- L113: scene 026.2
+- L118: Nephoretti
+- L120: Nephoretti
+- L120: fragment
+- L120: Survivor
+- L120: killed
+- L120: us
+- L126: The Nameless One
+- L126: hands
+- L126: eyes
+- L126: visual cortex
+- L126: perception
+- L128: The Nameless One
+- L130: The Nameless One
+- L132: The Nameless One
+- L132: hand
+- L136: The Nameless One
+- L136: perception
+- L136: communication
+- L138: The Nameless One
+- L138: hand
+- L138: question gesture
+- L144: The Nephoretti
+- L146: The Nephoretti
+- L152: the Aeon Keepers
+- L154: the Aeon Keepers
+- L158: communication
+- L164: the Aeon Keepers
+- L166: the Aeon Keepers
+- L168: the ancient beings
+- L168: the scarred one
+- L168: gesture-language
+- L168: the five
+- L168: hive-mind enslavement
+- L168: individuals
+- L168: Oreck
+- L168: compulsion
+- L168: three hundred freed slaves
+- L168: captivity
+- L168: ruins
+- L170: communication
+- L170: leader
+- L170: powers
+- L170: spaces
+- L170: physical realm
+- L172: hands
+- L186: 
+- L209: he
+- L213: Library
+- L219: Library
+- L225: The Nameless One
+- L241: Anunnaki's arrival
+- L241: conquest
+- L241: laws
+- L241: witnesses
+- L241: actors
+- L247: 
+- L272: starlight
+- L274: Library
+- L276: Geralt
+- L278: Library
+- L280: Library
+- L284: Library
+- L286: Library
+- L290: Anunnaki
+- L292: Tiamat
+- L294: Tiamat
+- L296: Aeon Keepers
+- L296: power
+- L296: tool
+- L296: champion
+- L296: Aeon Keeper knowledge
+- L302: fragmentation
+- L304: red
+- L304: passion
+- L304: courage
+- L304: rage
+- L304: injustice
+- L312: glowing
+- L316: realities
+- L316: shattered
+- L328: pieces
+- L336: merge
+- L338: Anunnaki
+- L340: Anunnaki
+- L344: complete
+- L344: armor
+- L344: unites
+- L344: fragments
+- L344: merge
+- L344: becomes
+- L344: young
+- L344: adolescent
+- L344: creature
+- L344: newly born
+- L344: learn
+- L344: grow
+- L344: mature
+- L344: experience
+- L350: armor
+- L350: override
+- L352: armor
+- L354: Host
+- L354: Applicator
+- L362: Applicator
+- L362: parasite
+- L362: partner
+- L362: Tool
+- L362: purposes
+- L362: original
+- L362: design
+- L376: consciousness
+- L378: minds
+- L378: one
+- L378: body
+- L378: one
+- L378: purpose
+- L380: technical
+- L380: interface
+- L380: data
+- L380: transfer
+- L380: armor-consciousness
+- L380: learning
+- L380: experiences
+- L380: adapting
+- L380: organic
+- L380: host
+- L380: months
+- L380: years
+- L344: armor
+- L350: armor
+- L352: armor
+- L364: armor
+- L374: armor
+- L378: armor
+- L380: armor
+- L394: the armor
+- L404: the Aeon Keeper
+- L404: the metal
+- L406: the Anunnaki
+- L406: the populations
+- L406: the conquest
+- L406: the consequences
+- L410: the Library
+- L416: the Aeon Keeper
+- L416: the metal
+- L416: the sacred laws
+- L418: the armor
+- L420: the human determination
+- L420: the Anunnaki cunning
+- L420: the Aeon Keeper fury
+- L426: the armor
+- L430: the fragments
+- L432: the Earth
+- L434: the armor
+- L436: the armor
+- L438: the next worthy soul

@@ -1,0 +1,733 @@
+---
+chapter_number: '105'
+chapter: the_discordant_pulse_south/garden_grove
+index_kind: objects
+source: book_20_the_discordant_pulse_south/105_garden_grove.md
+source_sha256: 32b61a7f76cfc34c3fadfc51d3ab741e170e5eb818b22181e642ef8e6aa503ef
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_discordant_pulse_south/garden_grove
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The grove giants** ×20 (lines 8, 24, 30, 114, 118, 128, 170, 184, 206, 230, 236, 306, 314, 346, 412, 418, 420, 454, 460, 562) [variant of the grove giants]: the_discordant_pulse_south/garden_grove#w10occ3, the_discordant_pulse_south/garden_grove#w10occ9, the_discordant_pulse_south/garden_grove#w10occ11, the_discordant_pulse_south/garden_grove#w10occ30, the_discordant_pulse_south/garden_grove#w10occ32, the_discordant_pulse_south/garden_grove#w10occ37 …
+- **grove giants** ×47 (lines 8, 18, 24, 30, 56, 82, 114, 116, 118, 120, 128, 146, 158, 170, 184, 190, 206, 230, 236, 282, 306, 314, 324, 336, 346, 370, 372, 382, 392, 394, 408, 412, 418, 420, 440, 454, 460, 482, 510, 562, 580, 680, 734, 746, 750, 778, 780): the_discordant_pulse_south/garden_grove#w18738occ2, the_discordant_pulse_south/garden_grove#w18738occ3, the_discordant_pulse_south/garden_grove#w18738occ4, the_discordant_pulse_south/garden_grove#w18738occ5, the_discordant_pulse_south/garden_grove#w18738occ6, the_discordant_pulse_south/garden_grove#w18738occ7 …
+- **giants** ×112 (lines 8, 12, 18, 20, 22, 24, 30, 36, 44, 54, 56, 60, 68, 74, 82, 100, 110, 112, 114, 116, 118, 120, 124, 128, 140, 146, 148, 158, 170, 184, 188, 190, 206, 216, 230, 236, 264, 282, 306, 310, 312, 314, 324, 336, 344, 346, 350, 368, 370, 372, 378, 382, 392, 394, 408, 412, 418, 420, 422, 430, 432, 440, 454, 460, 476, 480, 482, 498, 510, 562, 580, 582, 588, 602, 676, 678, 680, 682, 714, 734, 736, 738, 746, 748, 750, 752, 772, 778, 780, 802, 816): the_discordant_pulse_south/garden_grove#w1126, the_discordant_pulse_south/garden_grove#w1126occ2, the_discordant_pulse_south/garden_grove#w1126occ3, the_discordant_pulse_south/garden_grove#w1126occ4, the_discordant_pulse_south/garden_grove#w1126occ5, the_discordant_pulse_south/garden_grove#w1126occ6 …
+- **Garden Grove** ×8 (lines 8, 56, 158, 346, 474, 522, 562, 614) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w1677, the_discordant_pulse_south/garden_grove#w1677occ2, the_discordant_pulse_south/garden_grove#w1677occ3, the_discordant_pulse_south/garden_grove#w1677occ4, the_discordant_pulse_south/garden_grove#w1677occ5, the_discordant_pulse_south/garden_grove#w1677occ6 …
+- **the plaza** ×12 (lines 10, 18, 82, 206, 228, 236, 264, 306, 312, 602, 694, 746) [variant of The plaza]: the_discordant_pulse_south/garden_grove#w20occ3, the_discordant_pulse_south/garden_grove#w20occ13, the_discordant_pulse_south/garden_grove#w20occ80, the_discordant_pulse_south/garden_grove#w20occ201, the_discordant_pulse_south/garden_grove#w20occ235, the_discordant_pulse_south/garden_grove#w20occ245 …
+- **plaza** ×14 (lines 10, 18, 82, 206, 228, 236, 264, 306, 312, 324, 602, 634, 694, 746): the_discordant_pulse_south/garden_grove#w11686, the_discordant_pulse_south/garden_grove#w11686occ2, the_discordant_pulse_south/garden_grove#w11686occ3, the_discordant_pulse_south/garden_grove#w11686occ4, the_discordant_pulse_south/garden_grove#w11686occ5, the_discordant_pulse_south/garden_grove#w11686occ6 …
+- **eyes** ×42 (lines 10, 36, 42, 60, 82, 90, 92, 98, 102, 146, 156, 170, 184, 188, 206, 226, 262, 288, 292, 312, 326, 344, 346, 352, 394, 408, 440, 478, 504, 552, 576, 600, 610, 630, 668, 716, 738, 760): the_discordant_pulse_south/garden_grove#w1180, the_discordant_pulse_south/garden_grove#w1180occ2, the_discordant_pulse_south/garden_grove#w1180occ3, the_discordant_pulse_south/garden_grove#w1180occ4, the_discordant_pulse_south/garden_grove#w1180occ5, the_discordant_pulse_south/garden_grove#w1180occ6 …
+- **the walls** ×14 (lines 10, 18, 32, 86, 170, 234, 310, 324, 346, 452, 696, 710, 734, 790): the_discordant_pulse_south/garden_grove#w20occ4, the_discordant_pulse_south/garden_grove#w20occ15, the_discordant_pulse_south/garden_grove#w20occ32, the_discordant_pulse_south/garden_grove#w20occ86, the_discordant_pulse_south/garden_grove#w20occ166, the_discordant_pulse_south/garden_grove#w20occ242 …
+- **walls** ×22 (lines 10, 18, 32, 86, 170, 234, 310, 324, 346, 348, 440, 452, 460, 472, 476, 498, 668, 696, 710, 734, 790): the_discordant_pulse_south/garden_grove#w1114, the_discordant_pulse_south/garden_grove#w1114occ2, the_discordant_pulse_south/garden_grove#w1114occ3, the_discordant_pulse_south/garden_grove#w1114occ4, the_discordant_pulse_south/garden_grove#w1114occ5, the_discordant_pulse_south/garden_grove#w1114occ6 …
+- **hands** ×14 (lines 10, 32, 44, 146, 214, 248, 262, 282, 408, 634, 636, 672, 702, 824): the_discordant_pulse_south/garden_grove#w570, the_discordant_pulse_south/garden_grove#w570occ2, the_discordant_pulse_south/garden_grove#w570occ3, the_discordant_pulse_south/garden_grove#w570occ4, the_discordant_pulse_south/garden_grove#w570occ5, the_discordant_pulse_south/garden_grove#w570occ6 …
+- **tools** ×1 (lines 10): the_discordant_pulse_south/garden_grove#w2862
+- **their voices** ×12 (lines 10, 184, 262, 296, 324, 382, 408, 454, 480, 502, 602): the_discordant_pulse_south/garden_grove#w48occ5, the_discordant_pulse_south/garden_grove#w48occ35, the_discordant_pulse_south/garden_grove#w48occ51, the_discordant_pulse_south/garden_grove#w48occ54, the_discordant_pulse_south/garden_grove#w48occ64, the_discordant_pulse_south/garden_grove#w48occ73 …
+- **voices** ×19 (lines 10, 184, 262, 280, 296, 324, 364, 382, 408, 418, 420, 454, 480, 502, 530, 602, 646, 724): the_discordant_pulse_south/garden_grove#w2284, the_discordant_pulse_south/garden_grove#w2284occ2, the_discordant_pulse_south/garden_grove#w2284occ3, the_discordant_pulse_south/garden_grove#w2284occ4, the_discordant_pulse_south/garden_grove#w2284occ5, the_discordant_pulse_south/garden_grove#w2284occ6 …
+- **the pulse** ×36 (lines 10, 12, 44, 56, 66, 82, 100, 120, 124, 152, 168, 178, 184, 208, 224, 282, 332, 408, 434, 438, 454, 462, 500, 524, 546, 570, 594, 654, 674, 712, 714, 724, 740, 774, 788) [variant of The pulse, variant of The Pulse]: the_discordant_pulse_south/garden_grove#w20occ5, the_discordant_pulse_south/garden_grove#w20occ6, the_discordant_pulse_south/garden_grove#w20occ46, the_discordant_pulse_south/garden_grove#w20occ54, the_discordant_pulse_south/garden_grove#w20occ62, the_discordant_pulse_south/garden_grove#w20occ76 …
+- **pulse** ×60 (lines 10, 12, 16, 44, 56, 62, 66, 72, 82, 100, 114, 120, 124, 144, 152, 168, 174, 178, 184, 192, 194, 204, 208, 224, 256, 282, 310, 332, 350, 370, 382, 400, 408, 434, 438, 454, 462, 484, 500, 524, 540, 546, 570, 578, 594, 608, 626, 640, 644, 654, 674, 712, 714, 724, 740, 774, 788, 820): the_discordant_pulse_south/garden_grove#w1838, the_discordant_pulse_south/garden_grove#w1838occ2, the_discordant_pulse_south/garden_grove#w1838occ3, the_discordant_pulse_south/garden_grove#w1838occ4, the_discordant_pulse_south/garden_grove#w1838occ5, the_discordant_pulse_south/garden_grove#w1838occ6 …
+- **the giants** ×8 (lines 12, 20, 68, 100, 282, 420, 432, 738) [variant of The giants]: the_discordant_pulse_south/garden_grove#w20occ7, the_discordant_pulse_south/garden_grove#w20occ17, the_discordant_pulse_south/garden_grove#w20occ63, the_discordant_pulse_south/garden_grove#w20occ102, the_discordant_pulse_south/garden_grove#w20occ290, the_discordant_pulse_south/garden_grove#w20occ443 …
+- **the white crystal** ×2 (lines 14, 478): the_discordant_pulse_south/garden_grove#w20occ9, the_discordant_pulse_south/garden_grove#w20occ531
+- **crystal** ×34 (lines 14, 32, 36, 82, 140, 184, 210, 414, 432, 438, 478, 480, 498, 512, 524, 528, 530, 540, 546, 552, 576, 580, 588, 602, 626, 630, 648, 654, 680, 702, 726): the_discordant_pulse_south/garden_grove#w1113, the_discordant_pulse_south/garden_grove#w1113occ2, the_discordant_pulse_south/garden_grove#w1113occ3, the_discordant_pulse_south/garden_grove#w1113occ4, the_discordant_pulse_south/garden_grove#w1113occ5, the_discordant_pulse_south/garden_grove#w1113occ6 …
+- **Teryn** ×57 (lines 14, 18, 24, 38, 40, 44, 46, 60, 74, 108, 112, 126, 140, 148, 150, 156, 158, 160, 174, 190, 194, 210, 214, 236, 248, 252, 260, 272, 288, 324, 332, 360, 368, 372, 396, 416, 434, 444, 458, 486, 506, 514, 544, 554, 594, 596, 604, 614, 626, 640, 652, 658, 742, 748, 752, 756, 760) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w19867, the_discordant_pulse_south/garden_grove#w19867occ2, the_discordant_pulse_south/garden_grove#w19867occ3, the_discordant_pulse_south/garden_grove#w19867occ4, the_discordant_pulse_south/garden_grove#w19867occ5, the_discordant_pulse_south/garden_grove#w19867occ6 …
+- **Stone** ×12 (lines 14, 36, 94, 156, 228, 234, 306, 394, 418, 528, 544, 580) [capitalised mid-sentence, variant of stone]: the_discordant_pulse_south/garden_grove#w2395, the_discordant_pulse_south/garden_grove#w2395occ2, the_discordant_pulse_south/garden_grove#w2395occ4, the_discordant_pulse_south/garden_grove#w2395occ5, the_discordant_pulse_south/garden_grove#w2395occ6, the_discordant_pulse_south/garden_grove#w2395occ7 …
+- **the base of the needle** ×3 (lines 14, 86, 524): the_discordant_pulse_south/garden_grove#w20occ10, the_discordant_pulse_south/garden_grove#w20occ87, the_discordant_pulse_south/garden_grove#w20occ580
+- **base** ×12 (lines 14, 44, 82, 86, 258, 304, 326, 364, 370, 408, 480, 524): the_discordant_pulse_south/garden_grove#w2480, the_discordant_pulse_south/garden_grove#w2480occ2, the_discordant_pulse_south/garden_grove#w2480occ3, the_discordant_pulse_south/garden_grove#w2480occ4, the_discordant_pulse_south/garden_grove#w2480occ5, the_discordant_pulse_south/garden_grove#w2480occ6 …
+- **the needle** ×54 (lines 14, 24, 32, 44, 60, 68, 74, 82, 86, 98, 114, 140, 148, 158, 170, 178, 188, 210, 226, 234, 258, 264, 282, 298, 304, 306, 310, 314, 324, 358, 364, 370, 372, 394, 396, 408, 432, 444, 460, 464, 510, 524, 528, 570, 572, 578, 634, 670, 702, 742, 756, 798, 804): the_discordant_pulse_south/garden_grove#w20occ11, the_discordant_pulse_south/garden_grove#w20occ26, the_discordant_pulse_south/garden_grove#w20occ35, the_discordant_pulse_south/garden_grove#w20occ45, the_discordant_pulse_south/garden_grove#w20occ60, the_discordant_pulse_south/garden_grove#w20occ65 …
+- **needle** ×54 (lines 14, 24, 32, 44, 60, 68, 74, 82, 86, 98, 100, 114, 140, 148, 158, 170, 178, 188, 210, 226, 234, 258, 264, 282, 298, 304, 306, 314, 324, 358, 370, 372, 394, 396, 408, 432, 444, 460, 464, 480, 510, 524, 528, 570, 572, 578, 634, 670, 702, 742, 756, 798, 804): the_discordant_pulse_south/garden_grove#w3481, the_discordant_pulse_south/garden_grove#w3481occ2, the_discordant_pulse_south/garden_grove#w3481occ3, the_discordant_pulse_south/garden_grove#w3481occ4, the_discordant_pulse_south/garden_grove#w3481occ5, the_discordant_pulse_south/garden_grove#w3481occ6 …
+- **the stone** ×21 (lines 14, 98, 146, 158, 170, 194, 216, 248, 272, 288, 312, 370, 478, 484, 524, 636, 668, 696, 708, 792, 816): the_discordant_pulse_south/garden_grove#w20occ12, the_discordant_pulse_south/garden_grove#w20occ95, the_discordant_pulse_south/garden_grove#w20occ143, the_discordant_pulse_south/garden_grove#w20occ151, the_discordant_pulse_south/garden_grove#w20occ164, the_discordant_pulse_south/garden_grove#w20occ199 …
+- **stone** ×45 (lines 14, 44, 68, 98, 100, 140, 146, 158, 170, 194, 216, 248, 262, 272, 288, 312, 332, 346, 354, 370, 400, 432, 454, 460, 472, 478, 484, 498, 524, 634, 636, 668, 672, 674, 682, 696, 708, 746, 786, 792, 802, 816) [variant of Stone]: the_discordant_pulse_south/garden_grove#w340, the_discordant_pulse_south/garden_grove#w340occ2, the_discordant_pulse_south/garden_grove#w340occ3, the_discordant_pulse_south/garden_grove#w340occ4, the_discordant_pulse_south/garden_grove#w340occ5, the_discordant_pulse_south/garden_grove#w340occ6 …
+- **Sera** ×54 (lines 14, 20, 36, 44, 82, 84, 86, 90, 92, 98, 100, 122, 128, 148, 152, 190, 214, 238, 248, 254, 262, 282, 324, 352, 354, 358, 366, 370, 382, 392, 396, 398, 406, 412, 414, 420, 424, 480, 482, 486, 490, 512, 524, 532, 578, 626, 648, 656, 694, 708, 710, 716, 724, 816) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w11213, the_discordant_pulse_south/garden_grove#w11213occ2, the_discordant_pulse_south/garden_grove#w11213occ3, the_discordant_pulse_south/garden_grove#w11213occ4, the_discordant_pulse_south/garden_grove#w11213occ5, the_discordant_pulse_south/garden_grove#w11213occ6 …
+- **The pulse** ×14 (lines 16, 62, 72, 114, 144, 174, 192, 204, 256, 310, 382, 608, 626, 644) [variant of the pulse, variant of The Pulse]: the_discordant_pulse_south/garden_grove#w10occ6, the_discordant_pulse_south/garden_grove#w10occ16, the_discordant_pulse_south/garden_grove#w10occ17, the_discordant_pulse_south/garden_grove#w10occ29, the_discordant_pulse_south/garden_grove#w10occ41, the_discordant_pulse_south/garden_grove#w10occ50 …
+- **Kael** ×33 (lines 16, 38, 42, 62, 72, 100, 114, 144, 174, 178, 210, 212, 248, 256, 262, 324, 356, 374, 414, 434, 504, 568, 594, 600, 606, 636, 644, 702, 704, 714, 724, 788, 790) [capitalised mid-sentence, also a Codex name: character Kael]: the_discordant_pulse_south/garden_grove#w8998, the_discordant_pulse_south/garden_grove#w8998occ2, the_discordant_pulse_south/garden_grove#w8998occ3, the_discordant_pulse_south/garden_grove#w8998occ4, the_discordant_pulse_south/garden_grove#w8998occ5, the_discordant_pulse_south/garden_grove#w8998occ6 …
+- **the shelters** ×3 (lines 18, 86, 170) [variant of The shelters]: the_discordant_pulse_south/garden_grove#w20occ14, the_discordant_pulse_south/garden_grove#w20occ85, the_discordant_pulse_south/garden_grove#w20occ162
+- **shelters** ×9 (lines 18, 32, 86, 110, 170, 324, 452, 476, 580): the_discordant_pulse_south/garden_grove#w5666, the_discordant_pulse_south/garden_grove#w5666occ2, the_discordant_pulse_south/garden_grove#w5666occ3, the_discordant_pulse_south/garden_grove#w5666occ4, the_discordant_pulse_south/garden_grove#w5666occ5, the_discordant_pulse_south/garden_grove#w5666occ6 …
+- **the boundary** ×25 (lines 20, 36, 66, 120, 124, 174, 188, 206, 312, 346, 348, 356, 442, 478, 482, 484, 510, 514, 570, 608, 670, 712, 736, 770) [variant of The boundary]: the_discordant_pulse_south/garden_grove#w20occ19, the_discordant_pulse_south/garden_grove#w20occ38, the_discordant_pulse_south/garden_grove#w20occ61, the_discordant_pulse_south/garden_grove#w20occ123, the_discordant_pulse_south/garden_grove#w20occ127, the_discordant_pulse_south/garden_grove#w20occ172 …
+- **boundary** ×33 (lines 20, 36, 58, 66, 120, 124, 174, 178, 188, 206, 224, 312, 344, 346, 348, 356, 390, 442, 478, 482, 484, 500, 510, 514, 570, 608, 670, 676, 712, 736, 768, 770): the_discordant_pulse_south/garden_grove#w1047, the_discordant_pulse_south/garden_grove#w1047occ2, the_discordant_pulse_south/garden_grove#w1047occ3, the_discordant_pulse_south/garden_grove#w1047occ4, the_discordant_pulse_south/garden_grove#w1047occ5, the_discordant_pulse_south/garden_grove#w1047occ6 …
+- **The swamp giants** ×18 (lines 22, 24, 54, 118, 124, 140, 148, 188, 206, 306, 312, 344, 368, 430, 440, 498, 510, 676) [variant of the swamp giants]: the_discordant_pulse_south/garden_grove#w10occ8, the_discordant_pulse_south/garden_grove#w10occ10, the_discordant_pulse_south/garden_grove#w10occ15, the_discordant_pulse_south/garden_grove#w10occ33, the_discordant_pulse_south/garden_grove#w10occ36, the_discordant_pulse_south/garden_grove#w10occ40 …
+- **swamp giants** ×43 (lines 22, 24, 44, 54, 60, 74, 110, 112, 118, 120, 124, 128, 140, 148, 158, 170, 188, 206, 216, 230, 306, 310, 312, 344, 350, 368, 378, 430, 440, 498, 510, 676, 678, 682, 736, 746, 748, 752, 772, 778, 802, 816): the_discordant_pulse_south/garden_grove#w12831, the_discordant_pulse_south/garden_grove#w12831occ2, the_discordant_pulse_south/garden_grove#w12831occ3, the_discordant_pulse_south/garden_grove#w12831occ4, the_discordant_pulse_south/garden_grove#w12831occ5, the_discordant_pulse_south/garden_grove#w12831occ7 …
+- **the edge of the marsh** ×5 (lines 24, 56, 68, 390, 616): the_discordant_pulse_south/garden_grove#w20occ20, the_discordant_pulse_south/garden_grove#w20occ52, the_discordant_pulse_south/garden_grove#w20occ67, the_discordant_pulse_south/garden_grove#w20occ406, the_discordant_pulse_south/garden_grove#w20occ733
+- **the marsh** ×25 (lines 24, 56, 68, 80, 190, 208, 210, 310, 312, 322, 350, 380, 390, 432, 444, 452, 476, 504, 544, 562, 616, 640, 752, 760, 784) [variant of The marsh]: the_discordant_pulse_south/garden_grove#w20occ21, the_discordant_pulse_south/garden_grove#w20occ53, the_discordant_pulse_south/garden_grove#w20occ68, the_discordant_pulse_south/garden_grove#w20occ74, the_discordant_pulse_south/garden_grove#w20occ194, the_discordant_pulse_south/garden_grove#w20occ210 …
+- **marsh** ×31 (lines 24, 56, 68, 80, 110, 140, 190, 208, 210, 310, 312, 322, 350, 358, 372, 380, 390, 432, 444, 452, 476, 502, 504, 544, 562, 616, 640, 668, 752, 760, 784): the_discordant_pulse_south/garden_grove#w19147, the_discordant_pulse_south/garden_grove#w19147occ2, the_discordant_pulse_south/garden_grove#w19147occ3, the_discordant_pulse_south/garden_grove#w19147occ4, the_discordant_pulse_south/garden_grove#w19147occ5, the_discordant_pulse_south/garden_grove#w19147occ6 …
+- **time** ×13 (lines 24, 46, 48, 92, 110, 118, 310, 376, 424, 472, 606) [variant of Time]: the_discordant_pulse_south/garden_grove#w328, the_discordant_pulse_south/garden_grove#w328occ2, the_discordant_pulse_south/garden_grove#w328occ3, the_discordant_pulse_south/garden_grove#w328occ4, the_discordant_pulse_south/garden_grove#w328occ5, the_discordant_pulse_south/garden_grove#w328occ6 …
+- **the landing** ×8 (lines 24, 118, 226, 264, 282, 452, 472, 614): the_discordant_pulse_south/garden_grove#w20occ24, the_discordant_pulse_south/garden_grove#w20occ119, the_discordant_pulse_south/garden_grove#w20occ231, the_discordant_pulse_south/garden_grove#w20occ276, the_discordant_pulse_south/garden_grove#w20occ289, the_discordant_pulse_south/garden_grove#w20occ477 …
+- **landing** ×9 (lines 24, 118, 226, 264, 282, 452, 472, 614, 792): the_discordant_pulse_south/garden_grove#w1251, the_discordant_pulse_south/garden_grove#w1251occ2, the_discordant_pulse_south/garden_grove#w1251occ3, the_discordant_pulse_south/garden_grove#w1251occ4, the_discordant_pulse_south/garden_grove#w1251occ5, the_discordant_pulse_south/garden_grove#w1251occ6 …
+- **line** ×14 (lines 24, 68, 230, 306, 310, 350, 444, 500, 640, 670, 676, 678, 736, 774): the_discordant_pulse_south/garden_grove#w1372, the_discordant_pulse_south/garden_grove#w1372occ2, the_discordant_pulse_south/garden_grove#w1372occ3, the_discordant_pulse_south/garden_grove#w1372occ4, the_discordant_pulse_south/garden_grove#w1372occ5, the_discordant_pulse_south/garden_grove#w1372occ8 …
+- **the mountains** ×3 (lines 24, 372, 562): the_discordant_pulse_south/garden_grove#w20occ27, the_discordant_pulse_south/garden_grove#w20occ393, the_discordant_pulse_south/garden_grove#w20occ650
+- **the southern continent** ×1 (lines 24): the_discordant_pulse_south/garden_grove#w20occ29
+- **the outer complex** ×17 (lines 32, 98, 110, 146, 170, 184, 190, 206, 230, 372, 422, 528, 540, 580, 588, 602, 680) [variant of The outer complex]: the_discordant_pulse_south/garden_grove#w20occ30, the_discordant_pulse_south/garden_grove#w20occ96, the_discordant_pulse_south/garden_grove#w20occ110, the_discordant_pulse_south/garden_grove#w20occ139, the_discordant_pulse_south/garden_grove#w20occ163, the_discordant_pulse_south/garden_grove#w20occ182 …
+- **feet** ×8 (lines 32, 82, 86, 158, 226, 272, 804, 816): the_discordant_pulse_south/garden_grove#w342, the_discordant_pulse_south/garden_grove#w342occ2, the_discordant_pulse_south/garden_grove#w342occ3, the_discordant_pulse_south/garden_grove#w342occ4, the_discordant_pulse_south/garden_grove#w342occ5, the_discordant_pulse_south/garden_grove#w342occ6 …
+- **stones** ×9 (lines 32, 58, 68, 110, 324, 392, 476, 670, 770): the_discordant_pulse_south/garden_grove#w1886, the_discordant_pulse_south/garden_grove#w1886occ2, the_discordant_pulse_south/garden_grove#w1886occ3, the_discordant_pulse_south/garden_grove#w1886occ4, the_discordant_pulse_south/garden_grove#w1886occ5, the_discordant_pulse_south/garden_grove#w1886occ6 …
+- **the old workshops** ×2 (lines 32, 580): the_discordant_pulse_south/garden_grove#w20occ33, the_discordant_pulse_south/garden_grove#w20occ685
+- **high ceilings** ×2 (lines 32, 476): the_discordant_pulse_south/garden_grove#w2758, the_discordant_pulse_south/garden_grove#w2758occ3
+- **wide doorways** ×1 (lines 32): the_discordant_pulse_south/garden_grove#w5862occ2
+- **Nephoretti** ×29 (lines 32, 34, 100, 110, 170, 184, 226, 236, 292, 346, 350, 370, 382, 392, 412, 418, 420, 454, 476, 480, 482, 530, 562, 578, 676, 680, 734) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w688, the_discordant_pulse_south/garden_grove#w688occ2, the_discordant_pulse_south/garden_grove#w688occ3, the_discordant_pulse_south/garden_grove#w688occ4, the_discordant_pulse_south/garden_grove#w688occ5, the_discordant_pulse_south/garden_grove#w688occ6 …
+- **geometries** ×4 (lines 32, 170, 346, 432): the_discordant_pulse_south/garden_grove#w989, the_discordant_pulse_south/garden_grove#w989occ2, the_discordant_pulse_south/garden_grove#w989occ3, the_discordant_pulse_south/garden_grove#w989occ4
+- **the Nephoretti** ×11 (lines 34, 170, 346, 370, 412, 420, 454, 562, 676, 680) [variant of The Nephoretti]: the_discordant_pulse_south/garden_grove#w20occ36, the_discordant_pulse_south/garden_grove#w20occ165, the_discordant_pulse_south/garden_grove#w20occ347, the_discordant_pulse_south/garden_grove#w20occ385, the_discordant_pulse_south/garden_grove#w20occ435, the_discordant_pulse_south/garden_grove#w20occ442 …
+- **the notes** ×1 (lines 36): the_discordant_pulse_south/garden_grove#w20occ37
+- **The giants** ×6 (lines 36, 100, 236, 602, 676, 714) [variant of the giants]: the_discordant_pulse_south/garden_grove#w10occ12, the_discordant_pulse_south/garden_grove#w10occ23, the_discordant_pulse_south/garden_grove#w10occ74, the_discordant_pulse_south/garden_grove#w10occ196, the_discordant_pulse_south/garden_grove#w10occ227, the_discordant_pulse_south/garden_grove#w10occ238
+- **the wall** ×25 (lines 38, 140, 144, 174, 190, 210, 236, 282, 372, 434, 478, 504, 572, 594, 626, 634, 636, 674, 734, 738, 770, 784, 786, 792) [variant of The wall]: the_discordant_pulse_south/garden_grove#w20occ42, the_discordant_pulse_south/garden_grove#w20occ133, the_discordant_pulse_south/garden_grove#w20occ137, the_discordant_pulse_south/garden_grove#w20occ171, the_discordant_pulse_south/garden_grove#w20occ191, the_discordant_pulse_south/garden_grove#w20occ213 …
+- **wall** ×36 (lines 38, 60, 100, 110, 140, 144, 156, 174, 190, 210, 236, 262, 282, 372, 434, 462, 476, 478, 504, 552, 572, 594, 626, 634, 636, 672, 674, 734, 736, 738, 770, 784, 786, 792): the_discordant_pulse_south/garden_grove#w1709, the_discordant_pulse_south/garden_grove#w1709occ2, the_discordant_pulse_south/garden_grove#w1709occ3, the_discordant_pulse_south/garden_grove#w1709occ4, the_discordant_pulse_south/garden_grove#w1709occ5, the_discordant_pulse_south/garden_grove#w1709occ6 …
+- **head** ×11 (lines 42, 86, 152, 326, 352, 438, 490, 508, 580, 678, 778): the_discordant_pulse_south/garden_grove#w1224, the_discordant_pulse_south/garden_grove#w1224occ2, the_discordant_pulse_south/garden_grove#w1224occ3, the_discordant_pulse_south/garden_grove#w1224occ4, the_discordant_pulse_south/garden_grove#w1224occ5, the_discordant_pulse_south/garden_grove#w1224occ6 …
+- **Stone‑Jaw** ×10 (lines 44, 314, 326, 336, 478, 512, 516, 552, 556, 574) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w2395occ3, the_discordant_pulse_south/garden_grove#w2395occ9, the_discordant_pulse_south/garden_grove#w2395occ10, the_discordant_pulse_south/garden_grove#w2395occ11, the_discordant_pulse_south/garden_grove#w2395occ14, the_discordant_pulse_south/garden_grove#w2395occ15 …
+- **the younger giants** ×2 (lines 44, 588): the_discordant_pulse_south/garden_grove#w20occ44, the_discordant_pulse_south/garden_grove#w20occ695
+- **the scouts** ×1 (lines 44) [variant of The scouts]: the_discordant_pulse_south/garden_grove#w20occ48
+- **scouts** ×8 (lines 44, 100, 110, 138, 172, 344, 432, 592): the_discordant_pulse_south/garden_grove#w5631, the_discordant_pulse_south/garden_grove#w5631occ2, the_discordant_pulse_south/garden_grove#w5631occ3, the_discordant_pulse_south/garden_grove#w5631occ4, the_discordant_pulse_south/garden_grove#w5631occ5, the_discordant_pulse_south/garden_grove#w5631occ6 …
+- **the swamp giants** ×20 (lines 44, 74, 110, 112, 120, 128, 158, 170, 216, 230, 310, 350, 378, 678, 682, 746, 748, 752, 778, 816) [variant of The swamp giants]: the_discordant_pulse_south/garden_grove#w20occ49, the_discordant_pulse_south/garden_grove#w20occ72, the_discordant_pulse_south/garden_grove#w20occ111, the_discordant_pulse_south/garden_grove#w20occ115, the_discordant_pulse_south/garden_grove#w20occ122, the_discordant_pulse_south/garden_grove#w20occ128 …
+- **The Pulse** ×1 (lines 52) [variant of the pulse, variant of The pulse]: the_discordant_pulse_south/garden_grove#w10occ14
+- **weeks** ×3 (lines 56, 342, 462): the_discordant_pulse_south/garden_grove#w6274, the_discordant_pulse_south/garden_grove#w6274occ2, the_discordant_pulse_south/garden_grove#w6274occ3
+- **the grove giants** ×19 (lines 56, 116, 120, 146, 158, 190, 282, 324, 370, 372, 382, 392, 408, 440, 482, 510, 580, 680, 750) [variant of The grove giants]: the_discordant_pulse_south/garden_grove#w20occ51, the_discordant_pulse_south/garden_grove#w20occ117, the_discordant_pulse_south/garden_grove#w20occ121, the_discordant_pulse_south/garden_grove#w20occ140, the_discordant_pulse_south/garden_grove#w20occ152, the_discordant_pulse_south/garden_grove#w20occ192 …
+- **Renn** ×16 (lines 58, 100, 116, 142, 238, 262, 422, 442, 670, 674, 680, 682, 686, 776, 788) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w19896, the_discordant_pulse_south/garden_grove#w19896occ2, the_discordant_pulse_south/garden_grove#w19896occ3, the_discordant_pulse_south/garden_grove#w19896occ4, the_discordant_pulse_south/garden_grove#w19896occ5, the_discordant_pulse_south/garden_grove#w19896occ6 …
+- **the boundary stones** ×1 (lines 58): the_discordant_pulse_south/garden_grove#w20occ55
+- **the eastern wall** ×4 (lines 60, 156, 462, 552): the_discordant_pulse_south/garden_grove#w20occ56, the_discordant_pulse_south/garden_grove#w20occ150, the_discordant_pulse_south/garden_grove#w20occ510, the_discordant_pulse_south/garden_grove#w20occ637
+- **the ancient road** ×3 (lines 60, 188, 226): the_discordant_pulse_south/garden_grove#w20occ57, the_discordant_pulse_south/garden_grove#w20occ189, the_discordant_pulse_south/garden_grove#w20occ228
+- **the morning sun** ×1 (lines 60): the_discordant_pulse_south/garden_grove#w20occ58
+- **bodies** ×12 (lines 60, 140, 146, 230, 236, 312, 324, 392, 394, 502, 816): the_discordant_pulse_south/garden_grove#w316, the_discordant_pulse_south/garden_grove#w316occ2, the_discordant_pulse_south/garden_grove#w316occ3, the_discordant_pulse_south/garden_grove#w316occ4, the_discordant_pulse_south/garden_grove#w316occ5, the_discordant_pulse_south/garden_grove#w316occ6 …
+- **millennia** ×1 (lines 62): the_discordant_pulse_south/garden_grove#w491
+- **light** ×49 (lines 68, 74, 140, 178, 210, 236, 252, 272, 288, 306, 308, 312, 314, 344, 368, 370, 372, 394, 432, 444, 484, 500, 510, 516, 528, 540, 570, 576, 592, 594, 596, 600, 608, 614, 634, 640, 650, 654, 660, 676, 680, 696, 726, 732, 734, 756, 770, 804, 820) [variant of Light]: the_discordant_pulse_south/garden_grove#w1136, the_discordant_pulse_south/garden_grove#w1136occ2, the_discordant_pulse_south/garden_grove#w1136occ3, the_discordant_pulse_south/garden_grove#w1136occ4, the_discordant_pulse_south/garden_grove#w1136occ5, the_discordant_pulse_south/garden_grove#w1136occ6 …
+- **giant** ×37 (lines 68, 86, 90, 92, 96, 98, 100, 110, 156, 162, 226, 234, 236, 258, 292, 382, 414, 478, 482, 528, 530, 552, 576, 578, 682, 780, 782, 792, 794, 796, 816): the_discordant_pulse_south/garden_grove#w10581, the_discordant_pulse_south/garden_grove#w10581occ2, the_discordant_pulse_south/garden_grove#w10581occ3, the_discordant_pulse_south/garden_grove#w10581occ4, the_discordant_pulse_south/garden_grove#w10581occ5, the_discordant_pulse_south/garden_grove#w10581occ6 …
+- **the light** ×12 (lines 74, 178, 272, 288, 308, 368, 516, 570, 576, 596, 650, 660) [variant of The light]: the_discordant_pulse_south/garden_grove#w20occ70, the_discordant_pulse_south/garden_grove#w20occ174, the_discordant_pulse_south/garden_grove#w20occ282, the_discordant_pulse_south/garden_grove#w20occ298, the_discordant_pulse_south/garden_grove#w20occ315, the_discordant_pulse_south/garden_grove#w20occ381 …
+- **the Keeper** ×37 (lines 74, 152, 184, 194, 238, 250, 256, 276, 284, 296, 306, 316, 332, 344, 350, 354, 364, 368, 370, 394, 400, 432, 464, 484, 500, 502, 532, 578, 626, 640, 650, 676, 692, 696, 722, 824) [variant of The Keeper]: the_discordant_pulse_south/garden_grove#w20occ71, the_discordant_pulse_south/garden_grove#w20occ147, the_discordant_pulse_south/garden_grove#w20occ184, the_discordant_pulse_south/garden_grove#w20occ187, the_discordant_pulse_south/garden_grove#w20occ200, the_discordant_pulse_south/garden_grove#w20occ249 …
+- **Keeper** ×46 (lines 74, 124, 152, 178, 184, 194, 212, 238, 250, 256, 276, 284, 296, 306, 316, 332, 344, 350, 354, 364, 368, 370, 394, 400, 432, 438, 452, 454, 464, 484, 500, 502, 504, 532, 578, 626, 640, 650, 676, 692, 696, 700, 722, 816, 824) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w1052, the_discordant_pulse_south/garden_grove#w1052occ2, the_discordant_pulse_south/garden_grove#w1052occ3, the_discordant_pulse_south/garden_grove#w1052occ4, the_discordant_pulse_south/garden_grove#w1052occ5, the_discordant_pulse_south/garden_grove#w1052occ6 …
+- **the mist** ×2 (lines 80, 544): the_discordant_pulse_south/garden_grove#w20occ73, the_discordant_pulse_south/garden_grove#w20occ617
+- **the melody** ×1 (lines 84): the_discordant_pulse_south/garden_grove#w20occ81
+- **language** ×11 (lines 84, 100, 330, 346, 392, 408, 414, 422, 482, 540, 684): the_discordant_pulse_south/garden_grove#w645, the_discordant_pulse_south/garden_grove#w645occ2, the_discordant_pulse_south/garden_grove#w645occ3, the_discordant_pulse_south/garden_grove#w645occ4, the_discordant_pulse_south/garden_grove#w645occ5, the_discordant_pulse_south/garden_grove#w645occ6 …
+- **the settlement** ×7 (lines 84, 184, 206, 454, 476, 480, 732): the_discordant_pulse_south/garden_grove#w20occ83, the_discordant_pulse_south/garden_grove#w20occ179, the_discordant_pulse_south/garden_grove#w20occ205, the_discordant_pulse_south/garden_grove#w20occ492, the_discordant_pulse_south/garden_grove#w20occ526, the_discordant_pulse_south/garden_grove#w20occ538 …
+- **body** ×8 (lines 86, 258, 288, 306, 552, 578, 682, 796): the_discordant_pulse_south/garden_grove#w565, the_discordant_pulse_south/garden_grove#w565occ2, the_discordant_pulse_south/garden_grove#w565occ3, the_discordant_pulse_south/garden_grove#w565occ4, the_discordant_pulse_south/garden_grove#w565occ5, the_discordant_pulse_south/garden_grove#w565occ6 …
+- **The sound** ×2 (lines 88, 646) [variant of the sound]: the_discordant_pulse_south/garden_grove#w10occ20, the_discordant_pulse_south/garden_grove#w10occ216
+- **song** ×19 (lines 90, 262, 264, 282, 296, 358, 410, 420, 480, 516, 532, 578, 626, 756, 806, 808) [variant of Song]: the_discordant_pulse_south/garden_grove#w2881, the_discordant_pulse_south/garden_grove#w2881occ2, the_discordant_pulse_south/garden_grove#w2881occ3, the_discordant_pulse_south/garden_grove#w2881occ4, the_discordant_pulse_south/garden_grove#w2881occ5, the_discordant_pulse_south/garden_grove#w2881occ6 …
+- **the sound** ×7 (lines 90, 92, 94, 280, 476, 626, 722) [variant of The sound]: the_discordant_pulse_south/garden_grove#w20occ90, the_discordant_pulse_south/garden_grove#w20occ93, the_discordant_pulse_south/garden_grove#w20occ94, the_discordant_pulse_south/garden_grove#w20occ287, the_discordant_pulse_south/garden_grove#w20occ528, the_discordant_pulse_south/garden_grove#w20occ739 …
+- **the giant’s precise tone** ×1 (lines 92): the_discordant_pulse_south/garden_grove#w20occ91
+- **Voice** ×1 (lines 96): the_discordant_pulse_south/garden_grove#w8690
+- **Song** ×2 (lines 96, 384) [capitalised mid-sentence, variant of song]: the_discordant_pulse_south/garden_grove#w4591, the_discordant_pulse_south/garden_grove#w4591occ2
+- **That which calls** ×1 (lines 96): the_discordant_pulse_south/garden_grove#w721
+- **its eyes** ×7 (lines 98, 156, 292, 394, 478, 576): the_discordant_pulse_south/garden_grove#w265occ16, the_discordant_pulse_south/garden_grove#w265occ20, the_discordant_pulse_south/garden_grove#w265occ37, the_discordant_pulse_south/garden_grove#w265occ38, the_discordant_pulse_south/garden_grove#w265occ50, the_discordant_pulse_south/garden_grove#w265occ65 …
+- **the exchanges** ×1 (lines 100): the_discordant_pulse_south/garden_grove#w20occ98
+- **work** ×12 (lines 100, 184, 206, 262, 336, 370, 392, 408, 420, 476, 484, 602): the_discordant_pulse_south/garden_grove#w371, the_discordant_pulse_south/garden_grove#w371occ2, the_discordant_pulse_south/garden_grove#w371occ3, the_discordant_pulse_south/garden_grove#w371occ4, the_discordant_pulse_south/garden_grove#w371occ5, the_discordant_pulse_south/garden_grove#w371occ6 …
+- **the foundations of one** ×1 (lines 100): the_discordant_pulse_south/garden_grove#w20occ103
+- **the Nephoretti words** ×2 (lines 100, 480): the_discordant_pulse_south/garden_grove#w20occ104, the_discordant_pulse_south/garden_grove#w20occ540
+- **The Nephoretti** ×2 (lines 100, 184) [variant of the Nephoretti]: the_discordant_pulse_south/garden_grove#w10occ24, the_discordant_pulse_south/garden_grove#w10occ55
+- **the giant sounds** ×1 (lines 100): the_discordant_pulse_south/garden_grove#w20occ105
+- **water** ×19 (lines 100, 110, 246, 252, 288, 312, 364, 450, 452, 454, 456, 460, 464, 562, 708, 714, 826) [variant of Water]: the_discordant_pulse_south/garden_grove#w571, the_discordant_pulse_south/garden_grove#w571occ2, the_discordant_pulse_south/garden_grove#w571occ3, the_discordant_pulse_south/garden_grove#w571occ4, the_discordant_pulse_south/garden_grove#w571occ5, the_discordant_pulse_south/garden_grove#w571occ6 …
+- **the eyes** ×5 (lines 102, 440, 668, 760): the_discordant_pulse_south/garden_grove#w20occ106, the_discordant_pulse_south/garden_grove#w20occ465, the_discordant_pulse_south/garden_grove#w20occ467, the_discordant_pulse_south/garden_grove#w20occ785, the_discordant_pulse_south/garden_grove#w20occ895
+- **V. The Balance** ×1 (lines 106): the_discordant_pulse_south/garden_grove#w16933
+- **the council** ×3 (lines 108, 482, 564) [variant of The council]: the_discordant_pulse_south/garden_grove#w20occ107, the_discordant_pulse_south/garden_grove#w20occ553, the_discordant_pulse_south/garden_grove#w20occ652
+- **The fields** ×3 (lines 110, 170, 562) [variant of the fields]: the_discordant_pulse_south/garden_grove#w10occ26, the_discordant_pulse_south/garden_grove#w10occ47, the_discordant_pulse_south/garden_grove#w10occ173
+- **fields** ×8 (lines 110, 170, 372, 460, 462, 562, 564, 592): the_discordant_pulse_south/garden_grove#w3303, the_discordant_pulse_south/garden_grove#w3303occ2, the_discordant_pulse_south/garden_grove#w3303occ3, the_discordant_pulse_south/garden_grove#w3303occ4, the_discordant_pulse_south/garden_grove#w3303occ5, the_discordant_pulse_south/garden_grove#w3303occ6 …
+- **the stored food** ×1 (lines 110): the_discordant_pulse_south/garden_grove#w20occ109
+- **The wall** ×2 (lines 110, 476) [variant of the wall]: the_discordant_pulse_south/garden_grove#w10occ27, the_discordant_pulse_south/garden_grove#w10occ147
+- **The scouts** ×6 (lines 110, 138, 172, 344, 432, 592) [variant of the scouts]: the_discordant_pulse_south/garden_grove#w10occ28, the_discordant_pulse_south/garden_grove#w10occ39, the_discordant_pulse_south/garden_grove#w10occ49, the_discordant_pulse_south/garden_grove#w10occ104, the_discordant_pulse_south/garden_grove#w10occ133, the_discordant_pulse_south/garden_grove#w10occ189
+- **the eastern marsh** ×2 (lines 110, 140): the_discordant_pulse_south/garden_grove#w20occ112, the_discordant_pulse_south/garden_grove#w20occ131
+- **Ma'at** ×45 (lines 110, 140, 142, 146, 148, 156, 160, 170, 172, 184, 188, 206, 216, 344, 350, 358, 364, 368, 380, 394, 428, 432, 440, 444, 478, 496, 510, 516, 540, 544, 550, 552, 554, 572, 576, 588, 598, 608, 616, 626, 640, 652, 658, 676): the_discordant_pulse_south/garden_grove#w19963, the_discordant_pulse_south/garden_grove#w19963occ2, the_discordant_pulse_south/garden_grove#w19963occ3, the_discordant_pulse_south/garden_grove#w19963occ4, the_discordant_pulse_south/garden_grove#w19963occ5, the_discordant_pulse_south/garden_grove#w19963occ6 …
+- **the water** ×12 (lines 110, 252, 312, 450, 452, 456, 460, 464, 562, 714, 826): the_discordant_pulse_south/garden_grove#w20occ113, the_discordant_pulse_south/garden_grove#w20occ261, the_discordant_pulse_south/garden_grove#w20occ324, the_discordant_pulse_south/garden_grove#w20occ476, the_discordant_pulse_south/garden_grove#w20occ484, the_discordant_pulse_south/garden_grove#w20occ498 …
+- **something else** ×3 (lines 116, 688, 824): the_discordant_pulse_south/garden_grove#w128occ11, the_discordant_pulse_south/garden_grove#w128occ61, the_discordant_pulse_south/garden_grove#w128occ64
+- **Vairis** ×4 (lines 118, 456, 564, 740): the_discordant_pulse_south/garden_grove#w1486, the_discordant_pulse_south/garden_grove#w1486occ2, the_discordant_pulse_south/garden_grove#w1486occ3, the_discordant_pulse_south/garden_grove#w1486occ4
+- **The Keeper** ×4 (lines 124, 178, 212, 438) [variant of the Keeper]: the_discordant_pulse_south/garden_grove#w10occ35, the_discordant_pulse_south/garden_grove#w10occ51, the_discordant_pulse_south/garden_grove#w10occ67, the_discordant_pulse_south/garden_grove#w10occ134
+- **The council** ×1 (lines 130) [variant of the council]: the_discordant_pulse_south/garden_grove#w10occ38
+- **VI. Eyes of the Land** ×1 (lines 136): the_discordant_pulse_south/garden_grove#w16936
+- **the morning light** ×1 (lines 140): the_discordant_pulse_south/garden_grove#w20occ132
+- **figures** ×7 (lines 140, 160, 170, 350, 444, 544, 572): the_discordant_pulse_south/garden_grove#w6892, the_discordant_pulse_south/garden_grove#w6892occ2, the_discordant_pulse_south/garden_grove#w6892occ3, the_discordant_pulse_south/garden_grove#w6892occ4, the_discordant_pulse_south/garden_grove#w6892occ5, the_discordant_pulse_south/garden_grove#w6892occ6 …
+- **the sky** ×6 (lines 140, 594, 612, 652, 736, 808) [variant of The sky]: the_discordant_pulse_south/garden_grove#w20occ134, the_discordant_pulse_south/garden_grove#w20occ703, the_discordant_pulse_south/garden_grove#w20occ726, the_discordant_pulse_south/garden_grove#w20occ771, the_discordant_pulse_south/garden_grove#w20occ868, the_discordant_pulse_south/garden_grove#w20occ938
+- **the Ma'at** ×23 (lines 142, 146, 156, 160, 172, 184, 216, 350, 364, 368, 380, 444, 516, 540, 544, 550, 554, 576, 608, 652, 658, 676) [variant of The Ma'at]: the_discordant_pulse_south/garden_grove#w20occ136, the_discordant_pulse_south/garden_grove#w20occ141, the_discordant_pulse_south/garden_grove#w20occ149, the_discordant_pulse_south/garden_grove#w20occ155, the_discordant_pulse_south/garden_grove#w20occ170, the_discordant_pulse_south/garden_grove#w20occ181 …
+- **weapons** ×4 (lines 146, 190, 230, 236): the_discordant_pulse_south/garden_grove#w3042, the_discordant_pulse_south/garden_grove#w3042occ2, the_discordant_pulse_south/garden_grove#w3042occ3, the_discordant_pulse_south/garden_grove#w3042occ4
+- **the old** ×5 (lines 146, 390, 460, 530, 602): the_discordant_pulse_south/garden_grove#w20occ144, the_discordant_pulse_south/garden_grove#w20occ409, the_discordant_pulse_south/garden_grove#w20occ502, the_discordant_pulse_south/garden_grove#w20occ597, the_discordant_pulse_south/garden_grove#w20occ718
+- **The Ma'at** ×13 (lines 148, 358, 428, 432, 440, 496, 510, 552, 572, 598, 616, 626, 640) [variant of the Ma'at]: the_discordant_pulse_south/garden_grove#w10occ42, the_discordant_pulse_south/garden_grove#w10occ114, the_discordant_pulse_south/garden_grove#w10occ130, the_discordant_pulse_south/garden_grove#w10occ132, the_discordant_pulse_south/garden_grove#w10occ135, the_discordant_pulse_south/garden_grove#w10occ154 …
+- **claim** ×3 (lines 148, 172, 312): the_discordant_pulse_south/garden_grove#w1761, the_discordant_pulse_south/garden_grove#w1761occ2, the_discordant_pulse_south/garden_grove#w1761occ3
+- **the figures** ×5 (lines 160, 350, 444, 544, 572): the_discordant_pulse_south/garden_grove#w20occ156, the_discordant_pulse_south/garden_grove#w20occ360, the_discordant_pulse_south/garden_grove#w20occ470, the_discordant_pulse_south/garden_grove#w20occ613, the_discordant_pulse_south/garden_grove#w20occ669
+- **VII. The Long Watch** ×1 (lines 166): the_discordant_pulse_south/garden_grove#w16941
+- **The cold** ×7 (lines 170, 608, 666, 676, 704, 714, 790): the_discordant_pulse_south/garden_grove#w10occ46, the_discordant_pulse_south/garden_grove#w10occ199, the_discordant_pulse_south/garden_grove#w10occ218, the_discordant_pulse_south/garden_grove#w10occ226, the_discordant_pulse_south/garden_grove#w10occ234, the_discordant_pulse_south/garden_grove#w10occ239 …
+- **cold** ×25 (lines 170, 562, 570, 592, 596, 608, 626, 630, 634, 644, 648, 666, 676, 682, 688, 704, 714, 726, 748, 760, 790, 792, 802, 808): the_discordant_pulse_south/garden_grove#w2268, the_discordant_pulse_south/garden_grove#w2268occ2, the_discordant_pulse_south/garden_grove#w2268occ3, the_discordant_pulse_south/garden_grove#w2268occ4, the_discordant_pulse_south/garden_grove#w2268occ5, the_discordant_pulse_south/garden_grove#w2268occ6 …
+- **the stores** ×1 (lines 170): the_discordant_pulse_south/garden_grove#w20occ161
+- **structures** ×2 (lines 170, 440): the_discordant_pulse_south/garden_grove#w779, the_discordant_pulse_south/garden_grove#w779occ2
+- **techniques** ×2 (lines 170, 346): the_discordant_pulse_south/garden_grove#w488, the_discordant_pulse_south/garden_grove#w488occ2
+- **dark** ×18 (lines 170, 210, 246, 252, 296, 350, 502, 524, 576, 634, 648, 654, 680, 696, 710, 738, 746, 784): the_discordant_pulse_south/garden_grove#w1698, the_discordant_pulse_south/garden_grove#w1698occ2, the_discordant_pulse_south/garden_grove#w1698occ3, the_discordant_pulse_south/garden_grove#w1698occ4, the_discordant_pulse_south/garden_grove#w1698occ5, the_discordant_pulse_south/garden_grove#w1698occ6 …
+- **The boundary** ×3 (lines 178, 224, 500) [variant of the boundary]: the_discordant_pulse_south/garden_grove#w10occ52, the_discordant_pulse_south/garden_grove#w10occ69, the_discordant_pulse_south/garden_grove#w10occ156
+- **winter** ×11 (lines 184, 246, 282, 524, 544, 566, 596, 614, 626, 668, 688): the_discordant_pulse_south/garden_grove#w5333, the_discordant_pulse_south/garden_grove#w5333occ2, the_discordant_pulse_south/garden_grove#w5333occ3, the_discordant_pulse_south/garden_grove#w5333occ4, the_discordant_pulse_south/garden_grove#w5333occ5, the_discordant_pulse_south/garden_grove#w5333occ6 …
+- **the rhythm** ×6 (lines 184, 194, 210, 462, 540, 696): the_discordant_pulse_south/garden_grove#w20occ176, the_discordant_pulse_south/garden_grove#w20occ198, the_discordant_pulse_south/garden_grove#w20occ215, the_discordant_pulse_south/garden_grove#w20occ506, the_discordant_pulse_south/garden_grove#w20occ609, the_discordant_pulse_south/garden_grove#w20occ827
+- **the work** ×7 (lines 184, 206, 262, 336, 370, 420, 484): the_discordant_pulse_south/garden_grove#w20occ178, the_discordant_pulse_south/garden_grove#w20occ202, the_discordant_pulse_south/garden_grove#w20occ268, the_discordant_pulse_south/garden_grove#w20occ343, the_discordant_pulse_south/garden_grove#w20occ387, the_discordant_pulse_south/garden_grove#w20occ445 …
+- **the east** ×10 (lines 184, 216, 346, 384, 552, 570, 578, 600, 608, 612): the_discordant_pulse_south/garden_grove#w20occ183, the_discordant_pulse_south/garden_grove#w20occ221, the_discordant_pulse_south/garden_grove#w20occ351, the_discordant_pulse_south/garden_grove#w20occ405, the_discordant_pulse_south/garden_grove#w20occ640, the_discordant_pulse_south/garden_grove#w20occ663 …
+- **east** ×15 (lines 184, 216, 346, 368, 380, 384, 552, 570, 578, 580, 600, 608, 612, 640, 658): the_discordant_pulse_south/garden_grove#w8963, the_discordant_pulse_south/garden_grove#w8963occ2, the_discordant_pulse_south/garden_grove#w8963occ3, the_discordant_pulse_south/garden_grove#w8963occ4, the_discordant_pulse_south/garden_grove#w8963occ5, the_discordant_pulse_south/garden_grove#w8963occ6 …
+- **the crystal veins** ×8 (lines 184, 246, 296, 310, 370, 480, 530, 626) [variant of The crystal veins]: the_discordant_pulse_south/garden_grove#w20occ185, the_discordant_pulse_south/garden_grove#w20occ253, the_discordant_pulse_south/garden_grove#w20occ306, the_discordant_pulse_south/garden_grove#w20occ321, the_discordant_pulse_south/garden_grove#w20occ390, the_discordant_pulse_south/garden_grove#w20occ544 …
+- **Spring** ×1 (lines 186): the_discordant_pulse_south/garden_grove#w19943
+- **The sun** ×4 (lines 192, 594, 638) [variant of the sun]: the_discordant_pulse_south/garden_grove#w10occ57, the_discordant_pulse_south/garden_grove#w10occ58, the_discordant_pulse_south/garden_grove#w10occ190, the_discordant_pulse_south/garden_grove#w10occ211
+- **presence** ×8 (lines 194, 252, 274, 280, 288, 370, 484): the_discordant_pulse_south/garden_grove#w863, the_discordant_pulse_south/garden_grove#w863occ2, the_discordant_pulse_south/garden_grove#w863occ3, the_discordant_pulse_south/garden_grove#w863occ4, the_discordant_pulse_south/garden_grove#w863occ5, the_discordant_pulse_south/garden_grove#w863occ6 …
+- **The war** ×2 (lines 198, 444): the_discordant_pulse_south/garden_grove#w10occ60, the_discordant_pulse_south/garden_grove#w10occ137
+- **VIII. The Faltering** ×1 (lines 202): the_discordant_pulse_south/garden_grove#w16952
+- **the patrols** ×1 (lines 206): the_discordant_pulse_south/garden_grove#w20occ203
+- **the eastern Ma'at** ×3 (lines 206, 394, 478): the_discordant_pulse_south/garden_grove#w20occ207, the_discordant_pulse_south/garden_grove#w20occ414, the_discordant_pulse_south/garden_grove#w20occ534
+- **the moon** ×2 (lines 208, 502): the_discordant_pulse_south/garden_grove#w20occ209, the_discordant_pulse_south/garden_grove#w20occ568
+- **the stars** ×5 (lines 208, 216, 546, 596, 614): the_discordant_pulse_south/garden_grove#w20occ211, the_discordant_pulse_south/garden_grove#w20occ226, the_discordant_pulse_south/garden_grove#w20occ625, the_discordant_pulse_south/garden_grove#w20occ710, the_discordant_pulse_south/garden_grove#w20occ728
+- **The crystal veins** ×2 (lines 210, 524) [variant of the crystal veins]: the_discordant_pulse_south/garden_grove#w10occ65, the_discordant_pulse_south/garden_grove#w10occ160
+- **The light** ×4 (lines 210, 592, 608, 696) [variant of the light]: the_discordant_pulse_south/garden_grove#w10occ66, the_discordant_pulse_south/garden_grove#w10occ186, the_discordant_pulse_south/garden_grove#w10occ198, the_discordant_pulse_south/garden_grove#w10occ231
+- **years** ×16 (lines 210, 216, 224, 406, 452, 478, 498, 524, 538, 552, 560, 586, 608, 616, 626): the_discordant_pulse_south/garden_grove#w144, the_discordant_pulse_south/garden_grove#w144occ2, the_discordant_pulse_south/garden_grove#w144occ3, the_discordant_pulse_south/garden_grove#w144occ4, the_discordant_pulse_south/garden_grove#w144occ5, the_discordant_pulse_south/garden_grove#w144occ6 …
+- **wind** ×4 (lines 210, 272, 632, 794): the_discordant_pulse_south/garden_grove#w579, the_discordant_pulse_south/garden_grove#w579occ2, the_discordant_pulse_south/garden_grove#w579occ3, the_discordant_pulse_south/garden_grove#w579occ4
+- **shapes** ×20 (lines 216, 292, 350, 354, 358, 364, 540, 542, 544, 546, 550, 552, 572, 588, 608, 616, 784): the_discordant_pulse_south/garden_grove#w2934, the_discordant_pulse_south/garden_grove#w2934occ2, the_discordant_pulse_south/garden_grove#w2934occ3, the_discordant_pulse_south/garden_grove#w2934occ4, the_discordant_pulse_south/garden_grove#w2934occ5, the_discordant_pulse_south/garden_grove#w2934occ6 …
+- **IX. The Tide Breaks** ×1 (lines 222): the_discordant_pulse_south/garden_grove#w16958
+- **ground** ×10 (lines 226, 230, 236, 258, 310, 454, 732, 734, 740, 782): the_discordant_pulse_south/garden_grove#w196, the_discordant_pulse_south/garden_grove#w196occ2, the_discordant_pulse_south/garden_grove#w196occ3, the_discordant_pulse_south/garden_grove#w196occ4, the_discordant_pulse_south/garden_grove#w196occ5, the_discordant_pulse_south/garden_grove#w196occ6 …
+- **obsidian axe** ×2 (lines 234, 780): the_discordant_pulse_south/garden_grove#w4603, the_discordant_pulse_south/garden_grove#w4603occ4
+- **axe** ×3 (lines 234, 306, 780): the_discordant_pulse_south/garden_grove#w13247, the_discordant_pulse_south/garden_grove#w13247occ2, the_discordant_pulse_south/garden_grove#w13247occ3
+- **shoulder** ×1 (lines 234): the_discordant_pulse_south/garden_grove#w3469
+- **battle** ×9 (lines 234, 304, 348, 368, 392, 454, 478, 510, 816): the_discordant_pulse_south/garden_grove#w5483, the_discordant_pulse_south/garden_grove#w5483occ2, the_discordant_pulse_south/garden_grove#w5483occ3, the_discordant_pulse_south/garden_grove#w5483occ4, the_discordant_pulse_south/garden_grove#w5483occ5, the_discordant_pulse_south/garden_grove#w5483occ6 …
+- **stone axes** ×1 (lines 236): the_discordant_pulse_south/garden_grove#w340occ12
+- **obsidian spears** ×2 (lines 236, 746): the_discordant_pulse_south/garden_grove#w4603occ2, the_discordant_pulse_south/garden_grove#w4603occ3
+- **fists the size of boulders** ×1 (lines 236): the_discordant_pulse_south/garden_grove#w1880
+- **chamber** ×15 (lines 238, 246, 252, 288, 296, 364, 454, 464, 484, 532, 694, 700, 710, 816): the_discordant_pulse_south/garden_grove#w2662, the_discordant_pulse_south/garden_grove#w2662occ2, the_discordant_pulse_south/garden_grove#w2662occ3, the_discordant_pulse_south/garden_grove#w2662occ4, the_discordant_pulse_south/garden_grove#w2662occ5, the_discordant_pulse_south/garden_grove#w2662occ6 …
+- **The Door** ×1 (lines 244) [variant of the door, variant of The door]: the_discordant_pulse_south/garden_grove#w10occ77
+- **The fissure** ×2 (lines 246, 454) [variant of the fissure]: the_discordant_pulse_south/garden_grove#w10occ78, the_discordant_pulse_south/garden_grove#w10occ141
+- **fissure** ×7 (lines 246, 264, 296, 324, 454, 482, 696): the_discordant_pulse_south/garden_grove#w11114, the_discordant_pulse_south/garden_grove#w11114occ2, the_discordant_pulse_south/garden_grove#w11114occ3, the_discordant_pulse_south/garden_grove#w11114occ4, the_discordant_pulse_south/garden_grove#w11114occ5, the_discordant_pulse_south/garden_grove#w11114occ6 …
+- **the chamber** ×9 (lines 246, 252, 288, 296, 484, 532, 694, 710, 816): the_discordant_pulse_south/garden_grove#w20occ251, the_discordant_pulse_south/garden_grove#w20occ263, the_discordant_pulse_south/garden_grove#w20occ299, the_discordant_pulse_south/garden_grove#w20occ304, the_discordant_pulse_south/garden_grove#w20occ559, the_discordant_pulse_south/garden_grove#w20occ600 …
+- **crystal veins** ×5 (lines 246, 296, 310, 364, 370): the_discordant_pulse_south/garden_grove#w1113occ8, the_discordant_pulse_south/garden_grove#w1113occ10, the_discordant_pulse_south/garden_grove#w1113occ11, the_discordant_pulse_south/garden_grove#w1113occ12, the_discordant_pulse_south/garden_grove#w1113occ13
+- **the pool** ×5 (lines 248, 272, 532, 694, 826): the_discordant_pulse_south/garden_grove#w20occ254, the_discordant_pulse_south/garden_grove#w20occ281, the_discordant_pulse_south/garden_grove#w20occ601, the_discordant_pulse_south/garden_grove#w20occ821, the_discordant_pulse_south/garden_grove#w20occ951
+- **pool** ×6 (lines 248, 252, 272, 532, 694, 826): the_discordant_pulse_south/garden_grove#w562, the_discordant_pulse_south/garden_grove#w562occ2, the_discordant_pulse_south/garden_grove#w562occ3, the_discordant_pulse_south/garden_grove#w562occ4, the_discordant_pulse_south/garden_grove#w562occ5, the_discordant_pulse_south/garden_grove#w562occ6
+- **the door** ×9 (lines 248, 252, 262, 272, 464, 634, 694, 714, 820) [variant of The Door, variant of The door]: the_discordant_pulse_south/garden_grove#w20occ257, the_discordant_pulse_south/garden_grove#w20occ259, the_discordant_pulse_south/garden_grove#w20occ271, the_discordant_pulse_south/garden_grove#w20occ283, the_discordant_pulse_south/garden_grove#w20occ516, the_discordant_pulse_south/garden_grove#w20occ746 …
+- **door** ×12 (lines 248, 252, 262, 272, 286, 464, 484, 634, 694, 714, 820, 824): the_discordant_pulse_south/garden_grove#w6984, the_discordant_pulse_south/garden_grove#w6984occ2, the_discordant_pulse_south/garden_grove#w6984occ3, the_discordant_pulse_south/garden_grove#w6984occ4, the_discordant_pulse_south/garden_grove#w6984occ5, the_discordant_pulse_south/garden_grove#w6984occ6 …
+- **surface** ×3 (lines 252, 272, 484): the_discordant_pulse_south/garden_grove#w398, the_discordant_pulse_south/garden_grove#w398occ2, the_discordant_pulse_south/garden_grove#w398occ3
+- **consciousness** ×3 (lines 252, 276, 288): the_discordant_pulse_south/garden_grove#w30, the_discordant_pulse_south/garden_grove#w30occ2, the_discordant_pulse_south/garden_grove#w30occ3
+- **crystal dust** ×1 (lines 258): the_discordant_pulse_south/garden_grove#w1113occ9
+- **the fissure** ×5 (lines 264, 296, 324, 482, 696) [variant of The fissure]: the_discordant_pulse_south/garden_grove#w20occ272, the_discordant_pulse_south/garden_grove#w20occ305, the_discordant_pulse_south/garden_grove#w20occ333, the_discordant_pulse_south/garden_grove#w20occ546, the_discordant_pulse_south/garden_grove#w20occ823
+- **dying** ×5 (lines 264, 278, 282, 742, 756): the_discordant_pulse_south/garden_grove#w1620, the_discordant_pulse_south/garden_grove#w1620occ2, the_discordant_pulse_south/garden_grove#w1620occ3, the_discordant_pulse_south/garden_grove#w1620occ4, the_discordant_pulse_south/garden_grove#w1620occ5
+- **watch** ×7 (lines 264, 346, 432, 462, 544, 582, 612): the_discordant_pulse_south/garden_grove#w3642, the_discordant_pulse_south/garden_grove#w3642occ2, the_discordant_pulse_south/garden_grove#w3642occ3, the_discordant_pulse_south/garden_grove#w3642occ4, the_discordant_pulse_south/garden_grove#w3642occ5, the_discordant_pulse_south/garden_grove#w3642occ6 …
+- **XI. The Waking** ×1 (lines 270): the_discordant_pulse_south/garden_grove#w16973
+- **death** ×3 (lines 280, 576): the_discordant_pulse_south/garden_grove#w2988, the_discordant_pulse_south/garden_grove#w2988occ2, the_discordant_pulse_south/garden_grove#w2988occ3
+- **inevitability** ×1 (lines 280): the_discordant_pulse_south/garden_grove#w1096
+- **the song** ×7 (lines 282, 420, 480, 756, 806, 808): the_discordant_pulse_south/garden_grove#w20occ288, the_discordant_pulse_south/garden_grove#w20occ294, the_discordant_pulse_south/garden_grove#w20occ441, the_discordant_pulse_south/garden_grove#w20occ537, the_discordant_pulse_south/garden_grove#w20occ890, the_discordant_pulse_south/garden_grove#w20occ936 …
+- **The door** ×2 (lines 286, 484) [variant of The Door, variant of the door]: the_discordant_pulse_south/garden_grove#w10occ89, the_discordant_pulse_south/garden_grove#w10occ152
+- **space** ×2 (lines 288, 290): the_discordant_pulse_south/garden_grove#w190, the_discordant_pulse_south/garden_grove#w190occ2
+- **separate** ×1 (lines 288): the_discordant_pulse_south/garden_grove#w1241
+- **figure** ×1 (lines 290): the_discordant_pulse_south/garden_grove#w6896
+- **Light** ×2 (lines 298, 622) [capitalised mid-sentence, variant of light]: the_discordant_pulse_south/garden_grove#w6849, the_discordant_pulse_south/garden_grove#w6849occ2
+- **XII. The Stillness** ×1 (lines 302): the_discordant_pulse_south/garden_grove#w16977
+- **wounds** ×4 (lines 306, 314, 370, 394): the_discordant_pulse_south/garden_grove#w3672, the_discordant_pulse_south/garden_grove#w3672occ2, the_discordant_pulse_south/garden_grove#w3672occ3, the_discordant_pulse_south/garden_grove#w3672occ4
+- **spire** ×3 (lines 306, 326, 532): the_discordant_pulse_south/garden_grove#w4655, the_discordant_pulse_south/garden_grove#w4655occ2, the_discordant_pulse_south/garden_grove#w4655occ3
+- **numbers** ×1 (lines 306): the_discordant_pulse_south/garden_grove#w3427
+- **hunger** ×1 (lines 306): the_discordant_pulse_south/garden_grove#w5690
+- **their dead** ×2 (lines 306, 390): the_discordant_pulse_south/garden_grove#w48occ58, the_discordant_pulse_south/garden_grove#w48occ74
+- **dead** ×5 (lines 306, 348, 390, 700, 724): the_discordant_pulse_south/garden_grove#w3669, the_discordant_pulse_south/garden_grove#w3669occ2, the_discordant_pulse_south/garden_grove#w3669occ3, the_discordant_pulse_south/garden_grove#w3669occ4, the_discordant_pulse_south/garden_grove#w3669occ5
+- **drinking** ×1 (lines 306): the_discordant_pulse_south/garden_grove#w2735
+- **needle’s core** ×1 (lines 310): the_discordant_pulse_south/garden_grove#w3481occ28
+- **pulse of radiance** ×1 (lines 310): the_discordant_pulse_south/garden_grove#w1838occ28
+- **line of light** ×2 (lines 312, 344): the_discordant_pulse_south/garden_grove#w1372occ6, the_discordant_pulse_south/garden_grove#w1372occ7
+- **Dawn** ×2 (lines 322, 522): the_discordant_pulse_south/garden_grove#w6949, the_discordant_pulse_south/garden_grove#w6949occ2
+- **The plaza** ×2 (lines 324, 634) [variant of the plaza]: the_discordant_pulse_south/garden_grove#w10occ98, the_discordant_pulse_south/garden_grove#w10occ210
+- **Friend** ×2 (lines 330, 418): the_discordant_pulse_south/garden_grove#w19971, the_discordant_pulse_south/garden_grove#w19971occ2
+- **XIV** ×1 (lines 340) [all caps]: the_discordant_pulse_south/garden_grove#w17005
+- **rebuilding** ×1 (lines 342): the_discordant_pulse_south/garden_grove#w8737
+- **defenses** ×1 (lines 346): the_discordant_pulse_south/garden_grove#w3707
+- **The shapes** ×7 (lines 350, 354, 358, 546, 588, 608, 616) [variant of the shapes]: the_discordant_pulse_south/garden_grove#w10occ109, the_discordant_pulse_south/garden_grove#w10occ113, the_discordant_pulse_south/garden_grove#w10occ115, the_discordant_pulse_south/garden_grove#w10occ168, the_discordant_pulse_south/garden_grove#w10occ184, the_discordant_pulse_south/garden_grove#w10occ200 …
+- **dreams** ×2 (lines 354, 364): the_discordant_pulse_south/garden_grove#w5886, the_discordant_pulse_south/garden_grove#w5886occ2
+- **Vine** ×20 (lines 358, 362, 480, 528, 532, 540, 546, 550, 578, 580, 582, 626, 682, 684, 688, 748, 792, 798) [capitalised mid-sentence]: the_discordant_pulse_south/garden_grove#w19922, the_discordant_pulse_south/garden_grove#w19922occ2, the_discordant_pulse_south/garden_grove#w19922occ3, the_discordant_pulse_south/garden_grove#w19922occ4, the_discordant_pulse_south/garden_grove#w19922occ5, the_discordant_pulse_south/garden_grove#w19922occ6 …
+- **the deep marsh** ×2 (lines 358, 502): the_discordant_pulse_south/garden_grove#w20occ368, the_discordant_pulse_south/garden_grove#w20occ565
+- **needle’s base** ×1 (lines 364): the_discordant_pulse_south/garden_grove#w3481occ32
+- **the shapes** ×8 (lines 364, 540, 542, 550, 552, 572, 588) [variant of The shapes]: the_discordant_pulse_south/garden_grove#w20occ376, the_discordant_pulse_south/garden_grove#w20occ606, the_discordant_pulse_south/garden_grove#w20occ611, the_discordant_pulse_south/garden_grove#w20occ630, the_discordant_pulse_south/garden_grove#w20occ636, the_discordant_pulse_south/garden_grove#w20occ641 …
+- **the sun** ×10 (lines 372, 392, 498, 544, 636, 646, 658, 708, 742, 760) [variant of The sun]: the_discordant_pulse_south/garden_grove#w20occ392, the_discordant_pulse_south/garden_grove#w20occ412, the_discordant_pulse_south/garden_grove#w20occ560, the_discordant_pulse_south/garden_grove#w20occ623, the_discordant_pulse_south/garden_grove#w20occ755, the_discordant_pulse_south/garden_grove#w20occ763 …
+- **The marsh** ×1 (lines 372) [variant of the marsh]: the_discordant_pulse_south/garden_grove#w10occ118
+- **spring growth** ×1 (lines 372): the_discordant_pulse_south/garden_grove#w6070occ2
+- **the channels** ×2 (lines 372, 754) [variant of The channels]: the_discordant_pulse_south/garden_grove#w20occ394, the_discordant_pulse_south/garden_grove#w20occ888
+- **the fields** ×4 (lines 372, 460, 462, 592) [variant of The fields]: the_discordant_pulse_south/garden_grove#w20occ395, the_discordant_pulse_south/garden_grove#w20occ504, the_discordant_pulse_south/garden_grove#w20occ512, the_discordant_pulse_south/garden_grove#w20occ699
+- **The world** ×1 (lines 374) [variant of the world]: the_discordant_pulse_south/garden_grove#w10occ119
+- **Time** ×4 (lines 376, 470) [variant of time]: the_discordant_pulse_south/garden_grove#w15, the_discordant_pulse_south/garden_grove#w15occ2, the_discordant_pulse_south/garden_grove#w15occ3, the_discordant_pulse_south/garden_grove#w15occ4
+- **the world** ×3 (lines 382, 590, 632) [variant of The world]: the_discordant_pulse_south/garden_grove#w20occ403, the_discordant_pulse_south/garden_grove#w20occ698, the_discordant_pulse_south/garden_grove#w20occ744
+- **The Second Song** ×1 (lines 384): the_discordant_pulse_south/garden_grove#w10occ121
+- **harmony** ×2 (lines 384, 418): the_discordant_pulse_south/garden_grove#w720, the_discordant_pulse_south/garden_grove#w720occ2
+- **the Discordant Pulse** ×1 (lines 384): the_discordant_pulse_south/garden_grove#w20occ404
+- **XV. The Cost** ×1 (lines 388): the_discordant_pulse_south/garden_grove#w17018
+- **the new boundary** ×1 (lines 390): the_discordant_pulse_south/garden_grove#w20occ408
+- **Many Nephoretti** ×1 (lines 392): the_discordant_pulse_south/garden_grove#w5316
+- **Their bodies** ×2 (lines 392, 394): the_discordant_pulse_south/garden_grove#w293occ3, the_discordant_pulse_south/garden_grove#w293occ4
+- **bioluminescence** ×2 (lines 392, 710): the_discordant_pulse_south/garden_grove#w1655, the_discordant_pulse_south/garden_grove#w1655occ2
+- **XVI. The Singer** ×1 (lines 404): the_discordant_pulse_south/garden_grove#w17031
+- **the one who sang** ×1 (lines 408): the_discordant_pulse_south/garden_grove#w20occ426
+- **the one whose voice** ×1 (lines 408): the_discordant_pulse_south/garden_grove#w20occ427
+- **the one who had called the survivors home** ×1 (lines 408): the_discordant_pulse_south/garden_grove#w20occ429
+- **Water** ×1 (lines 418) [variant of water]: the_discordant_pulse_south/garden_grove#w208
+- **the highlands** ×6 (lines 420, 452, 480, 562, 592, 668): the_discordant_pulse_south/garden_grove#w20occ448, the_discordant_pulse_south/garden_grove#w20occ483, the_discordant_pulse_south/garden_grove#w20occ542, the_discordant_pulse_south/garden_grove#w20occ649, the_discordant_pulse_south/garden_grove#w20occ701, the_discordant_pulse_south/garden_grove#w20occ782
+- **XVII. The Ma'at** ×1 (lines 428): the_discordant_pulse_south/garden_grove#w17036
+- **platforms** ×1 (lines 440): the_discordant_pulse_south/garden_grove#w7470
+- **a crude temple** ×1 (lines 440): the_discordant_pulse_south/garden_grove#w27occ120
+- **the Keeper’s waking** ×1 (lines 452): the_discordant_pulse_south/garden_grove#w20occ479
+- **The channels** ×2 (lines 452, 562) [variant of the channels]: the_discordant_pulse_south/garden_grove#w10occ139, the_discordant_pulse_south/garden_grove#w10occ174
+- **the foundations** ×1 (lines 452): the_discordant_pulse_south/garden_grove#w20occ486
+- **the lower shelters** ×1 (lines 452): the_discordant_pulse_south/garden_grove#w20occ487
+- **the Keeper’s chamber** ×1 (lines 454): the_discordant_pulse_south/garden_grove#w20occ490
+- **the lower levels** ×1 (lines 454): the_discordant_pulse_south/garden_grove#w20occ491
+- **the young** ×2 (lines 454, 552): the_discordant_pulse_south/garden_grove#w20occ494, the_discordant_pulse_south/garden_grove#w20occ639
+- **the higher ground** ×1 (lines 454): the_discordant_pulse_south/garden_grove#w20occ495
+- **the stone of the old complex** ×1 (lines 460): the_discordant_pulse_south/garden_grove#w20occ501
+- **the watch** ×1 (lines 462): the_discordant_pulse_south/garden_grove#w20occ509
+- **the chamber beneath the needle** ×1 (lines 464): the_discordant_pulse_south/garden_grove#w20occ513
+- **The Hundred Years** ×1 (lines 468): the_discordant_pulse_south/garden_grove#w10occ146
+- **the Aeon Keepers** ×1 (lines 472) [also a Codex name: faction Aeon Keepers]: the_discordant_pulse_south/garden_grove#w20occ519
+- **the Ethereal Realm** ×1 (lines 472): the_discordant_pulse_south/garden_grove#w20occ521
+- **a city** ×2 (lines 474, 614): the_discordant_pulse_south/garden_grove#w27occ125, the_discordant_pulse_south/garden_grove#w27occ179
+- **The shelters** ×1 (lines 476) [variant of the shelters]: the_discordant_pulse_south/garden_grove#w10occ148
+- **the delta** ×1 (lines 476): the_discordant_pulse_south/garden_grove#w20occ527
+- **The outer complex** ×1 (lines 476) [variant of the outer complex]: the_discordant_pulse_south/garden_grove#w10occ149
+- **the deep harmonies** ×1 (lines 476): the_discordant_pulse_south/garden_grove#w20occ529
+- **The young giants** ×1 (lines 480): the_discordant_pulse_south/garden_grove#w10occ150
+- **the crystal patterns** ×2 (lines 480, 528): the_discordant_pulse_south/garden_grove#w20occ539, the_discordant_pulse_south/garden_grove#w20occ590
+- **the melodies of the highlands** ×1 (lines 480): the_discordant_pulse_south/garden_grove#w20occ541
+- **the needle’s base** ×1 (lines 480): the_discordant_pulse_south/garden_grove#w20occ543
+- **The girl** ×1 (lines 482): the_discordant_pulse_south/garden_grove#w10occ151
+- **the seasons** ×1 (lines 498) [variant of The seasons]: the_discordant_pulse_south/garden_grove#w20occ561
+- **belief** ×1 (lines 508): the_discordant_pulse_south/garden_grove#w7092
+- **its song** ×2 (lines 516, 578): the_discordant_pulse_south/garden_grove#w265occ74, the_discordant_pulse_south/garden_grove#w265occ84
+- **XXI. The Stillness Between** ×1 (lines 520): the_discordant_pulse_south/garden_grove#w19984
+- **XXII. The Long Dimming** ×1 (lines 536): the_discordant_pulse_south/garden_grove#w19986
+- **The watchers** ×4 (lines 538, 546, 588, 616): the_discordant_pulse_south/garden_grove#w10occ165, the_discordant_pulse_south/garden_grove#w10occ167, the_discordant_pulse_south/garden_grove#w10occ185, the_discordant_pulse_south/garden_grove#w10occ203
+- **watchers** ×5 (lines 538, 546, 572, 588, 616): the_discordant_pulse_south/garden_grove#w7605, the_discordant_pulse_south/garden_grove#w7605occ2, the_discordant_pulse_south/garden_grove#w7605occ3, the_discordant_pulse_south/garden_grove#w7605occ4, the_discordant_pulse_south/garden_grove#w7605occ5
+- **the terraces** ×3 (lines 540, 550, 588): the_discordant_pulse_south/garden_grove#w20occ607, the_discordant_pulse_south/garden_grove#w20occ635, the_discordant_pulse_south/garden_grove#w20occ693
+- **the eastern tower** ×5 (lines 544, 576, 588, 614, 648): the_discordant_pulse_south/garden_grove#w20occ612, the_discordant_pulse_south/garden_grove#w20occ673, the_discordant_pulse_south/garden_grove#w20occ690, the_discordant_pulse_south/garden_grove#w20occ727, the_discordant_pulse_south/garden_grove#w20occ764
+- **the morning** ×2 (lines 544, 626): the_discordant_pulse_south/garden_grove#w20occ622, the_discordant_pulse_south/garden_grove#w20occ738
+- **changes** ×2 (lines 548, 562): the_discordant_pulse_south/garden_grove#w1978, the_discordant_pulse_south/garden_grove#w1978occ2
+- **The years** ×2 (lines 560, 586): the_discordant_pulse_south/garden_grove#w10occ172, the_discordant_pulse_south/garden_grove#w10occ183
+- **someone** ×1 (lines 566): the_discordant_pulse_south/garden_grove#w680
+- **its staff** ×1 (lines 576): the_discordant_pulse_south/garden_grove#w265occ81
+- **the fallen columns** ×1 (lines 580): the_discordant_pulse_south/garden_grove#w20occ684
+- **The crystal of its jaw** ×1 (lines 580): the_discordant_pulse_south/garden_grove#w10occ182
+- **the head of the grave** ×1 (lines 580): the_discordant_pulse_south/garden_grove#w20occ687
+- **the grave** ×1 (lines 580): the_discordant_pulse_south/garden_grove#w20occ688
+- **the nights** ×1 (lines 588): the_discordant_pulse_south/garden_grove#w20occ691
+- **the Ma'at’s glow** ×1 (lines 588): the_discordant_pulse_south/garden_grove#w20occ692
+- **Vine’s crystal chain** ×1 (lines 588): the_discordant_pulse_south/garden_grove#w19922occ14
+- **the chain** ×1 (lines 588): the_discordant_pulse_south/garden_grove#w20occ697
+- **The seasons** ×1 (lines 592) [variant of the seasons]: the_discordant_pulse_south/garden_grove#w10occ187
+- **The harvest** ×1 (lines 592): the_discordant_pulse_south/garden_grove#w10occ188
+- **the city** ×3 (lines 592, 602, 646): the_discordant_pulse_south/garden_grove#w20occ700, the_discordant_pulse_south/garden_grove#w20occ713, the_discordant_pulse_south/garden_grove#w20occ762
+- **the light that reaches us** ×1 (lines 594): the_discordant_pulse_south/garden_grove#w20occ708
+- **The sky** ×1 (lines 596) [variant of the sky]: the_discordant_pulse_south/garden_grove#w10occ191
+- **the fires** ×1 (lines 602): the_discordant_pulse_south/garden_grove#w20occ714
+- **the work‑songs** ×1 (lines 602): the_discordant_pulse_south/garden_grove#w20occ715
+- **The children** ×1 (lines 602): the_discordant_pulse_south/garden_grove#w10occ195
+- **the world outside the boundary** ×1 (lines 608): the_discordant_pulse_south/garden_grove#w20occ720
+- **XXIII. The Morning Without Light** ×1 (lines 622): the_discordant_pulse_south/garden_grove#w19990
+- **The night** ×1 (lines 626): the_discordant_pulse_south/garden_grove#w10occ205
+- **her crystal shard** ×1 (lines 648): the_discordant_pulse_south/garden_grove#w109occ67
+- **every crystal** ×1 (lines 654): the_discordant_pulse_south/garden_grove#w1116occ5
+- **And we wait.** ×2 (lines 654, 756): the_discordant_pulse_south/garden_grove#w658occ35, the_discordant_pulse_south/garden_grove#w658occ36
+- **“For what?”** ×2 (lines 656, 758): the_discordant_pulse_south/garden_grove#p6739occ128, the_discordant_pulse_south/garden_grove#p6739occ162
+- **XXIV. The Edge of the Abyss** ×1 (lines 664): the_discordant_pulse_south/garden_grove#w19994
+- **the marsh mist** ×1 (lines 668): the_discordant_pulse_south/garden_grove#w20occ784
+- **diamond dust** ×1 (lines 668): the_discordant_pulse_south/garden_grove#w19996
+- **the eastern gate** ×1 (lines 670): the_discordant_pulse_south/garden_grove#w20occ786
+- **The boundary line** ×1 (lines 676): the_discordant_pulse_south/garden_grove#w10occ225
+- **a massive bull** ×1 (lines 678): the_discordant_pulse_south/garden_grove#w27occ189
+- **the frozen reeds** ×1 (lines 678): the_discordant_pulse_south/garden_grove#w20occ802
+- **The white crystal markings** ×1 (lines 680): the_discordant_pulse_south/garden_grove#w10occ228
+- **the shared language** ×1 (lines 684): the_discordant_pulse_south/garden_grove#w20occ817
+- **XXV. The Silence of the Keeper** ×1 (lines 692): the_discordant_pulse_south/garden_grove#w20003
+- **The crystals** ×1 (lines 696): the_discordant_pulse_south/garden_grove#w10occ232
+- **the main crystal vein** ×1 (lines 702): the_discordant_pulse_south/garden_grove#w20occ832
+- **the crystal vein** ×1 (lines 726): the_discordant_pulse_south/garden_grove#w20occ859
+- **XXVI. The Standoff** ×1 (lines 730): the_discordant_pulse_south/garden_grove#w20008
+- **a fortress of light** ×1 (lines 732): the_discordant_pulse_south/garden_grove#w27occ199
+- **Every lamp was lit.** ×1 (lines 734): the_discordant_pulse_south/garden_grove#w1797occ8
+- **Every Nephoretti with bioluminescent capacity was standing on the walls, forming a chain of living fire along the perimeter.** ×1 (lines 734): the_discordant_pulse_south/garden_grove#w1797occ9
+- **The grove giants patrolled the ground, their glowing markings creating a moving net of light beneath the wall.** ×1 (lines 734): the_discordant_pulse_south/garden_grove#w10occ241
+- **The swamp giants had not attacked.** ×1 (lines 736): the_discordant_pulse_south/garden_grove#w10occ242
+- **They had formed a line opposite the boundary, a wall of shadow against the shadow of the sky.** ×1 (lines 736): the_discordant_pulse_south/garden_grove#w257occ85
+- **They were waiting.** ×1 (lines 736): the_discordant_pulse_south/garden_grove#w257occ86
+- **Teryn walked the wall, her breath pluming in front of her.** ×1 (lines 738): the_discordant_pulse_south/garden_grove#w19867occ53
+- **The frost was thick on her eyelashes.** ×1 (lines 738): the_discordant_pulse_south/garden_grove#w10occ243
+- **She could see the giants’ eyes reflecting the wall-lights – hundreds of yellow-green dots in the dark.** ×1 (lines 738): the_discordant_pulse_south/garden_grove#w771occ28
+- **“They’re not retreating,” Vairis said, joining her.** ×1 (lines 740): the_discordant_pulse_south/garden_grove#p6739occ149
+- **“They think the sun isn’t coming back,” Teryn said.** ×1 (lines 742): the_discordant_pulse_south/garden_grove#p6739occ151
+- **If they believe the needle is dying permanently, they won’t wait for us to freeze. They’ll try to take the warmth while there’s still some left.** ×1 (lines 742): the_discordant_pulse_south/garden_grove#w4107occ7
+- **“Can we hold them?”** ×1 (lines 744): the_discordant_pulse_south/garden_grove#p6739occ153
+- **Teryn looked down at the plaza.** ×1 (lines 746): the_discordant_pulse_south/garden_grove#w19867occ55
+- **The grove giants were organizing into squads.** ×1 (lines 746): the_discordant_pulse_south/garden_grove#w10occ244
+- **They were armed with obsidian spears and stone axes, but their real weapon was their senses.** ×1 (lines 746): the_discordant_pulse_south/garden_grove#w257occ90
+- **In this dark, they could see the heat signatures of the swamp giants.** ×1 (lines 746): the_discordant_pulse_south/garden_grove#w379occ6
+- **They could move silently on the ice.** ×1 (lines 746): the_discordant_pulse_south/garden_grove#w257occ91
+- **“Vine says their kind can hunt in this,” Teryn said.** ×1 (lines 748): the_discordant_pulse_south/garden_grove#p6739occ154
+- **They say the swamp giants are blind in the deep cold.** ×1 (lines 748): the_discordant_pulse_south/garden_grove#w257occ92
+- **Their joints stiffen.** ×1 (lines 748): the_discordant_pulse_south/garden_grove#w293occ10
+- **“Then we let the grove giants fight?”** ×1 (lines 750): the_discordant_pulse_south/garden_grove#p6739occ156
+- **“We stand together,” Teryn said.** ×1 (lines 752): the_discordant_pulse_south/garden_grove#p6739occ157
+- **But if the swamp giants cross… we don’t try to push them back with force.** ×1 (lines 752): the_discordant_pulse_south/garden_grove#w285occ46
+- **We cut the ice beneath them. We drop them into the marsh.** ×1 (lines 752): the_discordant_pulse_south/garden_grove#w354occ24
+- **Vairis nodded, though her face was pale.** ×1 (lines 754): the_discordant_pulse_south/garden_grove#w1486occ5
+- **The food stores… if this lasts more than a week, the crops will die.** ×1 (lines 754): the_discordant_pulse_south/garden_grove#w10occ245
+- **The fish will freeze in the channels.** ×1 (lines 754): the_discordant_pulse_south/garden_grove#w10occ246
+- **“Then we don’t let it last a week,” Teryn said.** ×1 (lines 756): the_discordant_pulse_south/garden_grove#p6739occ160
+- **She looked up at the needle.** ×1 (lines 756): the_discordant_pulse_south/garden_grove#w771occ29
+- **The light at its core was faint, a dying ember.** ×1 (lines 756): the_discordant_pulse_south/garden_grove#w10occ247
+- **We keep the song going.** ×1 (lines 756): the_discordant_pulse_south/garden_grove#w354occ26
+- **We keep the heat up.** ×1 (lines 756): the_discordant_pulse_south/garden_grove#w354occ27
+- **“For the sun,” Teryn said.** ×1 (lines 760): the_discordant_pulse_south/garden_grove#p6739occ163
+- **But she didn’t believe it.** ×1 (lines 760): the_discordant_pulse_south/garden_grove#w285occ47
+- **The sky offered no hint of dawn.** ×1 (lines 760): the_discordant_pulse_south/garden_grove#w10occ248
+- **There was only the black, and the cold, and the eyes watching from the marsh.** ×1 (lines 760): the_discordant_pulse_south/garden_grove#w4648occ5
+- **XXVII. The First Blood** ×1 (lines 764): the_discordant_pulse_south/garden_grove#w20016
+- **It started with a sound.** ×1 (lines 766): the_discordant_pulse_south/garden_grove#w291occ81
+- **A crack, loud as a thunderclap, echoed from the eastern boundary.** ×1 (lines 768): the_discordant_pulse_south/garden_grove#w233occ9
+- **Renn saw it before he heard it.** ×1 (lines 770): the_discordant_pulse_south/garden_grove#w19896occ15
+- **The ice on the boundary stones had expanded, fracturing the ancient vrill-conduits embedded in the rock.** ×1 (lines 770): the_discordant_pulse_south/garden_grove#w10occ250
+- **The light flickered and died along a section of the wall.** ×1 (lines 770): the_discordant_pulse_south/garden_grove#w10occ251
+- **The swamp giants moved instantly.** ×1 (lines 772): the_discordant_pulse_south/garden_grove#w10occ252
+- **Several of them surged forward, crossing the broken line.** ×1 (lines 774): the_discordant_pulse_south/garden_grove#w1478occ3
+- **They didn’t roar; they moved with silent, predatory efficiency.** ×1 (lines 774): the_discordant_pulse_south/garden_grove#w257occ93
+- **They knew the pulse was down.** ×1 (lines 774): the_discordant_pulse_south/garden_grove#w257occ94
+- **They knew the protection was gone.** ×1 (lines 774): the_discordant_pulse_south/garden_grove#w257occ95
+- **“Contact!” Renn shouted.** ×1 (lines 776): the_discordant_pulse_south/garden_grove#p6739occ164
+- **The grove giants were already there.** ×1 (lines 778): the_discordant_pulse_south/garden_grove#w10occ253
+- **They didn’t meet the swamp giants head-on.** ×1 (lines 778): the_discordant_pulse_south/garden_grove#w257occ96
+- **They slid beneath them.** ×1 (lines 778): the_discordant_pulse_south/garden_grove#w257occ97
+- **Vine led the charge.** ×1 (lines 780): the_discordant_pulse_south/garden_grove#w19922occ20
+- **He slammed into the leg of the lead swamp giant, his obsidian axe biting deep into the tendon.** ×1 (lines 780): the_discordant_pulse_south/garden_grove#w3138occ10
+- **The swamp giant stumbled, its heavy foot slipping on the ice.** ×1 (lines 780): the_discordant_pulse_south/garden_grove#w10occ254
+- **Before it could recover, two smaller grove giants drove spears into the joints of its knees.** ×1 (lines 780): the_discordant_pulse_south/garden_grove#w1745
+- **The swamp giant fell with a ground-shaking crash.** ×1 (lines 782): the_discordant_pulse_south/garden_grove#w10occ255
+- **But there were more.** ×1 (lines 784): the_discordant_pulse_south/garden_grove#w285occ48
+- **From the dark of the marsh, shapes emerged.** ×1 (lines 784): the_discordant_pulse_south/garden_grove#w6812occ3
+- **Dozens of them.** ×1 (lines 784): the_discordant_pulse_south/garden_grove#w3575
+- **They weren’t trying to breach the wall anymore; they were trying to overwhelm the defenders at the gate.** ×1 (lines 784): the_discordant_pulse_south/garden_grove#w257occ98
+- **Nephoretti on the wall began to shape stone, dropping caltrops and ice-spikes onto the attackers below.** ×1 (lines 786): the_discordant_pulse_south/garden_grove#w688occ30
+- **But the geomancy was slow.** ×1 (lines 786): the_discordant_pulse_south/garden_grove#w285occ49
+- **The stone didn’t fly true; it dropped heavy and sluggish.** ×1 (lines 786): the_discordant_pulse_south/garden_grove#w10occ256
+- **“Kael!” Renn shouted.** ×1 (lines 788): the_discordant_pulse_south/garden_grove#p6739occ165
+- **“We need the pulse! Now!”** ×1 (lines 788): the_discordant_pulse_south/garden_grove#p6739occ166
+- **“I’m trying!” Kael’s voice was distorted, weak.** ×1 (lines 790): the_discordant_pulse_south/garden_grove#p6739occ167
+- **“The cold… it’s in the walls!”** ×1 (lines 790): the_discordant_pulse_south/garden_grove#p6739occ168
+- **Renn drew his blade and jumped from the wall, landing beside Vine.** ×1 (lines 792): the_discordant_pulse_south/garden_grove#w19896occ18
+- **The cold bit through his boots instantly.** ×1 (lines 792): the_discordant_pulse_south/garden_grove#w10occ258
+- **He swung at a swamp giant’s ankle, sparking against the stone hide.** ×1 (lines 792): the_discordant_pulse_south/garden_grove#w3138occ11
+- **The giant swung back.** ×1 (lines 794): the_discordant_pulse_south/garden_grove#w10occ259
+- **Renn ducked, but the wind of the blow knocked him into the snow.** ×1 (lines 794): the_discordant_pulse_south/garden_grove#w19896occ19
+- **He rolled, gasping, his lungs burning with the freezing air.** ×1 (lines 794): the_discordant_pulse_south/garden_grove#w3138occ12
+- **Vine was over him, blocking the next blow with his own body.** ×1 (lines 796): the_discordant_pulse_south/garden_grove#w19922occ22
+- **The giant roared – a sound of pure defiance – and shoved the swamp giant back.** ×1 (lines 796): the_discordant_pulse_south/garden_grove#w10occ260
+- **Back! Vine signaled to his kin.** ×1 (lines 798): the_discordant_pulse_south/garden_grove#w2360
+- **To the needle! Hold the inner ring!** ×1 (lines 798): the_discordant_pulse_south/garden_grove#w684occ3
+- **They weren’t trying to win the field.** ×1 (lines 800): the_discordant_pulse_south/garden_grove#w257occ99
+- **They were trying to survive the night.** ×1 (lines 800): the_discordant_pulse_south/garden_grove#w257occ100
+- **The swamp giants pressed forward, but they were moving slower now.** ×1 (lines 802): the_discordant_pulse_south/garden_grove#w10occ261
+- **The cold was affecting them too.** ×1 (lines 802): the_discordant_pulse_south/garden_grove#w10occ262
+- **Their movements were jerky, their stone hides cracking under the thermal shock.** ×1 (lines 802): the_discordant_pulse_south/garden_grove#w293occ11
+- **Renn scrambled to his feet.** ×1 (lines 804): the_discordant_pulse_south/garden_grove#w19896occ20
+- **He looked up at the needle.** ×1 (lines 804): the_discordant_pulse_south/garden_grove#w3138occ13
+- **The light was barely a glow.** ×1 (lines 804): the_discordant_pulse_south/garden_grove#w10occ263
+- **“Hold!” he screamed to his people.** ×1 (lines 806): the_discordant_pulse_south/garden_grove#p6739occ169
+- **“Hold until the song takes!”** ×1 (lines 806): the_discordant_pulse_south/garden_grove#p6739occ170
+- **But the song was faltering.** ×1 (lines 808): the_discordant_pulse_south/garden_grove#w285occ50
+- **The cold was winning.** ×1 (lines 808): the_discordant_pulse_south/garden_grove#w10occ264
+- **And above them, the sky remained a solid, unbroken black.** ×1 (lines 808): the_discordant_pulse_south/garden_grove#w658occ37
+- **There was no star, no moon, no hope of dawn.** ×1 (lines 808): the_discordant_pulse_south/garden_grove#w4648occ6
+- **There was only the night.** ×1 (lines 810): the_discordant_pulse_south/garden_grove#w4648occ7
+- **And it had just begun.** ×1 (lines 810): the_discordant_pulse_south/garden_grove#w658occ38
+- **XXVIII. The Deeper Dark** ×1 (lines 814): the_discordant_pulse_south/garden_grove#w20019
+- **Back in the chamber, Sera felt the battle above through the stone – the vibrations of giant feet, the crash of bodies, the distant screams of the wounded.** ×1 (lines 816): the_discordant_pulse_south/garden_grove#w2360occ2
+- **the Keeper felt it too.** ×1 (lines 816): the_discordant_pulse_south/garden_grove#w20occ947
+- **She could sense its fear, a vast, ancient terror that had nothing to do with the swamp giants.** ×1 (lines 816): the_discordant_pulse_south/garden_grove#w771occ30
+- **It knows this darkness, she realized.** ×1 (lines 818): the_discordant_pulse_south/garden_grove#w291occ82
+- **It has seen it before.** ×1 (lines 818): the_discordant_pulse_south/garden_grove#w291occ83
+- **She pressed her forehead against the door.** ×1 (lines 820): the_discordant_pulse_south/garden_grove#w771occ31
+- **The light within it was almost gone, just a faint pulse, a whisper of what it had been.** ×1 (lines 820): the_discordant_pulse_south/garden_grove#w10occ266
+- **“You’ve survived this before,” she whispered.** ×1 (lines 822): the_discordant_pulse_south/garden_grove#p6739occ171
+- **“You can survive it again. But we need you. Please.”** ×1 (lines 822): the_discordant_pulse_south/garden_grove#p6739occ172
+- **The door did not answer.** ×1 (lines 824): the_discordant_pulse_south/garden_grove#w10occ267
+- **But beneath her hands, she felt something shift – not the Keeper waking, but something else.** ×1 (lines 824): the_discordant_pulse_south/garden_grove#w285occ52
+- **A recognition.** ×1 (lines 824): the_discordant_pulse_south/garden_grove#w233occ10
+- **A memory.** ×1 (lines 824): the_discordant_pulse_south/garden_grove#w233occ11
+- **And from the pool behind her, the water began to rise.** ×1 (lines 826): the_discordant_pulse_south/garden_grove#w658occ39
+- **end of chapter 105-garden grove** ×1 (lines 828): the_discordant_pulse_south/garden_grove#w1091occ3
+
+## Not found in the cited line (kept for review)
+
+- L8: the gate
+- L20: the swamp giants
+- L22: the dividing line
+- L24: the highlands
+- L28: the outer complex
+- L30: the Nephoretti
+- L40: the wall
+- L42: the wall
+- L46: the wall
+- L48: the wall
+- L50: 
+- L64: the pulse
+- L68: the light
+- L68: the broken core
+- L68: the Keeper
+- L70: the pulse
+- L74: the broken core
+- L76: 
+- L78: the marsh
+- L82: Sera's voice
+- L90: the giant’s mouth
+- L98: the giant’s eyes
+- L104: 
+- L110: the harvest
+- L110: the Nephoretti workshops
+- L110: the giant shelters
+- L112: the first day of autumn
+- L116: the wall
+- L116: the outer complex
+- L116: the Nephoretti workshops
+- L116: the giant shelters
+- L116: the scouts
+- L116: the swamp giants
+- L116: the landing
+- L122: the Keeper
+- L126: the pulse
+- L128: the pulse
+- L130: the wall
+- L130: the outer complex
+- L130: the boundary
+- L132: the boundary
+- L134: 
+- L140: the Ma'at
+- L140: the stone
+- L140: the crystal
+- L140: the flat platform
+- L142: the figures
+- L142: the giants
+- L142: the arms
+- L150: the pulse
+- L154: the Keeper
+- L156: Stone-Jaw
+- L158: the Ma'at
+- L162: Stone-Jaw
+- L164: 
+- L174: the Ma'at
+- L176: the pulse
+- L180: the pulse
+- L182: the pulse
+- L188: the Ma'at
+- L190: the weapons
+- L194: the pulse
+- L196: the war
+- L200: 
+- L206: the work-songs
+- L210: the pulse
+- L214: the pulse
+- L218: the swamp giants
+- L220: 
+- L226: the boundary
+- L228: Stone-Jaw
+- L242: 
+- L254: pulse
+- L260: song
+- L262: work-song
+- L266: fissure
+- L266: needle
+- L266: plaza
+- L268: 
+- L276: presence
+- L278: song
+- L286: light
+- L286: chamber
+- L286: radiance
+- L286: eyes
+- L290: Nephoretti
+- L290: giant
+- L290: void needles
+- L290: form
+- L290: eyes
+- L294: song
+- L296: needle
+- L300: 
+- L306: Stone-Jaw
+- L324: spire
+- L326: Teryn
+- L326: arms
+- L326: Keeper
+- L328: Keeper
+- L330: Teryn
+- L330: arm
+- L330: stone
+- L330: pulse
+- L330: Keeper
+- L332: Stone‑Jaw
+- L332: grove giants
+- L332: work
+- L334: Teryn
+- L334: Stone‑Jaw
+- L334: grove giants
+- L346: notes
+- L350: Sera
+- L350: Kael
+- L350: faces
+- L350: silence
+- L352: Nephoretti
+- L352: nightmares
+- L356: Ma'at
+- L358: Nephoretti
+- L366: dreams
+- L366: Ma'at
+- L366: shapes
+- L366: procession
+- L380: the scar
+- L386: 
+- L394: Stone-Jaw
+- L398: the grove giants
+- L400: the pulse
+- L402: 
+- L412: the Keeper
+- L418: the Nephoretti
+- L426: 
+- L436: Teryn
+- L444: the slopes
+- L444: the line of light
+- L454: the waist‑deep water
+- L454: the stone
+- L454: the flow
+- L456: the channels
+- L456: the walls
+- L456: the terraces
+- L456: the runoff
+- L456: the needle
+- L460: the channels
+- L460: the aqueducts
+- L464: the Keeper’s chamber
+- L464: the voice
+- L472: the stone
+- L472: the root
+- L472: the seasons
+- L472: the walls
+- L472: the children
+- L476: the stones
+- L476: the towers
+- L476: the houses
+- L476: the walls
+- L476: the roofs
+- L476: the reeds
+- L476: the district
+- L476: the wide streets
+- L476: the high ceilings
+- L476: the plazas
+- L476: the work‑songs
+- L478: the jaw
+- L478: the battle
+- L478: the rogue swamp giant
+- L478: the limp
+- L478: the movements
+- L478: the voice
+- L480: the voices
+- L480: the arms
+- L482: the woman
+- L482: the voice
+- L482: the flood
+- L482: the giant
+- L484: the rhythm
+- L484: the surface
+- L484: the light
+- L484: the presence
+- L486: the Keeper
+- L486: the stone
+- L486: the pulse
+- L486: the door
+- L486: the surface
+- L486: the light
+- L486: the presence
+- L486: the boundary
+- L488: the Keeper
+- L488: the stone
+- L488: the pulse
+- L488: the door
+- L488: the surface
+- L488: the light
+- L488: the presence
+- L488: the boundary
+- L492: the Eastern Watch
+- L494: the Ma'at
+- L498: the terraces
+- L498: the walls
+- L498: the slopes
+- L498: the passages
+- L498: the summit
+- L498: the structure
+- L498: the patterns
+- L500: the swamp giants
+- L500: the crystal
+- L500: the stone
+- L500: the civilization
+- L502: the Scouts
+- L502: the structure
+- L502: the cave
+- L502: the rhythm
+- L502: the voices
+- L502: the bodies
+- L502: the patterns
+- L504: the Scouts
+- L504: the deep marsh
+- L504: the structure
+- L504: the cave
+- L504: the rhythm
+- L504: the moon
+- L504: the voices
+- L504: the bodies
+- L504: the patterns
+- L506: the Scouts
+- L506: the deep marsh
+- L506: the structure
+- L506: the cave
+- L506: the rhythm
+- L506: the moon
+- L506: the voices
+- L506: the bodies
+- L506: the patterns
+- L518: 
+- L526: Sera
+- L530: Vine
+- L534: 
+- L558: 
+- L582: the Ma'at
+- L584: 
+- L592: the snow
+- L592: the game
+- L592: the cold
+- L594: the Ma'at
+- L600: the Ma'at
+- L602: the crystal patterns
+- L602: the songs
+- L604: the world
+- L606: the pulse
+- L610: the sky
+- L614: the Ma'at
+- L614: the marsh
+- L614: the terraces
+- L614: the shapes
+- L614: the watchers
+- L614: the east
+- L616: the east
+- L618: the eastern tower
+- L620: 
+- L624: the stars
+- L626: the needle’s light
+- L626: the first grey of morning
+- L628: the crystal shard
+- L630: the stars
+- L632: the stars
+- L642: the line of light
+- L650: her crystal shard
+- L658: the light
+- L662: 
+- L668: the cold
+- L672: the crafter
+- L678: the hide
+- L686: the cold
+- L688: the blood
+- L688: the cold
+- L690: 
+- L698: the stone
+- L700: the door
+- L704: the needle’s core
+- L706: the darkness
+- L708: the lamps
+- L708: bioluminescence
+- L710: the pulse
+- L716: the cold
+- L716: the crops
+- L716: the water
+- L716: us
+- L718: the Keeper
+- L720: the Keeper
+- L728: 
+- L740: The frost was thick on her eyelashes.
+- L740: She could see the giants’ eyes reflecting the wall-lights – hundreds of yellow-green dots in the dark.
+- L762: 
+- L812: 

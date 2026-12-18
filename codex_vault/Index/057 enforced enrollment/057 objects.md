@@ -1,0 +1,438 @@
+---
+chapter_number: '057'
+chapter: infernal_vigil/enforced_enrollment
+index_kind: objects
+source: book_10_infernal_vigil/057_enforced_enrollment.md
+source_sha256: 281e109e9174f71dba5d4a5d078ff7c7da49ff4ab8893acc05d702552c497b8b
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · infernal_vigil/enforced_enrollment
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **the man behind the armor** ×1 (lines 4): infernal_vigil/enforced_enrollment#w20
+- **armor** ×8 (lines 4, 148, 150, 176, 216, 226, 228, 236): infernal_vigil/enforced_enrollment#w7457, infernal_vigil/enforced_enrollment#w7457occ2, infernal_vigil/enforced_enrollment#w7457occ3, infernal_vigil/enforced_enrollment#w7457occ4, infernal_vigil/enforced_enrollment#w7457occ5, infernal_vigil/enforced_enrollment#w7457occ6 …
+- **The Guild's wards** ×1 (lines 6): infernal_vigil/enforced_enrollment#w10
+- **harmonics** ×3 (lines 6, 154, 214): infernal_vigil/enforced_enrollment#w998, infernal_vigil/enforced_enrollment#w998occ2, infernal_vigil/enforced_enrollment#w998occ3
+- **the lunar dust** ×1 (lines 6): infernal_vigil/enforced_enrollment#w20occ5
+- **lunar dust** ×2 (lines 6, 60): infernal_vigil/enforced_enrollment#w16105, infernal_vigil/enforced_enrollment#w16105occ3
+- **dust** ×5 (lines 6, 60, 72, 212, 216): infernal_vigil/enforced_enrollment#w2508, infernal_vigil/enforced_enrollment#w2508occ2, infernal_vigil/enforced_enrollment#w2508occ3, infernal_vigil/enforced_enrollment#w2508occ4, infernal_vigil/enforced_enrollment#w2508occ5
+- **air** ×23 (lines 6, 16, 54, 90, 92, 96, 98, 100, 104, 112, 120, 140, 142, 152, 178, 184, 190, 192, 198, 212, 220, 222, 238): infernal_vigil/enforced_enrollment#w1245, infernal_vigil/enforced_enrollment#w1245occ2, infernal_vigil/enforced_enrollment#w1245occ3, infernal_vigil/enforced_enrollment#w1245occ4, infernal_vigil/enforced_enrollment#w1245occ5, infernal_vigil/enforced_enrollment#w1245occ6 …
+- **ozone** ×5 (lines 6, 56, 98, 178, 212): infernal_vigil/enforced_enrollment#w9894, infernal_vigil/enforced_enrollment#w9894occ2, infernal_vigil/enforced_enrollment#w9894occ3, infernal_vigil/enforced_enrollment#w9894occ4, infernal_vigil/enforced_enrollment#w9894occ5
+- **blade** ×5 (lines 6, 32, 70, 142, 182): infernal_vigil/enforced_enrollment#w4553, infernal_vigil/enforced_enrollment#w4553occ2, infernal_vigil/enforced_enrollment#w4553occ3, infernal_vigil/enforced_enrollment#w4553occ4, infernal_vigil/enforced_enrollment#w4553occ7
+- **Kyh** ×26 (lines 8, 14, 16, 32, 42, 74, 88, 92, 96, 104, 112, 130, 142, 160, 180, 184, 186, 190, 192, 198, 202, 210, 214, 218, 224, 240) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w15603, infernal_vigil/enforced_enrollment#w15603occ2, infernal_vigil/enforced_enrollment#w15603occ3, infernal_vigil/enforced_enrollment#w15603occ5, infernal_vigil/enforced_enrollment#w15603occ6, infernal_vigil/enforced_enrollment#w15603occ8 …
+- **shadow** ×28 (lines 8, 14, 16, 28, 42, 64, 74, 80, 88, 92, 96, 104, 112, 128, 134, 140, 142, 160, 176, 180, 184, 186, 198, 210, 218, 224, 240): infernal_vigil/enforced_enrollment#w799, infernal_vigil/enforced_enrollment#w799occ2, infernal_vigil/enforced_enrollment#w799occ3, infernal_vigil/enforced_enrollment#w799occ4, infernal_vigil/enforced_enrollment#w799occ5, infernal_vigil/enforced_enrollment#w799occ6 …
+- **the hematite-eyed archivist** ×1 (lines 8) [variant of The hematite-eyed archivist]: infernal_vigil/enforced_enrollment#w20occ10
+- **hematite-eyed archivist** ×7 (lines 8, 20, 44, 52, 54, 64, 72): infernal_vigil/enforced_enrollment#w16389, infernal_vigil/enforced_enrollment#w16389occ2, infernal_vigil/enforced_enrollment#w16389occ3, infernal_vigil/enforced_enrollment#w16389occ4, infernal_vigil/enforced_enrollment#w16389occ5, infernal_vigil/enforced_enrollment#w16389occ6 …
+- **the hololith of the breeding pits** ×1 (lines 8): infernal_vigil/enforced_enrollment#w20occ11
+- **the net** ×2 (lines 8, 26): infernal_vigil/enforced_enrollment#w20occ14, infernal_vigil/enforced_enrollment#w20occ38
+- **fingers** ×35 (lines 8, 16, 24, 30, 36, 38, 52, 54, 58, 60, 70, 72, 74, 80, 94, 96, 100, 112, 116, 118, 122, 126, 134, 160, 164, 172, 176, 178, 184, 188, 206, 210, 214, 218): infernal_vigil/enforced_enrollment#w1757, infernal_vigil/enforced_enrollment#w1757occ2, infernal_vigil/enforced_enrollment#w1757occ3, infernal_vigil/enforced_enrollment#w1757occ4, infernal_vigil/enforced_enrollment#w1757occ5, infernal_vigil/enforced_enrollment#w1757occ6 …
+- **time** ×4 (lines 8, 108, 142, 220) [variant of Time]: infernal_vigil/enforced_enrollment#w328, infernal_vigil/enforced_enrollment#w328occ2, infernal_vigil/enforced_enrollment#w328occ3, infernal_vigil/enforced_enrollment#w328occ4
+- **face** ×4 (lines 8, 92, 198, 216): infernal_vigil/enforced_enrollment#w625, infernal_vigil/enforced_enrollment#w625occ2, infernal_vigil/enforced_enrollment#w625occ3, infernal_vigil/enforced_enrollment#w625occ4
+- **edges** ×6 (lines 8, 40, 112, 134, 140, 214): infernal_vigil/enforced_enrollment#w203, infernal_vigil/enforced_enrollment#w203occ2, infernal_vigil/enforced_enrollment#w203occ3, infernal_vigil/enforced_enrollment#w203occ4, infernal_vigil/enforced_enrollment#w203occ5, infernal_vigil/enforced_enrollment#w203occ6
+- **The Applicator** ×3 (lines 10, 18, 102): infernal_vigil/enforced_enrollment#w10occ3, infernal_vigil/enforced_enrollment#w10occ8, infernal_vigil/enforced_enrollment#w10occ50
+- **Applicator** ×8 (lines 10, 18, 62, 154, 176, 200, 220, 228) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w7907, infernal_vigil/enforced_enrollment#w7907occ2, infernal_vigil/enforced_enrollment#w7907occ3, infernal_vigil/enforced_enrollment#w7907occ5, infernal_vigil/enforced_enrollment#w7907occ6, infernal_vigil/enforced_enrollment#w7907occ7 …
+- **palm** ×7 (lines 10, 18, 92, 96, 102, 142): infernal_vigil/enforced_enrollment#w2253, infernal_vigil/enforced_enrollment#w2253occ2, infernal_vigil/enforced_enrollment#w2253occ3, infernal_vigil/enforced_enrollment#w2253occ4, infernal_vigil/enforced_enrollment#w2253occ5, infernal_vigil/enforced_enrollment#w2253occ6 …
+- **the enrollment plinth** ×1 (lines 10): infernal_vigil/enforced_enrollment#w20occ17
+- **enrollment plinth** ×2 (lines 10, 88): infernal_vigil/enforced_enrollment#w16583occ2, infernal_vigil/enforced_enrollment#w16583occ5
+- **third ring** ×5 (lines 10, 26, 30, 38, 48): infernal_vigil/enforced_enrollment#w2781, infernal_vigil/enforced_enrollment#w2781occ2, infernal_vigil/enforced_enrollment#w2781occ3, infernal_vigil/enforced_enrollment#w2781occ4, infernal_vigil/enforced_enrollment#w2781occ5
+- **sky** ×16 (lines 10, 46, 66, 78, 82, 90, 98, 102, 108, 110, 122, 124, 136, 176, 182): infernal_vigil/enforced_enrollment#w445, infernal_vigil/enforced_enrollment#w445occ2, infernal_vigil/enforced_enrollment#w445occ3, infernal_vigil/enforced_enrollment#w445occ4, infernal_vigil/enforced_enrollment#w445occ5, infernal_vigil/enforced_enrollment#w445occ6 …
+- **network** ×10 (lines 10, 58, 84, 88, 94, 102, 128, 178, 184, 214): infernal_vigil/enforced_enrollment#w2800, infernal_vigil/enforced_enrollment#w2800occ2, infernal_vigil/enforced_enrollment#w2800occ3, infernal_vigil/enforced_enrollment#w2800occ4, infernal_vigil/enforced_enrollment#w2800occ5, infernal_vigil/enforced_enrollment#w2800occ6 …
+- **the guild's ancient stones** ×2 (lines 10, 26): infernal_vigil/enforced_enrollment#w20occ22, infernal_vigil/enforced_enrollment#w20occ36
+- **stones** ×6 (lines 10, 26, 52, 92, 154, 186): infernal_vigil/enforced_enrollment#w1886, infernal_vigil/enforced_enrollment#w1886occ2, infernal_vigil/enforced_enrollment#w1886occ3, infernal_vigil/enforced_enrollment#w1886occ4, infernal_vigil/enforced_enrollment#w1886occ5, infernal_vigil/enforced_enrollment#w1886occ6
+- **Earth's last patch of blue** ×1 (lines 12): infernal_vigil/enforced_enrollment#w116
+- **the Queen's porcelain hand** ×1 (lines 12): infernal_vigil/enforced_enrollment#w20occ24
+- **Queen** ×8 (lines 12, 40, 54, 102, 116, 138, 178, 206) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w2978, infernal_vigil/enforced_enrollment#w2978occ2, infernal_vigil/enforced_enrollment#w2978occ3, infernal_vigil/enforced_enrollment#w2978occ4, infernal_vigil/enforced_enrollment#w2978occ5, infernal_vigil/enforced_enrollment#w2978occ6 …
+- **the corners where no light reached** ×1 (lines 14): infernal_vigil/enforced_enrollment#w20occ25
+- **The plinth** ×1 (lines 16): infernal_vigil/enforced_enrollment#w10occ6
+- **the guild's sanctum** ×1 (lines 16): infernal_vigil/enforced_enrollment#w20occ27
+- **the Dragon Mail** ×3 (lines 16, 48, 206) [variant of The Dragon Mail]: infernal_vigil/enforced_enrollment#w20occ28, infernal_vigil/enforced_enrollment#w20occ59, infernal_vigil/enforced_enrollment#w20occ284
+- **Dragon Mail** ×8 (lines 16, 22, 48, 74, 78, 104, 128, 206) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w4535, infernal_vigil/enforced_enrollment#w4535occ2, infernal_vigil/enforced_enrollment#w4535occ3, infernal_vigil/enforced_enrollment#w4535occ4, infernal_vigil/enforced_enrollment#w4535occ5, infernal_vigil/enforced_enrollment#w4535occ6 …
+- **The twelve sovereigns** ×1 (lines 16): infernal_vigil/enforced_enrollment#w10occ7
+- **ink** ×4 (lines 16, 56, 112, 238): infernal_vigil/enforced_enrollment#w11869, infernal_vigil/enforced_enrollment#w11869occ2, infernal_vigil/enforced_enrollment#w11869occ3, infernal_vigil/enforced_enrollment#w11869occ4
+- **vellum** ×4 (lines 16, 30, 56, 72): infernal_vigil/enforced_enrollment#w16144, infernal_vigil/enforced_enrollment#w16144occ2, infernal_vigil/enforced_enrollment#w16144occ3, infernal_vigil/enforced_enrollment#w16144occ4
+- **voice** ×16 (lines 18, 38, 54, 56, 58, 70, 74, 92, 114, 122, 134, 162, 198, 216, 228, 238): infernal_vigil/enforced_enrollment#w1472, infernal_vigil/enforced_enrollment#w1472occ2, infernal_vigil/enforced_enrollment#w1472occ3, infernal_vigil/enforced_enrollment#w1472occ4, infernal_vigil/enforced_enrollment#w1472occ5, infernal_vigil/enforced_enrollment#w1472occ6 …
+- **The hematite-eyed archivist** ×6 (lines 20, 44, 52, 54, 64, 72) [variant of the hematite-eyed archivist]: infernal_vigil/enforced_enrollment#w10occ9, infernal_vigil/enforced_enrollment#w10occ21, infernal_vigil/enforced_enrollment#w10occ26, infernal_vigil/enforced_enrollment#w10occ27, infernal_vigil/enforced_enrollment#w10occ33, infernal_vigil/enforced_enrollment#w10occ34
+- **The Dragon Mail's pauldrons** ×1 (lines 22): infernal_vigil/enforced_enrollment#w10occ10
+- **pauldrons** ×3 (lines 22, 78, 150): infernal_vigil/enforced_enrollment#w16592, infernal_vigil/enforced_enrollment#w16592occ2, infernal_vigil/enforced_enrollment#w16592occ3
+- **the latticework of old wounds** ×1 (lines 22): infernal_vigil/enforced_enrollment#w20occ31
+- **story** ×2 (lines 22, 138): infernal_vigil/enforced_enrollment#w1966, infernal_vigil/enforced_enrollment#w1966occ2
+- **anchors** ×3 (lines 22, 124, 200): infernal_vigil/enforced_enrollment#w5124, infernal_vigil/enforced_enrollment#w5124occ2, infernal_vigil/enforced_enrollment#w5124occ3
+- **The eldest sovereign** ×4 (lines 24, 38, 58, 72): infernal_vigil/enforced_enrollment#w10occ11, infernal_vigil/enforced_enrollment#w10occ17, infernal_vigil/enforced_enrollment#w10occ30, infernal_vigil/enforced_enrollment#w10occ35
+- **eldest sovereign** ×4 (lines 24, 38, 58, 72): infernal_vigil/enforced_enrollment#w5394, infernal_vigil/enforced_enrollment#w5394occ2, infernal_vigil/enforced_enrollment#w5394occ3, infernal_vigil/enforced_enrollment#w5394occ4
+- **The third ring** ×4 (lines 26, 38, 48, 76): infernal_vigil/enforced_enrollment#w10occ12, infernal_vigil/enforced_enrollment#w10occ18, infernal_vigil/enforced_enrollment#w10occ24, infernal_vigil/enforced_enrollment#w10occ37
+- **frequency** ×4 (lines 26, 54, 120, 196): infernal_vigil/enforced_enrollment#w1015, infernal_vigil/enforced_enrollment#w1015occ2, infernal_vigil/enforced_enrollment#w1015occ3, infernal_vigil/enforced_enrollment#w1015occ4
+- **Kyh's shadow** ×6 (lines 28, 64, 80, 128, 134, 140): infernal_vigil/enforced_enrollment#w15603occ4, infernal_vigil/enforced_enrollment#w15603occ7, infernal_vigil/enforced_enrollment#w15603occ9, infernal_vigil/enforced_enrollment#w15603occ15, infernal_vigil/enforced_enrollment#w15603occ17, infernal_vigil/enforced_enrollment#w15603occ18
+- **sudden** ×3 (lines 28, 86, 142): infernal_vigil/enforced_enrollment#w2308, infernal_vigil/enforced_enrollment#w2308occ2, infernal_vigil/enforced_enrollment#w2308occ3
+- **resonance** ×8 (lines 28, 38, 44, 52, 76, 100, 180, 210): infernal_vigil/enforced_enrollment#w496, infernal_vigil/enforced_enrollment#w496occ2, infernal_vigil/enforced_enrollment#w496occ3, infernal_vigil/enforced_enrollment#w496occ4, infernal_vigil/enforced_enrollment#w496occ5, infernal_vigil/enforced_enrollment#w496occ6 …
+- **silence** ×7 (lines 30, 52, 112, 142, 152, 186, 196): infernal_vigil/enforced_enrollment#w665, infernal_vigil/enforced_enrollment#w665occ2, infernal_vigil/enforced_enrollment#w665occ3, infernal_vigil/enforced_enrollment#w665occ4, infernal_vigil/enforced_enrollment#w665occ5, infernal_vigil/enforced_enrollment#w665occ6 …
+- **the ledger** ×1 (lines 30): infernal_vigil/enforced_enrollment#w20occ46
+- **mist** ×2 (lines 30, 236): infernal_vigil/enforced_enrollment#w1363, infernal_vigil/enforced_enrollment#w1363occ2
+- **teeth** ×8 (lines 32, 122, 138, 150, 192, 212, 222, 230): infernal_vigil/enforced_enrollment#w7008, infernal_vigil/enforced_enrollment#w7008occ2, infernal_vigil/enforced_enrollment#w7008occ3, infernal_vigil/enforced_enrollment#w7008occ4, infernal_vigil/enforced_enrollment#w7008occ5, infernal_vigil/enforced_enrollment#w7008occ6 …
+- **The guild's archive walls** ×1 (lines 32): infernal_vigil/enforced_enrollment#w10occ16
+- **Kulla** ×26 (lines 36, 60, 74, 88, 92, 96, 100, 106, 116, 118, 126, 134, 140, 142, 144, 160, 174, 180, 184, 198, 206, 210, 214, 218, 224, 240) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w16289, infernal_vigil/enforced_enrollment#w16289occ2, infernal_vigil/enforced_enrollment#w16289occ3, infernal_vigil/enforced_enrollment#w16289occ4, infernal_vigil/enforced_enrollment#w16289occ5, infernal_vigil/enforced_enrollment#w16289occ6 …
+- **clay** ×15 (lines 36, 74, 96, 116, 134, 140, 144, 160, 174, 180, 184, 206, 210, 214, 218): infernal_vigil/enforced_enrollment#w4620, infernal_vigil/enforced_enrollment#w4620occ3, infernal_vigil/enforced_enrollment#w4620occ5, infernal_vigil/enforced_enrollment#w4620occ7, infernal_vigil/enforced_enrollment#w4620occ9, infernal_vigil/enforced_enrollment#w4620occ10 …
+- **the guild's threshold stone** ×1 (lines 36): infernal_vigil/enforced_enrollment#w20occ50
+- **mortar** ×7 (lines 36, 56, 92, 134, 142, 174, 198): infernal_vigil/enforced_enrollment#w5024, infernal_vigil/enforced_enrollment#w5024occ2, infernal_vigil/enforced_enrollment#w5024occ3, infernal_vigil/enforced_enrollment#w5024occ4, infernal_vigil/enforced_enrollment#w5024occ5, infernal_vigil/enforced_enrollment#w5024occ6 …
+- **the guild's great oculus** ×1 (lines 40): infernal_vigil/enforced_enrollment#w20occ51
+- **oculus** ×4 (lines 40, 42, 62, 74): infernal_vigil/enforced_enrollment#w16610, infernal_vigil/enforced_enrollment#w16610occ2, infernal_vigil/enforced_enrollment#w16610occ3, infernal_vigil/enforced_enrollment#w16610occ4
+- **Earth** ×9 (lines 40, 54, 62, 74, 76, 78, 92, 106) [capitalised mid-sentence, variant of earth, also a Codex name: location Earth]: infernal_vigil/enforced_enrollment#w116occ2, infernal_vigil/enforced_enrollment#w116occ3, infernal_vigil/enforced_enrollment#w116occ4, infernal_vigil/enforced_enrollment#w116occ5, infernal_vigil/enforced_enrollment#w116occ6, infernal_vigil/enforced_enrollment#w116occ7 …
+- **the Queen** ×8 (lines 40, 102, 116, 138, 178, 206, 210, 212): infernal_vigil/enforced_enrollment#w20occ52, infernal_vigil/enforced_enrollment#w20occ142, infernal_vigil/enforced_enrollment#w20occ157, infernal_vigil/enforced_enrollment#w20occ194, infernal_vigil/enforced_enrollment#w20occ243, infernal_vigil/enforced_enrollment#w20occ288 …
+- **heartbeat** ×5 (lines 40, 68, 90, 116, 148): infernal_vigil/enforced_enrollment#w1450, infernal_vigil/enforced_enrollment#w1450occ2, infernal_vigil/enforced_enrollment#w1450occ3, infernal_vigil/enforced_enrollment#w1450occ4, infernal_vigil/enforced_enrollment#w1450occ5
+- **the oculus** ×1 (lines 42): infernal_vigil/enforced_enrollment#w20occ55
+- **lunar sky** ×2 (lines 46, 66): infernal_vigil/enforced_enrollment#w16105occ2, infernal_vigil/enforced_enrollment#w16105occ4
+- **guild's silence** ×1 (lines 52): infernal_vigil/enforced_enrollment#w16196occ10
+- **moon's gravity** ×1 (lines 52): infernal_vigil/enforced_enrollment#w269
+- **archivists** ×1 (lines 52): infernal_vigil/enforced_enrollment#w16615
+- **reality's ledger** ×1 (lines 52): infernal_vigil/enforced_enrollment#w62
+- **Sovereigns** ×1 (lines 52): infernal_vigil/enforced_enrollment#w16617
+- **floating debris** ×1 (lines 52): infernal_vigil/enforced_enrollment#w5223
+- **shattered documentation** ×1 (lines 52): infernal_vigil/enforced_enrollment#w307
+- **third ring's fragments** ×1 (lines 52): infernal_vigil/enforced_enrollment#w2781occ6
+- **humming** ×4 (lines 52, 88, 128, 196): infernal_vigil/enforced_enrollment#w6827, infernal_vigil/enforced_enrollment#w6827occ2, infernal_vigil/enforced_enrollment#w6827occ3, infernal_vigil/enforced_enrollment#w6827occ4
+- **third ring’s shards** ×1 (lines 54) [variant of third ring's shards]: infernal_vigil/enforced_enrollment#w2781occ7
+- **fractured ink** ×1 (lines 56): infernal_vigil/enforced_enrollment#w2541occ2
+- **guild's dying breath** ×1 (lines 56): infernal_vigil/enforced_enrollment#w16196occ11
+- **boots** ×8 (lines 56, 84, 90, 96, 146, 184, 212, 234): infernal_vigil/enforced_enrollment#w11037, infernal_vigil/enforced_enrollment#w11037occ2, infernal_vigil/enforced_enrollment#w11037occ3, infernal_vigil/enforced_enrollment#w11037occ4, infernal_vigil/enforced_enrollment#w11037occ5, infernal_vigil/enforced_enrollment#w11037occ6 …
+- **ash** ×7 (lines 56, 140, 146, 190, 192, 240): infernal_vigil/enforced_enrollment#w447, infernal_vigil/enforced_enrollment#w447occ2, infernal_vigil/enforced_enrollment#w447occ3, infernal_vigil/enforced_enrollment#w447occ4, infernal_vigil/enforced_enrollment#w447occ5, infernal_vigil/enforced_enrollment#w447occ6 …
+- **something darker** ×3 (lines 58, 196, 212): infernal_vigil/enforced_enrollment#w128occ3, infernal_vigil/enforced_enrollment#w128occ7, infernal_vigil/enforced_enrollment#w128occ8
+- **clay fingers** ×2 (lines 60, 126) [variant of Clay fingers]: infernal_vigil/enforced_enrollment#w4620occ2, infernal_vigil/enforced_enrollment#w4620occ8
+- **cracks** ×5 (lines 60, 90, 102, 172, 184): infernal_vigil/enforced_enrollment#w629, infernal_vigil/enforced_enrollment#w629occ2, infernal_vigil/enforced_enrollment#w629occ3, infernal_vigil/enforced_enrollment#w629occ4, infernal_vigil/enforced_enrollment#w629occ5
+- **glyph** ×2 (lines 62, 68): infernal_vigil/enforced_enrollment#w7043, infernal_vigil/enforced_enrollment#w7043occ2
+- **wall** ×7 (lines 62, 70, 92, 196, 200, 208, 216): infernal_vigil/enforced_enrollment#w1709, infernal_vigil/enforced_enrollment#w1709occ2, infernal_vigil/enforced_enrollment#w1709occ3, infernal_vigil/enforced_enrollment#w1709occ4, infernal_vigil/enforced_enrollment#w1709occ5, infernal_vigil/enforced_enrollment#w1709occ6 …
+- **guild's wards** ×2 (lines 64, 80): infernal_vigil/enforced_enrollment#w16196occ13, infernal_vigil/enforced_enrollment#w16196occ18
+- **quill** ×1 (lines 64): infernal_vigil/enforced_enrollment#w16627
+- **guild's ancient foundations** ×1 (lines 68): infernal_vigil/enforced_enrollment#w16196occ14
+- **glyph-carved wall** ×1 (lines 70): infernal_vigil/enforced_enrollment#w7043occ3
+- **guild's awakening foundations** ×1 (lines 70): infernal_vigil/enforced_enrollment#w16196occ15
+- **leders** ×1 (lines 72): infernal_vigil/enforced_enrollment#w16629
+- **void** ×4 (lines 74, 90, 138, 206): infernal_vigil/enforced_enrollment#w1123, infernal_vigil/enforced_enrollment#w1123occ2, infernal_vigil/enforced_enrollment#w1123occ3, infernal_vigil/enforced_enrollment#w1123occ5
+- **third ring's shards** ×1 (lines 76) [variant of third ring’s shards]: infernal_vigil/enforced_enrollment#w2781occ8
+- **tectonic plates** ×2 (lines 78, 110): infernal_vigil/enforced_enrollment#w431, infernal_vigil/enforced_enrollment#w431occ2
+- **plates** ×3 (lines 78, 110, 216): infernal_vigil/enforced_enrollment#w157, infernal_vigil/enforced_enrollment#w157occ2, infernal_vigil/enforced_enrollment#w157occ3
+- **The Dragon Mail** ×1 (lines 78) [variant of the Dragon Mail]: infernal_vigil/enforced_enrollment#w10occ38
+- **lips** ×2 (lines 78, 146): infernal_vigil/enforced_enrollment#w6957, infernal_vigil/enforced_enrollment#w6957occ2
+- **claws** ×9 (lines 80, 90, 96, 120, 122, 124, 130, 138, 150): infernal_vigil/enforced_enrollment#w3703, infernal_vigil/enforced_enrollment#w3703occ2, infernal_vigil/enforced_enrollment#w3703occ3, infernal_vigil/enforced_enrollment#w3703occ4, infernal_vigil/enforced_enrollment#w3703occ5, infernal_vigil/enforced_enrollment#w3703occ6 …
+- **false sky** ×3 (lines 82, 102, 110): infernal_vigil/enforced_enrollment#w8528, infernal_vigil/enforced_enrollment#w8528occ2, infernal_vigil/enforced_enrollment#w8528occ3
+- **Dragonwayne Nebula** ×1 (lines 82) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w13023occ2
+- **lunar surface** ×1 (lines 84): infernal_vigil/enforced_enrollment#w16105occ6
+- **surface** ×2 (lines 84, 196): infernal_vigil/enforced_enrollment#w398, infernal_vigil/enforced_enrollment#w398occ2
+- **regolith** ×2 (lines 84, 118): infernal_vigil/enforced_enrollment#w13027, infernal_vigil/enforced_enrollment#w13027occ2
+- **Guild's network** ×3 (lines 84, 128, 178): infernal_vigil/enforced_enrollment#w16135occ4, infernal_vigil/enforced_enrollment#w16135occ10, infernal_vigil/enforced_enrollment#w16135occ11
+- **neon arteries** ×1 (lines 84): infernal_vigil/enforced_enrollment#w13079occ2
+- **tongue** ×2 (lines 84, 216): infernal_vigil/enforced_enrollment#w6956, infernal_vigil/enforced_enrollment#w6956occ2
+- **ribs** ×4 (lines 84, 122, 142, 182): infernal_vigil/enforced_enrollment#w8605, infernal_vigil/enforced_enrollment#w8605occ2, infernal_vigil/enforced_enrollment#w8605occ3, infernal_vigil/enforced_enrollment#w8605occ4
+- **clawed hands** ×1 (lines 86): infernal_vigil/enforced_enrollment#w7172
+- **moondust** ×1 (lines 86): infernal_vigil/enforced_enrollment#w16640
+- **silver threads** ×9 (lines 88, 128, 160, 180, 186, 198, 210, 214, 224): infernal_vigil/enforced_enrollment#w7438, infernal_vigil/enforced_enrollment#w7438occ5, infernal_vigil/enforced_enrollment#w7438occ7, infernal_vigil/enforced_enrollment#w7438occ8, infernal_vigil/enforced_enrollment#w7438occ9, infernal_vigil/enforced_enrollment#w7438occ10 …
+- **threads** ×12 (lines 88, 96, 102, 128, 160, 180, 186, 198, 210, 214, 224, 240): infernal_vigil/enforced_enrollment#w5093, infernal_vigil/enforced_enrollment#w5093occ2, infernal_vigil/enforced_enrollment#w5093occ3, infernal_vigil/enforced_enrollment#w5093occ4, infernal_vigil/enforced_enrollment#w5093occ5, infernal_vigil/enforced_enrollment#w5093occ6 …
+- **mason** ×3 (lines 88, 206, 240): infernal_vigil/enforced_enrollment#w16643, infernal_vigil/enforced_enrollment#w16643occ2, infernal_vigil/enforced_enrollment#w16643occ3
+- **landslide** ×2 (lines 88, 154): infernal_vigil/enforced_enrollment#w11093, infernal_vigil/enforced_enrollment#w11093occ2
+- **moonstone** ×1 (lines 90): infernal_vigil/enforced_enrollment#w16647
+- **black earth** ×1 (lines 90): infernal_vigil/enforced_enrollment#w2923occ3
+- **earth** ×13 (lines 90, 96, 100, 118, 130, 140, 144, 148, 154, 176, 180, 212, 224) [variant of Earth, also a Codex name: location Earth]: infernal_vigil/enforced_enrollment#w1717, infernal_vigil/enforced_enrollment#w1717occ2, infernal_vigil/enforced_enrollment#w1717occ3, infernal_vigil/enforced_enrollment#w1717occ4, infernal_vigil/enforced_enrollment#w1717occ5, infernal_vigil/enforced_enrollment#w1717occ6 …
+- **bioluminescent fungi** ×1 (lines 90): infernal_vigil/enforced_enrollment#w1720
+- **spires** ×1 (lines 90): infernal_vigil/enforced_enrollment#w2586
+- **cobalt** ×1 (lines 90): infernal_vigil/enforced_enrollment#w13105
+- **clay face** ×1 (lines 92): infernal_vigil/enforced_enrollment#w4620occ4
+- **silver-threaded** ×3 (lines 92, 104, 142): infernal_vigil/enforced_enrollment#w7438occ2, infernal_vigil/enforced_enrollment#w7438occ3, infernal_vigil/enforced_enrollment#w7438occ6
+- **numbness** ×10 (lines 94, 102, 136, 172, 182, 200, 220, 226, 234, 242): infernal_vigil/enforced_enrollment#w16244, infernal_vigil/enforced_enrollment#w16244occ2, infernal_vigil/enforced_enrollment#w16244occ3, infernal_vigil/enforced_enrollment#w16244occ4, infernal_vigil/enforced_enrollment#w16244occ5, infernal_vigil/enforced_enrollment#w16244occ6 …
+- **chest** ×11 (lines 94, 102, 136, 172, 182, 200, 216, 220, 226, 242): infernal_vigil/enforced_enrollment#w1927, infernal_vigil/enforced_enrollment#w1927occ2, infernal_vigil/enforced_enrollment#w1927occ3, infernal_vigil/enforced_enrollment#w1927occ4, infernal_vigil/enforced_enrollment#w1927occ5, infernal_vigil/enforced_enrollment#w1927occ6 …
+- **loam** ×2 (lines 96, 122): infernal_vigil/enforced_enrollment#w16649, infernal_vigil/enforced_enrollment#w16649occ2
+- **mycelium** ×1 (lines 96): infernal_vigil/enforced_enrollment#w16650
+- **smoke** ×2 (lines 96, 236): infernal_vigil/enforced_enrollment#w7928, infernal_vigil/enforced_enrollment#w7928occ2
+- **black soil** ×1 (lines 96): infernal_vigil/enforced_enrollment#w2923occ4
+- **soil** ×4 (lines 96, 100, 116, 214): infernal_vigil/enforced_enrollment#w1254, infernal_vigil/enforced_enrollment#w1254occ2, infernal_vigil/enforced_enrollment#w1254occ3, infernal_vigil/enforced_enrollment#w1254occ4
+- **ground** ×18 (lines 96, 106, 118, 134, 140, 150, 184, 190, 192, 198, 200, 206, 212, 224, 230): infernal_vigil/enforced_enrollment#w196, infernal_vigil/enforced_enrollment#w196occ2, infernal_vigil/enforced_enrollment#w196occ3, infernal_vigil/enforced_enrollment#w196occ4, infernal_vigil/enforced_enrollment#w196occ5, infernal_vigil/enforced_enrollment#w196occ6 …
+- **bioluminescent veins** ×1 (lines 96): infernal_vigil/enforced_enrollment#w1720occ2
+- **white bolt** ×1 (lines 98): infernal_vigil/enforced_enrollment#w2131occ4
+- **libraries** ×1 (lines 98): infernal_vigil/enforced_enrollment#w4683
+- **Clay fingers** ×1 (lines 100) [variant of clay fingers]: infernal_vigil/enforced_enrollment#w16651
+- **luminous fungi** ×3 (lines 100, 116, 126): infernal_vigil/enforced_enrollment#w4545occ2, infernal_vigil/enforced_enrollment#w4545occ3, infernal_vigil/enforced_enrollment#w4545occ4
+- **architectural hum** ×1 (lines 100): infernal_vigil/enforced_enrollment#w9104occ2
+- **bioluminescent spores** ×2 (lines 100, 130): infernal_vigil/enforced_enrollment#w1720occ3, infernal_vigil/enforced_enrollment#w1720occ5
+- **spores** ×4 (lines 100, 102, 130, 184): infernal_vigil/enforced_enrollment#w12857, infernal_vigil/enforced_enrollment#w12857occ2, infernal_vigil/enforced_enrollment#w12857occ3, infernal_vigil/enforced_enrollment#w12857occ4
+- **mycelial threads** ×1 (lines 102): infernal_vigil/enforced_enrollment#w16657
+- **Applicator's scorched core** ×1 (lines 102): infernal_vigil/enforced_enrollment#w7907occ4
+- **camp** ×2 (lines 104, 140): infernal_vigil/enforced_enrollment#w9436, infernal_vigil/enforced_enrollment#w9436occ2
+- **anchor point** ×2 (lines 104, 226): infernal_vigil/enforced_enrollment#w278, infernal_vigil/enforced_enrollment#w278occ3
+- **perimeter** ×1 (lines 104): infernal_vigil/enforced_enrollment#w3536
+- **honey** ×1 (lines 104): infernal_vigil/enforced_enrollment#w13294
+- **Home** ×1 (lines 106): infernal_vigil/enforced_enrollment#w2751
+- **clay golem** ×1 (lines 106): infernal_vigil/enforced_enrollment#w4620occ6
+- **golem** ×5 (lines 106, 118, 126, 142, 184): infernal_vigil/enforced_enrollment#w14615, infernal_vigil/enforced_enrollment#w14615occ2, infernal_vigil/enforced_enrollment#w14615occ3, infernal_vigil/enforced_enrollment#w14615occ4, infernal_vigil/enforced_enrollment#w14615occ5
+- **white sky** ×4 (lines 108, 122, 124, 182): infernal_vigil/enforced_enrollment#w2131occ5, infernal_vigil/enforced_enrollment#w2131occ7, infernal_vigil/enforced_enrollment#w2131occ8, infernal_vigil/enforced_enrollment#w2131occ12
+- **White lightening strike** ×1 (lines 108): infernal_vigil/enforced_enrollment#w14851
+- **windless paths** ×2 (lines 112, 130): infernal_vigil/enforced_enrollment#w16441, infernal_vigil/enforced_enrollment#w16441occ2
+- **gauntlet** ×3 (lines 112, 142, 220): infernal_vigil/enforced_enrollment#w9843, infernal_vigil/enforced_enrollment#w9843occ2, infernal_vigil/enforced_enrollment#w9843occ3
+- **shoulder** ×1 (lines 112): infernal_vigil/enforced_enrollment#w3469
+- **flint** ×1 (lines 114): infernal_vigil/enforced_enrollment#w16664
+- **bone** ×1 (lines 114): infernal_vigil/enforced_enrollment#w1282
+- **cracked** ×4 (lines 116, 124, 142, 226): infernal_vigil/enforced_enrollment#w2010, infernal_vigil/enforced_enrollment#w2010occ2, infernal_vigil/enforced_enrollment#w2010occ3, infernal_vigil/enforced_enrollment#w2010occ4
+- **decades** ×2 (lines 120, 146): infernal_vigil/enforced_enrollment#w2544, infernal_vigil/enforced_enrollment#w2544occ2
+- **horizon** ×3 (lines 120, 130, 138): infernal_vigil/enforced_enrollment#w1613, infernal_vigil/enforced_enrollment#w1613occ2, infernal_vigil/enforced_enrollment#w1613occ3
+- **Earth's corpse** ×1 (lines 120): infernal_vigil/enforced_enrollment#w116occ11
+- **white frequency** ×1 (lines 120): infernal_vigil/enforced_enrollment#w2131occ6
+- **bioluminescent roots** ×1 (lines 122): infernal_vigil/enforced_enrollment#w1720occ4
+- **Twelve names** ×1 (lines 122): infernal_vigil/enforced_enrollment#w6415
+- **wife's last transmission** ×1 (lines 122): infernal_vigil/enforced_enrollment#w13580
+- **static** ×3 (lines 122, 152, 176): infernal_vigil/enforced_enrollment#w4647, infernal_vigil/enforced_enrollment#w4647occ2, infernal_vigil/enforced_enrollment#w4647occ3
+- **slit nostrils** ×1 (lines 124): infernal_vigil/enforced_enrollment#w11070
+- **scales** ×1 (lines 124): infernal_vigil/enforced_enrollment#w3225
+- **stormclouds** ×1 (lines 124): infernal_vigil/enforced_enrollment#w16670
+- **Guild's new luminescence** ×1 (lines 124): infernal_vigil/enforced_enrollment#w16135occ9
+- **mission** ×1 (lines 124): infernal_vigil/enforced_enrollment#w1106
+- **mound of luminous fungi** ×1 (lines 126): infernal_vigil/enforced_enrollment#w10359
+- **offering** ×1 (lines 126): infernal_vigil/enforced_enrollment#w2005
+- **stolen stars** ×1 (lines 126): infernal_vigil/enforced_enrollment#w8140
+- **perimeter line** ×1 (lines 128): infernal_vigil/enforced_enrollment#w3536occ2
+- **unsaid things** ×1 (lines 128): infernal_vigil/enforced_enrollment#w16672
+- **mouth** ×1 (lines 128): infernal_vigil/enforced_enrollment#w1406
+- **crest** ×2 (lines 130, 138): infernal_vigil/enforced_enrollment#w11272, infernal_vigil/enforced_enrollment#w11272occ2
+- **salute** ×1 (lines 130): infernal_vigil/enforced_enrollment#w11947
+- **severance** ×1 (lines 130): infernal_vigil/enforced_enrollment#w16673
+- **trembling horizon** ×1 (lines 130): infernal_vigil/enforced_enrollment#w1957
+- **footprints** ×1 (lines 132): infernal_vigil/enforced_enrollment#w11504
+- **silhouette** ×1 (lines 136): infernal_vigil/enforced_enrollment#w2584
+- **white glare** ×1 (lines 136): infernal_vigil/enforced_enrollment#w2131occ9
+- **twelve children** ×1 (lines 138): infernal_vigil/enforced_enrollment#w3037occ3
+- **wife's unfinished sentence** ×1 (lines 138): infernal_vigil/enforced_enrollment#w13580occ2
+- **hook** ×1 (lines 138): infernal_vigil/enforced_enrollment#w15083
+- **weapon** ×1 (lines 138): infernal_vigil/enforced_enrollment#w3144
+- **ghost's fingerprints** ×1 (lines 140): infernal_vigil/enforced_enrollment#w10957
+- **gust** ×1 (lines 140): infernal_vigil/enforced_enrollment#w15693
+- **ember-flecked remnants** ×1 (lines 140): infernal_vigil/enforced_enrollment#w5575
+- **fire** ×5 (lines 140, 144, 150): infernal_vigil/enforced_enrollment#w3135, infernal_vigil/enforced_enrollment#w3135occ2, infernal_vigil/enforced_enrollment#w3135occ3, infernal_vigil/enforced_enrollment#w3135occ4, infernal_vigil/enforced_enrollment#w3135occ5
+- **wind** ×2 (lines 140, 170): infernal_vigil/enforced_enrollment#w579, infernal_vigil/enforced_enrollment#w579occ2
+- **held breath** ×2 (lines 140, 186): infernal_vigil/enforced_enrollment#w2243occ2, infernal_vigil/enforced_enrollment#w2243occ4
+- **candle** ×2 (lines 140, 236): infernal_vigil/enforced_enrollment#w6151, infernal_vigil/enforced_enrollment#w6151occ2
+- **draft** ×1 (lines 140): infernal_vigil/enforced_enrollment#w16676
+- **Reality** ×1 (lines 140): infernal_vigil/enforced_enrollment#w1157
+- **hiccups** ×1 (lines 140): infernal_vigil/enforced_enrollment#w16677
+- **leak** ×1 (lines 140): infernal_vigil/enforced_enrollment#w12578
+- **Morning** ×1 (lines 142): infernal_vigil/enforced_enrollment#w8011
+- **efficient** ×1 (lines 142): infernal_vigil/enforced_enrollment#w3221
+- **mourn** ×1 (lines 142): infernal_vigil/enforced_enrollment#w10302
+- **canteen** ×3 (lines 142, 150, 222): infernal_vigil/enforced_enrollment#w12298, infernal_vigil/enforced_enrollment#w12298occ2, infernal_vigil/enforced_enrollment#w12298occ3
+- **sloshed** ×1 (lines 142): infernal_vigil/enforced_enrollment#w16679
+- **half-empty** ×1 (lines 142): infernal_vigil/enforced_enrollment#w1208
+- **night's ration** ×1 (lines 142): infernal_vigil/enforced_enrollment#w1683occ2
+- **metal** ×1 (lines 142): infernal_vigil/enforced_enrollment#w6899
+- **seared** ×1 (lines 142): infernal_vigil/enforced_enrollment#w7264
+- **frost** ×1 (lines 142): infernal_vigil/enforced_enrollment#w2137
+- **moisture** ×1 (lines 142): infernal_vigil/enforced_enrollment#w3950
+- **brim** ×1 (lines 142): infernal_vigil/enforced_enrollment#w16680
+- **Full** ×2 (lines 142, 144): infernal_vigil/enforced_enrollment#w5645, infernal_vigil/enforced_enrollment#w5645occ2
+- **Time** ×3 (lines 142, 190, 192) [variant of time]: infernal_vigil/enforced_enrollment#w15, infernal_vigil/enforced_enrollment#w15occ2, infernal_vigil/enforced_enrollment#w15occ3
+- **casually** ×1 (lines 142): infernal_vigil/enforced_enrollment#w5142
+- **last insult** ×1 (lines 144): infernal_vigil/enforced_enrollment#w1234occ6
+- **hissing protest** ×1 (lines 144): infernal_vigil/enforced_enrollment#w10645
+- **steam** ×1 (lines 144): infernal_vigil/enforced_enrollment#w1553
+- **flames** ×1 (lines 144): infernal_vigil/enforced_enrollment#w11751
+- **coals** ×1 (lines 144): infernal_vigil/enforced_enrollment#w12815
+- **damp earth** ×1 (lines 144): infernal_vigil/enforced_enrollment#w11693occ2
+- **reignited** ×1 (lines 144): infernal_vigil/enforced_enrollment#w16685
+- **mid-stride** ×2 (lines 146, 238): infernal_vigil/enforced_enrollment#w1173occ6, infernal_vigil/enforced_enrollment#w1173occ11
+- **blade-sharp curve** ×1 (lines 146): infernal_vigil/enforced_enrollment#w4553occ5
+- **warmth** ×1 (lines 146): infernal_vigil/enforced_enrollment#w1744
+- **camp's southern edge** ×1 (lines 148): infernal_vigil/enforced_enrollment#w9436occ3
+- **blade of grass** ×1 (lines 148): infernal_vigil/enforced_enrollment#w4553occ6
+- **stem** ×1 (lines 148): infernal_vigil/enforced_enrollment#w16095
+- **Green Mika** ×3 (lines 148, 162, 176) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w2149, infernal_vigil/enforced_enrollment#w2149occ2, infernal_vigil/enforced_enrollment#w2149occ3
+- **verdant armor** ×1 (lines 148): infernal_vigil/enforced_enrollment#w13655
+- **white sun** ×1 (lines 148): infernal_vigil/enforced_enrollment#w2131occ10
+- **sterile glow** ×1 (lines 148): infernal_vigil/enforced_enrollment#w4494
+- **buttery yellow** ×1 (lines 148): infernal_vigil/enforced_enrollment#w16690
+- **golden droplet** ×1 (lines 148): infernal_vigil/enforced_enrollment#w3008
+- **frozen earth** ×1 (lines 148): infernal_vigil/enforced_enrollment#w1921
+- **Yellow Mika** ×4 (lines 148, 164, 176, 236) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w14849, infernal_vigil/enforced_enrollment#w14849occ2, infernal_vigil/enforced_enrollment#w14849occ3, infernal_vigil/enforced_enrollment#w14849occ4
+- **impact** ×3 (lines 148, 150, 226): infernal_vigil/enforced_enrollment#w534, infernal_vigil/enforced_enrollment#w534occ2, infernal_vigil/enforced_enrollment#w534occ3
+- **hair** ×1 (lines 148): infernal_vigil/enforced_enrollment#w10811
+- **shattered** ×1 (lines 150): infernal_vigil/enforced_enrollment#w307occ2
+- **expansion** ×1 (lines 150): infernal_vigil/enforced_enrollment#w2532
+- **frozen water** ×1 (lines 150): infernal_vigil/enforced_enrollment#w1921occ2
+- **purpose** ×1 (lines 150) [emphasis]: infernal_vigil/enforced_enrollment#w292
+- **metal prison** ×1 (lines 150): infernal_vigil/enforced_enrollment#w6899occ2
+- **Blue Mika** ×4 (lines 150, 166, 176, 236) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w7953, infernal_vigil/enforced_enrollment#w7953occ2, infernal_vigil/enforced_enrollment#w7953occ3, infernal_vigil/enforced_enrollment#w7953occ4
+- **liquid** ×2 (lines 150, 236): infernal_vigil/enforced_enrollment#w33, infernal_vigil/enforced_enrollment#w33occ2
+- **slow-motion droplets** ×1 (lines 150): infernal_vigil/enforced_enrollment#w473occ4
+- **Red Mika** ×3 (lines 150, 168, 236): infernal_vigil/enforced_enrollment#w3506, infernal_vigil/enforced_enrollment#w3506occ2, infernal_vigil/enforced_enrollment#w3506occ3
+- **infernal threshold** ×1 (lines 150): infernal_vigil/enforced_enrollment#w16694
+- **nectar** ×1 (lines 150): infernal_vigil/enforced_enrollment#w16696
+- **elbow** ×3 (lines 152, 206, 224): infernal_vigil/enforced_enrollment#w12453, infernal_vigil/enforced_enrollment#w12453occ2, infernal_vigil/enforced_enrollment#w12453occ3
+- **bent** ×1 (lines 152) [emphasis]: infernal_vigil/enforced_enrollment#w1321
+- **twisted** ×2 (lines 152, 228): infernal_vigil/enforced_enrollment#w4034, infernal_vigil/enforced_enrollment#w4034occ2
+- **Violet Mika** ×5 (lines 152, 170, 176, 238) [capitalised mid-sentence]: infernal_vigil/enforced_enrollment#w7220, infernal_vigil/enforced_enrollment#w7220occ2, infernal_vigil/enforced_enrollment#w7220occ3, infernal_vigil/enforced_enrollment#w7220occ4, infernal_vigil/enforced_enrollment#w7220occ5
+- **fold** ×1 (lines 152): infernal_vigil/enforced_enrollment#w10030
+- **cloak** ×4 (lines 152, 170, 178, 238): infernal_vigil/enforced_enrollment#w11417, infernal_vigil/enforced_enrollment#w11417occ2, infernal_vigil/enforced_enrollment#w11417occ3, infernal_vigil/enforced_enrollment#w11417occ4
+- **void-static** ×1 (lines 152): infernal_vigil/enforced_enrollment#w1123occ4
+- **vassals** ×1 (lines 154): infernal_vigil/enforced_enrollment#w16697
+- **collapse** ×2 (lines 154, 206): infernal_vigil/enforced_enrollment#w2479, infernal_vigil/enforced_enrollment#w2479occ2
+- **reclamation** ×1 (lines 154): infernal_vigil/enforced_enrollment#w9414
+- **joints** ×1 (lines 154): infernal_vigil/enforced_enrollment#w1320
+- **treeline** ×2 (lines 160, 180): infernal_vigil/enforced_enrollment#w13202, infernal_vigil/enforced_enrollment#w13202occ2
+- **hollows** ×2 (lines 160, 186): infernal_vigil/enforced_enrollment#w14256, infernal_vigil/enforced_enrollment#w14256occ2
+- **gauntlets** ×3 (lines 164, 210, 236): infernal_vigil/enforced_enrollment#w9286, infernal_vigil/enforced_enrollment#w9286occ2, infernal_vigil/enforced_enrollment#w9286occ3
+- **molten gold** ×1 (lines 164): infernal_vigil/enforced_enrollment#w1681occ2
+- **tidal forces** ×1 (lines 166): infernal_vigil/enforced_enrollment#w231
+- **kindling** ×1 (lines 168): infernal_vigil/enforced_enrollment#w7182
+- **old blood** ×1 (lines 168): infernal_vigil/enforced_enrollment#w2286occ4
+- **false sun** ×1 (lines 172): infernal_vigil/enforced_enrollment#w8528occ6
+- **wet clay** ×1 (lines 174): infernal_vigil/enforced_enrollment#w1152occ3
+- **vines** ×1 (lines 176): infernal_vigil/enforced_enrollment#w11574
+- **dam** ×1 (lines 176): infernal_vigil/enforced_enrollment#w14104
+- **Tidecaller's Mountain** ×2 (lines 176, 192): infernal_vigil/enforced_enrollment#w2699, infernal_vigil/enforced_enrollment#w2699occ4
+- **North** ×1 (lines 178): infernal_vigil/enforced_enrollment#w5647
+- **east** ×4 (lines 178, 182, 184): infernal_vigil/enforced_enrollment#w8963, infernal_vigil/enforced_enrollment#w8963occ2, infernal_vigil/enforced_enrollment#w8963occ3, infernal_vigil/enforced_enrollment#w8963occ4
+- **stolen resonance** ×2 (lines 180, 210): infernal_vigil/enforced_enrollment#w8140occ2, infernal_vigil/enforced_enrollment#w8140occ3
+- **old constellations** ×1 (lines 182): infernal_vigil/enforced_enrollment#w2286occ5
+- **luminescent spores** ×1 (lines 184): infernal_vigil/enforced_enrollment#w3050
+- **moonblooms** ×1 (lines 186): infernal_vigil/enforced_enrollment#w16722
+- **fire-orchids** ×1 (lines 186): infernal_vigil/enforced_enrollment#w3135occ6
+- **fountain** ×1 (lines 186): infernal_vigil/enforced_enrollment#w16723
+- **basin** ×1 (lines 186): infernal_vigil/enforced_enrollment#w2623
+- **dead leaves** ×1 (lines 186): infernal_vigil/enforced_enrollment#w3669
+- **cobbles** ×1 (lines 186): infernal_vigil/enforced_enrollment#w14846
+- **footfalls** ×2 (lines 186, 238): infernal_vigil/enforced_enrollment#w16724, infernal_vigil/enforced_enrollment#w16724occ2
+- **shack** ×1 (lines 188): infernal_vigil/enforced_enrollment#w16727
+- **roof** ×1 (lines 188): infernal_vigil/enforced_enrollment#w10232
+- **oak branch** ×1 (lines 188): infernal_vigil/enforced_enrollment#w13681
+- **splintered wood** ×1 (lines 188): infernal_vigil/enforced_enrollment#w16729
+- **rot** ×1 (lines 188): infernal_vigil/enforced_enrollment#w12870
+- **tombstone** ×1 (lines 188): infernal_vigil/enforced_enrollment#w16730
+- **moss** ×1 (lines 188): infernal_vigil/enforced_enrollment#w2150
+- **wild indigo** ×1 (lines 188): infernal_vigil/enforced_enrollment#w6058
+- **verges** ×1 (lines 188): infernal_vigil/enforced_enrollment#w16733
+- **indigo flowers** ×2 (lines 190, 192): infernal_vigil/enforced_enrollment#w14190occ2, infernal_vigil/enforced_enrollment#w14190occ3
+- **dragon teeth** ×1 (lines 192): infernal_vigil/enforced_enrollment#w9129occ2
+- **skyline** ×1 (lines 196): infernal_vigil/enforced_enrollment#w16736
+- **timber palisade** ×1 (lines 196): infernal_vigil/enforced_enrollment#w11825
+- **seamless fusion** ×1 (lines 196): infernal_vigil/enforced_enrollment#w11972
+- **mortared stone** ×1 (lines 196): infernal_vigil/enforced_enrollment#w16739
+- **unnatural sheen** ×1 (lines 196): infernal_vigil/enforced_enrollment#w6027occ2
+- **Queen-tech** ×1 (lines 196): infernal_vigil/enforced_enrollment#w2978occ8
+- **Iron spikes** ×1 (lines 196): infernal_vigil/enforced_enrollment#w16741
+- **ramparts** ×2 (lines 196, 204): infernal_vigil/enforced_enrollment#w16742, infernal_vigil/enforced_enrollment#w16742occ2
+- **precise intervals** ×1 (lines 196): infernal_vigil/enforced_enrollment#w699occ2
+- **molars** ×1 (lines 196): infernal_vigil/enforced_enrollment#w16475
+- **obsidian face** ×1 (lines 198): infernal_vigil/enforced_enrollment#w4603
+- **clay arms** ×1 (lines 198): infernal_vigil/enforced_enrollment#w4620occ16
+- **spacetime** ×2 (lines 200, 238): infernal_vigil/enforced_enrollment#w13116, infernal_vigil/enforced_enrollment#w13116occ2
+- **sentry slit** ×1 (lines 200): infernal_vigil/enforced_enrollment#w16745occ2
+- **hexagonal panels** ×1 (lines 204): infernal_vigil/enforced_enrollment#w8119
+- **crystalline barrels** ×1 (lines 204): infernal_vigil/enforced_enrollment#w36
+- **Spire-tech** ×1 (lines 204): infernal_vigil/enforced_enrollment#w11128
+- **applicators** ×1 (lines 204): infernal_vigil/enforced_enrollment#w16027
+- **apertures** ×1 (lines 204): infernal_vigil/enforced_enrollment#w10247
+- **akashic erasure** ×1 (lines 204): infernal_vigil/enforced_enrollment#w16753
+- **fissure** ×2 (lines 210, 212): infernal_vigil/enforced_enrollment#w11114, infernal_vigil/enforced_enrollment#w11114occ2
+- **Queen's perfect geometry** ×1 (lines 210): infernal_vigil/enforced_enrollment#w2978occ10
+- **mineral veins** ×1 (lines 210): infernal_vigil/enforced_enrollment#w436
+- **old magic** ×1 (lines 210): infernal_vigil/enforced_enrollment#w2286occ7
+- **Queen's parody of order** ×1 (lines 212): infernal_vigil/enforced_enrollment#w2978occ11
+- **ribcage** ×2 (lines 212, 236): infernal_vigil/enforced_enrollment#w11932, infernal_vigil/enforced_enrollment#w11932occ2
+- **ashen soil** ×1 (lines 214): infernal_vigil/enforced_enrollment#w13289
+- **rear gate** ×1 (lines 216): infernal_vigil/enforced_enrollment#w9765
+- **iron hinges** ×1 (lines 216): infernal_vigil/enforced_enrollment#w3390
+- **horsemen** ×3 (lines 216, 224, 230): infernal_vigil/enforced_enrollment#w16758, infernal_vigil/enforced_enrollment#w16758occ2, infernal_vigil/enforced_enrollment#w16758occ3
+- **insect carapace** ×1 (lines 216): infernal_vigil/enforced_enrollment#w13363
+- **rider** ×6 (lines 216, 224, 226, 228, 236): infernal_vigil/enforced_enrollment#w13567, infernal_vigil/enforced_enrollment#w13567occ2, infernal_vigil/enforced_enrollment#w13567occ3, infernal_vigil/enforced_enrollment#w13567occ4, infernal_vigil/enforced_enrollment#w13567occ5, infernal_vigil/enforced_enrollment#w13567occ6
+- **visor** ×1 (lines 216): infernal_vigil/enforced_enrollment#w12488
+- **flanks** ×1 (lines 218): infernal_vigil/enforced_enrollment#w12024
+- **bodies** ×1 (lines 218): infernal_vigil/enforced_enrollment#w316
+- **riders** ×3 (lines 218, 224, 238): infernal_vigil/enforced_enrollment#w16762, infernal_vigil/enforced_enrollment#w16762occ2, infernal_vigil/enforced_enrollment#w16762occ3
+- **horseman** ×5 (lines 220, 222, 226, 234, 236): infernal_vigil/enforced_enrollment#w16763, infernal_vigil/enforced_enrollment#w16763occ2, infernal_vigil/enforced_enrollment#w16763occ3, infernal_vigil/enforced_enrollment#w16763occ4, infernal_vigil/enforced_enrollment#w16763occ5
+- **causality failure** ×1 (lines 220): infernal_vigil/enforced_enrollment#w5540
+- **Spire fragments** ×1 (lines 220): infernal_vigil/enforced_enrollment#w11128occ2
+- **neck** ×2 (lines 222, 236): infernal_vigil/enforced_enrollment#w9152, infernal_vigil/enforced_enrollment#w9152occ2
+- **clay hands** ×1 (lines 224): infernal_vigil/enforced_enrollment#w4620occ21
+- **whip** ×2 (lines 224, 228): infernal_vigil/enforced_enrollment#w4863, infernal_vigil/enforced_enrollment#w4863occ3
+- **reins** ×2 (lines 224): infernal_vigil/enforced_enrollment#w16769, infernal_vigil/enforced_enrollment#w16769occ2
+- **umbilical cords** ×1 (lines 224): infernal_vigil/enforced_enrollment#w12438
+- **carapace armor** ×2 (lines 226, 236): infernal_vigil/enforced_enrollment#w12882occ2, infernal_vigil/enforced_enrollment#w12882occ3
+- **Spire-code** ×2 (lines 226, 240): infernal_vigil/enforced_enrollment#w11128occ3, infernal_vigil/enforced_enrollment#w11128occ5
+- **whip-hand** ×1 (lines 228): infernal_vigil/enforced_enrollment#w4863occ2
+- **gravel** ×1 (lines 234): infernal_vigil/enforced_enrollment#w4875
+- **helmet** ×1 (lines 234): infernal_vigil/enforced_enrollment#w8403
+- **eye sockets** ×1 (lines 234): infernal_vigil/enforced_enrollment#w2211
+- **horse-thing** ×1 (lines 236): infernal_vigil/enforced_enrollment#w16775
+- **vertebrate biology** ×1 (lines 236): infernal_vigil/enforced_enrollment#w16776
+- **molten gauntlets** ×1 (lines 236): infernal_vigil/enforced_enrollment#w1681occ3
+- **charcoal** ×1 (lines 236): infernal_vigil/enforced_enrollment#w1387
+- **spinal column** ×1 (lines 236): infernal_vigil/enforced_enrollment#w16069
+- **fuel** ×1 (lines 236): infernal_vigil/enforced_enrollment#w5610
+- **horsemen's remains** ×1 (lines 240): infernal_vigil/enforced_enrollment#w16758occ4
+- **bone ash** ×1 (lines 240): infernal_vigil/enforced_enrollment#w1282occ2
+- **burnt copper** ×1 (lines 240): infernal_vigil/enforced_enrollment#w1385occ3
+- **umbilical cord** ×1 (lines 240): infernal_vigil/enforced_enrollment#w12438occ2
+- **bricks** ×1 (lines 240): infernal_vigil/enforced_enrollment#w16783
+- **frequencies** ×1 (lines 240): infernal_vigil/enforced_enrollment#w113
+- **cuff** ×1 (lines 242): infernal_vigil/enforced_enrollment#w16784
+- **end of chapter 057-enforced enrollment** ×1 (lines 244): infernal_vigil/enforced_enrollment#w1091
+
+## Not found in the cited line (kept for review)
+
+- L6: the net
+- L6: the breeding pits
+- L6: dragon eggs
+- L6: silvered amniotic fluid
+- L6: the hololith
+- L18: the enrollment plinth's wreckage
+- L18: the shards
+- L18: the nameless one
+- L22: the twelve sovereigns
+- L34: Geralt's hand
+- L42: Kyh's shadow
+- L44: Dragon Mail
+- L50: third ring's fragments
+- L58: lunar dust
+- L86: moonstone
+- L88: clay face
+- L89: stonework
+- L89: impossible geometry
+- L136: unsaid things
+- L140: canteen
+- L140: canteen
+- L140: metal
+- L140: frost
+- L140: moisture
+- L140: brim
+- L142: Kyh's shadow
+- L142: pulse
+- L144: canteen
+- L146: canteen
+- L146: smile
+- L154: camp
+- L154: kneel
+- L156: harmonics
+- L156: scorched Applicator
+- L158: Master
+- L162: glowing fungi
+- L176: ozone-scented air
+- L178: coordinates
+- L178: Applicator
+- L178: Echo Tower
+- L178: Tidecaller's Mountain
+- L178: sky
+- L178: white
+- L194: wall
+- L194: skyline
+- L194: mortared stone
+- L194: Queen-tech
+- L194: iron spikes
+- L194: ramparts
+- L194: frequency
+- L194: molars
+- L200: Dragon Mail
+- L202: sentry slit
+- L216: canteen
+- L218: horsemen
+- L218: muscles
+- L230: boots
+- L230: gravel
+- L232: silence

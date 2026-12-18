@@ -1,0 +1,346 @@
+---
+chapter_number: '078'
+chapter: legends_and_gods/the_queens_return
+index_kind: objects
+source: book_15_legends_and_gods/078_the_queens_return.md
+source_sha256: aeeb677c0fd534d566bb02e0532d9a6a97fb0d3c52c8c0ad5edd7858f4fa6d25
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · legends_and_gods/the_queens_return
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **space** ×12 (lines 6, 8, 28, 54, 58, 60, 162, 174, 242, 406, 460): legends_and_gods/the_queens_return#w190, legends_and_gods/the_queens_return#w190occ2, legends_and_gods/the_queens_return#w190occ3, legends_and_gods/the_queens_return#w190occ4, legends_and_gods/the_queens_return#w190occ5, legends_and_gods/the_queens_return#w190occ6 …
+- **starlight** ×4 (lines 6, 8, 176, 246): legends_and_gods/the_queens_return#w2749, legends_and_gods/the_queens_return#w2749occ2, legends_and_gods/the_queens_return#w2749occ3, legends_and_gods/the_queens_return#w2749occ4
+- **gravitational wells** ×1 (lines 6): legends_and_gods/the_queens_return#w4124
+- **Anunnaki flagship** ×1 (lines 6): legends_and_gods/the_queens_return#w2976
+- **Nibiru's Crown** ×1 (lines 6): legends_and_gods/the_queens_return#w4120
+- **the void** ×8 (lines 6, 10, 214, 262, 274, 380, 396, 456): legends_and_gods/the_queens_return#w20occ4, legends_and_gods/the_queens_return#w20occ12, legends_and_gods/the_queens_return#w20occ160, legends_and_gods/the_queens_return#w20occ202, legends_and_gods/the_queens_return#w20occ208, legends_and_gods/the_queens_return#w20occ287 …
+- **void** ×6 (lines 6, 10, 176, 274, 380, 456) [variant of Void]: legends_and_gods/the_queens_return#w1123, legends_and_gods/the_queens_return#w1123occ2, legends_and_gods/the_queens_return#w1123occ3, legends_and_gods/the_queens_return#w1123occ7, legends_and_gods/the_queens_return#w1123occ9, legends_and_gods/the_queens_return#w1123occ11
+- **crystalline spires** ×1 (lines 6): legends_and_gods/the_queens_return#w36
+- **bio-mechanical architecture** ×1 (lines 6): legends_and_gods/the_queens_return#w3034
+- **technologies** ×3 (lines 6, 58, 196): legends_and_gods/the_queens_return#w5567, legends_and_gods/the_queens_return#w5567occ2, legends_and_gods/the_queens_return#w5567occ3
+- **consciousness** ×63 (lines 6, 10, 26, 28, 54, 64, 84, 88, 90, 98, 150, 176, 180, 184, 196, 198, 220, 234, 242, 250, 260, 264, 266, 276, 284, 294, 302, 306, 316, 332, 334, 336, 338, 340, 342, 348, 350, 352, 354, 360, 370, 376, 378, 382, 384, 392, 394, 398, 400, 402, 406, 412, 414, 418, 428, 436, 440, 444, 448, 454, 462): legends_and_gods/the_queens_return#w30, legends_and_gods/the_queens_return#w30occ2, legends_and_gods/the_queens_return#w30occ3, legends_and_gods/the_queens_return#w30occ4, legends_and_gods/the_queens_return#w30occ5, legends_and_gods/the_queens_return#w30occ6 …
+- **matter** ×4 (lines 6, 58, 98, 180): legends_and_gods/the_queens_return#w1042, legends_and_gods/the_queens_return#w1042occ2, legends_and_gods/the_queens_return#w1042occ3, legends_and_gods/the_queens_return#w1042occ4
+- **engineering** ×2 (lines 6, 92): legends_and_gods/the_queens_return#w2716, legends_and_gods/the_queens_return#w2716occ2
+- **observation deck** ×1 (lines 8): legends_and_gods/the_queens_return#w137
+- **Queen Enheduanna** ×1 (lines 8) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w2978
+- **Enheduanna** ×37 (lines 8, 18, 22, 28, 32, 44, 52, 64, 70, 74, 80, 84, 120, 134, 176, 182, 188, 192, 202, 212, 222, 230, 238, 240, 246, 252, 260, 284, 288, 318, 332, 346, 368, 376, 424, 428, 452) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w15973, legends_and_gods/the_queens_return#w15973occ2, legends_and_gods/the_queens_return#w15973occ3, legends_and_gods/the_queens_return#w15973occ4, legends_and_gods/the_queens_return#w15973occ5, legends_and_gods/the_queens_return#w15973occ6 …
+- **crystalline walls** ×2 (lines 8, 14): legends_and_gods/the_queens_return#w36occ2, legends_and_gods/the_queens_return#w36occ3
+- **flowing robes** ×1 (lines 8): legends_and_gods/the_queens_return#w94
+- **fabric** ×1 (lines 8): legends_and_gods/the_queens_return#w5493
+- **patterns** ×29 (lines 8, 18, 58, 60, 76, 108, 174, 178, 186, 196, 198, 200, 216, 284, 288, 294, 300, 332, 348, 352, 394, 398, 400, 424, 436, 444, 458): legends_and_gods/the_queens_return#w97, legends_and_gods/the_queens_return#w97occ2, legends_and_gods/the_queens_return#w97occ3, legends_and_gods/the_queens_return#w97occ4, legends_and_gods/the_queens_return#w97occ5, legends_and_gods/the_queens_return#w97occ6 …
+- **galaxies** ×1 (lines 8): legends_and_gods/the_queens_return#w10920
+- **cosmic ages** ×3 (lines 8, 102, 462): legends_and_gods/the_queens_return#w58, legends_and_gods/the_queens_return#w58occ11, legends_and_gods/the_queens_return#w58occ70
+- **constellations** ×1 (lines 8): legends_and_gods/the_queens_return#w2933
+- **Earth** ×36 (lines 8, 10, 26, 34, 58, 60, 74, 100, 104, 126, 162, 174, 190, 218, 246, 254, 256, 260, 272, 276, 284, 298, 312, 348, 362, 370, 378, 386, 390, 398, 406, 424, 432, 448, 452, 454) [capitalised mid-sentence, also a Codex name: location Earth]: legends_and_gods/the_queens_return#w116, legends_and_gods/the_queens_return#w116occ2, legends_and_gods/the_queens_return#w116occ3, legends_and_gods/the_queens_return#w116occ4, legends_and_gods/the_queens_return#w116occ5, legends_and_gods/the_queens_return#w116occ6 …
+- **eyes** ×4 (lines 10, 134, 192, 328): legends_and_gods/the_queens_return#w1180, legends_and_gods/the_queens_return#w1180occ2, legends_and_gods/the_queens_return#w1180occ3, legends_and_gods/the_queens_return#w1180occ4
+- **civilizations** ×6 (lines 10, 48, 248, 252, 350, 394) [variant of Civilizations]: legends_and_gods/the_queens_return#w2989, legends_and_gods/the_queens_return#w2989occ2, legends_and_gods/the_queens_return#w2989occ3, legends_and_gods/the_queens_return#w2989occ4, legends_and_gods/the_queens_return#w2989occ5, legends_and_gods/the_queens_return#w2989occ6
+- **blue-green world** ×1 (lines 10): legends_and_gods/the_queens_return#w449
+- **planet** ×16 (lines 10, 18, 60, 122, 124, 146, 174, 178, 232, 240, 242, 308, 328, 370, 414, 428): legends_and_gods/the_queens_return#w268, legends_and_gods/the_queens_return#w268occ2, legends_and_gods/the_queens_return#w268occ3, legends_and_gods/the_queens_return#w268occ4, legends_and_gods/the_queens_return#w268occ5, legends_and_gods/the_queens_return#w268occ6 …
+- **something** ×19 (lines 10, 24, 78, 86, 92, 104, 112, 158, 202, 208, 218, 260, 320, 326, 346, 370, 390, 458): legends_and_gods/the_queens_return#w128, legends_and_gods/the_queens_return#w128occ2, legends_and_gods/the_queens_return#w128occ3, legends_and_gods/the_queens_return#w128occ4, legends_and_gods/the_queens_return#w128occ5, legends_and_gods/the_queens_return#w128occ6 …
+- **conquest** ×29 (lines 10, 80, 116, 126, 134, 144, 150, 158, 202, 240, 242, 260, 268, 274, 276, 278, 312, 320, 328, 354, 360, 364, 370, 380, 390, 394, 456, 458, 462): legends_and_gods/the_queens_return#w3270, legends_and_gods/the_queens_return#w3270occ2, legends_and_gods/the_queens_return#w3270occ3, legends_and_gods/the_queens_return#w3270occ4, legends_and_gods/the_queens_return#w3270occ5, legends_and_gods/the_queens_return#w3270occ6 …
+- **ancient consciousness** ×6 (lines 10, 266, 306, 354, 384, 394): legends_and_gods/the_queens_return#w821, legends_and_gods/the_queens_return#w821occ7, legends_and_gods/the_queens_return#w821occ8, legends_and_gods/the_queens_return#w821occ10, legends_and_gods/the_queens_return#w821occ11, legends_and_gods/the_queens_return#w821occ12
+- **worlds** ×6 (lines 10, 58, 246, 250, 406, 460): legends_and_gods/the_queens_return#w3155, legends_and_gods/the_queens_return#w3155occ2, legends_and_gods/the_queens_return#w3155occ3, legends_and_gods/the_queens_return#w3155occ4, legends_and_gods/the_queens_return#w3155occ5, legends_and_gods/the_queens_return#w3155occ6
+- **galaxy** ×5 (lines 10, 248, 250, 258, 460): legends_and_gods/the_queens_return#w5508, legends_and_gods/the_queens_return#w5508occ2, legends_and_gods/the_queens_return#w5508occ3, legends_and_gods/the_queens_return#w5508occ4, legends_and_gods/the_queens_return#w5508occ5
+- **reality** ×10 (lines 12, 52, 64, 196, 204, 238, 372, 404, 446, 450): legends_and_gods/the_queens_return#w62, legends_and_gods/the_queens_return#w62occ2, legends_and_gods/the_queens_return#w62occ3, legends_and_gods/the_queens_return#w62occ4, legends_and_gods/the_queens_return#w62occ5, legends_and_gods/the_queens_return#w62occ6 …
+- **harmonics** ×7 (lines 14, 54, 214, 242, 300, 326, 372): legends_and_gods/the_queens_return#w998, legends_and_gods/the_queens_return#w998occ2, legends_and_gods/the_queens_return#w998occ3, legends_and_gods/the_queens_return#w998occ4, legends_and_gods/the_queens_return#w998occ5, legends_and_gods/the_queens_return#w998occ6 …
+- **Queen** ×23 (lines 16, 20, 68, 78, 82, 116, 132, 138, 168, 208, 220, 228, 236, 246, 280, 316, 344, 366, 376, 424, 426, 452) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w2978occ2, legends_and_gods/the_queens_return#w2978occ3, legends_and_gods/the_queens_return#w2978occ4, legends_and_gods/the_queens_return#w2978occ5, legends_and_gods/the_queens_return#w2978occ6, legends_and_gods/the_queens_return#w2978occ7 …
+- **viewing portal** ×4 (lines 18, 54, 122, 370): legends_and_gods/the_queens_return#w408, legends_and_gods/the_queens_return#w408occ2, legends_and_gods/the_queens_return#w408occ3, legends_and_gods/the_queens_return#w408occ4
+- **rings** ×1 (lines 18): legends_and_gods/the_queens_return#w14380
+- **compressed essence** ×2 (lines 18, 246): legends_and_gods/the_queens_return#w127, legends_and_gods/the_queens_return#w127occ2
+- **dead stars** ×1 (lines 18): legends_and_gods/the_queens_return#w3669
+- **crystalline surface** ×1 (lines 18): legends_and_gods/the_queens_return#w36occ4
+- **cosmic forces** ×10 (lines 18, 174, 176, 334, 376, 378, 392, 402, 418, 436): legends_and_gods/the_queens_return#w58occ3, legends_and_gods/the_queens_return#w58occ13, legends_and_gods/the_queens_return#w58occ14, legends_and_gods/the_queens_return#w58occ35, legends_and_gods/the_queens_return#w58occ45, legends_and_gods/the_queens_return#w58occ48 …
+- **everything** ×5 (lines 20, 232, 356, 402, 464): legends_and_gods/the_queens_return#w649, legends_and_gods/the_queens_return#w649occ2, legends_and_gods/the_queens_return#w649occ3, legends_and_gods/the_queens_return#w649occ4, legends_and_gods/the_queens_return#w649occ5
+- **cosmic legal frameworks** ×4 (lines 24, 248, 260, 314): legends_and_gods/the_queens_return#w58occ5, legends_and_gods/the_queens_return#w58occ20, legends_and_gods/the_queens_return#w58occ25, legends_and_gods/the_queens_return#w58occ33
+- **bio-mechanical interface** ×1 (lines 26): legends_and_gods/the_queens_return#w3034occ3
+- **enhanced consciousness** ×6 (lines 26, 284, 316, 348, 400, 436): legends_and_gods/the_queens_return#w3189, legends_and_gods/the_queens_return#w3189occ6, legends_and_gods/the_queens_return#w3189occ7, legends_and_gods/the_queens_return#w3189occ9, legends_and_gods/the_queens_return#w3189occ13, legends_and_gods/the_queens_return#w3189occ14
+- **solar system** ×3 (lines 26, 406, 448): legends_and_gods/the_queens_return#w3083, legends_and_gods/the_queens_return#w3083occ2, legends_and_gods/the_queens_return#w3083occ3
+- **ground operations** ×1 (lines 28): legends_and_gods/the_queens_return#w196
+- **limitations** ×8 (lines 28, 176, 388, 418, 420, 432, 452, 462): legends_and_gods/the_queens_return#w6003, legends_and_gods/the_queens_return#w6003occ2, legends_and_gods/the_queens_return#w6003occ3, legends_and_gods/the_queens_return#w6003occ4, legends_and_gods/the_queens_return#w6003occ5, legends_and_gods/the_queens_return#w6003occ6 …
+- **Reptilian divisions** ×1 (lines 30): legends_and_gods/the_queens_return#w3095
+- **primary containment objectives** ×1 (lines 30): legends_and_gods/the_queens_return#w948
+- **human populations** ×2 (lines 30, 124): legends_and_gods/the_queens_return#w5447, legends_and_gods/the_queens_return#w5447occ5
+- **herding protocols** ×1 (lines 30): legends_and_gods/the_queens_return#w7806
+- **protocols** ×15 (lines 30, 78, 82, 106, 152, 158, 188, 190, 216, 226, 252, 292, 298, 304, 352): legends_and_gods/the_queens_return#w3057, legends_and_gods/the_queens_return#w3057occ2, legends_and_gods/the_queens_return#w3057occ3, legends_and_gods/the_queens_return#w3057occ4, legends_and_gods/the_queens_return#w3057occ5, legends_and_gods/the_queens_return#w3057occ6 …
+- **Surface resistance** ×1 (lines 30): legends_and_gods/the_queens_return#w5701
+- **Homo Sapiens** ×1 (lines 32) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w18578
+- **genetic manipulation** ×2 (lines 34, 272) [variant of Genetic Manipulation]: legends_and_gods/the_queens_return#w3014, legends_and_gods/the_queens_return#w3014occ3
+- **Giant emergence** ×1 (lines 36): legends_and_gods/the_queens_return#w1399
+- **Subterranean clans** ×1 (lines 38): legends_and_gods/the_queens_return#w4155
+- **Tidecaller tribes** ×1 (lines 38): legends_and_gods/the_queens_return#w2699
+- **Ash Giants** ×2 (lines 38, 46) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w4450, legends_and_gods/the_queens_return#w4450occ2
+- **enhanced features** ×3 (lines 40, 132, 364): legends_and_gods/the_queens_return#w3189occ2, legends_and_gods/the_queens_return#w3189occ5, legends_and_gods/the_queens_return#w3189occ10
+- **territorial assignments** ×1 (lines 42): legends_and_gods/the_queens_return#w505
+- **Giant clans** ×2 (lines 48, 124): legends_and_gods/the_queens_return#w1399occ2, legends_and_gods/the_queens_return#w1399occ3
+- **ancient civilizations** ×1 (lines 48): legends_and_gods/the_queens_return#w821occ2
+- **territories** ×2 (lines 48, 256): legends_and_gods/the_queens_return#w2438, legends_and_gods/the_queens_return#w2438occ2
+- **tactical instincts** ×5 (lines 50, 118, 208, 314, 344): legends_and_gods/the_queens_return#w2992, legends_and_gods/the_queens_return#w2992occ4, legends_and_gods/the_queens_return#w2992occ7, legends_and_gods/the_queens_return#w2992occ11, legends_and_gods/the_queens_return#w2992occ14
+- **holographic displays** ×3 (lines 54, 58, 196): legends_and_gods/the_queens_return#w7302, legends_and_gods/the_queens_return#w7302occ2, legends_and_gods/the_queens_return#w7302occ6
+- **Spire network** ×3 (lines 56, 336, 342): legends_and_gods/the_queens_return#w11128, legends_and_gods/the_queens_return#w11128occ21, legends_and_gods/the_queens_return#w11128occ22
+- **network** ×49 (lines 56, 58, 62, 64, 66, 86, 88, 96, 98, 100, 102, 124, 152, 160, 174, 178, 180, 186, 190, 196, 198, 228, 232, 242, 286, 290, 294, 304, 306, 318, 322, 332, 336, 338, 340, 342, 348, 376, 378, 382, 402, 428, 440, 442): legends_and_gods/the_queens_return#w2800, legends_and_gods/the_queens_return#w2800occ2, legends_and_gods/the_queens_return#w2800occ3, legends_and_gods/the_queens_return#w2800occ4, legends_and_gods/the_queens_return#w2800occ5, legends_and_gods/the_queens_return#w2800occ6 …
+- **Void Spires** ×2 (lines 60, 62) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w5570, legends_and_gods/the_queens_return#w5570occ2
+- **orbital space** ×1 (lines 60): legends_and_gods/the_queens_return#w2977occ2
+- **Mars Spire** ×2 (lines 62, 184) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w13002, legends_and_gods/the_queens_return#w13002occ3
+- **Spire** ×21 (lines 62, 66, 86, 94, 100, 152, 174, 184, 190, 200, 226, 234, 286, 292, 298, 332, 376, 382, 426) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w11128occ2, legends_and_gods/the_queens_return#w11128occ3, legends_and_gods/the_queens_return#w11128occ4, legends_and_gods/the_queens_return#w11128occ5, legends_and_gods/the_queens_return#w11128occ6, legends_and_gods/the_queens_return#w11128occ7 …
+- **Luna Spire** ×2 (lines 62, 184) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w17353, legends_and_gods/the_queens_return#w17353occ3
+- **planetary scales** ×5 (lines 64, 332, 392, 432, 436): legends_and_gods/the_queens_return#w103, legends_and_gods/the_queens_return#w103occ5, legends_and_gods/the_queens_return#w103occ8, legends_and_gods/the_queens_return#w103occ13, legends_and_gods/the_queens_return#w103occ14
+- **Earth Prime Spire** ×3 (lines 66, 200, 292) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w116occ7, legends_and_gods/the_queens_return#w116occ15, legends_and_gods/the_queens_return#w116occ24
+- **Resonance Keeper** ×2 (lines 68, 94) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w6556, legends_and_gods/the_queens_return#w6556occ2
+- **unauthorized activation attempts** ×2 (lines 72, 104) [variant of Unauthorized activation attempts]: legends_and_gods/the_queens_return#w7873, legends_and_gods/the_queens_return#w7873occ2
+- **readouts** ×2 (lines 74, 322): legends_and_gods/the_queens_return#w12691, legends_and_gods/the_queens_return#w12691occ2
+- **Unauthorized activation attempts** ×1 (lines 74) [variant of unauthorized activation attempts]: legends_and_gods/the_queens_return#w9513
+- **beginning** ×4 (lines 76, 160, 458, 464): legends_and_gods/the_queens_return#w859, legends_and_gods/the_queens_return#w859occ2, legends_and_gods/the_queens_return#w859occ3, legends_and_gods/the_queens_return#w859occ4
+- **new** ×11 (lines 76, 108, 150, 178, 224, 240, 320, 362, 370, 442, 458): legends_and_gods/the_queens_return#w523, legends_and_gods/the_queens_return#w523occ2, legends_and_gods/the_queens_return#w523occ3, legends_and_gods/the_queens_return#w523occ4, legends_and_gods/the_queens_return#w523occ5, legends_and_gods/the_queens_return#w523occ6 …
+- **emergency seed-jump protocols** ×2 (lines 78, 190): legends_and_gods/the_queens_return#w5565, legends_and_gods/the_queens_return#w5565occ3
+- **enhanced senses** ×2 (lines 78, 116): legends_and_gods/the_queens_return#w3189occ3, legends_and_gods/the_queens_return#w3189occ4
+- **Keepers** ×8 (lines 78, 102, 106, 128, 170, 198, 230, 238) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w46, legends_and_gods/the_queens_return#w46occ2, legends_and_gods/the_queens_return#w46occ3, legends_and_gods/the_queens_return#w46occ4, legends_and_gods/the_queens_return#w46occ5, legends_and_gods/the_queens_return#w46occ6 …
+- **energy signatures** ×6 (lines 82, 198, 202, 206, 294, 432): legends_and_gods/the_queens_return#w375occ4, legends_and_gods/the_queens_return#w375occ12, legends_and_gods/the_queens_return#w375occ14, legends_and_gods/the_queens_return#w375occ15, legends_and_gods/the_queens_return#w375occ19, legends_and_gods/the_queens_return#w375occ22
+- **holographic display** ×4 (lines 84, 88, 150, 348): legends_and_gods/the_queens_return#w7302occ3, legends_and_gods/the_queens_return#w7302occ4, legends_and_gods/the_queens_return#w7302occ5, legends_and_gods/the_queens_return#w7302occ7
+- **cosmic awareness** ×2 (lines 84, 224): legends_and_gods/the_queens_return#w58occ10, legends_and_gods/the_queens_return#w58occ17
+- **quantum levels** ×2 (lines 88, 192): legends_and_gods/the_queens_return#w150occ2, legends_and_gods/the_queens_return#w150occ5
+- **energy flows** ×2 (lines 88, 338): legends_and_gods/the_queens_return#w375occ5, legends_and_gods/the_queens_return#w375occ20
+- **energy collectors** ×1 (lines 90): legends_and_gods/the_queens_return#w375occ6
+- **weapons platforms** ×1 (lines 90): legends_and_gods/the_queens_return#w3042
+- **technology** ×1 (lines 92): legends_and_gods/the_queens_return#w4126
+- **warfare** ×1 (lines 92): legends_and_gods/the_queens_return#w3193
+- **quantum entanglement** ×1 (lines 94): legends_and_gods/the_queens_return#w150occ3
+- **hologram** ×2 (lines 100, 120): legends_and_gods/the_queens_return#w2994, legends_and_gods/the_queens_return#w2994occ2
+- **dormant Earth Prime Spire** ×2 (lines 100, 200): legends_and_gods/the_queens_return#w7394occ3, legends_and_gods/the_queens_return#w7394occ7
+- **failsafe** ×1 (lines 102): legends_and_gods/the_queens_return#w18445
+- **emergency measures** ×1 (lines 102): legends_and_gods/the_queens_return#w5565occ2
+- **ancient mind** ×1 (lines 108): legends_and_gods/the_queens_return#w821occ3
+- **Bloodlines** ×1 (lines 110) [variant of bloodlines]: legends_and_gods/the_queens_return#w18599
+- **Powers** ×1 (lines 110): legends_and_gods/the_queens_return#w17507
+- **reconquest** ×1 (lines 112): legends_and_gods/the_queens_return#w18600
+- **cosmic wind** ×1 (lines 114): legends_and_gods/the_queens_return#w58occ12
+- **stellar debris** ×1 (lines 114): legends_and_gods/the_queens_return#w3071occ3
+- **advanced reconnaissance** ×1 (lines 118): legends_and_gods/the_queens_return#w3036
+- **tactical considerations** ×4 (lines 122, 212, 346, 392): legends_and_gods/the_queens_return#w2992occ5, legends_and_gods/the_queens_return#w2992occ9, legends_and_gods/the_queens_return#w2992occ15, legends_and_gods/the_queens_return#w2992occ17
+- **timescales** ×3 (lines 126, 220, 304): legends_and_gods/the_queens_return#w17882, legends_and_gods/the_queens_return#w17882occ2, legends_and_gods/the_queens_return#w17882occ3
+- **military conquest** ×1 (lines 126): legends_and_gods/the_queens_return#w3049occ6
+- **transformations** ×1 (lines 126): legends_and_gods/the_queens_return#w6133
+- **fundamental nature** ×1 (lines 126): legends_and_gods/the_queens_return#w755
+- **dormant systems** ×1 (lines 128): legends_and_gods/the_queens_return#w7394occ5
+- **potential weaknesses** ×1 (lines 128): legends_and_gods/the_queens_return#w40occ3
+- **potential resistance forces** ×1 (lines 130): legends_and_gods/the_queens_return#w40occ4
+- **ancient eyes** ×2 (lines 134, 328): legends_and_gods/the_queens_return#w821occ5, legends_and_gods/the_queens_return#w821occ9
+- **Surprises** ×1 (lines 140): legends_and_gods/the_queens_return#w18604
+- **harmonic resonance** ×3 (lines 142, 396, 420): legends_and_gods/the_queens_return#w112, legends_and_gods/the_queens_return#w112occ3, legends_and_gods/the_queens_return#w112occ4
+- **Civilizations** ×1 (lines 144) [variant of civilizations]: legends_and_gods/the_queens_return#w8935
+- **original plan** ×2 (lines 152, 320): legends_and_gods/the_queens_return#w2227, legends_and_gods/the_queens_return#w2227occ2
+- **population** ×10 (lines 152, 304, 342, 348, 378, 382, 386, 414, 432, 454): legends_and_gods/the_queens_return#w2713, legends_and_gods/the_queens_return#w2713occ2, legends_and_gods/the_queens_return#w2713occ3, legends_and_gods/the_queens_return#w2713occ4, legends_and_gods/the_queens_return#w2713occ5, legends_and_gods/the_queens_return#w2713occ6 …
+- **domination** ×3 (lines 154, 368, 458): legends_and_gods/the_queens_return#w1636, legends_and_gods/the_queens_return#w1636occ2, legends_and_gods/the_queens_return#w1636occ3
+- **Void** ×8 (lines 174, 204, 252, 256, 290, 342, 376, 382) [capitalised mid-sentence, variant of void]: legends_and_gods/the_queens_return#w5570occ3, legends_and_gods/the_queens_return#w5570occ4, legends_and_gods/the_queens_return#w5570occ5, legends_and_gods/the_queens_return#w5570occ6, legends_and_gods/the_queens_return#w5570occ8, legends_and_gods/the_queens_return#w5570occ10 …
+- **altar** ×4 (lines 176, 214, 246, 276): legends_and_gods/the_queens_return#w13169, legends_and_gods/the_queens_return#w13169occ2, legends_and_gods/the_queens_return#w13169occ3, legends_and_gods/the_queens_return#w13169occ4
+- **private sanctum** ×3 (lines 176, 246, 376): legends_and_gods/the_queens_return#w4029, legends_and_gods/the_queens_return#w4029occ2, legends_and_gods/the_queens_return#w4029occ3
+- **the Crown** ×5 (lines 176, 250, 256, 260, 276): legends_and_gods/the_queens_return#w20occ135, legends_and_gods/the_queens_return#w20occ184, legends_and_gods/the_queens_return#w20occ198, legends_and_gods/the_queens_return#w20occ200, legends_and_gods/the_queens_return#w20occ209
+- **Crown of First Dominion** ×4 (lines 176, 246, 256, 276): legends_and_gods/the_queens_return#w16005occ2, legends_and_gods/the_queens_return#w16005occ3, legends_and_gods/the_queens_return#w16005occ5, legends_and_gods/the_queens_return#w16005occ7
+- **dimensions** ×7 (lines 176, 240, 248, 252, 258, 284, 320): legends_and_gods/the_queens_return#w250, legends_and_gods/the_queens_return#w250occ2, legends_and_gods/the_queens_return#w250occ3, legends_and_gods/the_queens_return#w250occ4, legends_and_gods/the_queens_return#w250occ5, legends_and_gods/the_queens_return#w250occ6 …
+- **monitoring systems** ×2 (lines 178, 398): legends_and_gods/the_queens_return#w383, legends_and_gods/the_queens_return#w383occ3
+- **High Technician Kesh** ×2 (lines 180, 426) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w11187, legends_and_gods/the_queens_return#w11187occ2
+- **Outer system anchors** ×1 (lines 184): legends_and_gods/the_queens_return#w18616
+- **network protocols** ×1 (lines 188): legends_and_gods/the_queens_return#w2800occ21
+- **dimensional layers** ×2 (lines 202, 234): legends_and_gods/the_queens_return#w95occ4, legends_and_gods/the_queens_return#w95occ5
+- **ancient heart** ×1 (lines 202): legends_and_gods/the_queens_return#w821occ6
+- **deep quantum analysis** ×2 (lines 202, 382): legends_and_gods/the_queens_return#w494occ2, legends_and_gods/the_queens_return#w494occ3
+- **quantum analysis** ×5 (lines 202, 268, 284, 298, 382): legends_and_gods/the_queens_return#w150occ7, legends_and_gods/the_queens_return#w150occ13, legends_and_gods/the_queens_return#w150occ14, legends_and_gods/the_queens_return#w150occ17, legends_and_gods/the_queens_return#w150occ19
+- **bio-mechanical transportation systems** ×1 (lines 208): legends_and_gods/the_queens_return#w3034occ6
+- **military response** ×3 (lines 208, 344, 346): legends_and_gods/the_queens_return#w3049occ7, legends_and_gods/the_queens_return#w3049occ14, legends_and_gods/the_queens_return#w3049occ15
+- **strike teams** ×1 (lines 210): legends_and_gods/the_queens_return#w5019
+- **void-crystal** ×1 (lines 214): legends_and_gods/the_queens_return#w1123occ4
+- **activation patterns** ×1 (lines 216): legends_and_gods/the_queens_return#w5450occ11
+- **Keeper Architects** ×1 (lines 216) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w1052occ6
+- **security breach** ×1 (lines 218): legends_and_gods/the_queens_return#w1821occ3
+- **cosmic timescales** ×2 (lines 220, 304): legends_and_gods/the_queens_return#w58occ16, legends_and_gods/the_queens_return#w58occ30
+- **Fourth Coming** ×1 (lines 222) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w5425
+- **Keeper protocols** ×1 (lines 226): legends_and_gods/the_queens_return#w1052occ7
+- **Lord Executor Dravhen** ×1 (lines 228): legends_and_gods/the_queens_return#w5601
+- **internal complexity** ×2 (lines 232, 308): legends_and_gods/the_queens_return#w2116, legends_and_gods/the_queens_return#w2116occ2
+- **quantum computing resources** ×1 (lines 234): legends_and_gods/the_queens_return#w150occ8
+- **computational resources** ×2 (lines 236, 284): legends_and_gods/the_queens_return#w5479, legends_and_gods/the_queens_return#w5479occ2
+- **subordinates** ×1 (lines 240): legends_and_gods/the_queens_return#w18625
+- **Ritual of Reclamation** ×1 (lines 244): legends_and_gods/the_queens_return#w18628
+- **void-crystal formations** ×4 (lines 246, 262, 376, 396): legends_and_gods/the_queens_return#w1123occ5, legends_and_gods/the_queens_return#w1123occ6, legends_and_gods/the_queens_return#w1123occ8, legends_and_gods/the_queens_return#w1123occ10
+- **space-time** ×1 (lines 246): legends_and_gods/the_queens_return#w190occ11
+- **the ritual** ×2 (lines 246, 252): legends_and_gods/the_queens_return#w20occ178, legends_and_gods/the_queens_return#w20occ190
+- **cosmic law** ×4 (lines 246, 250, 264, 418): legends_and_gods/the_queens_return#w58occ19, legends_and_gods/the_queens_return#w58occ21, legends_and_gods/the_queens_return#w58occ26, legends_and_gods/the_queens_return#w58occ59
+- **sovereignty** ×1 (lines 246): legends_and_gods/the_queens_return#w17590
+- **cosmic legal protocols** ×1 (lines 252): legends_and_gods/the_queens_return#w58occ22
+- **fire** ×1 (lines 252): legends_and_gods/the_queens_return#w3135
+- **Genetic Manipulation** ×1 (lines 252) [capitalised mid-sentence, variant of genetic manipulation]: legends_and_gods/the_queens_return#w4179
+- **Civilizational Development** ×1 (lines 252) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w18630
+- **Technological Advancement** ×1 (lines 252) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w3040
+- **Spiritual Elevation** ×1 (lines 252) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w18632
+- **Queen of the Anunnaki** ×1 (lines 252): legends_and_gods/the_queens_return#w2978occ17
+- **Sovereign of the Void** ×1 (lines 252): legends_and_gods/the_queens_return#w3870
+- **Mother of Worlds** ×1 (lines 252): legends_and_gods/the_queens_return#w18006
+- **cosmic legal archives** ×1 (lines 254): legends_and_gods/the_queens_return#w58occ23
+- **Crown's energies** ×1 (lines 260): legends_and_gods/the_queens_return#w16005occ6
+- **bloodline inheritance** ×3 (lines 260, 278, 298): legends_and_gods/the_queens_return#w5452, legends_and_gods/the_queens_return#w5452occ2, legends_and_gods/the_queens_return#w5452occ5
+- **inheritance** ×17 (lines 260, 266, 272, 278, 298, 304, 306, 314, 354, 368, 370, 386, 390, 412, 420, 448, 460): legends_and_gods/the_queens_return#w16227, legends_and_gods/the_queens_return#w16227occ2, legends_and_gods/the_queens_return#w16227occ5, legends_and_gods/the_queens_return#w16227occ6, legends_and_gods/the_queens_return#w16227occ7, legends_and_gods/the_queens_return#w16227occ8 …
+- **quantum layers** ×1 (lines 264): legends_and_gods/the_queens_return#w150occ12
+- **ownership claims** ×2 (lines 264, 278): legends_and_gods/the_queens_return#w3877occ6, legends_and_gods/the_queens_return#w3877occ9
+- **legal complexities** ×2 (lines 266, 276): legends_and_gods/the_queens_return#w7758occ9, legends_and_gods/the_queens_return#w7758occ10
+- **inheritance claims** ×2 (lines 268, 272): legends_and_gods/the_queens_return#w16227occ3, legends_and_gods/the_queens_return#w16227occ4
+- **bloodlines** ×4 (lines 268, 272, 306) [variant of Bloodlines]: legends_and_gods/the_queens_return#w17201, legends_and_gods/the_queens_return#w17201occ2, legends_and_gods/the_queens_return#w17201occ3, legends_and_gods/the_queens_return#w17201occ4
+- **genetic offspring** ×8 (lines 278, 308, 332, 370, 378, 390, 448, 452): legends_and_gods/the_queens_return#w3014occ4, legends_and_gods/the_queens_return#w3014occ9, legends_and_gods/the_queens_return#w3014occ10, legends_and_gods/the_queens_return#w3014occ11, legends_and_gods/the_queens_return#w3014occ12, legends_and_gods/the_queens_return#w3014occ13 …
+- **cosmic heritage** ×7 (lines 278, 304, 308, 332, 356, 378, 432): legends_and_gods/the_queens_return#w58occ28, legends_and_gods/the_queens_return#w58occ31, legends_and_gods/the_queens_return#w58occ32, legends_and_gods/the_queens_return#w58occ34, legends_and_gods/the_queens_return#w58occ41, legends_and_gods/the_queens_return#w58occ46 …
+- **kingdoms** ×1 (lines 280): legends_and_gods/the_queens_return#w18644
+- **Deep Analysis** ×1 (lines 282) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w4156
+- **five centuries** ×1 (lines 284): legends_and_gods/the_queens_return#w1670occ2
+- **results** ×2 (lines 284, 464): legends_and_gods/the_queens_return#w613, legends_and_gods/the_queens_return#w613occ2
+- **massive crystalline interface** ×1 (lines 286): legends_and_gods/the_queens_return#w420occ4
+- **crystalline interface** ×5 (lines 286, 288, 300, 318, 398): legends_and_gods/the_queens_return#w36occ5, legends_and_gods/the_queens_return#w36occ6, legends_and_gods/the_queens_return#w36occ7, legends_and_gods/the_queens_return#w36occ8, legends_and_gods/the_queens_return#w36occ9
+- **Void Spire network** ×2 (lines 286, 332): legends_and_gods/the_queens_return#w5570occ7, legends_and_gods/the_queens_return#w5570occ9
+- **network security protocols** ×1 (lines 292): legends_and_gods/the_queens_return#w2800occ30
+- **Spire's systems** ×1 (lines 292): legends_and_gods/the_queens_return#w11128occ18
+- **detection systems** ×1 (lines 292): legends_and_gods/the_queens_return#w9046occ2
+- **quantum resonance patterns** ×1 (lines 294): legends_and_gods/the_queens_return#w150occ16
+- **verification methods** ×1 (lines 296): legends_and_gods/the_queens_return#w8407
+- **temporal analysis** ×1 (lines 302): legends_and_gods/the_queens_return#w133
+- **quantum archaeology** ×1 (lines 304): legends_and_gods/the_queens_return#w150occ18
+- **genetic analysis** ×1 (lines 306): legends_and_gods/the_queens_return#w3014occ8
+- **network systems** ×1 (lines 308): legends_and_gods/the_queens_return#w2800occ34
+- **council** ×1 (lines 310): legends_and_gods/the_queens_return#w2785
+- **tools** ×1 (lines 324): legends_and_gods/the_queens_return#w2862
+- **Deep Patterns** ×1 (lines 330) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w4156occ2
+- **tactical or strategic planning** ×1 (lines 332): legends_and_gods/the_queens_return#w2992occ13
+- **cosmic scales** ×2 (lines 338, 408): legends_and_gods/the_queens_return#w58occ36, legends_and_gods/the_queens_return#w58occ54
+- **planetary population** ×3 (lines 342, 382, 414): legends_and_gods/the_queens_return#w103occ6, legends_and_gods/the_queens_return#w103occ7, legends_and_gods/the_queens_return#w103occ11
+- **liberation** ×3 (lines 342, 380, 458): legends_and_gods/the_queens_return#w6012, legends_and_gods/the_queens_return#w6012occ2, legends_and_gods/the_queens_return#w6012occ3
+- **test** ×9 (lines 370, 390, 402, 412, 418, 448, 452, 458, 464): legends_and_gods/the_queens_return#w1060, legends_and_gods/the_queens_return#w1060occ2, legends_and_gods/the_queens_return#w1060occ3, legends_and_gods/the_queens_return#w1060occ4, legends_and_gods/the_queens_return#w1060occ5, legends_and_gods/the_queens_return#w1060occ6 …
+- **Maternal Contemplation** ×1 (lines 374) [capitalised mid-sentence]: legends_and_gods/the_queens_return#w18660
+- **sophisticated resistance network** ×1 (lines 402): legends_and_gods/the_queens_return#w983occ9
+- **resistance network** ×2 (lines 402, 440): legends_and_gods/the_queens_return#w1246occ10, legends_and_gods/the_queens_return#w1246occ13
+- **galactic scales** ×1 (lines 410): legends_and_gods/the_queens_return#w3018occ11
+- **ultimate test** ×4 (lines 412, 418, 448, 452): legends_and_gods/the_queens_return#w1235occ2, legends_and_gods/the_queens_return#w1235occ3, legends_and_gods/the_queens_return#w1235occ4, legends_and_gods/the_queens_return#w1235occ5
+- **consciousness coordination** ×3 (lines 416, 432, 444): legends_and_gods/the_queens_return#w30occ54, legends_and_gods/the_queens_return#w30occ59, legends_and_gods/the_queens_return#w30occ65
+- **planetary limitations** ×1 (lines 418): legends_and_gods/the_queens_return#w103occ12
+- **quantum communication networks** ×1 (lines 424): legends_and_gods/the_queens_return#w150occ20
+- **dimensional communication systems** ×1 (lines 426): legends_and_gods/the_queens_return#w95occ7
+- **consciousness awakening network** ×1 (lines 428): legends_and_gods/the_queens_return#w30occ57
+- **monitoring data** ×1 (lines 430): legends_and_gods/the_queens_return#w383occ5
+- **awakening events** ×1 (lines 432): legends_and_gods/the_queens_return#w6039occ20
+- **consciousness evolution** ×2 (lines 434, 444) [variant of Consciousness evolution]: legends_and_gods/the_queens_return#w30occ60, legends_and_gods/the_queens_return#w30occ67
+- **Consciousness evolution** ×1 (lines 436) [variant of consciousness evolution]: legends_and_gods/the_queens_return#w596
+- **consciousness transformation** ×1 (lines 438): legends_and_gods/the_queens_return#w30occ62
+- **planetary awakening network** ×1 (lines 442): legends_and_gods/the_queens_return#w103occ15
+- **transcendence** ×1 (lines 458): legends_and_gods/the_queens_return#w5926
+- **end** ×2 (lines 458, 466): legends_and_gods/the_queens_return#w1091, legends_and_gods/the_queens_return#w1091occ2
+- **old patterns** ×1 (lines 458): legends_and_gods/the_queens_return#w2286
+- **cosmic intelligence** ×1 (lines 460): legends_and_gods/the_queens_return#w58occ68
+- **creation** ×1 (lines 460): legends_and_gods/the_queens_return#w924
+- **cosmic order** ×1 (lines 460): legends_and_gods/the_queens_return#w58occ69
+- **Queen's return** ×1 (lines 462): legends_and_gods/the_queens_return#w2978occ26
+- **chapter** ×1 (lines 466): legends_and_gods/the_queens_return#w1092occ2
+- **queens return** ×1 (lines 466): legends_and_gods/the_queens_return#w3806occ2
+
+## Not found in the cited line (kept for review)
+
+- L12: Orbital Claim
+- L14: starlight
+- L20: General Marduk
+- L22: orbital anchoring
+- L22: systems
+- L44: viewing portal
+- L52: viewing portal
+- L60: energy patterns
+- L60: structures
+- L60: network
+- L60: multiple worlds
+- L60: dimensional spaces
+- L64: Spire network
+- L64: Earth Prime Spire
+- L70: Resonance Keeper
+- L72: emergency seed-jump protocols
+- L76: unauthorized activation attempts
+- L80: unauthorized activation attempts
+- L96: consciousness web
+- L96: star systems
+- L96: instantaneous communication
+- L96: Reality manipulation
+- L96: planetary scale
+- L96: power
+- L96: reshape matter
+- L96: reshape energy
+- L96: pure thought
+- L120: viewing portal
+- L132: tactical instincts
+- L134: bio-mechanical systems
+- L136: conquest
+- L138: script
+- L146: unpredictability
+- L152: holographic display
+- L158: holographic display
+- L160: holographic display
+- L164: holographic display
+- L174: void-crystal
+- L182: holographic displays
+- L200: holographic displays
+- L206: quantum analysis
+- L206: conquest procedures
+- L220: Keeper
+- L236: quantum computing resources
+- L240: planetary
+- L254: territories
+- L254: inhabitants
+- L254: resources
+- L254: potential futures
+- L256: quantum ripples
+- L256: dimensions
+- L256: cosmic courts
+- L256: galactic confederations
+- L256: territorial claims
+- L258: Crown's energies
+- L258: consciousness
+- L264: quantum analysis
+- L268: bloodline inheritance
+- L270: bloodline inheritance
+- L272: genetic descent
+- L272: cosmic authority
+- L288: energy fluctuations
+- L288: quantum signature
+- L288: microscopic deviation
+- L288: baseline parameters
+- L290: quantum analysis
+- L290: energy fluctuation
+- L290: quantum signature
+- L290: microscopic deviation
+- L290: baseline parameters
+- L292: quantum resonance patterns
+- L292: bloodline authorization codes
+- L294: bloodline activation codes
+- L296: quantum analysis
+- L298: quantum archaeology
+- L298: cosmic timescales
+- L312: tactical instincts
+- L312: cosmic legal frameworks
+- L316: military objectives
+- L316: cosmic legal frameworks
+- L338: Spire network
+- L340: Spire network
+- L350: holographic display
+- L352: holographic display
+- L354: holog,raphic display
+- L356: holographic display
+- L358: holographic display
+- L360: holographic display
+- L362: holographic display
+- L364: holographic display
+- L366: holographic display
+- L368: holographic display
+- L372: viewing portal
+- L386: genetic offspring
+- L388: void-crystal formations
+- L390: crystalline interface
+- L394: void-crystal formations
+- L420: quantum communication networks
+- L446: real-time monitoring
+- L452: population

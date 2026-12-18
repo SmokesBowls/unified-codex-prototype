@@ -1,0 +1,1584 @@
+---
+chapter_number: '025'
+chapter: the_nameless_one/confined_freedom
+index_kind: objects
+source: book_05_the_nameless_one/025_confined_freedom.md
+source_sha256: ea413346eb4a4d1a668743c359afc158c1fb29c808cf14e151e83c08592b7369
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_nameless_one/confined_freedom
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **after** ×22 (lines 6, 10, 191, 197, 200, 451, 457, 460, 769, 775, 778, 835, 921, 1000, 1087, 1216, 1222, 1225, 1567, 1573, 1576, 1652): L6, the_nameless_one/confined_freedom#w2590, the_nameless_one/confined_freedom#w2590occ2, the_nameless_one/confined_freedom#w2590occ3, the_nameless_one/confined_freedom#w2590occ4, the_nameless_one/confined_freedom#w2590occ5 …
+- **invasion** ×7 (lines 6, 10, 53, 220, 429, 784, 864): L6, the_nameless_one/confined_freedom#w2888, the_nameless_one/confined_freedom#w2888occ2, the_nameless_one/confined_freedom#w2888occ3, the_nameless_one/confined_freedom#w2888occ4, the_nameless_one/confined_freedom#w2888occ5 …
+- **scene meta:** ×6 (lines 8, 195, 455, 773, 1220, 1571): L8, L195, L455, L773, L1220, L1571
+- **time** ×19 (lines 10, 152, 171, 439, 482, 567, 631, 677, 775, 784, 965, 1105, 1107, 1310, 1448, 1555, 1573, 1658) [?]: the_nameless_one/confined_freedom#w328, the_nameless_one/confined_freedom#w328occ2, the_nameless_one/confined_freedom#w328occ3, the_nameless_one/confined_freedom#w328occ5, the_nameless_one/confined_freedom#w328occ7, the_nameless_one/confined_freedom#w328occ8 …
+- **year 17,503** ×6 (lines 10, 197, 457, 775, 1222, 1573) [variant of Year 17,503]: the_nameless_one/confined_freedom#w2461, the_nameless_one/confined_freedom#w2461occ2, the_nameless_one/confined_freedom#w2461occ3, the_nameless_one/confined_freedom#w2461occ4, the_nameless_one/confined_freedom#w2461occ5, the_nameless_one/confined_freedom#w2461occ6
+- **the** ×595 (lines 10, 12, 15, 21, 23, 31, 37, 39, 45, 48, 51, 53, 57, 62, 64, 66, 68, 72, 76, 78, 80, 85, 86, 88, 91, 93, 96, 98, 100, 104, 109, 113, 120, 122, 127, 129, 131, 134, 139, 142, 152, 159, 165, 167, 169, 171, 173, 175, 177, 179, 181, 199, 202, 208, 210, 220, 222, 226, 232, 245, 251, 253, 257, 261, 266, 270, 272, 283, 287, 289, 291, 295, 297, 301, 308, 313, 337, 344, 348, 350, 352, 355, 371, 374, 376, 386, 391, 396, 398, 402, 405, 409, 413, 421, 423, 429, 433, 435, 439, 459, 462, 466, 468, 470, 480, 482, 484, 486, 488, 490, 494, 499, 501, 503, 505, 507, 511, 513, 517, 521, 523, 525, 529, 543, 553, 565, 567, 569, 577, 589, 627, 631, 637, 647, 649, 661, 665, 669, 675, 677, 679, 685, 699, 703, 709, 711, 725, 731, 733, 735, 744, 746, 755, 759, 777, 780, 784, 790, 792, 796, 802, 810, 816, 818, 821, 826, 830, 833, 858, 860, 862, 864, 866, 872, 881, 883, 885, 895, 897, 901, 903, 905, 909, 911, 919, 941, 957, 960, 972, 984, 988, 990, 992, 1000, 1004, 1006, 1027, 1029, 1031, 1035, 1037, 1046, 1055, 1057, 1087, 1089, 1093, 1101, 1105, 1107, 1136, 1154, 1170, 1178, 1180, 1185, 1187, 1200, 1204, 1206, 1212, 1224, 1225, 1227, 1231, 1233, 1235, 1240, 1242, 1249, 1251, 1253, 1255, 1257, 1266, 1268, 1270, 1272, 1274, 1276, 1278, 1280, 1284, 1288, 1292, 1304, 1306, 1308, 1310, 1314, 1318, 1320, 1322, 1324, 1326, 1330, 1332, 1342, 1364, 1372, 1376, 1380, 1386, 1394, 1396, 1398, 1400, 1416, 1422, 1424, 1426, 1440, 1450, 1458, 1470, 1472, 1474, 1476, 1478, 1482, 1484, 1488, 1490, 1496, 1498, 1506, 1510, 1512, 1516, 1521, 1525, 1533, 1535, 1545, 1547, 1549, 1553, 1557, 1563, 1575, 1578, 1590, 1592, 1603, 1605, 1615, 1617, 1622, 1634, 1638, 1644, 1648, 1650, 1652, 1654, 1658, 1681, 1690, 1694, 1696, 1698, 1704, 1708) [variant of The]: the_nameless_one/confined_freedom#w20, the_nameless_one/confined_freedom#w20occ2, the_nameless_one/confined_freedom#w20occ3, the_nameless_one/confined_freedom#w20occ4, the_nameless_one/confined_freedom#w20occ5, the_nameless_one/confined_freedom#w20occ6 …
+- **Applicator** ×35 (lines 10, 12, 458, 459, 462, 543, 553, 569, 589, 603, 661, 665, 689, 784, 872, 885, 895, 1292, 1304, 1320, 1332, 1352, 1360, 1364, 1376, 1396, 1404, 1416, 1426, 1428, 1438, 1533, 1584, 1650) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w7907, the_nameless_one/confined_freedom#w7907occ2, the_nameless_one/confined_freedom#w7907occ3, the_nameless_one/confined_freedom#w7907occ4, the_nameless_one/confined_freedom#w7907occ5, the_nameless_one/confined_freedom#w7907occ6 …
+- **participants: The Nameless One, The Five (hive-linked), Mika, freed slaves** ×2 (lines 11, 198): the_nameless_one/confined_freedom#w6117, the_nameless_one/confined_freedom#w6117occ2
+- **The** ×302 (lines 11, 17, 53, 62, 66, 68, 70, 72, 74, 76, 78, 80, 88, 93, 98, 104, 109, 120, 131, 134, 139, 142, 152, 159, 163, 165, 167, 177, 179, 181, 198, 204, 210, 218, 222, 226, 230, 232, 241, 253, 261, 277, 289, 295, 313, 316, 328, 337, 339, 346, 352, 364, 366, 391, 398, 402, 407, 409, 411, 415, 417, 421, 433, 435, 437, 441, 458, 464, 468, 470, 476, 478, 488, 492, 501, 503, 505, 511, 513, 515, 517, 521, 523, 529, 531, 533, 537, 543, 553, 565, 567, 571, 579, 581, 583, 585, 593, 597, 601, 603, 623, 631, 639, 661, 677, 679, 723, 727, 757, 782, 784, 790, 792, 794, 796, 805, 818, 835, 845, 858, 860, 866, 870, 872, 877, 881, 895, 903, 909, 911, 915, 919, 946, 970, 996, 1002, 1009, 1022, 1029, 1031, 1033, 1042, 1046, 1048, 1059, 1064, 1069, 1080, 1087, 1095, 1097, 1105, 1118, 1131, 1138, 1149, 1172, 1185, 1187, 1202, 1204, 1206, 1223, 1224, 1231, 1242, 1255, 1257, 1264, 1272, 1274, 1282, 1284, 1288, 1290, 1292, 1298, 1306, 1308, 1316, 1318, 1324, 1328, 1332, 1344, 1346, 1352, 1360, 1364, 1370, 1372, 1376, 1382, 1386, 1388, 1390, 1394, 1398, 1400, 1402, 1404, 1414, 1416, 1418, 1442, 1446, 1454, 1464, 1480, 1482, 1486, 1490, 1494, 1502, 1506, 1512, 1516, 1525, 1533, 1545, 1547, 1551, 1557, 1582, 1588, 1590, 1592, 1603, 1609, 1617, 1634, 1650, 1652, 1656, 1658, 1660, 1665, 1671, 1673, 1681, 1686, 1692, 1704, 1706) [capitalised mid-sentence, variant of the]: the_nameless_one/confined_freedom#w10, the_nameless_one/confined_freedom#w10occ2, the_nameless_one/confined_freedom#w10occ3, the_nameless_one/confined_freedom#w10occ10, the_nameless_one/confined_freedom#w10occ11, the_nameless_one/confined_freedom#w10occ13 …
+- **Nameless** ×114 (lines 11, 31, 41, 51, 53, 57, 66, 88, 93, 98, 104, 109, 131, 134, 139, 142, 152, 161, 165, 173, 198, 208, 222, 263, 272, 279, 289, 301, 364, 391, 398, 402, 421, 435, 458, 468, 476, 492, 533, 565, 579, 591, 623, 631, 647, 661, 679, 709, 731, 742, 755, 761, 776, 784, 796, 818, 866, 872, 881, 887, 891, 897, 905, 923, 948, 972, 976, 990, 1002, 1006, 1011, 1037, 1069, 1087, 1105, 1118, 1172, 1185, 1187, 1206, 1223, 1233, 1244, 1253, 1257, 1272, 1284, 1288, 1290, 1298, 1306, 1308, 1318, 1332, 1346, 1360, 1370, 1376, 1388, 1394, 1398, 1402, 1416, 1418, 1422, 1430, 1446, 1464, 1512, 1533, 1574, 1582, 1617) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w6821, the_nameless_one/confined_freedom#w6821occ2, the_nameless_one/confined_freedom#w6821occ3, the_nameless_one/confined_freedom#w6821occ4, the_nameless_one/confined_freedom#w6821occ5, the_nameless_one/confined_freedom#w6821occ6 …
+- **One** ×109 (lines 11, 17, 78, 198, 208, 222, 226, 263, 272, 279, 289, 301, 364, 391, 398, 402, 415, 421, 435, 458, 468, 476, 492, 507, 523, 533, 565, 579, 587, 589, 591, 623, 631, 647, 661, 679, 703, 709, 731, 742, 755, 761, 776, 784, 796, 811, 818, 866, 872, 881, 887, 891, 897, 905, 923, 948, 972, 976, 990, 1002, 1006, 1011, 1029, 1037, 1069, 1087, 1105, 1172, 1185, 1187, 1206, 1223, 1233, 1244, 1253, 1257, 1272, 1284, 1288, 1290, 1298, 1306, 1308, 1318, 1332, 1346, 1360, 1370, 1376, 1388, 1394, 1398, 1402, 1416, 1418, 1422, 1430, 1446, 1464, 1512, 1533, 1557, 1574, 1582, 1617, 1654, 1660, 1686) [capitalised mid-sentence, variant of one]: the_nameless_one/confined_freedom#w621, the_nameless_one/confined_freedom#w621occ2, the_nameless_one/confined_freedom#w621occ3, the_nameless_one/confined_freedom#w621occ4, the_nameless_one/confined_freedom#w621occ5, the_nameless_one/confined_freedom#w621occ6 …
+- **Mika** ×13 (lines 11, 12, 15, 53, 198, 199, 202, 458, 776, 777, 1223, 1574) [capitalised mid-sentence, also a Codex name: character Mika]: the_nameless_one/confined_freedom#w7362, the_nameless_one/confined_freedom#w7362occ2, the_nameless_one/confined_freedom#w7362occ3, the_nameless_one/confined_freedom#w7362occ4, the_nameless_one/confined_freedom#w7362occ5, the_nameless_one/confined_freedom#w7362occ6 …
+- **freed** ×28 (lines 11, 78, 83, 198, 261, 439, 468, 484, 587, 599, 679, 761, 777, 784, 868, 913, 1000, 1095, 1185, 1200, 1223, 1224, 1233, 1240, 1290, 1324, 1330, 1448): the_nameless_one/confined_freedom#w8012, the_nameless_one/confined_freedom#w8012occ2, the_nameless_one/confined_freedom#w8012occ3, the_nameless_one/confined_freedom#w8012occ4, the_nameless_one/confined_freedom#w8012occ6, the_nameless_one/confined_freedom#w8012occ7 …
+- **slaves** ×67 (lines 11, 12, 78, 80, 91, 96, 102, 109, 129, 152, 159, 173, 179, 181, 198, 210, 226, 301, 439, 468, 484, 581, 587, 595, 599, 679, 725, 757, 777, 784, 792, 866, 870, 881, 901, 913, 970, 984, 1000, 1169, 1170, 1223, 1224, 1233, 1240, 1253, 1266, 1268, 1270, 1290, 1306, 1324, 1326, 1330, 1344, 1372, 1386, 1448, 1525, 1547, 1590, 1603, 1622, 1634) [variant of Slaves]: the_nameless_one/confined_freedom#w3584, the_nameless_one/confined_freedom#w3584occ2, the_nameless_one/confined_freedom#w3584occ3, the_nameless_one/confined_freedom#w3584occ4, the_nameless_one/confined_freedom#w3584occ5, the_nameless_one/confined_freedom#w3584occ6 …
+- **Anunnaki** ×77 (lines 11, 78, 179, 181, 459, 468, 553, 567, 577, 581, 583, 585, 587, 595, 651, 679, 757, 810, 858, 864, 885, 960, 990, 992, 1093, 1105, 1202, 1221, 1223, 1224, 1227, 1242, 1249, 1251, 1255, 1266, 1268, 1272, 1276, 1282, 1292, 1306, 1310, 1324, 1328, 1330, 1344, 1362, 1364, 1372, 1376, 1380, 1386, 1390, 1400, 1414, 1418, 1420, 1440, 1446, 1454, 1470, 1472, 1474, 1476, 1478, 1488, 1494, 1496, 1553, 1575, 1590, 1615, 1624) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_nameless_one/confined_freedom#w2976, the_nameless_one/confined_freedom#w2976occ2, the_nameless_one/confined_freedom#w2976occ3, the_nameless_one/confined_freedom#w2976occ4, the_nameless_one/confined_freedom#w2976occ5, the_nameless_one/confined_freedom#w2976occ6 …
+- **Overseer** ×6 (lines 11, 1000, 1078, 1087, 1223, 1622) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w3087, the_nameless_one/confined_freedom#w3087occ2, the_nameless_one/confined_freedom#w3087occ3, the_nameless_one/confined_freedom#w3087occ4, the_nameless_one/confined_freedom#w3087occ5, the_nameless_one/confined_freedom#w3087occ7
+- **focus** ×14 (lines 12, 177, 303, 459, 777, 877, 1071, 1308, 1364, 1372, 1388, 1575): the_nameless_one/confined_freedom#w2564, the_nameless_one/confined_freedom#w2564occ2, the_nameless_one/confined_freedom#w2564occ4, the_nameless_one/confined_freedom#w2564occ5, the_nameless_one/confined_freedom#w2564occ6, the_nameless_one/confined_freedom#w2564occ7 …
+- **chains** ×14 (lines 12, 21, 70, 80, 585, 597, 765, 808, 835, 1074, 1075, 1539, 1551, 1706) [?]: the_nameless_one/confined_freedom#w427, the_nameless_one/confined_freedom#w427occ2, the_nameless_one/confined_freedom#w427occ3, the_nameless_one/confined_freedom#w427occ4, the_nameless_one/confined_freedom#w427occ5, the_nameless_one/confined_freedom#w427occ6 …
+- **and** ×138 (lines 12, 15, 23, 53, 100, 104, 113, 152, 154, 159, 163, 173, 199, 202, 210, 232, 253, 270, 277, 291, 295, 301, 303, 339, 350, 391, 421, 429, 431, 459, 462, 515, 523, 529, 533, 537, 543, 567, 577, 583, 637, 677, 685, 721, 723, 731, 733, 735, 739, 746, 751, 755, 759, 761, 769, 775, 777, 780, 784, 790, 909, 972, 984, 992, 1029, 1064, 1087, 1095, 1105, 1131, 1185, 1206, 1224, 1225, 1227, 1231, 1235, 1240, 1253, 1268, 1276, 1280, 1286, 1288, 1292, 1304, 1306, 1318, 1332, 1370, 1400, 1424, 1438, 1446, 1450, 1472, 1476, 1478, 1498, 1506, 1514, 1525, 1547, 1551, 1553, 1563, 1575, 1578, 1582, 1617, 1686, 1692, 1704, 1708) [variant of And]: the_nameless_one/confined_freedom#w24, the_nameless_one/confined_freedom#w24occ2, the_nameless_one/confined_freedom#w24occ3, the_nameless_one/confined_freedom#w24occ4, the_nameless_one/confined_freedom#w24occ5, the_nameless_one/confined_freedom#w24occ6 …
+- **but** ×83 (lines 12, 21, 23, 39, 62, 100, 136, 159, 165, 216, 253, 277, 289, 346, 350, 415, 435, 470, 521, 533, 553, 565, 639, 744, 748, 751, 755, 757, 777, 784, 790, 796, 808, 816, 853, 872, 903, 909, 946, 988, 990, 1002, 1035, 1042, 1046, 1053, 1080, 1172, 1231, 1233, 1235, 1304, 1322, 1326, 1360, 1370, 1372, 1386, 1448, 1478, 1492, 1512, 1521, 1539, 1547, 1586, 1599, 1603, 1611, 1617, 1634, 1636, 1650, 1658, 1692, 1698) [variant of But]: the_nameless_one/confined_freedom#w55, the_nameless_one/confined_freedom#w55occ2, the_nameless_one/confined_freedom#w55occ3, the_nameless_one/confined_freedom#w55occ4, the_nameless_one/confined_freedom#w55occ5, the_nameless_one/confined_freedom#w55occ6 …
+- **puppets** ×7 (lines 12, 51, 649, 675, 755, 909, 1545) [?]: the_nameless_one/confined_freedom#w8013, the_nameless_one/confined_freedom#w8013occ2, the_nameless_one/confined_freedom#w8013occ3, the_nameless_one/confined_freedom#w8013occ4, the_nameless_one/confined_freedom#w8013occ5, the_nameless_one/confined_freedom#w8013occ6 …
+- **compulsion** ×14 (lines 12, 127, 134, 199, 222, 272, 287, 301, 323, 337, 346, 415, 466, 470): the_nameless_one/confined_freedom#w1565, the_nameless_one/confined_freedom#w1565occ2, the_nameless_one/confined_freedom#w1565occ3, the_nameless_one/confined_freedom#w1565occ4, the_nameless_one/confined_freedom#w1565occ5, the_nameless_one/confined_freedom#w1565occ6 …
+- **commands** ×10 (lines 12, 21, 39, 115, 175, 263, 364, 433, 585, 681): the_nameless_one/confined_freedom#w3314, the_nameless_one/confined_freedom#w3314occ2, the_nameless_one/confined_freedom#w3314occ3, the_nameless_one/confined_freedom#w3314occ4, the_nameless_one/confined_freedom#w3314occ5, the_nameless_one/confined_freedom#w3314occ6 …
+- **compound** ×53 (lines 12, 15, 76, 93, 109, 129, 175, 179, 210, 232, 301, 409, 439, 484, 511, 543, 581, 595, 601, 729, 757, 792, 858, 901, 919, 957, 984, 1105, 1200, 1204, 1231, 1264, 1270, 1280, 1288, 1324, 1422, 1448, 1470, 1506, 1525, 1563, 1575, 1588, 1592, 1634, 1648, 1652, 1681, 1696, 1706): the_nameless_one/confined_freedom#w6541, the_nameless_one/confined_freedom#w6541occ2, the_nameless_one/confined_freedom#w6541occ3, the_nameless_one/confined_freedom#w6541occ4, the_nameless_one/confined_freedom#w6541occ5, the_nameless_one/confined_freedom#w6541occ6 …
+- **refined** ×8 (lines 12, 210, 468, 802, 992, 1087, 1376, 1482): the_nameless_one/confined_freedom#w2027, the_nameless_one/confined_freedom#w2027occ3, the_nameless_one/confined_freedom#w2027occ4, the_nameless_one/confined_freedom#w2027occ5, the_nameless_one/confined_freedom#w2027occ6, the_nameless_one/confined_freedom#w2027occ7 …
+- **gesture-language** ×18 (lines 12, 129, 159, 173, 210, 226, 301, 439, 468, 679, 792, 818, 992, 1057, 1087, 1460, 1660, 1698): the_nameless_one/confined_freedom#w1535, the_nameless_one/confined_freedom#w1535occ8, the_nameless_one/confined_freedom#w1535occ13, the_nameless_one/confined_freedom#w1535occ14, the_nameless_one/confined_freedom#w1535occ16, the_nameless_one/confined_freedom#w1535occ19 …
+- **language** ×28 (lines 12, 129, 159, 173, 210, 226, 291, 301, 439, 468, 639, 679, 751, 792, 796, 818, 992, 1057, 1062, 1085, 1087, 1460, 1516, 1660, 1698) [?, variant of Language]: the_nameless_one/confined_freedom#w645, the_nameless_one/confined_freedom#w645occ2, the_nameless_one/confined_freedom#w645occ3, the_nameless_one/confined_freedom#w645occ4, the_nameless_one/confined_freedom#w645occ5, the_nameless_one/confined_freedom#w645occ6 …
+- **presentation: playable-cutscene** ×3 (lines 14, 779, 1226): the_nameless_one/confined_freedom#w2463, the_nameless_one/confined_freedom#w2463occ4, the_nameless_one/confined_freedom#w2463occ5
+- **purpose** ×35 (lines 15, 51, 113, 120, 147, 202, 226, 257, 261, 283, 297, 308, 364, 409, 462, 490, 494, 505, 543, 565, 573, 607, 723, 780, 946, 970, 1046, 1057, 1087, 1227, 1266, 1510, 1578, 1634, 1668) [?]: the_nameless_one/confined_freedom#w292, the_nameless_one/confined_freedom#w292occ2, the_nameless_one/confined_freedom#w292occ3, the_nameless_one/confined_freedom#w292occ4, the_nameless_one/confined_freedom#w292occ5, the_nameless_one/confined_freedom#w292occ6 …
+- **The nameless one** ×1 (lines 19) [variant of The Nameless one, variant of The Nameless One]: the_nameless_one/confined_freedom#w10occ4
+- **one** ×109 (lines 19, 31, 41, 51, 53, 57, 66, 78, 88, 93, 98, 104, 109, 129, 131, 134, 139, 142, 152, 159, 161, 165, 173, 177, 179, 210, 218, 234, 301, 313, 328, 337, 339, 350, 366, 376, 391, 417, 437, 439, 468, 470, 480, 484, 490, 501, 511, 569, 571, 589, 651, 679, 695, 735, 746, 761, 790, 792, 796, 802, 845, 860, 897, 941, 962, 968, 994, 1004, 1006, 1022, 1029, 1048, 1087, 1099, 1105, 1138, 1185, 1187, 1206, 1235, 1253, 1268, 1284, 1342, 1372, 1388, 1400, 1402, 1450, 1482, 1533, 1545, 1592, 1609, 1622, 1638, 1654, 1686, 1698, 1702) [variant of One]: the_nameless_one/confined_freedom#w556, the_nameless_one/confined_freedom#w556occ2, the_nameless_one/confined_freedom#w556occ3, the_nameless_one/confined_freedom#w556occ4, the_nameless_one/confined_freedom#w556occ5, the_nameless_one/confined_freedom#w556occ6 …
+- **silence** ×6 (lines 19, 21, 1185, 1249, 1500, 1525) [?, variant of Silence]: the_nameless_one/confined_freedom#w665, the_nameless_one/confined_freedom#w665occ2, the_nameless_one/confined_freedom#w665occ3, the_nameless_one/confined_freedom#w665occ4, the_nameless_one/confined_freedom#w665occ5, the_nameless_one/confined_freedom#w665occ6
+- **Not** ×39 (lines 21, 23, 62, 72, 94, 173, 228, 270, 470, 492, 529, 553, 631, 749, 854, 864, 1029, 1091, 1093, 1163, 1164, 1268, 1304, 1318, 1338, 1376, 1380, 1386, 1394, 1521, 1617, 1634, 1636, 1638) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1028, the_nameless_one/confined_freedom#w1028occ2, the_nameless_one/confined_freedom#w1028occ3, the_nameless_one/confined_freedom#w1028occ4, the_nameless_one/confined_freedom#w1028occ5, the_nameless_one/confined_freedom#w1028occ6 …
+- **fear** ×8 (lines 21, 210, 310, 974, 1000, 1233, 1492, 1634): the_nameless_one/confined_freedom#w1397, the_nameless_one/confined_freedom#w1397occ2, the_nameless_one/confined_freedom#w1397occ3, the_nameless_one/confined_freedom#w1397occ4, the_nameless_one/confined_freedom#w1397occ5, the_nameless_one/confined_freedom#w1397occ6 …
+- **when** ×37 (lines 21, 53, 64, 91, 104, 171, 179, 208, 218, 222, 230, 234, 261, 369, 429, 433, 470, 472, 490, 513, 589, 623, 665, 725, 794, 913, 939, 990, 1002, 1093, 1095, 1147, 1224, 1539, 1594): the_nameless_one/confined_freedom#w722, the_nameless_one/confined_freedom#w722occ2, the_nameless_one/confined_freedom#w722occ3, the_nameless_one/confined_freedom#w722occ4, the_nameless_one/confined_freedom#w722occ5, the_nameless_one/confined_freedom#w722occ6 …
+- **manifest** ×3 (lines 21, 127, 990): the_nameless_one/confined_freedom#w692, the_nameless_one/confined_freedom#w692occ2, the_nameless_one/confined_freedom#w692occ3
+- **No** ×24 (lines 21, 29, 43, 74, 98, 228, 511, 917, 968, 1116, 1126, 1346, 1626, 1676) [capitalised mid-sentence, variant of no]: the_nameless_one/confined_freedom#w1865, the_nameless_one/confined_freedom#w1865occ2, the_nameless_one/confined_freedom#w1865occ3, the_nameless_one/confined_freedom#w1865occ4, the_nameless_one/confined_freedom#w1865occ5, the_nameless_one/confined_freedom#w1865occ6 …
+- **stone** ×29 (lines 21, 72, 199, 253, 261, 270, 277, 361, 362, 398, 402, 409, 435, 486, 501, 503, 517, 521, 577, 725, 727, 735, 909, 988, 1376, 1398, 1470, 1521, 1696): the_nameless_one/confined_freedom#w340, the_nameless_one/confined_freedom#w340occ2, the_nameless_one/confined_freedom#w340occ3, the_nameless_one/confined_freedom#w340occ4, the_nameless_one/confined_freedom#w340occ5, the_nameless_one/confined_freedom#w340occ6 …
+- **Overseers** ×7 (lines 21, 31, 74, 120, 585, 597, 864) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w6825, the_nameless_one/confined_freedom#w6825occ2, the_nameless_one/confined_freedom#w6825occ3, the_nameless_one/confined_freedom#w6825occ4, the_nameless_one/confined_freedom#w6825occ5, the_nameless_one/confined_freedom#w6825occ6 …
+- **flesh** ×9 (lines 21, 1318, 1328, 1414, 1418, 1446, 1492, 1496, 1506) [?]: the_nameless_one/confined_freedom#w790, the_nameless_one/confined_freedom#w790occ2, the_nameless_one/confined_freedom#w790occ3, the_nameless_one/confined_freedom#w790occ4, the_nameless_one/confined_freedom#w790occ5, the_nameless_one/confined_freedom#w790occ6 …
+- **His** ×49 (lines 23, 88, 104, 115, 134, 163, 208, 210, 226, 289, 308, 346, 350, 371, 381, 484, 496, 507, 513, 517, 649, 683, 802, 830, 872, 897, 941, 1082, 1131, 1172, 1288, 1304, 1314, 1438, 1470, 1474, 1478, 1490, 1611, 1650, 1658, 1686) [variant of his]: the_nameless_one/confined_freedom#w3129, the_nameless_one/confined_freedom#w3129occ2, the_nameless_one/confined_freedom#w3129occ3, the_nameless_one/confined_freedom#w3129occ4, the_nameless_one/confined_freedom#w3129occ5, the_nameless_one/confined_freedom#w3129occ6 …
+- **eye** ×23 (lines 23, 98, 113, 127, 139, 169, 179, 222, 230, 283, 289, 337, 348, 371, 423, 433, 482, 494, 531, 565, 623, 744, 784): the_nameless_one/confined_freedom#w2211, the_nameless_one/confined_freedom#w2211occ2, the_nameless_one/confined_freedom#w2211occ3, the_nameless_one/confined_freedom#w2211occ4, the_nameless_one/confined_freedom#w2211occ5, the_nameless_one/confined_freedom#w2211occ6 …
+- **thing** ×25 (lines 23, 113, 127, 139, 152, 179, 222, 230, 245, 283, 301, 348, 371, 374, 386, 423, 433, 486, 565, 623, 631, 647, 669, 711, 1482): the_nameless_one/confined_freedom#w1271, the_nameless_one/confined_freedom#w1271occ2, the_nameless_one/confined_freedom#w1271occ3, the_nameless_one/confined_freedom#w1271occ4, the_nameless_one/confined_freedom#w1271occ5, the_nameless_one/confined_freedom#w1271occ7 …
+- **had** ×114 (lines 23, 51, 53, 68, 72, 80, 91, 96, 109, 113, 131, 139, 171, 210, 220, 230, 232, 291, 295, 415, 429, 482, 484, 486, 494, 533, 543, 553, 557, 565, 567, 569, 577, 587, 589, 597, 599, 623, 631, 637, 647, 669, 711, 723, 759, 786, 792, 796, 802, 835, 881, 946, 970, 990, 992, 1002, 1004, 1087, 1097, 1099, 1105, 1235, 1268, 1322, 1330, 1370, 1386, 1400, 1416, 1460, 1472, 1476, 1478, 1482, 1488, 1514, 1525, 1584, 1590, 1634, 1636, 1658, 1696, 1698, 1700, 1702): the_nameless_one/confined_freedom#w98, the_nameless_one/confined_freedom#w98occ2, the_nameless_one/confined_freedom#w98occ5, the_nameless_one/confined_freedom#w98occ6, the_nameless_one/confined_freedom#w98occ7, the_nameless_one/confined_freedom#w98occ8 …
+- **More** ×8 (lines 23, 218, 274, 277, 379, 792, 1622) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1167, the_nameless_one/confined_freedom#w1167occ2, the_nameless_one/confined_freedom#w1167occ3, the_nameless_one/confined_freedom#w1167occ4, the_nameless_one/confined_freedom#w1167occ5, the_nameless_one/confined_freedom#w1167occ6 …
+- **like** ×40 (lines 23, 74, 152, 163, 222, 232, 277, 337, 348, 374, 468, 476, 505, 533, 567, 731, 784, 909, 1075, 1249, 1276, 1290, 1306, 1328, 1360, 1362, 1386, 1422, 1492, 1496, 1498, 1582): the_nameless_one/confined_freedom#w32, the_nameless_one/confined_freedom#w32occ2, the_nameless_one/confined_freedom#w32occ3, the_nameless_one/confined_freedom#w32occ4, the_nameless_one/confined_freedom#w32occ5, the_nameless_one/confined_freedom#w32occ6 …
+- **presence** ×24 (lines 23, 113, 553, 585, 631, 665, 711, 790, 889, 911, 972, 1035, 1040, 1055, 1097, 1146, 1147, 1193, 1202, 1332, 1352, 1650, 1692): the_nameless_one/confined_freedom#w863, the_nameless_one/confined_freedom#w863occ2, the_nameless_one/confined_freedom#w863occ3, the_nameless_one/confined_freedom#w863occ4, the_nameless_one/confined_freedom#w863occ5, the_nameless_one/confined_freedom#w863occ6 …
+- **a** ×52 (lines 23, 76, 139, 199, 226, 232, 257, 261, 346, 362, 439, 459, 597, 777, 901, 1046, 1062, 1185, 1193, 1206, 1224, 1235, 1280, 1372, 1398, 1418, 1492, 1514, 1516, 1519, 1521, 1525, 1533, 1545, 1547, 1563, 1575, 1605, 1654, 1686): the_nameless_one/confined_freedom#w27, the_nameless_one/confined_freedom#w27occ2, the_nameless_one/confined_freedom#w27occ3, the_nameless_one/confined_freedom#w27occ4, the_nameless_one/confined_freedom#w27occ5, the_nameless_one/confined_freedom#w27occ6 …
+- **no** ×25 (lines 23, 275, 472, 482, 511, 583, 723, 725, 733, 737, 751, 790, 872, 913, 1099, 1174, 1235, 1255, 1482, 1603, 1702) [variant of No]: the_nameless_one/confined_freedom#w828, the_nameless_one/confined_freedom#w828occ2, the_nameless_one/confined_freedom#w828occ3, the_nameless_one/confined_freedom#w828occ4, the_nameless_one/confined_freedom#w828occ5, the_nameless_one/confined_freedom#w828occ6 …
+- **space** ×10 (lines 23, 275, 537, 601, 633, 744, 1494, 1502, 1582, 1603) [?]: the_nameless_one/confined_freedom#w190, the_nameless_one/confined_freedom#w190occ2, the_nameless_one/confined_freedom#w190occ3, the_nameless_one/confined_freedom#w190occ4, the_nameless_one/confined_freedom#w190occ5, the_nameless_one/confined_freedom#w190occ6 …
+- **he** ×112 (lines 23, 33, 104, 115, 127, 142, 163, 173, 208, 210, 218, 222, 226, 234, 263, 272, 279, 301, 303, 313, 344, 346, 352, 364, 371, 417, 427, 429, 431, 480, 486, 488, 490, 513, 537, 637, 675, 681, 685, 709, 715, 731, 742, 751, 761, 790, 792, 800, 837, 872, 990, 1000, 1014, 1017, 1035, 1042, 1046, 1053, 1087, 1149, 1190, 1242, 1284, 1304, 1396, 1398, 1400, 1416, 1460, 1462, 1464, 1468, 1474, 1478, 1484, 1494, 1496, 1510, 1512, 1521, 1543, 1545, 1551, 1557, 1586, 1592, 1599, 1607, 1620, 1634, 1640, 1642, 1652, 1654, 1686, 1690, 1692, 1698) [variant of He]: the_nameless_one/confined_freedom#w161, the_nameless_one/confined_freedom#w161occ2, the_nameless_one/confined_freedom#w161occ3, the_nameless_one/confined_freedom#w161occ4, the_nameless_one/confined_freedom#w161occ5, the_nameless_one/confined_freedom#w161occ6 …
+- **it** ×69 (lines 23, 25, 62, 68, 80, 91, 150, 159, 171, 173, 199, 216, 220, 230, 291, 325, 331, 342, 350, 369, 400, 405, 409, 435, 472, 486, 494, 503, 533, 543, 565, 569, 581, 589, 647, 669, 671, 717, 719, 744, 753, 786, 885, 909, 960, 976, 980, 990, 992, 1035, 1046, 1075, 1298, 1360, 1364, 1426, 1644, 1646, 1648, 1654, 1671, 1690): the_nameless_one/confined_freedom#w281, the_nameless_one/confined_freedom#w281occ2, the_nameless_one/confined_freedom#w281occ3, the_nameless_one/confined_freedom#w281occ4, the_nameless_one/confined_freedom#w281occ5, the_nameless_one/confined_freedom#w281occ6 …
+- **his** ×159 (lines 23, 29, 39, 45, 53, 66, 88, 96, 100, 104, 113, 122, 127, 131, 134, 163, 165, 169, 179, 218, 222, 226, 230, 232, 236, 245, 263, 272, 274, 279, 283, 289, 313, 325, 335, 337, 339, 348, 352, 359, 366, 371, 398, 415, 423, 433, 468, 470, 476, 480, 482, 494, 511, 513, 515, 517, 523, 531, 535, 631, 661, 679, 711, 721, 744, 757, 761, 784, 796, 845, 872, 885, 887, 909, 960, 984, 1000, 1009, 1029, 1033, 1053, 1064, 1080, 1105, 1133, 1149, 1151, 1172, 1198, 1242, 1255, 1286, 1292, 1304, 1306, 1322, 1332, 1360, 1370, 1386, 1396, 1398, 1400, 1422, 1460, 1464, 1476, 1484, 1488, 1496, 1510, 1512, 1521, 1533, 1594, 1599, 1605, 1617, 1622, 1658, 1660, 1665) [variant of His]: the_nameless_one/confined_freedom#w136, the_nameless_one/confined_freedom#w136occ2, the_nameless_one/confined_freedom#w136occ3, the_nameless_one/confined_freedom#w136occ4, the_nameless_one/confined_freedom#w136occ5, the_nameless_one/confined_freedom#w136occ6 …
+- **found** ×13 (lines 23, 253, 277, 513, 1105, 1280, 1492, 1510, 1512, 1584, 1667, 1675): the_nameless_one/confined_freedom#w206, the_nameless_one/confined_freedom#w206occ2, the_nameless_one/confined_freedom#w206occ3, the_nameless_one/confined_freedom#w206occ4, the_nameless_one/confined_freedom#w206occ5, the_nameless_one/confined_freedom#w206occ6 …
+- **But** ×73 (lines 25, 33, 57, 68, 76, 91, 100, 113, 127, 137, 165, 222, 230, 245, 257, 270, 272, 283, 333, 359, 398, 421, 472, 482, 494, 511, 577, 601, 623, 631, 657, 671, 713, 744, 749, 784, 840, 843, 854, 864, 872, 913, 960, 986, 994, 1004, 1089, 1099, 1107, 1156, 1204, 1274, 1278, 1320, 1330, 1338, 1344, 1364, 1384, 1396, 1426, 1452, 1464, 1476, 1482, 1496, 1543, 1601, 1640, 1692, 1698, 1702, 1704) [capitalised mid-sentence, variant of but]: the_nameless_one/confined_freedom#w285, the_nameless_one/confined_freedom#w285occ2, the_nameless_one/confined_freedom#w285occ3, the_nameless_one/confined_freedom#w285occ4, the_nameless_one/confined_freedom#w285occ5, the_nameless_one/confined_freedom#w285occ6 …
+- **was** ×113 (lines 25, 31, 33, 55, 66, 68, 76, 78, 80, 96, 100, 127, 129, 169, 171, 208, 210, 220, 226, 261, 293, 301, 339, 352, 398, 411, 417, 431, 433, 435, 439, 494, 565, 569, 581, 599, 623, 647, 669, 671, 677, 715, 731, 742, 946, 976, 978, 994, 1002, 1014, 1017, 1035, 1046, 1067, 1080, 1095, 1105, 1131, 1149, 1204, 1212, 1233, 1240, 1242, 1251, 1255, 1288, 1320, 1326, 1344, 1346, 1370, 1372, 1388, 1396, 1400, 1414, 1430, 1438, 1448, 1450, 1452, 1466, 1468, 1474, 1492, 1506, 1518, 1519, 1521, 1527, 1535, 1617, 1642, 1646, 1656, 1665, 1676, 1696): the_nameless_one/confined_freedom#w69, the_nameless_one/confined_freedom#w69occ2, the_nameless_one/confined_freedom#w69occ3, the_nameless_one/confined_freedom#w69occ4, the_nameless_one/confined_freedom#w69occ5, the_nameless_one/confined_freedom#w69occ6 …
+- **What** ×14 (lines 27, 43, 111, 125, 232, 369, 814, 875, 970, 992, 1072, 1302, 1679) [capitalised mid-sentence, variant of what]: the_nameless_one/confined_freedom#w411, the_nameless_one/confined_freedom#w411occ2, the_nameless_one/confined_freedom#w411occ3, the_nameless_one/confined_freedom#w411occ4, the_nameless_one/confined_freedom#w411occ5, the_nameless_one/confined_freedom#w411occ13 …
+- **did** ×7 (lines 27, 259, 1075, 1255, 1474, 1519): the_nameless_one/confined_freedom#w695, the_nameless_one/confined_freedom#w695occ5, the_nameless_one/confined_freedom#w695occ6, the_nameless_one/confined_freedom#w695occ16, the_nameless_one/confined_freedom#w695occ18, the_nameless_one/confined_freedom#w695occ20 …
+- **you** ×55 (lines 27, 46, 157, 173, 175, 308, 316, 331, 335, 369, 521, 649, 663, 685, 740, 753, 875, 1040, 1051, 1062, 1072, 1116, 1146, 1147, 1154, 1159, 1169, 1178, 1183, 1302, 1338, 1368, 1404, 1428, 1535, 1597, 1601, 1611, 1615, 1663, 1671, 1679, 1683, 1684) [variant of You]: the_nameless_one/confined_freedom#w1279, the_nameless_one/confined_freedom#w1279occ2, the_nameless_one/confined_freedom#w1279occ3, the_nameless_one/confined_freedom#w1279occ4, the_nameless_one/confined_freedom#w1279occ5, the_nameless_one/confined_freedom#w1279occ6 …
+- **me** ×20 (lines 27, 228, 357, 374, 492, 509, 519, 637, 649, 663, 685, 1067, 1135, 1136, 1154, 1294, 1300, 1402, 1613): the_nameless_one/confined_freedom#w2410, the_nameless_one/confined_freedom#w2410occ2, the_nameless_one/confined_freedom#w2410occ3, the_nameless_one/confined_freedom#w2410occ4, the_nameless_one/confined_freedom#w2410occ5, the_nameless_one/confined_freedom#w2410occ6 …
+- **answer** ×3 (lines 29, 371, 1069): the_nameless_one/confined_freedom#w1491, the_nameless_one/confined_freedom#w1491occ2, the_nameless_one/confined_freedom#w1491occ3
+- **came** ×18 (lines 29, 181, 208, 245, 472, 521, 577, 613, 639, 681, 740, 765, 792, 860, 1095, 1231, 1270, 1346): the_nameless_one/confined_freedom#w849, the_nameless_one/confined_freedom#w849occ2, the_nameless_one/confined_freedom#w849occ3, the_nameless_one/confined_freedom#w849occ4, the_nameless_one/confined_freedom#w849occ5, the_nameless_one/confined_freedom#w849occ6 …
+- **something** ×52 (lines 29, 33, 55, 62, 100, 152, 159, 163, 183, 185, 222, 277, 279, 311, 328, 413, 431, 511, 515, 535, 565, 577, 623, 651, 655, 671, 733, 790, 796, 864, 992, 1022, 1080, 1180, 1280, 1294, 1352, 1362, 1412, 1424, 1464, 1476, 1549, 1603, 1673, 1688, 1692, 1704, 1708) [?, variant of Something]: the_nameless_one/confined_freedom#w128, the_nameless_one/confined_freedom#w128occ2, the_nameless_one/confined_freedom#w128occ3, the_nameless_one/confined_freedom#w128occ4, the_nameless_one/confined_freedom#w128occ5, the_nameless_one/confined_freedom#w128occ6 …
+- **tendrils** ×3 (lines 29, 533, 631): the_nameless_one/confined_freedom#w7987, the_nameless_one/confined_freedom#w7987occ2, the_nameless_one/confined_freedom#w7987occ3
+- **through** ×67 (lines 29, 57, 62, 109, 134, 159, 468, 480, 484, 511, 529, 533, 535, 543, 565, 579, 631, 637, 649, 685, 735, 792, 796, 816, 830, 866, 881, 901, 903, 919, 948, 992, 1057, 1097, 1146, 1147, 1200, 1240, 1304, 1310, 1318, 1328, 1344, 1360, 1376, 1386, 1396, 1422, 1438, 1460, 1484, 1496, 1512, 1553, 1582, 1584, 1652, 1686, 1690, 1696): the_nameless_one/confined_freedom#w35, the_nameless_one/confined_freedom#w35occ2, the_nameless_one/confined_freedom#w35occ3, the_nameless_one/confined_freedom#w35occ4, the_nameless_one/confined_freedom#w35occ5, the_nameless_one/confined_freedom#w35occ6 …
+- **patient** ×6 (lines 29, 169, 216, 241, 431, 1055) [variant of Patient]: the_nameless_one/confined_freedom#w145, the_nameless_one/confined_freedom#w145occ2, the_nameless_one/confined_freedom#w145occ3, the_nameless_one/confined_freedom#w145occ4, the_nameless_one/confined_freedom#w145occ5, the_nameless_one/confined_freedom#w145occ7
+- **The Nameless one** ×7 (lines 31, 41, 51, 57, 66, 161, 173) [variant of The nameless one, variant of The Nameless One]: the_nameless_one/confined_freedom#w10occ5, the_nameless_one/confined_freedom#w10occ7, the_nameless_one/confined_freedom#w10occ8, the_nameless_one/confined_freedom#w10occ12, the_nameless_one/confined_freedom#w10occ14, the_nameless_one/confined_freedom#w10occ37 …
+- **himself** ×12 (lines 31, 163, 177, 210, 468, 715, 742, 1000, 1318, 1398, 1468, 1506): the_nameless_one/confined_freedom#w3219, the_nameless_one/confined_freedom#w3219occ2, the_nameless_one/confined_freedom#w3219occ3, the_nameless_one/confined_freedom#w3219occ4, the_nameless_one/confined_freedom#w3219occ5, the_nameless_one/confined_freedom#w3219occ6 …
+- **Slaves** ×4 (lines 31, 64, 776, 1574) [capitalised mid-sentence, variant of slaves]: the_nameless_one/confined_freedom#w4298, the_nameless_one/confined_freedom#w4298occ2, the_nameless_one/confined_freedom#w4298occ3, the_nameless_one/confined_freedom#w4298occ4
+- **rose** ×17 (lines 31, 37, 100, 222, 337, 480, 503, 751, 1064, 1185, 1231, 1314, 1390, 1446, 1516, 1617): the_nameless_one/confined_freedom#w422, the_nameless_one/confined_freedom#w422occ2, the_nameless_one/confined_freedom#w422occ3, the_nameless_one/confined_freedom#w422occ4, the_nameless_one/confined_freedom#w422occ5, the_nameless_one/confined_freedom#w422occ6 …
+- **feet** ×20 (lines 31, 37, 226, 232, 241, 257, 346, 350, 507, 513, 515, 517, 895, 1046, 1288, 1322, 1332, 1400, 1414): the_nameless_one/confined_freedom#w342, the_nameless_one/confined_freedom#w342occ2, the_nameless_one/confined_freedom#w342occ3, the_nameless_one/confined_freedom#w342occ4, the_nameless_one/confined_freedom#w342occ5, the_nameless_one/confined_freedom#w342occ6 …
+- **uncertain** ×7 (lines 31, 505, 792, 1035, 1193, 1535, 1586) [?]: the_nameless_one/confined_freedom#w2420, the_nameless_one/confined_freedom#w2420occ2, the_nameless_one/confined_freedom#w2420occ3, the_nameless_one/confined_freedom#w2420occ4, the_nameless_one/confined_freedom#w2420occ5, the_nameless_one/confined_freedom#w2420occ6 …
+- **they** ×89 (lines 31, 37, 39, 48, 51, 62, 72, 91, 98, 102, 139, 159, 179, 253, 257, 261, 270, 308, 400, 501, 513, 567, 577, 587, 599, 679, 681, 703, 725, 790, 796, 816, 826, 911, 919, 921, 929, 937, 939, 992, 994, 1037, 1046, 1057, 1087, 1089, 1161, 1172, 1187, 1202, 1208, 1210, 1212, 1231, 1240, 1257, 1270, 1274, 1324, 1326, 1330, 1344, 1386, 1418, 1448, 1514, 1516, 1547, 1603, 1634, 1650, 1660, 1686, 1704) [variant of They]: the_nameless_one/confined_freedom#w139, the_nameless_one/confined_freedom#w139occ2, the_nameless_one/confined_freedom#w139occ3, the_nameless_one/confined_freedom#w139occ4, the_nameless_one/confined_freedom#w139occ5, the_nameless_one/confined_freedom#w139occ6 …
+- **The five** ×5 (lines 33, 277, 725, 733, 1235) [variant of the five, variant of The Five]: the_nameless_one/confined_freedom#w10occ6, the_nameless_one/confined_freedom#w10occ62, the_nameless_one/confined_freedom#w10occ154, the_nameless_one/confined_freedom#w10occ157, the_nameless_one/confined_freedom#w10occ254
+- **five** ×56 (lines 33, 37, 53, 66, 104, 109, 120, 127, 134, 139, 152, 165, 208, 222, 226, 232, 241, 253, 261, 270, 277, 291, 297, 344, 352, 364, 391, 398, 407, 433, 453, 488, 501, 517, 647, 675, 681, 685, 699, 711, 713, 725, 733, 755, 761, 790, 905, 1206, 1235, 1324, 1342, 1545, 1603) [?]: the_nameless_one/confined_freedom#w1670, the_nameless_one/confined_freedom#w1670occ2, the_nameless_one/confined_freedom#w1670occ3, the_nameless_one/confined_freedom#w1670occ4, the_nameless_one/confined_freedom#w1670occ5, the_nameless_one/confined_freedom#w1670occ6 …
+- **sat** ×8 (lines 33, 53, 1000, 1107, 1131, 1149, 1185, 1592): the_nameless_one/confined_freedom#w1741, the_nameless_one/confined_freedom#w1741occ2, the_nameless_one/confined_freedom#w1741occ3, the_nameless_one/confined_freedom#w1741occ4, the_nameless_one/confined_freedom#w1741occ5, the_nameless_one/confined_freedom#w1741occ6 …
+- **been** ×67 (lines 33, 37, 39, 48, 68, 181, 257, 261, 270, 398, 429, 480, 486, 543, 567, 587, 589, 597, 631, 651, 675, 703, 759, 790, 796, 816, 833, 858, 881, 970, 992, 1000, 1180, 1257, 1266, 1270, 1344, 1352, 1370, 1398, 1442, 1460, 1476, 1478, 1488, 1506, 1514, 1553, 1557, 1584, 1590, 1592, 1632, 1658, 1668, 1673, 1696, 1700) [?]: the_nameless_one/confined_freedom#w244, the_nameless_one/confined_freedom#w244occ2, the_nameless_one/confined_freedom#w244occ3, the_nameless_one/confined_freedom#w244occ4, the_nameless_one/confined_freedom#w244occ5, the_nameless_one/confined_freedom#w244occ6 …
+- **They** ×49 (lines 35, 48, 83, 91, 120, 210, 228, 234, 253, 257, 261, 270, 352, 402, 468, 488, 490, 501, 503, 705, 733, 790, 796, 798, 885, 909, 937, 946, 988, 1055, 1107, 1185, 1200, 1233, 1242, 1253, 1255, 1270, 1276, 1280, 1472, 1498, 1553, 1630, 1634, 1658, 1688) [capitalised mid-sentence, variant of they]: the_nameless_one/confined_freedom#w257, the_nameless_one/confined_freedom#w257occ2, the_nameless_one/confined_freedom#w257occ3, the_nameless_one/confined_freedom#w257occ4, the_nameless_one/confined_freedom#w257occ5, the_nameless_one/confined_freedom#w257occ7 …
+- **moved** ×30 (lines 35, 66, 88, 120, 134, 147, 163, 210, 253, 320, 400, 484, 501, 503, 802, 883, 901, 909, 923, 1059, 1107, 1131, 1138, 1200, 1244, 1249, 1253, 1328, 1396, 1622): the_nameless_one/confined_freedom#w457, the_nameless_one/confined_freedom#w457occ2, the_nameless_one/confined_freedom#w457occ3, the_nameless_one/confined_freedom#w457occ4, the_nameless_one/confined_freedom#w457occ5, the_nameless_one/confined_freedom#w457occ6 …
+- **at** ×45 (lines 37, 80, 93, 96, 104, 139, 177, 218, 232, 270, 272, 291, 297, 352, 366, 391, 421, 433, 439, 488, 731, 733, 866, 905, 925, 1064, 1097, 1110, 1136, 1233, 1235, 1272, 1280, 1304, 1326, 1390, 1414, 1416, 1512, 1525, 1549, 1690): the_nameless_one/confined_freedom#w220, the_nameless_one/confined_freedom#w220occ2, the_nameless_one/confined_freedom#w220occ3, the_nameless_one/confined_freedom#w220occ4, the_nameless_one/confined_freedom#w220occ5, the_nameless_one/confined_freedom#w220occ6 …
+- **moment** ×21 (lines 37, 147, 218, 226, 320, 346, 364, 435, 486, 517, 792, 794, 895, 921, 1053, 1064, 1149, 1276, 1418, 1490, 1551): the_nameless_one/confined_freedom#w573, the_nameless_one/confined_freedom#w573occ2, the_nameless_one/confined_freedom#w573occ3, the_nameless_one/confined_freedom#w573occ4, the_nameless_one/confined_freedom#w573occ5, the_nameless_one/confined_freedom#w573occ6 …
+- **so** ×8 (lines 37, 48, 62, 91, 291, 1027, 1087, 1460): the_nameless_one/confined_freedom#w559, the_nameless_one/confined_freedom#w559occ2, the_nameless_one/confined_freedom#w559occ3, the_nameless_one/confined_freedom#w559occ4, the_nameless_one/confined_freedom#w559occ5, the_nameless_one/confined_freedom#w559occ6 …
+- **eyes** ×30 (lines 39, 53, 131, 139, 234, 297, 313, 339, 433, 490, 703, 733, 790, 941, 1033, 1046, 1053, 1080, 1131, 1180, 1288, 1388, 1440, 1442, 1490, 1506, 1512, 1594, 1658): the_nameless_one/confined_freedom#w1180, the_nameless_one/confined_freedom#w1180occ2, the_nameless_one/confined_freedom#w1180occ3, the_nameless_one/confined_freedom#w1180occ4, the_nameless_one/confined_freedom#w1180occ5, the_nameless_one/confined_freedom#w1180occ6 …
+- **before** ×41 (lines 39, 57, 127, 181, 199, 272, 301, 303, 371, 466, 476, 480, 533, 577, 581, 677, 784, 824, 970, 1025, 1033, 1101, 1161, 1204, 1224, 1225, 1231, 1242, 1251, 1274, 1276, 1304, 1344, 1386, 1394, 1482, 1543, 1696) [?]: the_nameless_one/confined_freedom#w326, the_nameless_one/confined_freedom#w326occ2, the_nameless_one/confined_freedom#w326occ3, the_nameless_one/confined_freedom#w326occ4, the_nameless_one/confined_freedom#w326occ5, the_nameless_one/confined_freedom#w326occ6 …
+- **Waiting** ×7 (lines 39, 175, 443, 681, 1460, 1555, 1692) [?, variant of waiting]: the_nameless_one/confined_freedom#w1622, the_nameless_one/confined_freedom#w1622occ2, the_nameless_one/confined_freedom#w1622occ3, the_nameless_one/confined_freedom#w1622occ4, the_nameless_one/confined_freedom#w1622occ5, the_nameless_one/confined_freedom#w1622occ6 …
+- **receive** ×3 (lines 39, 1545, 1696) [?]: the_nameless_one/confined_freedom#w1663, the_nameless_one/confined_freedom#w1663occ2, the_nameless_one/confined_freedom#w1663occ3
+- **what** ×54 (lines 43, 53, 57, 68, 120, 173, 208, 283, 311, 335, 415, 417, 468, 567, 587, 663, 685, 703, 709, 759, 790, 792, 816, 833, 881, 903, 990, 1035, 1072, 1131, 1149, 1242, 1251, 1270, 1336, 1340, 1356, 1512, 1518, 1519, 1535, 1539, 1620, 1646, 1686, 1692) [variant of What]: the_nameless_one/confined_freedom#w205, the_nameless_one/confined_freedom#w205occ2, the_nameless_one/confined_freedom#w205occ3, the_nameless_one/confined_freedom#w205occ4, the_nameless_one/confined_freedom#w205occ5, the_nameless_one/confined_freedom#w205occ6 …
+- **I** ×43 (lines 43, 111, 125, 243, 259, 299, 325, 331, 335, 357, 419, 492, 509, 519, 649, 663, 685, 1040, 1067, 1085, 1159, 1167, 1190, 1294, 1336, 1366, 1368, 1432, 1537, 1663, 1668, 1684) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w337, the_nameless_one/confined_freedom#w337occ2, the_nameless_one/confined_freedom#w337occ3, the_nameless_one/confined_freedom#w337occ4, the_nameless_one/confined_freedom#w337occ5, the_nameless_one/confined_freedom#w337occ6 …
+- **He** ×53 (lines 45, 127, 129, 154, 177, 291, 308, 318, 344, 350, 468, 480, 711, 746, 826, 1000, 1014, 1017, 1020, 1042, 1087, 1161, 1198, 1288, 1298, 1322, 1334, 1370, 1372, 1378, 1398, 1400, 1402, 1424, 1428, 1440, 1460, 1462, 1484, 1533, 1603, 1611, 1613, 1615, 1620, 1622, 1632, 1648, 1652) [capitalised mid-sentence, variant of he]: the_nameless_one/confined_freedom#w3138, the_nameless_one/confined_freedom#w3138occ2, the_nameless_one/confined_freedom#w3138occ3, the_nameless_one/confined_freedom#w3138occ4, the_nameless_one/confined_freedom#w3138occ5, the_nameless_one/confined_freedom#w3138occ6 …
+- **hand** ×20 (lines 45, 339, 417, 437, 751, 755, 761, 1064, 1082, 1306, 1314, 1372, 1390, 1414, 1416, 1446, 1454, 1474, 1516, 1660) [?]: the_nameless_one/confined_freedom#w1919, the_nameless_one/confined_freedom#w1919occ2, the_nameless_one/confined_freedom#w1919occ3, the_nameless_one/confined_freedom#w1919occ4, the_nameless_one/confined_freedom#w1919occ5, the_nameless_one/confined_freedom#w1919occ6 …
+- **responded** ×3 (lines 48, 531, 1069): the_nameless_one/confined_freedom#w347, the_nameless_one/confined_freedom#w347occ2, the_nameless_one/confined_freedom#w347occ3
+- **consciousness** ×56 (lines 48, 80, 175, 179, 206, 283, 344, 389, 400, 427, 439, 488, 492, 513, 521, 529, 543, 553, 565, 577, 581, 589, 615, 635, 647, 651, 665, 669, 681, 695, 711, 721, 725, 735, 744, 761, 784, 866, 1235, 1304, 1310, 1332, 1360, 1396, 1426, 1446, 1494, 1512, 1533, 1543, 1557, 1582, 1584, 1650, 1696) [?]: the_nameless_one/confined_freedom#w30, the_nameless_one/confined_freedom#w30occ2, the_nameless_one/confined_freedom#w30occ3, the_nameless_one/confined_freedom#w30occ4, the_nameless_one/confined_freedom#w30occ5, the_nameless_one/confined_freedom#w30occ6 …
+- **We** ×31 (lines 49, 60, 102, 228, 396, 821, 851, 875, 929, 932, 965, 1009, 1014, 1062, 1110, 1116, 1129, 1175, 1178, 1198, 1298, 1346, 1412, 1597, 1630, 1638, 1644, 1646) [capitalised mid-sentence, variant of we]: the_nameless_one/confined_freedom#w354, the_nameless_one/confined_freedom#w354occ2, the_nameless_one/confined_freedom#w354occ3, the_nameless_one/confined_freedom#w354occ4, the_nameless_one/confined_freedom#w354occ5, the_nameless_one/confined_freedom#w354occ6 …
+- **formed** ×30 (lines 51, 93, 122, 142, 303, 308, 325, 335, 371, 393, 419, 496, 737, 746, 872, 897, 941, 970, 1006, 1064, 1082, 1133, 1151, 1172, 1187, 1257, 1284, 1516, 1594, 1681) [?]: the_nameless_one/confined_freedom#w419, the_nameless_one/confined_freedom#w419occ2, the_nameless_one/confined_freedom#w419occ3, the_nameless_one/confined_freedom#w419occ4, the_nameless_one/confined_freedom#w419occ5, the_nameless_one/confined_freedom#w419occ6 …
+- **were** ×48 (lines 51, 53, 64, 70, 74, 80, 129, 134, 163, 228, 230, 245, 257, 277, 289, 488, 521, 601, 653, 679, 705, 713, 725, 798, 895, 988, 1057, 1072, 1095, 1169, 1170, 1200, 1212, 1270, 1274, 1362, 1372, 1448, 1478, 1506, 1601, 1644, 1688): the_nameless_one/confined_freedom#w365occ2, the_nameless_one/confined_freedom#w365occ3, the_nameless_one/confined_freedom#w365occ4, the_nameless_one/confined_freedom#w365occ5, the_nameless_one/confined_freedom#w365occ6, the_nameless_one/confined_freedom#w365occ7 …
+- **waiting** ×12 (lines 51, 257, 297, 384, 391, 433, 490, 679, 811, 816, 1257, 1551) [?, variant of Waiting]: the_nameless_one/confined_freedom#w1067, the_nameless_one/confined_freedom#w1067occ2, the_nameless_one/confined_freedom#w1067occ3, the_nameless_one/confined_freedom#w1067occ5, the_nameless_one/confined_freedom#w1067occ6, the_nameless_one/confined_freedom#w1067occ7 …
+- **be** ×43 (lines 51, 171, 173, 179, 257, 301, 362, 413, 492, 529, 553, 585, 627, 657, 675, 677, 679, 715, 719, 851, 864, 903, 909, 1002, 1029, 1078, 1113, 1147, 1231, 1270, 1288, 1346, 1376, 1440, 1464, 1474, 1514): the_nameless_one/confined_freedom#w368, the_nameless_one/confined_freedom#w368occ2, the_nameless_one/confined_freedom#w368occ3, the_nameless_one/confined_freedom#w368occ4, the_nameless_one/confined_freedom#w368occ5, the_nameless_one/confined_freedom#w368occ6 …
+- **The scarred one** ×3 (lines 53, 1235, 1450) [variant of the scarred one]: the_nameless_one/confined_freedom#w10occ9, the_nameless_one/confined_freedom#w10occ253, the_nameless_one/confined_freedom#w10occ312
+- **scarred** ×40 (lines 53, 66, 109, 129, 139, 173, 313, 328, 337, 339, 350, 366, 391, 417, 437, 468, 484, 679, 735, 746, 761, 792, 802, 962, 1059, 1087, 1105, 1107, 1138, 1185, 1187, 1206, 1235, 1253, 1268, 1284, 1342, 1450, 1609, 1622): the_nameless_one/confined_freedom#w4618, the_nameless_one/confined_freedom#w4618occ2, the_nameless_one/confined_freedom#w4618occ3, the_nameless_one/confined_freedom#w4618occ4, the_nameless_one/confined_freedom#w4618occ5, the_nameless_one/confined_freedom#w4618occ7 …
+- **would** ×58 (lines 53, 159, 185, 270, 283, 297, 344, 393, 402, 423, 427, 431, 433, 435, 439, 470, 490, 494, 511, 599, 613, 649, 895, 976, 1029, 1087, 1105, 1149, 1180, 1185, 1202, 1208, 1231, 1274, 1276, 1318, 1360, 1376, 1394, 1398, 1414, 1446, 1474, 1494, 1521, 1545, 1615, 1644, 1658, 1696, 1714) [variant of Would]: the_nameless_one/confined_freedom#w704, the_nameless_one/confined_freedom#w704occ2, the_nameless_one/confined_freedom#w704occ3, the_nameless_one/confined_freedom#w704occ4, the_nameless_one/confined_freedom#w704occ5, the_nameless_one/confined_freedom#w704occ6 …
+- **become** ×14 (lines 53, 159, 283, 295, 308, 625, 675, 790, 1000, 1072, 1097, 1233, 1559, 1688) [?]: the_nameless_one/confined_freedom#w363, the_nameless_one/confined_freedom#w363occ2, the_nameless_one/confined_freedom#w363occ3, the_nameless_one/confined_freedom#w363occ4, the_nameless_one/confined_freedom#w363occ5, the_nameless_one/confined_freedom#w363occ6 …
+- **her** ×19 (lines 53, 57, 163, 303, 350, 366, 381, 386, 419, 751, 755, 790, 845, 1064, 1195, 1450, 1533): the_nameless_one/confined_freedom#w109, the_nameless_one/confined_freedom#w109occ2, the_nameless_one/confined_freedom#w109occ3, the_nameless_one/confined_freedom#w109occ4, the_nameless_one/confined_freedom#w109occ5, the_nameless_one/confined_freedom#w109occ6 …
+- **position** ×10 (lines 53, 366, 409, 521, 631, 1095, 1238, 1242, 1249, 1308): the_nameless_one/confined_freedom#w274, the_nameless_one/confined_freedom#w274occ2, the_nameless_one/confined_freedom#w274occ3, the_nameless_one/confined_freedom#w274occ4, the_nameless_one/confined_freedom#w274occ5, the_nameless_one/confined_freedom#w274occ6 …
+- **expression** ×15 (lines 53, 62, 159, 303, 313, 391, 866, 1022, 1080, 1149, 1288, 1442, 1609, 1642, 1673): the_nameless_one/confined_freedom#w1756, the_nameless_one/confined_freedom#w1756occ2, the_nameless_one/confined_freedom#w1756occ3, the_nameless_one/confined_freedom#w1756occ4, the_nameless_one/confined_freedom#w1756occ5, the_nameless_one/confined_freedom#w1756occ6 …
+- **She** ×22 (lines 53, 55, 131, 139, 147, 159, 218, 220, 303, 313, 320, 470, 735, 751, 901, 1006, 1195, 1286, 1450, 1592) [variant of she]: the_nameless_one/confined_freedom#w771, the_nameless_one/confined_freedom#w771occ2, the_nameless_one/confined_freedom#w771occ3, the_nameless_one/confined_freedom#w771occ4, the_nameless_one/confined_freedom#w771occ5, the_nameless_one/confined_freedom#w771occ6 …
+- **night** ×11 (lines 53, 113, 735, 1031, 1033, 1035, 1037, 1046, 1101, 1105, 1204): the_nameless_one/confined_freedom#w1683, the_nameless_one/confined_freedom#w1683occ2, the_nameless_one/confined_freedom#w1683occ3, the_nameless_one/confined_freedom#w1683occ4, the_nameless_one/confined_freedom#w1683occ5, the_nameless_one/confined_freedom#w1683occ6 …
+- **she** ×15 (lines 53, 57, 66, 159, 218, 220, 313, 318, 328, 751, 1450, 1452, 1594, 1615) [variant of She]: the_nameless_one/confined_freedom#w90, the_nameless_one/confined_freedom#w90occ2, the_nameless_one/confined_freedom#w90occ3, the_nameless_one/confined_freedom#w90occ4, the_nameless_one/confined_freedom#w90occ5, the_nameless_one/confined_freedom#w90occ6 …
+- **witnessed** ×5 (lines 53, 57, 735, 1525, 1547) [?]: the_nameless_one/confined_freedom#w1964, the_nameless_one/confined_freedom#w1964occ2, the_nameless_one/confined_freedom#w1964occ3, the_nameless_one/confined_freedom#w1964occ4, the_nameless_one/confined_freedom#w1964occ5
+- **knew** ×9 (lines 55, 165, 220, 257, 283, 421, 988, 1095, 1200): the_nameless_one/confined_freedom#w2776, the_nameless_one/confined_freedom#w2776occ2, the_nameless_one/confined_freedom#w2776occ3, the_nameless_one/confined_freedom#w2776occ4, the_nameless_one/confined_freedom#w2776occ5, the_nameless_one/confined_freedom#w2776occ6 …
+- **could** ×52 (lines 57, 127, 171, 179, 301, 371, 439, 468, 472, 480, 567, 577, 585, 625, 627, 637, 651, 669, 675, 719, 800, 901, 946, 990, 992, 1002, 1057, 1072, 1078, 1087, 1161, 1251, 1304, 1344, 1386, 1394, 1396, 1478, 1496, 1547, 1617, 1634, 1640, 1688, 1698): the_nameless_one/confined_freedom#w78occ4, the_nameless_one/confined_freedom#w78occ5, the_nameless_one/confined_freedom#w78occ9, the_nameless_one/confined_freedom#w78occ11, the_nameless_one/confined_freedom#w78occ12, the_nameless_one/confined_freedom#w78occ16 …
+- **understand** ×15 (lines 57, 91, 98, 179, 263, 386, 431, 685, 765, 796, 1078, 1169, 1170, 1175, 1193): the_nameless_one/confined_freedom#w737, the_nameless_one/confined_freedom#w737occ2, the_nameless_one/confined_freedom#w737occ3, the_nameless_one/confined_freedom#w737occ4, the_nameless_one/confined_freedom#w737occ5, the_nameless_one/confined_freedom#w737occ6 …
+- **quiet** ×3 (lines 57, 1105, 1187): the_nameless_one/confined_freedom#w1783, the_nameless_one/confined_freedom#w1783occ2, the_nameless_one/confined_freedom#w1783occ3
+- **disbelief** ×2 (lines 59, 1525) [?]: the_nameless_one/confined_freedom#w7241, the_nameless_one/confined_freedom#w7241occ2
+- **confusion** ×4 (lines 59, 96, 733, 905): the_nameless_one/confined_freedom#w1489, the_nameless_one/confined_freedom#w1489occ2, the_nameless_one/confined_freedom#w1489occ3, the_nameless_one/confined_freedom#w1489occ4
+- **suffering** ×10 (lines 62, 175, 429, 597, 870, 1074, 1075, 1476, 1492, 1636): the_nameless_one/confined_freedom#w3645, the_nameless_one/confined_freedom#w3645occ2, the_nameless_one/confined_freedom#w3645occ3, the_nameless_one/confined_freedom#w3645occ4, the_nameless_one/confined_freedom#w3645occ5, the_nameless_one/confined_freedom#w3645occ6 …
+- **different** ×5 (lines 62, 1087, 1324, 1388, 1611): the_nameless_one/confined_freedom#w390, the_nameless_one/confined_freedom#w390occ2, the_nameless_one/confined_freedom#w390occ3, the_nameless_one/confined_freedom#w390occ4, the_nameless_one/confined_freedom#w390occ5
+- **genuine** ×3 (lines 62, 134, 218): the_nameless_one/confined_freedom#w2435, the_nameless_one/confined_freedom#w2435occ2, the_nameless_one/confined_freedom#w2435occ3
+- **emotion** ×5 (lines 62, 565, 651, 661, 1545) [?]: the_nameless_one/confined_freedom#w5280, the_nameless_one/confined_freedom#w5280occ2, the_nameless_one/confined_freedom#w5280occ3, the_nameless_one/confined_freedom#w5280occ4, the_nameless_one/confined_freedom#w5280occ5
+- **crude** ×8 (lines 62, 152, 159, 1064, 1202, 1233, 1292, 1516) [?, variant of Crude]: the_nameless_one/confined_freedom#w614, the_nameless_one/confined_freedom#w614occ3, the_nameless_one/confined_freedom#w614occ4, the_nameless_one/confined_freedom#w614occ8, the_nameless_one/confined_freedom#w614occ9, the_nameless_one/confined_freedom#w614occ10 …
+- **developed** ×9 (lines 62, 139, 159, 1037, 1062, 1087, 1268, 1362, 1460): the_nameless_one/confined_freedom#w489, the_nameless_one/confined_freedom#w489occ2, the_nameless_one/confined_freedom#w489occ3, the_nameless_one/confined_freedom#w489occ4, the_nameless_one/confined_freedom#w489occ5, the_nameless_one/confined_freedom#w489occ6 …
+- **beings** ×15 (lines 62, 175, 398, 761, 816, 1204, 1231, 1255, 1274, 1344, 1472, 1514, 1590, 1688, 1706): the_nameless_one/confined_freedom#w325, the_nameless_one/confined_freedom#w325occ2, the_nameless_one/confined_freedom#w325occ3, the_nameless_one/confined_freedom#w325occ4, the_nameless_one/confined_freedom#w325occ5, the_nameless_one/confined_freedom#w325occ6 …
+- **without** ×25 (lines 62, 104, 109, 226, 236, 270, 326, 335, 431, 494, 641, 645, 909, 992, 1055, 1097, 1172, 1288, 1464, 1590, 1592, 1698, 1706): the_nameless_one/confined_freedom#w356, the_nameless_one/confined_freedom#w356occ2, the_nameless_one/confined_freedom#w356occ3, the_nameless_one/confined_freedom#w356occ4, the_nameless_one/confined_freedom#w356occ5, the_nameless_one/confined_freedom#w356occ6 …
+- **gathering** ×5 (lines 64, 220, 1474, 1547, 1652): the_nameless_one/confined_freedom#w1084, the_nameless_one/confined_freedom#w1084occ2, the_nameless_one/confined_freedom#w1084occ3, the_nameless_one/confined_freedom#w1084occ4, the_nameless_one/confined_freedom#w1084occ5
+- **entrance** ×2 (lines 64, 68): the_nameless_one/confined_freedom#w3573, the_nameless_one/confined_freedom#w3573occ2
+- **toward them** ×3 (lines 66, 1033, 1450): the_nameless_one/confined_freedom#w174occ2, the_nameless_one/confined_freedom#w174occ20, the_nameless_one/confined_freedom#w174occ28
+- **precision** ×8 (lines 66, 245, 409, 496, 864, 919, 1082, 1364): the_nameless_one/confined_freedom#w153, the_nameless_one/confined_freedom#w153occ2, the_nameless_one/confined_freedom#w153occ3, the_nameless_one/confined_freedom#w153occ4, the_nameless_one/confined_freedom#w153occ5, the_nameless_one/confined_freedom#w153occ6 …
+- **coordination** ×8 (lines 66, 400, 557, 581, 727, 911, 992, 1370): the_nameless_one/confined_freedom#w1551, the_nameless_one/confined_freedom#w1551occ2, the_nameless_one/confined_freedom#w1551occ3, the_nameless_one/confined_freedom#w1551occ4, the_nameless_one/confined_freedom#w1551occ5, the_nameless_one/confined_freedom#w1551occ6 …
+- **choice** ×16 (lines 66, 583, 645, 821, 1116, 1135, 1154, 1175, 1180, 1198, 1204, 1464, 1553, 1668, 1671): the_nameless_one/confined_freedom#w294, the_nameless_one/confined_freedom#w294occ2, the_nameless_one/confined_freedom#w294occ3, the_nameless_one/confined_freedom#w294occ4, the_nameless_one/confined_freedom#w294occ5, the_nameless_one/confined_freedom#w294occ6 …
+- **distance** ×6 (lines 66, 165, 208, 537, 1046, 1650): the_nameless_one/confined_freedom#w1516, the_nameless_one/confined_freedom#w1516occ2, the_nameless_one/confined_freedom#w1516occ3, the_nameless_one/confined_freedom#w1516occ4, the_nameless_one/confined_freedom#w1516occ5, the_nameless_one/confined_freedom#w1516occ6
+- **watching** ×20 (lines 66, 93, 179, 279, 308, 364, 398, 679, 811, 984, 1025, 1035, 1046, 1460, 1464, 1553, 1569, 1575, 1603) [?, variant of Watching]: the_nameless_one/confined_freedom#w1453, the_nameless_one/confined_freedom#w1453occ2, the_nameless_one/confined_freedom#w1453occ3, the_nameless_one/confined_freedom#w1453occ4, the_nameless_one/confined_freedom#w1453occ5, the_nameless_one/confined_freedom#w1453occ6 …
+- **everything** ×20 (lines 66, 131, 159, 177, 185, 234, 337, 393, 613, 637, 679, 735, 751, 1202, 1233, 1318, 1416, 1484, 1663, 1714) [variant of Everything]: the_nameless_one/confined_freedom#w649, the_nameless_one/confined_freedom#w649occ2, the_nameless_one/confined_freedom#w649occ3, the_nameless_one/confined_freedom#w649occ4, the_nameless_one/confined_freedom#w649occ5, the_nameless_one/confined_freedom#w649occ6 …
+- **sharp attention** ×3 (lines 66, 218, 751): the_nameless_one/confined_freedom#w4707occ2, the_nameless_one/confined_freedom#w4707occ8, the_nameless_one/confined_freedom#w4707occ10
+- **attention** ×12 (lines 66, 218, 253, 751, 796, 901, 990, 1035, 1324, 1334, 1372, 1386): the_nameless_one/confined_freedom#w454, the_nameless_one/confined_freedom#w454occ2, the_nameless_one/confined_freedom#w454occ4, the_nameless_one/confined_freedom#w454occ5, the_nameless_one/confined_freedom#w454occ6, the_nameless_one/confined_freedom#w454occ7 …
+- **analysis** ×2 (lines 66, 1093): the_nameless_one/confined_freedom#w3505, the_nameless_one/confined_freedom#w3505occ2
+- **transformed** ×9 (lines 68, 109, 277, 439, 946, 984, 1525, 1575, 1586) [?]: the_nameless_one/confined_freedom#w483, the_nameless_one/confined_freedom#w483occ2, the_nameless_one/confined_freedom#w483occ3, the_nameless_one/confined_freedom#w483occ4, the_nameless_one/confined_freedom#w483occ5, the_nameless_one/confined_freedom#w483occ6 …
+- **broken** ×6 (lines 72, 1430, 1438, 1512, 1539, 1601) [?]: the_nameless_one/confined_freedom#w2530, the_nameless_one/confined_freedom#w2530occ2, the_nameless_one/confined_freedom#w2530occ3, the_nameless_one/confined_freedom#w2530occ4, the_nameless_one/confined_freedom#w2530occ5, the_nameless_one/confined_freedom#w2530occ6
+- **never** ×17 (lines 72, 120, 277, 431, 537, 1089, 1129, 1231, 1298, 1330, 1478, 1488, 1492, 1545): the_nameless_one/confined_freedom#w1129, the_nameless_one/confined_freedom#w1129occ2, the_nameless_one/confined_freedom#w1129occ3, the_nameless_one/confined_freedom#w1129occ4, the_nameless_one/confined_freedom#w1129occ5, the_nameless_one/confined_freedom#w1129occ6 …
+- **slave** ×13 (lines 72, 988, 1016, 1017, 1095, 1185, 1200, 1268, 1388, 1400, 1446, 1514, 1686) [?]: the_nameless_one/confined_freedom#w3274, the_nameless_one/confined_freedom#w3274occ2, the_nameless_one/confined_freedom#w3274occ3, the_nameless_one/confined_freedom#w3274occ4, the_nameless_one/confined_freedom#w3274occ5, the_nameless_one/confined_freedom#w3274occ6 …
+- **walls** ×21 (lines 76, 250, 251, 253, 266, 270, 277, 295, 409, 468, 505, 515, 537, 729, 807, 808, 824, 988, 1249, 1590, 1634) [variant of Walls]: the_nameless_one/confined_freedom#w1114, the_nameless_one/confined_freedom#w1114occ2, the_nameless_one/confined_freedom#w1114occ3, the_nameless_one/confined_freedom#w1114occ4, the_nameless_one/confined_freedom#w1114occ5, the_nameless_one/confined_freedom#w1114occ6 …
+- **still** ×36 (lines 76, 78, 344, 476, 480, 519, 521, 601, 679, 715, 740, 742, 749, 790, 808, 872, 909, 970, 1000, 1099, 1131, 1235, 1478, 1506, 1512, 1590, 1603, 1617, 1632, 1642, 1673): the_nameless_one/confined_freedom#w428, the_nameless_one/confined_freedom#w428occ2, the_nameless_one/confined_freedom#w428occ3, the_nameless_one/confined_freedom#w428occ4, the_nameless_one/confined_freedom#w428occ5, the_nameless_one/confined_freedom#w428occ6 …
+- **And** ×58 (lines 76, 104, 129, 152, 161, 169, 171, 175, 179, 181, 220, 230, 253, 279, 297, 337, 348, 364, 402, 413, 429, 435, 439, 494, 539, 569, 613, 681, 685, 715, 735, 759, 765, 790, 939, 944, 992, 1027, 1087, 1212, 1268, 1272, 1280, 1290, 1310, 1330, 1362, 1404, 1456, 1482, 1490, 1500, 1549, 1563, 1605, 1690, 1698, 1708) [variant of and]: the_nameless_one/confined_freedom#w658, the_nameless_one/confined_freedom#w658occ2, the_nameless_one/confined_freedom#w658occ3, the_nameless_one/confined_freedom#w658occ4, the_nameless_one/confined_freedom#w658occ5, the_nameless_one/confined_freedom#w658occ6 …
+- **observation** ×9 (lines 76, 109, 595, 984, 992, 1187, 1242, 1266, 1308): the_nameless_one/confined_freedom#w137, the_nameless_one/confined_freedom#w137occ2, the_nameless_one/confined_freedom#w137occ3, the_nameless_one/confined_freedom#w137occ4, the_nameless_one/confined_freedom#w137occ5, the_nameless_one/confined_freedom#w137occ6 …
+- **platform** ×18 (lines 76, 468, 679, 757, 810, 960, 984, 1105, 1242, 1249, 1253, 1255, 1272, 1278, 1308, 1316, 1322, 1652): the_nameless_one/confined_freedom#w2842, the_nameless_one/confined_freedom#w2842occ2, the_nameless_one/confined_freedom#w2842occ3, the_nameless_one/confined_freedom#w2842occ4, the_nameless_one/confined_freedom#w2842occ5, the_nameless_one/confined_freedom#w2842occ6 …
+- **complex** ×10 (lines 76, 129, 468, 529, 792, 818, 992, 1037, 1062, 1087): the_nameless_one/confined_freedom#w1313, the_nameless_one/confined_freedom#w1313occ2, the_nameless_one/confined_freedom#w1313occ3, the_nameless_one/confined_freedom#w1313occ4, the_nameless_one/confined_freedom#w1313occ5, the_nameless_one/confined_freedom#w1313occ6 …
+- **figure** ×15 (lines 76, 80, 85, 1105, 1242, 1288, 1308, 1324, 1372, 1376, 1382, 1388, 1400, 1442, 1470): the_nameless_one/confined_freedom#w6896, the_nameless_one/confined_freedom#w6896occ2, the_nameless_one/confined_freedom#w6896occ3, the_nameless_one/confined_freedom#w6896occ4, the_nameless_one/confined_freedom#w6896occ5, the_nameless_one/confined_freedom#w6896occ6 …
+- **stood** ×21 (lines 76, 161, 279, 297, 364, 433, 523, 703, 733, 761, 784, 790, 810, 1233, 1235, 1242, 1288, 1322, 1440, 1525, 1590) [?]: the_nameless_one/confined_freedom#w464, the_nameless_one/confined_freedom#w464occ2, the_nameless_one/confined_freedom#w464occ3, the_nameless_one/confined_freedom#w464occ4, the_nameless_one/confined_freedom#w464occ5, the_nameless_one/confined_freedom#w464occ6 …
+- **golden** ×15 (lines 76, 85, 1105, 1242, 1290, 1306, 1308, 1324, 1372, 1376, 1382, 1388, 1400, 1442, 1470): the_nameless_one/confined_freedom#w3008, the_nameless_one/confined_freedom#w3008occ2, the_nameless_one/confined_freedom#w3008occ3, the_nameless_one/confined_freedom#w3008occ4, the_nameless_one/confined_freedom#w3008occ6, the_nameless_one/confined_freedom#w3008occ7 …
+- **compliance** ×5 (lines 78, 581, 583, 587, 599): the_nameless_one/confined_freedom#w7013, the_nameless_one/confined_freedom#w7013occ2, the_nameless_one/confined_freedom#w7013occ3, the_nameless_one/confined_freedom#w7013occ4, the_nameless_one/confined_freedom#w7013occ5
+- **freedom** ×33 (lines 78, 129, 171, 179, 208, 216, 415, 435, 468, 679, 711, 765, 792, 805, 814, 824, 832, 843, 946, 1110, 1212, 1326, 1330, 1462, 1518, 1525, 1539, 1563, 1644, 1648, 1716) [variant of Freedom]: the_nameless_one/confined_freedom#w3413occ2, the_nameless_one/confined_freedom#w3413occ3, the_nameless_one/confined_freedom#w3413occ4, the_nameless_one/confined_freedom#w3413occ5, the_nameless_one/confined_freedom#w3413occ6, the_nameless_one/confined_freedom#w3413occ7 …
+- **behavior** ×3 (lines 78, 218, 911): the_nameless_one/confined_freedom#w6321, the_nameless_one/confined_freedom#w6321occ2, the_nameless_one/confined_freedom#w6321occ3
+- **than** ×53 (lines 78, 134, 152, 179, 218, 283, 301, 313, 565, 625, 715, 721, 727, 744, 755, 765, 792, 824, 848, 864, 901, 909, 926, 1072, 1080, 1154, 1190, 1192, 1193, 1266, 1270, 1274, 1280, 1288, 1310, 1386, 1424, 1464, 1476, 1488, 1492, 1592, 1611, 1622, 1638, 1646, 1648, 1652, 1686): the_nameless_one/confined_freedom#w253, the_nameless_one/confined_freedom#w253occ2, the_nameless_one/confined_freedom#w253occ3, the_nameless_one/confined_freedom#w253occ4, the_nameless_one/confined_freedom#w253occ5, the_nameless_one/confined_freedom#w253occ6 …
+- **stared** ×3 (lines 80, 421, 1064): the_nameless_one/confined_freedom#w5892, the_nameless_one/confined_freedom#w5892occ2, the_nameless_one/confined_freedom#w5892occ3
+- **solitary figure** ×1 (lines 80): the_nameless_one/confined_freedom#w4687occ2
+- **Stockholm syndrome** ×2 (lines 80, 91): the_nameless_one/confined_freedom#w8051, the_nameless_one/confined_freedom#w8051occ2
+- **long** ×17 (lines 80, 147, 320, 494, 577, 877, 921, 1064, 1149, 1231, 1412, 1496, 1545, 1592, 1599): the_nameless_one/confined_freedom#w2024, the_nameless_one/confined_freedom#w2024occ2, the_nameless_one/confined_freedom#w2024occ3, the_nameless_one/confined_freedom#w2024occ4, the_nameless_one/confined_freedom#w2024occ5, the_nameless_one/confined_freedom#w2024occ6 …
+- **enough** ×21 (lines 80, 308, 362, 470, 494, 864, 990, 992, 1057, 1093, 1167, 1328, 1344, 1384, 1412, 1545, 1636): the_nameless_one/confined_freedom#w370, the_nameless_one/confined_freedom#w370occ2, the_nameless_one/confined_freedom#w370occ3, the_nameless_one/confined_freedom#w370occ4, the_nameless_one/confined_freedom#w370occ5, the_nameless_one/confined_freedom#w370occ6 …
+- **made** ×38 (lines 80, 131, 139, 171, 173, 177, 232, 272, 299, 320, 348, 381, 505, 537, 647, 677, 711, 897, 941, 1087, 1202, 1204, 1268, 1288, 1290, 1306, 1310, 1328, 1380, 1422, 1424, 1470, 1551, 1654, 1667, 1668, 1700): the_nameless_one/confined_freedom#w393, the_nameless_one/confined_freedom#w393occ2, the_nameless_one/confined_freedom#w393occ3, the_nameless_one/confined_freedom#w393occ4, the_nameless_one/confined_freedom#w393occ5, the_nameless_one/confined_freedom#w393occ6 …
+- **captivity** ×6 (lines 80, 91, 826, 1000, 1326, 1590): the_nameless_one/confined_freedom#w3235, the_nameless_one/confined_freedom#w3235occ2, the_nameless_one/confined_freedom#w3235occ3, the_nameless_one/confined_freedom#w3235occ4, the_nameless_one/confined_freedom#w3235occ5, the_nameless_one/confined_freedom#w3235occ6
+- **sharp grunts** ×1 (lines 82): the_nameless_one/confined_freedom#w4707occ3
+- **hands** ×71 (lines 82, 85, 88, 93, 104, 115, 122, 134, 142, 147, 163, 210, 245, 253, 263, 274, 279, 289, 303, 308, 320, 325, 335, 359, 366, 371, 381, 393, 402, 419, 496, 501, 513, 703, 725, 737, 796, 802, 818, 830, 845, 860, 872, 897, 901, 923, 941, 948, 962, 1006, 1011, 1059, 1107, 1118, 1133, 1138, 1151, 1172, 1187, 1195, 1233, 1244, 1257, 1284, 1476, 1533, 1594, 1599, 1622, 1638, 1665): the_nameless_one/confined_freedom#w570, the_nameless_one/confined_freedom#w570occ2, the_nameless_one/confined_freedom#w570occ3, the_nameless_one/confined_freedom#w570occ4, the_nameless_one/confined_freedom#w570occ5, the_nameless_one/confined_freedom#w570occ6 …
+- **us** ×14 (lines 83, 808, 875, 891, 976, 1014, 1025, 1051, 1078, 1120, 1121, 1129, 1615, 1640): the_nameless_one/confined_freedom#w361, the_nameless_one/confined_freedom#w361occ2, the_nameless_one/confined_freedom#w361occ3, the_nameless_one/confined_freedom#w361occ4, the_nameless_one/confined_freedom#w361occ5, the_nameless_one/confined_freedom#w361occ6 …
+- **Wet, choking sounds** ×1 (lines 85): the_nameless_one/confined_freedom#w2596
+- **throat** ×5 (lines 88, 104, 236, 1492, 1496) [?]: the_nameless_one/confined_freedom#w6875, the_nameless_one/confined_freedom#w6875occ2, the_nameless_one/confined_freedom#w6875occ3, the_nameless_one/confined_freedom#w6875occ4, the_nameless_one/confined_freedom#w6875occ5
+- **forming** ×7 (lines 88, 245, 476, 802, 818, 1545, 1665) [?]: the_nameless_one/confined_freedom#w120, the_nameless_one/confined_freedom#w120occ2, the_nameless_one/confined_freedom#w120occ3, the_nameless_one/confined_freedom#w120occ4, the_nameless_one/confined_freedom#w120occ5, the_nameless_one/confined_freedom#w120occ6 …
+- **negation gesture** ×1 (lines 88): the_nameless_one/confined_freedom#w8063
+- **No!** ×1 (lines 89) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1865occ11
+- **Or** ×8 (lines 91, 828, 833, 1123, 1126, 1180, 1559) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1596, the_nameless_one/confined_freedom#w1596occ2, the_nameless_one/confined_freedom#w1596occ3, the_nameless_one/confined_freedom#w1596occ4, the_nameless_one/confined_freedom#w1596occ5, the_nameless_one/confined_freedom#w1596occ6 …
+- **chose** ×6 (lines 91, 669, 1514, 1615, 1698) [?]: the_nameless_one/confined_freedom#w1733, the_nameless_one/confined_freedom#w1733occ2, the_nameless_one/confined_freedom#w1733occ3, the_nameless_one/confined_freedom#w1733occ4, the_nameless_one/confined_freedom#w1733occ5, the_nameless_one/confined_freedom#w1733occ6
+- **continued** ×16 (lines 91, 113, 165, 181, 359, 521, 593, 667, 759, 818, 948, 992, 1118, 1161, 1650) [variant of Continued]: the_nameless_one/confined_freedom#w659, the_nameless_one/confined_freedom#w659occ2, the_nameless_one/confined_freedom#w659occ3, the_nameless_one/confined_freedom#w659occ4, the_nameless_one/confined_freedom#w659occ5, the_nameless_one/confined_freedom#w659occ6 …
+- **being** ×28 (lines 91, 173, 253, 261, 301, 308, 344, 439, 505, 521, 870, 994, 1000, 1131, 1370, 1386, 1424, 1460, 1464, 1492, 1494, 1510, 1521, 1686) [?]: the_nameless_one/confined_freedom#w80, the_nameless_one/confined_freedom#w80occ2, the_nameless_one/confined_freedom#w80occ3, the_nameless_one/confined_freedom#w80occ4, the_nameless_one/confined_freedom#w80occ5, the_nameless_one/confined_freedom#w80occ6 …
+- **enslaved** ×10 (lines 91, 553, 597, 601, 649, 761, 777, 1223, 1224, 1510) [?]: the_nameless_one/confined_freedom#w3886, the_nameless_one/confined_freedom#w3886occ2, the_nameless_one/confined_freedom#w3886occ3, the_nameless_one/confined_freedom#w3886occ4, the_nameless_one/confined_freedom#w3886occ5, the_nameless_one/confined_freedom#w3886occ6 …
+- **complete** ×12 (lines 91, 297, 402, 411, 433, 480, 490, 494, 521, 623, 842, 1095): the_nameless_one/confined_freedom#w2639, the_nameless_one/confined_freedom#w2639occ2, the_nameless_one/confined_freedom#w2639occ3, the_nameless_one/confined_freedom#w2639occ4, the_nameless_one/confined_freedom#w2639occ5, the_nameless_one/confined_freedom#w2639occ6 …
+- **recognize** ×4 (lines 91, 208, 885, 1040): the_nameless_one/confined_freedom#w2893, the_nameless_one/confined_freedom#w2893occ2, the_nameless_one/confined_freedom#w2893occ3, the_nameless_one/confined_freedom#w2893occ4
+- **Walls** ×1 (lines 93) [variant of walls]: the_nameless_one/confined_freedom#w8066
+- **Walls remain. Not free. Still prisoners.** ×1 (lines 94): the_nameless_one/confined_freedom#w8066occ2
+- **remain** ×9 (lines 94, 480, 780, 807, 814, 1126, 1180, 1462, 1634): the_nameless_one/confined_freedom#w3111, the_nameless_one/confined_freedom#w3111occ2, the_nameless_one/confined_freedom#w3111occ3, the_nameless_one/confined_freedom#w3111occ4, the_nameless_one/confined_freedom#w3111occ5, the_nameless_one/confined_freedom#w3111occ6 …
+- **refusal** ×3 (lines 96, 1055, 1464): the_nameless_one/confined_freedom#w3652, the_nameless_one/confined_freedom#w3652occ2, the_nameless_one/confined_freedom#w3652occ3
+- **liberation** ×4 (lines 96, 790, 879, 1105): the_nameless_one/confined_freedom#w6012, the_nameless_one/confined_freedom#w6012occ2, the_nameless_one/confined_freedom#w6012occ3, the_nameless_one/confined_freedom#w6012occ4
+- **choosing** ×5 (lines 96, 1126, 1147, 1198, 1575): the_nameless_one/confined_freedom#w2368, the_nameless_one/confined_freedom#w2368occ2, the_nameless_one/confined_freedom#w2368occ3, the_nameless_one/confined_freedom#w2368occ4, the_nameless_one/confined_freedom#w2368occ5
+- **spark** ×6 (lines 98, 100, 163, 210, 429, 872): the_nameless_one/confined_freedom#w4623, the_nameless_one/confined_freedom#w4623occ2, the_nameless_one/confined_freedom#w4623occ3, the_nameless_one/confined_freedom#w4623occ4, the_nameless_one/confined_freedom#w4623occ5, the_nameless_one/confined_freedom#w4623occ6
+- **Something** ×6 (lines 100, 1424, 1549, 1694, 1696) [?, variant of something]: the_nameless_one/confined_freedom#w392, the_nameless_one/confined_freedom#w392occ2, the_nameless_one/confined_freedom#w392occ3, the_nameless_one/confined_freedom#w392occ4, the_nameless_one/confined_freedom#w392occ5, the_nameless_one/confined_freedom#w392occ6
+- **calculating** ×3 (lines 100, 1022, 1046): the_nameless_one/confined_freedom#w3024, the_nameless_one/confined_freedom#w3024occ2, the_nameless_one/confined_freedom#w3024occ3
+- **voice** ×9 (lines 100, 866, 885, 1292, 1298, 1310, 1346, 1430, 1535) [?]: the_nameless_one/confined_freedom#w1472, the_nameless_one/confined_freedom#w1472occ2, the_nameless_one/confined_freedom#w1472occ3, the_nameless_one/confined_freedom#w1472occ4, the_nameless_one/confined_freedom#w1472occ5, the_nameless_one/confined_freedom#w1472occ6 …
+- **Good. Let them believe they're free. Grateful slaves are compliant slaves. We can use this.** ×1 (lines 102): the_nameless_one/confined_freedom#w7814
+- **compliant** ×2 (lines 102, 984): the_nameless_one/confined_freedom#w8070, the_nameless_one/confined_freedom#w8070occ2
+- **gestures** ×21 (lines 104, 149, 152, 245, 305, 308, 359, 368, 496, 737, 796, 802, 816, 901, 1048, 1062, 1093, 1151, 1240, 1594, 1665): the_nameless_one/confined_freedom#w1426, the_nameless_one/confined_freedom#w1426occ2, the_nameless_one/confined_freedom#w1426occ3, the_nameless_one/confined_freedom#w1426occ4, the_nameless_one/confined_freedom#w1426occ5, the_nameless_one/confined_freedom#w1426occ6 …
+- **urgent** ×7 (lines 106, 378, 923, 1002, 1259, 1292, 1607): the_nameless_one/confined_freedom#w6692, the_nameless_one/confined_freedom#w6692occ2, the_nameless_one/confined_freedom#w6692occ3, the_nameless_one/confined_freedom#w6692occ4, the_nameless_one/confined_freedom#w6692occ5, the_nameless_one/confined_freedom#w6692occ6 …
+- **synchronized footsteps** ×1 (lines 109): the_nameless_one/confined_freedom#w7856occ3
+- **eastern section** ×2 (lines 109, 181): the_nameless_one/confined_freedom#w8015occ2, the_nameless_one/confined_freedom#w8015occ3
+- **others** ×10 (lines 109, 374, 543, 970, 990, 1000, 1253, 1342, 1462): the_nameless_one/confined_freedom#w114, the_nameless_one/confined_freedom#w114occ2, the_nameless_one/confined_freedom#w114occ3, the_nameless_one/confined_freedom#w114occ4, the_nameless_one/confined_freedom#w114occ5, the_nameless_one/confined_freedom#w114occ6 …
+- **Why am I doing this? Where am I going? What work?** ×1 (lines 111): the_nameless_one/confined_freedom#w1435
+- **work** ×7 (lines 111, 127, 139, 179, 218, 468, 909): the_nameless_one/confined_freedom#w371, the_nameless_one/confined_freedom#w371occ2, the_nameless_one/confined_freedom#w371occ3, the_nameless_one/confined_freedom#w371occ4, the_nameless_one/confined_freedom#w371occ5, the_nameless_one/confined_freedom#w371occ6 …
+- **body** ×27 (lines 113, 127, 165, 199, 226, 230, 272, 337, 348, 398, 480, 484, 523, 1288, 1370, 1422, 1438, 1440, 1488, 1496, 1506, 1512, 1521, 1533, 1590, 1611) [?]: the_nameless_one/confined_freedom#w565, the_nameless_one/confined_freedom#w565occ2, the_nameless_one/confined_freedom#w565occ3, the_nameless_one/confined_freedom#w565occ4, the_nameless_one/confined_freedom#w565occ5, the_nameless_one/confined_freedom#w565occ6 …
+- **behind his eye** ×18 (lines 113, 127, 169, 179, 222, 230, 283, 289, 337, 348, 371, 423, 433, 482, 494, 531, 744, 784): the_nameless_one/confined_freedom#w2506occ6, the_nameless_one/confined_freedom#w2506occ7, the_nameless_one/confined_freedom#w2506occ8, the_nameless_one/confined_freedom#w2506occ9, the_nameless_one/confined_freedom#w2506occ10, the_nameless_one/confined_freedom#w2506occ11 …
+- **learned** ×8 (lines 113, 208, 482, 537, 623, 835, 911, 1087): the_nameless_one/confined_freedom#w2134, the_nameless_one/confined_freedom#w2134occ2, the_nameless_one/confined_freedom#w2134occ3, the_nameless_one/confined_freedom#w2134occ4, the_nameless_one/confined_freedom#w2134occ5, the_nameless_one/confined_freedom#w2134occ6 …
+- **now** ×25 (lines 113, 228, 232, 494, 601, 637, 744, 753, 805, 821, 909, 1017, 1075, 1087, 1298, 1396, 1563, 1622, 1652, 1678, 1679, 1684, 1692, 1698): the_nameless_one/confined_freedom#w362, the_nameless_one/confined_freedom#w362occ2, the_nameless_one/confined_freedom#w362occ3, the_nameless_one/confined_freedom#w362occ4, the_nameless_one/confined_freedom#w362occ5, the_nameless_one/confined_freedom#w362occ6 …
+- **gestured** ×11 (lines 115, 139, 154, 328, 381, 402, 905, 1037, 1607, 1640, 1681): the_nameless_one/confined_freedom#w2197, the_nameless_one/confined_freedom#w2197occ2, the_nameless_one/confined_freedom#w2197occ3, the_nameless_one/confined_freedom#w2197occ4, the_nameless_one/confined_freedom#w2197occ5, the_nameless_one/confined_freedom#w2197occ6 …
+- **crude tools** ×1 (lines 120): the_nameless_one/confined_freedom#w614occ2
+- **tools** ×8 (lines 120, 232, 241, 352, 567, 1253, 1514, 1688): the_nameless_one/confined_freedom#w2862, the_nameless_one/confined_freedom#w2862occ2, the_nameless_one/confined_freedom#w2862occ3, the_nameless_one/confined_freedom#w2862occ4, the_nameless_one/confined_freedom#w2862occ5, the_nameless_one/confined_freedom#w2862occ6 …
+- **scattered** ×7 (lines 120, 364, 567, 792, 909, 1557, 1626) [?]: the_nameless_one/confined_freedom#w783, the_nameless_one/confined_freedom#w783occ2, the_nameless_one/confined_freedom#w783occ4, the_nameless_one/confined_freedom#w783occ5, the_nameless_one/confined_freedom#w783occ6, the_nameless_one/confined_freedom#w783occ7 …
+- **began** ×18 (lines 120, 159, 210, 270, 517, 525, 858, 1027, 1048, 1087, 1095, 1268, 1310, 1330, 1394, 1525, 1584, 1652): the_nameless_one/confined_freedom#w577, the_nameless_one/confined_freedom#w577occ2, the_nameless_one/confined_freedom#w577occ3, the_nameless_one/confined_freedom#w577occ4, the_nameless_one/confined_freedom#w577occ5, the_nameless_one/confined_freedom#w577occ6 …
+- **digging** ×2 (lines 120, 165): the_nameless_one/confined_freedom#w8077, the_nameless_one/confined_freedom#w8077occ2
+- **asking** ×2 (lines 120, 1097): the_nameless_one/confined_freedom#w5735, the_nameless_one/confined_freedom#w5735occ2
+- **Crystal** ×1 (lines 122) [variant of crystal]: the_nameless_one/confined_freedom#w6504
+- **light** ×20 (lines 122, 248, 257, 277, 295, 441, 505, 513, 723, 729, 735, 866, 1242, 1280, 1290, 1306, 1551, 1694) [variant of Light]: the_nameless_one/confined_freedom#w1136, the_nameless_one/confined_freedom#w1136occ2, the_nameless_one/confined_freedom#w1136occ3, the_nameless_one/confined_freedom#w1136occ4, the_nameless_one/confined_freedom#w1136occ5, the_nameless_one/confined_freedom#w1136occ6 …
+- **crystal** ×8 (lines 122, 125, 243, 409, 433, 637, 735) [variant of Crystal]: the_nameless_one/confined_freedom#w1113, the_nameless_one/confined_freedom#w1113occ2, the_nameless_one/confined_freedom#w1113occ3, the_nameless_one/confined_freedom#w1113occ4, the_nameless_one/confined_freedom#w1113occ5, the_nameless_one/confined_freedom#w1113occ6 …
+- **crystalline structures** ×2 (lines 123, 529): the_nameless_one/confined_freedom#w36, the_nameless_one/confined_freedom#w36occ15
+- **know** ×16 (lines 125, 145, 243, 259, 272, 311, 331, 335, 1014, 1075, 1170, 1294, 1368, 1630): the_nameless_one/confined_freedom#w874, the_nameless_one/confined_freedom#w874occ2, the_nameless_one/confined_freedom#w874occ3, the_nameless_one/confined_freedom#w874occ4, the_nameless_one/confined_freedom#w874occ5, the_nameless_one/confined_freedom#w874occ6 …
+- **questions** ×2 (lines 127, 1097): the_nameless_one/confined_freedom#w6109, the_nameless_one/confined_freedom#w6109occ2
+- **grew** ×2 (lines 127, 1093): the_nameless_one/confined_freedom#w954, the_nameless_one/confined_freedom#w954occ2
+- **completely** ×12 (lines 127, 266, 295, 362, 386, 429, 631, 826, 833, 944, 1031, 1543) [?]: the_nameless_one/confined_freedom#w2454, the_nameless_one/confined_freedom#w2454occ2, the_nameless_one/confined_freedom#w2454occ3, the_nameless_one/confined_freedom#w2454occ4, the_nameless_one/confined_freedom#w2454occ5, the_nameless_one/confined_freedom#w2454occ6 …
+- **main compound area** ×1 (lines 129): the_nameless_one/confined_freedom#w7435
+- **sophisticated** ×7 (lines 129, 152, 308, 721, 796, 1093, 1362) [variant of Sophisticated]: the_nameless_one/confined_freedom#w983, the_nameless_one/confined_freedom#w983occ2, the_nameless_one/confined_freedom#w983occ3, the_nameless_one/confined_freedom#w983occ4, the_nameless_one/confined_freedom#w983occ5, the_nameless_one/confined_freedom#w983occ7 …
+- **convey** ×4 (lines 129, 308, 1062, 1093): the_nameless_one/confined_freedom#w5990, the_nameless_one/confined_freedom#w5990occ2, the_nameless_one/confined_freedom#w5990occ4, the_nameless_one/confined_freedom#w5990occ5
+- **intelligence** ×2 (lines 131, 1087): the_nameless_one/confined_freedom#w2173, the_nameless_one/confined_freedom#w2173occ2
+- **trembling** ×2 (lines 131, 1516) [?]: the_nameless_one/confined_freedom#w1957, the_nameless_one/confined_freedom#w1957occ2
+- **slightly** ×5 (lines 131, 814, 824, 1097, 1384): the_nameless_one/confined_freedom#w2860, the_nameless_one/confined_freedom#w2860occ2, the_nameless_one/confined_freedom#w2860occ3, the_nameless_one/confined_freedom#w2860occ4, the_nameless_one/confined_freedom#w2860occ5
+- **head** ×6 (lines 131, 663, 703, 1053, 1308, 1617): the_nameless_one/confined_freedom#w1224, the_nameless_one/confined_freedom#w1224occ2, the_nameless_one/confined_freedom#w1224occ3, the_nameless_one/confined_freedom#w1224occ4, the_nameless_one/confined_freedom#w1224occ5, the_nameless_one/confined_freedom#w1224occ6
+- **(You** ×8 (lines 132, 740, 1075, 1078, 1170, 1597, 1663, 1668): the_nameless_one/confined_freedom#p2276occ13, the_nameless_one/confined_freedom#p2276occ50, the_nameless_one/confined_freedom#p2276occ86, the_nameless_one/confined_freedom#p2276occ87, the_nameless_one/confined_freedom#p2276occ103, the_nameless_one/confined_freedom#p2276occ119 …
+- **You** ×27 (lines 132, 140, 419, 637, 649, 663, 685, 740, 887, 976, 1075, 1078, 1129, 1169, 1170, 1342, 1368, 1436, 1597, 1601, 1663, 1668) [capitalised mid-sentence, variant of you]: the_nameless_one/confined_freedom#w1445, the_nameless_one/confined_freedom#w1445occ2, the_nameless_one/confined_freedom#w1445occ4, the_nameless_one/confined_freedom#w1445occ5, the_nameless_one/confined_freedom#w1445occ6, the_nameless_one/confined_freedom#w1445occ7 …
+- **thoughts** ×5 (lines 134, 163, 210, 289, 1087): the_nameless_one/confined_freedom#w110, the_nameless_one/confined_freedom#w110occ2, the_nameless_one/confined_freedom#w110occ3, the_nameless_one/confined_freedom#w110occ4, the_nameless_one/confined_freedom#w110occ5
+- **intention** ×3 (lines 134, 163, 210): the_nameless_one/confined_freedom#w582, the_nameless_one/confined_freedom#w582occ2, the_nameless_one/confined_freedom#w582occ3
+- **direction** ×4 (lines 134, 208, 222, 543): the_nameless_one/confined_freedom#w2921, the_nameless_one/confined_freedom#w2921occ2, the_nameless_one/confined_freedom#w2921occ3, the_nameless_one/confined_freedom#w2921occ4
+- **Two-beat grunt, affirmation-gesture** ×1 (lines 136): the_nameless_one/confined_freedom#w215
+- **Yes. But... complicated.** ×1 (lines 137): the_nameless_one/confined_freedom#w492occ2
+- **distant** ×7 (lines 139, 468, 757, 810, 1280, 1535, 1574) [?]: the_nameless_one/confined_freedom#w1707, the_nameless_one/confined_freedom#w1707occ2, the_nameless_one/confined_freedom#w1707occ3, the_nameless_one/confined_freedom#w1707occ4, the_nameless_one/confined_freedom#w1707occ6, the_nameless_one/confined_freedom#w1707occ7 …
+- **They—controlled? You—infected? Danger?** ×1 (lines 140): the_nameless_one/confined_freedom#w257occ6
+- **Danger** ×2 (lines 140, 837): the_nameless_one/confined_freedom#w8092, the_nameless_one/confined_freedom#w8092occ2
+- **trembled** ×3 (lines 142, 308, 1233): the_nameless_one/confined_freedom#w2115, the_nameless_one/confined_freedom#w2115occ2, the_nameless_one/confined_freedom#w2115occ3
+- **response** ×11 (lines 142, 308, 639, 661, 677, 746, 872, 911, 1082, 1133, 1665): the_nameless_one/confined_freedom#w581, the_nameless_one/confined_freedom#w581occ2, the_nameless_one/confined_freedom#w581occ3, the_nameless_one/confined_freedom#w581occ4, the_nameless_one/confined_freedom#w581occ5, the_nameless_one/confined_freedom#w581occ6 …
+- **Hesitant grunt, half-gesture of uncertainty** ×1 (lines 144): the_nameless_one/confined_freedom#w8093
+- **uncertainty** ×2 (lines 144, 1011): the_nameless_one/confined_freedom#w1101, the_nameless_one/confined_freedom#w1101occ2
+- **Don't know. Can't control. Need... help.** ×1 (lines 145): the_nameless_one/confined_freedom#w2103
+- **control** ×22 (lines 145, 171, 289, 388, 459, 482, 553, 567, 581, 623, 641, 661, 669, 689, 744, 990, 1304, 1334, 1360, 1490) [variant of Control]: the_nameless_one/confined_freedom#w687, the_nameless_one/confined_freedom#w687occ2, the_nameless_one/confined_freedom#w687occ3, the_nameless_one/confined_freedom#w687occ4, the_nameless_one/confined_freedom#w687occ5, the_nameless_one/confined_freedom#w687occ6 …
+- **help** ×11 (lines 145, 199, 331, 337, 350, 417, 480, 751, 1078, 1545) [?]: the_nameless_one/confined_freedom#w1109, the_nameless_one/confined_freedom#w1109occ2, the_nameless_one/confined_freedom#w1109occ3, the_nameless_one/confined_freedom#w1109occ4, the_nameless_one/confined_freedom#w1109occ5, the_nameless_one/confined_freedom#w1109occ6 …
+- **once** ×7 (lines 147, 253, 911, 919, 1033, 1091, 1714): the_nameless_one/confined_freedom#w351, the_nameless_one/confined_freedom#w351occ2, the_nameless_one/confined_freedom#w351occ3, the_nameless_one/confined_freedom#w351occ4, the_nameless_one/confined_freedom#w351occ5, the_nameless_one/confined_freedom#w351occ6 …
+- **Sharp gestures, teaching-motion, communication-symbols** ×1 (lines 149): the_nameless_one/confined_freedom#w8095
+- **teaching** ×6 (lines 149, 163, 226, 303, 802, 1087): the_nameless_one/confined_freedom#w2026, the_nameless_one/confined_freedom#w2026occ2, the_nameless_one/confined_freedom#w2026occ4, the_nameless_one/confined_freedom#w2026occ5, the_nameless_one/confined_freedom#w2026occ6, the_nameless_one/confined_freedom#w2026occ8
+- **Teach. Language. Together. Fight it.** ×1 (lines 150): the_nameless_one/confined_freedom#w1497
+- **Language** ×2 (lines 150, 152) [variant of language]: the_nameless_one/confined_freedom#w5948, the_nameless_one/confined_freedom#w5948occ2
+- **first** ×12 (lines 152, 159, 344, 784, 1024, 1025, 1251, 1310, 1474, 1506, 1533, 1658): the_nameless_one/confined_freedom#w70, the_nameless_one/confined_freedom#w70occ2, the_nameless_one/confined_freedom#w70occ3, the_nameless_one/confined_freedom#w70occ4, the_nameless_one/confined_freedom#w70occ5, the_nameless_one/confined_freedom#w70occ6 …
+- **emphatic** ×6 (lines 154, 341, 739, 820, 1158, 1259): the_nameless_one/confined_freedom#w8098, the_nameless_one/confined_freedom#w8098occ2, the_nameless_one/confined_freedom#w8098occ3, the_nameless_one/confined_freedom#w8098occ4, the_nameless_one/confined_freedom#w8098occ5, the_nameless_one/confined_freedom#w8098occ6
+- **Affirmation, alliance, gratitude** ×1 (lines 156): the_nameless_one/confined_freedom#w8100
+- **Yes. Together. Thank you.** ×1 (lines 157): the_nameless_one/confined_freedom#w492occ4
+- **scarred one** ×22 (lines 159, 177, 210, 218, 301, 376, 470, 480, 790, 845, 897, 941, 1004, 1022, 1029, 1048, 1533, 1545, 1592, 1638, 1654, 1698): the_nameless_one/confined_freedom#w4618occ6, the_nameless_one/confined_freedom#w4618occ8, the_nameless_one/confined_freedom#w4618occ9, the_nameless_one/confined_freedom#w4618occ10, the_nameless_one/confined_freedom#w4618occ11, the_nameless_one/confined_freedom#w4618occ18 …
+- **person** ×8 (lines 159, 301, 429, 492, 932, 967, 1450, 1557) [?]: the_nameless_one/confined_freedom#w8102, the_nameless_one/confined_freedom#w8102occ2, the_nameless_one/confined_freedom#w8102occ3, the_nameless_one/confined_freedom#w8102occ4, the_nameless_one/confined_freedom#w8102occ5, the_nameless_one/confined_freedom#w8102occ6 …
+- **ally** ×8 (lines 159, 1077, 1078, 1121, 1192, 1514, 1547, 1686) [?]: the_nameless_one/confined_freedom#w5070, the_nameless_one/confined_freedom#w5070occ2, the_nameless_one/confined_freedom#w5070occ3, the_nameless_one/confined_freedom#w5070occ4, the_nameless_one/confined_freedom#w5070occ5, the_nameless_one/confined_freedom#w5070occ6 …
+- **beside** ×8 (lines 159, 417, 735, 790, 1006, 1107, 1235, 1592): the_nameless_one/confined_freedom#w2217, the_nameless_one/confined_freedom#w2217occ2, the_nameless_one/confined_freedom#w2217occ3, the_nameless_one/confined_freedom#w2217occ4, the_nameless_one/confined_freedom#w2217occ5, the_nameless_one/confined_freedom#w2217occ6 …
+- **refined gesture-language** ×1 (lines 159): the_nameless_one/confined_freedom#w2027occ2
+- **approaching** ×10 (lines 159, 352, 679, 733, 790, 992, 1095, 1249, 1440, 1603): the_nameless_one/confined_freedom#w168, the_nameless_one/confined_freedom#w168occ2, the_nameless_one/confined_freedom#w168occ3, the_nameless_one/confined_freedom#w168occ4, the_nameless_one/confined_freedom#w168occ5, the_nameless_one/confined_freedom#w168occ6 …
+- **true** ×7 (lines 159, 277, 468, 679, 832, 843, 1110): the_nameless_one/confined_freedom#w923, the_nameless_one/confined_freedom#w923occ3, the_nameless_one/confined_freedom#w923occ4, the_nameless_one/confined_freedom#w923occ5, the_nameless_one/confined_freedom#w923occ6, the_nameless_one/confined_freedom#w923occ7 …
+- **split** ×4 (lines 161, 208, 897, 1372): the_nameless_one/confined_freedom#w7115, the_nameless_one/confined_freedom#w7115occ2, the_nameless_one/confined_freedom#w7115occ3, the_nameless_one/confined_freedom#w7115occ4
+- **two** ×4 (lines 161, 695, 1087, 1472): the_nameless_one/confined_freedom#w212, the_nameless_one/confined_freedom#w212occ3, the_nameless_one/confined_freedom#w212occ4, the_nameless_one/confined_freedom#w212occ5
+- **real** ×6 (lines 163, 208, 631, 661, 1400, 1527) [?]: the_nameless_one/confined_freedom#w2053, the_nameless_one/confined_freedom#w2053occ2, the_nameless_one/confined_freedom#w2053occ3, the_nameless_one/confined_freedom#w2053occ4, the_nameless_one/confined_freedom#w2053occ5, the_nameless_one/confined_freedom#w2053occ6
+- **synchronized excavation** ×1 (lines 165): the_nameless_one/confined_freedom#w7856occ5
+- **excavation** ×15 (lines 165, 226, 232, 253, 277, 313, 486, 883, 901, 909, 988, 1178, 1206, 1274, 1458): the_nameless_one/confined_freedom#w3551, the_nameless_one/confined_freedom#w3551occ2, the_nameless_one/confined_freedom#w3551occ3, the_nameless_one/confined_freedom#w3551occ5, the_nameless_one/confined_freedom#w3551occ6, the_nameless_one/confined_freedom#w3551occ7 …
+- **something The Nameless one's conscious mind couldn't name** ×1 (lines 165): the_nameless_one/confined_freedom#w128occ11
+- **mind** ×10 (lines 165, 173, 388, 389, 427, 476, 535, 543, 557, 790): the_nameless_one/confined_freedom#w1750, the_nameless_one/confined_freedom#w1750occ2, the_nameless_one/confined_freedom#w1750occ3, the_nameless_one/confined_freedom#w1750occ4, the_nameless_one/confined_freedom#w1750occ5, the_nameless_one/confined_freedom#w1750occ6 …
+- **possessed body** ×4 (lines 165, 199, 398, 523): the_nameless_one/confined_freedom#w2414, the_nameless_one/confined_freedom#w2414occ3, the_nameless_one/confined_freedom#w2414occ5, the_nameless_one/confined_freedom#w2414occ6
+- **crystalline hut** ×1 (lines 167): the_nameless_one/confined_freedom#w36occ2
+- **depths** ×5 (lines 167, 413, 513, 735, 759): the_nameless_one/confined_freedom#w1088, the_nameless_one/confined_freedom#w1088occ2, the_nameless_one/confined_freedom#w1088occ3, the_nameless_one/confined_freedom#w1088occ4, the_nameless_one/confined_freedom#w1088occ5
+- **thing behind his eye** ×4 (lines 169, 482, 494, 531): the_nameless_one/confined_freedom#w1271occ6, the_nameless_one/confined_freedom#w1271occ20, the_nameless_one/confined_freedom#w1271occ22, the_nameless_one/confined_freedom#w1271occ23
+- **afford** ×2 (lines 171, 1547) [?]: the_nameless_one/confined_freedom#w8106, the_nameless_one/confined_freedom#w8106occ2
+- **discovered** ×2 (lines 171, 988): the_nameless_one/confined_freedom#w648, the_nameless_one/confined_freedom#w648occ2
+- **host** ×9 (lines 171, 494, 569, 623, 627, 1296, 1426, 1584) [variant of Host, also a Codex name: character Geralt]: the_nameless_one/confined_freedom#w7909, the_nameless_one/confined_freedom#w7909occ2, the_nameless_one/confined_freedom#w7909occ3, the_nameless_one/confined_freedom#w7909occ4, the_nameless_one/confined_freedom#w7909occ5, the_nameless_one/confined_freedom#w7909occ6 …
+- **allowed** ×3 (lines 171, 567, 1046): the_nameless_one/confined_freedom#w280, the_nameless_one/confined_freedom#w280occ2, the_nameless_one/confined_freedom#w280occ3
+- **clarity** ×6 (lines 173, 802, 874, 1059, 1476, 1676): the_nameless_one/confined_freedom#w2671, the_nameless_one/confined_freedom#w2671occ2, the_nameless_one/confined_freedom#w2671occ3, the_nameless_one/confined_freedom#w2671occ4, the_nameless_one/confined_freedom#w2671occ5, the_nameless_one/confined_freedom#w2671occ7
+- **teach** ×3 (lines 173, 1067, 1087): the_nameless_one/confined_freedom#w685, the_nameless_one/confined_freedom#w685occ2, the_nameless_one/confined_freedom#w685occ3
+- **Your** ×7 (lines 173, 641, 665, 786, 1078) [variant of your]: the_nameless_one/confined_freedom#w3882, the_nameless_one/confined_freedom#w3882occ2, the_nameless_one/confined_freedom#w3882occ3, the_nameless_one/confined_freedom#w3882occ4, the_nameless_one/confined_freedom#w3882occ5, the_nameless_one/confined_freedom#w3882occ6 …
+- **fractured** ×1 (lines 173): the_nameless_one/confined_freedom#w2541
+- **who you are** ×1 (lines 173): the_nameless_one/confined_freedom#w81occ6
+- **what you're being made to do** ×1 (lines 173): the_nameless_one/confined_freedom#w205occ7
+- **five beings** ×1 (lines 175): the_nameless_one/confined_freedom#w1670occ16
+- **questioning gesture** ×1 (lines 177): the_nameless_one/confined_freedom#w2865occ2
+- **teaching motions** ×1 (lines 177): the_nameless_one/confined_freedom#w2026occ3
+- **present task** ×1 (lines 177): the_nameless_one/confined_freedom#w681
+- **settled** ×5 (lines 179, 409, 517, 709, 1105): the_nameless_one/confined_freedom#w668, the_nameless_one/confined_freedom#w668occ2, the_nameless_one/confined_freedom#w668occ3, the_nameless_one/confined_freedom#w668occ4, the_nameless_one/confined_freedom#w668occ5
+- **routine** ×4 (lines 179, 1048, 1253, 1634): the_nameless_one/confined_freedom#w5354, the_nameless_one/confined_freedom#w5354occ2, the_nameless_one/confined_freedom#w5354occ3, the_nameless_one/confined_freedom#w5354occ4
+- **Free slaves** ×1 (lines 179): the_nameless_one/confined_freedom#w4332occ2
+- **imprisoned** ×1 (lines 179): the_nameless_one/confined_freedom#w8113
+- **clinical interest** ×1 (lines 179): the_nameless_one/confined_freedom#w3335
+- **condition** ×2 (lines 179, 435): the_nameless_one/confined_freedom#w5119, the_nameless_one/confined_freedom#w5119occ2
+- **state** ×2 (lines 179, 1611): the_nameless_one/confined_freedom#w4632, the_nameless_one/confined_freedom#w4632occ2
+- **granted** ×4 (lines 179, 435, 990, 1482): the_nameless_one/confined_freedom#w4796, the_nameless_one/confined_freedom#w4796occ2, the_nameless_one/confined_freedom#w4796occ3, the_nameless_one/confined_freedom#w4796occ4
+- **day** ×11 (lines 181, 210, 289, 757, 1006, 1095, 1170, 1225, 1296, 1630, 1654): the_nameless_one/confined_freedom#w792, the_nameless_one/confined_freedom#w792occ2, the_nameless_one/confined_freedom#w792occ3, the_nameless_one/confined_freedom#w792occ4, the_nameless_one/confined_freedom#w792occ5, the_nameless_one/confined_freedom#w792occ7 …
+- **Language lessons** ×1 (lines 181): the_nameless_one/confined_freedom#w5948occ3
+- **five slaves** ×1 (lines 181): the_nameless_one/confined_freedom#w1670occ17
+- **earth** ×2 (lines 181, 232) [also a Codex name: location Earth]: the_nameless_one/confined_freedom#w1717, the_nameless_one/confined_freedom#w1717occ2
+- **Excavating** ×1 (lines 183): the_nameless_one/confined_freedom#w8116
+- **should have remained buried** ×1 (lines 183): the_nameless_one/confined_freedom#w818
+- **buried** ×5 (lines 183, 245, 521, 988, 1370): the_nameless_one/confined_freedom#w493, the_nameless_one/confined_freedom#w493occ2, the_nameless_one/confined_freedom#w493occ3, the_nameless_one/confined_freedom#w493occ4, the_nameless_one/confined_freedom#w493occ5
+- **Building** ×1 (lines 185): the_nameless_one/confined_freedom#w1753
+- **change everything** ×1 (lines 185): the_nameless_one/confined_freedom#w2352occ2
+- **Again** ×1 (lines 187): the_nameless_one/confined_freedom#w8117
+- **Year 17,503 (Days after scene 025.1)** ×1 (lines 191): the_nameless_one/confined_freedom#w2972
+- **Days** ×10 (lines 191, 197, 200, 206, 984, 1567, 1573, 1576, 1582, 1650) [capitalised mid-sentence, variant of days]: the_nameless_one/confined_freedom#w5852, the_nameless_one/confined_freedom#w5852occ2, the_nameless_one/confined_freedom#w5852occ3, the_nameless_one/confined_freedom#w5852occ4, the_nameless_one/confined_freedom#w5852occ5, the_nameless_one/confined_freedom#w5852occ6 …
+- **scene 025.2 — crystalline prison construction** ×1 (lines 193): L193
+- **crystalline prison** ×3 (lines 193, 423, 511): L193, the_nameless_one/confined_freedom#w36occ10, the_nameless_one/confined_freedom#w36occ14
+- **prison** ×7 (lines 193, 413, 423, 505, 511, 725, 1634): L193, the_nameless_one/confined_freedom#w3307, the_nameless_one/confined_freedom#w3307occ2, the_nameless_one/confined_freedom#w3307occ3, the_nameless_one/confined_freedom#w3307occ4, the_nameless_one/confined_freedom#w3307occ5 …
+- **construction** ×9 (lines 193, 202, 272, 279, 402, 513, 685, 909, 1652): L193, the_nameless_one/confined_freedom#w2668, the_nameless_one/confined_freedom#w2668occ2, the_nameless_one/confined_freedom#w2668occ3, the_nameless_one/confined_freedom#w2668occ4, the_nameless_one/confined_freedom#w2668occ5 …
+- **location: Eastern Excavation Site / Crystalline Chamber** ×1 (lines 196): the_nameless_one/confined_freedom#w5048occ2
+- **time: year 17,503 (Days after scene 025.1)** ×1 (lines 197): the_nameless_one/confined_freedom#w328occ4
+- **focus: Over several days, Geralt's possessed body directs the Five to line an excavated pit with hexagonal blue-white crystals and seal it with a massive stone disk; Mika attempts to help Geralt fight the compulsion and learns of the hive network before the chamber is sealed.** ×1 (lines 199): the_nameless_one/confined_freedom#w2564occ3
+- **days** ×17 (lines 199, 451, 457, 460, 466, 468, 470, 703, 769, 775, 778, 792, 917, 937, 965, 1087, 1601) [variant of Days]: the_nameless_one/confined_freedom#w2003, the_nameless_one/confined_freedom#w2003occ2, the_nameless_one/confined_freedom#w2003occ3, the_nameless_one/confined_freedom#w2003occ4, the_nameless_one/confined_freedom#w2003occ5, the_nameless_one/confined_freedom#w2003occ6 …
+- **crystals** ×13 (lines 199, 261, 270, 277, 295, 513, 521, 525, 577, 677, 723): the_nameless_one/confined_freedom#w6263, the_nameless_one/confined_freedom#w6263occ2, the_nameless_one/confined_freedom#w6263occ3, the_nameless_one/confined_freedom#w6263occ4, the_nameless_one/confined_freedom#w6263occ5, the_nameless_one/confined_freedom#w6263occ6 …
+- **fight** ×16 (lines 199, 331, 396, 470, 480, 482, 943, 944, 960, 1099, 1110, 1159, 1202, 1208, 1296, 1322): the_nameless_one/confined_freedom#w1421, the_nameless_one/confined_freedom#w1421occ2, the_nameless_one/confined_freedom#w1421occ3, the_nameless_one/confined_freedom#w1421occ4, the_nameless_one/confined_freedom#w1421occ5, the_nameless_one/confined_freedom#w1421occ6 …
+- **network** ×11 (lines 199, 388, 427, 459, 462, 543, 553, 565, 577, 581, 903) [variant of Network]: the_nameless_one/confined_freedom#w2800, the_nameless_one/confined_freedom#w2800occ3, the_nameless_one/confined_freedom#w2800occ4, the_nameless_one/confined_freedom#w2800occ5, the_nameless_one/confined_freedom#w2800occ6, the_nameless_one/confined_freedom#w2800occ7 …
+- **chamber** ×41 (lines 199, 202, 277, 283, 291, 295, 344, 355, 402, 405, 411, 421, 433, 441, 459, 478, 486, 488, 490, 499, 503, 507, 513, 517, 523, 543, 677, 699, 709, 723, 731, 733, 759, 777, 883, 885, 895, 907, 1206, 1280, 1650): the_nameless_one/confined_freedom#w2662, the_nameless_one/confined_freedom#w2662occ2, the_nameless_one/confined_freedom#w2662occ3, the_nameless_one/confined_freedom#w2662occ4, the_nameless_one/confined_freedom#w2662occ5, the_nameless_one/confined_freedom#w2662occ6 …
+- **continuity: Days after scene 025.1** ×1 (lines 200): the_nameless_one/confined_freedom#w5573occ2
+- **presentation: cutscene** ×3 (lines 201, 461, 1577): the_nameless_one/confined_freedom#w2463occ2, the_nameless_one/confined_freedom#w2463occ3, the_nameless_one/confined_freedom#w2463occ6
+- **cutscene purpose: Depict the construction of the crystalline communications chamber and Mika's discovery of the hive threat.** ×1 (lines 202): the_nameless_one/confined_freedom#w2827occ4
+- **Scene Two: The Crystalline Prison** ×1 (lines 204) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w5occ2
+- **fractured consciousness** ×1 (lines 206): the_nameless_one/confined_freedom#w2541occ2
+- **The Nameless One** ×30 (lines 208, 263, 272, 279, 289, 301, 709, 731, 742, 755, 761, 776, 887, 891, 897, 905, 923, 948, 972, 976, 990, 1002, 1006, 1037, 1233, 1253, 1430, 1512, 1533, 1574) [capitalised mid-sentence, variant of The nameless one, variant of The Nameless one]: the_nameless_one/confined_freedom#w10occ48, the_nameless_one/confined_freedom#w10occ60, the_nameless_one/confined_freedom#w10occ61, the_nameless_one/confined_freedom#w10occ64, the_nameless_one/confined_freedom#w10occ65, the_nameless_one/confined_freedom#w10occ70 …
+- **pattern** ×3 (lines 208, 247, 1035): the_nameless_one/confined_freedom#w982, the_nameless_one/confined_freedom#w982occ2, the_nameless_one/confined_freedom#w982occ3
+- **Control** ×4 (lines 208, 389, 585, 657) [variant of control]: the_nameless_one/confined_freedom#w7954, the_nameless_one/confined_freedom#w7954occ2, the_nameless_one/confined_freedom#w7954occ3, the_nameless_one/confined_freedom#w7954occ4
+- **proximity** ×2 (lines 208, 515): the_nameless_one/confined_freedom#w885, the_nameless_one/confined_freedom#w885occ2
+- **existence** ×9 (lines 208, 565, 623, 667, 731, 1149, 1446, 1476, 1510): the_nameless_one/confined_freedom#w377, the_nameless_one/confined_freedom#w377occ2, the_nameless_one/confined_freedom#w377occ3, the_nameless_one/confined_freedom#w377occ4, the_nameless_one/confined_freedom#w377occ5, the_nameless_one/confined_freedom#w377occ6 …
+- **two distinct states** ×1 (lines 208): the_nameless_one/confined_freedom#w212occ2
+- **main compound** ×2 (lines 210, 301): the_nameless_one/confined_freedom#w7435occ2, the_nameless_one/confined_freedom#w7435occ3
+- **freed slaves** ×5 (lines 210, 984, 1547, 1590, 1634) [variant of Freed Slaves, variant of Freed slaves]: the_nameless_one/confined_freedom#w8012occ5, the_nameless_one/confined_freedom#w8012occ18, the_nameless_one/confined_freedom#w8012occ31, the_nameless_one/confined_freedom#w8012occ32, the_nameless_one/confined_freedom#w8012occ33
+- **adding** ×3 (lines 210, 1048, 1195): the_nameless_one/confined_freedom#w2534, the_nameless_one/confined_freedom#w2534occ2, the_nameless_one/confined_freedom#w2534occ3
+- **Simple concepts** ×1 (lines 210): the_nameless_one/confined_freedom#w3892
+- **concepts** ×2 (lines 210, 1087): the_nameless_one/confined_freedom#w3876, the_nameless_one/confined_freedom#w3876occ2
+- **compound thoughts** ×1 (lines 210): the_nameless_one/confined_freedom#w6541occ11
+- **Individual words** ×1 (lines 210): the_nameless_one/confined_freedom#w5126
+- **sentences** ×1 (lines 210): the_nameless_one/confined_freedom#w8124
+- **communicate** ×3 (lines 210, 992, 1087): the_nameless_one/confined_freedom#w2817, the_nameless_one/confined_freedom#w2817occ2, the_nameless_one/confined_freedom#w2817occ3
+- **sophistication** ×6 (lines 210, 468, 737, 751, 1482, 1698): the_nameless_one/confined_freedom#w653, the_nameless_one/confined_freedom#w653occ2, the_nameless_one/confined_freedom#w653occ3, the_nameless_one/confined_freedom#w653occ4, the_nameless_one/confined_freedom#w653occ5, the_nameless_one/confined_freedom#w653occ6
+- **true language** ×2 (lines 210, 992): the_nameless_one/confined_freedom#w923occ2, the_nameless_one/confined_freedom#w923occ8
+- **Point-group** ×1 (lines 212): the_nameless_one/confined_freedom#w8075occ2
+- **unity-gesture** ×1 (lines 212): the_nameless_one/confined_freedom#w2431
+- **strength-motion** ×1 (lines 212): the_nameless_one/confined_freedom#w167
+- **multiplied** ×1 (lines 212): the_nameless_one/confined_freedom#w2494
+- **(When we stand together, our strength multiplies)** ×1 (lines 213): the_nameless_one/confined_freedom#p2276occ22
+- **we** ×24 (lines 213, 216, 243, 281, 753, 805, 814, 833, 848, 926, 1020, 1075, 1110, 1141, 1193, 1298, 1406, 1539, 1640, 1644, 1646) [variant of We]: the_nameless_one/confined_freedom#w309, the_nameless_one/confined_freedom#w309occ2, the_nameless_one/confined_freedom#w309occ3, the_nameless_one/confined_freedom#w309occ4, the_nameless_one/confined_freedom#w309occ5, the_nameless_one/confined_freedom#w309occ6 …
+- **our** ×7 (lines 213, 824, 1014, 1078, 1121, 1198, 1292): the_nameless_one/confined_freedom#w315, the_nameless_one/confined_freedom#w315occ2, the_nameless_one/confined_freedom#w315occ3, the_nameless_one/confined_freedom#w315occ4, the_nameless_one/confined_freedom#w315occ5, the_nameless_one/confined_freedom#w315occ6 …
+- **strength** ×9 (lines 213, 400, 503, 847, 1172, 1476, 1484, 1650, 1686): the_nameless_one/confined_freedom#w167occ2, the_nameless_one/confined_freedom#w167occ3, the_nameless_one/confined_freedom#w167occ4, the_nameless_one/confined_freedom#w167occ5, the_nameless_one/confined_freedom#w167occ6, the_nameless_one/confined_freedom#w167occ7 …
+- **Freedom-symbol** ×3 (lines 215, 804, 842): the_nameless_one/confined_freedom#w5476, the_nameless_one/confined_freedom#w5476occ2, the_nameless_one/confined_freedom#w5476occ3
+- **not-yet** ×1 (lines 215): the_nameless_one/confined_freedom#w51occ3
+- **but-coming** ×1 (lines 215): the_nameless_one/confined_freedom#w55occ10
+- **patience-required** ×2 (lines 215, 850): the_nameless_one/confined_freedom#w474, the_nameless_one/confined_freedom#w474occ3
+- **(True freedom isn't here yet, but it will come if we're patient)** ×1 (lines 216): the_nameless_one/confined_freedom#p2276occ23
+- **will** ×16 (lines 216, 274, 344, 431, 492, 581, 885, 937, 1085, 1113, 1129, 1178, 1298, 1306, 1679): the_nameless_one/confined_freedom#w872, the_nameless_one/confined_freedom#w872occ2, the_nameless_one/confined_freedom#w872occ3, the_nameless_one/confined_freedom#w872occ4, the_nameless_one/confined_freedom#w872occ5, the_nameless_one/confined_freedom#w872occ6 …
+- **brilliant** ×1 (lines 218) [variant of Brilliant]: the_nameless_one/confined_freedom#w7434
+- **quickly** ×3 (lines 218, 585, 1087): the_nameless_one/confined_freedom#w4102, the_nameless_one/confined_freedom#w4102occ2, the_nameless_one/confined_freedom#w4102occ3
+- **gesture-combinations** ×2 (lines 218, 468): the_nameless_one/confined_freedom#w1535occ18, the_nameless_one/confined_freedom#w1535occ33
+- **meanings** ×1 (lines 218): the_nameless_one/confined_freedom#w6461
+- **cataloged** ×1 (lines 218): the_nameless_one/confined_freedom#w7310
+- **shifted** ×7 (lines 218, 303, 727, 835, 1022, 1080, 1464): the_nameless_one/confined_freedom#w1572, the_nameless_one/confined_freedom#w1572occ2, the_nameless_one/confined_freedom#w1572occ3, the_nameless_one/confined_freedom#w1572occ4, the_nameless_one/confined_freedom#w1572occ5, the_nameless_one/confined_freedom#w1572occ6 …
+- **something else** ×1 (lines 218): the_nameless_one/confined_freedom#w128occ14
+- **evidence** ×4 (lines 220, 907, 913, 1590): the_nameless_one/confined_freedom#w5434, the_nameless_one/confined_freedom#w5434occ2, the_nameless_one/confined_freedom#w5434occ3, the_nameless_one/confined_freedom#w5434occ4
+- **what it had done** ×1 (lines 220): the_nameless_one/confined_freedom#w205occ9
+- **eastern excavation site** ×3 (lines 226, 313, 883): the_nameless_one/confined_freedom#w8015occ4, the_nameless_one/confined_freedom#w8015occ6, the_nameless_one/confined_freedom#w8015occ9
+- **started** ×2 (lines 232, 1029): the_nameless_one/confined_freedom#w2466, the_nameless_one/confined_freedom#w2466occ2
+- **Five pairs of eyes** ×1 (lines 234): the_nameless_one/confined_freedom#w2023occ7
+- **Five expressions** ×1 (lines 234): the_nameless_one/confined_freedom#w2023occ8
+- **His throat** ×1 (lines 236): the_nameless_one/confined_freedom#w3129occ11
+- **Sharp bark** ×1 (lines 238): the_nameless_one/confined_freedom#w8095occ2
+- **attention-command** ×1 (lines 238): the_nameless_one/confined_freedom#w454occ3
+- **Stop. Listen. New instructions.** ×1 (lines 239): the_nameless_one/confined_freedom#w7093
+- **What crystal?** ×1 (lines 243): the_nameless_one/confined_freedom#w411occ6
+- **Why do I know about crystal?** ×1 (lines 243): the_nameless_one/confined_freedom#w1435occ3
+- **What are we building?** ×1 (lines 243): the_nameless_one/confined_freedom#w411occ7
+- **knowledge** ×9 (lines 245, 480, 1206, 1360, 1370, 1376, 1400, 1416, 1686): the_nameless_one/confined_freedom#w270, the_nameless_one/confined_freedom#w270occ2, the_nameless_one/confined_freedom#w270occ3, the_nameless_one/confined_freedom#w270occ4, the_nameless_one/confined_freedom#w270occ5, the_nameless_one/confined_freedom#w270occ6 …
+- **deep** ×7 (lines 245, 860, 1000, 1424, 1521, 1654, 1694) [?]: the_nameless_one/confined_freedom#w494, the_nameless_one/confined_freedom#w494occ2, the_nameless_one/confined_freedom#w494occ3, the_nameless_one/confined_freedom#w494occ4, the_nameless_one/confined_freedom#w494occ5, the_nameless_one/confined_freedom#w494occ6 …
+- **Crystal-symbol** ×1 (lines 247): the_nameless_one/confined_freedom#w6504occ2
+- **specific-pattern** ×1 (lines 247): the_nameless_one/confined_freedom#w1206occ2
+- **hexagonal structure** ×1 (lines 247): the_nameless_one/confined_freedom#w8119occ2
+- **blue-white luminescence** ×1 (lines 247): the_nameless_one/confined_freedom#w449occ2
+- **Find crystalline formations—six-sided** ×1 (lines 248): the_nameless_one/confined_freedom#w8078occ2
+- **crystalline formations** ×3 (lines 248, 577, 895): the_nameless_one/confined_freedom#w36occ5, the_nameless_one/confined_freedom#w36occ17, the_nameless_one/confined_freedom#w36occ23
+- **formations** ×11 (lines 248, 257, 270, 275, 505, 515, 529, 577, 759, 895, 1694): the_nameless_one/confined_freedom#w1389, the_nameless_one/confined_freedom#w1389occ2, the_nameless_one/confined_freedom#w1389occ3, the_nameless_one/confined_freedom#w1389occ4, the_nameless_one/confined_freedom#w1389occ5, the_nameless_one/confined_freedom#w1389occ6 …
+- **glowing with cold light** ×1 (lines 248): the_nameless_one/confined_freedom#w1837occ2
+- **cold light** ×5 (lines 248, 277, 441, 513, 1694): the_nameless_one/confined_freedom#w2268occ2, the_nameless_one/confined_freedom#w2268occ3, the_nameless_one/confined_freedom#w2268occ6, the_nameless_one/confined_freedom#w2268occ7, the_nameless_one/confined_freedom#w2268occ8
+- **Search-motion** ×1 (lines 250): the_nameless_one/confined_freedom#w8079occ2
+- **excavation-walls** ×1 (lines 250): the_nameless_one/confined_freedom#w3551occ4
+- **bring-gesture** ×1 (lines 250): the_nameless_one/confined_freedom#w4822
+- **Search the pit walls.** ×1 (lines 251): the_nameless_one/confined_freedom#w8079occ3
+- **pit walls** ×4 (lines 251, 266, 277, 505): the_nameless_one/confined_freedom#w7444occ3, the_nameless_one/confined_freedom#w7444occ5, the_nameless_one/confined_freedom#w7444occ8, the_nameless_one/confined_freedom#w7444occ13
+- **Extract carefully.** ×1 (lines 251): the_nameless_one/confined_freedom#w8142
+- **Bring to surface.** ×1 (lines 251): the_nameless_one/confined_freedom#w3843occ2
+- **surface** ×5 (lines 251, 266, 275, 277, 986): the_nameless_one/confined_freedom#w398, the_nameless_one/confined_freedom#w398occ2, the_nameless_one/confined_freedom#w398occ3, the_nameless_one/confined_freedom#w398occ4, the_nameless_one/confined_freedom#w398occ6
+- **nothing** ×10 (lines 253, 909, 915, 1053, 1129, 1253, 1280, 1386, 1448, 1668): the_nameless_one/confined_freedom#w574, the_nameless_one/confined_freedom#w574occ2, the_nameless_one/confined_freedom#w574occ3, the_nameless_one/confined_freedom#w574occ4, the_nameless_one/confined_freedom#w574occ5, the_nameless_one/confined_freedom#w574occ6 …
+- **Crystals.** ×1 (lines 255): the_nameless_one/confined_freedom#w8143
+- **cluster** ×1 (lines 257): the_nameless_one/confined_freedom#w2013
+- **hexagonal formations** ×1 (lines 257): the_nameless_one/confined_freedom#w8119occ3
+- **blue-white light** ×1 (lines 257): the_nameless_one/confined_freedom#w449occ3
+- **How did I know?** ×1 (lines 259): the_nameless_one/confined_freedom#w1606
+- **How did IT know?** ×1 (lines 259): the_nameless_one/confined_freedom#w1606occ2
+- **reverence** ×3 (lines 261, 503, 1547) [?]: the_nameless_one/confined_freedom#w8145, the_nameless_one/confined_freedom#w8145occ2, the_nameless_one/confined_freedom#w8145occ3
+- **human forearm** ×1 (lines 261): the_nameless_one/confined_freedom#w5447
+- **geometric** ×2 (lines 261, 537): the_nameless_one/confined_freedom#w1175, the_nameless_one/confined_freedom#w1175occ2
+- **natural growth** ×1 (lines 261): the_nameless_one/confined_freedom#w1888occ2
+- **surrounding** ×2 (lines 261, 1545) [?]: the_nameless_one/confined_freedom#w2685, the_nameless_one/confined_freedom#w2685occ2
+- **Assembly-motion** ×1 (lines 265): the_nameless_one/confined_freedom#w7688
+- **wall-placement** ×1 (lines 265): the_nameless_one/confined_freedom#w1709occ2
+- **interior-lining** ×1 (lines 265): the_nameless_one/confined_freedom#w2062
+- **Attach these to the pit walls.** ×1 (lines 266): the_nameless_one/confined_freedom#w8148
+- **Create interior surface.** ×1 (lines 266): the_nameless_one/confined_freedom#w8149
+- **Line completely.** ×1 (lines 266): the_nameless_one/confined_freedom#w8150
+- **Why?** ×1 (lines 268): the_nameless_one/confined_freedom#w1435occ4
+- **What does this accomplish?** ×1 (lines 268): the_nameless_one/confined_freedom#w411occ8
+- **What is this structure?** ×1 (lines 268): the_nameless_one/confined_freedom#w411occ9
+- **the five** ×6 (lines 270, 681, 685, 699, 713, 1206) [variant of The five, variant of The Five]: the_nameless_one/confined_freedom#w20occ131, the_nameless_one/confined_freedom#w20occ271, the_nameless_one/confined_freedom#w20occ273, the_nameless_one/confined_freedom#w20occ275, the_nameless_one/confined_freedom#w20occ280, the_nameless_one/confined_freedom#w20occ413
+- **comprehend** ×7 (lines 272, 308, 439, 866, 1304, 1525, 1551) [?]: the_nameless_one/confined_freedom#w6165, the_nameless_one/confined_freedom#w6165occ2, the_nameless_one/confined_freedom#w6165occ3, the_nameless_one/confined_freedom#w6165occ4, the_nameless_one/confined_freedom#w6165occ5, the_nameless_one/confined_freedom#w6165occ6 …
+- **pit's edge** ×3 (lines 272, 289, 352): the_nameless_one/confined_freedom#w7444occ7, the_nameless_one/confined_freedom#w7444occ9, the_nameless_one/confined_freedom#w7444occ12
+- **edge** ×10 (lines 272, 289, 352, 433, 488, 507, 733, 866, 1549, 1690) [?]: the_nameless_one/confined_freedom#w561, the_nameless_one/confined_freedom#w561occ2, the_nameless_one/confined_freedom#w561occ3, the_nameless_one/confined_freedom#w561occ4, the_nameless_one/confined_freedom#w561occ5, the_nameless_one/confined_freedom#w561occ6 …
+- **Complete coverage.** ×1 (lines 274): the_nameless_one/confined_freedom#w3512
+- **No gaps.** ×1 (lines 274): the_nameless_one/confined_freedom#w1865occ15
+- **gaps** ×4 (lines 274, 501, 1492, 1590) [?]: the_nameless_one/confined_freedom#w991, the_nameless_one/confined_freedom#w991occ2, the_nameless_one/confined_freedom#w991occ3, the_nameless_one/confined_freedom#w991occ4
+- **Perfect alignment.** ×1 (lines 274): the_nameless_one/confined_freedom#w3364
+- **Cover every surface.** ×1 (lines 275): the_nameless_one/confined_freedom#w8160
+- **Leave no space between formations.** ×1 (lines 275): the_nameless_one/confined_freedom#w7875
+- **Precision is critical.** ×1 (lines 275): the_nameless_one/confined_freedom#w8161
+- **Hours** ×1 (lines 277): the_nameless_one/confined_freedom#w6772
+- **glowing surface** ×1 (lines 277): the_nameless_one/confined_freedom#w1837occ3
+- **less** ×7 (lines 277, 784, 1002, 1072, 1080, 1582, 1692): the_nameless_one/confined_freedom#w4031, the_nameless_one/confined_freedom#w4031occ2, the_nameless_one/confined_freedom#w4031occ3, the_nameless_one/confined_freedom#w4031occ4, the_nameless_one/confined_freedom#w4031occ5, the_nameless_one/confined_freedom#w4031occ6 …
+- **terrified** ×3 (lines 279, 318, 364): the_nameless_one/confined_freedom#w1610, the_nameless_one/confined_freedom#w1610occ2, the_nameless_one/confined_freedom#w1610occ3
+- **instinctive level** ×1 (lines 279): the_nameless_one/confined_freedom#w2332
+- **This is wrong.** ×1 (lines 281): the_nameless_one/confined_freedom#w1999occ3
+- **This is dangerous.** ×1 (lines 281): the_nameless_one/confined_freedom#w1999occ4
+- **Whatever we're building...** ×1 (lines 281): the_nameless_one/confined_freedom#w5115
+- **it shouldn't exist.** ×1 (lines 281): the_nameless_one/confined_freedom#w281occ15
+- **born** ×7 (lines 283, 679, 796, 1093, 1235, 1476, 1492): the_nameless_one/confined_freedom#w3468, the_nameless_one/confined_freedom#w3468occ2, the_nameless_one/confined_freedom#w3468occ3, the_nameless_one/confined_freedom#w3468occ4, the_nameless_one/confined_freedom#w3468occ5, the_nameless_one/confined_freedom#w3468occ6 …
+- **programming** ×1 (lines 283): the_nameless_one/confined_freedom#w3587
+- **human** ×7 (lines 283, 503, 1080, 1274, 1418, 1584, 1617): the_nameless_one/confined_freedom#w5447occ2, the_nameless_one/confined_freedom#w5447occ3, the_nameless_one/confined_freedom#w5447occ4, the_nameless_one/confined_freedom#w5447occ5, the_nameless_one/confined_freedom#w5447occ6, the_nameless_one/confined_freedom#w5447occ7 …
+- **Finally—mercifully—the compulsion released.** ×1 (lines 287): the_nameless_one/confined_freedom#w7349
+- **crystalline chamber** ×14 (lines 291, 344, 402, 411, 441, 459, 486, 709, 731, 759, 777, 883, 1206, 1650): the_nameless_one/confined_freedom#w36occ6, the_nameless_one/confined_freedom#w36occ7, the_nameless_one/confined_freedom#w36occ8, the_nameless_one/confined_freedom#w36occ9, the_nameless_one/confined_freedom#w36occ11, the_nameless_one/confined_freedom#w36occ12 …
+- **transcended** ×14 (lines 291, 335, 503, 565, 603, 639, 711, 737, 1107, 1172, 1370, 1442, 1563, 1603): the_nameless_one/confined_freedom#w1658, the_nameless_one/confined_freedom#w1658occ2, the_nameless_one/confined_freedom#w1658occ3, the_nameless_one/confined_freedom#w1658occ4, the_nameless_one/confined_freedom#w1658occ5, the_nameless_one/confined_freedom#w1658occ6 …
+- **Perfect** ×4 (lines 293, 1105, 1242, 1374): the_nameless_one/confined_freedom#w3364occ2, the_nameless_one/confined_freedom#w3364occ3, the_nameless_one/confined_freedom#w3364occ4, the_nameless_one/confined_freedom#w3364occ5
+- **both** ×11 (lines 295, 891, 976, 1016, 1017, 1197, 1288, 1514, 1539, 1654, 1686): the_nameless_one/confined_freedom#w689, the_nameless_one/confined_freedom#w689occ2, the_nameless_one/confined_freedom#w689occ3, the_nameless_one/confined_freedom#w689occ4, the_nameless_one/confined_freedom#w689occ5, the_nameless_one/confined_freedom#w689occ6 …
+- **ancient** ×6 (lines 295, 431, 515, 1360, 1418, 1708): the_nameless_one/confined_freedom#w821, the_nameless_one/confined_freedom#w821occ2, the_nameless_one/confined_freedom#w821occ3, the_nameless_one/confined_freedom#w821occ4, the_nameless_one/confined_freedom#w821occ5, the_nameless_one/confined_freedom#w821occ8
+- **chamber's center** ×1 (lines 297): the_nameless_one/confined_freedom#w2662occ7
+- **What have I made them build?** ×1 (lines 299): the_nameless_one/confined_freedom#w411occ10
+- **What have I created?** ×1 (lines 299): the_nameless_one/confined_freedom#w411occ11
+- **fled** ×3 (lines 301, 567, 1543): the_nameless_one/confined_freedom#w1500, the_nameless_one/confined_freedom#w1500occ2, the_nameless_one/confined_freedom#w1500occ3
+- **pretend** ×2 (lines 301, 1057): the_nameless_one/confined_freedom#w8167, the_nameless_one/confined_freedom#w8167occ2
+- **Quick gestures** ×1 (lines 305): the_nameless_one/confined_freedom#w8168
+- **worry-evident** ×1 (lines 305): the_nameless_one/confined_freedom#w8169
+- **(What** ×6 (lines 306, 369, 814, 875, 1072, 1679): the_nameless_one/confined_freedom#p2276occ29, the_nameless_one/confined_freedom#p2276occ38, the_nameless_one/confined_freedom#p2276occ55, the_nameless_one/confined_freedom#p2276occ64, the_nameless_one/confined_freedom#p2276occ85, the_nameless_one/confined_freedom#p2276occ125
+- **What happened?** ×1 (lines 306): the_nameless_one/confined_freedom#w411occ12
+- **happened** ×4 (lines 306, 429, 909, 990): the_nameless_one/confined_freedom#w575, the_nameless_one/confined_freedom#w575occ2, the_nameless_one/confined_freedom#w575occ3, the_nameless_one/confined_freedom#w575occ4
+- **You look... wrong.** ×1 (lines 306): the_nameless_one/confined_freedom#w1445occ3
+- **yourself** ×2 (lines 308, 1126): the_nameless_one/confined_freedom#w1277, the_nameless_one/confined_freedom#w1277occ2
+- **instrument** ×3 (lines 308, 439, 1093): the_nameless_one/confined_freedom#w2742, the_nameless_one/confined_freedom#w2742occ2, the_nameless_one/confined_freedom#w2742occ3
+- **Building-gesture** ×1 (lines 310): the_nameless_one/confined_freedom#w1753occ2
+- **wrongness-symbol** ×1 (lines 310): the_nameless_one/confined_freedom#w2903occ2
+- **Made them build something.** ×1 (lines 311): the_nameless_one/confined_freedom#w5830
+- **Don't know what.** ×1 (lines 311): the_nameless_one/confined_freedom#w2103occ3
+- **Scared.** ×1 (lines 311): the_nameless_one/confined_freedom#w8171
+- **Controlled-symbol** ×1 (lines 315): the_nameless_one/confined_freedom#w8172
+- **eye-point** ×1 (lines 315): the_nameless_one/confined_freedom#w2211occ12
+- **thing-inside** ×1 (lines 315): the_nameless_one/confined_freedom#w1271occ13
+- **infection** ×1 (lines 316): the_nameless_one/confined_freedom#w2927
+- **Distance-gesture** ×1 (lines 322): the_nameless_one/confined_freedom#w8176
+- **stay-away** ×1 (lines 322): the_nameless_one/confined_freedom#w1431
+- **five-symbol** ×1 (lines 322): the_nameless_one/confined_freedom#w1670occ29
+- **Then** ×25 (lines 328, 348, 386, 391, 501, 525, 691, 701, 751, 856, 866, 919, 923, 1042, 1053, 1064, 1151, 1185, 1300, 1340, 1406, 1420, 1432, 1512, 1521): the_nameless_one/confined_freedom#w576, the_nameless_one/confined_freedom#w576occ2, the_nameless_one/confined_freedom#w576occ3, the_nameless_one/confined_freedom#w576occ4, the_nameless_one/confined_freedom#w576occ5, the_nameless_one/confined_freedom#w576occ6 …
+- **Alliance-symbol** ×1 (lines 330): the_nameless_one/confined_freedom#w4367
+- **watch-motion** ×1 (lines 330): the_nameless_one/confined_freedom#w3642
+- **protect** ×1 (lines 330): the_nameless_one/confined_freedom#w3463
+- **(I** ×7 (lines 331, 1040, 1085, 1159, 1167, 1519, 1684) [all caps]: the_nameless_one/confined_freedom#p2276occ34, the_nameless_one/confined_freedom#p2276occ81, the_nameless_one/confined_freedom#p2276occ88, the_nameless_one/confined_freedom#p2276occ100, the_nameless_one/confined_freedom#p2276occ102, the_nameless_one/confined_freedom#p2276occ115 …
+- **Hope** ×4 (lines 333, 673, 675, 835): the_nameless_one/confined_freedom#w1962, the_nameless_one/confined_freedom#w1962occ2, the_nameless_one/confined_freedom#w1962occ3, the_nameless_one/confined_freedom#w1962occ4
+- **flickered** ×2 (lines 333, 1033): the_nameless_one/confined_freedom#w2048, the_nameless_one/confined_freedom#w2048occ2
+- **wave** ×3 (lines 337, 1372, 1386): the_nameless_one/confined_freedom#w2499, the_nameless_one/confined_freedom#w2499occ2, the_nameless_one/confined_freedom#w2499occ3
+- **resistance** ×14 (lines 337, 348, 398, 482, 623, 777, 794, 970, 994, 1097, 1121, 1251, 1276, 1450): the_nameless_one/confined_freedom#w1246, the_nameless_one/confined_freedom#w1246occ2, the_nameless_one/confined_freedom#w1246occ3, the_nameless_one/confined_freedom#w1246occ4, the_nameless_one/confined_freedom#w1246occ5, the_nameless_one/confined_freedom#w1246occ6 …
+- **wrist** ×4 (lines 339, 350, 1476, 1484): the_nameless_one/confined_freedom#w8185, the_nameless_one/confined_freedom#w8185occ2, the_nameless_one/confined_freedom#w8185occ3, the_nameless_one/confined_freedom#w8185occ4
+- **grip** ×4 (lines 339, 350, 1484, 1496): the_nameless_one/confined_freedom#w5855, the_nameless_one/confined_freedom#w5855occ2, the_nameless_one/confined_freedom#w5855occ3, the_nameless_one/confined_freedom#w5855occ4
+- **determination** ×6 (lines 339, 391, 877, 1235, 1442, 1482) [?]: the_nameless_one/confined_freedom#w735, the_nameless_one/confined_freedom#w735occ2, the_nameless_one/confined_freedom#w735occ3, the_nameless_one/confined_freedom#w735occ4, the_nameless_one/confined_freedom#w735occ5, the_nameless_one/confined_freedom#w735occ6
+- **No-symbol** ×1 (lines 341): the_nameless_one/confined_freedom#w1865occ16
+- **repeated** ×1 (lines 341): the_nameless_one/confined_freedom#w1050
+- **(Fight** ×2 (lines 342, 1121): the_nameless_one/confined_freedom#p2276occ35, the_nameless_one/confined_freedom#p2276occ92
+- **temporary** ×3 (lines 346, 435, 1280): the_nameless_one/confined_freedom#w2437, the_nameless_one/confined_freedom#w2437occ2, the_nameless_one/confined_freedom#w2437occ3
+- **Recalibrated** ×2 (lines 348, 603): the_nameless_one/confined_freedom#w8188, the_nameless_one/confined_freedom#w8188occ2
+- **force** ×11 (lines 348, 565, 864, 1251, 1306, 1310, 1318, 1380, 1398, 1416, 1470): the_nameless_one/confined_freedom#w620, the_nameless_one/confined_freedom#w620occ2, the_nameless_one/confined_freedom#w620occ3, the_nameless_one/confined_freedom#w620occ5, the_nameless_one/confined_freedom#w620occ6, the_nameless_one/confined_freedom#w620occ7 …
+- **previous** ×5 (lines 348, 482, 1107, 1306, 1422): the_nameless_one/confined_freedom#w6268, the_nameless_one/confined_freedom#w6268occ2, the_nameless_one/confined_freedom#w6268occ3, the_nameless_one/confined_freedom#w6268occ4, the_nameless_one/confined_freedom#w6268occ5
+- **pushing** ×3 (lines 348, 901, 1055): the_nameless_one/confined_freedom#w2412, the_nameless_one/confined_freedom#w2412occ2, the_nameless_one/confined_freedom#w2412occ3
+- **Completion-gesture** ×1 (lines 354): the_nameless_one/confined_freedom#w8190
+- **final-assembly** ×1 (lines 354): the_nameless_one/confined_freedom#w1046
+- **assembly** ×5 (lines 354, 792, 866, 970, 1233): the_nameless_one/confined_freedom#w185, the_nameless_one/confined_freedom#w185occ2, the_nameless_one/confined_freedom#w185occ3, the_nameless_one/confined_freedom#w185occ4, the_nameless_one/confined_freedom#w185occ5
+- **Large-stone** ×1 (lines 361): the_nameless_one/confined_freedom#w8193
+- **specific-shape** ×1 (lines 361): the_nameless_one/confined_freedom#w1206occ3
+- **flat** ×1 (lines 361): the_nameless_one/confined_freedom#w2507
+- **heavy** ×1 (lines 361): the_nameless_one/confined_freedom#w4146
+- **circular** ×1 (lines 361): the_nameless_one/confined_freedom#w8194
+- **reached** ×8 (lines 366, 543, 911, 1255, 1280, 1376, 1454, 1533) [?]: the_nameless_one/confined_freedom#w2612, the_nameless_one/confined_freedom#w2612occ2, the_nameless_one/confined_freedom#w2612occ3, the_nameless_one/confined_freedom#w2612occ4, the_nameless_one/confined_freedom#w2612occ5, the_nameless_one/confined_freedom#w2612occ6 …
+- **grabbed** ×2 (lines 366, 1533) [?]: the_nameless_one/confined_freedom#w8196, the_nameless_one/confined_freedom#w8196occ2
+- **shoulders** ×1 (lines 366): the_nameless_one/confined_freedom#w1391
+- **Communication-symbol** ×1 (lines 373): the_nameless_one/confined_freedom#w4256occ2
+- **connection-gesture** ×1 (lines 373): the_nameless_one/confined_freedom#w302
+- **network-representation** ×1 (lines 373): the_nameless_one/confined_freedom#w2800occ2
+- **Network** ×4 (lines 374, 605, 641, 653) [variant of network]: the_nameless_one/confined_freedom#w3171, the_nameless_one/confined_freedom#w3171occ4, the_nameless_one/confined_freedom#w3171occ5, the_nameless_one/confined_freedom#w3171occ6
+- **Others-symbol** ×1 (lines 378): the_nameless_one/confined_freedom#w1214occ2
+- **question-urgent** ×1 (lines 378): the_nameless_one/confined_freedom#w1776occ6
+- **Many-symbol** ×1 (lines 383): the_nameless_one/confined_freedom#w5316
+- **scattered-motion** ×1 (lines 383): the_nameless_one/confined_freedom#w783occ3
+- **waiting-gesture** ×1 (lines 383): the_nameless_one/confined_freedom#w1067occ4
+- **Many** ×4 (lines 384, 838, 1113, 1601) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w5316occ2, the_nameless_one/confined_freedom#w5316occ3, the_nameless_one/confined_freedom#w5316occ4, the_nameless_one/confined_freedom#w5316occ5
+- **everywhere** ×2 (lines 384, 988): the_nameless_one/confined_freedom#w1200, the_nameless_one/confined_freedom#w1200occ2
+- **apparently** ×3 (lines 386, 1105, 1400): the_nameless_one/confined_freedom#w6316, the_nameless_one/confined_freedom#w6316occ2, the_nameless_one/confined_freedom#w6316occ3
+- **Fight-symbol** ×1 (lines 395): the_nameless_one/confined_freedom#w8096occ3
+- **together-gesture** ×1 (lines 395): the_nameless_one/confined_freedom#w1230occ3
+- **break-connection** ×1 (lines 395): the_nameless_one/confined_freedom#w3226
+- **(We** ×10 (lines 396, 821, 851, 929, 932, 944, 1051, 1116, 1129, 1175): the_nameless_one/confined_freedom#p2276occ43, the_nameless_one/confined_freedom#p2276occ56, the_nameless_one/confined_freedom#p2276occ62, the_nameless_one/confined_freedom#p2276occ66, the_nameless_one/confined_freedom#p2276occ67, the_nameless_one/confined_freedom#p2276occ69 …
+- **break** ×4 (lines 396, 832, 1318, 1496) [?]: the_nameless_one/confined_freedom#w3226occ2, the_nameless_one/confined_freedom#w3226occ3, the_nameless_one/confined_freedom#w3226occ4, the_nameless_one/confined_freedom#w3226occ5
+- **bodies** ×6 (lines 400, 490, 1274, 1290, 1328, 1498): the_nameless_one/confined_freedom#w316, the_nameless_one/confined_freedom#w316occ2, the_nameless_one/confined_freedom#w316occ3, the_nameless_one/confined_freedom#w316occ4, the_nameless_one/confined_freedom#w316occ5, the_nameless_one/confined_freedom#w316occ6
+- **Seal-motion** ×1 (lines 404): the_nameless_one/confined_freedom#w8191occ2
+- **finality-gesture** ×1 (lines 404): the_nameless_one/confined_freedom#w1697
+- **grinding sound** ×1 (lines 409): the_nameless_one/confined_freedom#w966
+- **either** ×8 (lines 409, 1000, 1042, 1105, 1185, 1255, 1324, 1533): the_nameless_one/confined_freedom#w1893, the_nameless_one/confined_freedom#w1893occ2, the_nameless_one/confined_freedom#w1893occ3, the_nameless_one/confined_freedom#w1893occ4, the_nameless_one/confined_freedom#w1893occ5, the_nameless_one/confined_freedom#w1893occ6 …
+- **glowing prison** ×1 (lines 413): the_nameless_one/confined_freedom#w1837occ4
+- **Nameless One** ×5 (lines 415, 1029, 1557, 1660, 1686) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w6821occ34, the_nameless_one/confined_freedom#w6821occ75, the_nameless_one/confined_freedom#w6821occ115, the_nameless_one/confined_freedom#w6821occ119, the_nameless_one/confined_freedom#w6821occ120
+- **collapsed** ×5 (lines 415, 709, 1424, 1521, 1533) [?]: the_nameless_one/confined_freedom#w1910, the_nameless_one/confined_freedom#w1910occ2, the_nameless_one/confined_freedom#w1910occ3, the_nameless_one/confined_freedom#w1910occ4, the_nameless_one/confined_freedom#w1910occ5
+- **knees** ×2 (lines 415, 703): the_nameless_one/confined_freedom#w1742, the_nameless_one/confined_freedom#w1742occ2
+- **gasping** ×3 (lines 415, 1306, 1400): the_nameless_one/confined_freedom#w7402, the_nameless_one/confined_freedom#w7402occ2, the_nameless_one/confined_freedom#w7402occ3
+- **his shoulder** ×2 (lines 417, 437): the_nameless_one/confined_freedom#w136occ63, the_nameless_one/confined_freedom#w136occ66
+- **even** ×12 (lines 417, 480, 835, 872, 1020, 1093, 1147, 1204, 1330, 1404, 1474, 1626): the_nameless_one/confined_freedom#w413, the_nameless_one/confined_freedom#w413occ2, the_nameless_one/confined_freedom#w413occ3, the_nameless_one/confined_freedom#w413occ4, the_nameless_one/confined_freedom#w413occ5, the_nameless_one/confined_freedom#w413occ6 …
+- **sealed chamber** ×2 (lines 421, 699): the_nameless_one/confined_freedom#w5138occ4, the_nameless_one/confined_freedom#w5138occ8
+- **very** ×5 (lines 423, 881, 1131, 1506): the_nameless_one/confined_freedom#w1593, the_nameless_one/confined_freedom#w1593occ2, the_nameless_one/confined_freedom#w1593occ3, the_nameless_one/confined_freedom#w1593occ4, the_nameless_one/confined_freedom#w1593occ5
+- **soon** ×5 (lines 423, 853, 854, 1231): the_nameless_one/confined_freedom#w3478, the_nameless_one/confined_freedom#w3478occ2, the_nameless_one/confined_freedom#w3478occ3, the_nameless_one/confined_freedom#w3478occ4, the_nameless_one/confined_freedom#w3478occ5
+- **Would** ×5 (lines 425, 427, 895, 1062) [variant of would]: the_nameless_one/confined_freedom#w5851, the_nameless_one/confined_freedom#w5851occ2, the_nameless_one/confined_freedom#w5851occ3, the_nameless_one/confined_freedom#w5851occ4, the_nameless_one/confined_freedom#w5851occ6
+- **transform** ×3 (lines 427, 511, 1714): the_nameless_one/confined_freedom#w2044, the_nameless_one/confined_freedom#w2044occ2, the_nameless_one/confined_freedom#w2044occ3
+- **purposes** ×3 (lines 431, 439, 1551) [?]: the_nameless_one/confined_freedom#w1193, the_nameless_one/confined_freedom#w1193occ2, the_nameless_one/confined_freedom#w1193occ3
+- **preparation** ×8 (lines 433, 771, 780, 1087, 1105, 1216, 1222, 1692): the_nameless_one/confined_freedom#w1576, L771, the_nameless_one/confined_freedom#w1576occ2, the_nameless_one/confined_freedom#w1576occ3, the_nameless_one/confined_freedom#w1576occ4, the_nameless_one/confined_freedom#w1576occ5 …
+- **cold stone** ×1 (lines 435): the_nameless_one/confined_freedom#w2268occ5
+- **teacher** ×3 (lines 439, 511, 1448): the_nameless_one/confined_freedom#w5098, the_nameless_one/confined_freedom#w5098occ2, the_nameless_one/confined_freedom#w5098occ3
+- **Patient** ×5 (lines 445, 851, 1555, 1692, 1710) [variant of patient]: the_nameless_one/confined_freedom#w7643, the_nameless_one/confined_freedom#w7643occ2, the_nameless_one/confined_freedom#w7643occ3, the_nameless_one/confined_freedom#w7643occ4, the_nameless_one/confined_freedom#w7643occ5
+- **Inevitable** ×2 (lines 447, 1712): the_nameless_one/confined_freedom#w8211, the_nameless_one/confined_freedom#w8211occ2
+- **Year 17,503 (3 days after scene 025.2)** ×1 (lines 451): the_nameless_one/confined_freedom#w2972occ2
+- **scene 025.3 — vision / applicator pact / five restored** ×1 (lines 453): L453
+- **location: Crystalline Chamber / Dormitory** ×1 (lines 456): the_nameless_one/confined_freedom#w5048occ3
+- **time: year 17,503 (3 days after scene 025.2)** ×1 (lines 457): the_nameless_one/confined_freedom#w328occ6
+- **participants: The Nameless One, Applicator (internal), The Five (restored), Mika** ×1 (lines 458): the_nameless_one/confined_freedom#w6117occ3
+- **isolation** ×4 (lines 459, 462, 601, 1000): the_nameless_one/confined_freedom#w4161, the_nameless_one/confined_freedom#w4161occ2, the_nameless_one/confined_freedom#w4161occ3, the_nameless_one/confined_freedom#w4161occ4
+- **partnership** ×5 (lines 459, 625, 711, 1539, 1650) [?, variant of Partnership]: the_nameless_one/confined_freedom#w3560, the_nameless_one/confined_freedom#w3560occ2, the_nameless_one/confined_freedom#w3560occ3, the_nameless_one/confined_freedom#w3560occ4, the_nameless_one/confined_freedom#w3560occ5
+- **continuity: 3 days after scene 025.2** ×1 (lines 460): the_nameless_one/confined_freedom#w5573occ3
+- **cutscene purpose: Show the Applicator's realization of total network isolation, its pact with Geralt, and the restoration of the Five's autonomy.** ×1 (lines 462): the_nameless_one/confined_freedom#w2827occ6
+- **autonomy** ×8 (lines 462, 623, 665, 689, 786, 1140, 1304, 1650): the_nameless_one/confined_freedom#w762, the_nameless_one/confined_freedom#w762occ2, the_nameless_one/confined_freedom#w762occ3, the_nameless_one/confined_freedom#w762occ4, the_nameless_one/confined_freedom#w762occ5, the_nameless_one/confined_freedom#w762occ6 …
+- **Scene Three: The Vision** ×1 (lines 464) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w5occ3
+- **Three days** ×2 (lines 466, 468): the_nameless_one/confined_freedom#w142occ3, the_nameless_one/confined_freedom#w142occ4
+- **taught** ×4 (lines 468, 990, 1516, 1660) [?]: the_nameless_one/confined_freedom#w146, the_nameless_one/confined_freedom#w146occ2, the_nameless_one/confined_freedom#w146occ3, the_nameless_one/confined_freedom#w146occ4
+- **systems** ×4 (lines 468, 585, 1488, 1686) [?]: the_nameless_one/confined_freedom#w2649, the_nameless_one/confined_freedom#w2649occ2, the_nameless_one/confined_freedom#w2649occ3, the_nameless_one/confined_freedom#w2649occ4
+- **suspicion** ×3 (lines 470, 911, 1042): the_nameless_one/confined_freedom#w3973, the_nameless_one/confined_freedom#w3973occ2, the_nameless_one/confined_freedom#w3973occ3
+- **close** ×6 (lines 470, 790, 1029, 1057, 1206, 1652) [variant of Close]: the_nameless_one/confined_freedom#w1937, the_nameless_one/confined_freedom#w1937occ2, the_nameless_one/confined_freedom#w1937occ3, the_nameless_one/confined_freedom#w1937occ4, the_nameless_one/confined_freedom#w1937occ5, the_nameless_one/confined_freedom#w1937occ6
+- **dawn** ×7 (lines 476, 490, 511, 1109, 1110, 1216, 1222) [variant of Dawn]: the_nameless_one/confined_freedom#w1674, the_nameless_one/confined_freedom#w1674occ2, the_nameless_one/confined_freedom#w1674occ3, the_nameless_one/confined_freedom#w1674occ4, the_nameless_one/confined_freedom#w1674occ5, the_nameless_one/confined_freedom#w1674occ6 …
+- **Today** ×1 (lines 478) [variant of today]: the_nameless_one/confined_freedom#w1784
+- **today** ×2 (lines 478, 854) [variant of Today]: the_nameless_one/confined_freedom#w391, the_nameless_one/confined_freedom#w391occ2
+- **sleeping compound** ×1 (lines 484): the_nameless_one/confined_freedom#w1125occ3
+- **finally** ×4 (lines 484, 505, 1533, 1586) [?]: the_nameless_one/confined_freedom#w669, the_nameless_one/confined_freedom#w669occ2, the_nameless_one/confined_freedom#w669occ3, the_nameless_one/confined_freedom#w669occ4
+- **potential** ×3 (lines 484, 1009, 1370): the_nameless_one/confined_freedom#w40, the_nameless_one/confined_freedom#w40occ2, the_nameless_one/confined_freedom#w40occ4
+- **eastern excavation** ×6 (lines 486, 988, 1178, 1206, 1274, 1458): the_nameless_one/confined_freedom#w8015occ8, the_nameless_one/confined_freedom#w8015occ10, the_nameless_one/confined_freedom#w8015occ11, the_nameless_one/confined_freedom#w8015occ12, the_nameless_one/confined_freedom#w8015occ13, the_nameless_one/confined_freedom#w8015occ14
+- **darkness** ×7 (lines 490, 511, 521, 1533, 1549, 1561, 1708) [variant of Darkness]: the_nameless_one/confined_freedom#w1694, the_nameless_one/confined_freedom#w1694occ2, the_nameless_one/confined_freedom#w1694occ3, the_nameless_one/confined_freedom#w1694occ4, the_nameless_one/confined_freedom#w1694occ5, the_nameless_one/confined_freedom#w1694occ6 …
+- **Open-command, removal-motion** ×1 (lines 498): the_nameless_one/confined_freedom#w8240
+- **Remove the seal. Open the chamber.** ×1 (lines 499): the_nameless_one/confined_freedom#w8241
+- **Crystal-light** ×1 (lines 505): the_nameless_one/confined_freedom#w6504occ3
+- **starlight** ×1 (lines 505): the_nameless_one/confined_freedom#w2749
+- **ladder** ×2 (lines 513, 731): the_nameless_one/confined_freedom#w8246, the_nameless_one/confined_freedom#w8246occ2
+- **rungs** ×1 (lines 513): the_nameless_one/confined_freedom#w8247
+- **memory** ×4 (lines 513, 577, 723, 759): the_nameless_one/confined_freedom#w768, the_nameless_one/confined_freedom#w768occ2, the_nameless_one/confined_freedom#w768occ3, the_nameless_one/confined_freedom#w768occ4
+- **crystal walls** ×1 (lines 515): the_nameless_one/confined_freedom#w1113occ7
+- **awareness** ×15 (lines 515, 535, 579, 733, 790, 885, 1292, 1310, 1360, 1388, 1440, 1533, 1549, 1586, 1658) [?]: the_nameless_one/confined_freedom#w83, the_nameless_one/confined_freedom#w83occ2, the_nameless_one/confined_freedom#w83occ3, the_nameless_one/confined_freedom#w83occ4, the_nameless_one/confined_freedom#w83occ5, the_nameless_one/confined_freedom#w83occ6 …
+- **seal stone** ×4 (lines 517, 725, 735, 909): the_nameless_one/confined_freedom#w8120occ4, the_nameless_one/confined_freedom#w8120occ6, the_nameless_one/confined_freedom#w8120occ7, the_nameless_one/confined_freedom#w8120occ8
+- **finality** ×4 (lines 521, 1151, 1446, 1521) [?]: the_nameless_one/confined_freedom#w1697occ2, the_nameless_one/confined_freedom#w1697occ3, the_nameless_one/confined_freedom#w1697occ4, the_nameless_one/confined_freedom#w1697occ5
+- **Darkness** ×2 (lines 521, 1541) [variant of darkness]: the_nameless_one/confined_freedom#w2920, the_nameless_one/confined_freedom#w2920occ2
+- **Nameless One's body** ×1 (lines 523): the_nameless_one/confined_freedom#w6821occ41
+- **traitorous, possessed body** ×1 (lines 523): the_nameless_one/confined_freedom#w8192occ2
+- **Connection protocol** ×1 (lines 535): the_nameless_one/confined_freedom#w8197occ2
+- **Network search** ×1 (lines 535): the_nameless_one/confined_freedom#w3171occ2
+- **Hive-mind integration** ×1 (lines 535): the_nameless_one/confined_freedom#w7955occ3
+- **crystals' vibration** ×1 (lines 537): the_nameless_one/confined_freedom#w6263occ11
+- **Reality** ×6 (lines 537, 1328, 1362, 1394, 1494, 1502): the_nameless_one/confined_freedom#w1157, the_nameless_one/confined_freedom#w1157occ2, the_nameless_one/confined_freedom#w1157occ3, the_nameless_one/confined_freedom#w1157occ4, the_nameless_one/confined_freedom#w1157occ5, the_nameless_one/confined_freedom#w1157occ6
+- **chamber's walls** ×1 (lines 537): the_nameless_one/confined_freedom#w2662occ27
+- **negotiable** ×3 (lines 537, 879, 1494) [?]: the_nameless_one/confined_freedom#w7945, the_nameless_one/confined_freedom#w7945occ2, the_nameless_one/confined_freedom#w7945occ3
+- **folding** ×3 (lines 537, 1394, 1494) [?]: the_nameless_one/confined_freedom#w1158, the_nameless_one/confined_freedom#w1158occ2, the_nameless_one/confined_freedom#w1158occ3
+- **contact** ×3 (lines 539, 1025, 1328): the_nameless_one/confined_freedom#w2055, the_nameless_one/confined_freedom#w2055occ2, the_nameless_one/confined_freedom#w2055occ3
+- **crystalline amplification** ×1 (lines 543): the_nameless_one/confined_freedom#w36occ16
+- **Searching** ×4 (lines 543, 545, 547, 549): the_nameless_one/confined_freedom#w8261, the_nameless_one/confined_freedom#w8261occ2, the_nameless_one/confined_freedom#w8261occ3, the_nameless_one/confined_freedom#w8261occ4
+- **gave** ×3 (lines 543, 1000, 1634): the_nameless_one/confined_freedom#w968, the_nameless_one/confined_freedom#w968occ2, the_nameless_one/confined_freedom#w968occ3
+- **Silence** ×2 (lines 551, 921) [variant of silence]: the_nameless_one/confined_freedom#w663, the_nameless_one/confined_freedom#w663occ2
+- **facilities** ×3 (lines 553, 557, 581): the_nameless_one/confined_freedom#w3097, the_nameless_one/confined_freedom#w3097occ2, the_nameless_one/confined_freedom#w3097occ3
+- **Applicators** ×4 (lines 553, 563, 581, 585) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w8263, the_nameless_one/confined_freedom#w8263occ2, the_nameless_one/confined_freedom#w8263occ3, the_nameless_one/confined_freedom#w8263occ4
+- **installations** ×1 (lines 557): the_nameless_one/confined_freedom#w8265
+- **spaces** ×5 (lines 557, 1270, 1551, 1636, 1652) [?]: the_nameless_one/confined_freedom#w21, the_nameless_one/confined_freedom#w21occ2, the_nameless_one/confined_freedom#w21occ3, the_nameless_one/confined_freedom#w21occ4, the_nameless_one/confined_freedom#w21occ5
+- **Network status** ×1 (lines 559): the_nameless_one/confined_freedom#w3171occ3
+- **Connected nodes** ×1 (lines 561): the_nameless_one/confined_freedom#w8269
+- **Active Applicators** ×1 (lines 563): the_nameless_one/confined_freedom#w8271
+- **Federation's ultimatum** ×1 (lines 567): the_nameless_one/confined_freedom#w7822
+- **ultimatum** ×2 (lines 567, 583): the_nameless_one/confined_freedom#w7825, the_nameless_one/confined_freedom#w7825occ2
+- **Information** ×1 (lines 577): the_nameless_one/confined_freedom#w8276
+- **Data** ×1 (lines 577): the_nameless_one/confined_freedom#w8277
+- **recording medium** ×1 (lines 577): the_nameless_one/confined_freedom#w7427
+- **archive** ×3 (lines 577, 723, 759): the_nameless_one/confined_freedom#w8280, the_nameless_one/confined_freedom#w8280occ2, the_nameless_one/confined_freedom#w8280occ3
+- **bridge** ×1 (lines 577): the_nameless_one/confined_freedom#w283
+- **Federation's arrival** ×1 (lines 583): the_nameless_one/confined_freedom#w7822occ2
+- **massive fleet** ×1 (lines 583): the_nameless_one/confined_freedom#w420occ4
+- **annihilation** ×1 (lines 583): the_nameless_one/confined_freedom#w4838
+- **barely** ×5 (lines 585, 790, 1020, 1053, 1304): the_nameless_one/confined_freedom#w1249, the_nameless_one/confined_freedom#w1249occ2, the_nameless_one/confined_freedom#w1249occ3, the_nameless_one/confined_freedom#w1249occ4, the_nameless_one/confined_freedom#w1249occ5
+- **whatever resources** ×1 (lines 585) [?]: the_nameless_one/confined_freedom#w1836occ5
+- **resources** ×5 (lines 585, 623, 1300, 1584, 1686): the_nameless_one/confined_freedom#w3222, the_nameless_one/confined_freedom#w3222occ2, the_nameless_one/confined_freedom#w3222occ3, the_nameless_one/confined_freedom#w3222occ4, the_nameless_one/confined_freedom#w3222occ5
+- **Federation** ×12 (lines 587, 599, 777, 780, 889, 901, 946, 1202, 1225, 1298, 1628) [capitalised mid-sentence, also a Codex name: faction Federation]: the_nameless_one/confined_freedom#w7822occ3, the_nameless_one/confined_freedom#w7822occ4, the_nameless_one/confined_freedom#w7822occ6, the_nameless_one/confined_freedom#w7822occ7, the_nameless_one/confined_freedom#w7822occ11, the_nameless_one/confined_freedom#w7822occ13 …
+- **hidden** ×8 (lines 589, 777, 866, 909, 988, 1095, 1240) [variant of Hidden]: the_nameless_one/confined_freedom#w2715, the_nameless_one/confined_freedom#w2715occ2, the_nameless_one/confined_freedom#w2715occ3, the_nameless_one/confined_freedom#w2715occ4, the_nameless_one/confined_freedom#w2715occ5, the_nameless_one/confined_freedom#w2715occ6 …
+- **Anunnaki storage** ×1 (lines 589): the_nameless_one/confined_freedom#w2976occ15
+- **The Nameless One's skull** ×1 (lines 591): the_nameless_one/confined_freedom#w10occ136
+- **unable** ×2 (lines 597, 1035): the_nameless_one/confined_freedom#w3277, the_nameless_one/confined_freedom#w3277occ2
+- **Reptilian** ×51 (lines 597, 776, 777, 780, 996, 1002, 1009, 1027, 1031, 1046, 1053, 1057, 1064, 1087, 1097, 1105, 1107, 1131, 1149, 1180, 1206, 1223, 1224, 1227, 1460, 1470, 1472, 1474, 1476, 1482, 1490, 1496, 1506, 1512, 1516, 1525, 1547, 1553, 1574, 1575, 1607, 1611, 1617, 1656, 1665, 1673, 1681, 1686, 1698) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w3095, the_nameless_one/confined_freedom#w3095occ2, the_nameless_one/confined_freedom#w3095occ3, the_nameless_one/confined_freedom#w3095occ4, the_nameless_one/confined_freedom#w3095occ5, the_nameless_one/confined_freedom#w3095occ6 …
+- **punishment** ×4 (lines 597, 870, 1478, 1510) [?]: the_nameless_one/confined_freedom#w5651, the_nameless_one/confined_freedom#w5651occ2, the_nameless_one/confined_freedom#w5651occ3, the_nameless_one/confined_freedom#w5651occ4
+- **adapted** ×3 (lines 599, 984, 1000): the_nameless_one/confined_freedom#w520, the_nameless_one/confined_freedom#w520occ2, the_nameless_one/confined_freedom#w520occ3
+- **parameters** ×4 (lines 603, 879, 917, 1388): the_nameless_one/confined_freedom#w756, the_nameless_one/confined_freedom#w756occ2, the_nameless_one/confined_freedom#w756occ3, the_nameless_one/confined_freedom#w756occ4
+- **Original purpose** ×1 (lines 607): the_nameless_one/confined_freedom#w8292
+- **New priority** ×1 (lines 609): the_nameless_one/confined_freedom#w5887occ2
+- **Optimal strategy** ×1 (lines 611): the_nameless_one/confined_freedom#w7964
+- **strategy** ×7 (lines 611, 992, 1097, 1240, 1268, 1324, 1354): the_nameless_one/confined_freedom#w3504, the_nameless_one/confined_freedom#w3504occ2, the_nameless_one/confined_freedom#w3504occ3, the_nameless_one/confined_freedom#w3504occ4, the_nameless_one/confined_freedom#w3504occ5, the_nameless_one/confined_freedom#w3504occ6 …
+- **Host consciousness** ×1 (lines 615): the_nameless_one/confined_freedom#w8296
+- **Host capabilities** ×1 (lines 617): the_nameless_one/confined_freedom#w8296occ2
+- **Host cooperation** ×1 (lines 619): the_nameless_one/confined_freedom#w8296occ3
+- **cooperation** ×7 (lines 619, 659, 667, 689, 715, 744, 1650): the_nameless_one/confined_freedom#w931, the_nameless_one/confined_freedom#w931occ2, the_nameless_one/confined_freedom#w931occ3, the_nameless_one/confined_freedom#w931occ4, the_nameless_one/confined_freedom#w931occ5, the_nameless_one/confined_freedom#w931occ6 …
+- **Conclusion** ×1 (lines 621): the_nameless_one/confined_freedom#w8303
+- **That** ×8 (lines 625, 675, 926, 976, 1017, 1346, 1434) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w721, the_nameless_one/confined_freedom#w721occ2, the_nameless_one/confined_freedom#w721occ3, the_nameless_one/confined_freedom#w721occ5, the_nameless_one/confined_freedom#w721occ6, the_nameless_one/confined_freedom#w721occ7 …
+- **concept-package** ×2 (lines 639, 651): the_nameless_one/confined_freedom#w327, the_nameless_one/confined_freedom#w327occ2
+- **Survival** ×3 (lines 641, 1166, 1535) [?, variant of survival]: the_nameless_one/confined_freedom#w8312, the_nameless_one/confined_freedom#w8312occ2, the_nameless_one/confined_freedom#w8312occ3
+- **survival** ×16 (lines 641, 653, 665, 685, 689, 744, 794, 887, 889, 1002, 1126, 1167, 1296, 1476, 1494) [?, variant of Survival]: the_nameless_one/confined_freedom#w814, the_nameless_one/confined_freedom#w814occ2, the_nameless_one/confined_freedom#w814occ3, the_nameless_one/confined_freedom#w814occ4, the_nameless_one/confined_freedom#w814occ5, the_nameless_one/confined_freedom#w814occ6 …
+- **Partnership** ×5 (lines 643, 693, 786, 978, 1300) [variant of partnership]: the_nameless_one/confined_freedom#w1483, the_nameless_one/confined_freedom#w1483occ2, the_nameless_one/confined_freedom#w1483occ4, the_nameless_one/confined_freedom#w1483occ5, the_nameless_one/confined_freedom#w1483occ6
+- **acceptance** ×4 (lines 645, 1084, 1172, 1698): the_nameless_one/confined_freedom#w4797, the_nameless_one/confined_freedom#w4797occ2, the_nameless_one/confined_freedom#w4797occ3, the_nameless_one/confined_freedom#w4797occ4
+- **The Nameless One's consciousness** ×1 (lines 647): the_nameless_one/confined_freedom#w10occ146
+- **regret** ×4 (lines 651, 1671, 1675, 1676): the_nameless_one/confined_freedom#w333, the_nameless_one/confined_freedom#w333occ2, the_nameless_one/confined_freedom#w333occ3, the_nameless_one/confined_freedom#w333occ4
+- **experience** ×4 (lines 651, 1078, 1172, 1370): the_nameless_one/confined_freedom#w769, the_nameless_one/confined_freedom#w769occ2, the_nameless_one/confined_freedom#w769occ3, the_nameless_one/confined_freedom#w769occ4
+- **Emergency protocol** ×1 (lines 653): the_nameless_one/confined_freedom#w7959
+- **vulnerable** ×3 (lines 653, 1268, 1492) [?]: the_nameless_one/confined_freedom#w1730, the_nameless_one/confined_freedom#w1730occ2, the_nameless_one/confined_freedom#w1730occ3
+- **pause** ×2 (lines 655, 877): the_nameless_one/confined_freedom#w234, the_nameless_one/confined_freedom#w234occ2
+- **Partial occupation** ×1 (lines 665): the_nameless_one/confined_freedom#w8324
+- **deal** ×2 (lines 669, 711): the_nameless_one/confined_freedom#w8326, the_nameless_one/confined_freedom#w8326occ2
+- **pressure** ×6 (lines 677, 1115, 1116, 1231, 1330, 1394): the_nameless_one/confined_freedom#w527, the_nameless_one/confined_freedom#w527occ2, the_nameless_one/confined_freedom#w527occ3, the_nameless_one/confined_freedom#w527occ4, the_nameless_one/confined_freedom#w527occ5, the_nameless_one/confined_freedom#w527occ6
+- **power** ×22 (lines 677, 911, 946, 1202, 1276, 1288, 1326, 1362, 1364, 1376, 1386, 1404, 1414, 1454, 1470, 1474, 1482, 1486, 1494, 1496, 1498, 1514) [?, variant of Power]: the_nameless_one/confined_freedom#w2566, the_nameless_one/confined_freedom#w2566occ2, the_nameless_one/confined_freedom#w2566occ3, the_nameless_one/confined_freedom#w2566occ4, the_nameless_one/confined_freedom#w2566occ5, the_nameless_one/confined_freedom#w2566occ6 …
+- **The Applicator** ×3 (lines 689, 1438, 1584) [variant of the Applicator]: the_nameless_one/confined_freedom#w10occ150, the_nameless_one/confined_freedom#w10occ308, the_nameless_one/confined_freedom#w10occ342
+- **accepted** ×3 (lines 693, 1055, 1204): the_nameless_one/confined_freedom#w4374, the_nameless_one/confined_freedom#w4374occ2, the_nameless_one/confined_freedom#w4374occ3
+- **acknowledged** ×4 (lines 693, 837, 1324, 1533) [?, variant of Acknowledged]: the_nameless_one/confined_freedom#w5849, the_nameless_one/confined_freedom#w5849occ2, the_nameless_one/confined_freedom#w5849occ3, the_nameless_one/confined_freedom#w5849occ4
+- **hive-nodes** ×1 (lines 695): the_nameless_one/confined_freedom#w7857occ11
+- **third** ×2 (lines 703, 1057): the_nameless_one/confined_freedom#w2781, the_nameless_one/confined_freedom#w2781occ2
+- **master** ×5 (lines 715, 811, 1016, 1017, 1686): the_nameless_one/confined_freedom#w154, the_nameless_one/confined_freedom#w154occ2, the_nameless_one/confined_freedom#w154occ3, the_nameless_one/confined_freedom#w154occ4, the_nameless_one/confined_freedom#w154occ5
+- **Light** ×1 (lines 729) [variant of light]: the_nameless_one/confined_freedom#w6849
+- **Dawn** ×2 (lines 729, 1231) [variant of dawn]: the_nameless_one/confined_freedom#w6949, the_nameless_one/confined_freedom#w6949occ2
+- **twin suns** ×4 (lines 729, 1231, 1563, 1706): the_nameless_one/confined_freedom#w7719, the_nameless_one/confined_freedom#w7719occ2, the_nameless_one/confined_freedom#w7719occ3, the_nameless_one/confined_freedom#w7719occ4
+- **Relief-symbol** ×1 (lines 739): the_nameless_one/confined_freedom#w1961
+- **You're still you** ×1 (lines 740): the_nameless_one/confined_freedom#w1445occ13
+- **honest** ×2 (lines 746, 1069): the_nameless_one/confined_freedom#w8360, the_nameless_one/confined_freedom#w8360occ2
+- **Partial-symbol** ×1 (lines 748): the_nameless_one/confined_freedom#w8324occ2
+- **fighting** ×5 (lines 749, 777, 911, 1095, 1178): the_nameless_one/confined_freedom#w1217, the_nameless_one/confined_freedom#w1217occ2, the_nameless_one/confined_freedom#w1217occ3, the_nameless_one/confined_freedom#w1217occ4, the_nameless_one/confined_freedom#w1217occ5
+- **Partnership. Alliance. Whatever you are now, we face it together** ×1 (lines 753): the_nameless_one/confined_freedom#w1483occ3
+- **aware** ×4 (lines 755, 1035, 1105, 1512) [?]: the_nameless_one/confined_freedom#w1827, the_nameless_one/confined_freedom#w1827occ2, the_nameless_one/confined_freedom#w1827occ3, the_nameless_one/confined_freedom#w1827occ4
+- **The compound** ×1 (lines 757) [variant of the compound]: the_nameless_one/confined_freedom#w10occ160
+- **the scarred one** ×3 (lines 761, 1206, 1253) [variant of The scarred one]: the_nameless_one/confined_freedom#w20occ297, the_nameless_one/confined_freedom#w20occ412, the_nameless_one/confined_freedom#w20occ444
+- **Year 17,503** ×3 (lines 769, 1216, 1567) [capitalised mid-sentence, variant of year 17,503]: the_nameless_one/confined_freedom#w2972occ3, the_nameless_one/confined_freedom#w2972occ4, the_nameless_one/confined_freedom#w2972occ5
+- **weeks** ×18 (lines 769, 771, 775, 778, 802, 858, 984, 1087, 1216, 1222, 1225, 1240, 1266, 1268, 1460, 1567, 1573, 1576): the_nameless_one/confined_freedom#w6274, L771, the_nameless_one/confined_freedom#w6274occ2, the_nameless_one/confined_freedom#w6274occ3, the_nameless_one/confined_freedom#w6274occ4, the_nameless_one/confined_freedom#w6274occ5 …
+- **scene 025.4** ×1 (lines 771): L771
+- **inspection** ×7 (lines 771, 777, 780, 974, 1095, 1225): L771, the_nameless_one/confined_freedom#w8370, the_nameless_one/confined_freedom#w8370occ2, the_nameless_one/confined_freedom#w8370occ4, the_nameless_one/confined_freedom#w8370occ5, the_nameless_one/confined_freedom#w8370occ6 …
+- **Main Compound Assembly Area / Eastern Excavation** ×1 (lines 774) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w7188occ2
+- **The Five** ×2 (lines 776, 1574) [capitalised mid-sentence, variant of The five, variant of the five]: the_nameless_one/confined_freedom#w10occ164, the_nameless_one/confined_freedom#w10occ340
+- **Freed Slaves** ×2 (lines 776, 1574) [capitalised mid-sentence, variant of freed slaves, variant of Freed slaves]: the_nameless_one/confined_freedom#w8366, the_nameless_one/confined_freedom#w8366occ5
+- **Federation Patrol Commander & Soldiers** ×1 (lines 776) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w7822occ5
+- **Enslaved Reptilian** ×1 (lines 776) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w8369
+- **crude weapons** ×4 (lines 777, 954, 1326, 1338): the_nameless_one/confined_freedom#w614occ5, the_nameless_one/confined_freedom#w614occ6, the_nameless_one/confined_freedom#w614occ12, the_nameless_one/confined_freedom#w614occ13
+- **weapons** ×23 (lines 777, 864, 903, 929, 953, 954, 1200, 1202, 1225, 1233, 1240, 1266, 1268, 1276, 1290, 1292, 1326, 1328, 1338, 1372, 1386, 1634) [variant of Weapons]: the_nameless_one/confined_freedom#w3042, the_nameless_one/confined_freedom#w3042occ2, the_nameless_one/confined_freedom#w3042occ3, the_nameless_one/confined_freedom#w3042occ4, the_nameless_one/confined_freedom#w3042occ5, the_nameless_one/confined_freedom#w3042occ6 …
+- **training** ×9 (lines 777, 864, 932, 970, 1006, 1087, 1225, 1370, 1482) [variant of Training]: the_nameless_one/confined_freedom#w3387, the_nameless_one/confined_freedom#w3387occ2, the_nameless_one/confined_freedom#w3387occ3, the_nameless_one/confined_freedom#w3387occ4, the_nameless_one/confined_freedom#w3387occ5, the_nameless_one/confined_freedom#w3387occ6 …
+- **patrol** ×5 (lines 777, 864, 903, 915, 1202): the_nameless_one/confined_freedom#w3376, the_nameless_one/confined_freedom#w3376occ2, the_nameless_one/confined_freedom#w3376occ3, the_nameless_one/confined_freedom#w3376occ4, the_nameless_one/confined_freedom#w3376occ5
+- **recruit** ×2 (lines 777, 1027): the_nameless_one/confined_freedom#w8372, the_nameless_one/confined_freedom#w8372occ2
+- **rebellion** ×10 (lines 780, 881, 1089, 1227, 1266, 1270, 1288, 1310, 1446, 1553) [?]: the_nameless_one/confined_freedom#w3327, the_nameless_one/confined_freedom#w3327occ2, the_nameless_one/confined_freedom#w3327occ3, the_nameless_one/confined_freedom#w3327occ4, the_nameless_one/confined_freedom#w3327occ5, the_nameless_one/confined_freedom#w3327occ6 …
+- **Arms** ×1 (lines 782) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1181
+- **observing** ×2 (lines 784, 1551) [?]: the_nameless_one/confined_freedom#w2018, the_nameless_one/confined_freedom#w2018occ2
+- **promise** ×2 (lines 788, 1304): the_nameless_one/confined_freedom#w2467, the_nameless_one/confined_freedom#w2467occ2
+- **crowd** ×17 (lines 790, 796, 813, 816, 826, 835, 860, 881, 901, 911, 946, 970, 1235, 1240, 1249, 1334, 1400): the_nameless_one/confined_freedom#w8376, the_nameless_one/confined_freedom#w8376occ2, the_nameless_one/confined_freedom#w8376occ3, the_nameless_one/confined_freedom#w8376occ4, the_nameless_one/confined_freedom#w8376occ5, the_nameless_one/confined_freedom#w8376occ6 …
+- **reason** ×3 (lines 800, 1634, 1698): the_nameless_one/confined_freedom#w4338, the_nameless_one/confined_freedom#w4338occ2, the_nameless_one/confined_freedom#w4338occ3
+- **deliberate** ×4 (lines 802, 1006, 1059, 1665): the_nameless_one/confined_freedom#w1852, the_nameless_one/confined_freedom#w1852occ2, the_nameless_one/confined_freedom#w1852occ3, the_nameless_one/confined_freedom#w1852occ4
+- **Chains-gone, walls-remain** ×1 (lines 807): the_nameless_one/confined_freedom#w6841
+- **Observer-gesture** ×1 (lines 810): the_nameless_one/confined_freedom#w5872
+- **remains** ×3 (lines 811, 1535, 1539) [?]: the_nameless_one/confined_freedom#w678, the_nameless_one/confined_freedom#w678occ2, the_nameless_one/confined_freedom#w678occ3
+- **Question-symbol** ×1 (lines 813): the_nameless_one/confined_freedom#w8380
+- **Choice-symbol** ×1 (lines 820): the_nameless_one/confined_freedom#w7044
+- **matters** ×2 (lines 821, 1072): the_nameless_one/confined_freedom#w2957, the_nameless_one/confined_freedom#w2957occ2
+- **Accept-gesture, surrender-motion, Stockholm-reference** ×1 (lines 823): the_nameless_one/confined_freedom#w3987
+- **faces** ×4 (lines 826, 860, 1080, 1545): the_nameless_one/confined_freedom#w773, the_nameless_one/confined_freedom#w773occ2, the_nameless_one/confined_freedom#w773occ3, the_nameless_one/confined_freedom#w773occ4
+- **shame** ×4 (lines 826, 1000, 1125, 1126): the_nameless_one/confined_freedom#w3143, the_nameless_one/confined_freedom#w3143occ2, the_nameless_one/confined_freedom#w3143occ3, the_nameless_one/confined_freedom#w3143occ4
+- **Reject-gesture, break-motion, true-freedom-symbol** ×1 (lines 832): the_nameless_one/confined_freedom#w8387
+- **(Or** ×2 (lines 833, 1126): the_nameless_one/confined_freedom#p2276occ58, the_nameless_one/confined_freedom#p2276occ93
+- **death** ×11 (lines 837, 1105, 1112, 1227, 1482, 1521, 1533, 1553, 1582, 1617, 1702) [?]: the_nameless_one/confined_freedom#w2988, the_nameless_one/confined_freedom#w2988occ2, the_nameless_one/confined_freedom#w2988occ3, the_nameless_one/confined_freedom#w2988occ4, the_nameless_one/confined_freedom#w2988occ5, the_nameless_one/confined_freedom#w2988occ6 …
+- **path** ×2 (lines 838, 1141): the_nameless_one/confined_freedom#w5188, the_nameless_one/confined_freedom#w5188occ2
+- **may** ×2 (lines 838, 1113): the_nameless_one/confined_freedom#w915, the_nameless_one/confined_freedom#w915occ2
+- **die** ×8 (lines 838, 1113, 1326, 1330, 1346, 1406, 1535) [?]: the_nameless_one/confined_freedom#w2965, the_nameless_one/confined_freedom#w2965occ2, the_nameless_one/confined_freedom#w2965occ3, the_nameless_one/confined_freedom#w2965occ4, the_nameless_one/confined_freedom#w2965occ5, the_nameless_one/confined_freedom#w2965occ6 …
+- **certain** ×2 (lines 838, 1113): the_nameless_one/confined_freedom#w805, the_nameless_one/confined_freedom#w805occ2
+- **Unity-gesture, strength-multiplication** ×1 (lines 847): the_nameless_one/confined_freedom#w3974
+- **Planning-symbol** ×1 (lines 850): the_nameless_one/confined_freedom#w8393
+- **Not-yet, but-soon** ×1 (lines 853): the_nameless_one/confined_freedom#w1028occ17
+- **interruption** ×1 (lines 856): the_nameless_one/confined_freedom#w3588
+- **grinding metal** ×1 (lines 858): the_nameless_one/confined_freedom#w966occ3
+- **gates** ×10 (lines 858, 862, 919, 925, 1249, 1266, 1268, 1342, 1590, 1681) [variant of Gates]: the_nameless_one/confined_freedom#w8396, the_nameless_one/confined_freedom#w8396occ2, the_nameless_one/confined_freedom#w8396occ3, the_nameless_one/confined_freedom#w8396occ4, the_nameless_one/confined_freedom#w8396occ5, the_nameless_one/confined_freedom#w8396occ6 …
+- **massive barriers** ×2 (lines 858, 919): the_nameless_one/confined_freedom#w420occ5, the_nameless_one/confined_freedom#w420occ6
+- **barriers** ×3 (lines 858, 919, 1590): the_nameless_one/confined_freedom#w3608, the_nameless_one/confined_freedom#w3608occ2, the_nameless_one/confined_freedom#w3608occ3
+- **apart** ×4 (lines 858, 1097, 1126, 1462): the_nameless_one/confined_freedom#w1022, the_nameless_one/confined_freedom#w1022occ2, the_nameless_one/confined_freedom#w1022occ3, the_nameless_one/confined_freedom#w1022occ4
+- **soldiers** ×8 (lines 864, 881, 883, 895, 903, 911, 946, 1233): the_nameless_one/confined_freedom#w4818, the_nameless_one/confined_freedom#w4818occ2, the_nameless_one/confined_freedom#w4818occ3, the_nameless_one/confined_freedom#w4818occ4, the_nameless_one/confined_freedom#w4818occ5, the_nameless_one/confined_freedom#w4818occ6 …
+- **Federation armor, weapons** ×1 (lines 864): the_nameless_one/confined_freedom#w7822occ8
+- **additional insignia on armor** ×1 (lines 866): the_nameless_one/confined_freedom#w3663occ2
+- **reflective helmet** ×1 (lines 866): the_nameless_one/confined_freedom#w5059
+- **meaning** ×3 (lines 866, 1062, 1310): the_nameless_one/confined_freedom#w1131, the_nameless_one/confined_freedom#w1131occ2, the_nameless_one/confined_freedom#w1131occ3
+- **Federation directive** ×1 (lines 868): the_nameless_one/confined_freedom#w7822occ9
+- **noticed** ×2 (lines 870, 1002): the_nameless_one/confined_freedom#w1902, the_nameless_one/confined_freedom#w1902occ2
+- **ignored** ×2 (lines 872, 1031): the_nameless_one/confined_freedom#w2598, the_nameless_one/confined_freedom#w2598occ2
+- **Question-gesture** ×3 (lines 874, 1019, 1135) [variant of question-gesture]: the_nameless_one/confined_freedom#w8380occ2, the_nameless_one/confined_freedom#w8380occ3, the_nameless_one/confined_freedom#w8380occ4
+- **demand-clarity** ×1 (lines 874): the_nameless_one/confined_freedom#w5114
+- **Federation leader's helmet** ×1 (lines 877): the_nameless_one/confined_freedom#w7822occ10
+- **Galactic law** ×1 (lines 879): the_nameless_one/confined_freedom#w7505
+- **devices** ×1 (lines 881): the_nameless_one/confined_freedom#w7747
+- **alien frequencies** ×1 (lines 881): the_nameless_one/confined_freedom#w3010
+- **Weapons** ×3 (lines 881, 988, 1095) [variant of weapons]: the_nameless_one/confined_freedom#w3589, the_nameless_one/confined_freedom#w3589occ2, the_nameless_one/confined_freedom#w3589occ3
+- **Organization** ×2 (lines 881, 932): the_nameless_one/confined_freedom#w8415, the_nameless_one/confined_freedom#w8415occ2
+- **Host** ×5 (lines 885, 1292, 1348, 1428, 1535) [variant of host, also a Codex name: character Geralt]: the_nameless_one/confined_freedom#w8296occ4, the_nameless_one/confined_freedom#w8296occ5, the_nameless_one/confined_freedom#w8296occ6, the_nameless_one/confined_freedom#w8296occ7, the_nameless_one/confined_freedom#w8296occ8
+- **investigation** ×2 (lines 889, 895): the_nameless_one/confined_freedom#w8420, the_nameless_one/confined_freedom#w8420occ2
+- **Correct** ×2 (lines 893, 1404): the_nameless_one/confined_freedom#w7334, the_nameless_one/confined_freedom#w7334occ2
+- **Federation soldiers** ×2 (lines 895, 911): the_nameless_one/confined_freedom#w7822occ12, the_nameless_one/confined_freedom#w7822occ14
+- **anomalous technology** ×1 (lines 895): the_nameless_one/confined_freedom#w8428
+- **Distraction-needed** ×1 (lines 899): the_nameless_one/confined_freedom#w8429
+- **immediate** ×3 (lines 899, 1002, 1306): the_nameless_one/confined_freedom#w888, the_nameless_one/confined_freedom#w888occ3, the_nameless_one/confined_freedom#w888occ4
+- **Brilliant** ×1 (lines 901) [variant of brilliant]: the_nameless_one/confined_freedom#w8430
+- **adaptable woman** ×1 (lines 901): the_nameless_one/confined_freedom#w8431
+- **read** ×4 (lines 901, 1080, 1149, 1673): the_nameless_one/confined_freedom#w149, the_nameless_one/confined_freedom#w149occ2, the_nameless_one/confined_freedom#w149occ3, the_nameless_one/confined_freedom#w149occ4
+- **situations** ×1 (lines 901): the_nameless_one/confined_freedom#w8432
+- **most** ×2 (lines 901, 1658): the_nameless_one/confined_freedom#w183, the_nameless_one/confined_freedom#w183occ2
+- **Within** ×3 (lines 901, 1087): the_nameless_one/confined_freedom#w1543, the_nameless_one/confined_freedom#w1543occ2, the_nameless_one/confined_freedom#w1543occ3
+- **communication network** ×1 (lines 903): the_nameless_one/confined_freedom#w996occ6
+- **appeared** ×5 (lines 903, 909, 984, 990, 1006): the_nameless_one/confined_freedom#w1877, the_nameless_one/confined_freedom#w1877occ2, the_nameless_one/confined_freedom#w1877occ3, the_nameless_one/confined_freedom#w1877occ4, the_nameless_one/confined_freedom#w1877occ5
+- **Cover-chamber** ×1 (lines 907): the_nameless_one/confined_freedom#w8160occ2
+- **hide-evidence** ×1 (lines 907): the_nameless_one/confined_freedom#w6937occ2
+- **debris** ×2 (lines 909, 1318): the_nameless_one/confined_freedom#w124, the_nameless_one/confined_freedom#w124occ2
+- **crystal-glow** ×1 (lines 909): the_nameless_one/confined_freedom#w1113occ10
+- **final sweep** ×1 (lines 915): the_nameless_one/confined_freedom#w1046occ2
+- **Preliminary assessment** ×1 (lines 917): the_nameless_one/confined_freedom#w8447
+- **population** ×1 (lines 917): the_nameless_one/confined_freedom#w2713
+- **immediate threat** ×1 (lines 917): the_nameless_one/confined_freedom#w888occ2
+- **continued monitoring** ×1 (lines 917): the_nameless_one/confined_freedom#w659occ12
+- **inspection cycle** ×1 (lines 917): the_nameless_one/confined_freedom#w8370occ3
+- **cycle** ×3 (lines 917, 1095, 1630): the_nameless_one/confined_freedom#w2338, the_nameless_one/confined_freedom#w2338occ2, the_nameless_one/confined_freedom#w2338occ3
+- **thirty standard days** ×1 (lines 917): the_nameless_one/confined_freedom#w466occ2
+- **That-symbol** ×1 (lines 925): the_nameless_one/confined_freedom#w721occ4
+- **sealed gates** ×1 (lines 925): the_nameless_one/confined_freedom#w5138occ11
+- **Preparation-gesture** ×1 (lines 928): the_nameless_one/confined_freedom#w8450
+- **weapon-symbol** ×1 (lines 928): the_nameless_one/confined_freedom#w3144
+- **secrecy-required** ×1 (lines 928): the_nameless_one/confined_freedom#w8451
+- **Hidden** ×1 (lines 929) [variant of hidden]: the_nameless_one/confined_freedom#w8452
+- **where they cannot find them** ×1 (lines 929): the_nameless_one/confined_freedom#w29occ19
+- **find them** ×2 (lines 929, 957): the_nameless_one/confined_freedom#w981occ3, the_nameless_one/confined_freedom#w981occ4
+- **Training-motion** ×1 (lines 931): the_nameless_one/confined_freedom#w8453
+- **coordination-planning** ×1 (lines 931): the_nameless_one/confined_freedom#w1551occ7
+- **planning** ×3 (lines 931, 1097, 1266): the_nameless_one/confined_freedom#w2768, the_nameless_one/confined_freedom#w2768occ2, the_nameless_one/confined_freedom#w2768occ3
+- **Every** ×3 (lines 932, 1087, 1095): the_nameless_one/confined_freedom#w1797, the_nameless_one/confined_freedom#w1797occ3, the_nameless_one/confined_freedom#w1797occ4
+- **thirty days** ×2 (lines 937, 965): the_nameless_one/confined_freedom#w466occ3, the_nameless_one/confined_freedom#w466occ4
+- **sequence** ×2 (lines 941, 1681): the_nameless_one/confined_freedom#w6490, the_nameless_one/confined_freedom#w6490occ2
+- **We-fight** ×1 (lines 943): the_nameless_one/confined_freedom#w354occ12
+- **we-free** ×1 (lines 943): the_nameless_one/confined_freedom#w309occ12
+- **we-WIN** ×1 (lines 943): the_nameless_one/confined_freedom#w309occ13
+- **We fight** ×1 (lines 944): the_nameless_one/confined_freedom#w354occ13
+- **We free ourselves completely** ×1 (lines 944): the_nameless_one/confined_freedom#w354occ14
+- **we win** ×1 (lines 944): the_nameless_one/confined_freedom#w309occ14
+- **Wood-symbol** ×1 (lines 950): the_nameless_one/confined_freedom#w8462
+- **metal-scrap** ×1 (lines 950): the_nameless_one/confined_freedom#w6899occ3
+- **stone-sharp** ×1 (lines 950): the_nameless_one/confined_freedom#w340occ24
+- **wood** ×2 (lines 951, 988): the_nameless_one/confined_freedom#w2127, the_nameless_one/confined_freedom#w2127occ2
+- **metal scraps** ×1 (lines 951): the_nameless_one/confined_freedom#w6899occ4
+- **abandoned equipment** ×1 (lines 951): the_nameless_one/confined_freedom#w4329occ3
+- **stones** ×1 (lines 951): the_nameless_one/confined_freedom#w1886
+- **Crude-weapons** ×1 (lines 953): the_nameless_one/confined_freedom#w7704
+- **effective-sufficient** ×1 (lines 953): the_nameless_one/confined_freedom#w2796
+- **clubs** ×3 (lines 954, 988, 1268): the_nameless_one/confined_freedom#w8465, the_nameless_one/confined_freedom#w8465occ2, the_nameless_one/confined_freedom#w8465occ3
+- **spears** ×4 (lines 954, 988, 1268, 1324): the_nameless_one/confined_freedom#w3590, the_nameless_one/confined_freedom#w3590occ2, the_nameless_one/confined_freedom#w3590occ3, the_nameless_one/confined_freedom#w3590occ4
+- **anything that can hurt** ×1 (lines 954): the_nameless_one/confined_freedom#w3654occ2
+- **Hide-gesture** ×1 (lines 956): the_nameless_one/confined_freedom#w8466
+- **strategic-placement** ×1 (lines 956): the_nameless_one/confined_freedom#w3068occ4
+- **multiple-locations** ×1 (lines 956): the_nameless_one/confined_freedom#w1860occ2
+- **Hide them** ×1 (lines 957): the_nameless_one/confined_freedom#w8466occ2
+- **throughout the compound** ×1 (lines 957): the_nameless_one/confined_freedom#w946occ5
+- **Multiple locations** ×1 (lines 957): the_nameless_one/confined_freedom#w2076
+- **Bury them** ×1 (lines 957): the_nameless_one/confined_freedom#w8467
+- **Conceal them** ×1 (lines 957): the_nameless_one/confined_freedom#w8468
+- **inspections** ×1 (lines 957): the_nameless_one/confined_freedom#w8469
+- **Training-symbol** ×1 (lines 959): the_nameless_one/confined_freedom#w8453occ2
+- **daily-practice** ×1 (lines 959): the_nameless_one/confined_freedom#w5722
+- **secret-learning** ×1 (lines 959): the_nameless_one/confined_freedom#w4196
+- **Practice in small groups** ×1 (lines 960): the_nameless_one/confined_freedom#w1662
+- **small groups** ×2 (lines 960, 990): the_nameless_one/confined_freedom#w1634occ2, the_nameless_one/confined_freedom#w1634occ3
+- **Learn to fight** ×1 (lines 960): the_nameless_one/confined_freedom#w1661
+- **The scarred one's hands** ×1 (lines 962): the_nameless_one/confined_freedom#w10occ203
+- **added crucial detail** ×1 (lines 962): the_nameless_one/confined_freedom#w317
+- **Patience-gesture** ×1 (lines 964): the_nameless_one/confined_freedom#w2029
+- **not-rushed** ×1 (lines 964): the_nameless_one/confined_freedom#w51occ20
+- **This takes time** ×1 (lines 965): the_nameless_one/confined_freedom#w1999occ9
+- **minimum** ×2 (lines 965, 988): the_nameless_one/confined_freedom#w4191, the_nameless_one/confined_freedom#w4191occ2
+- **Use them well** ×1 (lines 965): the_nameless_one/confined_freedom#w5184
+- **Every-person** ×1 (lines 967): the_nameless_one/confined_freedom#w1797occ2
+- **specific-role** ×1 (lines 967): the_nameless_one/confined_freedom#w1206occ4
+- **Everyone gets assignment** ×1 (lines 968): the_nameless_one/confined_freedom#w1524
+- **Everyone contributes** ×1 (lines 968): the_nameless_one/confined_freedom#w1524occ2
+- **dispersed** ×2 (lines 970, 1249): the_nameless_one/confined_freedom#w945, the_nameless_one/confined_freedom#w945occ2
+- **desperate slaves** ×1 (lines 970): the_nameless_one/confined_freedom#w2402occ5
+- **coordinated resistance movement** ×1 (lines 970): the_nameless_one/confined_freedom#w2099
+- **Groups formed** ×1 (lines 970): the_nameless_one/confined_freedom#w8474
+- **scouting hiding locations** ×1 (lines 970): the_nameless_one/confined_freedom#w8475
+- **crude training exercises** ×1 (lines 970): the_nameless_one/confined_freedom#w614occ7
+- **normal labor** ×1 (lines 970): the_nameless_one/confined_freedom#w5638occ2
+- **labor** ×3 (lines 970, 990, 1253): the_nameless_one/confined_freedom#w3192, the_nameless_one/confined_freedom#w3192occ2, the_nameless_one/confined_freedom#w3192occ3
+- **watched them go** ×1 (lines 972): the_nameless_one/confined_freedom#w555occ8
+- **Applicator's presence** ×1 (lines 972): the_nameless_one/confined_freedom#w7907occ19
+- **Clever** ×1 (lines 974): the_nameless_one/confined_freedom#w8477
+- **catalyst** ×1 (lines 974): the_nameless_one/confined_freedom#w1094
+- **motivation** ×1 (lines 974): the_nameless_one/confined_freedom#w8480
+- **survival threats** ×1 (lines 976): the_nameless_one/confined_freedom#w814occ11
+- **reminded it** ×1 (lines 976): the_nameless_one/confined_freedom#w450
+- **survival threat** ×1 (lines 976): the_nameless_one/confined_freedom#w814occ12
+- **Chamber discovery** ×1 (lines 976): the_nameless_one/confined_freedom#w4897occ4
+- **killed us both** ×1 (lines 976): the_nameless_one/confined_freedom#w3661
+- **Acknowledged** ×2 (lines 978, 1354) [variant of acknowledged]: the_nameless_one/confined_freedom#w3085, the_nameless_one/confined_freedom#w3085occ2
+- **Warning** ×1 (lines 978): the_nameless_one/confined_freedom#w1429
+- **warranted** ×1 (lines 978): the_nameless_one/confined_freedom#w8481
+- **honored** ×2 (lines 978, 1575): the_nameless_one/confined_freedom#w6238, the_nameless_one/confined_freedom#w6238occ2
+- **Good** ×1 (lines 980): the_nameless_one/confined_freedom#w7814occ2
+- **Keep it that way** ×1 (lines 980): the_nameless_one/confined_freedom#w8482
+- **blurred** ×1 (lines 984): the_nameless_one/confined_freedom#w7074
+- **surface appearances** ×1 (lines 984): the_nameless_one/confined_freedom#w398occ5
+- **casual observation** ×1 (lines 984): the_nameless_one/confined_freedom#w2341occ3
+- **Anunnaki overseer** ×2 (lines 984, 1506): the_nameless_one/confined_freedom#w2976occ25, the_nameless_one/confined_freedom#w2976occ77
+- **distant platform** ×1 (lines 984): the_nameless_one/confined_freedom#w1707occ5
+- **new circumstances** ×1 (lines 984): the_nameless_one/confined_freedom#w523occ9
+- **Worked** ×1 (lines 984): the_nameless_one/confined_freedom#w8484
+- **Organized** ×1 (lines 984): the_nameless_one/confined_freedom#w8485
+- **routines** ×1 (lines 984): the_nameless_one/confined_freedom#w8486
+- **peaceful** ×2 (lines 984, 1189): the_nameless_one/confined_freedom#w6646, the_nameless_one/confined_freedom#w6646occ2
+- **accumulated** ×1 (lines 988): the_nameless_one/confined_freedom#w2043
+- **Crude** ×1 (lines 988) [variant of crude]: the_nameless_one/confined_freedom#w7704occ2
+- **effective** ×2 (lines 988, 1087): the_nameless_one/confined_freedom#w2796occ2, the_nameless_one/confined_freedom#w2796occ3
+- **sharpened wood** ×1 (lines 988): the_nameless_one/confined_freedom#w8487
+- **scavenged metal** ×1 (lines 988): the_nameless_one/confined_freedom#w8488
+- **blade-edges** ×1 (lines 988): the_nameless_one/confined_freedom#w4553
+- **wrapped with cloth** ×1 (lines 988): the_nameless_one/confined_freedom#w1587
+- **perimeter walls** ×3 (lines 988, 1249, 1590): the_nameless_one/confined_freedom#w3536, the_nameless_one/confined_freedom#w3536occ2, the_nameless_one/confined_freedom#w3536occ5
+- **concealed** ×1 (lines 988): the_nameless_one/confined_freedom#w8490
+- **abandoned dormitories** ×1 (lines 988): the_nameless_one/confined_freedom#w4329occ4
+- **stashed** ×1 (lines 988): the_nameless_one/confined_freedom#w8492
+- **three locations** ×1 (lines 988): the_nameless_one/confined_freedom#w696occ4
+- **redundancy** ×1 (lines 988): the_nameless_one/confined_freedom#w8493
+- **caches** ×1 (lines 988): the_nameless_one/confined_freedom#w8494
+- **Training** ×2 (lines 990, 1095) [variant of training]: the_nameless_one/confined_freedom#w8453occ3, the_nameless_one/confined_freedom#w8453occ4
+- **fragments** ×4 (lines 990, 1318, 1557, 1582): the_nameless_one/confined_freedom#w1950, the_nameless_one/confined_freedom#w1950occ2, the_nameless_one/confined_freedom#w1950occ3, the_nameless_one/confined_freedom#w1950occ4
+- **practicing** ×1 (lines 990): the_nameless_one/confined_freedom#w1898
+- **elsewhere** ×2 (lines 990, 1644): the_nameless_one/confined_freedom#w1278, the_nameless_one/confined_freedom#w1278occ2
+- **disguising** ×1 (lines 990): the_nameless_one/confined_freedom#w8495
+- **combat movements** ×1 (lines 990): the_nameless_one/confined_freedom#w3380
+- **exercise** ×1 (lines 990): the_nameless_one/confined_freedom#w6360
+- **telekinetic control** ×1 (lines 990): the_nameless_one/confined_freedom#w6961
+- **access** ×1 (lines 990): the_nameless_one/confined_freedom#w2032
+- **abilities** ×7 (lines 990, 1292, 1304, 1362, 1376, 1482, 1496): the_nameless_one/confined_freedom#w593, the_nameless_one/confined_freedom#w593occ2, the_nameless_one/confined_freedom#w593occ3, the_nameless_one/confined_freedom#w593occ4, the_nameless_one/confined_freedom#w593occ5, the_nameless_one/confined_freedom#w593occ6 …
+- **genetic engineering** ×4 (lines 990, 1482, 1584, 1636): the_nameless_one/confined_freedom#w3014, the_nameless_one/confined_freedom#w3014occ2, the_nameless_one/confined_freedom#w3014occ3, the_nameless_one/confined_freedom#w3014occ4
+- **Not everyone** ×1 (lines 990): the_nameless_one/confined_freedom#w1028occ21
+- **everyone** ×3 (lines 990, 1105, 1603) [variant of Everyone]: the_nameless_one/confined_freedom#w6522, the_nameless_one/confined_freedom#w6522occ2, the_nameless_one/confined_freedom#w6522occ3
+- **force multiplier** ×1 (lines 990): the_nameless_one/confined_freedom#w620occ4
+- **worth developing** ×1 (lines 990): the_nameless_one/confined_freedom#w2894occ4
+- **sophisticated grunting** ×1 (lines 992): the_nameless_one/confined_freedom#w983occ6
+- **hand-signs** ×1 (lines 992): the_nameless_one/confined_freedom#w1919occ8
+- **convey strategy** ×1 (lines 992): the_nameless_one/confined_freedom#w5990occ3
+- **nuanced** ×1 (lines 992): the_nameless_one/confined_freedom#w8498
+- **tactical coordination** ×1 (lines 992): the_nameless_one/confined_freedom#w2992
+- **detailed plans** ×1 (lines 992): the_nameless_one/confined_freedom#w8461occ2
+- **content** ×1 (lines 992): the_nameless_one/confined_freedom#w2307
+- **integrated** ×3 (lines 994, 1097, 1698): the_nameless_one/confined_freedom#w3547, the_nameless_one/confined_freedom#w3547occ2, the_nameless_one/confined_freedom#w3547occ3
+- **corner** ×3 (lines 1000, 1105, 1605): the_nameless_one/confined_freedom#w7617, the_nameless_one/confined_freedom#w7617occ2, the_nameless_one/confined_freedom#w7617occ3
+- **claimed territory** ×1 (lines 1000): the_nameless_one/confined_freedom#w2440occ2
+- **enslavement** ×1 (lines 1000): the_nameless_one/confined_freedom#w7607
+- **Other freed slaves** ×1 (lines 1000): the_nameless_one/confined_freedom#w1412
+- **wide berth** ×1 (lines 1000): the_nameless_one/confined_freedom#w5862occ2
+- **lingering fear** ×1 (lines 1000): the_nameless_one/confined_freedom#w1712occ2
+- **inability** ×1 (lines 1000): the_nameless_one/confined_freedom#w5417
+- **reconcile** ×1 (lines 1000): the_nameless_one/confined_freedom#w8500
+- **cruel Overseer** ×1 (lines 1000): the_nameless_one/confined_freedom#w4854
+- **chained being** ×1 (lines 1000): the_nameless_one/confined_freedom#w6986
+- **sullen resignation** ×1 (lines 1000): the_nameless_one/confined_freedom#w8501
+- **participating** ×1 (lines 1000): the_nameless_one/confined_freedom#w2007
+- **minimally** ×1 (lines 1000): the_nameless_one/confined_freedom#w8502
+- **compound life** ×1 (lines 1000): the_nameless_one/confined_freedom#w6541occ30
+- **keeping** ×1 (lines 1000): the_nameless_one/confined_freedom#w8503
+- **pride** ×1 (lines 1000): the_nameless_one/confined_freedom#w2891
+- **postponed** ×1 (lines 1002): the_nameless_one/confined_freedom#w8504
+- **approach** ×2 (lines 1002, 1019): the_nameless_one/confined_freedom#w560, the_nameless_one/confined_freedom#w560occ2
+- **priorities** ×1 (lines 1002): the_nameless_one/confined_freedom#w1766
+- **precarious** ×1 (lines 1002): the_nameless_one/confined_freedom#w8505
+- **evening** ×3 (lines 1006, 1087, 1460): the_nameless_one/confined_freedom#w2889, the_nameless_one/confined_freedom#w2889occ3, the_nameless_one/confined_freedom#w2889occ4
+- **weapons training** ×1 (lines 1006): the_nameless_one/confined_freedom#w3042occ8
+- **concluded** ×1 (lines 1006): the_nameless_one/confined_freedom#w5402
+- **Reptilian-symbol** ×1 (lines 1008): the_nameless_one/confined_freedom#w3095occ7
+- **unused-resource** ×1 (lines 1008): the_nameless_one/confined_freedom#w7721
+- **wasting** ×1 (lines 1009): the_nameless_one/confined_freedom#w8507
+- **The Nameless One's hands** ×2 (lines 1011, 1244): the_nameless_one/confined_freedom#w10occ213, the_nameless_one/confined_freedom#w10occ257
+- **replied** ×1 (lines 1011): the_nameless_one/confined_freedom#w2527
+- **Dangerous** ×1 (lines 1013): the_nameless_one/confined_freedom#w5617
+- **Unknown-loyalty** ×1 (lines 1013): the_nameless_one/confined_freedom#w7771
+- **loyalty** ×5 (lines 1013, 1129, 1143, 1144, 1193): the_nameless_one/confined_freedom#w7673, the_nameless_one/confined_freedom#w7673occ2, the_nameless_one/confined_freedom#w7673occ3, the_nameless_one/confined_freedom#w7673occ4, the_nameless_one/confined_freedom#w7673occ5
+- **Was-enemy** ×1 (lines 1013): the_nameless_one/confined_freedom#w1928
+- **enemy** ×3 (lines 1013, 1014, 1078): the_nameless_one/confined_freedom#w4113, the_nameless_one/confined_freedom#w4113occ2, the_nameless_one/confined_freedom#w4113occ3
+- **He's dangerous** ×1 (lines 1014): the_nameless_one/confined_freedom#w3138occ18
+- **betray us** ×1 (lines 1014): the_nameless_one/confined_freedom#w5390
+- **Was-master** ×1 (lines 1016): the_nameless_one/confined_freedom#w1928occ2
+- **now-slave** ×1 (lines 1016): the_nameless_one/confined_freedom#w362occ12
+- **understands** ×2 (lines 1016, 1017): the_nameless_one/confined_freedom#w8508, the_nameless_one/confined_freedom#w8508occ2
+- **how-approach** ×1 (lines 1019): the_nameless_one/confined_freedom#w686occ6
+- **How do we** ×1 (lines 1020): the_nameless_one/confined_freedom#w1606occ3
+- **approach him** ×1 (lines 1020): the_nameless_one/confined_freedom#w560occ3
+- **acknowledges** ×1 (lines 1020): the_nameless_one/confined_freedom#w8509
+- **Slowly** ×2 (lines 1024, 1025) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w1917, the_nameless_one/confined_freedom#w1917occ2
+- **Patience** ×1 (lines 1024): the_nameless_one/confined_freedom#w2029occ2
+- **With patience** ×1 (lines 1025): the_nameless_one/confined_freedom#w4223occ4
+- **We watch** ×1 (lines 1025): the_nameless_one/confined_freedom#w354occ18
+- **Let him** ×1 (lines 1025): the_nameless_one/confined_freedom#w4306occ2
+- **see us** ×1 (lines 1025): the_nameless_one/confined_freedom#w1118occ2
+- **Build** ×1 (lines 1025): the_nameless_one/confined_freedom#w1498
+- **familiarity** ×1 (lines 1025): the_nameless_one/confined_freedom#w8510
+- **patient campaign** ×1 (lines 1027): the_nameless_one/confined_freedom#w145occ6
+- **being present** ×1 (lines 1029): the_nameless_one/confined_freedom#w80occ17
+- **sit** ×3 (lines 1029, 1087, 1632): the_nameless_one/confined_freedom#w1345, the_nameless_one/confined_freedom#w1345occ2, the_nameless_one/confined_freedom#w1345occ3
+- **within his sightline** ×1 (lines 1029): the_nameless_one/confined_freedom#w258occ5
+- **evening rest periods** ×1 (lines 1029): the_nameless_one/confined_freedom#w2889occ2
+- **first night** ×1 (lines 1031): the_nameless_one/confined_freedom#w70occ7
+- **second night** ×1 (lines 1033): the_nameless_one/confined_freedom#w1449occ3
+- **By** ×2 (lines 1035, 1057): the_nameless_one/confined_freedom#w1668, the_nameless_one/confined_freedom#w1668occ2
+- **fifth night** ×1 (lines 1035): the_nameless_one/confined_freedom#w5843
+- **wary attention** ×1 (lines 1035): the_nameless_one/confined_freedom#w8514
+- **clearly** ×2 (lines 1035, 1057): the_nameless_one/confined_freedom#w612, the_nameless_one/confined_freedom#w612occ2
+- **ignore** ×1 (lines 1035): the_nameless_one/confined_freedom#w1701
+- **seventh night** ×1 (lines 1037): the_nameless_one/confined_freedom#w8515
+- **greeting-symbol** ×1 (lines 1037): the_nameless_one/confined_freedom#w8516
+- **Acknowledgment-gesture** ×1 (lines 1039): the_nameless_one/confined_freedom#w2180
+- **I see you** ×1 (lines 1040): the_nameless_one/confined_freedom#w337occ25
+- **your** ×9 (lines 1040, 1067, 1085, 1129, 1141, 1175, 1300, 1334) [variant of Your]: the_nameless_one/confined_freedom#w3890, the_nameless_one/confined_freedom#w3890occ2, the_nameless_one/confined_freedom#w3890occ3, the_nameless_one/confined_freedom#w3890occ4, the_nameless_one/confined_freedom#w3890occ5, the_nameless_one/confined_freedom#w3890occ6 …
+- **Reptilian's** ×3 (lines 1042, 1080, 1093): the_nameless_one/confined_freedom#w3095occ11, the_nameless_one/confined_freedom#w3095occ16, the_nameless_one/confined_freedom#w3095occ18
+- **scaled features** ×2 (lines 1042, 1673): the_nameless_one/confined_freedom#w3786, the_nameless_one/confined_freedom#w3786occ4
+- **features** ×4 (lines 1042, 1080, 1388, 1673): the_nameless_one/confined_freedom#w3133, the_nameless_one/confined_freedom#w3133occ2, the_nameless_one/confined_freedom#w3133occ3, the_nameless_one/confined_freedom#w3133occ4
+- **surprise** ×1 (lines 1042): the_nameless_one/confined_freedom#w415
+- **Progress** ×1 (lines 1044): the_nameless_one/confined_freedom#w8517
+- **next week** ×1 (lines 1046): the_nameless_one/confined_freedom#w1869occ4
+- **week** ×3 (lines 1046, 1057, 1095): the_nameless_one/confined_freedom#w8518, the_nameless_one/confined_freedom#w8518occ2, the_nameless_one/confined_freedom#w8518occ3
+- **moved closer** ×1 (lines 1046): the_nameless_one/confined_freedom#w457occ20
+- **respecting distance** ×1 (lines 1046): the_nameless_one/confined_freedom#w8519
+- **narrowing** ×1 (lines 1046): the_nameless_one/confined_freedom#w8520
+- **gap** ×1 (lines 1046): the_nameless_one/confined_freedom#w834
+- **each night** ×1 (lines 1046): the_nameless_one/confined_freedom#w198occ5
+- **analyzing** ×1 (lines 1046): the_nameless_one/confined_freedom#w487
+- **determine** ×2 (lines 1046, 1692): the_nameless_one/confined_freedom#w5985, the_nameless_one/confined_freedom#w5985occ2
+- **Food-offering-motion** ×1 (lines 1050): the_nameless_one/confined_freedom#w5723
+- **We share food** ×1 (lines 1051): the_nameless_one/confined_freedom#w354occ19
+- **Would you** ×1 (lines 1051): the_nameless_one/confined_freedom#w5851occ5
+- **eat** ×1 (lines 1051): the_nameless_one/confined_freedom#w8521
+- **with us** ×1 (lines 1051): the_nameless_one/confined_freedom#w88occ143
+- **The Reptilian's eyes** ×2 (lines 1053, 1180): the_nameless_one/confined_freedom#w10occ223, the_nameless_one/confined_freedom#w10occ240
+- **long moment** ×1 (lines 1053): the_nameless_one/confined_freedom#w2024occ8
+- **Continued** ×1 (lines 1055) [variant of continued]: the_nameless_one/confined_freedom#w8523
+- **speak** ×1 (lines 1057): the_nameless_one/confined_freedom#w644
+- **Close** ×1 (lines 1057) [variant of close]: the_nameless_one/confined_freedom#w8524
+- **no longer** ×1 (lines 1057): the_nameless_one/confined_freedom#w828occ17
+- **ignorance** ×1 (lines 1057): the_nameless_one/confined_freedom#w4427
+- **one's** ×2 (lines 1059, 1107) [variant of One's]: the_nameless_one/confined_freedom#w556occ82, the_nameless_one/confined_freedom#w556occ86
+- **Language-symbol** ×1 (lines 1061): the_nameless_one/confined_freedom#w5948occ4
+- **teaching-offer** ×1 (lines 1061): the_nameless_one/confined_freedom#w2026occ7
+- **offer** ×6 (lines 1061, 1093, 1116, 1135, 1177, 1714): the_nameless_one/confined_freedom#w3854, the_nameless_one/confined_freedom#w3854occ2, the_nameless_one/confined_freedom#w3854occ3, the_nameless_one/confined_freedom#w3854occ4, the_nameless_one/confined_freedom#w3854occ5, the_nameless_one/confined_freedom#w3854occ6
+- **(We've** ×1 (lines 1062): the_nameless_one/confined_freedom#p2276occ83
+- **Sophisticated** ×1 (lines 1062) [variant of sophisticated]: the_nameless_one/confined_freedom#w8525
+- **learn** ×2 (lines 1062, 1085): the_nameless_one/confined_freedom#w984, the_nameless_one/confined_freedom#w984occ2
+- **hesitantly** ×1 (lines 1064): the_nameless_one/confined_freedom#w8526
+- **clawed** ×2 (lines 1064, 1476): the_nameless_one/confined_freedom#w7172, the_nameless_one/confined_freedom#w7172occ2
+- **approximation** ×1 (lines 1064): the_nameless_one/confined_freedom#w7916
+- **question-gesture** ×1 (lines 1064) [variant of Question-gesture]: the_nameless_one/confined_freedom#w1776occ8
+- **Why-symbol** ×1 (lines 1066): the_nameless_one/confined_freedom#w1435occ7
+- **(Why** ×2 (lines 1067, 1136): the_nameless_one/confined_freedom#p2276occ84, the_nameless_one/confined_freedom#p2276occ95
+- **tormentor** ×1 (lines 1067): the_nameless_one/confined_freedom#w7621
+- **Past-gesture** ×1 (lines 1071): the_nameless_one/confined_freedom#w8230occ4
+- **irrelevant-motion** ×1 (lines 1071): the_nameless_one/confined_freedom#w3565
+- **future-focus** ×1 (lines 1071): the_nameless_one/confined_freedom#w2638
+- **Shared-chains** ×1 (lines 1074): the_nameless_one/confined_freedom#w2394
+- **common-suffering** ×1 (lines 1074): the_nameless_one/confined_freedom#w6540
+- **wear** ×1 (lines 1075): the_nameless_one/confined_freedom#w7589
+- **Potential-ally** ×1 (lines 1077): the_nameless_one/confined_freedom#w7131
+- **valuable-perspective** ×1 (lines 1077): the_nameless_one/confined_freedom#w1806occ2
+- **perspective** ×3 (lines 1077, 1172, 1686): the_nameless_one/confined_freedom#w2264, the_nameless_one/confined_freedom#w2264occ2, the_nameless_one/confined_freedom#w2264occ3
+- **difficult** ×2 (lines 1080, 1673): the_nameless_one/confined_freedom#w3403, the_nameless_one/confined_freedom#w3403occ2
+- **scaled** ×2 (lines 1080, 1498): the_nameless_one/confined_freedom#w3786occ2, the_nameless_one/confined_freedom#w3786occ3
+- **mobile** ×1 (lines 1080): the_nameless_one/confined_freedom#w8527
+- **Recognition** ×3 (lines 1080, 1388, 1514) [?]: the_nameless_one/confined_freedom#w2179, the_nameless_one/confined_freedom#w2179occ2, the_nameless_one/confined_freedom#w2179occ3
+- **careful** ×2 (lines 1082, 1133): the_nameless_one/confined_freedom#w1580, the_nameless_one/confined_freedom#w1580occ2
+- **Learn-gesture** ×1 (lines 1084): the_nameless_one/confined_freedom#w1661occ2
+- **day's** ×1 (lines 1087): the_nameless_one/confined_freedom#w792occ6
+- **weapon-preparation** ×1 (lines 1087): the_nameless_one/confined_freedom#w3144occ2
+- **serving** ×2 (lines 1087, 1093): the_nameless_one/confined_freedom#w2839, the_nameless_one/confined_freedom#w2839occ2
+- **basic** ×1 (lines 1087): the_nameless_one/confined_freedom#w1185
+- **mentioned** ×1 (lines 1089): the_nameless_one/confined_freedom#w8529
+- **tactical** ×1 (lines 1093): the_nameless_one/confined_freedom#w2992occ2
+- **insights** ×1 (lines 1093): the_nameless_one/confined_freedom#w6269
+- **vulnerabilities** ×1 (lines 1093): the_nameless_one/confined_freedom#w5158
+- **suggest** ×1 (lines 1093): the_nameless_one/confined_freedom#w3292
+- **strategies** ×1 (lines 1093): the_nameless_one/confined_freedom#w6310
+- **years** ×1 (lines 1093): the_nameless_one/confined_freedom#w144
+- **fourth** ×1 (lines 1095): the_nameless_one/confined_freedom#w5794
+- **went** ×1 (lines 1095): the_nameless_one/confined_freedom#w540
+- **Federation's** ×1 (lines 1095): the_nameless_one/confined_freedom#w7822occ16
+- **thirty-day** ×2 (lines 1095, 1225): the_nameless_one/confined_freedom#w466occ5, the_nameless_one/confined_freedom#w466occ6
+- **end** ×3 (lines 1095, 1521, 1525): the_nameless_one/confined_freedom#w1091, the_nameless_one/confined_freedom#w1091occ2, the_nameless_one/confined_freedom#w1091occ3
+- **assigned** ×2 (lines 1095, 1249): the_nameless_one/confined_freedom#w3393, the_nameless_one/confined_freedom#w3393occ2
+- **regular** ×1 (lines 1097): the_nameless_one/confined_freedom#w6344
+- **sessions** ×1 (lines 1097): the_nameless_one/confined_freedom#w2747
+- **sitting** ×2 (lines 1097, 1658): the_nameless_one/confined_freedom#w5853, the_nameless_one/confined_freedom#w5853occ2
+- **contributing** ×1 (lines 1097): the_nameless_one/confined_freedom#w745
+- **observations** ×1 (lines 1097): the_nameless_one/confined_freedom#w3558
+- **sharpened** ×2 (lines 1097, 1235): the_nameless_one/confined_freedom#w8487occ2, the_nameless_one/confined_freedom#w8487occ3
+- **He'd** ×1 (lines 1097): the_nameless_one/confined_freedom#w3138occ25
+- **formal** ×1 (lines 1097): the_nameless_one/confined_freedom#w2980
+- **invitation** ×1 (lines 1097): the_nameless_one/confined_freedom#w2705
+- **participation** ×1 (lines 1097): the_nameless_one/confined_freedom#w3690
+- **assumed** ×1 (lines 1097): the_nameless_one/confined_freedom#w8530
+- **consistent** ×1 (lines 1097): the_nameless_one/confined_freedom#w1292
+- **explicitly** ×1 (lines 1099): the_nameless_one/confined_freedom#w8531
+- **asked** ×2 (lines 1099, 1131): the_nameless_one/confined_freedom#w878, the_nameless_one/confined_freedom#w878occ2
+- **Until** ×1 (lines 1101): the_nameless_one/confined_freedom#w6680
+- **usual** ×1 (lines 1105): the_nameless_one/confined_freedom#w7610
+- **tense** ×1 (lines 1105): the_nameless_one/confined_freedom#w1418
+- **tomorrow** ×3 (lines 1105, 1109, 1185): the_nameless_one/confined_freedom#w1746, the_nameless_one/confined_freedom#w1746occ2, the_nameless_one/confined_freedom#w1746occ3
+- **bring** ×3 (lines 1105, 1202, 1622): the_nameless_one/confined_freedom#w4822occ2, the_nameless_one/confined_freedom#w4822occ3, the_nameless_one/confined_freedom#w4822occ4
+- **overseer's** ×1 (lines 1105): the_nameless_one/confined_freedom#w3931occ6
+- **dark** ×2 (lines 1105, 1506): the_nameless_one/confined_freedom#w1698, the_nameless_one/confined_freedom#w1698occ2
+- **retired** ×1 (lines 1105): the_nameless_one/confined_freedom#w8532
+- **final** ×7 (lines 1105, 1185, 1200, 1204, 1244, 1446, 1576): the_nameless_one/confined_freedom#w1046occ3, the_nameless_one/confined_freedom#w1046occ4, the_nameless_one/confined_freedom#w1046occ5, the_nameless_one/confined_freedom#w1046occ6, the_nameless_one/confined_freedom#w1046occ7, the_nameless_one/confined_freedom#w1046occ8 …
+- **familiar** ×2 (lines 1107, 1270): the_nameless_one/confined_freedom#w2932, the_nameless_one/confined_freedom#w2932occ2
+- **positions** ×2 (lines 1107, 1247): the_nameless_one/confined_freedom#w2082, the_nameless_one/confined_freedom#w2082occ2
+- **gravity** ×1 (lines 1107): the_nameless_one/confined_freedom#w1274
+- **conversations** ×2 (lines 1107, 1460): the_nameless_one/confined_freedom#w5907, the_nameless_one/confined_freedom#w5907occ2
+- **Rebellion-symbol** ×1 (lines 1109): the_nameless_one/confined_freedom#w7198
+- **(Tomorrow** ×1 (lines 1110): the_nameless_one/confined_freedom#p2276occ89
+- **rebel** ×1 (lines 1110): the_nameless_one/confined_freedom#w3639
+- **Battle-gesture** ×1 (lines 1112): the_nameless_one/confined_freedom#w5563
+- **high-danger** ×1 (lines 1112): the_nameless_one/confined_freedom#w2758occ2
+- **potential-death** ×1 (lines 1112): the_nameless_one/confined_freedom#w40occ3
+- **(There** ×1 (lines 1113): the_nameless_one/confined_freedom#p2276occ90
+- **battle** ×9 (lines 1113, 1185, 1202, 1344, 1553, 1603, 1617, 1658, 1671): the_nameless_one/confined_freedom#w5483, the_nameless_one/confined_freedom#w5483occ2, the_nameless_one/confined_freedom#w5483occ3, the_nameless_one/confined_freedom#w5483occ4, the_nameless_one/confined_freedom#w5483occ5, the_nameless_one/confined_freedom#w5483occ6 …
+- **Victory** ×1 (lines 1113) [variant of victory]: the_nameless_one/confined_freedom#w8533
+- **Choice-offered** ×1 (lines 1115): the_nameless_one/confined_freedom#w7044occ2
+- **no-pressure** ×1 (lines 1115): the_nameless_one/confined_freedom#w828occ19
+- **judgment** ×3 (lines 1116, 1174, 1464): the_nameless_one/confined_freedom#w5341, the_nameless_one/confined_freedom#w5341occ2, the_nameless_one/confined_freedom#w5341occ3
+- **One's** ×1 (lines 1118) [variant of one's]: the_nameless_one/confined_freedom#w621occ68
+- **Fight-with-us** ×1 (lines 1120): the_nameless_one/confined_freedom#w8096occ4
+- **full-member** ×1 (lines 1120): the_nameless_one/confined_freedom#w1819occ2
+- **member** ×2 (lines 1120, 1121): the_nameless_one/confined_freedom#w5553, the_nameless_one/confined_freedom#w5553occ2
+- **alongside** ×1 (lines 1121): the_nameless_one/confined_freedom#w4076
+- **Full** ×1 (lines 1121): the_nameless_one/confined_freedom#w5645
+- **Stay-aside** ×1 (lines 1125): the_nameless_one/confined_freedom#w8177occ4
+- **no-shame** ×1 (lines 1125): the_nameless_one/confined_freedom#w828occ20
+- **betrayal** ×4 (lines 1126, 1163, 1164, 1474): the_nameless_one/confined_freedom#w5320, the_nameless_one/confined_freedom#w5320occ2, the_nameless_one/confined_freedom#w5320occ3, the_nameless_one/confined_freedom#w5320occ4
+- **protecting** ×1 (lines 1126): the_nameless_one/confined_freedom#w3344
+- **Loyalty-question** ×1 (lines 1128): the_nameless_one/confined_freedom#w8534
+- **never-demanded** ×1 (lines 1128): the_nameless_one/confined_freedom#w1129occ9
+- **demand** ×1 (lines 1129): the_nameless_one/confined_freedom#w5114occ2
+- **owe** ×3 (lines 1129, 1663, 1668): the_nameless_one/confined_freedom#w8535, the_nameless_one/confined_freedom#w8535occ2, the_nameless_one/confined_freedom#w8535occ3
+- **Appreciation-gesture** ×1 (lines 1182): the_nameless_one/confined_freedom#w8541
+- **(Thank you.)** ×1 (lines 1183): the_nameless_one/confined_freedom#p2276occ106
+- **Acceptance-gesture** ×1 (lines 1189): the_nameless_one/confined_freedom#w8543
+- **(I'm glad he refused honestly rather than agreeing falsely.)** ×1 (lines 1190): the_nameless_one/confined_freedom#p2276occ107
+- **Better-neutral-ally** ×1 (lines 1192): the_nameless_one/confined_freedom#w6493
+- **(Better a neutral presence we understand than a fighter whose loyalty is uncertain.)** ×1 (lines 1193): the_nameless_one/confined_freedom#p2276occ108
+- **Respect-earned** ×1 (lines 1197): the_nameless_one/confined_freedom#w2175occ4
+- **(He earned our respect by choosing honestly. We earned his by allowing that choice.)** ×1 (lines 1198): the_nameless_one/confined_freedom#p2276occ109
+- **Blood** ×2 (lines 1202, 1700) [variant of blood]: the_nameless_one/confined_freedom#w7258, the_nameless_one/confined_freedom#w7258occ2
+- **the eastern excavation** ×1 (lines 1206): the_nameless_one/confined_freedom#w20occ415
+- **Tomorrow they would fight.** ×1 (lines 1208): the_nameless_one/confined_freedom#w1781occ3
+- **Tonight they rested.** ×1 (lines 1210): the_nameless_one/confined_freedom#w7404
+- **scene 025.5 — ragnarok / uprising / anunnaki killed** ×1 (lines 1218): L1218
+- **killed** ×6 (lines 1218, 1496, 1521, 1525, 1533, 1615) [?]: L1218, the_nameless_one/confined_freedom#w3661occ2, the_nameless_one/confined_freedom#w3661occ3, the_nameless_one/confined_freedom#w3661occ4, the_nameless_one/confined_freedom#w3661occ5, the_nameless_one/confined_freedom#w3661occ6
+- **location: Compound Assembly / Anunnaki Platform / Perimeter Wall** ×1 (lines 1221): the_nameless_one/confined_freedom#w5048occ6
+- **time: year 17,503** ×1 (lines 1222): the_nameless_one/confined_freedom#w328occ17
+- **participants: The Nameless One, Mika, The Five, approximately 300 freed slaves, solitary Anunnaki Overseer, enslaved Reptilian** ×1 (lines 1223): the_nameless_one/confined_freedom#w6117occ5
+- **focus: The freed slaves launch a full-scale assault against the solitary Anunnaki overseer; when Geralt is nearly destroyed by the Anunnaki's reality-bending powers, the enslaved Reptilian intervenes, tackling the Anunnaki and channeling raw telekinetic disruption to kill him before entering stasis.** ×1 (lines 1224): the_nameless_one/confined_freedom#w2564occ9
+- **disruption** ×5 (lines 1224, 1380, 1416, 1490, 1496) [?]: the_nameless_one/confined_freedom#w3630, the_nameless_one/confined_freedom#w3630occ2, the_nameless_one/confined_freedom#w3630occ3, the_nameless_one/confined_freedom#w3630occ4, the_nameless_one/confined_freedom#w3630occ5
+- **continuity: Follows weeks of weapons-building, training, and organizing after the Federation inspection; occurs before the next scheduled thirty-day Federation inspection** ×1 (lines 1225): the_nameless_one/confined_freedom#w5573occ5
+- **cutscene purpose: Depict the climax of the rebellion, the Reptilian's heroic sacrifice, and the death of the last Anunnaki overseer.** ×1 (lines 1227): the_nameless_one/confined_freedom#w2827occ10
+- **sacrifice** ×3 (lines 1227, 1547, 1563): the_nameless_one/confined_freedom#w2895, the_nameless_one/confined_freedom#w2895occ2, the_nameless_one/confined_freedom#w2895occ3
+- **Scene Five: Ragnarok** ×1 (lines 1229) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w5occ5
+- **Ready-gesture** ×1 (lines 1237): the_nameless_one/confined_freedom#w3213occ2
+- **(Everyone ready? Everyone knows their position?)** ×1 (lines 1238): the_nameless_one/confined_freedom#p2276occ112
+- **Everyone** ×3 (lines 1238, 1452) [capitalised mid-sentence, variant of everyone]: the_nameless_one/confined_freedom#w1524occ3, the_nameless_one/confined_freedom#w1524occ4, the_nameless_one/confined_freedom#w1524occ5
+- **Affirmative gestures** ×1 (lines 1240): the_nameless_one/confined_freedom#w8566
+- **The Anunnaki's platform** ×1 (lines 1242): the_nameless_one/confined_freedom#w10occ255
+- **Begin-motion** ×1 (lines 1246): the_nameless_one/confined_freedom#w3319
+- **(Move to positions. Coordinate. Wait for my signal.)** ×1 (lines 1247): the_nameless_one/confined_freedom#p2276occ113
+- **The crowd** ×1 (lines 1249): the_nameless_one/confined_freedom#w10occ258
+- **Everything** ×2 (lines 1251, 1430) [variant of everything]: the_nameless_one/confined_freedom#w3220, the_nameless_one/confined_freedom#w3220occ2
+- **twenty others** ×1 (lines 1253): the_nameless_one/confined_freedom#w465occ3
+- **base** ×1 (lines 1255): the_nameless_one/confined_freedom#w2480
+- **Freed slaves** ×4 (lines 1266, 1306, 1525, 1622) [?, variant of freed slaves, variant of Freed Slaves]: the_nameless_one/confined_freedom#w8366occ2, the_nameless_one/confined_freedom#w8366occ3, the_nameless_one/confined_freedom#w8366occ4, the_nameless_one/confined_freedom#w8366occ6
+- **damage** ×7 (lines 1268, 1438, 1496, 1521, 1533, 1584, 1617) [?, variant of Damage]: the_nameless_one/confined_freedom#w2510, the_nameless_one/confined_freedom#w2510occ2, the_nameless_one/confined_freedom#w2510occ3, the_nameless_one/confined_freedom#w2510occ4, the_nameless_one/confined_freedom#w2510occ5, the_nameless_one/confined_freedom#w2510occ6 …
+- **stairs** ×1 (lines 1274): the_nameless_one/confined_freedom#w8579
+- **observation equipment** ×1 (lines 1280): the_nameless_one/confined_freedom#w137occ9
+- **Personal quarters** ×1 (lines 1280): the_nameless_one/confined_freedom#w8583
+- **communication device** ×1 (lines 1280): the_nameless_one/confined_freedom#w996occ7
+- **golden figure** ×1 (lines 1288): the_nameless_one/confined_freedom#w3008occ5
+- **mechanical eyes** ×3 (lines 1288, 1388, 1506) [?]: the_nameless_one/confined_freedom#w5604occ2, the_nameless_one/confined_freedom#w5604occ3, the_nameless_one/confined_freedom#w5604occ4
+- **mouths** ×1 (lines 1290): the_nameless_one/confined_freedom#w6995
+- **Power** ×3 (lines 1304, 1422, 1446) [variant of power]: the_nameless_one/confined_freedom#w6711, the_nameless_one/confined_freedom#w6711occ2, the_nameless_one/confined_freedom#w6711occ3
+- **observation platform** ×2 (lines 1316, 1652): the_nameless_one/confined_freedom#w137occ11, the_nameless_one/confined_freedom#w137occ12
+- **Telekinetic cushion** ×1 (lines 1322): the_nameless_one/confined_freedom#w7962
+- **bones** ×2 (lines 1328, 1496) [?]: the_nameless_one/confined_freedom#w3286, the_nameless_one/confined_freedom#w3286occ2
+- **telekinesis** ×2 (lines 1338, 1376): the_nameless_one/confined_freedom#w7196, the_nameless_one/confined_freedom#w7196occ2
+- **technique** ×2 (lines 1360, 1482) [?]: the_nameless_one/confined_freedom#w1977, the_nameless_one/confined_freedom#w1977occ2
+- **perception** ×3 (lines 1362, 1549, 1690) [?]: the_nameless_one/confined_freedom#w3112, the_nameless_one/confined_freedom#w3112occ2, the_nameless_one/confined_freedom#w3112occ3
+- **god** ×5 (lines 1362, 1418, 1496, 1510, 1525) [?]: the_nameless_one/confined_freedom#w8628, the_nameless_one/confined_freedom#w8628occ2, the_nameless_one/confined_freedom#w8628occ4, the_nameless_one/confined_freedom#w8628occ5, the_nameless_one/confined_freedom#w8628occ6
+- **planetary energy grid** ×1 (lines 1364): the_nameless_one/confined_freedom#w103
+- **the Applicator** ×2 (lines 1404, 1428) [variant of The Applicator]: the_nameless_one/confined_freedom#w20occ511, the_nameless_one/confined_freedom#w20occ521
+- **Or—** ×1 (lines 1408): the_nameless_one/confined_freedom#w1596occ8
+- **What?** ×1 (lines 1410): the_nameless_one/confined_freedom#w411occ21
+- **survive** ×3 (lines 1412, 1545, 1584) [?]: the_nameless_one/confined_freedom#w838, the_nameless_one/confined_freedom#w838occ2, the_nameless_one/confined_freedom#w838occ3
+- **the Applicator's knowledge** ×1 (lines 1416): the_nameless_one/confined_freedom#w20occ512
+- **the Anunnaki's vast reserves** ×1 (lines 1418): the_nameless_one/confined_freedom#w20occ514
+- **the Anunnaki** ×2 (lines 1420, 1454) [variant of The Anunnaki, also a Codex name: faction Anunnaki]: the_nameless_one/confined_freedom#w20occ515, the_nameless_one/confined_freedom#w20occ527
+- **The Nameless One's defense** ×1 (lines 1422): the_nameless_one/confined_freedom#w10occ306
+- **the perimeter wall** ×1 (lines 1424): the_nameless_one/confined_freedom#w20occ517
+- **blood** ×2 (lines 1424, 1563) [variant of Blood]: the_nameless_one/confined_freedom#w3611, the_nameless_one/confined_freedom#w3611occ2
+- **the Applicator's desperate intervention** ×1 (lines 1426): the_nameless_one/confined_freedom#w20occ519
+- **SURVIVAL EXCEPTION** ×1 (lines 1436) [all caps]: the_nameless_one/confined_freedom#w8294occ2
+- **dead** ×5 (lines 1440, 1468, 1547, 1575, 1626) [?, variant of Dead]: the_nameless_one/confined_freedom#w3669, the_nameless_one/confined_freedom#w3669occ2, the_nameless_one/confined_freedom#w3669occ3, the_nameless_one/confined_freedom#w3669occ4, the_nameless_one/confined_freedom#w3669occ5
+- **The Anunnaki** ×2 (lines 1446, 1474) [variant of the Anunnaki, also a Codex name: faction Anunnaki]: the_nameless_one/confined_freedom#w10occ310, the_nameless_one/confined_freedom#w10occ317
+- **the compound** ×1 (lines 1448) [variant of The compound]: the_nameless_one/confined_freedom#w20occ523
+- **screamed** ×2 (lines 1448, 1545) [?]: the_nameless_one/confined_freedom#w5241, the_nameless_one/confined_freedom#w5241occ2
+- **The Reptilian** ×7 (lines 1460, 1470, 1525, 1553, 1607, 1686, 1698) [capitalised mid-sentence, variant of the Reptilian]: the_nameless_one/confined_freedom#w10occ314, the_nameless_one/confined_freedom#w10occ316, the_nameless_one/confined_freedom#w10occ330, the_nameless_one/confined_freedom#w10occ337, the_nameless_one/confined_freedom#w10occ350, the_nameless_one/confined_freedom#w10occ369 …
+- **Some invisible line** ×1 (lines 1466): the_nameless_one/confined_freedom#w1209occ2
+- **Some part of himself** ×1 (lines 1468): the_nameless_one/confined_freedom#w1209occ3
+- **the Reptilian** ×4 (lines 1476, 1617, 1686, 1698) [variant of The Reptilian]: the_nameless_one/confined_freedom#w20occ535, the_nameless_one/confined_freedom#w20occ589, the_nameless_one/confined_freedom#w20occ609, the_nameless_one/confined_freedom#w20occ615
+- **choices** ×2 (lines 1476, 1563): the_nameless_one/confined_freedom#w1699, the_nameless_one/confined_freedom#w1699occ2
+- **no training** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w828occ24
+- **no skill** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w828occ25
+- **no refined understanding** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w828occ26
+- **shared genetic engineering** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w509occ4
+- **raw power** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w202occ2
+- **Rage** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w8693
+- **instruction manual** ×1 (lines 1482) [?]: the_nameless_one/confined_freedom#w1933occ3
+- **telekinetic strike** ×1 (lines 1484) [?]: the_nameless_one/confined_freedom#w6961occ8
+- **Anunnaki's wrist** ×1 (lines 1484) [?]: the_nameless_one/confined_freedom#w2976occ72
+- **planetary grid** ×1 (lines 1488) [?]: the_nameless_one/confined_freedom#w103occ2
+- **Anunnaki's eyes** ×1 (lines 1490) [?]: the_nameless_one/confined_freedom#w2976occ74
+- **perfect control** ×1 (lines 1490) [?]: the_nameless_one/confined_freedom#w585occ9
+- **Claws** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w3339
+- **inflicting suffering** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w8700
+- **golden armor** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w3008occ17
+- **transformed flesh** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w483occ7
+- **Teeth** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w8701
+- **intimidation** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w7629
+- **god-like appearance** ×1 (lines 1492) [?]: the_nameless_one/confined_freedom#w8628occ3
+- **obliterated normal consciousness** ×1 (lines 1494) [?]: the_nameless_one/confined_freedom#w8704
+- **laws of physics** ×1 (lines 1494) [?]: the_nameless_one/confined_freedom#w4125occ2
+- **divine being** ×1 (lines 1494) [?]: the_nameless_one/confined_freedom#w3158
+- **creature** ×1 (lines 1494) [?]: the_nameless_one/confined_freedom#w563
+- **notice** ×1 (lines 1494) [?]: the_nameless_one/confined_freedom#w72
+- **should have killed him** ×1 (lines 1496) [?]: the_nameless_one/confined_freedom#w818occ15
+- **sear** ×1 (lines 1496) [?]: the_nameless_one/confined_freedom#w8706
+- **stone floor** ×1 (lines 1498) [?]: the_nameless_one/confined_freedom#w340occ29
+- **tangle** ×1 (lines 1498) [?]: the_nameless_one/confined_freedom#w8708
+- **golden and scaled bodies** ×1 (lines 1498) [?]: the_nameless_one/confined_freedom#w3008occ18
+- **miniature star** ×1 (lines 1498) [?]: the_nameless_one/confined_freedom#w2306
+- **supernova** ×1 (lines 1498) [?]: the_nameless_one/confined_freedom#w7244
+- **power discharge** ×1 (lines 1502) [?]: the_nameless_one/confined_freedom#w2566occ22
+- **stabilized** ×1 (lines 1502) [?]: the_nameless_one/confined_freedom#w1073
+- **normal physics** ×1 (lines 1502) [?]: the_nameless_one/confined_freedom#w5638occ5
+- **scales** ×2 (lines 1506, 1658) [?]: the_nameless_one/confined_freedom#w3225, the_nameless_one/confined_freedom#w3225occ2
+- **bleeding** ×1 (lines 1506) [?]: the_nameless_one/confined_freedom#w1145
+- **wounds** ×2 (lines 1506, 1622) [?]: the_nameless_one/confined_freedom#w3672, the_nameless_one/confined_freedom#w3672occ2
+- **fatal** ×4 (lines 1506, 1575, 1584, 1632) [?]: the_nameless_one/confined_freedom#w2617, the_nameless_one/confined_freedom#w2617occ2, the_nameless_one/confined_freedom#w2617occ3, the_nameless_one/confined_freedom#w2617occ4
+- **golden flesh** ×1 (lines 1506) [?]: the_nameless_one/confined_freedom#w3008occ19
+- **torn** ×1 (lines 1506) [?]: the_nameless_one/confined_freedom#w6653
+- **Earth's first compound** ×1 (lines 1506) [?]: the_nameless_one/confined_freedom#w116occ4
+- **Dead** ×1 (lines 1508) [?, variant of dead]: the_nameless_one/confined_freedom#w8712
+- **tyrant** ×1 (lines 1510) [?]: the_nameless_one/confined_freedom#w8713
+- **Applicator's brutal override** ×1 (lines 1512) [?]: the_nameless_one/confined_freedom#w7907occ34
+- **witnessing** ×1 (lines 1512) [?]: the_nameless_one/confined_freedom#w5206
+- **impossible victory** ×1 (lines 1512) [?]: the_nameless_one/confined_freedom#w802occ7
+- **victory** ×3 (lines 1512, 1525, 1578) [?, variant of Victory]: the_nameless_one/confined_freedom#w4309, the_nameless_one/confined_freedom#w4309occ2, the_nameless_one/confined_freedom#w4309occ3
+- **gazes** ×1 (lines 1514) [?]: the_nameless_one/confined_freedom#w7128
+- **Overseer-turned-ally** ×1 (lines 1514) [?]: the_nameless_one/confined_freedom#w3087occ6
+- **greater power** ×1 (lines 1514) [?]: the_nameless_one/confined_freedom#w2201occ3
+- **forceful gesture** ×1 (lines 1516) [?]: the_nameless_one/confined_freedom#w3391
+- **Did-what-was-necessary** ×1 (lines 1518) [?]: the_nameless_one/confined_freedom#w1913occ2
+- **Choose-freedom-over-neutrality** ×1 (lines 1518) [?]: the_nameless_one/confined_freedom#w4232
+- **No-regrets** ×1 (lines 1518) [?]: the_nameless_one/confined_freedom#w1865occ26
+- **I did what was necessary** ×1 (lines 1519) [?]: the_nameless_one/confined_freedom#w337occ38
+- **Chose a side** ×1 (lines 1519) [?]: the_nameless_one/confined_freedom#w8716
+- **No regrets** ×1 (lines 1519) [?]: the_nameless_one/confined_freedom#w1865occ27
+- **systemic shutdown** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w7317
+- **massive body** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w420occ9
+- **settling** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w158
+- **necessary healing** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w979occ5
+- **biological stasis** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w1040
+- **mend** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w8717
+- **lesser being** ×1 (lines 1521) [?]: the_nameless_one/confined_freedom#w3227
+- **shocked silence** ×1 (lines 1525) [?]: the_nameless_one/confined_freedom#w8718
+- **one of their own** ×1 (lines 1525) [?]: the_nameless_one/confined_freedom#w556occ102
+- **concept** ×1 (lines 1525) [?]: the_nameless_one/confined_freedom#w327occ3
+- **Actual** ×1 (lines 1529) [?]: the_nameless_one/confined_freedom#w8719
+- **They'd won** ×1 (lines 1531) [?]: the_nameless_one/confined_freedom#w257occ46
+- **emergency override** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w5565occ2
+- **should have killed** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w818occ17
+- **hours ago** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w1693occ2
+- **fragmenting** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w385
+- **slipping** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w8720
+- **recovery** ×4 (lines 1533, 1569, 1652, 1692) [?]: the_nameless_one/confined_freedom#w2669, L1569, the_nameless_one/confined_freedom#w2669occ2, the_nameless_one/confined_freedom#w2669occ3
+- **fortune** ×1 (lines 1533) [?]: the_nameless_one/confined_freedom#w8721
+- **Applicator's** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w7907occ36
+- **fading** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w1650
+- **Damage** ×1 (lines 1535) [?, variant of damage]: the_nameless_one/confined_freedom#w8723
+- **extensive** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w3386
+- **Entering** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w8724
+- **stasis mode** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w388occ3
+- **preserve** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w311
+- **I die** ×1 (lines 1535) [?]: the_nameless_one/confined_freedom#w337occ39
+- **live** ×2 (lines 1535, 1537) [?]: the_nameless_one/confined_freedom#w3411, the_nameless_one/confined_freedom#w3411occ2
+- **If I live** ×1 (lines 1537) [?]: the_nameless_one/confined_freedom#w4107occ10
+- **Then we both discover** ×1 (lines 1539) [?]: the_nameless_one/confined_freedom#w576occ26
+- **concerned faces** ×1 (lines 1545) [?]: the_nameless_one/confined_freedom#w8726
+- **protective barrier** ×1 (lines 1545) [?]: the_nameless_one/confined_freedom#w6053occ3
+- **still form** ×1 (lines 1547) [?]: the_nameless_one/confined_freedom#w428occ30
+- **watchful** ×1 (lines 1547) [?]: the_nameless_one/confined_freedom#w2445
+- **protective awe** ×1 (lines 1547) [?]: the_nameless_one/confined_freedom#w6053occ4
+- **physical realm** ×2 (lines 1549, 1692) [?]: the_nameless_one/confined_freedom#w192occ10, the_nameless_one/confined_freedom#w192occ11
+- **adjacent** ×3 (lines 1549, 1575, 1692) [?]: the_nameless_one/confined_freedom#w3254, the_nameless_one/confined_freedom#w3254occ2, the_nameless_one/confined_freedom#w3254occ3
+- **Figures** ×1 (lines 1551) [?]: the_nameless_one/confined_freedom#w7854
+- **flowing light** ×1 (lines 1551) [?]: the_nameless_one/confined_freedom#w94occ2
+- **Watching** ×3 (lines 1551, 1555, 1692) [?, variant of watching]: the_nameless_one/confined_freedom#w1621, the_nameless_one/confined_freedom#w1621occ2, the_nameless_one/confined_freedom#w1621occ3
+- **weren't quite present** ×1 (lines 1551) [?]: the_nameless_one/confined_freedom#w365occ48
+- **Nephoretti** ×5 (lines 1551, 1574, 1575, 1578, 1692) [capitalised mid-sentence, ?]: the_nameless_one/confined_freedom#w688, the_nameless_one/confined_freedom#w688occ2, the_nameless_one/confined_freedom#w688occ3, the_nameless_one/confined_freedom#w688occ4, the_nameless_one/confined_freedom#w688occ5
+- **ancient patience** ×1 (lines 1551) [?]: the_nameless_one/confined_freedom#w821occ6
+- **tides** ×1 (lines 1555) [?]: the_nameless_one/confined_freedom#w8729
+- **mountains** ×1 (lines 1555) [?]: the_nameless_one/confined_freedom#w2184
+- **someday** ×1 (lines 1557) [?]: the_nameless_one/confined_freedom#w1679
+- **reassemble** ×1 (lines 1557) [?]: the_nameless_one/confined_freedom#w8730
+- **something new** ×1 (lines 1559) [?]: the_nameless_one/confined_freedom#w128occ49
+- **their compound** ×1 (lines 1563): the_nameless_one/confined_freedom#w48occ78
+- **survival instinct** ×1 (lines 1563): the_nameless_one/confined_freedom#w814occ19
+- **community** ×6 (lines 1569, 1575, 1578, 1592, 1634, 1698): L1569, the_nameless_one/confined_freedom#w1967, the_nameless_one/confined_freedom#w1967occ2, the_nameless_one/confined_freedom#w1967occ3, the_nameless_one/confined_freedom#w1967occ4, the_nameless_one/confined_freedom#w1967occ6
+- **Compound Infirmary** ×1 (lines 1572) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w8009occ4
+- **Rebuilt Compound** ×1 (lines 1572) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w8734
+- **Recovering Reptilian** ×1 (lines 1574) [capitalised mid-sentence]: the_nameless_one/confined_freedom#w8735
+- **infirmary** ×3 (lines 1603, 1634, 1658): the_nameless_one/confined_freedom#w8746, the_nameless_one/confined_freedom#w8746occ2, the_nameless_one/confined_freedom#w8746occ3
+- **reinforced pallet** ×1 (lines 1605): the_nameless_one/confined_freedom#w4810
+- **massive frame** ×1 (lines 1605): the_nameless_one/confined_freedom#w420occ10
+- **Honored-symbol** ×1 (lines 1619): the_nameless_one/confined_freedom#w8753
+- **Ashes** ×1 (lines 1626): the_nameless_one/confined_freedom#w8761
+- **Thirty-day cycle** ×1 (lines 1630): the_nameless_one/confined_freedom#w6138
+- **shelters** ×1 (lines 1634): the_nameless_one/confined_freedom#w5666
+- **homes** ×1 (lines 1634): the_nameless_one/confined_freedom#w8764
+- **Children** ×1 (lines 1636): the_nameless_one/confined_freedom#w5139
+- **Gates** ×1 (lines 1640) [variant of gates]: the_nameless_one/confined_freedom#w8768
+- **individual spaces** ×1 (lines 1652): the_nameless_one/confined_freedom#w1336occ7
+- **mining equipment** ×1 (lines 1652): the_nameless_one/confined_freedom#w7046occ2
+- **community gathering point** ×1 (lines 1652): the_nameless_one/confined_freedom#w1967occ5
+- **Gratitude-symbol** ×1 (lines 1662): the_nameless_one/confined_freedom#w8059occ4
+- **life-debt** ×1 (lines 1662): the_nameless_one/confined_freedom#w452occ3
+- **eternal-thanks** ×1 (lines 1662): the_nameless_one/confined_freedom#w49
+- **massive hands** ×1 (lines 1665): the_nameless_one/confined_freedom#w420occ12
+- **No-debt** ×1 (lines 1667): the_nameless_one/confined_freedom#w1865occ29
+- **choice-made** ×1 (lines 1667): the_nameless_one/confined_freedom#w294occ15
+- **purpose-found** ×1 (lines 1667): the_nameless_one/confined_freedom#w292occ35
+- **Regret-symbol** ×1 (lines 1670): the_nameless_one/confined_freedom#w8780
+- **question-mark** ×1 (lines 1670): the_nameless_one/confined_freedom#w1776occ12
+- **No-regret** ×1 (lines 1675): the_nameless_one/confined_freedom#w1865occ30
+- **clarity-found** ×1 (lines 1675): the_nameless_one/confined_freedom#w2671occ6
+- **worthy-price** ×1 (lines 1675): the_nameless_one/confined_freedom#w8781
+- **Future-question** ×1 (lines 1678): the_nameless_one/confined_freedom#w8784
+- **what-now** ×1 (lines 1678): the_nameless_one/confined_freedom#w205occ55
+- **open gates** ×1 (lines 1681): the_nameless_one/confined_freedom#w4455occ6
+- **Stay-here** ×1 (lines 1683): the_nameless_one/confined_freedom#w8177occ6
+- **belong-here** ×1 (lines 1683): the_nameless_one/confined_freedom#w2940
+- **build-with-you** ×1 (lines 1683): the_nameless_one/confined_freedom#w706occ5
+- **permanent ally** ×1 (lines 1686): the_nameless_one/confined_freedom#w942occ3
+- **temporary savior** ×1 (lines 1686): the_nameless_one/confined_freedom#w2437occ4
+- **Anunnaki systems** ×1 (lines 1686): the_nameless_one/confined_freedom#w2976occ83
+- **society** ×2 (lines 1688, 1698): the_nameless_one/confined_freedom#w8787, the_nameless_one/confined_freedom#w8787occ2
+- **scattered survivors** ×1 (lines 1688): the_nameless_one/confined_freedom#w783occ9
+- **people** ×1 (lines 1688): the_nameless_one/confined_freedom#w3259
+- **spaces adjacent to physical realm** ×1 (lines 1692): the_nameless_one/confined_freedom#w21occ6
+- **crystal formations** ×1 (lines 1694): the_nameless_one/confined_freedom#w1113occ11
+- **unexplored sections** ×1 (lines 1696): the_nameless_one/confined_freedom#w8793
+- **sound of water** ×1 (lines 1696): the_nameless_one/confined_freedom#w567occ10
+- **ancient stone** ×1 (lines 1696): the_nameless_one/confined_freedom#w821occ7
+- **gifts** ×2 (lines 1696, 1714): the_nameless_one/confined_freedom#w8794, the_nameless_one/confined_freedom#w8794occ2
+- **Freedom** ×1 (lines 1700) [variant of freedom]: the_nameless_one/confined_freedom#w5476occ4
+- **Sacrifices** ×1 (lines 1700): the_nameless_one/confined_freedom#w8796
+- **end of chapter 025-confined freedom** ×1 (lines 1716): the_nameless_one/confined_freedom#w1091occ4
+
+## Not found in the cited line (kept for review)
+
+- L25: presence
+- L27: The Nameless one
+- L29: The Nameless one
+- L35: The five
+- L37: The five
+- L39: The five
+- L43: The Nameless one
+- L45: The Nameless one
+- L46: The Nameless one
+- L48: The Nameless one
+- L49: The Nameless one
+- L55: The scarred one
+- L59: sounds
+- L60: The Nameless one
+- L62: The Name
+- L72: chains
+- L78: observation platform
+- L83: the Saltwick ledger | ?
+- L86: golden figure
+- L104: Commanding bark, follow-motion, urgent-sharp
+- L106: Come. Work. Now.
+- L113: spark
+- L115: Point-dig motion, downward spiral
+- L117: Excavate here. Deep.
+- L127: crystal
+- L131: scarred one
+- L132: question gesture
+- L139: question gesture
+- L142: hesitation
+- L147: teaching-motion, communication-symbols
+- L154: affirmation, alliance, gratitude
+- L171: thing behind his eye
+- L171: consciousness
+- L189: 
+- L210: teaching
+- L210: attentive slaves
+- L218: inconsistencies
+- L224: 
+- L226: eastern floor
+- L226: pit
+- L226: twenty feet
+- L226: earth
+- L226: geological history
+- L226: tools
+- L226: mechanical synchronization
+- L226: stomach churn
+- L253: tools
+- L257: crystal
+- L261: hands
+- L261: formations
+- L277: construction
+- L279: structure
+- L279: language
+- L283: The Nameless One
+- L285: 
+- L291: The Nameless One
+- L291: center
+- L291: chamber's center
+- L293: pit
+- L293: womb
+- L293: walls
+- L293: hexagonal crystals
+- L293: rhythmic light
+- L293: environment
+- L293: ancient
+- L293: impossibly advanced
+- L293: glow
+- L293: shadows
+- L293: move independently of any light source
+- L293: air
+- L293: shimmer
+- L293: heat distortion
+- L293: cold luminescence
+- L299: The Nameless One
+- L308: The Nameless One
+- L318: hands
+- L326: compulsion
+- L328: hands
+- L344: hands
+- L357: stone
+- L357: hands
+- L366: hand
+- L366: grip
+- L369: hands
+- L386: Hive-symbol
+- L386: mind-connection
+- L386: control-network
+- L400: stone
+- L419: his shoulder
+- L425: crystalline prison
+- L429: hive-mind
+- L431: spark
+- L443: chamber
+- L445: chamber
+- L447: chamber
+- L449: 
+- L459: focus: sealed crystalline chamber
+- L472: three days
+- L474: 
+- L492: chamber
+- L503: massive stone disk
+- L509: pre-dawn darkness
+- L519: seal stone
+- L527: vibration
+- L527: frequencies
+- L529: thing
+- L541: Applicator
+- L555: coordinates
+- L565: Federation
+- L569: Federation
+- L569: Anunnaki
+- L571: Applicator
+- L573: Federation
+- L573: Anunnaki
+- L575: Applicator
+- L579: compound
+- L581: Federation
+- L587: Overseers
+- L613: Host consciousness
+- L623: Host consciousness
+- L625: Host consciousness
+- L627: Host consciousness
+- L629: 
+- L631: The Nameless One's neural pathways
+- L637: The Nameless One's consciousness
+- L641: concept-package
+- L649: The Nameless One's consciousness
+- L661: The Nameless One's face
+- L663: The Nameless One's consciousness
+- L671: Hope
+- L675: crystals
+- L677: The Nameless One's consciousness
+- L679: The Nameless One's consciousness
+- L679: chamber
+- L679: power
+- L701: the five
+- L703: the five
+- L705: the five
+- L711: The Nameless One
+- L715: The Nameless One
+- L717: The Nameless One
+- L719: The Nameless One
+- L721: The Nameless One
+- L735: the five
+- L744: The Nameless One
+- L746: The Nameless One
+- L749: You're still you
+- L751: The Nameless One
+- L759: The Anunnaki overseer
+- L759: the compound
+- L759: The Anunnaki overseer
+- L759: the compound
+- L759: The Anunnaki overseer
+- L759: the compound
+- L759: The Anunnaki overseer
+- L761: the crystalline chamber
+- L761: formations
+- L761: the five
+- L763: The Nameless One
+- L765: The Nameless One
+- L779: ledger
+- L798: crowd
+- L826: hands
+- L833: freedom
+- L848: strength
+- L848: strength
+- L862: hands
+- L875: the Nameless One
+- L889: The Nameless One
+- L903: Federation soldiers
+- L909: five
+- L913: Federation soldiers
+- L913: crowd
+- L917: recommendation
+- L919: Federation soldiers
+- L934: Invasion-return-gesture
+- L934: certainty-symbol
+- L939: Invasion-return-gesture
+- L939: thirty days
+- L939: sooner
+- L941: The Nameless One
+- L946: The Nameless One
+- L93: No one idle
+- L970: gathering materials
+- L982: 
+- L990: showed
+- L992: evolved
+- L994: Reptilian
+- L998: 
+- L1006: scarred one
+- L1033: looked away
+- L1042: responded
+- L1042: looked away
+- L1103: 
+- L1131: 
+- L1185: weapons
+- L1204: The Anunnaki overseer
+- L1214: 
+- L1266: clubs
+- L1266: spears
+- L1266: locking mechanisms
+- L1268: dormitories
+- L1330: crude weapons
+- L1334: telekinesis
+- L1336: telekinesis
+- L1340: telekinesis
+- L1342: telekinesis
+- L1344: telekinesis
+- L1346: telekinesis
+- L1348: Applicator
+- L1350: Applicator
+- L1354: Applicator
+- L1356: Applicator
+- L1358: Applicator
+- L1362: telekinesis
+- L1366: planetary energy grid
+- L1368: planetary energy grid
+- L1370: telekinesis
+- L1374: weapons
+- L1378: telekinesis
+- L1380: telekinesis
+- L1382: telekinesis
+- L1384: telekinesis
+- L1388: weapons
+- L1390: weapons
+- L1392: weapons
+- L1396: telekinesis
+- L1398: telekinesis
+- L1400: telekinesis
+- L1402: telekinesis
+- L1406: my assistance
+- L1412: The Anunnaki
+- L1414: The Nameless One
+- L1432: the Applicator
+- L1434: the Applicator
+- L1440: the Applicator
+- L1442: The Anunnaki
+- L1444: The Anunnaki
+- L1456: the eastern excavation
+- L1462: the Reptilian
+- L1464: the Reptilian
+- L1472: The Anunnaki
+- L1478: the Reptilian
+- L1480: the Reptilian
+- L1506: stone floor | ?
+- L1514: not be | ?
+- L1525: Free | ?
+- L1533: Applicator's | ?
+- L1547: surrounding | ?
+- L1611: hands
+- L1613: hands
+- L1615: scarred one
+- L1620: hands
+- L1642: scarred one
+- L1644: hands
+- L1646: scarred one
+- L1690: Nephoretti
+- L1698: Nameless One
+- L1702: heroes
+- L1702: scarred
+- L1702: changed
+- L1702: alive
+- L1702: determined
+- L1702: build
+- L1702: worthy
+- L1702: price
+- L1704: compound
+- L1704: twin suns
+- L1704: beings
+- L1704: chains
+
+> Output cut off at the token cap for lines 1053–1172: objects late in those lines may be missing.

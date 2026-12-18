@@ -1,0 +1,1019 @@
+---
+chapter_number: '027'
+chapter: the_nameless_one/the_claiming
+index_kind: objects
+source: book_05_the_nameless_one/027_the_claiming.md
+source_sha256: f463c2581fddb1a30c690f0c317a48e3f611f0f86c9e9f8ebe33db2d829d6c6f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_nameless_one/the_claiming
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene** ×18 (lines 6, 8, 10, 13, 306, 309, 379, 381, 383, 386, 458, 461, 573, 576, 762, 765): L6, L8, the_nameless_one/the_claiming#w6124, the_nameless_one/the_claiming#w6124occ2, the_nameless_one/the_claiming#w6124occ3, the_nameless_one/the_claiming#w6124occ4 …
+- **location** ×5 (lines 9, 148, 305, 382, 572): the_nameless_one/the_claiming#w5048, the_nameless_one/the_claiming#w5048occ2, the_nameless_one/the_claiming#w5048occ3, the_nameless_one/the_claiming#w5048occ4, the_nameless_one/the_claiming#w5048occ6
+- **time** ×24 (lines 10, 45, 109, 149, 158, 182, 212, 254, 306, 341, 383, 531, 573, 694, 700, 718, 734, 773, 817, 859, 899, 911, 915): the_nameless_one/the_claiming#w328, the_nameless_one/the_claiming#w328occ2, the_nameless_one/the_claiming#w328occ3, the_nameless_one/the_claiming#w328occ4, the_nameless_one/the_claiming#w328occ5, the_nameless_one/the_claiming#w328occ6 …
+- **year** ×5 (lines 10, 306, 383, 458, 762): the_nameless_one/the_claiming#w2461, the_nameless_one/the_claiming#w2461occ3, the_nameless_one/the_claiming#w2461occ4, the_nameless_one/the_claiming#w2461occ5, the_nameless_one/the_claiming#w2461occ7
+- **17,503** ×7 (lines 10, 149, 306, 383, 458, 573, 762) [capitalised mid-sentence]: the_nameless_one/the_claiming#w3807, the_nameless_one/the_claiming#w3807occ2, the_nameless_one/the_claiming#w3807occ3, the_nameless_one/the_claiming#w3807occ4, the_nameless_one/the_claiming#w3807occ5, the_nameless_one/the_claiming#w3807occ6 …
+- **participants** ×6 (lines 11, 150, 307, 384, 459, 574): the_nameless_one/the_claiming#w6117, the_nameless_one/the_claiming#w6117occ2, the_nameless_one/the_claiming#w6117occ3, the_nameless_one/the_claiming#w6117occ4, the_nameless_one/the_claiming#w6117occ5, the_nameless_one/the_claiming#w6117occ6
+- **Geralt** ×115 (lines 11, 12, 15, 17, 21, 23, 31, 33, 35, 43, 49, 59, 63, 73, 79, 89, 95, 107, 113, 121, 133, 150, 151, 154, 160, 166, 178, 184, 190, 192, 204, 208, 222, 232, 236, 244, 248, 258, 266, 270, 286, 307, 308, 317, 331, 337, 341, 343, 349, 353, 384, 385, 388, 396, 408, 412, 422, 430, 459, 467, 481, 527, 553, 555, 565, 574, 575, 578, 598, 604, 612, 624, 640, 644, 654, 658, 674, 682, 686, 688, 702, 710, 718, 732, 738, 742, 746, 763, 764, 771, 773, 775, 779, 789, 809, 817, 819, 823, 839, 841, 857, 875, 879, 889, 897, 909, 933, 943, 963) [capitalised mid-sentence, also a Codex name: character Geralt]: the_nameless_one/the_claiming#w6822, the_nameless_one/the_claiming#w6822occ2, the_nameless_one/the_claiming#w6822occ3, the_nameless_one/the_claiming#w6822occ4, the_nameless_one/the_claiming#w6822occ5, the_nameless_one/the_claiming#w6822occ6 …
+- **Oreck** ×89 (lines 11, 12, 15, 17, 21, 25, 31, 33, 39, 43, 47, 51, 57, 61, 63, 73, 77, 81, 87, 91, 93, 103, 105, 113, 115, 133, 150, 151, 154, 160, 162, 166, 172, 176, 186, 200, 210, 226, 240, 244, 250, 260, 270, 307, 308, 317, 331, 337, 343, 345, 349, 353, 365, 384, 402, 422, 459, 460, 463, 471, 473, 479, 481, 487, 491, 497, 517, 521, 525, 527, 529, 553, 557, 574, 606, 608, 684, 714, 736, 763, 764, 777, 785, 799, 807, 817, 929) [capitalised mid-sentence, also a Codex name: character Oreck]: the_nameless_one/the_claiming#w8879, the_nameless_one/the_claiming#w8879occ2, the_nameless_one/the_claiming#w8879occ3, the_nameless_one/the_claiming#w8879occ4, the_nameless_one/the_claiming#w8879occ5, the_nameless_one/the_claiming#w8879occ6 …
+- **Applicator** ×37 (lines 11, 12, 67, 73, 150, 196, 238, 256, 268, 307, 351, 353, 384, 414, 422, 459, 574, 575, 578, 600, 632, 638, 646, 660, 672, 680, 691, 708, 722, 744, 763, 771, 779, 797, 857, 891, 959) [capitalised mid-sentence]: the_nameless_one/the_claiming#w7907, the_nameless_one/the_claiming#w7907occ2, the_nameless_one/the_claiming#w7907occ3, the_nameless_one/the_claiming#w7907occ4, the_nameless_one/the_claiming#w7907occ5, the_nameless_one/the_claiming#w7907occ6 …
+- **focus** ×9 (lines 12, 67, 151, 308, 385, 471, 575, 746, 883): the_nameless_one/the_claiming#w2564, the_nameless_one/the_claiming#w2564occ2, the_nameless_one/the_claiming#w2564occ3, the_nameless_one/the_claiming#w2564occ4, the_nameless_one/the_claiming#w2564occ5, the_nameless_one/the_claiming#w2564occ7 …
+- **speech** ×18 (lines 12, 15, 25, 31, 83, 164, 206, 398, 483, 764, 767, 823, 847, 859, 875, 903): the_nameless_one/the_claiming#w3866, the_nameless_one/the_claiming#w3866occ2, the_nameless_one/the_claiming#w3866occ3, the_nameless_one/the_claiming#w3866occ4, the_nameless_one/the_claiming#w3866occ5, the_nameless_one/the_claiming#w3866occ6 …
+- **to** ×185 (lines 12, 17, 19, 35, 41, 45, 65, 67, 81, 85, 91, 93, 95, 99, 105, 109, 111, 113, 119, 127, 131, 151, 154, 158, 168, 170, 174, 178, 182, 184, 188, 192, 194, 198, 204, 222, 236, 240, 242, 254, 256, 260, 262, 270, 308, 315, 333, 341, 345, 349, 353, 363, 365, 371, 385, 392, 398, 400, 402, 406, 410, 414, 418, 434, 446, 450, 463, 471, 475, 479, 491, 499, 501, 505, 511, 517, 519, 523, 525, 531, 535, 545, 547, 553, 561, 575, 582, 584, 594, 596, 598, 606, 608, 610, 614, 624, 640, 644, 664, 666, 670, 684, 688, 698, 700, 712, 714, 732, 734, 736, 742, 746, 764, 767, 771, 789, 793, 799, 815, 819, 823, 827, 833, 845, 847, 851, 867, 891, 899, 907, 911, 915, 919, 927, 933, 963): the_nameless_one/the_claiming#w71, the_nameless_one/the_claiming#w71occ2, the_nameless_one/the_claiming#w71occ3, the_nameless_one/the_claiming#w71occ4, the_nameless_one/the_claiming#w71occ5, the_nameless_one/the_claiming#w71occ6 …
+- **brother** ×3 (lines 12, 483, 608): the_nameless_one/the_claiming#w8955, the_nameless_one/the_claiming#w8955occ2, the_nameless_one/the_claiming#w8955occ3
+- **Dragon Mail** ×12 (lines 12, 99, 170, 258, 333, 561, 574, 575, 578, 590, 748, 827) [capitalised mid-sentence]: the_nameless_one/the_claiming#w4535, the_nameless_one/the_claiming#w4535occ2, the_nameless_one/the_claiming#w4535occ3, the_nameless_one/the_claiming#w4535occ4, the_nameless_one/the_claiming#w4535occ7, the_nameless_one/the_claiming#w4535occ8 …
+- **continuity** ×6 (lines 13, 152, 309, 386, 461, 576): the_nameless_one/the_claiming#w5573, the_nameless_one/the_claiming#w5573occ2, the_nameless_one/the_claiming#w5573occ3, the_nameless_one/the_claiming#w5573occ4, the_nameless_one/the_claiming#w5573occ5, the_nameless_one/the_claiming#w5573occ6
+- **Follows** ×2 (lines 13, 152) [capitalised mid-sentence]: the_nameless_one/the_claiming#w8557, the_nameless_one/the_claiming#w8557occ2
+- **presentation** ×6 (lines 14, 153, 310, 387, 462, 577): the_nameless_one/the_claiming#w2463, the_nameless_one/the_claiming#w2463occ2, the_nameless_one/the_claiming#w2463occ3, the_nameless_one/the_claiming#w2463occ4, the_nameless_one/the_claiming#w2463occ5, the_nameless_one/the_claiming#w2463occ6
+- **cutscene** ×9 (lines 14, 15, 153, 310, 311, 387, 462, 577, 766): the_nameless_one/the_claiming#w2827, the_nameless_one/the_claiming#w2827occ2, the_nameless_one/the_claiming#w2827occ3, the_nameless_one/the_claiming#w2827occ5, the_nameless_one/the_claiming#w2827occ6, the_nameless_one/the_claiming#w2827occ7 …
+- **purpose** ×15 (lines 15, 135, 154, 311, 388, 463, 479, 578, 767, 913, 925, 933, 935, 943, 965): the_nameless_one/the_claiming#w292, the_nameless_one/the_claiming#w292occ2, the_nameless_one/the_claiming#w292occ3, the_nameless_one/the_claiming#w292occ4, the_nameless_one/the_claiming#w292occ5, the_nameless_one/the_claiming#w292occ6 …
+- **the compound** ×13 (lines 17, 97, 133, 158, 398, 736, 764, 767, 803, 813, 817, 909, 937) [variant of The compound]: the_nameless_one/the_claiming#w20occ4, the_nameless_one/the_claiming#w20occ32, the_nameless_one/the_claiming#w20occ39, the_nameless_one/the_claiming#w20occ49, the_nameless_one/the_claiming#w20occ110, the_nameless_one/the_claiming#w20occ167 …
+- **compound** ×21 (lines 17, 127, 133, 158, 353, 398, 422, 736, 764, 767, 777, 803, 813, 817, 823, 875, 909, 915, 937, 939, 945): the_nameless_one/the_claiming#w6541, the_nameless_one/the_claiming#w6541occ3, the_nameless_one/the_claiming#w6541occ4, the_nameless_one/the_claiming#w6541occ5, the_nameless_one/the_claiming#w6541occ6, the_nameless_one/the_claiming#w6541occ7 …
+- **eastern section** ×1 (lines 17): the_nameless_one/the_claiming#w8015
+- **space** ×11 (lines 17, 23, 55, 284, 341, 394, 442, 588, 626, 648, 736) [variant of Space]: the_nameless_one/the_claiming#w190, the_nameless_one/the_claiming#w190occ2, the_nameless_one/the_claiming#w190occ3, the_nameless_one/the_claiming#w190occ4, the_nameless_one/the_claiming#w190occ5, the_nameless_one/the_claiming#w190occ6 …
+- **massive** ×12 (lines 17, 59, 85, 113, 184, 337, 343, 467, 479, 513, 521, 600): the_nameless_one/the_claiming#w420, the_nameless_one/the_claiming#w420occ2, the_nameless_one/the_claiming#w420occ3, the_nameless_one/the_claiming#w420occ4, the_nameless_one/the_claiming#w420occ5, the_nameless_one/the_claiming#w420occ6 …
+- **reptilian** ×21 (lines 17, 19, 25, 27, 51, 59, 73, 125, 133, 178, 262, 337, 404, 483, 495, 539, 686, 716, 813, 909, 937): the_nameless_one/the_claiming#w6990, the_nameless_one/the_claiming#w6990occ2, the_nameless_one/the_claiming#w6990occ3, the_nameless_one/the_claiming#w6990occ4, the_nameless_one/the_claiming#w6990occ5, the_nameless_one/the_claiming#w6990occ6 …
+- **freed slaves** ×9 (lines 17, 127, 764, 805, 809, 817, 915, 937, 953): the_nameless_one/the_claiming#w8012, the_nameless_one/the_claiming#w8012occ2, the_nameless_one/the_claiming#w8012occ5, the_nameless_one/the_claiming#w8012occ6, the_nameless_one/the_claiming#w8012occ7, the_nameless_one/the_claiming#w8012occ10 …
+- **slaves** ×10 (lines 17, 127, 410, 764, 805, 809, 817, 915, 937, 953): the_nameless_one/the_claiming#w3584, the_nameless_one/the_claiming#w3584occ2, the_nameless_one/the_claiming#w3584occ3, the_nameless_one/the_claiming#w3584occ4, the_nameless_one/the_claiming#w3584occ5, the_nameless_one/the_claiming#w3584occ6 …
+- **stone wall** ×1 (lines 19): the_nameless_one/the_claiming#w340
+- **wall** ×4 (lines 19, 250, 702, 710): the_nameless_one/the_claiming#w1709, the_nameless_one/the_claiming#w1709occ2, the_nameless_one/the_claiming#w1709occ3, the_nameless_one/the_claiming#w1709occ4
+- **scales** ×14 (lines 19, 63, 292, 315, 343, 349, 485, 535, 718, 775, 809, 825, 853, 891) [variant of Scales]: the_nameless_one/the_claiming#w3225, the_nameless_one/the_claiming#w3225occ2, the_nameless_one/the_claiming#w3225occ3, the_nameless_one/the_claiming#w3225occ4, the_nameless_one/the_claiming#w3225occ5, the_nameless_one/the_claiming#w3225occ6 …
+- **damage** ×8 (lines 19, 345, 491, 525, 559, 672, 704, 897): the_nameless_one/the_claiming#w2510, the_nameless_one/the_claiming#w2510occ2, the_nameless_one/the_claiming#w2510occ3, the_nameless_one/the_claiming#w2510occ4, the_nameless_one/the_claiming#w2510occ5, the_nameless_one/the_claiming#w2510occ6 …
+- **death** ×3 (lines 19, 612, 827): the_nameless_one/the_claiming#w2988, the_nameless_one/the_claiming#w2988occ2, the_nameless_one/the_claiming#w2988occ3
+- **come** ×3 (lines 19, 111, 115): the_nameless_one/the_claiming#w1061, the_nameless_one/the_claiming#w1061occ2, the_nameless_one/the_claiming#w1061occ3
+- **survival** ×7 (lines 19, 61, 160, 268, 730, 947): the_nameless_one/the_claiming#w814, the_nameless_one/the_claiming#w814occ2, the_nameless_one/the_claiming#w814occ3, the_nameless_one/the_claiming#w814occ4, the_nameless_one/the_claiming#w814occ5, the_nameless_one/the_claiming#w814occ6 …
+- **eyes** ×20 (lines 21, 25, 33, 51, 87, 103, 166, 317, 337, 369, 432, 471, 529, 777, 833, 839, 857, 877, 901): the_nameless_one/the_claiming#w1180, the_nameless_one/the_claiming#w1180occ2, the_nameless_one/the_claiming#w1180occ3, the_nameless_one/the_claiming#w1180occ4, the_nameless_one/the_claiming#w1180occ5, the_nameless_one/the_claiming#w1180occ6 …
+- **approached** ×4 (lines 21, 563, 612, 714): the_nameless_one/the_claiming#w1579, the_nameless_one/the_claiming#w1579occ2, the_nameless_one/the_claiming#w1579occ3, the_nameless_one/the_claiming#w1579occ4
+- **predator** ×4 (lines 21, 63, 166, 638): the_nameless_one/the_claiming#w5709, the_nameless_one/the_claiming#w5709occ2, the_nameless_one/the_claiming#w5709occ3, the_nameless_one/the_claiming#w5709occ4
+- **redemption** ×11 (lines 21, 37, 103, 115, 166, 224, 471, 483, 495, 929, 937): the_nameless_one/the_claiming#w8695, the_nameless_one/the_claiming#w8695occ2, the_nameless_one/the_claiming#w8695occ3, the_nameless_one/the_claiming#w8695occ4, the_nameless_one/the_claiming#w8695occ5, the_nameless_one/the_claiming#w8695occ6 …
+- **alliance** ×7 (lines 21, 109, 127, 141, 166, 353, 907): the_nameless_one/the_claiming#w2045, the_nameless_one/the_claiming#w2045occ2, the_nameless_one/the_claiming#w2045occ3, the_nameless_one/the_claiming#w2045occ4, the_nameless_one/the_claiming#w2045occ5, the_nameless_one/the_claiming#w2045occ6 …
+- **boundaries** ×6 (lines 23, 624, 767, 899, 907, 937): the_nameless_one/the_claiming#w432, the_nameless_one/the_claiming#w432occ2, the_nameless_one/the_claiming#w432occ3, the_nameless_one/the_claiming#w432occ4, the_nameless_one/the_claiming#w432occ5, the_nameless_one/the_claiming#w432occ6
+- **trauma** ×7 (lines 23, 55, 819, 887, 897, 903, 927): the_nameless_one/the_claiming#w2321, the_nameless_one/the_claiming#w2321occ2, the_nameless_one/the_claiming#w2321occ3, the_nameless_one/the_claiming#w2321occ4, the_nameless_one/the_claiming#w2321occ5, the_nameless_one/the_claiming#w2321occ6 …
+- **the reptilian** ×5 (lines 25, 262, 404, 686, 716): the_nameless_one/the_claiming#w20occ10, the_nameless_one/the_claiming#w20occ75, the_nameless_one/the_claiming#w20occ112, the_nameless_one/the_claiming#w20occ156, the_nameless_one/the_claiming#w20occ160
+- **gesture** ×10 (lines 25, 55, 61, 109, 121, 206, 815, 847, 869, 893): the_nameless_one/the_claiming#w1535, the_nameless_one/the_claiming#w1535occ2, the_nameless_one/the_claiming#w1535occ3, the_nameless_one/the_claiming#w1535occ4, the_nameless_one/the_claiming#w1535occ5, the_nameless_one/the_claiming#w1535occ6 …
+- **hand** ×19 (lines 27, 39, 49, 59, 63, 79, 85, 109, 113, 250, 614, 849, 853, 855, 861, 867, 889, 891, 897): the_nameless_one/the_claiming#w1919, the_nameless_one/the_claiming#w1919occ2, the_nameless_one/the_claiming#w1919occ3, the_nameless_one/the_claiming#w1919occ4, the_nameless_one/the_claiming#w1919occ5, the_nameless_one/the_claiming#w1919occ6 …
+- **moved** ×10 (lines 27, 57, 160, 288, 341, 479, 513, 561, 805, 879): the_nameless_one/the_claiming#w457, the_nameless_one/the_claiming#w457occ2, the_nameless_one/the_claiming#w457occ3, the_nameless_one/the_claiming#w457occ4, the_nameless_one/the_claiming#w457occ5, the_nameless_one/the_claiming#w457occ6 …
+- **gestures** ×4 (lines 27, 41, 905, 927): the_nameless_one/the_claiming#w1426, the_nameless_one/the_claiming#w1426occ2, the_nameless_one/the_claiming#w1426occ3, the_nameless_one/the_claiming#w1426occ4
+- **gift** ×10 (lines 29, 69, 91, 523, 527, 557, 857, 875, 903): the_nameless_one/the_claiming#w911, the_nameless_one/the_claiming#w911occ2, the_nameless_one/the_claiming#w911occ3, the_nameless_one/the_claiming#w911occ4, the_nameless_one/the_claiming#w911occ5, the_nameless_one/the_claiming#w911occ6 …
+- **The Nephoretti** ×7 (lines 31, 164, 168, 232, 252, 584, 847): the_nameless_one/the_claiming#w10occ5, the_nameless_one/the_claiming#w10occ19, the_nameless_one/the_claiming#w10occ22, the_nameless_one/the_claiming#w10occ25, the_nameless_one/the_claiming#w10occ28, the_nameless_one/the_claiming#w10occ88 …
+- **Nephoretti** ×16 (lines 31, 35, 45, 65, 133, 164, 168, 184, 232, 238, 252, 256, 284, 584, 847, 857) [capitalised mid-sentence]: the_nameless_one/the_claiming#w688, the_nameless_one/the_claiming#w688occ2, the_nameless_one/the_claiming#w688occ3, the_nameless_one/the_claiming#w688occ4, the_nameless_one/the_claiming#w688occ5, the_nameless_one/the_claiming#w688occ6 …
+- **Anunnaki** ×26 (lines 31, 63, 73, 109, 127, 151, 168, 182, 192, 208, 214, 252, 392, 410, 460, 463, 477, 527, 632, 764, 823, 847, 911, 915, 931) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_nameless_one/the_claiming#w2976, the_nameless_one/the_claiming#w2976occ2, the_nameless_one/the_claiming#w2976occ3, the_nameless_one/the_claiming#w2976occ5, the_nameless_one/the_claiming#w2976occ6, the_nameless_one/the_claiming#w2976occ7 …
+- **gifts** ×5 (lines 31, 847, 879, 895, 955): the_nameless_one/the_claiming#w8794, the_nameless_one/the_claiming#w8794occ2, the_nameless_one/the_claiming#w8794occ3, the_nameless_one/the_claiming#w8794occ4, the_nameless_one/the_claiming#w8794occ5
+- **what** ×49 (lines 31, 41, 53, 65, 91, 95, 111, 160, 218, 256, 325, 363, 400, 404, 410, 426, 438, 446, 450, 471, 475, 477, 491, 493, 505, 519, 523, 541, 547, 553, 594, 604, 606, 610, 807, 817, 851, 857, 867, 903, 911, 935) [variant of What]: the_nameless_one/the_claiming#w205, the_nameless_one/the_claiming#w205occ2, the_nameless_one/the_claiming#w205occ3, the_nameless_one/the_claiming#w205occ4, the_nameless_one/the_claiming#w205occ5, the_nameless_one/the_claiming#w205occ6 …
+- **intelligence** ×3 (lines 33, 103, 317): the_nameless_one/the_claiming#w2173, the_nameless_one/the_claiming#w2173occ2, the_nameless_one/the_claiming#w2173occ3
+- **awareness** ×13 (lines 33, 166, 317, 396, 529, 600, 626, 640, 642, 654, 700, 841, 957): the_nameless_one/the_claiming#w83, the_nameless_one/the_claiming#w83occ2, the_nameless_one/the_claiming#w83occ3, the_nameless_one/the_claiming#w83occ4, the_nameless_one/the_claiming#w83occ5, the_nameless_one/the_claiming#w83occ6 …
+- **capabilities** ×6 (lines 33, 65, 262, 596, 736, 881): the_nameless_one/the_claiming#w1740, the_nameless_one/the_claiming#w1740occ2, the_nameless_one/the_claiming#w1740occ3, the_nameless_one/the_claiming#w1740occ4, the_nameless_one/the_claiming#w1740occ5, the_nameless_one/the_claiming#w1740occ6
+- **enslavement** ×2 (lines 33, 192): the_nameless_one/the_claiming#w7607, the_nameless_one/the_claiming#w7607occ2
+- **breath** ×7 (lines 35, 75, 79, 507, 598, 718, 863): the_nameless_one/the_claiming#w2163, the_nameless_one/the_claiming#w2163occ2, the_nameless_one/the_claiming#w2163occ3, the_nameless_one/the_claiming#w2163occ4, the_nameless_one/the_claiming#w2163occ5, the_nameless_one/the_claiming#w2163occ6 …
+- **choice** ×21 (lines 35, 49, 53, 63, 113, 125, 131, 151, 220, 228, 369, 448, 483, 541, 612, 837, 919, 945, 947, 961): the_nameless_one/the_claiming#w294, the_nameless_one/the_claiming#w294occ2, the_nameless_one/the_claiming#w294occ3, the_nameless_one/the_claiming#w294occ4, the_nameless_one/the_claiming#w294occ5, the_nameless_one/the_claiming#w294occ6 …
+- **I** ×99 (lines 37, 41, 45, 67, 83, 87, 95, 101, 111, 115, 170, 192, 194, 196, 212, 218, 226, 256, 266, 272, 325, 335, 418, 422, 424, 430, 434, 450, 469, 477, 497, 501, 519, 523, 531, 547, 559, 600, 606, 608, 632, 636, 648, 670, 672, 700, 712, 716, 730, 740, 744, 781, 797, 811, 823, 827, 843, 847, 851, 865, 869, 899, 919, 923, 963) [capitalised mid-sentence]: the_nameless_one/the_claiming#w337, the_nameless_one/the_claiming#w337occ2, the_nameless_one/the_claiming#w337occ3, the_nameless_one/the_claiming#w337occ4, the_nameless_one/the_claiming#w337occ5, the_nameless_one/the_claiming#w337occ6 …
+- **communication** ×3 (lines 37, 815, 877): the_nameless_one/the_claiming#w996, the_nameless_one/the_claiming#w996occ2, the_nameless_one/the_claiming#w996occ3
+- **Power** ×4 (lines 37, 99, 823) [variant of power]: the_nameless_one/the_claiming#w6711, the_nameless_one/the_claiming#w6711occ2, the_nameless_one/the_claiming#w6711occ3, the_nameless_one/the_claiming#w6711occ4
+- **Aeon Keepers** ×11 (lines 37, 53, 99, 111, 164, 172, 174, 333, 598, 610, 823) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_nameless_one/the_claiming#w45, the_nameless_one/the_claiming#w45occ2, the_nameless_one/the_claiming#w45occ3, the_nameless_one/the_claiming#w45occ4, the_nameless_one/the_claiming#w45occ5, the_nameless_one/the_claiming#w45occ7 …
+- **alone** ×9 (lines 37, 101, 375, 422, 471, 519, 606, 793, 957): the_nameless_one/the_claiming#w353, the_nameless_one/the_claiming#w353occ2, the_nameless_one/the_claiming#w353occ3, the_nameless_one/the_claiming#w353occ4, the_nameless_one/the_claiming#w353occ5, the_nameless_one/the_claiming#w353occ6 …
+- **sacrifice** ×6 (lines 37, 335, 551, 672, 919, 935): the_nameless_one/the_claiming#w2895, the_nameless_one/the_claiming#w2895occ2, the_nameless_one/the_claiming#w2895occ3, the_nameless_one/the_claiming#w2895occ4, the_nameless_one/the_claiming#w2895occ5, the_nameless_one/the_claiming#w2895occ6
+- **armored hand** ×2 (lines 39, 849): the_nameless_one/the_claiming#w9031, the_nameless_one/the_claiming#w9031occ3
+- **you** ×86 (lines 41, 45, 49, 53, 67, 93, 105, 111, 115, 119, 164, 208, 218, 224, 238, 262, 272, 329, 333, 351, 400, 404, 410, 428, 444, 448, 450, 471, 523, 533, 537, 541, 543, 547, 555, 600, 602, 610, 630, 664, 686, 777, 791, 793, 807, 847, 851, 899, 903, 919, 923, 959, 961) [variant of You]: the_nameless_one/the_claiming#w1279, the_nameless_one/the_claiming#w1279occ2, the_nameless_one/the_claiming#w1279occ3, the_nameless_one/the_claiming#w1279occ4, the_nameless_one/the_claiming#w1279occ5, the_nameless_one/the_claiming#w1279occ6 …
+- **slave** ×9 (lines 41, 125, 194, 218, 519, 598, 638, 815, 945): the_nameless_one/the_claiming#w3274, the_nameless_one/the_claiming#w3274occ2, the_nameless_one/the_claiming#w3274occ3, the_nameless_one/the_claiming#w3274occ4, the_nameless_one/the_claiming#w3274occ6, the_nameless_one/the_claiming#w3274occ7 …
+- **property** ×3 (lines 41, 710, 911): the_nameless_one/the_claiming#w6946, the_nameless_one/the_claiming#w6946occ2, the_nameless_one/the_claiming#w6946occ3
+- **own** ×14 (lines 43, 85, 93, 398, 410, 471, 491, 501, 511, 690, 779, 855, 913, 933): the_nameless_one/the_claiming#w928, the_nameless_one/the_claiming#w928occ2, the_nameless_one/the_claiming#w928occ3, the_nameless_one/the_claiming#w928occ4, the_nameless_one/the_claiming#w928occ5, the_nameless_one/the_claiming#w928occ6 …
+- **forehead** ×3 (lines 43, 59, 63): the_nameless_one/the_claiming#w8880, the_nameless_one/the_claiming#w8880occ2, the_nameless_one/the_claiming#w8880occ3
+- **trust** ×7 (lines 45, 131, 851, 923, 959): the_nameless_one/the_claiming#w1582, the_nameless_one/the_claiming#w1582occ2, the_nameless_one/the_claiming#w1582occ3, the_nameless_one/the_claiming#w1582occ4, the_nameless_one/the_claiming#w1582occ5, the_nameless_one/the_claiming#w1582occ6 …
+- **touch** ×4 (lines 45, 65, 85, 236): the_nameless_one/the_claiming#w597, the_nameless_one/the_claiming#w597occ2, the_nameless_one/the_claiming#w597occ3, the_nameless_one/the_claiming#w597occ4
+- **voice** ×22 (lines 45, 93, 115, 162, 216, 327, 333, 367, 400, 410, 428, 483, 515, 519, 626, 823, 847, 851, 877, 899, 921, 929): the_nameless_one/the_claiming#w1472, the_nameless_one/the_claiming#w1472occ2, the_nameless_one/the_claiming#w1472occ3, the_nameless_one/the_claiming#w1472occ4, the_nameless_one/the_claiming#w1472occ5, the_nameless_one/the_claiming#w1472occ6 …
+- **expression** ×5 (lines 47, 91, 121, 684, 905): the_nameless_one/the_claiming#w1756, the_nameless_one/the_claiming#w1756occ2, the_nameless_one/the_claiming#w1756occ3, the_nameless_one/the_claiming#w1756occ4, the_nameless_one/the_claiming#w1756occ5
+- **command** ×2 (lines 49, 929): the_nameless_one/the_claiming#w892, the_nameless_one/the_claiming#w892occ2
+- **human** ×16 (lines 51, 113, 125, 133, 158, 182, 252, 266, 343, 539, 702, 813, 821, 823, 937, 943): the_nameless_one/the_claiming#w5447, the_nameless_one/the_claiming#w5447occ3, the_nameless_one/the_claiming#w5447occ4, the_nameless_one/the_claiming#w5447occ5, the_nameless_one/the_claiming#w5447occ6, the_nameless_one/the_claiming#w5447occ7 …
+- **weight** ×6 (lines 51, 95, 141, 216, 493, 531): the_nameless_one/the_claiming#w343, the_nameless_one/the_claiming#w343occ2, the_nameless_one/the_claiming#w343occ3, the_nameless_one/the_claiming#w343occ4, the_nameless_one/the_claiming#w343occ5, the_nameless_one/the_claiming#w343occ6
+- **species** ×7 (lines 51, 91, 107, 109, 206, 467, 947): the_nameless_one/the_claiming#w1944, the_nameless_one/the_claiming#w1944occ2, the_nameless_one/the_claiming#w1944occ3, the_nameless_one/the_claiming#w1944occ4, the_nameless_one/the_claiming#w1944occ5, the_nameless_one/the_claiming#w1944occ6 …
+- **we** ×17 (lines 53, 89, 115, 123, 204, 226, 710, 736, 777, 807, 903, 931, 933): the_nameless_one/the_claiming#w309, the_nameless_one/the_claiming#w309occ2, the_nameless_one/the_claiming#w309occ3, the_nameless_one/the_claiming#w309occ4, the_nameless_one/the_claiming#w309occ5, the_nameless_one/the_claiming#w309occ6 …
+- **liberation** ×12 (lines 53, 107, 141, 539, 565, 853, 915, 919, 923, 931, 935, 945) [variant of Liberation]: the_nameless_one/the_claiming#w6012, the_nameless_one/the_claiming#w6012occ2, the_nameless_one/the_claiming#w6012occ3, the_nameless_one/the_claiming#w6012occ4, the_nameless_one/the_claiming#w6012occ5, the_nameless_one/the_claiming#w6012occ6 …
+- **Silence** ×3 (lines 55, 436, 642) [variant of silence]: the_nameless_one/the_claiming#w663, the_nameless_one/the_claiming#w663occ2, the_nameless_one/the_claiming#w663occ3
+- **measured** ×3 (lines 55, 158, 612): the_nameless_one/the_claiming#w2603, the_nameless_one/the_claiming#w2603occ2, the_nameless_one/the_claiming#w2603occ3
+- **fear** ×9 (lines 55, 412, 422, 596, 807, 891, 917, 923, 947): the_nameless_one/the_claiming#w1397, the_nameless_one/the_claiming#w1397occ2, the_nameless_one/the_claiming#w1397occ3, the_nameless_one/the_claiming#w1397occ4, the_nameless_one/the_claiming#w1397occ5, the_nameless_one/the_claiming#w1397occ6 …
+- **modification** ×11 (lines 55, 67, 109, 127, 764, 851, 857, 883, 891, 907, 927): the_nameless_one/the_claiming#w8320, the_nameless_one/the_claiming#w8320occ2, the_nameless_one/the_claiming#w8320occ3, the_nameless_one/the_claiming#w8320occ4, the_nameless_one/the_claiming#w8320occ5, the_nameless_one/the_claiming#w8320occ6 …
+- **desperate desire** ×2 (lines 55, 875): the_nameless_one/the_claiming#w2402, the_nameless_one/the_claiming#w2402occ5
+- **desire** ×3 (lines 55, 335, 875): the_nameless_one/the_claiming#w908, the_nameless_one/the_claiming#w908occ2, the_nameless_one/the_claiming#w908occ3
+- **connection** ×2 (lines 55, 859): the_nameless_one/the_claiming#w302, the_nameless_one/the_claiming#w302occ2
+- **Then** ×16 (lines 57, 113, 123, 162, 210, 246, 373, 438, 517, 551, 676, 785, 831, 855, 893, 931): the_nameless_one/the_claiming#w576, the_nameless_one/the_claiming#w576occ2, the_nameless_one/the_claiming#w576occ3, the_nameless_one/the_claiming#w576occ4, the_nameless_one/the_claiming#w576occ5, the_nameless_one/the_claiming#w576occ6 …
+- **head** ×5 (lines 59, 521, 738, 746, 893): the_nameless_one/the_claiming#w1224, the_nameless_one/the_claiming#w1224occ2, the_nameless_one/the_claiming#w1224occ3, the_nameless_one/the_claiming#w1224occ4, the_nameless_one/the_claiming#w1224occ5
+- **recognition** ×15 (lines 61, 91, 222, 238, 308, 311, 363, 371, 375, 438, 539, 561, 873, 875, 923): the_nameless_one/the_claiming#w89, the_nameless_one/the_claiming#w89occ2, the_nameless_one/the_claiming#w89occ3, the_nameless_one/the_claiming#w89occ4, the_nameless_one/the_claiming#w89occ5, the_nameless_one/the_claiming#w89occ6 …
+- **palm** ×6 (lines 63, 73, 113, 232, 236, 855): the_nameless_one/the_claiming#w2253, the_nameless_one/the_claiming#w2253occ2, the_nameless_one/the_claiming#w2253occ3, the_nameless_one/the_claiming#w2253occ4, the_nameless_one/the_claiming#w2253occ5, the_nameless_one/the_claiming#w2253occ6
+- **weapon** ×15 (lines 63, 125, 176, 292, 400, 418, 428, 467, 537, 547, 592, 598, 837, 935): the_nameless_one/the_claiming#w3144, the_nameless_one/the_claiming#w3144occ2, the_nameless_one/the_claiming#w3144occ3, the_nameless_one/the_claiming#w3144occ4, the_nameless_one/the_claiming#w3144occ5, the_nameless_one/the_claiming#w3144occ6 …
+- **tool** ×6 (lines 63, 105, 228, 248, 483, 598) [variant of Tool]: the_nameless_one/the_claiming#w3145, the_nameless_one/the_claiming#w3145occ2, the_nameless_one/the_claiming#w3145occ3, the_nameless_one/the_claiming#w3145occ4, the_nameless_one/the_claiming#w3145occ5, the_nameless_one/the_claiming#w3145occ6
+- **Host** ×6 (lines 67, 256, 351, 600, 722, 730) [also a Codex name: character Geralt]: the_nameless_one/the_claiming#w8296, the_nameless_one/the_claiming#w8296occ2, the_nameless_one/the_claiming#w8296occ3, the_nameless_one/the_claiming#w8296occ4, the_nameless_one/the_claiming#w8296occ5, the_nameless_one/the_claiming#w8296occ6
+- **the Applicator** ×19 (lines 67, 73, 196, 238, 256, 268, 353, 600, 632, 638, 646, 672, 708, 722, 744, 771, 779, 857, 959) [variant of The Applicator]: the_nameless_one/the_claiming#w20occ22, the_nameless_one/the_claiming#w20occ24, the_nameless_one/the_claiming#w20occ62, the_nameless_one/the_claiming#w20occ68, the_nameless_one/the_claiming#w20occ72, the_nameless_one/the_claiming#w20occ76 …
+- **operational parameters** ×2 (lines 67, 646): the_nameless_one/the_claiming#w3212, the_nameless_one/the_claiming#w3212occ2
+- **process** ×4 (lines 67, 656, 734, 883): the_nameless_one/the_claiming#w698, the_nameless_one/the_claiming#w698occ2, the_nameless_one/the_claiming#w698occ3, the_nameless_one/the_claiming#w698occ4
+- **Warmth** ×2 (lines 73, 859): the_nameless_one/the_claiming#w8881, the_nameless_one/the_claiming#w8881occ2
+- **presence** ×9 (lines 73, 256, 331, 351, 545, 600, 624, 626, 638): the_nameless_one/the_claiming#w863, the_nameless_one/the_claiming#w863occ2, the_nameless_one/the_claiming#w863occ3, the_nameless_one/the_claiming#w863occ4, the_nameless_one/the_claiming#w863occ5, the_nameless_one/the_claiming#w863occ6 …
+- **body** ×16 (lines 73, 315, 341, 367, 373, 396, 398, 446, 513, 557, 602, 654, 658, 684, 700, 965): the_nameless_one/the_claiming#w565, the_nameless_one/the_claiming#w565occ2, the_nameless_one/the_claiming#w565occ3, the_nameless_one/the_claiming#w565occ4, the_nameless_one/the_claiming#w565occ5, the_nameless_one/the_claiming#w565occ6 …
+- **consciousness** ×47 (lines 73, 91, 168, 174, 178, 339, 394, 414, 418, 422, 426, 430, 491, 493, 495, 501, 515, 525, 537, 575, 578, 584, 596, 600, 604, 624, 626, 630, 638, 640, 644, 656, 670, 672, 712, 720, 722, 779, 799, 827, 841, 883, 891, 913, 937, 943) [variant of CONSCIOUSNESS]: the_nameless_one/the_claiming#w30, the_nameless_one/the_claiming#w30occ2, the_nameless_one/the_claiming#w30occ4, the_nameless_one/the_claiming#w30occ5, the_nameless_one/the_claiming#w30occ6, the_nameless_one/the_claiming#w30occ7 …
+- **Vocal cords** ×1 (lines 75): the_nameless_one/the_claiming#w6953
+- **sound** ×13 (lines 75, 77, 79, 83, 85, 121, 200, 244, 438, 865, 869, 875, 955): the_nameless_one/the_claiming#w567, the_nameless_one/the_claiming#w567occ2, the_nameless_one/the_claiming#w567occ3, the_nameless_one/the_claiming#w567occ4, the_nameless_one/the_claiming#w567occ5, the_nameless_one/the_claiming#w567occ6 …
+- **pain** ×8 (lines 77, 349, 363, 483, 497, 511, 624, 640): the_nameless_one/the_claiming#w1199, the_nameless_one/the_claiming#w1199occ2, the_nameless_one/the_claiming#w1199occ3, the_nameless_one/the_claiming#w1199occ4, the_nameless_one/the_claiming#w1199occ5, the_nameless_one/the_claiming#w1199occ6 …
+- **transformation** ×8 (lines 77, 111, 565, 598, 654, 825, 831, 883): the_nameless_one/the_claiming#w335, the_nameless_one/the_claiming#w335occ2, the_nameless_one/the_claiming#w335occ3, the_nameless_one/the_claiming#w335occ4, the_nameless_one/the_claiming#w335occ5, the_nameless_one/the_claiming#w335occ6 …
+- **Tongue** ×1 (lines 81): the_nameless_one/the_claiming#w2047
+- **chemical detection** ×1 (lines 81): the_nameless_one/the_claiming#w1925
+- **phoneme formation** ×1 (lines 81): the_nameless_one/the_claiming#w9047
+- **rough** ×6 (lines 83, 93, 162, 865, 879, 921): the_nameless_one/the_claiming#w1334, the_nameless_one/the_claiming#w1334occ2, the_nameless_one/the_claiming#w1334occ3, the_nameless_one/the_claiming#w1334occ4, the_nameless_one/the_claiming#w1334occ5, the_nameless_one/the_claiming#w1334occ6
+- **harmonics** ×3 (lines 83, 327, 515): the_nameless_one/the_claiming#w998, the_nameless_one/the_claiming#w998occ2, the_nameless_one/the_claiming#w998occ3
+- **human vocal cords** ×1 (lines 83): the_nameless_one/the_claiming#w5447occ2
+- **clawed** ×4 (lines 85, 113, 250, 487): the_nameless_one/the_claiming#w7172, the_nameless_one/the_claiming#w7172occ2, the_nameless_one/the_claiming#w7172occ3, the_nameless_one/the_claiming#w7172occ4
+- **crushing bone** ×1 (lines 85): the_nameless_one/the_claiming#w1272
+- **throat** ×3 (lines 85, 327, 867): the_nameless_one/the_claiming#w6875, the_nameless_one/the_claiming#w6875occ2, the_nameless_one/the_claiming#w6875occ3
+- **tears** ×4 (lines 87, 317, 369, 394): the_nameless_one/the_claiming#w6463, the_nameless_one/the_claiming#w6463occ2, the_nameless_one/the_claiming#w6463occ3, the_nameless_one/the_claiming#w6463occ4
+- **smile** ×1 (lines 89): the_nameless_one/the_claiming#w3957
+- **genuine warmth** ×1 (lines 89): the_nameless_one/the_claiming#w2435
+- **moment** ×4 (lines 91, 212, 511, 626): the_nameless_one/the_claiming#w573, the_nameless_one/the_claiming#w573occ2, the_nameless_one/the_claiming#w573occ3, the_nameless_one/the_claiming#w573occ4
+- **processing** ×3 (lines 91, 160, 829): the_nameless_one/the_claiming#w2074, the_nameless_one/the_claiming#w2074occ2, the_nameless_one/the_claiming#w2074occ3
+- **personhood** ×1 (lines 91): the_nameless_one/the_claiming#w7752
+- **functional designation** ×1 (lines 91): the_nameless_one/the_claiming#w3179
+- **acknowledgment** ×3 (lines 91, 194, 561): the_nameless_one/the_claiming#w334, the_nameless_one/the_claiming#w334occ2, the_nameless_one/the_claiming#w334occ3
+- **reptilian consciousness** ×1 (lines 91): the_nameless_one/the_claiming#w6990occ8
+- **one** ×15 (lines 93, 125, 242, 308, 351, 359, 361, 371, 398, 444, 469, 598, 787, 813, 909): the_nameless_one/the_claiming#w556, the_nameless_one/the_claiming#w556occ2, the_nameless_one/the_claiming#w556occ3, the_nameless_one/the_claiming#w556occ4, the_nameless_one/the_claiming#w556occ5, the_nameless_one/the_claiming#w556occ6 …
+- **beside** ×3 (lines 93, 105, 853): the_nameless_one/the_claiming#w2217, the_nameless_one/the_claiming#w2217occ2, the_nameless_one/the_claiming#w2217occ3
+- **Because** ×2 (lines 95, 933): the_nameless_one/the_claiming#w2947, the_nameless_one/the_claiming#w2947occ2
+- **conscience** ×5 (lines 95, 103, 226, 400, 608): the_nameless_one/the_claiming#w8679, the_nameless_one/the_claiming#w8679occ2, the_nameless_one/the_claiming#w8679occ3, the_nameless_one/the_claiming#w8679occ4, the_nameless_one/the_claiming#w8679occ5
+- **compound's eastern boundary** ×1 (lines 97): the_nameless_one/the_claiming#w6541occ2
+- **ruins** ×9 (lines 97, 133, 151, 154, 180, 186, 206, 736, 771): the_nameless_one/the_claiming#w1110, the_nameless_one/the_claiming#w1110occ2, the_nameless_one/the_claiming#w1110occ3, the_nameless_one/the_claiming#w1110occ4, the_nameless_one/the_claiming#w1110occ5, the_nameless_one/the_claiming#w1110occ6 …
+- **armor** ×46 (lines 99, 123, 137, 164, 174, 184, 188, 190, 226, 232, 284, 333, 422, 428, 430, 444, 463, 537, 541, 575, 592, 600, 608, 612, 654, 684, 698, 702, 704, 716, 720, 734, 736, 746, 775, 779, 795, 807, 813, 821, 823, 825, 845, 879, 913, 919): the_nameless_one/the_claiming#w7457, the_nameless_one/the_claiming#w7457occ2, the_nameless_one/the_claiming#w7457occ3, the_nameless_one/the_claiming#w7457occ4, the_nameless_one/the_claiming#w7457occ5, the_nameless_one/the_claiming#w7457occ6 …
+- **consciousness of being** ×1 (lines 99): the_nameless_one/the_claiming#w30occ3
+- **sacrificed everything** ×3 (lines 99, 598, 827): the_nameless_one/the_claiming#w5099, the_nameless_one/the_claiming#w5099occ3, the_nameless_one/the_claiming#w5099occ4
+- **everything** ×10 (lines 99, 127, 220, 428, 598, 791, 821, 827, 891, 931): the_nameless_one/the_claiming#w649, the_nameless_one/the_claiming#w649occ2, the_nameless_one/the_claiming#w649occ3, the_nameless_one/the_claiming#w649occ4, the_nameless_one/the_claiming#w649occ5, the_nameless_one/the_claiming#w649occ6 …
+- **laws** ×2 (lines 99, 827): the_nameless_one/the_claiming#w4125, the_nameless_one/the_claiming#w4125occ2
+- **direct intervention** ×3 (lines 99, 174, 827): the_nameless_one/the_claiming#w647, the_nameless_one/the_claiming#w647occ2, the_nameless_one/the_claiming#w647occ4
+- **will** ×33 (lines 99, 115, 188, 208, 226, 315, 400, 410, 414, 428, 477, 491, 501, 511, 600, 606, 608, 642, 664, 722, 736, 779, 799, 807, 851, 913, 931, 963): the_nameless_one/the_claiming#w872, the_nameless_one/the_claiming#w872occ2, the_nameless_one/the_claiming#w872occ3, the_nameless_one/the_claiming#w872occ4, the_nameless_one/the_claiming#w872occ5, the_nameless_one/the_claiming#w872occ6 …
+- **centuries** ×7 (lines 103, 176, 186, 208, 260, 495, 929): the_nameless_one/the_claiming#w2340, the_nameless_one/the_claiming#w2340occ2, the_nameless_one/the_claiming#w2340occ3, the_nameless_one/the_claiming#w2340occ4, the_nameless_one/the_claiming#w2340occ5, the_nameless_one/the_claiming#w2340occ6 …
+- **Anunnaki occupation** ×1 (lines 103): the_nameless_one/the_claiming#w2976occ4
+- **tyranny** ×4 (lines 103, 385, 495, 606): the_nameless_one/the_claiming#w1283, the_nameless_one/the_claiming#w1283occ2, the_nameless_one/the_claiming#w1283occ3, the_nameless_one/the_claiming#w1283occ4
+- **conditioning** ×9 (lines 103, 127, 220, 226, 460, 463, 527, 937, 945): the_nameless_one/the_claiming#w8398, the_nameless_one/the_claiming#w8398occ2, the_nameless_one/the_claiming#w8398occ3, the_nameless_one/the_claiming#w8398occ4, the_nameless_one/the_claiming#w8398occ5, the_nameless_one/the_claiming#w8398occ6 …
+- **You** ×32 (lines 105, 190, 198, 204, 220, 266, 339, 347, 367, 400, 428, 440, 471, 477, 483, 519, 634, 638, 658, 682, 732) [variant of you]: the_nameless_one/the_claiming#w1445, the_nameless_one/the_claiming#w1445occ2, the_nameless_one/the_claiming#w1445occ3, the_nameless_one/the_claiming#w1445occ4, the_nameless_one/the_claiming#w1445occ5, the_nameless_one/the_claiming#w1445occ6 …
+- **fight** ×4 (lines 105, 272, 823, 919): the_nameless_one/the_claiming#w1421, the_nameless_one/the_claiming#w1421occ2, the_nameless_one/the_claiming#w1421occ3, the_nameless_one/the_claiming#w1421occ4
+- **subordinate** ×3 (lines 105, 414, 511): the_nameless_one/the_claiming#w9055, the_nameless_one/the_claiming#w9055occ2, the_nameless_one/the_claiming#w9055occ3
+- **power** ×31 (lines 111, 178, 335, 353, 392, 400, 406, 412, 418, 434, 438, 485, 541, 543, 553, 561, 604, 606, 608, 642, 775, 779, 807, 823, 841, 853, 887, 923, 943, 955, 961) [variant of Power]: the_nameless_one/the_claiming#w2566, the_nameless_one/the_claiming#w2566occ2, the_nameless_one/the_claiming#w2566occ3, the_nameless_one/the_claiming#w2566occ4, the_nameless_one/the_claiming#w2566occ5, the_nameless_one/the_claiming#w2566occ6 …
+- **reached** ×6 (lines 113, 230, 485, 614, 817, 885): the_nameless_one/the_claiming#w2612, the_nameless_one/the_claiming#w2612occ2, the_nameless_one/the_claiming#w2612occ3, the_nameless_one/the_claiming#w2612occ4, the_nameless_one/the_claiming#w2612occ5, the_nameless_one/the_claiming#w2612occ6
+- **restraint** ×2 (lines 113, 345): the_nameless_one/the_claiming#w2350, the_nameless_one/the_claiming#w2350occ2
+- **conscious** ×10 (lines 113, 182, 214, 392, 612, 698, 734, 867, 915, 933): the_nameless_one/the_claiming#w2317, the_nameless_one/the_claiming#w2317occ2, the_nameless_one/the_claiming#w2317occ3, the_nameless_one/the_claiming#w2317occ4, the_nameless_one/the_claiming#w2317occ5, the_nameless_one/the_claiming#w2317occ6 …
+- **overwhelming** ×4 (lines 113, 495, 626, 642): the_nameless_one/the_claiming#w1198, the_nameless_one/the_claiming#w1198occ2, the_nameless_one/the_claiming#w1198occ3, the_nameless_one/the_claiming#w1198occ4
+- **physical** ×11 (lines 113, 168, 218, 351, 400, 505, 527, 545, 624, 654, 771): the_nameless_one/the_claiming#w192, the_nameless_one/the_claiming#w192occ2, the_nameless_one/the_claiming#w192occ3, the_nameless_one/the_claiming#w192occ4, the_nameless_one/the_claiming#w192occ5, the_nameless_one/the_claiming#w192occ6 …
+- **stronger** ×3 (lines 115, 141, 921): the_nameless_one/the_claiming#w3471, the_nameless_one/the_claiming#w3471occ2, the_nameless_one/the_claiming#w3471occ3
+- **owe** ×1 (lines 115): the_nameless_one/the_claiming#w8535
+- **life** ×3 (lines 115, 248, 674): the_nameless_one/the_claiming#w452, the_nameless_one/the_claiming#w452occ2, the_nameless_one/the_claiming#w452occ3
+- **freedom** ×12 (lines 115, 321, 329, 460, 491, 507, 541, 606, 873, 917, 919, 947): the_nameless_one/the_claiming#w3413, the_nameless_one/the_claiming#w3413occ2, the_nameless_one/the_claiming#w3413occ3, the_nameless_one/the_claiming#w3413occ4, the_nameless_one/the_claiming#w3413occ5, the_nameless_one/the_claiming#w3413occ6 …
+- **Where** ×2 (lines 115, 923): the_nameless_one/the_claiming#w2273, the_nameless_one/the_claiming#w2273occ2
+- **go** ×3 (lines 115, 123, 610): the_nameless_one/the_claiming#w3850, the_nameless_one/the_claiming#w3850occ2, the_nameless_one/the_claiming#w3850occ3
+- **follow** ×3 (lines 115, 919, 923): the_nameless_one/the_claiming#w3388, the_nameless_one/the_claiming#w3388occ2, the_nameless_one/the_claiming#w3388occ3
+- **What** ×8 (lines 115, 208, 497, 630, 787) [variant of what]: the_nameless_one/the_claiming#w411, the_nameless_one/the_claiming#w411occ2, the_nameless_one/the_claiming#w411occ3, the_nameless_one/the_claiming#w411occ4, the_nameless_one/the_claiming#w411occ5, the_nameless_one/the_claiming#w411occ6 …
+- **face** ×8 (lines 115, 317, 521, 684, 821, 829, 853): the_nameless_one/the_claiming#w625, the_nameless_one/the_claiming#w625occ2, the_nameless_one/the_claiming#w625occ3, the_nameless_one/the_claiming#w625occ4, the_nameless_one/the_claiming#w625occ5, the_nameless_one/the_claiming#w625occ6 …
+- **stupidly heroic** ×2 (lines 119, 123): the_nameless_one/the_claiming#w9063, the_nameless_one/the_claiming#w9063occ2
+- **rebellion** ×6 (lines 119, 214, 222, 527, 853, 941): the_nameless_one/the_claiming#w3327, the_nameless_one/the_claiming#w3327occ2, the_nameless_one/the_claiming#w3327occ3, the_nameless_one/the_claiming#w3327occ4, the_nameless_one/the_claiming#w3327occ5, the_nameless_one/the_claiming#w3327occ6
+- **actual sound** ×1 (lines 121): the_nameless_one/the_claiming#w1243occ2
+- **joy** ×1 (lines 121): the_nameless_one/the_claiming#w2225
+- **foreign** ×2 (lines 121, 684): the_nameless_one/the_claiming#w2813, the_nameless_one/the_claiming#w2813occ2
+- **silence** ×6 (lines 121, 160, 783, 805, 815, 955) [variant of Silence]: the_nameless_one/the_claiming#w665, the_nameless_one/the_claiming#w665occ2, the_nameless_one/the_claiming#w665occ3, the_nameless_one/the_claiming#w665occ4, the_nameless_one/the_claiming#w665occ5, the_nameless_one/the_claiming#w665occ6
+- **let's** ×1 (lines 123): the_nameless_one/the_claiming#w939
+- **survive** ×3 (lines 123, 204, 375): the_nameless_one/the_claiming#w838, the_nameless_one/the_claiming#w838occ2, the_nameless_one/the_claiming#w838occ3
+- **attempt** ×4 (lines 123, 519, 937, 941): the_nameless_one/the_claiming#w938, the_nameless_one/the_claiming#w938occ2, the_nameless_one/the_claiming#w938occ3, the_nameless_one/the_claiming#w938occ4
+- **former slave** ×4 (lines 125, 194, 218, 598): the_nameless_one/the_claiming#w3279, the_nameless_one/the_claiming#w3279occ3, the_nameless_one/the_claiming#w3279occ4, the_nameless_one/the_claiming#w3279occ6
+- **compulsion** ×2 (lines 125, 923): the_nameless_one/the_claiming#w1565, the_nameless_one/the_claiming#w1565occ2
+- **journey** ×7 (lines 125, 139, 141, 145, 154, 746, 771): the_nameless_one/the_claiming#w2275, the_nameless_one/the_claiming#w2275occ2, the_nameless_one/the_claiming#w2275occ3, L145, the_nameless_one/the_claiming#w2275occ4, the_nameless_one/the_claiming#w2275occ5 …
+- **The compound** ×5 (lines 127, 422, 777, 875, 939) [variant of the compound]: the_nameless_one/the_claiming#w10occ14, the_nameless_one/the_claiming#w10occ61, the_nameless_one/the_claiming#w10occ111, the_nameless_one/the_claiming#w10occ122, the_nameless_one/the_claiming#w10occ132
+- **Mika** ×12 (lines 127, 398, 422, 763, 764, 831, 845, 853, 859, 863, 869, 921) [capitalised mid-sentence, also a Codex name: character Mika]: the_nameless_one/the_claiming#w7362, the_nameless_one/the_claiming#w7362occ2, the_nameless_one/the_claiming#w7362occ3, the_nameless_one/the_claiming#w7362occ4, the_nameless_one/the_claiming#w7362occ5, the_nameless_one/the_claiming#w7362occ6 …
+- **genetic modification** ×2 (lines 127, 857): the_nameless_one/the_claiming#w3014, the_nameless_one/the_claiming#w3014occ2
+- **bonds** ×2 (lines 129, 575): the_nameless_one/the_claiming#w2533, the_nameless_one/the_claiming#w2533occ2
+- **engineered** ×1 (lines 129): the_nameless_one/the_claiming#w4421
+- **partnerships** ×1 (lines 131): the_nameless_one/the_claiming#w6757
+- **courage** ×3 (lines 131, 614, 947): the_nameless_one/the_claiming#w1085, the_nameless_one/the_claiming#w1085occ2, the_nameless_one/the_claiming#w1085occ3
+- **willingness** ×2 (lines 131, 561): the_nameless_one/the_claiming#w1000, the_nameless_one/the_claiming#w1000occ2
+- **rational reason** ×2 (lines 131, 855): the_nameless_one/the_claiming#w6229, the_nameless_one/the_claiming#w6229occ2
+- **caution** ×4 (lines 131, 771, 831, 855): the_nameless_one/the_claiming#w1775, the_nameless_one/the_claiming#w1775occ2, the_nameless_one/the_claiming#w1775occ3, the_nameless_one/the_claiming#w1775occ4
+- **sun** ×1 (lines 133): the_nameless_one/the_claiming#w797
+- **twin suns** ×3 (lines 133, 775, 937): the_nameless_one/the_claiming#w7719, the_nameless_one/the_claiming#w7719occ2, the_nameless_one/the_claiming#w7719occ3
+- **orbital alignment** ×2 (lines 133, 775): the_nameless_one/the_claiming#w2977, the_nameless_one/the_claiming#w2977occ2
+- **shadows** ×2 (lines 133, 775): the_nameless_one/the_claiming#w2068, the_nameless_one/the_claiming#w2068occ2
+- **silhouettes** ×1 (lines 133): the_nameless_one/the_claiming#w1619
+- **single form** ×1 (lines 133): the_nameless_one/the_claiming#w1201
+- **form** ×11 (lines 133, 266, 292, 345, 392, 521, 525, 545, 654, 829, 875): the_nameless_one/the_claiming#w25, the_nameless_one/the_claiming#w25occ2, the_nameless_one/the_claiming#w25occ3, the_nameless_one/the_claiming#w25occ4, the_nameless_one/the_claiming#w25occ5, the_nameless_one/the_claiming#w25occ6 …
+- **Brotherhood** ×1 (lines 135): the_nameless_one/the_claiming#w9066
+- **light** ×9 (lines 135, 168, 244, 315, 343, 551, 584, 775, 937) [variant of Light]: the_nameless_one/the_claiming#w1136, the_nameless_one/the_claiming#w1136occ2, the_nameless_one/the_claiming#w1136occ3, the_nameless_one/the_claiming#w1136occ4, the_nameless_one/the_claiming#w1136occ5, the_nameless_one/the_claiming#w1136occ6 …
+- **determination** ×5 (lines 135, 473, 831, 911, 917): the_nameless_one/the_claiming#w735, the_nameless_one/the_claiming#w735occ2, the_nameless_one/the_claiming#w735occ3, the_nameless_one/the_claiming#w735occ4, the_nameless_one/the_claiming#w735occ5
+- **shared purpose** ×1 (lines 135): the_nameless_one/the_claiming#w509occ2
+- **The armor** ×13 (lines 137, 333, 422, 428, 430, 537, 592, 654, 702, 704, 716, 775, 913) [variant of the armor]: the_nameless_one/the_claiming#w10occ15, the_nameless_one/the_claiming#w10occ38, the_nameless_one/the_claiming#w10occ59, the_nameless_one/the_claiming#w10occ63, the_nameless_one/the_claiming#w10occ64, the_nameless_one/the_claiming#w10occ84 …
+- **the claiming** ×2 (lines 139, 969) [?, variant of The claiming]: the_nameless_one/the_claiming#w20occ43, the_nameless_one/the_claiming#w20occ248
+- **conversation** ×3 (lines 141, 206, 436): the_nameless_one/the_claiming#w4037, the_nameless_one/the_claiming#w4037occ2, the_nameless_one/the_claiming#w4037occ3
+- **deeper** ×5 (lines 141, 400, 561, 837): the_nameless_one/the_claiming#w847, the_nameless_one/the_claiming#w847occ2, the_nameless_one/the_claiming#w847occ3, the_nameless_one/the_claiming#w847occ4, the_nameless_one/the_claiming#w847occ5
+- **scene 027.2** ×1 (lines 145): L145
+- **scene meta** ×4 (lines 147, 304, 456, 571): L147, L304, L456, L571
+- **Desert Ruins** ×1 (lines 148) [capitalised mid-sentence]: the_nameless_one/the_claiming#w2441
+- **Temple Entrance** ×1 (lines 148) [capitalised mid-sentence]: the_nameless_one/the_claiming#w9068
+- **year 17,503** ×2 (lines 149, 573): the_nameless_one/the_claiming#w2461occ2, the_nameless_one/the_claiming#w2461occ6
+- **Same day** ×1 (lines 149): the_nameless_one/the_claiming#w9069
+- **hours after** ×1 (lines 149): the_nameless_one/the_claiming#w1693
+- **scene 027.1** ×2 (lines 149, 152): the_nameless_one/the_claiming#w6124occ5, the_nameless_one/the_claiming#w6124occ6
+- **travel** ×1 (lines 151): the_nameless_one/the_claiming#w2820
+- **ancient** ×7 (lines 151, 154, 208, 292, 736, 746, 783): the_nameless_one/the_claiming#w821, the_nameless_one/the_claiming#w821occ2, the_nameless_one/the_claiming#w821occ4, the_nameless_one/the_claiming#w821occ5, the_nameless_one/the_claiming#w821occ6, the_nameless_one/the_claiming#w821occ7 …
+- **pre-Anunnaki** ×1 (lines 151): the_nameless_one/the_claiming#w3045
+- **bond** ×7 (lines 151, 154, 178, 600, 624, 654, 887): the_nameless_one/the_claiming#w5738, the_nameless_one/the_claiming#w5738occ2, the_nameless_one/the_claiming#w5738occ3, the_nameless_one/the_claiming#w5738occ4, the_nameless_one/the_claiming#w5738occ5, the_nameless_one/the_claiming#w5738occ6 …
+- **shared experiences** ×1 (lines 151): the_nameless_one/the_claiming#w509occ3
+- **slavery** ×3 (lines 151, 873, 887): the_nameless_one/the_claiming#w3331, the_nameless_one/the_claiming#w3331occ2, the_nameless_one/the_claiming#w3331occ3
+- **enter** ×1 (lines 151): the_nameless_one/the_claiming#w5345
+- **subterranean** ×1 (lines 151): the_nameless_one/the_claiming#w5430
+- **temple** ×5 (lines 151, 184, 290, 561, 582): the_nameless_one/the_claiming#w9070, the_nameless_one/the_claiming#w9070occ2, the_nameless_one/the_claiming#w9070occ3, the_nameless_one/the_claiming#w9070occ4, the_nameless_one/the_claiming#w9070occ5
+- **cutscene purpose** ×4 (lines 154, 388, 463, 578): the_nameless_one/the_claiming#w2827occ4, the_nameless_one/the_claiming#w2827occ8, the_nameless_one/the_claiming#w2827occ10, the_nameless_one/the_claiming#w2827occ12
+- **Depict** ×2 (lines 154, 578) [capitalised mid-sentence]: the_nameless_one/the_claiming#w8122, the_nameless_one/the_claiming#w8122occ2
+- **deepen** ×2 (lines 154, 178): the_nameless_one/the_claiming#w9071, the_nameless_one/the_claiming#w9071occ2
+- **The Journey** ×1 (lines 156) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ16
+- **landscape** ×2 (lines 158, 775): the_nameless_one/the_claiming#w782, the_nameless_one/the_claiming#w782occ2
+- **east** ×1 (lines 158): the_nameless_one/the_claiming#w8963
+- **transformed** ×4 (lines 158, 363, 813, 929): the_nameless_one/the_claiming#w483, the_nameless_one/the_claiming#w483occ2, the_nameless_one/the_claiming#w483occ3, the_nameless_one/the_claiming#w483occ4
+- **stone** ×8 (lines 158, 230, 232, 234, 236, 278, 290, 815) [variant of Stone]: the_nameless_one/the_claiming#w340occ2, the_nameless_one/the_claiming#w340occ3, the_nameless_one/the_claiming#w340occ4, the_nameless_one/the_claiming#w340occ5, the_nameless_one/the_claiming#w340occ6, the_nameless_one/the_claiming#w340occ7 …
+- **sand** ×4 (lines 158, 182, 288, 783): the_nameless_one/the_claiming#w1312, the_nameless_one/the_claiming#w1312occ2, the_nameless_one/the_claiming#w1312occ3, the_nameless_one/the_claiming#w1312occ4
+- **mining scars** ×1 (lines 158): the_nameless_one/the_claiming#w7046
+- **natural formations** ×1 (lines 158): the_nameless_one/the_claiming#w1888
+- **air** ×5 (lines 158, 254, 321, 392, 485): the_nameless_one/the_claiming#w1245, the_nameless_one/the_claiming#w1245occ2, the_nameless_one/the_claiming#w1245occ3, the_nameless_one/the_claiming#w1245occ4, the_nameless_one/the_claiming#w1245occ5
+- **drier** ×1 (lines 158): the_nameless_one/the_claiming#w9074
+- **mineral scents** ×1 (lines 158): the_nameless_one/the_claiming#w436
+- **depths** ×4 (lines 158, 236, 290, 582): the_nameless_one/the_claiming#w1088, the_nameless_one/the_claiming#w1088occ2, the_nameless_one/the_claiming#w1088occ3, the_nameless_one/the_claiming#w1088occ4
+- **patience** ×2 (lines 158, 254): the_nameless_one/the_claiming#w474, the_nameless_one/the_claiming#w474occ2
+- **geological epochs** ×1 (lines 158): the_nameless_one/the_claiming#w475
+- **epochs** ×8 (lines 158, 230, 355, 446, 507, 511, 545, 626): the_nameless_one/the_claiming#w4426, the_nameless_one/the_claiming#w4426occ2, the_nameless_one/the_claiming#w4426occ3, the_nameless_one/the_claiming#w4426occ4, the_nameless_one/the_claiming#w4426occ5, the_nameless_one/the_claiming#w4426occ6 …
+- **comfortable silence** ×1 (lines 160): the_nameless_one/the_claiming#w2684
+- **magnitude** ×1 (lines 160): the_nameless_one/the_claiming#w5500
+- **were** ×9 (lines 160, 198, 317, 479, 513, 523, 527, 817): the_nameless_one/the_claiming#w365, the_nameless_one/the_claiming#w365occ2, the_nameless_one/the_claiming#w365occ3, the_nameless_one/the_claiming#w365occ5, the_nameless_one/the_claiming#w365occ6, the_nameless_one/the_claiming#w365occ7 …
+- **attempting** ×5 (lines 160, 226, 444, 708, 773): the_nameless_one/the_claiming#w609, the_nameless_one/the_claiming#w609occ2, the_nameless_one/the_claiming#w609occ3, the_nameless_one/the_claiming#w609occ4, the_nameless_one/the_claiming#w609occ5
+- **accepting** ×5 (lines 160, 385, 612, 831, 943): the_nameless_one/the_claiming#w4358, the_nameless_one/the_claiming#w4358occ2, the_nameless_one/the_claiming#w4358occ3, the_nameless_one/the_claiming#w4358occ4, the_nameless_one/the_claiming#w4358occ5
+- **quest** ×3 (lines 160, 553, 813): the_nameless_one/the_claiming#w9075, the_nameless_one/the_claiming#w9075occ2, the_nameless_one/the_claiming#w9075occ3
+- **meant** ×9 (lines 160, 198, 343, 491, 493, 738, 873): the_nameless_one/the_claiming#w367, the_nameless_one/the_claiming#w367occ2, the_nameless_one/the_claiming#w367occ3, the_nameless_one/the_claiming#w367occ4, the_nameless_one/the_claiming#w367occ5, the_nameless_one/the_claiming#w367occ6 …
+- **futures** ×1 (lines 160): the_nameless_one/the_claiming#w5517
+- **confidence** ×2 (lines 162, 879): the_nameless_one/the_claiming#w2108, the_nameless_one/the_claiming#w2108occ2
+- **use** ×5 (lines 162, 266, 270, 744, 915): the_nameless_one/the_claiming#w654, the_nameless_one/the_claiming#w654occ2, the_nameless_one/the_claiming#w654occ3, the_nameless_one/the_claiming#w654occ4, the_nameless_one/the_claiming#w654occ5
+- **The Aeon Keepers** ×1 (lines 164) [also a Codex name: faction Aeon Keepers]: the_nameless_one/the_claiming#w10occ20
+- **horizon** ×2 (lines 166, 937): the_nameless_one/the_claiming#w1613, the_nameless_one/the_claiming#w1613occ2
+- **liquid light** ×1 (lines 168): the_nameless_one/the_claiming#w33
+- **ancient grief** ×1 (lines 168): the_nameless_one/the_claiming#w821occ3
+- **grief** ×3 (lines 168, 369, 897): the_nameless_one/the_claiming#w2333, the_nameless_one/the_claiming#w2333occ2, the_nameless_one/the_claiming#w2333occ3
+- **echoes** ×1 (lines 168): the_nameless_one/the_claiming#w2400
+- **Remnants of Tiamat—the first world** ×1 (lines 168): the_nameless_one/the_claiming#w9077
+- **world** ×3 (lines 168, 618, 823): the_nameless_one/the_claiming#w510, the_nameless_one/the_claiming#w510occ2, the_nameless_one/the_claiming#w510occ3
+- **ethereal realms** ×1 (lines 168): the_nameless_one/the_claiming#w191
+- **Zaron** ×32 (lines 170, 174, 178, 574, 575, 578, 594, 598, 600, 626, 634, 638, 648, 662, 678, 692, 698, 700, 706, 712, 720, 724, 734, 740, 763, 771, 779, 797, 845, 857, 879, 961) [capitalised mid-sentence, also a Codex name: character Zaron]: the_nameless_one/the_claiming#w8917, the_nameless_one/the_claiming#w8917occ2, the_nameless_one/the_claiming#w8917occ3, the_nameless_one/the_claiming#w8917occ5, the_nameless_one/the_claiming#w8917occ6, the_nameless_one/the_claiming#w8917occ7 …
+- **Aeon Keeper** ×4 (lines 170, 541, 670, 827) [capitalised mid-sentence]: the_nameless_one/the_claiming#w45occ6, the_nameless_one/the_claiming#w45occ10, the_nameless_one/the_claiming#w45occ13, the_nameless_one/the_claiming#w45occ15
+- **built** ×3 (lines 170, 250, 931): the_nameless_one/the_claiming#w772, the_nameless_one/the_claiming#w772occ2, the_nameless_one/the_claiming#w772occ3
+- **Library** ×1 (lines 170) [capitalised mid-sentence]: the_nameless_one/the_claiming#w8886
+- **himself** ×16 (lines 170, 174, 176, 331, 353, 408, 412, 473, 561, 710, 718, 809, 825, 845, 963): the_nameless_one/the_claiming#w3219, the_nameless_one/the_claiming#w3219occ2, the_nameless_one/the_claiming#w3219occ3, the_nameless_one/the_claiming#w3219occ4, the_nameless_one/the_claiming#w3219occ5, the_nameless_one/the_claiming#w3219occ6 …
+- **die** ×5 (lines 172, 174, 226, 444, 941): the_nameless_one/the_claiming#w2965, the_nameless_one/the_claiming#w2965occ2, the_nameless_one/the_claiming#w2965occ3, the_nameless_one/the_claiming#w2965occ4, the_nameless_one/the_claiming#w2965occ5
+- **fragment** ×2 (lines 174, 614): the_nameless_one/the_claiming#w975, the_nameless_one/the_claiming#w975occ2
+- **Galactic law** ×1 (lines 174): the_nameless_one/the_claiming#w7505
+- **Universal principle** ×1 (lines 174): the_nameless_one/the_claiming#w6709
+- **observe** ×1 (lines 174): the_nameless_one/the_claiming#w736
+- **act** ×3 (lines 174, 176, 349): the_nameless_one/the_claiming#w5586, the_nameless_one/the_claiming#w5586occ2, the_nameless_one/the_claiming#w5586occ3
+- **Tool** ×2 (lines 176, 418) [variant of tool]: the_nameless_one/the_claiming#w6975, the_nameless_one/the_claiming#w6975occ2
+- **champion** ×6 (lines 176, 519, 561, 592, 748, 961): the_nameless_one/the_claiming#w8889, the_nameless_one/the_claiming#w8889occ2, the_nameless_one/the_claiming#w8889occ3, the_nameless_one/the_claiming#w8889occ4, the_nameless_one/the_claiming#w8889occ5, the_nameless_one/the_claiming#w8889occ6
+- **object** ×3 (lines 178, 594): the_nameless_one/the_claiming#w3908, the_nameless_one/the_claiming#w3908occ2, the_nameless_one/the_claiming#w3908occ3
+- **entity** ×2 (lines 178, 594): the_nameless_one/the_claiming#w4328, the_nameless_one/the_claiming#w4328occ2
+- **god-consciousness** ×4 (lines 178, 339, 537, 937): the_nameless_one/the_claiming#w8628, the_nameless_one/the_claiming#w8628occ2, the_nameless_one/the_claiming#w8628occ3, the_nameless_one/the_claiming#w8628occ5
+- **cosmic law** ×2 (lines 178, 493): the_nameless_one/the_claiming#w58, the_nameless_one/the_claiming#w58occ2
+- **dune** ×2 (lines 180, 803): the_nameless_one/the_claiming#w4851, the_nameless_one/the_claiming#w4851occ2
+- **Stone** ×1 (lines 182) [variant of stone]: the_nameless_one/the_claiming#w2395
+- **wind** ×5 (lines 182, 290, 327, 783, 805): the_nameless_one/the_claiming#w579, the_nameless_one/the_claiming#w579occ2, the_nameless_one/the_claiming#w579occ3, the_nameless_one/the_claiming#w579occ4, the_nameless_one/the_claiming#w579occ5
+- **architecture** ×6 (lines 182, 254, 278, 315, 582, 746): the_nameless_one/the_claiming#w1186, the_nameless_one/the_claiming#w1186occ2, the_nameless_one/the_claiming#w1186occ3, the_nameless_one/the_claiming#w1186occ4, the_nameless_one/the_claiming#w1186occ5, the_nameless_one/the_claiming#w1186occ6
+- **doorways** ×1 (lines 182): the_nameless_one/the_claiming#w6634
+- **central structure** ×2 (lines 184, 230): the_nameless_one/the_claiming#w2636, the_nameless_one/the_claiming#w2636occ2
+- **the armor** ×11 (lines 184, 188, 232, 463, 575, 600, 720, 736, 779, 807, 825) [variant of The armor]: the_nameless_one/the_claiming#w20occ57, the_nameless_one/the_claiming#w20occ59, the_nameless_one/the_claiming#w20occ67, the_nameless_one/the_claiming#w20occ125, the_nameless_one/the_claiming#w20occ136, the_nameless_one/the_claiming#w20occ146 …
+- **the ruins** ×3 (lines 186, 206, 771): the_nameless_one/the_claiming#w20occ58, the_nameless_one/the_claiming#w20occ63, the_nameless_one/the_claiming#w20occ185
+- **position** ×1 (lines 188): the_nameless_one/the_claiming#w274
+- **approach** ×3 (lines 188, 815): the_nameless_one/the_claiming#w560, the_nameless_one/the_claiming#w560occ2, the_nameless_one/the_claiming#w560occ3
+- **Whatever** ×5 (lines 188, 226, 258, 483, 652): the_nameless_one/the_claiming#w5115, the_nameless_one/the_claiming#w5115occ2, the_nameless_one/the_claiming#w5115occ3, the_nameless_one/the_claiming#w5115occ4, the_nameless_one/the_claiming#w5115occ5
+- **ranged attacks** ×1 (lines 188): the_nameless_one/the_claiming#w1383
+- **environmental hazards** ×1 (lines 188): the_nameless_one/the_claiming#w3421
+- **risk** ×3 (lines 190, 270, 935): the_nameless_one/the_claiming#w914, the_nameless_one/the_claiming#w914occ2, the_nameless_one/the_claiming#w914occ3
+- **Earth** ×10 (lines 192, 226, 606, 610, 823, 911, 915, 937, 941, 967) [capitalised mid-sentence, also a Codex name: location Earth]: the_nameless_one/the_claiming#w116, the_nameless_one/the_claiming#w116occ2, the_nameless_one/the_claiming#w116occ4, the_nameless_one/the_claiming#w116occ5, the_nameless_one/the_claiming#w116occ6, the_nameless_one/the_claiming#w116occ7 …
+- **extraction** ×1 (lines 192): the_nameless_one/the_claiming#w3026
+- **force** ×9 (lines 194, 345, 355, 505, 640, 702, 734, 793, 851): the_nameless_one/the_claiming#w620, the_nameless_one/the_claiming#w620occ2, the_nameless_one/the_claiming#w620occ3, the_nameless_one/the_claiming#w620occ4, the_nameless_one/the_claiming#w620occ5, the_nameless_one/the_claiming#w620occ6 …
+- **stolen telekinesis** ×1 (lines 194): the_nameless_one/the_claiming#w8140
+- **parasitic symbiote** ×1 (lines 194): the_nameless_one/the_claiming#w8661
+- **laughter** ×2 (lines 200, 335): the_nameless_one/the_claiming#w5897, the_nameless_one/the_claiming#w5897occ2
+- **sibilant hiss** ×1 (lines 200): the_nameless_one/the_claiming#w9048occ2
+- **parasite** ×5 (lines 202, 339, 656, 666, 724): the_nameless_one/the_claiming#w7980, the_nameless_one/the_claiming#w7980occ2, the_nameless_one/the_claiming#w7980occ3, the_nameless_one/the_claiming#w7980occ4, the_nameless_one/the_claiming#w7980occ5
+- **partner** ×3 (lines 204, 626, 632): the_nameless_one/the_claiming#w6210, the_nameless_one/the_claiming#w6210occ2, the_nameless_one/the_claiming#w6210occ3
+- **Overseer** ×2 (lines 208, 495) [capitalised mid-sentence]: the_nameless_one/the_claiming#w3087, the_nameless_one/the_claiming#w3087occ2
+- **doubt** ×8 (lines 208, 375, 385, 388, 422, 440, 539, 917): the_nameless_one/the_claiming#w9091, the_nameless_one/the_claiming#w9091occ2, the_nameless_one/the_claiming#w9091occ3, the_nameless_one/the_claiming#w9091occ4, the_nameless_one/the_claiming#w9091occ5, the_nameless_one/the_claiming#w9091occ6 …
+- **raised** ×2 (lines 212, 955): the_nameless_one/the_claiming#w2304, the_nameless_one/the_claiming#w2304occ2
+- **whip** ×3 (lines 212, 837, 945): the_nameless_one/the_claiming#w4863, the_nameless_one/the_claiming#w4863occ2, the_nameless_one/the_claiming#w4863occ3
+- **enforced** ×2 (lines 212, 925): the_nameless_one/the_claiming#w7659, the_nameless_one/the_claiming#w7659occ2
+- **quota** ×1 (lines 212): the_nameless_one/the_claiming#w9092
+- **resistance** ×4 (lines 212, 837, 915, 931): the_nameless_one/the_claiming#w1246, the_nameless_one/the_claiming#w1246occ2, the_nameless_one/the_claiming#w1246occ3, the_nameless_one/the_claiming#w1246occ4
+- **bodies** ×1 (lines 214): the_nameless_one/the_claiming#w316
+- **minds** ×4 (lines 214, 602, 899, 965): the_nameless_one/the_claiming#w3228, the_nameless_one/the_claiming#w3228occ2, the_nameless_one/the_claiming#w3228occ3, the_nameless_one/the_claiming#w3228occ4
+- **Condition** ×1 (lines 214): the_nameless_one/the_claiming#w9095
+- **responses** ×2 (lines 214, 819): the_nameless_one/the_claiming#w4153, the_nameless_one/the_claiming#w4153occ2
+- **neural pathways** ×2 (lines 214, 527): the_nameless_one/the_claiming#w1037, the_nameless_one/the_claiming#w1037occ3
+- **obedience** ×3 (lines 214, 460, 527): the_nameless_one/the_claiming#w3194, the_nameless_one/the_claiming#w3194occ2, the_nameless_one/the_claiming#w3194occ3
+- **confession** ×1 (lines 216): the_nameless_one/the_claiming#w5044
+- **truth** ×4 (lines 216, 400, 412, 422): the_nameless_one/the_claiming#w1598, the_nameless_one/the_claiming#w1598occ2, the_nameless_one/the_claiming#w1598occ3, the_nameless_one/the_claiming#w1598occ4
+- **burden** ×6 (lines 222, 426, 493, 519, 608, 937): the_nameless_one/the_claiming#w4861, the_nameless_one/the_claiming#w4861occ2, the_nameless_one/the_claiming#w4861occ3, the_nameless_one/the_claiming#w4861occ4, the_nameless_one/the_claiming#w4861occ5, the_nameless_one/the_claiming#w4861occ6
+- **others** ×7 (lines 222, 418, 561, 736, 831, 919, 931): the_nameless_one/the_claiming#w114, the_nameless_one/the_claiming#w114occ2, the_nameless_one/the_claiming#w114occ3, the_nameless_one/the_claiming#w114occ4, the_nameless_one/the_claiming#w114occ5, the_nameless_one/the_claiming#w114occ6 …
+- **responsibility** ×3 (lines 222, 493, 943): the_nameless_one/the_claiming#w295, the_nameless_one/the_claiming#w295occ2, the_nameless_one/the_claiming#w295occ3
+- **chosen** ×3 (lines 224, 925, 937): the_nameless_one/the_claiming#w918, the_nameless_one/the_claiming#w918occ2, the_nameless_one/the_claiming#w918occ3
+- **free** ×8 (lines 226, 402, 410, 463, 533, 561, 919, 941): the_nameless_one/the_claiming#w3903, the_nameless_one/the_claiming#w3903occ2, the_nameless_one/the_claiming#w3903occ3, the_nameless_one/the_claiming#w3903occ4, the_nameless_one/the_claiming#w3903occ5, the_nameless_one/the_claiming#w3903occ6 …
+- **spectacularly** ×2 (lines 226, 941): the_nameless_one/the_claiming#w2599, the_nameless_one/the_claiming#w2599occ2
+- **doorway** ×5 (lines 230, 236, 244, 537, 561): the_nameless_one/the_claiming#w9098, the_nameless_one/the_claiming#w9098occ2, the_nameless_one/the_claiming#w9098occ3, the_nameless_one/the_claiming#w9098occ4, the_nameless_one/the_claiming#w9098occ5
+- **mechanism** ×2 (lines 230, 632): the_nameless_one/the_claiming#w8979, the_nameless_one/the_claiming#w8979occ2
+- **solid** ×2 (lines 236, 278): the_nameless_one/the_claiming#w4777, the_nameless_one/the_claiming#w4777occ2
+- **water** ×2 (lines 236, 815): the_nameless_one/the_claiming#w571, the_nameless_one/the_claiming#w571occ2
+- **darkness** ×5 (lines 236, 244, 428, 440, 561): the_nameless_one/the_claiming#w1694, the_nameless_one/the_claiming#w1694occ2, the_nameless_one/the_claiming#w1694occ3, the_nameless_one/the_claiming#w1694occ4, the_nameless_one/the_claiming#w1694occ5
+- **worthy** ×8 (lines 238, 339, 537, 561, 592, 748, 923, 943): the_nameless_one/the_claiming#w8781, the_nameless_one/the_claiming#w8781occ2, the_nameless_one/the_claiming#w8781occ3, the_nameless_one/the_claiming#w8781occ4, the_nameless_one/the_claiming#w8781occ5, the_nameless_one/the_claiming#w8781occ6 …
+- **bioluminescence** ×3 (lines 246, 278, 392) [variant of Bioluminescence]: the_nameless_one/the_claiming#w1655, the_nameless_one/the_claiming#w1655occ2, the_nameless_one/the_claiming#w1655occ3
+- **walls** ×2 (lines 248, 254): the_nameless_one/the_claiming#w1114, the_nameless_one/the_claiming#w1114occ2
+- **ceiling** ×2 (lines 248, 278): the_nameless_one/the_claiming#w4928, the_nameless_one/the_claiming#w4928occ2
+- **passage** ×8 (lines 248, 276, 450, 537, 561, 582, 586, 736): the_nameless_one/the_claiming#w1718, the_nameless_one/the_claiming#w1718occ2, the_nameless_one/the_claiming#w1718occ3, the_nameless_one/the_claiming#w1718occ4, the_nameless_one/the_claiming#w1718occ5, the_nameless_one/the_claiming#w1718occ6 …
+- **living rock** ×1 (lines 248): the_nameless_one/the_claiming#w470
+- **technology** ×8 (lines 248, 809, 819, 839, 845, 853, 891, 959) [variant of Technology]: the_nameless_one/the_claiming#w4126, the_nameless_one/the_claiming#w4126occ2, the_nameless_one/the_claiming#w4126occ3, the_nameless_one/the_claiming#w4126occ4, the_nameless_one/the_claiming#w4126occ5, the_nameless_one/the_claiming#w4126occ6 …
+- **step** ×6 (lines 254, 612, 702, 734, 746, 771): the_nameless_one/the_claiming#w1059, the_nameless_one/the_claiming#w1059occ2, the_nameless_one/the_claiming#w1059occ3, the_nameless_one/the_claiming#w1059occ4, the_nameless_one/the_claiming#w1059occ5, the_nameless_one/the_claiming#w1059occ6
+- **floor** ×4 (lines 254, 278, 290, 365): the_nameless_one/the_claiming#w3710, the_nameless_one/the_claiming#w3710occ2, the_nameless_one/the_claiming#w3710occ3, the_nameless_one/the_claiming#w3710occ4
+- **individual** ×5 (lines 254, 594, 883, 913, 925): the_nameless_one/the_claiming#w1336, the_nameless_one/the_claiming#w1336occ2, the_nameless_one/the_claiming#w1336occ3, the_nameless_one/the_claiming#w1336occ4, the_nameless_one/the_claiming#w1336occ5
+- **energy signatures** ×1 (lines 256): the_nameless_one/the_claiming#w375
+- **The guardian** ×1 (lines 258) [variant of The Guardian]: the_nameless_one/the_claiming#w10occ29
+- **guardian** ×5 (lines 258, 302, 325, 371, 467): the_nameless_one/the_claiming#w9114, L302, the_nameless_one/the_claiming#w9114occ2, the_nameless_one/the_claiming#w9114occ3, the_nameless_one/the_claiming#w9114occ4
+- **combat instincts** ×2 (lines 260, 331): the_nameless_one/the_claiming#w3380, the_nameless_one/the_claiming#w3380occ2
+- **claws** ×4 (lines 260, 402, 499, 557): the_nameless_one/the_claiming#w3703, the_nameless_one/the_claiming#w3703occ2, the_nameless_one/the_claiming#w3703occ3, the_nameless_one/the_claiming#w3703occ4
+- **partners** ×2 (lines 264, 266): the_nameless_one/the_claiming#w9116, the_nameless_one/the_claiming#w9116occ2
+- **correct** ×2 (lines 270, 931): the_nameless_one/the_claiming#w4423, the_nameless_one/the_claiming#w4423occ2
+- **chamber** ×16 (lines 278, 315, 347, 392, 396, 436, 442, 463, 513, 535, 545, 561, 586, 588, 748): the_nameless_one/the_claiming#w2662, the_nameless_one/the_claiming#w2662occ2, the_nameless_one/the_claiming#w2662occ3, the_nameless_one/the_claiming#w2662occ4, the_nameless_one/the_claiming#w2662occ6, the_nameless_one/the_claiming#w2662occ7 …
+- **vast** ×3 (lines 278, 290, 624): the_nameless_one/the_claiming#w2181, the_nameless_one/the_claiming#w2181occ2, the_nameless_one/the_claiming#w2181occ3
+- **the chamber** ×9 (lines 278, 315, 347, 365, 392, 396, 436, 442, 748): the_nameless_one/the_claiming#w20occ79, the_nameless_one/the_claiming#w20occ85, the_nameless_one/the_claiming#w20occ100, the_nameless_one/the_claiming#w20occ105, the_nameless_one/the_claiming#w20occ108, the_nameless_one/the_claiming#w20occ109 …
+- **liquid** ×1 (lines 278): the_nameless_one/the_claiming#w33occ2
+- **center** ×3 (lines 280, 588, 943): the_nameless_one/the_claiming#w2070, the_nameless_one/the_claiming#w2070occ2, the_nameless_one/the_claiming#w2070occ3
+- **Nothing** ×1 (lines 282): the_nameless_one/the_claiming#w1499
+- **Empty space** ×1 (lines 284): the_nameless_one/the_claiming#w8039
+- **She** ×7 (lines 292, 513, 521, 535, 539, 559, 833) [variant of she]: the_nameless_one/the_claiming#w771, the_nameless_one/the_claiming#w771occ2, the_nameless_one/the_claiming#w771occ3, the_nameless_one/the_claiming#w771occ4, the_nameless_one/the_claiming#w771occ5, the_nameless_one/the_claiming#w771occ6 …
+- **rage** ×3 (lines 292, 511, 614): the_nameless_one/the_claiming#w3706, the_nameless_one/the_claiming#w3706occ2, the_nameless_one/the_claiming#w3706occ3
+- **metal** ×7 (lines 292, 355, 499, 594, 712, 853, 891): the_nameless_one/the_claiming#w6899, the_nameless_one/the_claiming#w6899occ2, the_nameless_one/the_claiming#w6899occ3, the_nameless_one/the_claiming#w6899occ4, the_nameless_one/the_claiming#w6899occ5, the_nameless_one/the_claiming#w6899occ6 …
+- **divine** ×24 (lines 292, 308, 363, 367, 392, 438, 446, 460, 463, 467, 469, 477, 493, 499, 509, 511, 515, 517, 525, 535, 541, 545, 547, 608): the_nameless_one/the_claiming#w3158, the_nameless_one/the_claiming#w3158occ2, the_nameless_one/the_claiming#w3158occ6, the_nameless_one/the_claiming#w3158occ7, the_nameless_one/the_claiming#w3158occ8, the_nameless_one/the_claiming#w3158occ9 …
+- **Ušumgallu** ×25 (lines 294, 307, 308, 311, 335, 347, 359, 367, 384, 385, 394, 400, 428, 438, 459, 460, 463, 467, 471, 509, 533, 545, 557, 561, 604) [capitalised mid-sentence]: the_nameless_one/the_claiming#w9130, the_nameless_one/the_claiming#w9130occ2, the_nameless_one/the_claiming#w9130occ3, the_nameless_one/the_claiming#w9130occ4, the_nameless_one/the_claiming#w9130occ5, the_nameless_one/the_claiming#w9130occ6 …
+- **The Echo of Chains** ×1 (lines 296): the_nameless_one/the_claiming#w10occ34
+- **The Bound Dragon of Heaven's Betrayal** ×1 (lines 298): the_nameless_one/the_claiming#w10occ35
+- **scene 027.3** ×1 (lines 302): L302
+- **027.3** ×3 (lines 302, 383, 386) [capitalised mid-sentence]: L302, the_nameless_one/the_claiming#w9020occ6, the_nameless_one/the_claiming#w9020occ7
+- **Subterranean Temple** ×4 (lines 305, 382, 457, 572) [capitalised mid-sentence]: the_nameless_one/the_claiming#w4155, the_nameless_one/the_claiming#w4155occ2, the_nameless_one/the_claiming#w4155occ3, the_nameless_one/the_claiming#w4155occ4
+- **Guardian Chamber** ×3 (lines 305, 382, 457) [capitalised mid-sentence]: the_nameless_one/the_claiming#w9134, the_nameless_one/the_claiming#w9134occ3, the_nameless_one/the_claiming#w9134occ4
+- **Immediately** ×9 (lines 306, 309, 383, 386, 458, 461, 573, 576, 644) [capitalised mid-sentence]: the_nameless_one/the_claiming#w7039, the_nameless_one/the_claiming#w7039occ2, the_nameless_one/the_claiming#w7039occ3, the_nameless_one/the_claiming#w7039occ4, the_nameless_one/the_claiming#w7039occ5, the_nameless_one/the_claiming#w7039occ6 …
+- **test** ×5 (lines 308, 335, 347, 708, 931) [variant of Test]: the_nameless_one/the_claiming#w1060, the_nameless_one/the_claiming#w1060occ2, the_nameless_one/the_claiming#w1060occ3, the_nameless_one/the_claiming#w1060occ4, the_nameless_one/the_claiming#w1060occ5
+- **chains** ×24 (lines 308, 321, 351, 355, 371, 394, 406, 410, 420, 426, 448, 463, 469, 471, 477, 491, 493, 501, 509, 541, 547, 873): the_nameless_one/the_claiming#w427, the_nameless_one/the_claiming#w427occ2, the_nameless_one/the_claiming#w427occ3, the_nameless_one/the_claiming#w427occ4, the_nameless_one/the_claiming#w427occ5, the_nameless_one/the_claiming#w427occ6 …
+- **trial** ×11 (lines 308, 311, 335, 347, 371, 388, 440, 442, 604, 771, 841): the_nameless_one/the_claiming#w2601, the_nameless_one/the_claiming#w2601occ2, the_nameless_one/the_claiming#w2601occ3, the_nameless_one/the_claiming#w2601occ4, the_nameless_one/the_claiming#w2601occ5, the_nameless_one/the_claiming#w2601occ6 …
+- **The Guardian** ×1 (lines 313) [capitalised mid-sentence, variant of The guardian]: the_nameless_one/the_claiming#w10occ36
+- **serpentine length** ×1 (lines 315): the_nameless_one/the_claiming#w5615occ2
+- **living** ×5 (lines 315, 428, 584, 915): the_nameless_one/the_claiming#w470occ2, the_nameless_one/the_claiming#w470occ3, the_nameless_one/the_claiming#w470occ4, the_nameless_one/the_claiming#w470occ5, the_nameless_one/the_claiming#w470occ6
+- **metallic scales** ×1 (lines 315): the_nameless_one/the_claiming#w7271
+- **Anunnaki glyphs** ×1 (lines 315): the_nameless_one/the_claiming#w2976occ15
+- **blue** ×2 (lines 315, 594): the_nameless_one/the_claiming#w449, the_nameless_one/the_claiming#w449occ2
+- **divine circuitry** ×1 (lines 315): the_nameless_one/the_claiming#w3158occ3
+- **six eyes** ×5 (lines 317, 337, 369, 432, 471): the_nameless_one/the_claiming#w44, the_nameless_one/the_claiming#w44occ2, the_nameless_one/the_claiming#w44occ3, the_nameless_one/the_claiming#w44occ4, the_nameless_one/the_claiming#w44occ5
+- **upper pair** ×2 (lines 317, 369): the_nameless_one/the_claiming#w2535, the_nameless_one/the_claiming#w2535occ2
+- **middle pair** ×2 (lines 317, 369): the_nameless_one/the_claiming#w5189, the_nameless_one/the_claiming#w5189occ2
+- **lowest pair** ×1 (lines 317): the_nameless_one/the_claiming#w5193
+- **crown** ×1 (lines 319): the_nameless_one/the_claiming#w8888
+- **two** ×10 (lines 319, 392, 440, 640, 658, 694, 746, 791, 841, 883): the_nameless_one/the_claiming#w212, the_nameless_one/the_claiming#w212occ2, the_nameless_one/the_claiming#w212occ3, the_nameless_one/the_claiming#w212occ4, the_nameless_one/the_claiming#w212occ5, the_nameless_one/the_claiming#w212occ6 …
+- **horns** ×1 (lines 319): the_nameless_one/the_claiming#w9143
+- **inverted sickles** ×1 (lines 319): the_nameless_one/the_claiming#w9144
+- **Ninurtar's dominion** ×1 (lines 319): the_nameless_one/the_claiming#w9146
+- **wings** ×3 (lines 321, 513, 535): the_nameless_one/the_claiming#w4537, the_nameless_one/the_claiming#w4537occ2, the_nameless_one/the_claiming#w4537occ3
+- **spectral outlines** ×2 (lines 321, 513): the_nameless_one/the_claiming#w9149, the_nameless_one/the_claiming#w9149occ4
+- **lightning** ×1 (lines 321): the_nameless_one/the_claiming#w6078
+- **link** ×5 (lines 321, 357, 469, 509, 600): the_nameless_one/the_claiming#w5922, the_nameless_one/the_claiming#w5922occ2, the_nameless_one/the_claiming#w5922occ3, the_nameless_one/the_claiming#w5922occ4, the_nameless_one/the_claiming#w5922occ5
+- **names** ×3 (lines 321, 903) [variant of Names]: the_nameless_one/the_claiming#w3016, the_nameless_one/the_claiming#w3016occ2, the_nameless_one/the_claiming#w3016occ3
+- **she** ×17 (lines 323, 325, 371, 404, 448, 477, 515, 517, 537, 551, 559, 831, 853, 855, 867, 869, 871) [variant of She]: the_nameless_one/the_claiming#w90, the_nameless_one/the_claiming#w90occ2, the_nameless_one/the_claiming#w90occ3, the_nameless_one/the_claiming#w90occ4, the_nameless_one/the_claiming#w90occ5, the_nameless_one/the_claiming#w90occ6 …
+- **reality** ×4 (lines 323, 392, 511, 582): the_nameless_one/the_claiming#w62, the_nameless_one/the_claiming#w62occ2, the_nameless_one/the_claiming#w62occ4, the_nameless_one/the_claiming#w62occ5
+- **chain** ×5 (lines 325, 359, 367, 396, 402): the_nameless_one/the_claiming#w5029, the_nameless_one/the_claiming#w5029occ2, the_nameless_one/the_claiming#w5029occ3, the_nameless_one/the_claiming#w5029occ4, the_nameless_one/the_claiming#w5029occ5
+- **entities** ×5 (lines 327, 640, 664, 841, 883): the_nameless_one/the_claiming#w3031, the_nameless_one/the_claiming#w3031occ2, the_nameless_one/the_claiming#w3031occ3, the_nameless_one/the_claiming#w3031occ4, the_nameless_one/the_claiming#w3031occ5
+- **mortals** ×4 (lines 329, 363, 446, 608): the_nameless_one/the_claiming#w9159, the_nameless_one/the_claiming#w9159occ2, the_nameless_one/the_claiming#w9159occ3, the_nameless_one/the_claiming#w9159occ4
+- **authority** ×14 (lines 333, 363, 392, 416, 424, 446, 491, 511, 515, 525, 547, 809, 915, 929): the_nameless_one/the_claiming#w1523, the_nameless_one/the_claiming#w1523occ2, the_nameless_one/the_claiming#w1523occ3, the_nameless_one/the_claiming#w1523occ4, the_nameless_one/the_claiming#w1523occ5, the_nameless_one/the_claiming#w1523occ6 …
+- **guard** ×2 (lines 333, 335) [variant of Guard]: the_nameless_one/the_claiming#w3614, the_nameless_one/the_claiming#w3614occ2
+- **Guard** ×1 (lines 335) [variant of guard]: the_nameless_one/the_claiming#w7194
+- **demonstration** ×1 (lines 335): the_nameless_one/the_claiming#w1627
+- **slave-who-speaks** ×1 (lines 339): the_nameless_one/the_claiming#w3274occ5
+- **coils** ×3 (lines 341, 369, 442): the_nameless_one/the_claiming#w9163, the_nameless_one/the_claiming#w9163occ2, the_nameless_one/the_claiming#w9163occ3
+- **Threads** ×1 (lines 343) [variant of threads]: the_nameless_one/the_claiming#w5558
+- **radiant light** ×1 (lines 343): the_nameless_one/the_claiming#w9165
+- **binding spell** ×1 (lines 343): the_nameless_one/the_claiming#w2492occ2
+- **threads** ×3 (lines 345, 349, 365) [variant of Threads]: the_nameless_one/the_claiming#w5093, the_nameless_one/the_claiming#w5093occ2, the_nameless_one/the_claiming#w5093occ3
+- **reptilian form** ×1 (lines 345): the_nameless_one/the_claiming#w6990occ14
+- **radiant damage** ×1 (lines 345): the_nameless_one/the_claiming#w9165occ2
+- **FOOLISH** ×1 (lines 347) [all caps]: the_nameless_one/the_claiming#w9171
+- **divine trial** ×1 (lines 347): the_nameless_one/the_claiming#w3158occ4
+- **tested** ×6 (lines 347, 557, 592, 698, 779, 841): the_nameless_one/the_claiming#w8074, the_nameless_one/the_claiming#w8074occ2, the_nameless_one/the_claiming#w8074occ3, the_nameless_one/the_claiming#w8074occ4, the_nameless_one/the_claiming#w8074occ5, the_nameless_one/the_claiming#w8074occ6
+- **radiant threads** ×2 (lines 349, 365): the_nameless_one/the_claiming#w9165occ3, the_nameless_one/the_claiming#w9165occ4
+- **The Applicator** ×3 (lines 351, 422, 797) [variant of the Applicator]: the_nameless_one/the_claiming#w10occ42, the_nameless_one/the_claiming#w10occ60, the_nameless_one/the_claiming#w10occ112
+- **Telekinesis** ×1 (lines 351): the_nameless_one/the_claiming#w9173
+- **The chains** ×8 (lines 351, 355, 420, 426, 501, 509) [variant of the chains]: the_nameless_one/the_claiming#w10occ43, the_nameless_one/the_claiming#w10occ44, the_nameless_one/the_claiming#w10occ58, the_nameless_one/the_claiming#w10occ62, the_nameless_one/the_claiming#w10occ72, the_nameless_one/the_claiming#w10occ73 …
+- **around her neck** ×1 (lines 351): the_nameless_one/the_claiming#w267occ2
+- **divine bindings** ×1 (lines 351): the_nameless_one/the_claiming#w3158occ5
+- **Divine artifacts** ×1 (lines 355): the_nameless_one/the_claiming#w9176
+- **Celestial bindings** ×1 (lines 355): the_nameless_one/the_claiming#w9178
+- **hope** ×7 (lines 363, 422, 446, 829, 863, 875, 917): the_nameless_one/the_claiming#w3297, the_nameless_one/the_claiming#w3297occ2, the_nameless_one/the_claiming#w3297occ3, the_nameless_one/the_claiming#w3297occ4, the_nameless_one/the_claiming#w3297occ5, the_nameless_one/the_claiming#w3297occ6 …
+- **chamber floor** ×1 (lines 365): the_nameless_one/the_claiming#w2662occ5
+- **bondage** ×6 (lines 367, 467, 471, 527, 535, 561) [variant of Bondage]: the_nameless_one/the_claiming#w9184, the_nameless_one/the_claiming#w9184occ2, the_nameless_one/the_claiming#w9184occ3, the_nameless_one/the_claiming#w9184occ4, the_nameless_one/the_claiming#w9184occ5, the_nameless_one/the_claiming#w9184occ6
+- **lower blind pair** ×1 (lines 369): the_nameless_one/the_claiming#w194occ2
+- **Phase** ×3 (lines 371, 392, 440): the_nameless_one/the_claiming#w2969, the_nameless_one/the_claiming#w2969occ2, the_nameless_one/the_claiming#w2969occ3
+- **creature** ×1 (lines 371): the_nameless_one/the_claiming#w563
+- **Bondage** ×1 (lines 371) [variant of bondage]: the_nameless_one/the_claiming#w9187
+- **strike** ×1 (lines 373): the_nameless_one/the_claiming#w5019
+- **027.4** ×3 (lines 379, 458, 461) [capitalised mid-sentence]: L379, the_nameless_one/the_claiming#w9020occ8, the_nameless_one/the_claiming#w9020occ9
+- **celestial storm** ×1 (lines 379): L379
+- **corruption** ×2 (lines 385, 388): the_nameless_one/the_claiming#w5265, the_nameless_one/the_claiming#w5265occ2
+- **Test** ×2 (lines 388, 736) [capitalised mid-sentence, variant of test]: the_nameless_one/the_claiming#w9192, the_nameless_one/the_claiming#w9192occ2
+- **moral character** ×1 (lines 388): the_nameless_one/the_claiming#w3406
+- **character** ×4 (lines 388, 592, 594, 841): the_nameless_one/the_claiming#w9193, the_nameless_one/the_claiming#w9193occ2, the_nameless_one/the_claiming#w9193occ3, the_nameless_one/the_claiming#w9193occ4
+- **The Celestial Storm** ×1 (lines 390) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ51
+- **celestial fury** ×1 (lines 392): the_nameless_one/the_claiming#w4302occ2
+- **rifts** ×2 (lines 394): the_nameless_one/the_claiming#w9195, the_nameless_one/the_claiming#w9195occ2
+- **reality's fabric** ×1 (lines 394): the_nameless_one/the_claiming#w62occ3
+- **Ethereal Realm** ×1 (lines 394) [capitalised mid-sentence]: the_nameless_one/the_claiming#w11occ2
+- **judgment** ×3 (lines 398, 594, 817): the_nameless_one/the_claiming#w5341, the_nameless_one/the_claiming#w5341occ2, the_nameless_one/the_claiming#w5341occ3
+- **strength** ×4 (lines 400, 505, 592, 837): the_nameless_one/the_claiming#w167, the_nameless_one/the_claiming#w167occ2, the_nameless_one/the_claiming#w167occ3, the_nameless_one/the_claiming#w167occ4
+- **ethereal matter** ×1 (lines 402): the_nameless_one/the_claiming#w191occ2
+- **tyrant** ×1 (lines 408): the_nameless_one/the_claiming#w8713
+- **liberator** ×1 (lines 408): the_nameless_one/the_claiming#w9206
+- **oppressor** ×1 (lines 408): the_nameless_one/the_claiming#w9207
+- **hero** ×1 (lines 408): the_nameless_one/the_claiming#w8759
+- **villain** ×1 (lines 408): the_nameless_one/the_claiming#w9208
+- **enslave** ×1 (lines 410): the_nameless_one/the_claiming#w2953
+- **the illusions** ×1 (lines 412): the_nameless_one/the_claiming#w20occ113
+- **the Applicator's invasion** ×1 (lines 414): the_nameless_one/the_claiming#w20occ116
+- **certainty** ×10 (lines 416, 428, 440, 505, 692, 793, 841, 843, 933, 961): the_nameless_one/the_claiming#w2147, the_nameless_one/the_claiming#w2147occ2, the_nameless_one/the_claiming#w2147occ3, the_nameless_one/the_claiming#w2147occ4, the_nameless_one/the_claiming#w2147occ5, the_nameless_one/the_claiming#w2147occ6 …
+- **Zaron's consciousness** ×2 (lines 422, 913): the_nameless_one/the_claiming#w8917occ4, the_nameless_one/the_claiming#w8917occ33
+- **voices** ×8 (lines 422, 434, 688, 805, 879, 909, 925, 937) [variant of Voices]: the_nameless_one/the_claiming#w2284, the_nameless_one/the_claiming#w2284occ2, the_nameless_one/the_claiming#w2284occ3, the_nameless_one/the_claiming#w2284occ4, the_nameless_one/the_claiming#w2284occ5, the_nameless_one/the_claiming#w2284occ6 …
+- **mortal** ×3 (lines 426, 438, 624): the_nameless_one/the_claiming#w3011, the_nameless_one/the_claiming#w3011occ2, the_nameless_one/the_claiming#w3011occ3
+- **puppeted** ×2 (lines 430, 891): the_nameless_one/the_claiming#w8170, the_nameless_one/the_claiming#w8170occ2
+- **the dragon's six eyes** ×1 (lines 432): the_nameless_one/the_claiming#w20occ118
+- **combat** ×2 (lines 436, 931): the_nameless_one/the_claiming#w3380occ3, the_nameless_one/the_claiming#w3380occ4
+- **sorrow** ×2 (lines 438, 873): the_nameless_one/the_claiming#w9236, the_nameless_one/the_claiming#w9236occ2
+- **plurality** ×2 (lines 440, 604): the_nameless_one/the_claiming#w9237, the_nameless_one/the_claiming#w9237occ2
+- **the bindings** ×1 (lines 448): the_nameless_one/the_claiming#w20occ121
+- **the chains** ×1 (lines 448) [variant of The chains]: the_nameless_one/the_claiming#w20occ122
+- **scene 027.5** ×1 (lines 454): L454
+- **location: Subterranean Temple / Guardian Chamber** ×1 (lines 457): the_nameless_one/the_claiming#w5048occ5
+- **time: year 17,503** ×1 (lines 458): the_nameless_one/the_claiming#w328occ12
+- **focus: Oreck touches the central sigil** ×1 (lines 460): the_nameless_one/the_claiming#w2564occ6
+- **the central sigil** ×1 (lines 460) [variant of The central sigil]: the_nameless_one/the_claiming#w20occ123
+- **sigil** ×6 (lines 460, 477, 485, 487, 503, 517): the_nameless_one/the_claiming#w9241, the_nameless_one/the_claiming#w9241occ2, the_nameless_one/the_claiming#w9241occ3, the_nameless_one/the_claiming#w9241occ4, the_nameless_one/the_claiming#w9241occ5, the_nameless_one/the_claiming#w9241occ6
+- **the divine nexus** ×1 (lines 460): the_nameless_one/the_claiming#w20occ124
+- **The Breaking** ×1 (lines 465) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ68
+- **the massive dragon** ×1 (lines 467): the_nameless_one/the_claiming#w20occ126
+- **The central sigil** ×2 (lines 477, 485) [variant of the central sigil]: the_nameless_one/the_claiming#w10occ69, the_nameless_one/the_claiming#w10occ71
+- **touching** ×2 (lines 477, 883) [variant of Touching]: the_nameless_one/the_claiming#w1054, the_nameless_one/the_claiming#w1054occ2
+- **personal** ×3 (lines 479, 553, 927): the_nameless_one/the_claiming#w2107, the_nameless_one/the_claiming#w2107occ2, the_nameless_one/the_claiming#w2107occ3
+- **hands** ×5 (lines 487, 815, 833, 877, 905): the_nameless_one/the_claiming#w570, the_nameless_one/the_claiming#w570occ2, the_nameless_one/the_claiming#w570occ3, the_nameless_one/the_claiming#w570occ4, the_nameless_one/the_claiming#w570occ5
+- **essence** ×3 (lines 491, 527, 600): the_nameless_one/the_claiming#w497, the_nameless_one/the_claiming#w497occ2, the_nameless_one/the_claiming#w497occ3
+- **divine artifact** ×1 (lines 505): the_nameless_one/the_claiming#w3158occ18
+- **Light** ×2 (lines 507, 525) [variant of light]: the_nameless_one/the_claiming#w6849, the_nameless_one/the_claiming#w6849occ2
+- **Liberation** ×2 (lines 511, 606) [variant of liberation]: the_nameless_one/the_claiming#w9259, the_nameless_one/the_claiming#w9259occ2
+- **Become** ×2 (lines 537, 610): the_nameless_one/the_claiming#w5097, the_nameless_one/the_claiming#w5097occ2
+- **vigilance** ×2 (lines 541, 919): the_nameless_one/the_claiming#w8224, the_nameless_one/the_claiming#w8224occ2
+- **destiny** ×2 (lines 543, 592): the_nameless_one/the_claiming#w5542, the_nameless_one/the_claiming#w5542occ2
+- **memory** ×2 (lines 551, 594): the_nameless_one/the_claiming#w768, the_nameless_one/the_claiming#w768occ2
+- **final threshold** ×1 (lines 563): the_nameless_one/the_claiming#w1046occ4
+- **change** ×3 (lines 565, 851, 891): the_nameless_one/the_claiming#w2352, the_nameless_one/the_claiming#w2352occ2, the_nameless_one/the_claiming#w2352occ3
+- **Earth's liberation** ×2 (lines 565, 945): the_nameless_one/the_claiming#w116occ3, the_nameless_one/the_claiming#w116occ11
+- **scene 027.6** ×1 (lines 569): L569
+- **bonding** ×2 (lines 569, 578): L569, the_nameless_one/the_claiming#w7327
+- **trinity** ×3 (lines 569, 578, 943): L569, the_nameless_one/the_claiming#w9014, the_nameless_one/the_claiming#w9014occ2
+- **Armor Chamber** ×1 (lines 572) [capitalised mid-sentence]: the_nameless_one/the_claiming#w8921
+- **The Bonding** ×1 (lines 580) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ86
+- **geological layers** ×1 (lines 582): the_nameless_one/the_claiming#w475occ2
+- **external dimensions** ×1 (lines 582): the_nameless_one/the_claiming#w2117occ3
+- **Space** ×1 (lines 582) [variant of space]: the_nameless_one/the_claiming#w6787
+- **chambers** ×1 (lines 582): the_nameless_one/the_claiming#w2656
+- **Bioluminescence** ×1 (lines 584) [variant of bioluminescence]: the_nameless_one/the_claiming#w9281
+- **crystalline growths** ×1 (lines 584): the_nameless_one/the_claiming#w36
+- **frequencies** ×1 (lines 584): the_nameless_one/the_claiming#w113
+- **Technology** ×1 (lines 584) [variant of technology]: the_nameless_one/the_claiming#w8930
+- **organic** ×3 (lines 584, 630, 722): the_nameless_one/the_claiming#w1036, the_nameless_one/the_claiming#w1036occ2, the_nameless_one/the_claiming#w1036occ3
+- **mechanical** ×2 (lines 584, 722): the_nameless_one/the_claiming#w5604, the_nameless_one/the_claiming#w5604occ2
+- **constructed** ×1 (lines 584): the_nameless_one/the_claiming#w3699
+- **final chamber** ×1 (lines 586): the_nameless_one/the_claiming#w1046occ5
+- **gravity** ×1 (lines 588): the_nameless_one/the_claiming#w1274
+- **floating** ×2 (lines 588, 612): the_nameless_one/the_claiming#w5223, the_nameless_one/the_claiming#w5223occ2
+- **sculpture** ×1 (lines 592): the_nameless_one/the_claiming#w8923
+- **wielder** ×2 (lines 592, 943): the_nameless_one/the_claiming#w9283, the_nameless_one/the_claiming#w9283occ2
+- **trials** ×1 (lines 592): the_nameless_one/the_claiming#w9006
+- **aesthetic** ×1 (lines 594): the_nameless_one/the_claiming#w1536
+- **Scales** ×2 (lines 594, 654) [variant of scales]: the_nameless_one/the_claiming#w7257, the_nameless_one/the_claiming#w7257occ2
+- **draconic** ×1 (lines 594): the_nameless_one/the_claiming#w9285
+- **fragmenting** ×1 (lines 594): the_nameless_one/the_claiming#w385
+- **piece** ×3 (lines 594, 955): the_nameless_one/the_claiming#w2553, the_nameless_one/the_claiming#w2553occ2, the_nameless_one/the_claiming#w2553occ3
+- **red** ×1 (lines 594): the_nameless_one/the_claiming#w794
+- **chest plate** ×3 (lines 594, 614, 718): the_nameless_one/the_claiming#w1927occ4, the_nameless_one/the_claiming#w1927occ5, the_nameless_one/the_claiming#w1927occ6
+- **gauntlets** ×1 (lines 594): the_nameless_one/the_claiming#w9286
+- **green** ×1 (lines 594): the_nameless_one/the_claiming#w1119
+- **greaves** ×1 (lines 594): the_nameless_one/the_claiming#w9287
+- **fragments** ×1 (lines 594): the_nameless_one/the_claiming#w1950
+- **unified** ×6 (lines 594, 600, 664, 771, 913, 933): the_nameless_one/the_claiming#w870, the_nameless_one/the_claiming#w870occ2, the_nameless_one/the_claiming#w870occ3, the_nameless_one/the_claiming#w870occ4, the_nameless_one/the_claiming#w870occ5, the_nameless_one/the_claiming#w870occ6
+- **Wing mounts** ×2 (lines 596, 654): the_nameless_one/the_claiming#w9288, the_nameless_one/the_claiming#w9288occ2
+- **flight** ×1 (lines 596): the_nameless_one/the_claiming#w1577
+- **practice** ×1 (lines 596): the_nameless_one/the_claiming#w3156
+- **The helm** ×3 (lines 596, 684, 821): the_nameless_one/the_claiming#w10occ91, the_nameless_one/the_claiming#w10occ100, the_nameless_one/the_claiming#w10occ117
+- **helm** ×4 (lines 596, 684, 738, 821): the_nameless_one/the_claiming#w8927, the_nameless_one/the_claiming#w8927occ2, the_nameless_one/the_claiming#w8927occ3, the_nameless_one/the_claiming#w8927occ4
+- **Fragmented** ×1 (lines 600): the_nameless_one/the_claiming#w9290
+- **components** ×1 (lines 600): the_nameless_one/the_claiming#w9291
+- **coherent** ×1 (lines 600): the_nameless_one/the_claiming#w121
+- **whole** ×3 (lines 600, 873, 909): the_nameless_one/the_claiming#w2524, the_nameless_one/the_claiming#w2524occ2, the_nameless_one/the_claiming#w2524occ3
+- **Three minds** ×2 (lines 602, 965): the_nameless_one/the_claiming#w142occ2, the_nameless_one/the_claiming#w142occ8
+- **testing** ×1 (lines 604): the_nameless_one/the_claiming#w9292
+- **contested** ×2 (lines 604, 841): the_nameless_one/the_claiming#w3997, the_nameless_one/the_claiming#w3997occ2
+- **gods** ×1 (lines 608): the_nameless_one/the_claiming#w3287
+- **loneliness** ×1 (lines 608): the_nameless_one/the_claiming#w5753
+- **leadership** ×1 (lines 608): the_nameless_one/the_claiming#w8020
+- **Commitment** ×2 (lines 612, 927): the_nameless_one/the_claiming#w9296, the_nameless_one/the_claiming#w9296occ2
+- **Threshold** ×1 (lines 612): the_nameless_one/the_claiming#w6611
+- **miracle** ×3 (lines 612, 827, 867): the_nameless_one/the_claiming#w9016, the_nameless_one/the_claiming#w9016occ2, the_nameless_one/the_claiming#w9016occ3
+- **red-pulsing** ×1 (lines 614): the_nameless_one/the_claiming#w794occ2
+- **passion** ×3 (lines 614, 797, 799): the_nameless_one/the_claiming#w8949, the_nameless_one/the_claiming#w8949occ2, the_nameless_one/the_claiming#w8949occ3
+- **injustice** ×1 (lines 614): the_nameless_one/the_claiming#w8950
+- **Contact** ×1 (lines 616): the_nameless_one/the_claiming#w2393
+- **EXPLODED** ×1 (lines 618) [all caps]: the_nameless_one/the_claiming#w9298
+- **The Trinity** ×1 (lines 622) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ96
+- **Soul-bond** ×1 (lines 624): the_nameless_one/the_claiming#w8970
+- **birth** ×1 (lines 624): the_nameless_one/the_claiming#w1165
+- **comprehension** ×2 (lines 624, 853): the_nameless_one/the_claiming#w2935, the_nameless_one/the_claiming#w2935occ2
+- **exhilarating** ×1 (lines 626): the_nameless_one/the_claiming#w9301
+- **terrifying** ×1 (lines 626): the_nameless_one/the_claiming#w4868
+- **Pause** ×1 (lines 628): the_nameless_one/the_claiming#w9302
+- **Confusion** ×1 (lines 628): the_nameless_one/the_claiming#w1432
+- **there's** ×1 (lines 630): the_nameless_one/the_claiming#w207occ3
+- **ANOTHER** ×1 (lines 630) [all caps]: the_nameless_one/the_claiming#w9303
+- **construct** ×1 (lines 632): the_nameless_one/the_claiming#w8978
+- **Control** ×1 (lines 632): the_nameless_one/the_claiming#w7954
+- **originally** ×1 (lines 632): the_nameless_one/the_claiming#w2614
+- **Currently** ×1 (lines 632): the_nameless_one/the_claiming#w7300
+- **symbiotic** ×1 (lines 632): the_nameless_one/the_claiming#w3039
+- **Evolved** ×1 (lines 638) [variant of EVOLVED]: the_nameless_one/the_claiming#w484
+- **EVOLVED** ×1 (lines 638) [all caps, variant of Evolved]: the_nameless_one/the_claiming#w9308
+- **territorial** ×1 (lines 638): the_nameless_one/the_claiming#w505
+- **dominance** ×2 (lines 638, 640): the_nameless_one/the_claiming#w5523, the_nameless_one/the_claiming#w5523occ2
+- **mental force** ×1 (lines 640): the_nameless_one/the_claiming#w2670
+- **human will** ×1 (lines 642): the_nameless_one/the_claiming#w5447occ12
+- **ground rules** ×1 (lines 644): the_nameless_one/the_claiming#w196occ2
+- **slave-control device** ×1 (lines 648): the_nameless_one/the_claiming#w3274occ9
+- **SYMBIOTE** ×5 (lines 650, 668, 670, 726, 728) [all caps]: the_nameless_one/the_claiming#w9314, the_nameless_one/the_claiming#w9314occ2, the_nameless_one/the_claiming#w9314occ3, the_nameless_one/the_claiming#w9314occ4, the_nameless_one/the_claiming#w9314occ5
+- **war** ×4 (lines 656, 754, 919, 945): the_nameless_one/the_claiming#w4695, the_nameless_one/the_claiming#w4695occ2, the_nameless_one/the_claiming#w4695occ3, the_nameless_one/the_claiming#w4695occ4
+- **CONSCIOUSNESS** ×1 (lines 674) [all caps, variant of consciousness]: the_nameless_one/the_claiming#w9328
+- **consciousnesses** ×6 (lines 746, 771, 787, 843, 933, 957): the_nameless_one/the_claiming#w240, the_nameless_one/the_claiming#w240occ2, the_nameless_one/the_claiming#w240occ3, the_nameless_one/the_claiming#w240occ4, the_nameless_one/the_claiming#w240occ5, the_nameless_one/the_claiming#w240occ6
+- **The claiming** ×1 (lines 750) [variant of the claiming]: the_nameless_one/the_claiming#w10occ105
+- **the learning** ×1 (lines 752): the_nameless_one/the_claiming#w20occ176
+- **the war** ×1 (lines 754): the_nameless_one/the_claiming#w20occ177
+- **scene 027.7 — the return** ×1 (lines 758): L758
+- **scene meta:** ×1 (lines 760): L760
+- **location: Liberated Compound** ×1 (lines 761): the_nameless_one/the_claiming#w5048occ7
+- **time: year 17,503 (Hours following scene 027.6)** ×1 (lines 762): the_nameless_one/the_claiming#w328occ20
+- **participants: Geralt, Oreck, Mika, The Five (Jin, Kael, Tess, Vale, Ren), Applicator, Zaron, Freed Slaves** ×1 (lines 763): the_nameless_one/the_claiming#w6117occ7
+- **Five** ×6 (lines 763, 764, 767, 885, 927, 937) [capitalised mid-sentence]: the_nameless_one/the_claiming#w2023, the_nameless_one/the_claiming#w2023occ2, the_nameless_one/the_claiming#w2023occ3, the_nameless_one/the_claiming#w2023occ4, the_nameless_one/the_claiming#w2023occ5, the_nameless_one/the_claiming#w2023occ6
+- **Jin** ×6 (lines 763, 889, 891, 893, 901, 905) [capitalised mid-sentence, also a Codex name: character Jin]: the_nameless_one/the_claiming#w8997, the_nameless_one/the_claiming#w8997occ2, the_nameless_one/the_claiming#w8997occ3, the_nameless_one/the_claiming#w8997occ4, the_nameless_one/the_claiming#w8997occ5, the_nameless_one/the_claiming#w8997occ6
+- **Kael** ×2 (lines 763, 895) [capitalised mid-sentence, also a Codex name: character Kael]: the_nameless_one/the_claiming#w8998, the_nameless_one/the_claiming#w8998occ2
+- **Tess** ×2 (lines 763, 895) [capitalised mid-sentence, also a Codex name: character Tess]: the_nameless_one/the_claiming#w8999, the_nameless_one/the_claiming#w8999occ2
+- **Vale** ×2 (lines 763, 895) [capitalised mid-sentence, also a Codex name: character Vale]: the_nameless_one/the_claiming#w9000, the_nameless_one/the_claiming#w9000occ2
+- **Ren** ×2 (lines 763, 895) [capitalised mid-sentence, also a Codex name: character Ren]: the_nameless_one/the_claiming#w9001, the_nameless_one/the_claiming#w9001occ2
+- **focus: Geralt and Oreck return to the compound; Geralt grants vocal speech to Mika and freed slaves while respecting the Five's refusal of modification, and outlines plans to liberate three nearby Anunnaki camps.** ×1 (lines 764): the_nameless_one/the_claiming#w2564occ10
+- **refusal** ×4 (lines 764, 903, 907, 927): the_nameless_one/the_claiming#w3652, the_nameless_one/the_claiming#w3652occ2, the_nameless_one/the_claiming#w3652occ3, the_nameless_one/the_claiming#w3652occ4
+- **camps** ×4 (lines 764, 767, 915, 947): the_nameless_one/the_claiming#w9377, the_nameless_one/the_claiming#w9377occ2, the_nameless_one/the_claiming#w9377occ3, the_nameless_one/the_claiming#w9377occ4
+- **continuity: Hours following scene 027.6 on the same day** ×1 (lines 765): the_nameless_one/the_claiming#w5573occ7
+- **presentation: cutscene** ×1 (lines 766): the_nameless_one/the_claiming#w2463occ7
+- **cutscene purpose: Establish the compound's unity, grant speech to the populace, respect the Five's boundaries, and launch the campaign to liberate neighboring camps.** ×1 (lines 767): the_nameless_one/the_claiming#w2827occ14
+- **The Return** ×1 (lines 769) [capitalised mid-sentence]: the_nameless_one/the_claiming#w10occ107
+- **The twin suns** ×2 (lines 775, 937): the_nameless_one/the_claiming#w10occ109, the_nameless_one/the_claiming#w10occ131
+- **the scales** ×2 (lines 775, 825): the_nameless_one/the_claiming#w20occ190, the_nameless_one/the_claiming#w20occ208
+- **his own will** ×2 (lines 779, 913): the_nameless_one/the_claiming#w136occ46, the_nameless_one/the_claiming#w136occ60
+- **the desert** ×1 (lines 783): the_nameless_one/the_claiming#w20occ194
+- **organization** ×2 (lines 805, 951): the_nameless_one/the_claiming#w6345, the_nameless_one/the_claiming#w6345occ2
+- **oppression** ×4 (lines 805, 829, 873, 875): the_nameless_one/the_claiming#w3676, the_nameless_one/the_claiming#w3676occ2, the_nameless_one/the_claiming#w3676occ3, the_nameless_one/the_claiming#w3676occ4
+- **alien technology** ×2 (lines 819, 839): the_nameless_one/the_claiming#w3010occ4, the_nameless_one/the_claiming#w3010occ5
+- **Soul-linked** ×1 (lines 827): the_nameless_one/the_claiming#w8970occ2
+- **crowd** ×1 (lines 829): the_nameless_one/the_claiming#w8376
+- **You-symbol** ×1 (lines 835): the_nameless_one/the_claiming#w1445occ33
+- **question-mark** ×1 (lines 835): the_nameless_one/the_claiming#w1776occ9
+- **still-same** ×1 (lines 835): the_nameless_one/the_claiming#w428occ15
+- **Geralt-name** ×1 (lines 835): the_nameless_one/the_claiming#w6822occ105
+- **name** ×2 (lines 835, 869): the_nameless_one/the_claiming#w969, the_nameless_one/the_claiming#w969occ2
+- **physical weapon** ×1 (lines 837): the_nameless_one/the_claiming#w192occ12
+- **human eyes** ×2 (lines 839): the_nameless_one/the_claiming#w5447occ17, the_nameless_one/the_claiming#w5447occ18
+- **self-awareness** ×1 (lines 841): the_nameless_one/the_claiming#w994occ2
+- **spirit-walking** ×1 (lines 847): the_nameless_one/the_claiming#w1803occ2
+- **ancestors** ×1 (lines 847): the_nameless_one/the_claiming#w2324
+- **consciousness-manipulation** ×1 (lines 857): the_nameless_one/the_claiming#w30occ44
+- **wept** ×1 (lines 871): the_nameless_one/the_claiming#w7370
+- **gesture-language** ×1 (lines 875): the_nameless_one/the_claiming#w1535occ10
+- **armored figure** ×1 (lines 875): the_nameless_one/the_claiming#w9031occ5
+- **pleading** ×1 (lines 877): the_nameless_one/the_claiming#w7575
+- **requests** ×1 (lines 877): the_nameless_one/the_claiming#w9415
+- **conscious existence** ×1 (lines 877): the_nameless_one/the_claiming#w2317occ9
+- **Touching** ×1 (lines 879) [variant of touching]: the_nameless_one/the_claiming#w9416
+- **foreheads** ×1 (lines 879): the_nameless_one/the_claiming#w9417
+- **Names** ×2 (lines 881, 955) [variant of names]: the_nameless_one/the_claiming#w9419, the_nameless_one/the_claiming#w9419occ2
+- **spoken** ×2 (lines 881, 955): the_nameless_one/the_claiming#w2224, the_nameless_one/the_claiming#w2224occ2
+- **Identities** ×1 (lines 881): the_nameless_one/the_claiming#w9420
+- **persons** ×2 (lines 881, 899): the_nameless_one/the_claiming#w3223, the_nameless_one/the_claiming#w3223occ2
+- **constellation** ×1 (lines 887): the_nameless_one/the_claiming#w7801
+- **hive-mind** ×1 (lines 887): the_nameless_one/the_claiming#w7857
+- **relationship** ×1 (lines 887): the_nameless_one/the_claiming#w884
+- **other four** ×2 (lines 895, 907): the_nameless_one/the_claiming#w199occ7, the_nameless_one/the_claiming#w199occ8
+- **lives** ×1 (lines 897): the_nameless_one/the_claiming#w2316
+- **loyalty-symbol** ×1 (lines 905): the_nameless_one/the_claiming#w7673occ2
+- **continued-service** ×1 (lines 905): the_nameless_one/the_claiming#w659occ6
+- **gratitude-for-understanding** ×1 (lines 905): the_nameless_one/the_claiming#w1800occ2
+- **shared cause** ×1 (lines 907): the_nameless_one/the_claiming#w509occ5
+- **cause** ×3 (lines 907, 927, 935): the_nameless_one/the_claiming#w3885, the_nameless_one/the_claiming#w3885occ2, the_nameless_one/the_claiming#w3885occ3
+- **reinforcements** ×1 (lines 911): the_nameless_one/the_claiming#w9429
+- **better strategies** ×1 (lines 911): the_nameless_one/the_claiming#w355occ2
+- **Applicator's precision** ×1 (lines 913): the_nameless_one/the_claiming#w7907occ37
+- **single compound** ×2 (lines 915, 945): the_nameless_one/the_claiming#w1201occ6, the_nameless_one/the_claiming#w1201occ8
+- **enslavement camps** ×1 (lines 915): the_nameless_one/the_claiming#w7607occ3
+- **populations** ×1 (lines 915): the_nameless_one/the_claiming#w3066
+- **succeed** ×2 (lines 915, 931): the_nameless_one/the_claiming#w4409, the_nameless_one/the_claiming#w4409occ2
+- **emotions** ×1 (lines 917): the_nameless_one/the_claiming#w1958
+- **victory** ×1 (lines 919): the_nameless_one/the_claiming#w4309
+- **struggle** ×1 (lines 919): the_nameless_one/the_claiming#w4020
+- **domination** ×1 (lines 923): the_nameless_one/the_claiming#w1636
+- **commitments** ×1 (lines 925): the_nameless_one/the_claiming#w9432
+- **collective** ×1 (lines 925): the_nameless_one/the_claiming#w405
+- **agreement** ×1 (lines 927): the_nameless_one/the_claiming#w1665
+- **Loyalty** ×1 (lines 927): the_nameless_one/the_claiming#w8534
+- **training** ×2 (lines 931, 949): the_nameless_one/the_claiming#w3387, the_nameless_one/the_claiming#w3387occ2
+- **supply lines** ×1 (lines 931): the_nameless_one/the_claiming#w9434
+- **campaigns** ×1 (lines 931): the_nameless_one/the_claiming#w9435
+- **first camp liberation** ×1 (lines 931): the_nameless_one/the_claiming#w70occ14
+- **crucible** ×1 (lines 931): the_nameless_one/the_claiming#w9437
+- **join** ×1 (lines 931): the_nameless_one/the_claiming#w8577
+- **Fail** ×1 (lines 931): the_nameless_one/the_claiming#w9438
+- **futile** ×1 (lines 931): the_nameless_one/the_claiming#w3636
+- **transforming** ×2 (lines 935, 953): the_nameless_one/the_claiming#w1968, the_nameless_one/the_claiming#w1968occ2
+- **survival refuge** ×1 (lines 939): the_nameless_one/the_claiming#w814occ7
+- **foundation** ×1 (lines 941): the_nameless_one/the_claiming#w1992
+- **Applicator-host** ×1 (lines 943): the_nameless_one/the_claiming#w7907occ38
+- **Dragon Mail wielder** ×1 (lines 943): the_nameless_one/the_claiming#w4535occ15
+- **liberation army** ×1 (lines 953): the_nameless_one/the_claiming#w6012occ13
+- **Voices** ×1 (lines 955) [variant of voices]: the_nameless_one/the_claiming#w9440
+- **designated** ×1 (lines 955): the_nameless_one/the_claiming#w1457
+- **Humanity** ×1 (lines 955): the_nameless_one/the_claiming#w9441
+- **hoarded** ×1 (lines 955): the_nameless_one/the_claiming#w4213
+- **Geralt's awareness** ×1 (lines 957): the_nameless_one/the_claiming#w6822occ116
+- **two other consciousnesses** ×1 (lines 957): the_nameless_one/the_claiming#w212occ11
+- **resource** ×1 (lines 959): the_nameless_one/the_claiming#w3025
+- **conqueror** ×1 (lines 961): the_nameless_one/the_claiming#w9442
+- **internal companions** ×1 (lines 963): the_nameless_one/the_claiming#w2116occ5
+- **liberation of Earth** ×1 (lines 967): the_nameless_one/the_claiming#w6012occ14
+
+## Not found in the cited line (kept for review)
+
+- L17: stone wall
+- L29: hand
+- L31: hand
+- L37: hand
+- L41: forehead
+- L45: hand
+- L53: heartbeat
+- L57: movement
+- L61: forehead
+- L65: palm
+- L69: Applicator
+- L71: Applicator
+- L77: breath
+- L77: intention
+- L77: sound production
+- L87: voice
+- L97: gesture
+- L105: brother
+- L105: Ally
+- L105: Partner
+- L105: liberation
+- L105: species' differences
+- L107: hand
+- L107: modification
+- L107: greeting
+- L107: alliance
+- L107: social species
+- L107: evolutionary foundations
+- L109: Will
+- L109: come
+- L109: help
+- L109: claim
+- L109: witness
+- L109: transformation
+- L109: ensure
+- L109: remain
+- L109: myself
+- L109: power
+- L111: owe
+- L111: life
+- L111: freedom
+- L111: redemption
+- L111: Where
+- L111: go
+- L111: follow
+- L111: face
+- L111: we
+- L111: face
+- L113: modification
+- L113: greeting
+- L113: alliance
+- L113: social species
+- L113: evolutionary foundations
+- L117: Someone
+- L117: needs
+- L117: ensure
+- L117: stupidly heroic
+- L117: get
+- L117: yourself
+- L117: killed
+- L117: rebellion
+- L121: laugh
+- L125: compound
+- L125: Mika
+- L125: five
+- L125: three hundred
+- L125: freed slaves
+- L125: bearing witness
+- L125: alliance
+- L125: Anunnaki
+- L125: genetic modification
+- L125: cultural conditioning
+- L143: 
+- L158: pre-human civilization
+- L206: ancient pillars
+- L210: Anunnaki
+- L210: bodies
+- L210: minds
+- L210: Condition
+- L210: responses
+- L210: neural pathways
+- L210: obedience
+- L210: rebellion
+- L218: Anunnaki
+- L218: bodies
+- L218: minds
+- L218: Condition
+- L218: responses
+- L218: neural pathways
+- L218: obedience
+- L218: rebellion
+- L220: former slave
+- L220: telekinesis
+- L220: parasitic symbiote
+- L222: parasite
+- L224: armor
+- L228: armor
+- L240: the Applicator
+- L242: the Applicator
+- L244: the Applicator
+- L248: bioluminescence
+- L252: symbols
+- L270: the Applicator
+- L272: the Applicator
+- L274: the Applicator
+- L280: chamber
+- L312: cutscene purpose
+- L323: mane
+- L323: broken chains
+- L323: links
+- L323: names
+- L341: movement
+- L349: Host
+- L349: Applicator
+- L349: Telekinesis
+- L349: chains
+- L349: neck
+- L349: divine bindings
+- L351: celestial bindings
+- L351: epochs uncounted
+- L353: chains
+- L353: Ušumgallu
+- L357: chain
+- L357: Ušumgallu
+- L357: Tiamat's shattering
+- L361: chain
+- L361: Ušumgallu
+- L361: Tiamat's shattering
+- L363: radiant threads
+- L363: Oreck
+- L363: chamber floor
+- L367: chains
+- L367: guardian
+- L371: test
+- L385: moral character
+- L385: trial
+- L396: chains
+- L396: spectral chains
+- L396: rifts
+- L396: space
+- L396: Ethereal Realm
+- L398: chain
+- L398: Geralt
+- L398: awareness
+- L400: chain
+- L400: Geralt
+- L400: awareness
+- L400: body
+- L404: chains
+- L404: Oreck
+- L404: spectral chain
+- L406: Oreck
+- L406: spectral chain
+- L408: chains
+- L408: vision
+- L410: justified
+- L410: moments
+- L410: choices
+- L410: accumulated
+- L410: horror
+- L416: the Applicator
+- L418: the armor
+- L424: the armor
+- L434: the chamber
+- L438: the dragon
+- L440: the phase
+- L444: the phase
+- L446: the chamber
+- L450: the bindings
+- L450: the chains
+- L452: 
+- L459: participants: Geralt, Oreck, Applicator, Ušumgall
+- L460: the binding agony
+- L460: the Anunnaki obedience conditioning
+- L467: the divine weapon
+- L467: the being
+- L469: the chains
+- L471: the central sigil
+- L471: the Anunnaki glyphs
+- L475: the central sigil
+- L479: the central sigil
+- L481: the dragon's chest
+- L483: the central sigil
+- L487: the central sigil
+- L489: the scream
+- L495: chains
+- L497: chains
+- L511: wings
+- L515: wings
+- L517: claws
+- L519: claws
+- L523: light
+- L531: eyes
+- L533: eyes
+- L539: doorway
+- L547: form
+- L549: light
+- L553: claws
+- L555: claws
+- L567: 
+- L575: Earth
+- L575: liberation
+- L557: scene 027.5
+- L577: Depict
+- L577: Geralt
+- L577: bonding
+- L577: Dragon Mail
+- L577: trinity
+- L594: beauty
+- L598: helm
+- L598: angular
+- L598: predatory
+- L598: fear
+- L598: vulnerable
+- L598: consciousness
+- L602: soul-link
+- L610: liberation
+- L614: Geralt
+- L620: 
+- L630: freedom
+- L632: presence
+- L634: Anunnaki
+- L634: construct
+- L634: Applicator
+- L634: presence
+- L634: Control
+- L634: mechanism
+- L634: originally
+- L634: currently
+- L634: symbiotic
+- L634: partner
+- L636: Anunnaki
+- L636: construct
+- L636: Applicator
+- L636: presence
+- L636: Control
+- L636: mechanism
+- L636: originally
+- L636: currently
+- L636: symbiotic
+- L636: partner
+- L638: parasite
+- L638: host
+- L638: infected
+- L658: ground rules
+- L660: operational parameters
+- L662: slave-control device
+- L664: ground rules
+- L666: consciousness
+- L676: ground rules
+- L678: ground rules
+- L680: ground rules
+- L682: consciousness
+- L686: armor
+- L688: consciousness
+- L690: consciousness
+- L691: consciousness
+- L692: consciousness
+- L694: consciousness
+- L696: consciousness
+- L700: consciousness
+- L706: consciousness
+- L708: consciousness
+- L710: armor
+- L714: armor
+- L718: armor
+- L724: consciousness
+- L730: consciousness
+- L732: consciousness
+- L740: helm
+- L742: armor
+- L756: 
+- L773: the desert
+- L781: the armor
+- L785: the wind
+- L787: the sand
+- L789: ancient habitation
+- L791: the armor
+- L793: the armor
+- L795: the armor
+- L797: the armor
+- L799: the armor
+- L801: the compound
+- L805: the compound
+- L807: the compound
+- L809: the armor
+- L811: the armor
+- L815: the compound
+- L819: the compound
+- L823: the armor
+- L825: the wing-mounts
+- L833: Mika
+- L851: armored hand
+- L851: offering
+- L853: decision
+- L853: modification
+- L853: change
+- L855: armored hand
+- L855: scales
+- L855: metal
+- L855: technology
+- L855: power
+- L855: face
+- L859: Applicator
+- L863: hand
+- L865: hand
+- L877: surge
+- L889: scales
+- L889: metal
+- L889: technology
+- L889: modification
+- L889: change
+- L889: Applicator
+- L889: puppeted
+- L889: consciousness
+- L893: rejections
+- L897: violation
+- L899: speech
+- L899: names
+- L909: armor
+- L909: Zaron's consciousness
+- L909: Applicator's precision
+- L909: his own will
+- L915: victory
+- L915: struggle
+- L915: freedom
+- L915: fight
+- L915: others
+- L923: voice
+- L933: war
+- L933: Earth's liberation
+- L933: single compound
+- L933: slave
+- L933: whip
+- L933: choice
+- L933: conditioning
+- L937: silence
+- L937: names
+- L937: designated
+- L937: humanity
+- L937: gifts
+- L937: power
+- L937: hoarded
+- L955: celebration
+- L963: promise

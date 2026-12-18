@@ -1,0 +1,375 @@
+---
+chapter_number: '018'
+chapter: sage_saga/the_wandering
+index_kind: objects
+source: book_04_sage_saga/018_the_wandering.md
+source_sha256: 30957280bb76799a6b781e33dfda7bbb9429efe746df3ed9598986f50bbaad23
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/the_wandering
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Freedom** ×5 (lines 5, 18, 145, 188) [capitalised mid-sentence, variant of freedom]: sage_saga/the_wandering#w5476, sage_saga/the_wandering#w5476occ2, sage_saga/the_wandering#w5476occ3, sage_saga/the_wandering#w5476occ4, sage_saga/the_wandering#w5476occ5
+- **scene 018.1** ×2 (lines 7, 87): L7, L87
+- **impossible refuge** ×2 (lines 7, 186): L7, sage_saga/the_wandering#w802occ9
+- **refuge** ×7 (lines 7, 28, 186, 235, 245, 268, 284): L7, sage_saga/the_wandering#w5321, sage_saga/the_wandering#w5321occ2, sage_saga/the_wandering#w5321occ3, L245, sage_saga/the_wandering#w5321occ4 …
+- **scene meta** ×4 (lines 9, 82, 151, 294): L9, L82, L151, L294
+- **location** ×5 (lines 10, 83, 152, 242, 295): L10, L83, L152, L242, L295
+- **Sol-3 Surface** ×4 (lines 10, 83, 152, 195) [capitalised mid-sentence]: L10, L83, L152, L195
+- **Torrhen** ×63 (lines 10, 12, 13, 16, 20, 26, 34, 38, 40, 42, 52, 60, 66, 72, 76, 84, 85, 86, 93, 97, 103, 107, 113, 119, 139, 145, 154, 155, 158, 162, 172, 174, 180, 195, 196, 197, 198, 205, 207, 213, 215, 221, 225, 242, 244, 245, 254, 258, 262, 270, 278, 282, 295, 297, 298, 309, 313, 319, 323, 331) [capitalised mid-sentence]: L10, L12, L13, L13, L13, sage_saga/the_wandering#w5046 …
+- **Ice** ×9 (lines 10, 56, 83, 97, 119, 152, 195, 242, 295) [capitalised mid-sentence, variant of ice]: L10, sage_saga/the_wandering#w5820, L83, sage_saga/the_wandering#w5820occ2, sage_saga/the_wandering#w5820occ3, L152 …
+- **time** ×8 (lines 11, 60, 84, 125, 153, 221, 243, 296): L11, sage_saga/the_wandering#w328, L84, sage_saga/the_wandering#w328occ2, L153, sage_saga/the_wandering#w328occ3 …
+- **Zephyr** ×70 (lines 11, 12, 13, 16, 18, 20, 22, 28, 30, 32, 38, 40, 42, 48, 56, 58, 62, 64, 74, 84, 85, 86, 89, 93, 99, 103, 105, 113, 119, 121, 131, 135, 141, 154, 155, 158, 162, 172, 174, 182, 196, 197, 198, 201, 205, 207, 209, 211, 213, 215, 223, 227, 244, 245, 246, 254, 258, 268, 276, 282, 297, 298, 307, 311, 317) [capitalised mid-sentence]: L11, L12, L13, L13, sage_saga/the_wandering#w5480, sage_saga/the_wandering#w5480occ2 …
+- **participants** ×5 (lines 12, 85, 154, 244, 297): L12, L85, L154, L244, L297
+- **Giant** ×10 (lines 12, 20, 22, 34, 42, 56, 72, 111, 176, 256) [capitalised mid-sentence]: L12, sage_saga/the_wandering#w1399, sage_saga/the_wandering#w1399occ2, sage_saga/the_wandering#w1399occ3, sage_saga/the_wandering#w1399occ4, sage_saga/the_wandering#w1399occ5 …
+- **focus** ×6 (lines 13, 86, 155, 172, 245, 298): L13, L86, L155, sage_saga/the_wandering#w2564, L245, L298
+- **blizzard** ×3 (lines 13, 20, 48): L13, sage_saga/the_wandering#w5737, sage_saga/the_wandering#w5737occ2
+- **ice** ×31 (lines 13, 16, 20, 30, 34, 36, 60, 62, 66, 86, 89, 109, 111, 119, 123, 125, 129, 133, 135, 168, 172, 198, 219, 245, 256, 313) [variant of Ice]: L13, L13, sage_saga/the_wandering#w1030, sage_saga/the_wandering#w1030occ2, sage_saga/the_wandering#w1030occ3, sage_saga/the_wandering#w1030occ4 …
+- **cave** ×19 (lines 13, 16, 26, 34, 42, 60, 70, 111, 145, 155, 168, 184, 227, 242, 266, 284, 317, 325): L13, L13, sage_saga/the_wandering#w4922, sage_saga/the_wandering#w4922occ2, sage_saga/the_wandering#w4922occ3, sage_saga/the_wandering#w4922occ4 …
+- **equations** ×9 (lines 13, 24, 38, 42, 58, 164, 182, 215, 313): L13, sage_saga/the_wandering#w3454, sage_saga/the_wandering#w3454occ2, sage_saga/the_wandering#w3454occ3, sage_saga/the_wandering#w3454occ4, sage_saga/the_wandering#w3454occ5 …
+- **teach** ×8 (lines 13, 52, 54, 66, 68, 235, 278): L13, sage_saga/the_wandering#w685, sage_saga/the_wandering#w685occ2, sage_saga/the_wandering#w685occ3, sage_saga/the_wandering#w685occ4, sage_saga/the_wandering#w685occ5 …
+- **continuity** ×5 (lines 14, 87, 156, 246, 299): L14, L87, L156, L246, L299
+- **presentation** ×5 (lines 15, 88, 157, 247, 300): sage_saga/the_wandering#w2463, sage_saga/the_wandering#w2463occ2, sage_saga/the_wandering#w2463occ3, sage_saga/the_wandering#w2463occ5, sage_saga/the_wandering#w2463occ6
+- **playable-cutscene** ×6 (lines 15, 88, 157, 200, 247, 300): sage_saga/the_wandering#w4828, sage_saga/the_wandering#w4828occ2, sage_saga/the_wandering#w4828occ3, sage_saga/the_wandering#w4828occ4, sage_saga/the_wandering#w4828occ5, sage_saga/the_wandering#w4828occ6
+- **cutscene purpose** ×5 (lines 16, 89, 158, 248, 301): sage_saga/the_wandering#w2827occ2, sage_saga/the_wandering#w2827occ4, sage_saga/the_wandering#w2827occ6, sage_saga/the_wandering#w2827occ10, sage_saga/the_wandering#w2827occ12
+- **water** ×15 (lines 16, 34, 40, 56, 72, 86, 97, 103, 119, 125, 155, 172, 180, 313): sage_saga/the_wandering#w571, sage_saga/the_wandering#w571occ2, sage_saga/the_wandering#w571occ3, sage_saga/the_wandering#w571occ4, sage_saga/the_wandering#w571occ5, sage_saga/the_wandering#w571occ8 …
+- **mathematics** ×14 (lines 18, 52, 70, 113, 174, 182, 186, 221, 229, 233, 252, 298, 327): sage_saga/the_wandering#w2474, sage_saga/the_wandering#w2474occ2, sage_saga/the_wandering#w2474occ3, sage_saga/the_wandering#w2474occ5, sage_saga/the_wandering#w2474occ7, sage_saga/the_wandering#w2474occ8 …
+- **variables** ×3 (lines 18, 99, 174): sage_saga/the_wandering#w4709, sage_saga/the_wandering#w4709occ2, sage_saga/the_wandering#w4709occ3
+- **changing** ×2 (lines 18, 129): sage_saga/the_wandering#w5796, sage_saga/the_wandering#w5796occ2
+- **the deep-sound language of his people** ×1 (lines 20): sage_saga/the_wandering#w20occ3
+- **survival** ×7 (lines 20, 28, 58, 105, 186, 323, 325): sage_saga/the_wandering#w814, sage_saga/the_wandering#w814occ2, sage_saga/the_wandering#w814occ3, sage_saga/the_wandering#w814occ4, sage_saga/the_wandering#w814occ6, sage_saga/the_wandering#w814occ7 …
+- **calculation** ×9 (lines 20, 99, 105, 164, 217, 229, 272, 307, 323): sage_saga/the_wandering#w3464, sage_saga/the_wandering#w3464occ2, sage_saga/the_wandering#w3464occ3, sage_saga/the_wandering#w3464occ4, sage_saga/the_wandering#w3464occ5, sage_saga/the_wandering#w3464occ6 …
+- **wind** ×3 (lines 20, 70, 325): sage_saga/the_wandering#w579, sage_saga/the_wandering#w579occ2, sage_saga/the_wandering#w579occ3
+- **consciousness** ×39 (lines 22, 28, 34, 38, 42, 58, 89, 93, 99, 105, 111, 121, 123, 131, 141, 162, 174, 176, 182, 211, 215, 219, 223, 225, 229, 258, 266, 274, 282, 298, 305, 309, 311, 315, 325) [variant of Consciousness]: sage_saga/the_wandering#w30, sage_saga/the_wandering#w30occ2, sage_saga/the_wandering#w30occ3, sage_saga/the_wandering#w30occ4, sage_saga/the_wandering#w30occ5, sage_saga/the_wandering#w30occ6 …
+- **energy reserves** ×1 (lines 22): sage_saga/the_wandering#w375
+- **risk** ×2 (lines 22, 317): sage_saga/the_wandering#w914, sage_saga/the_wandering#w914occ2
+- **dying** ×2 (lines 24, 70): sage_saga/the_wandering#w1620, sage_saga/the_wandering#w1620occ2
+- **snow** ×2 (lines 24, 125): sage_saga/the_wandering#w2130, sage_saga/the_wandering#w2130occ2
+- **geological formations** ×2 (lines 28, 172): sage_saga/the_wandering#w475, sage_saga/the_wandering#w475occ3
+- **air** ×5 (lines 28, 109, 111, 162, 219): sage_saga/the_wandering#w1245, sage_saga/the_wandering#w1245occ2, sage_saga/the_wandering#w1245occ3, sage_saga/the_wandering#w1245occ4, sage_saga/the_wandering#w1245occ5
+- **patterns** ×22 (lines 28, 30, 38, 52, 66, 103, 109, 117, 125, 129, 135, 139, 164, 172, 180, 182, 207, 211, 225, 309, 313): sage_saga/the_wandering#w97, sage_saga/the_wandering#w97occ2, sage_saga/the_wandering#w97occ3, sage_saga/the_wandering#w97occ4, sage_saga/the_wandering#w97occ5, sage_saga/the_wandering#w97occ6 …
+- **endless winter** ×5 (lines 28, 62, 66, 129, 266): sage_saga/the_wandering#w5681, sage_saga/the_wandering#w5681occ2, sage_saga/the_wandering#w5681occ3, sage_saga/the_wandering#w5681occ4, sage_saga/the_wandering#w5681occ5
+- **walls** ×7 (lines 30, 66, 109, 119, 137): sage_saga/the_wandering#w1114, sage_saga/the_wandering#w1114occ2, sage_saga/the_wandering#w1114occ3, sage_saga/the_wandering#w1114occ4, sage_saga/the_wandering#w1114occ5, sage_saga/the_wandering#w1114occ6 …
+- **mathematical mind** ×9 (lines 30, 42, 109, 141, 162, 209, 258, 276, 311): sage_saga/the_wandering#w590occ2, sage_saga/the_wandering#w590occ5, sage_saga/the_wandering#w590occ8, sage_saga/the_wandering#w590occ12, sage_saga/the_wandering#w590occ13, sage_saga/the_wandering#w590occ16 …
+- **acoustic resonance** ×2 (lines 30, 137): sage_saga/the_wandering#w2657, sage_saga/the_wandering#w2657occ3
+- **thermal retention** ×2 (lines 30, 137): sage_saga/the_wandering#w229occ3, sage_saga/the_wandering#w229occ5
+- **structural integrity** ×1 (lines 30): sage_saga/the_wandering#w2653
+- **architecture** ×2 (lines 30, 168): sage_saga/the_wandering#w1186, sage_saga/the_wandering#w1186occ2
+- **standard Igigi mathematical notation** ×1 (lines 32): sage_saga/the_wandering#w3058
+- **Igigi** ×7 (lines 32, 38, 72, 111, 121, 176) [capitalised mid-sentence]: sage_saga/the_wandering#w3093, sage_saga/the_wandering#w3093occ2, sage_saga/the_wandering#w3093occ4, sage_saga/the_wandering#w3093occ5, sage_saga/the_wandering#w3093occ6, sage_saga/the_wandering#w3093occ7 …
+- **Giants** ×5 (lines 32, 62, 66, 139, 221) [capitalised mid-sentence]: sage_saga/the_wandering#w1378, sage_saga/the_wandering#w1378occ2, sage_saga/the_wandering#w1378occ3, sage_saga/the_wandering#w1378occ4, sage_saga/the_wandering#w1378occ5
+- **stone** ×7 (lines 34, 111, 162, 198, 219, 254, 313): sage_saga/the_wandering#w340, sage_saga/the_wandering#w340occ2, sage_saga/the_wandering#w340occ3, L198, sage_saga/the_wandering#w340occ4, sage_saga/the_wandering#w340occ5 …
+- **crystalline matrix** ×3 (lines 34, 125, 182): sage_saga/the_wandering#w36, sage_saga/the_wandering#w36occ4, sage_saga/the_wandering#w36occ8
+- **mathematical consciousness** ×4 (lines 38, 93, 174, 282): sage_saga/the_wandering#w590occ4, sage_saga/the_wandering#w590occ7, sage_saga/the_wandering#w590occ15, sage_saga/the_wandering#w590occ23
+- **reality** ×9 (lines 38, 42, 162, 182, 198, 205, 221, 276, 315): sage_saga/the_wandering#w62, sage_saga/the_wandering#w62occ2, sage_saga/the_wandering#w62occ3, sage_saga/the_wandering#w62occ4, L198, sage_saga/the_wandering#w62occ5 …
+- **Magic** ×2 (lines 40, 184) [variant of magic]: sage_saga/the_wandering#w5811, sage_saga/the_wandering#w5811occ2
+- **logical framework** ×2 (lines 42, 172): sage_saga/the_wandering#w3685occ2, sage_saga/the_wandering#w3685occ7
+- **framework** ×6 (lines 42, 172, 174, 298, 311, 315): sage_saga/the_wandering#w637, sage_saga/the_wandering#w637occ2, sage_saga/the_wandering#w637occ3, L298, sage_saga/the_wandering#w637occ4, sage_saga/the_wandering#w637occ5
+- **frozen wasteland** ×3 (lines 48, 266, 325): sage_saga/the_wandering#w1921, sage_saga/the_wandering#w1921occ3, sage_saga/the_wandering#w1921occ5
+- **bio-luminescent beard** ×2 (lines 52, 313): sage_saga/the_wandering#w3034, sage_saga/the_wandering#w3034occ4
+- **Igigi-mind** ×1 (lines 56): sage_saga/the_wandering#w3093occ3
+- **boundaries** ×6 (lines 58, 117, 119, 121, 215, 323): sage_saga/the_wandering#w432, sage_saga/the_wandering#w432occ2, sage_saga/the_wandering#w432occ3, sage_saga/the_wandering#w432occ4, sage_saga/the_wandering#w432occ5, sage_saga/the_wandering#w432occ6
+- **cross-legged** ×2 (lines 60, 105): sage_saga/the_wandering#w4062, sage_saga/the_wandering#w4062occ2
+- **seasons** ×5 (lines 62, 153, 155, 156, 162): sage_saga/the_wandering#w5828, L153, L155, L156, sage_saga/the_wandering#w5828occ2
+- **world** ×9 (lines 62, 70, 125, 141, 145, 186, 266, 305, 325): sage_saga/the_wandering#w510, sage_saga/the_wandering#w510occ2, sage_saga/the_wandering#w510occ3, sage_saga/the_wandering#w510occ4, sage_saga/the_wandering#w510occ5, sage_saga/the_wandering#w510occ6 …
+- **Tidecaller Giants** ×1 (lines 62) [capitalised mid-sentence]: sage_saga/the_wandering#w2699
+- **cities** ×2 (lines 62): sage_saga/the_wandering#w718, sage_saga/the_wandering#w718occ2
+- **water-places** ×1 (lines 62): sage_saga/the_wandering#w571occ6
+- **families** ×2 (lines 62): sage_saga/the_wandering#w3435, sage_saga/the_wandering#w3435occ2
+- **caves** ×1 (lines 62): sage_saga/the_wandering#w548
+- **stubbornness** ×1 (lines 62): sage_saga/the_wandering#w2627
+- **Understanding** ×1 (lines 64) [variant of understanding]: sage_saga/the_wandering#w2319
+- **forces** ×8 (lines 66, 109, 219, 272, 282, 307, 309, 319): sage_saga/the_wandering#w476, sage_saga/the_wandering#w476occ2, sage_saga/the_wandering#w476occ3, sage_saga/the_wandering#w476occ4, sage_saga/the_wandering#w476occ5, sage_saga/the_wandering#w476occ6 …
+- **magic** ×18 (lines 66, 72, 86, 113, 139, 155, 166, 170, 172, 229, 272, 284, 298, 307, 313) [variant of Magic]: sage_saga/the_wandering#w288, sage_saga/the_wandering#w288occ2, L86, sage_saga/the_wandering#w288occ3, sage_saga/the_wandering#w288occ4, sage_saga/the_wandering#w288occ5 …
+- **minds** ×2 (lines 66, 111): sage_saga/the_wandering#w3228, sage_saga/the_wandering#w3228occ2
+- **water-wisdom** ×1 (lines 66): sage_saga/the_wandering#w571occ7
+- **fire-patterns** ×1 (lines 66): sage_saga/the_wandering#w3135
+- **cave walls** ×3 (lines 66, 109, 137): sage_saga/the_wandering#w4922occ6, sage_saga/the_wandering#w4922occ9, sage_saga/the_wandering#w4922occ11
+- **emotional state** ×2 (lines 66, 180): sage_saga/the_wandering#w1043, sage_saga/the_wandering#w1043occ2
+- **you** ×7 (lines 68, 74, 113, 145, 221): sage_saga/the_wandering#w1279, sage_saga/the_wandering#w1279occ2, sage_saga/the_wandering#w1279occ3, sage_saga/the_wandering#w1279occ4, sage_saga/the_wandering#w1279occ5, sage_saga/the_wandering#w1279occ6 …
+- **peaks** ×1 (lines 70): sage_saga/the_wandering#w2577
+- **beings** ×4 (lines 70, 186, 266, 325): sage_saga/the_wandering#w325, sage_saga/the_wandering#w325occ2, sage_saga/the_wandering#w325occ3, sage_saga/the_wandering#w325occ4
+- **sunrise** ×2 (lines 76, 323): sage_saga/the_wandering#w5836, sage_saga/the_wandering#w5836occ2
+- **storm clouds** ×2 (lines 76, 323): sage_saga/the_wandering#w4716occ2, sage_saga/the_wandering#w4716occ6
+- **scene 018.2** ×2 (lines 80, 156): L80, L156
+- **lessons** ×3 (lines 80, 93, 311): L80, sage_saga/the_wandering#w2645, sage_saga/the_wandering#w2645occ2
+- **Torrhen's Ice Cave** ×2 (lines 83, 152): L83, L152
+- **fifth day** ×3 (lines 84, 87, 97): L84, L87, sage_saga/the_wandering#w5843
+- **partnership** ×7 (lines 84, 87, 153, 196, 199, 205, 243): L84, L87, L153, L196, L199, sage_saga/the_wandering#w3560 …
+- **mental silence** ×3 (lines 86, 89, 99): L86, sage_saga/the_wandering#w2670, sage_saga/the_wandering#w2670occ2
+- **consciousness-touch** ×2 (lines 86, 117): L86, sage_saga/the_wandering#w30occ13
+- **touch** ×5 (lines 86, 89, 115, 117, 162): L86, sage_saga/the_wandering#w597, sage_saga/the_wandering#w597occ2, sage_saga/the_wandering#w597occ3, sage_saga/the_wandering#w597occ4
+- **mathematical awareness** ×1 (lines 86): L86
+- **crystalline memory** ×1 (lines 86): L86
+- **organic fractal geometries** ×1 (lines 86): L86
+- **mathematics-water hybrid ice-magic** ×1 (lines 86): L86
+- **The Lessons Begin** ×1 (lines 91) [capitalised mid-sentence]: sage_saga/the_wandering#w10occ11
+- **What followed** ×2 (lines 93, 162): sage_saga/the_wandering#w411occ2, sage_saga/the_wandering#w411occ3
+- **first lesson** ×1 (lines 95): sage_saga/the_wandering#w70occ3
+- **Mathematics-mind** ×2 (lines 97, 119) [variant of mathematics-mind]: sage_saga/the_wandering#w3456, sage_saga/the_wandering#w3456occ2
+- **observed** ×4 (lines 97, 119, 213, 307): sage_saga/the_wandering#w108, sage_saga/the_wandering#w108occ2, sage_saga/the_wandering#w108occ3, sage_saga/the_wandering#w108occ4
+- **mystery** ×3 (lines 97, 229, 323): sage_saga/the_wandering#w5846, sage_saga/the_wandering#w5846occ2, sage_saga/the_wandering#w5846occ3
+- **computational matrix** ×1 (lines 99): sage_saga/the_wandering#w5479
+- **probability branches** ×2 (lines 99, 264): sage_saga/the_wandering#w85, sage_saga/the_wandering#w85occ4
+- **optimal responses** ×1 (lines 99): sage_saga/the_wandering#w749
+- **infinite scenarios** ×1 (lines 99): sage_saga/the_wandering#w1203
+- **Stopping** ×1 (lines 101): sage_saga/the_wandering#w5848
+- **mathematics-mind** ×1 (lines 103) [variant of Mathematics-mind]: sage_saga/the_wandering#w2474occ4
+- **calculations** ×7 (lines 103, 107, 155, 164, 174, 260, 282): sage_saga/the_wandering#w800, sage_saga/the_wandering#w800occ2, L155, sage_saga/the_wandering#w800occ3, sage_saga/the_wandering#w800occ4, sage_saga/the_wandering#w800occ5 …
+- **Days** ×1 (lines 105): sage_saga/the_wandering#w5852
+- **cave floor** ×1 (lines 105): sage_saga/the_wandering#w4922occ8
+- **logical control** ×1 (lines 105): sage_saga/the_wandering#w3685occ5
+- **control** ×5 (lines 105, 121, 272, 298, 319): sage_saga/the_wandering#w687, sage_saga/the_wandering#w687occ2, sage_saga/the_wandering#w687occ3, L298, sage_saga/the_wandering#w687occ4
+- **spaces** ×1 (lines 107): sage_saga/the_wandering#w21
+- **crystalline resonance** ×1 (lines 109): sage_saga/the_wandering#w36occ2
+- **formation pressures** ×1 (lines 109): sage_saga/the_wandering#w152
+- **molecular tensions** ×1 (lines 109): sage_saga/the_wandering#w5154
+- **quantum dance** ×1 (lines 109): sage_saga/the_wandering#w150occ2
+- **dance** ×8 (lines 109, 129, 198, 219, 233, 282, 313, 319): sage_saga/the_wandering#w4836, sage_saga/the_wandering#w4836occ2, L198, sage_saga/the_wandering#w4836occ3, sage_saga/the_wandering#w4836occ4, sage_saga/the_wandering#w4836occ5 …
+- **water molecules** ×1 (lines 109): sage_saga/the_wandering#w571occ11
+- **temporary solid state** ×1 (lines 109): sage_saga/the_wandering#w2437
+- **temperature** ×3 (lines 109, 135, 168): sage_saga/the_wandering#w2912, sage_saga/the_wandering#w2912occ2, sage_saga/the_wandering#w2912occ3
+- **intelligent** ×2 (lines 111): sage_saga/the_wandering#w516, sage_saga/the_wandering#w516occ2
+- **aware** ×1 (lines 111): sage_saga/the_wandering#w1827
+- **fundamental sense** ×1 (lines 111): sage_saga/the_wandering#w755
+- **mountain** ×1 (lines 111): sage_saga/the_wandering#w717
+- **deeper hearing** ×1 (lines 113): sage_saga/the_wandering#w847occ2
+- **all things** ×2 (lines 113, 209): sage_saga/the_wandering#w148occ4, sage_saga/the_wandering#w148occ9
+- **first magic** ×1 (lines 113): sage_saga/the_wandering#w70occ5
+- **controlling** ×1 (lines 113): sage_saga/the_wandering#w3451
+- **communing** ×1 (lines 113): sage_saga/the_wandering#w5866
+- **second lesson** ×1 (lines 115): sage_saga/the_wandering#w1449
+- **physical contact** ×1 (lines 117): sage_saga/the_wandering#w192occ2
+- **ability** ×3 (lines 117, 172, 209): sage_saga/the_wandering#w825, sage_saga/the_wandering#w825occ2, sage_saga/the_wandering#w825occ3
+- **extend awareness** ×1 (lines 117): sage_saga/the_wandering#w380
+- **bio-form** ×2 (lines 117, 123): sage_saga/the_wandering#w3034occ2, sage_saga/the_wandering#w3034occ3
+- **merge** ×1 (lines 117): sage_saga/the_wandering#w5867
+- **temporarily** ×3 (lines 117, 119, 162): sage_saga/the_wandering#w2500, sage_saga/the_wandering#w2500occ2, sage_saga/the_wandering#w2500occ3
+- **existence** ×8 (lines 117, 162, 180, 207, 219, 233, 278, 325): sage_saga/the_wandering#w377, sage_saga/the_wandering#w377occ2, sage_saga/the_wandering#w377occ3, sage_saga/the_wandering#w377occ4, sage_saga/the_wandering#w377occ5, sage_saga/the_wandering#w377occ6 …
+- **self** ×3 (lines 119, 121, 162): sage_saga/the_wandering#w994, sage_saga/the_wandering#w994occ2, sage_saga/the_wandering#w994occ3
+- **separate** ×4 (lines 119, 225, 315, 323): sage_saga/the_wandering#w1241, sage_saga/the_wandering#w1241occ2, sage_saga/the_wandering#w1241occ3, sage_saga/the_wandering#w1241occ4
+- **everything else** ×1 (lines 119): sage_saga/the_wandering#w649occ2
+- **Subject** ×1 (lines 119): sage_saga/the_wandering#w5871
+- **object** ×1 (lines 119): sage_saga/the_wandering#w3908
+- **Observer** ×1 (lines 119): sage_saga/the_wandering#w5872
+- **honor** ×3 (lines 119, 186, 325): sage_saga/the_wandering#w5397, sage_saga/the_wandering#w5397occ2, sage_saga/the_wandering#w5397occ3
+- **dissolve** ×1 (lines 119): sage_saga/the_wandering#w5096
+- **survival instinct** ×1 (lines 121): sage_saga/the_wandering#w814occ5
+- **mathematical perspective** ×1 (lines 121): sage_saga/the_wandering#w590occ9
+- **crystalline awareness** ×1 (lines 123): sage_saga/the_wandering#w36occ3
+- **matter** ×4 (lines 125, 172, 182, 221): sage_saga/the_wandering#w1042, sage_saga/the_wandering#w1042occ2, sage_saga/the_wandering#w1042occ3, sage_saga/the_wandering#w1042occ4
+- **vapor** ×1 (lines 125): sage_saga/the_wandering#w5879
+- **oceans** ×1 (lines 125): sage_saga/the_wandering#w423
+- **Nibiru's shadow** ×3 (lines 125, 186, 235): sage_saga/the_wandering#w4120occ2, sage_saga/the_wandering#w4120occ3, sage_saga/the_wandering#w4120occ4
+- **droplet** ×2 (lines 125, 180): sage_saga/the_wandering#w5880, sage_saga/the_wandering#w5880occ2
+- **weather systems** ×1 (lines 125): sage_saga/the_wandering#w3963occ2
+- **molecular interactions** ×1 (lines 125): sage_saga/the_wandering#w5154occ2
+- **flowing** ×2 (lines 129, 135): sage_saga/the_wandering#w94, sage_saga/the_wandering#w94occ2
+- **liquid state** ×1 (lines 129): sage_saga/the_wandering#w33occ2
+- **growth** ×2 (lines 129, 317): sage_saga/the_wandering#w1997, sage_saga/the_wandering#w1997occ2
+- **transformation** ×6 (lines 129, 155, 162, 186, 284, 323): sage_saga/the_wandering#w335, L155, sage_saga/the_wandering#w335occ2, sage_saga/the_wandering#w335occ3, sage_saga/the_wandering#w335occ4, sage_saga/the_wandering#w335occ5
+- **solid form** ×1 (lines 129): sage_saga/the_wandering#w4777occ3
+- **melting** ×2 (lines 135, 168): sage_saga/the_wandering#w5885, sage_saga/the_wandering#w5885occ2
+- **mathematical precision** ×5 (lines 135, 172, 217, 276, 331): sage_saga/the_wandering#w590occ10, sage_saga/the_wandering#w590occ14, sage_saga/the_wandering#w590occ18, sage_saga/the_wandering#w590occ22, sage_saga/the_wandering#w590occ27
+- **Fractal geometries** ×1 (lines 137): sage_saga/the_wandering#w5888
+- **mathematical principles** ×1 (lines 137): sage_saga/the_wandering#w590occ11
+- **organic** ×1 (lines 137): sage_saga/the_wandering#w1036
+- **functional purposes** ×2 (lines 137, 174): sage_saga/the_wandering#w3179, sage_saga/the_wandering#w3179occ2
+- **structural stability** ×1 (lines 137): sage_saga/the_wandering#w2653occ2
+- **beauty** ×6 (lines 137, 174, 215, 217, 266, 309): sage_saga/the_wandering#w2571, sage_saga/the_wandering#w2571occ2, sage_saga/the_wandering#w2571occ3, sage_saga/the_wandering#w2571occ4, sage_saga/the_wandering#w2571occ5, sage_saga/the_wandering#w2571occ6
+- **wonder** ×3 (lines 139, 174, 221): sage_saga/the_wandering#w999, sage_saga/the_wandering#w999occ2, sage_saga/the_wandering#w999occ3
+- **Ice-magic** ×1 (lines 139): sage_saga/the_wandering#w5820occ4
+- **Mathematics-magic** ×1 (lines 139): sage_saga/the_wandering#w3456occ3
+- **water-magic** ×1 (lines 139): sage_saga/the_wandering#w571occ14
+- **freedom** ×4 (lines 143, 252, 325, 327) [variant of Freedom]: sage_saga/the_wandering#w3413, sage_saga/the_wandering#w3413occ2, sage_saga/the_wandering#w3413occ3, sage_saga/the_wandering#w3413occ4
+- **ice formations** ×5 (lines 145, 180, 211, 227, 305): sage_saga/the_wandering#w1030occ20, sage_saga/the_wandering#w1030occ23, sage_saga/the_wandering#w1030occ24, sage_saga/the_wandering#w1030occ26, sage_saga/the_wandering#w1030occ28
+- **scene 018.3** ×2 (lines 149, 199): L149, L199
+- **non-linear dynamics** ×2 (lines 155, 164): L155, sage_saga/the_wandering#w1850
+- **Progression** ×1 (lines 158) [capitalised mid-sentence]: sage_saga/the_wandering#w5902
+- **synthesis** ×9 (lines 158, 198, 201, 209, 217, 276, 307, 317, 325): sage_saga/the_wandering#w5749, L198, sage_saga/the_wandering#w5749occ2, sage_saga/the_wandering#w5749occ3, sage_saga/the_wandering#w5749occ4, sage_saga/the_wandering#w5749occ5 …
+- **Years of Becoming** ×1 (lines 160): sage_saga/the_wandering#w5739
+- **commune** ×2 (lines 162, 172): sage_saga/the_wandering#w4645, sage_saga/the_wandering#w4645occ2
+- **mathematics of his mind** ×1 (lines 164): sage_saga/the_wandering#w2474occ6
+- **chaos theory** ×1 (lines 164): sage_saga/the_wandering#w67
+- **logical principles** ×1 (lines 164): sage_saga/the_wandering#w3685occ6
+- **dimensions of possibility** ×1 (lines 164): sage_saga/the_wandering#w250
+- **pure calculation** ×1 (lines 164): sage_saga/the_wandering#w39
+- **music** ×6 (lines 164, 207, 213, 215, 225): sage_saga/the_wandering#w2562, sage_saga/the_wandering#w2562occ2, sage_saga/the_wandering#w2562occ3, sage_saga/the_wandering#w2562occ4, sage_saga/the_wandering#w2562occ5, sage_saga/the_wandering#w2562occ6
+- **conversations** ×2 (lines 164, 180): sage_saga/the_wandering#w5907, sage_saga/the_wandering#w5907occ2
+- **organism** ×1 (lines 168): sage_saga/the_wandering#w5908
+- **living space** ×1 (lines 168): sage_saga/the_wandering#w470
+- **needs** ×1 (lines 168): sage_saga/the_wandering#w3962
+- **crystalline identity** ×1 (lines 168): sage_saga/the_wandering#w36occ6
+- **illumination** ×1 (lines 168): sage_saga/the_wandering#w5909
+- **external energy sources** ×1 (lines 168): sage_saga/the_wandering#w2117occ2
+- **acoustic properties** ×1 (lines 168): sage_saga/the_wandering#w2657occ4
+- **vast distances** ×1 (lines 168): sage_saga/the_wandering#w2181occ3
+- **harmonic resonance** ×2 (lines 168, 219): sage_saga/the_wandering#w112occ2, sage_saga/the_wandering#w112occ6
+- **intuitive magic** ×1 (lines 172): sage_saga/the_wandering#w5910
+- **weather patterns** ×1 (lines 172): sage_saga/the_wandering#w3963occ3
+- **quantum relationships** ×1 (lines 172): sage_saga/the_wandering#w150occ5
+- **molecular level** ×1 (lines 172): sage_saga/the_wandering#w5154occ3
+- **mystical intuition** ×4 (lines 174, 217, 276, 307): sage_saga/the_wandering#w5912, sage_saga/the_wandering#w5912occ2, sage_saga/the_wandering#w5912occ4, sage_saga/the_wandering#w5912occ5
+- **creativity** ×3 (lines 174, 229, 323): sage_saga/the_wandering#w5914, sage_saga/the_wandering#w5914occ2, sage_saga/the_wandering#w5914occ3
+- **magical framework** ×1 (lines 174): sage_saga/the_wandering#w374
+- **aesthetic mathematics** ×1 (lines 174): sage_saga/the_wandering#w1536
+- **crystalline formations** ×1 (lines 174): sage_saga/the_wandering#w36occ7
+- **eye** ×1 (lines 174): sage_saga/the_wandering#w2211
+- **cave wall** ×1 (lines 180): sage_saga/the_wandering#w4922occ14
+- **frozen world** ×2 (lines 186, 305): sage_saga/the_wandering#w1921occ2, sage_saga/the_wandering#w1921occ4
+- **scene 018.4 — the deep teaching** ×1 (lines 192): L192
+- **scene meta:** ×2 (lines 194, 241): L194, L241
+- **location: Sol-3 Surface (Torrhen's Ice Cave)** ×1 (lines 195): L195
+- **time: third year of Zephyr and Torrhen's partnership** ×1 (lines 196): L196
+- **participants: Zephyr, Torrhen** ×1 (lines 197): L197
+- **focus: In their third year together, Torrhen teaches Zephyr the Deep Tongue—the harmonic frequencies of reality itself; Zephyr achieves true synthesis, generating liquid starlight frequencies that make stone sing and ice dance.** ×1 (lines 198): L198
+- **the Deep Tongue** ×7 (lines 198, 201, 205, 209, 213, 246, 276): L198, sage_saga/the_wandering#w20occ115, sage_saga/the_wandering#w20occ117, sage_saga/the_wandering#w20occ122, sage_saga/the_wandering#w20occ125, L246 …
+- **harmonic frequencies** ×4 (lines 198, 205, 221, 313): L198, sage_saga/the_wandering#w112occ3, sage_saga/the_wandering#w112occ7, sage_saga/the_wandering#w112occ9
+- **continuity: 3 years into the partnership following scene 018.3** ×1 (lines 199): L199
+- **presentation: playable-cutscene** ×1 (lines 200): sage_saga/the_wandering#w2463occ4
+- **cutscene purpose: Zephyr mastering the Deep Tongue harmonics and cosmic synthesis.** ×1 (lines 201): sage_saga/the_wandering#w2827occ8
+- **Deep Tongue harmonics** ×2 (lines 201, 276): sage_saga/the_wandering#w4156, sage_saga/the_wandering#w4156occ9
+- **The Deep Teaching** ×1 (lines 203) [capitalised mid-sentence]: sage_saga/the_wandering#w10occ25
+- **sonic resonance** ×2 (lines 205, 276): sage_saga/the_wandering#w4541, sage_saga/the_wandering#w4541occ2
+- **Consciousness** ×2 (lines 225) [variant of consciousness]: sage_saga/the_wandering#w596, sage_saga/the_wandering#w596occ2
+- **logic** ×3 (lines 229, 252, 323): sage_saga/the_wandering#w929, sage_saga/the_wandering#w929occ2, sage_saga/the_wandering#w929occ3
+- **scene 018.5 — foundation: the coming transition** ×1 (lines 239): L239
+- **cave entrance** ×1 (lines 254): sage_saga/the_wandering#w4922occ17
+- **storm-light** ×2 (lines 254, 266): sage_saga/the_wandering#w4716occ4, sage_saga/the_wandering#w4716occ5
+- **others** ×2 (lines 278, 321): sage_saga/the_wandering#w114, sage_saga/the_wandering#w114occ2
+- **discovery** ×2 (lines 284, 311): sage_saga/the_wandering#w1600, sage_saga/the_wandering#w1600occ2
+- **parting** ×2 (lines 292, 331): L292, sage_saga/the_wandering#w6014
+- **harmonic theory** ×2 (lines 298, 311): L298, sage_saga/the_wandering#w112occ8
+- **chapter** ×2 (lines 299, 333): L299, sage_saga/the_wandering#w1092occ2
+- **crystalline matrices** ×1 (lines 307): sage_saga/the_wandering#w36occ9
+- **ice flows** ×1 (lines 309): sage_saga/the_wandering#w1030occ29
+- **understanding** ×3 (lines 311, 315, 319) [variant of Understanding]: sage_saga/the_wandering#w638, sage_saga/the_wandering#w638occ2, sage_saga/the_wandering#w638occ3
+- **pedagogical structures** ×1 (lines 311): sage_saga/the_wandering#w5989
+- **teaching methods** ×1 (lines 311): sage_saga/the_wandering#w2026occ4
+- **basic principles** ×1 (lines 311): sage_saga/the_wandering#w1185
+- **non-linear mathematical dynamics** ×1 (lines 311): sage_saga/the_wandering#w1850occ2
+- **mathematical equations** ×1 (lines 313): sage_saga/the_wandering#w590occ26
+- **philosophical framework** ×1 (lines 315): sage_saga/the_wandering#w1608
+- **rigid categorization** ×1 (lines 317): sage_saga/the_wandering#w5155occ2
+- **flexible synthesis** ×1 (lines 317): sage_saga/the_wandering#w6002
+- **safety** ×2 (lines 317, 319): sage_saga/the_wandering#w1065, sage_saga/the_wandering#w1065occ2
+- **known limitations** ×1 (lines 317): sage_saga/the_wandering#w2772
+- **unprecedented growth** ×1 (lines 317): sage_saga/the_wandering#w2824occ3
+- **magical techniques** ×1 (lines 319): sage_saga/the_wandering#w374occ5
+- **magical principles** ×1 (lines 319): sage_saga/the_wandering#w374occ6
+- **Bridges** ×1 (lines 323): sage_saga/the_wandering#w6004
+- **impossible categories** ×1 (lines 323): sage_saga/the_wandering#w802occ14
+- **Consciousness-crafters** ×1 (lines 323): sage_saga/the_wandering#w596occ3
+- **glory** ×1 (lines 325): sage_saga/the_wandering#w6007
+- **separation** ×1 (lines 325): sage_saga/the_wandering#w6008
+- **revolution** ×1 (lines 325): sage_saga/the_wandering#w6011
+- **liberation** ×1 (lines 327): sage_saga/the_wandering#w6012
+- **Sage** ×1 (lines 331) [capitalised mid-sentence]: sage_saga/the_wandering#w5627
+- **cosmic wisdom** ×1 (lines 331): sage_saga/the_wandering#w58occ2
+- **wandering** ×1 (lines 333): sage_saga/the_wandering#w5791occ2
+
+## Not found in the cited line (kept for review)
+
+- L12: the Saltwick ledger | ?
+- L24: thermal equilibrium
+- L26: Nibiru's endless winter
+- L30: thermal dynamics
+- L30: air circulation patterns
+- L34: acoustic approximations
+- L38: ice
+- L44: mathematical consciousness
+- L46: mathematical consciousness
+- L50: mathematics
+- L52: mathematical mind
+- L54: mathematical mind
+- L58: mathematical consciousness
+- L60: logical language
+- L72: mathematics
+- L72: impossible friendship
+- L78: 
+- L99: mathematical consciousness
+- L99: mathematical mind
+- L99: mathematical consciousness
+- L111: currents
+- L111: temperature differentials
+- L111: pressure gradients
+- L111: subtler forces
+- L111: mathematical mind
+- L113: mental silence
+- L113: mathematics-mind
+- L113: connect
+- L127: ice
+- L129: beauty
+- L129: efficiency
+- L131: ice
+- L139: beauty
+- L139: efficiency
+- L141: cave walls
+- L141: ice formations
+- L143: ice formations
+- L147: 
+- L168: communication
+- L176: cave
+- L176: architecture
+- L176: organism
+- L176: living space
+- L176: needs
+- L176: crystalline identity
+- L176: ice
+- L176: temperature
+- L176: melting
+- L176: illumination
+- L176: external energy sources
+- L176: acoustic properties
+- L176: communication
+- L176: vast distances
+- L176: harmonic resonance
+- L178: cave
+- L178: architecture
+- L178: organism
+- L178: living space
+- L178: needs
+- L178: crystalline identity
+- L178: ice
+- L178: temperature
+- L178: melting
+- L178: illumination
+- L178: external energy sources
+- L178: acoustic properties
+- L178: communication
+- L178: vast distances
+- L178: harmonic resonance
+- L190: 
+- L207: cave wall
+- L209: ice formations
+- L213: ice formations
+- L217: ice
+- L217: stone
+- L217: air
+- L221: cave
+- L221: ice formations
+- L229: cave
+- L231: cave
+- L233: cave
+- L235: cave
+- L235: impossible refuge
+- L237: 
+- L260: frozen wasteland
+- L260: thermal systems
+- L270: refuge
+- L272: refuge
+- L280: teacher
+- L317: consciousness
+- L319: mystery
+- L319: calculation
+- L319: creativity
+- L319: survival
+- L319: transformation
+- L329: 
+- L331: transformation

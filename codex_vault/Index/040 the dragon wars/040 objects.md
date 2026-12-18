@@ -1,0 +1,399 @@
+---
+chapter_number: '040'
+chapter: light_resonance_and_the_function/the_dragon_wars
+index_kind: objects
+source: book_07_light_resonance_and_the_function/040_the_dragon_wars.md
+source_sha256: 805ae68d3594e2f9091d3a549ab481535b35c160c1e896f4f58f3b9a0e94e26a
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · light_resonance_and_the_function/the_dragon_wars
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Geralt** ×35 (lines 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 46, 48, 50) [capitalised mid-sentence, also a Codex name: character Geralt]: light_resonance_and_the_function/the_dragon_wars#w6822, light_resonance_and_the_function/the_dragon_wars#w6822occ2, light_resonance_and_the_function/the_dragon_wars#w6822occ3, light_resonance_and_the_function/the_dragon_wars#w6822occ4, light_resonance_and_the_function/the_dragon_wars#w6822occ5, light_resonance_and_the_function/the_dragon_wars#w6822occ6 …
+- **plunged** ×3 (lines 4, 10, 50): light_resonance_and_the_function/the_dragon_wars#w1066, light_resonance_and_the_function/the_dragon_wars#w1066occ2, light_resonance_and_the_function/the_dragon_wars#w1066occ3
+- **root-mass** ×2 (lines 4, 10): light_resonance_and_the_function/the_dragon_wars#w2648, light_resonance_and_the_function/the_dragon_wars#w2648occ3
+- **Zaron** ×7 (lines 4, 6, 10, 16, 20, 30) [capitalised mid-sentence, also a Codex name: character Zaron]: light_resonance_and_the_function/the_dragon_wars#w8917, light_resonance_and_the_function/the_dragon_wars#w8917occ2, light_resonance_and_the_function/the_dragon_wars#w8917occ3, light_resonance_and_the_function/the_dragon_wars#w8917occ4, light_resonance_and_the_function/the_dragon_wars#w8917occ5, light_resonance_and_the_function/the_dragon_wars#w8917occ6 …
+- **surged** ×4 (lines 4, 18, 24, 48): light_resonance_and_the_function/the_dragon_wars#w6938, light_resonance_and_the_function/the_dragon_wars#w6938occ2, light_resonance_and_the_function/the_dragon_wars#w6938occ3, light_resonance_and_the_function/the_dragon_wars#w6938occ4
+- **flared** ×9 (lines 4, 10, 18, 24, 30, 32, 36, 52): light_resonance_and_the_function/the_dragon_wars#w5076, light_resonance_and_the_function/the_dragon_wars#w5076occ2, light_resonance_and_the_function/the_dragon_wars#w5076occ3, light_resonance_and_the_function/the_dragon_wars#w5076occ4, light_resonance_and_the_function/the_dragon_wars#w5076occ5, light_resonance_and_the_function/the_dragon_wars#w5076occ6 …
+- **gauntlet** ×6 (lines 4, 14, 24, 48, 50, 52): light_resonance_and_the_function/the_dragon_wars#w9843, light_resonance_and_the_function/the_dragon_wars#w9843occ2, light_resonance_and_the_function/the_dragon_wars#w9843occ3, light_resonance_and_the_function/the_dragon_wars#w9843occ4, light_resonance_and_the_function/the_dragon_wars#w9843occ5, light_resonance_and_the_function/the_dragon_wars#w9843occ6
+- **Luminaire** ×4 (lines 4, 6, 10) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w11797, light_resonance_and_the_function/the_dragon_wars#w11797occ2, light_resonance_and_the_function/the_dragon_wars#w11797occ3, light_resonance_and_the_function/the_dragon_wars#w11797occ4
+- **Mika** ×10 (lines 4, 6, 8, 12, 14, 16, 20, 26, 48, 50) [capitalised mid-sentence, also a Codex name: character Mika]: light_resonance_and_the_function/the_dragon_wars#w7362, light_resonance_and_the_function/the_dragon_wars#w7362occ2, light_resonance_and_the_function/the_dragon_wars#w7362occ3, light_resonance_and_the_function/the_dragon_wars#w7362occ4, light_resonance_and_the_function/the_dragon_wars#w7362occ5, light_resonance_and_the_function/the_dragon_wars#w7362occ6 …
+- **Oreck** ×12 (lines 4, 6, 10, 12, 16, 18, 20, 22, 26, 30, 48, 50) [capitalised mid-sentence, also a Codex name: character Oreck]: light_resonance_and_the_function/the_dragon_wars#w8879, light_resonance_and_the_function/the_dragon_wars#w8879occ2, light_resonance_and_the_function/the_dragon_wars#w8879occ3, light_resonance_and_the_function/the_dragon_wars#w8879occ4, light_resonance_and_the_function/the_dragon_wars#w8879occ5, light_resonance_and_the_function/the_dragon_wars#w8879occ6 …
+- **Lyra** ×11 (lines 4, 6, 8, 12, 14, 18, 22, 24, 26, 30, 32) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w10622, light_resonance_and_the_function/the_dragon_wars#w10622occ2, light_resonance_and_the_function/the_dragon_wars#w10622occ3, light_resonance_and_the_function/the_dragon_wars#w10622occ4, light_resonance_and_the_function/the_dragon_wars#w10622occ5, light_resonance_and_the_function/the_dragon_wars#w10622occ6 …
+- **shrieked** ×3 (lines 4, 30, 52) [emphasis]: light_resonance_and_the_function/the_dragon_wars#w11003, light_resonance_and_the_function/the_dragon_wars#w11003occ2, light_resonance_and_the_function/the_dragon_wars#w11003occ3
+- **Legionnaires** ×10 (lines 6, 12, 14, 18, 20, 28, 30, 32, 44, 48) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12416, light_resonance_and_the_function/the_dragon_wars#w12416occ2, light_resonance_and_the_function/the_dragon_wars#w12416occ3, light_resonance_and_the_function/the_dragon_wars#w12416occ4, light_resonance_and_the_function/the_dragon_wars#w12416occ5, light_resonance_and_the_function/the_dragon_wars#w12416occ6 …
+- **outward** ×2 (lines 6, 52): light_resonance_and_the_function/the_dragon_wars#w589, light_resonance_and_the_function/the_dragon_wars#w589occ2
+- **rig** ×4 (lines 6, 12, 26, 50): light_resonance_and_the_function/the_dragon_wars#w12738, light_resonance_and_the_function/the_dragon_wars#w12738occ2, light_resonance_and_the_function/the_dragon_wars#w12738occ3, light_resonance_and_the_function/the_dragon_wars#w12738occ4
+- **diagnostics** ×2 (lines 6, 50): light_resonance_and_the_function/the_dragon_wars#w12753, light_resonance_and_the_function/the_dragon_wars#w12753occ2
+- **resonance** ×8 (lines 6, 10, 14, 22, 24, 34, 48, 52): light_resonance_and_the_function/the_dragon_wars#w496, light_resonance_and_the_function/the_dragon_wars#w496occ2, light_resonance_and_the_function/the_dragon_wars#w496occ3, light_resonance_and_the_function/the_dragon_wars#w496occ4, light_resonance_and_the_function/the_dragon_wars#w496occ5, light_resonance_and_the_function/the_dragon_wars#w496occ6 …
+- **Above** ×6 (lines 6, 10, 16, 26, 30, 52): light_resonance_and_the_function/the_dragon_wars#w8001, light_resonance_and_the_function/the_dragon_wars#w8001occ2, light_resonance_and_the_function/the_dragon_wars#w8001occ3, light_resonance_and_the_function/the_dragon_wars#w8001occ4, light_resonance_and_the_function/the_dragon_wars#w8001occ5, light_resonance_and_the_function/the_dragon_wars#w8001occ6
+- **chroniton crystals** ×1 (lines 6): light_resonance_and_the_function/the_dragon_wars#w10964
+- **Torren** ×3 (lines 6, 18, 24) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12577, light_resonance_and_the_function/the_dragon_wars#w12577occ2, light_resonance_and_the_function/the_dragon_wars#w12577occ3
+- **petrified root-island** ×1 (lines 6): light_resonance_and_the_function/the_dragon_wars#w11746
+- **Halvar** ×11 (lines 6, 12, 14, 18, 20, 24, 28, 32, 42, 48, 50) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12427, light_resonance_and_the_function/the_dragon_wars#w12427occ2, light_resonance_and_the_function/the_dragon_wars#w12427occ3, light_resonance_and_the_function/the_dragon_wars#w12427occ4, light_resonance_and_the_function/the_dragon_wars#w12427occ5, light_resonance_and_the_function/the_dragon_wars#w12427occ6 …
+- **stood** ×5 (lines 6, 12, 22, 32, 42): light_resonance_and_the_function/the_dragon_wars#w464, light_resonance_and_the_function/the_dragon_wars#w464occ2, light_resonance_and_the_function/the_dragon_wars#w464occ3, light_resonance_and_the_function/the_dragon_wars#w464occ4, light_resonance_and_the_function/the_dragon_wars#w464occ5
+- **blade** ×8 (lines 6, 18, 20, 22, 24, 28, 48, 50): light_resonance_and_the_function/the_dragon_wars#w4553, light_resonance_and_the_function/the_dragon_wars#w4553occ2, light_resonance_and_the_function/the_dragon_wars#w4553occ3, light_resonance_and_the_function/the_dragon_wars#w4553occ4, light_resonance_and_the_function/the_dragon_wars#w4553occ5, light_resonance_and_the_function/the_dragon_wars#w4553occ6 …
+- **questing tendril** ×1 (lines 6): light_resonance_and_the_function/the_dragon_wars#w12990
+- **agony** ×5 (lines 6, 10, 24, 34, 50): light_resonance_and_the_function/the_dragon_wars#w4850, light_resonance_and_the_function/the_dragon_wars#w4850occ2, light_resonance_and_the_function/the_dragon_wars#w4850occ3, light_resonance_and_the_function/the_dragon_wars#w4850occ4, light_resonance_and_the_function/the_dragon_wars#w4850occ5
+- **shadow** ×5 (lines 6, 8, 20, 34, 44): light_resonance_and_the_function/the_dragon_wars#w799, light_resonance_and_the_function/the_dragon_wars#w799occ2, light_resonance_and_the_function/the_dragon_wars#w799occ3, light_resonance_and_the_function/the_dragon_wars#w799occ4, light_resonance_and_the_function/the_dragon_wars#w799occ5
+- **fingers** ×2 (lines 8, 42): light_resonance_and_the_function/the_dragon_wars#w1757, light_resonance_and_the_function/the_dragon_wars#w1757occ2
+- **Medicae Rig** ×1 (lines 8) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12729
+- **Luminara** ×12 (lines 8, 10, 12, 14, 16, 20, 24, 26, 32) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12253, light_resonance_and_the_function/the_dragon_wars#w12253occ2, light_resonance_and_the_function/the_dragon_wars#w12253occ3, light_resonance_and_the_function/the_dragon_wars#w12253occ4, light_resonance_and_the_function/the_dragon_wars#w12253occ5, light_resonance_and_the_function/the_dragon_wars#w12253occ6 …
+- **dragonmail** ×3 (lines 8, 20, 38): light_resonance_and_the_function/the_dragon_wars#w8801, light_resonance_and_the_function/the_dragon_wars#w8801occ2, light_resonance_and_the_function/the_dragon_wars#w8801occ3
+- **became** ×3 (lines 8, 40, 50): light_resonance_and_the_function/the_dragon_wars#w329, light_resonance_and_the_function/the_dragon_wars#w329occ2, light_resonance_and_the_function/the_dragon_wars#w329occ3
+- **breath** ×2 (lines 8, 48): light_resonance_and_the_function/the_dragon_wars#w2163, light_resonance_and_the_function/the_dragon_wars#w2163occ2
+- **dragons** ×3 (lines 10, 30, 34) [variant of Dragons]: light_resonance_and_the_function/the_dragon_wars#w12998, light_resonance_and_the_function/the_dragon_wars#w12998occ2, light_resonance_and_the_function/the_dragon_wars#w12998occ3
+- **chroniton arrow** ×1 (lines 10): light_resonance_and_the_function/the_dragon_wars#w10964occ2
+- **arrow** ×4 (lines 10, 20, 22, 30): light_resonance_and_the_function/the_dragon_wars#w12112, light_resonance_and_the_function/the_dragon_wars#w12112occ2, light_resonance_and_the_function/the_dragon_wars#w12112occ3, light_resonance_and_the_function/the_dragon_wars#w12112occ4
+- **exploded** ×2 (lines 10, 52): light_resonance_and_the_function/the_dragon_wars#w2498, light_resonance_and_the_function/the_dragon_wars#w2498occ2
+- **white** ×3 (lines 10, 18, 40): light_resonance_and_the_function/the_dragon_wars#w2131, light_resonance_and_the_function/the_dragon_wars#w2131occ2, light_resonance_and_the_function/the_dragon_wars#w2131occ3
+- **void** ×6 (lines 10, 20, 26, 30, 34, 40) [variant of Void]: light_resonance_and_the_function/the_dragon_wars#w1123, light_resonance_and_the_function/the_dragon_wars#w1123occ2, light_resonance_and_the_function/the_dragon_wars#w1123occ3, light_resonance_and_the_function/the_dragon_wars#w1123occ4, light_resonance_and_the_function/the_dragon_wars#w1123occ5, light_resonance_and_the_function/the_dragon_wars#w1123occ7
+- **spire** ×12 (lines 10, 14, 16, 18, 22, 26, 32, 48): light_resonance_and_the_function/the_dragon_wars#w4655, light_resonance_and_the_function/the_dragon_wars#w4655occ2, light_resonance_and_the_function/the_dragon_wars#w4655occ3, light_resonance_and_the_function/the_dragon_wars#w4655occ4, light_resonance_and_the_function/the_dragon_wars#w4655occ5, light_resonance_and_the_function/the_dragon_wars#w4655occ6 …
+- **scales** ×7 (lines 10, 20, 28, 34, 38) [variant of Scales]: light_resonance_and_the_function/the_dragon_wars#w3225, light_resonance_and_the_function/the_dragon_wars#w3225occ2, light_resonance_and_the_function/the_dragon_wars#w3225occ3, light_resonance_and_the_function/the_dragon_wars#w3225occ4, light_resonance_and_the_function/the_dragon_wars#w3225occ5, light_resonance_and_the_function/the_dragon_wars#w3225occ6 …
+- **burned** ×2 (lines 10, 46): light_resonance_and_the_function/the_dragon_wars#w4571, light_resonance_and_the_function/the_dragon_wars#w4571occ2
+- **roared** ×7 (lines 10, 18, 24, 26, 32, 48, 50): light_resonance_and_the_function/the_dragon_wars#w6075, light_resonance_and_the_function/the_dragon_wars#w6075occ2, light_resonance_and_the_function/the_dragon_wars#w6075occ3, light_resonance_and_the_function/the_dragon_wars#w6075occ4, light_resonance_and_the_function/the_dragon_wars#w6075occ5, light_resonance_and_the_function/the_dragon_wars#w6075occ6 …
+- **dissolved** ×6 (lines 10, 20, 30, 32, 52): light_resonance_and_the_function/the_dragon_wars#w5127, light_resonance_and_the_function/the_dragon_wars#w5127occ2, light_resonance_and_the_function/the_dragon_wars#w5127occ3, light_resonance_and_the_function/the_dragon_wars#w5127occ4, light_resonance_and_the_function/the_dragon_wars#w5127occ5, light_resonance_and_the_function/the_dragon_wars#w5127occ6
+- **Earth** ×4 (lines 10, 16, 22, 52) [capitalised mid-sentence, also a Codex name: location Earth]: light_resonance_and_the_function/the_dragon_wars#w116, light_resonance_and_the_function/the_dragon_wars#w116occ2, light_resonance_and_the_function/the_dragon_wars#w116occ3, light_resonance_and_the_function/the_dragon_wars#w116occ5
+- **gold** ×6 (lines 10, 16, 26, 28, 40, 52): light_resonance_and_the_function/the_dragon_wars#w7454, light_resonance_and_the_function/the_dragon_wars#w7454occ2, light_resonance_and_the_function/the_dragon_wars#w7454occ3, light_resonance_and_the_function/the_dragon_wars#w7454occ4, light_resonance_and_the_function/the_dragon_wars#w7454occ5, light_resonance_and_the_function/the_dragon_wars#w7454occ6
+- **Silence** ×5 (lines 12, 22, 28, 48, 52) [variant of silence]: light_resonance_and_the_function/the_dragon_wars#w663, light_resonance_and_the_function/the_dragon_wars#w663occ2, light_resonance_and_the_function/the_dragon_wars#w663occ3, light_resonance_and_the_function/the_dragon_wars#w663occ4, light_resonance_and_the_function/the_dragon_wars#w663occ5
+- **obsidian glass** ×2 (lines 12, 32): light_resonance_and_the_function/the_dragon_wars#w4603, light_resonance_and_the_function/the_dragon_wars#w4603occ3
+- **liquid** ×1 (lines 12): light_resonance_and_the_function/the_dragon_wars#w33
+- **decay** ×6 (lines 12, 24, 32, 50): light_resonance_and_the_function/the_dragon_wars#w11129, light_resonance_and_the_function/the_dragon_wars#w11129occ2, light_resonance_and_the_function/the_dragon_wars#w11129occ3, light_resonance_and_the_function/the_dragon_wars#w11129occ4, light_resonance_and_the_function/the_dragon_wars#w11129occ5, light_resonance_and_the_function/the_dragon_wars#w11129occ6
+- **Mars** ×7 (lines 12, 14, 16, 20, 26, 32, 52) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13002, light_resonance_and_the_function/the_dragon_wars#w13002occ2, light_resonance_and_the_function/the_dragon_wars#w13002occ3, light_resonance_and_the_function/the_dragon_wars#w13002occ4, light_resonance_and_the_function/the_dragon_wars#w13002occ6, light_resonance_and_the_function/the_dragon_wars#w13002occ7 …
+- **Dragon Nebula** ×6 (lines 12, 16, 26, 32, 46, 52) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w4535occ2, light_resonance_and_the_function/the_dragon_wars#w4535occ4, light_resonance_and_the_function/the_dragon_wars#w4535occ5, light_resonance_and_the_function/the_dragon_wars#w4535occ6, light_resonance_and_the_function/the_dragon_wars#w4535occ7, light_resonance_and_the_function/the_dragon_wars#w4535occ8
+- **fractal patterns** ×1 (lines 14): light_resonance_and_the_function/the_dragon_wars#w13006
+- **sand** ×5 (lines 14, 18, 26, 44, 50): light_resonance_and_the_function/the_dragon_wars#w1312, light_resonance_and_the_function/the_dragon_wars#w1312occ2, light_resonance_and_the_function/the_dragon_wars#w1312occ3, light_resonance_and_the_function/the_dragon_wars#w1312occ4, light_resonance_and_the_function/the_dragon_wars#w1312occ5
+- **chroniton** ×2 (lines 14, 50): light_resonance_and_the_function/the_dragon_wars#w10964occ3, light_resonance_and_the_function/the_dragon_wars#w10964occ8
+- **cleaver** ×1 (lines 16): light_resonance_and_the_function/the_dragon_wars#w12374
+- **shimmered** ×4 (lines 16, 20, 26, 52): light_resonance_and_the_function/the_dragon_wars#w3284, light_resonance_and_the_function/the_dragon_wars#w3284occ2, light_resonance_and_the_function/the_dragon_wars#w3284occ3, light_resonance_and_the_function/the_dragon_wars#w3284occ4
+- **lance** ×4 (lines 16, 20, 24, 32): light_resonance_and_the_function/the_dragon_wars#w12600, light_resonance_and_the_function/the_dragon_wars#w12600occ2, light_resonance_and_the_function/the_dragon_wars#w12600occ3, light_resonance_and_the_function/the_dragon_wars#w12600occ4
+- **Five hundred souls** ×2 (lines 16, 50): light_resonance_and_the_function/the_dragon_wars#w2023, light_resonance_and_the_function/the_dragon_wars#w2023occ3
+- **Judgment** ×2 (lines 16, 46): light_resonance_and_the_function/the_dragon_wars#w7296, light_resonance_and_the_function/the_dragon_wars#w7296occ2
+- **bio-scanner** ×1 (lines 18): light_resonance_and_the_function/the_dragon_wars#w3034
+- **scanner** ×3 (lines 18, 22, 30): light_resonance_and_the_function/the_dragon_wars#w12575, light_resonance_and_the_function/the_dragon_wars#w12575occ2, light_resonance_and_the_function/the_dragon_wars#w12575occ3
+- **crimson** ×4 (lines 18, 20, 28, 38): light_resonance_and_the_function/the_dragon_wars#w7797, light_resonance_and_the_function/the_dragon_wars#w7797occ2, light_resonance_and_the_function/the_dragon_wars#w7797occ3, light_resonance_and_the_function/the_dragon_wars#w7797occ4
+- **Silver light** ×2 (lines 18, 52): light_resonance_and_the_function/the_dragon_wars#w13011, light_resonance_and_the_function/the_dragon_wars#w13011occ2
+- **sigil** ×3 (lines 18, 20, 48): light_resonance_and_the_function/the_dragon_wars#w9241, light_resonance_and_the_function/the_dragon_wars#w9241occ2, light_resonance_and_the_function/the_dragon_wars#w9241occ3
+- **Formation Rho** ×1 (lines 18): light_resonance_and_the_function/the_dragon_wars#w13012
+- **chroniton arrows** ×1 (lines 18): light_resonance_and_the_function/the_dragon_wars#w10964occ4
+- **arrows** ×2 (lines 18, 48) [variant of Arrows]: light_resonance_and_the_function/the_dragon_wars#w12134, light_resonance_and_the_function/the_dragon_wars#w12134occ2
+- **bandage** ×1 (lines 18): light_resonance_and_the_function/the_dragon_wars#w13014
+- **shield** ×2 (lines 20, 24): light_resonance_and_the_function/the_dragon_wars#w3634, light_resonance_and_the_function/the_dragon_wars#w3634occ2
+- **Void** ×2 (lines 20, 34) [variant of void]: light_resonance_and_the_function/the_dragon_wars#w5570, light_resonance_and_the_function/the_dragon_wars#w5570occ3
+- **Keeper** ×3 (lines 20, 24, 50) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w1052, light_resonance_and_the_function/the_dragon_wars#w1052occ2, light_resonance_and_the_function/the_dragon_wars#w1052occ3
+- **azure scales** ×2 (lines 20, 38): light_resonance_and_the_function/the_dragon_wars#w12684occ2, light_resonance_and_the_function/the_dragon_wars#w12684occ3
+- **silence** ×3 (lines 20, 34, 38) [variant of Silence]: light_resonance_and_the_function/the_dragon_wars#w665, light_resonance_and_the_function/the_dragon_wars#w665occ2, light_resonance_and_the_function/the_dragon_wars#w665occ3
+- **Bone** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w13025
+- **regolith** ×2 (lines 22, 28): light_resonance_and_the_function/the_dragon_wars#w13027, light_resonance_and_the_function/the_dragon_wars#w13027occ2
+- **Mars spire** ×1 (lines 22) [variant of Mars Spire]: light_resonance_and_the_function/the_dragon_wars#w13002occ5
+- **violet corruption** ×2 (lines 22, 48): light_resonance_and_the_function/the_dragon_wars#w7233, light_resonance_and_the_function/the_dragon_wars#w7233occ4
+- **silver gateway** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w7438occ3
+- **shambling forms** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w13028
+- **dust-devils** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w2508
+- **Luminara’s light** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w12253occ8
+- **Corruption** ×2 (lines 22, 52): light_resonance_and_the_function/the_dragon_wars#w13032, light_resonance_and_the_function/the_dragon_wars#w13032occ2
+- **sword** ×1 (lines 22): light_resonance_and_the_function/the_dragon_wars#w11229
+- **Dragonfire** ×2 (lines 22, 32) [variant of dragonfire]: light_resonance_and_the_function/the_dragon_wars#w13033, light_resonance_and_the_function/the_dragon_wars#w13033occ2
+- **Luminara’s consciousness** ×1 (lines 24): light_resonance_and_the_function/the_dragon_wars#w12253occ9
+- **Earth Prime Resonance Keeper** ×1 (lines 24) [emphasis]: light_resonance_and_the_function/the_dragon_wars#w116occ4
+- **Mika’s lance** ×2 (lines 24, 32): light_resonance_and_the_function/the_dragon_wars#w7362occ8, light_resonance_and_the_function/the_dragon_wars#w7362occ10
+- **construct** ×1 (lines 24): light_resonance_and_the_function/the_dragon_wars#w8978
+- **Chroniton decay** ×1 (lines 24): light_resonance_and_the_function/the_dragon_wars#w11004occ4
+- **spire’s corruption** ×2 (lines 24, 34): light_resonance_and_the_function/the_dragon_wars#w4655occ8, light_resonance_and_the_function/the_dragon_wars#w4655occ13
+- **Zaron’s resonance** ×1 (lines 24): light_resonance_and_the_function/the_dragon_wars#w8917occ7
+- **violet decay** ×2 (lines 24, 50): light_resonance_and_the_function/the_dragon_wars#w7233occ2, light_resonance_and_the_function/the_dragon_wars#w7233occ5
+- **seared** ×2 (lines 24, 50): light_resonance_and_the_function/the_dragon_wars#w7264, light_resonance_and_the_function/the_dragon_wars#w7264occ2
+- **nerves** ×2 (lines 24, 50): light_resonance_and_the_function/the_dragon_wars#w13037, light_resonance_and_the_function/the_dragon_wars#w13037occ2
+- **Aelxion** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w13038
+- **Draconic Warden of Breach** ×1 (lines 26) [emphasis]: light_resonance_and_the_function/the_dragon_wars#w8924
+- **Geralt’s key** ×2 (lines 26, 34): light_resonance_and_the_function/the_dragon_wars#w6822occ21, light_resonance_and_the_function/the_dragon_wars#w6822occ29
+- **Chroniton lattice** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w11004occ5
+- **lattice** ×2 (lines 26, 50): light_resonance_and_the_function/the_dragon_wars#w406, light_resonance_and_the_function/the_dragon_wars#w406occ2
+- **Sector Gamma pattern** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w12568
+- **Arrows** ×1 (lines 26) [variant of arrows]: light_resonance_and_the_function/the_dragon_wars#w13040
+- **containment field** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w3056
+- **faltered** ×3 (lines 26, 32, 52): light_resonance_and_the_function/the_dragon_wars#w4592, light_resonance_and_the_function/the_dragon_wars#w4592occ2, light_resonance_and_the_function/the_dragon_wars#w4592occ3
+- **Resonance override** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w6556occ3
+- **anchor** ×2 (lines 26, 50): light_resonance_and_the_function/the_dragon_wars#w278, light_resonance_and_the_function/the_dragon_wars#w278occ2
+- **Pure** ×2 (lines 26, 50): light_resonance_and_the_function/the_dragon_wars#w2269, light_resonance_and_the_function/the_dragon_wars#w2269occ2
+- **shadows** ×2 (lines 26, 44): light_resonance_and_the_function/the_dragon_wars#w2068, light_resonance_and_the_function/the_dragon_wars#w2068occ2
+- **fracture** ×7 (lines 26, 32, 34, 48, 50, 52): light_resonance_and_the_function/the_dragon_wars#w4355, light_resonance_and_the_function/the_dragon_wars#w4355occ2, light_resonance_and_the_function/the_dragon_wars#w4355occ3, light_resonance_and_the_function/the_dragon_wars#w4355occ4, light_resonance_and_the_function/the_dragon_wars#w4355occ5, light_resonance_and_the_function/the_dragon_wars#w4355occ6 …
+- **core nexus** ×2 (lines 26, 50): light_resonance_and_the_function/the_dragon_wars#w104occ3, light_resonance_and_the_function/the_dragon_wars#w104occ4
+- **Nyxthoria** ×1 (lines 26) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13043
+- **Void flames** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w5570occ2
+- **Keepers** ×1 (lines 26): light_resonance_and_the_function/the_dragon_wars#w46
+- **Anchors** ×2 (lines 26, 48): light_resonance_and_the_function/the_dragon_wars#w13045, light_resonance_and_the_function/the_dragon_wars#w13045occ2
+- **sky** ×3 (lines 28, 30, 48): light_resonance_and_the_function/the_dragon_wars#w445, light_resonance_and_the_function/the_dragon_wars#w445occ2, light_resonance_and_the_function/the_dragon_wars#w445occ3
+- **Martian stars** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w13030occ2
+- **stars** ×3 (lines 28, 30, 40): light_resonance_and_the_function/the_dragon_wars#w1133, light_resonance_and_the_function/the_dragon_wars#w1133occ2, light_resonance_and_the_function/the_dragon_wars#w1133occ3
+- **living eclipses** ×1 (lines 28) [emphasis]: light_resonance_and_the_function/the_dragon_wars#w470
+- **Wings** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w4741
+- **Deimos** ×1 (lines 28) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13049
+- **Scales** ×1 (lines 28) [variant of scales]: light_resonance_and_the_function/the_dragon_wars#w7257
+- **Phobos** ×1 (lines 28) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13050
+- **Vaelros** ×2 (lines 28, 34) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13052, light_resonance_and_the_function/the_dragon_wars#w13052occ2
+- **VALDRASIL units** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w13055
+- **Serpentine forms** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w13056
+- **crystalline matter** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w36occ2
+- **emerald energy** ×1 (lines 28): light_resonance_and_the_function/the_dragon_wars#w12340occ2
+- **VALDRASIL** ×7 (lines 28, 30, 32, 34, 40) [all caps]: light_resonance_and_the_function/the_dragon_wars#w13055occ2, light_resonance_and_the_function/the_dragon_wars#w13055occ3, light_resonance_and_the_function/the_dragon_wars#w13055occ4, light_resonance_and_the_function/the_dragon_wars#w13055occ5, light_resonance_and_the_function/the_dragon_wars#w13055occ6, light_resonance_and_the_function/the_dragon_wars#w13055occ8 …
+- **bronze dragon** ×2 (lines 28, 46): light_resonance_and_the_function/the_dragon_wars#w9135, light_resonance_and_the_function/the_dragon_wars#w9135occ2
+- **battle** ×3 (lines 28, 48, 52): light_resonance_and_the_function/the_dragon_wars#w5483, light_resonance_and_the_function/the_dragon_wars#w5483occ2, light_resonance_and_the_function/the_dragon_wars#w5483occ3
+- **Entropy beams** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w13060
+- **chroniton-sight** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w10964occ5
+- **Resonance collapse** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w6556occ4
+- **plasma** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w10801
+- **solar prominences** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w3083
+- **Anunnaki dreadnoughts** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w2976occ4
+- **Metal** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w8573
+- **nebulae** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w13073
+- **Temporal weapons** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w6535
+- **probability cascades** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w85
+- **singularities** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w13077
+- **Bio-electric pulses** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w12752
+- **green and violet lightning** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w1119occ2
+- **lightning** ×3 (lines 30, 32, 38) [variant of Lightning]: light_resonance_and_the_function/the_dragon_wars#w6078, light_resonance_and_the_function/the_dragon_wars#w6078occ2, light_resonance_and_the_function/the_dragon_wars#w6078occ3
+- **neon auroras** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w13079
+- **detonations** ×1 (lines 30): light_resonance_and_the_function/the_dragon_wars#w13081
+- **cosmic ballet** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w58
+- **army** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w4580
+- **Legion** ×3 (lines 32, 50, 52) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/the_dragon_wars#w10923, light_resonance_and_the_function/the_dragon_wars#w10923occ2, light_resonance_and_the_function/the_dragon_wars#w10923occ3
+- **chroniton signatures** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w10964occ6
+- **Shields** ×2 (lines 32): light_resonance_and_the_function/the_dragon_wars#w12784, light_resonance_and_the_function/the_dragon_wars#w12784occ2
+- **Rho formation** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w13013occ2
+- **bio-electric maw** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w3034occ2
+- **green lightning** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w1119occ3
+- **entropy shrapnel** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w5515
+- **men** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w7768
+- **terror** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w1520
+- **T’Zurakai** ×1 (lines 32) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w12628
+- **sapphire gaze** ×1 (lines 32): light_resonance_and_the_function/the_dragon_wars#w12341
+- **serpentine shadow** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w5615
+- **wyrm** ×3 (lines 34, 38): light_resonance_and_the_function/the_dragon_wars#w13091, light_resonance_and_the_function/the_dragon_wars#w13091occ2, light_resonance_and_the_function/the_dragon_wars#w13091occ3
+- **Starlit scars** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w13092
+- **anti-light scales** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w11760
+- **VALDRASIL’s discord** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w13055occ7
+- **Dragons** ×1 (lines 34) [variant of dragons]: light_resonance_and_the_function/the_dragon_wars#w4725
+- **Dread** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w13096
+- **Luminara’s agony** ×1 (lines 34): light_resonance_and_the_function/the_dragon_wars#w12253occ15
+- **Death** ×2 (lines 36, 44): light_resonance_and_the_function/the_dragon_wars#w5161, light_resonance_and_the_function/the_dragon_wars#w5161occ2
+- **spark** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w4623
+- **cosmic fire** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w58occ2
+- **Elemental** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w13097
+- **Earthborn** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w13098
+- **swirling dust** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w6856
+- **pinprick** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w13099
+- **gods** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w3287
+- **wyrms** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w13100
+- **four figures** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w296
+- **Youthful faces** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w13102
+- **Recognition** ×2 (lines 36, 46) [variant of recognition]: light_resonance_and_the_function/the_dragon_wars#w2179, light_resonance_and_the_function/the_dragon_wars#w2179occ2
+- **Geralt’s chest** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w6822occ31
+- **impossible recognition** ×1 (lines 36): light_resonance_and_the_function/the_dragon_wars#w802occ3
+- **recognition** ×1 (lines 36) [variant of Recognition]: light_resonance_and_the_function/the_dragon_wars#w89
+- **primal lightning** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w6939
+- **Eyes** ×2 (lines 38, 42): light_resonance_and_the_function/the_dragon_wars#w9882, light_resonance_and_the_function/the_dragon_wars#w9882occ2
+- **fist** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w623
+- **void-wyrm** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w1123occ6
+- **snout** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w7263
+- **shockwave** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w9911
+- **Molecular bonds** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w13106
+- **Lightning** ×1 (lines 38) [variant of lightning]: light_resonance_and_the_function/the_dragon_wars#w13107
+- **anti-scales** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w11760occ2
+- **Stunned** ×1 (lines 38): light_resonance_and_the_function/the_dragon_wars#w13108
+- **Robes** ×1 (lines 40) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w9496
+- **solar fusion** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w3083occ2
+- **amber** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w7781
+- **mage’s garb** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w7414
+- **Battle-raiment** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w5563
+- **feather** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w12449
+- **incandescent** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w12345
+- **spun free** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w1901
+- **phased VALDRASIL constructs** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w11741occ4
+- **smoke** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w7928
+- **touch** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w597
+- **silent supernovas** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w2944occ3
+- **cores** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w12473
+- **Dissolution** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w13112
+- **celebration** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w2873
+- **wept light** ×1 (lines 40): light_resonance_and_the_function/the_dragon_wars#w7370
+- **Royalty** ×1 (lines 42) [capitalised mid-sentence]: light_resonance_and_the_function/the_dragon_wars#w13113
+- **Armored** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w13114
+- **twilight silk** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w7891
+- **starlight plate** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w2749occ3
+- **closed** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w5535
+- **Head** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w1184
+- **tilted** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w2169
+- **danced** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w5920
+- **empty air** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w6677
+- **spacetime** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w13116
+- **thread** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w10727
+- **VALDRASIL phantoms** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w13055occ10
+- **ceased existing** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w2942
+- **Unmade** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w10311
+- **destroyed** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w1892
+- **Erased** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w10281
+- **possibility** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w2419
+- **Absolute war** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w2925
+- **war** ×3 (lines 42, 48): light_resonance_and_the_function/the_dragon_wars#w4695, light_resonance_and_the_function/the_dragon_wars#w4695occ2, light_resonance_and_the_function/the_dragon_wars#w4695occ3
+- **unseen** ×1 (lines 42): light_resonance_and_the_function/the_dragon_wars#w8870
+- **substance** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w1011
+- **Barely visible** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w7927
+- **flicker** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w2252
+- **edge of sight** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w561
+- **obeyed** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w8134
+- **stepped** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w2164
+- **walked** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w886
+- **crystalline soldiers** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w36occ4
+- **crumbled** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w12165
+- **obsidian sand** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w4603occ4
+- **Precision** ×2 (lines 44, 48): light_resonance_and_the_function/the_dragon_wars#w8161, light_resonance_and_the_function/the_dragon_wars#w8161occ2
+- **perfected** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w3224
+- **artistry** ×1 (lines 44): light_resonance_and_the_function/the_dragon_wars#w5696
+- **assault** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w1268
+- **seconds** ×2 (lines 46, 50): light_resonance_and_the_function/the_dragon_wars#w8417, light_resonance_and_the_function/the_dragon_wars#w8417occ2
+- **Immediate threats** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w7842
+- **Annihilated** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w13118
+- **lightning-clad warrior** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w6078occ4
+- **fury incarnate** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w4809occ2
+- **leapt** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w11607
+- **cosmic storm** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w58occ3
+- **echo** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w3708
+- **thunder** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w1231
+- **scent** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w1315
+- **ozone** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w9894
+- **soul** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w4523
+- **Questions** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w11238
+- **dragonfire** ×1 (lines 46) [variant of Dragonfire]: light_resonance_and_the_function/the_dragon_wars#w13119
+- **Ancestors** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w13120
+- **Heirs** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w13121
+- **something** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w128
+- **paused** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w2196
+- **Curiosity** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w2011
+- **sparked** ×1 (lines 46): light_resonance_and_the_function/the_dragon_wars#w10822
+- **pause** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w234
+- **chaos** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w67
+- **Now!** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w729
+- **form** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w25
+- **Time** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w15
+- **Mars Spire** ×2 (lines 48, 52) [capitalised mid-sentence, variant of Mars spire]: light_resonance_and_the_function/the_dragon_wars#w13002occ8, light_resonance_and_the_function/the_dragon_wars#w13002occ9
+- **Luminara’s** ×2 (lines 48, 50): light_resonance_and_the_function/the_dragon_wars#w12253occ16, light_resonance_and_the_function/the_dragon_wars#w12253occ17
+- **harmonic surge** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w112
+- **jagged tear** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w11110
+- **entropy** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w5515occ2
+- **strangers** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w9776
+- **window** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w2983
+- **Luminaire’s** ×2 (lines 48, 50): light_resonance_and_the_function/the_dragon_wars#w11797occ5, light_resonance_and_the_function/the_dragon_wars#w11797occ6
+- **purification** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w5270
+- **chroniton-infused blade** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w10964occ7
+- **fused glass ground** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w4842occ5
+- **Circuits** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w13122
+- **aligned** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w932
+- **dragon-spire sigil** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w9129occ5
+- **green fire** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w1119occ4
+- **dormant pathways** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w7394
+- **shieldbearers** ×2 (lines 48, 50): light_resonance_and_the_function/the_dragon_wars#w13124, light_resonance_and_the_function/the_dragon_wars#w13124occ2
+- **overlapping fields** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w11480occ2
+- **shimmering dome** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w4844occ2
+- **fractured sky** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w2541occ3
+- **surgery** ×1 (lines 48): light_resonance_and_the_function/the_dragon_wars#w13125
+- **beckoned** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w12550
+- **pulsing heart** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w2803occ2
+- **corrupted crystal** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w4792
+- **spire’s base** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w4655occ15
+- **Lyra’s rig** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w10622occ12
+- **Harmonic dissonance** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w6525
+- **peaking** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w13126
+- **threshold** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w2052
+- **eighteen seconds** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w10004
+- **true song** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w923
+- **Golden** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w6917
+- **Desperate** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w3802
+- **release** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1076
+- **Pour it into her!** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w13127
+- **commanded** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1522
+- **channeled** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w961
+- **stability** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w2646
+- **amplified** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w598
+- **fading pulse** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1650occ2
+- **glowed** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1722
+- **white-hot** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w2131occ4
+- **corrupted energy** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w4792occ2
+- **tendrils** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w7987
+- **anchoring** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1275
+- **single instrument** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1201
+- **resonating** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w1442
+- **purpose** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w292
+- **cleanse** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w10069
+- **Free** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w4332
+- **Go home** ×1 (lines 50): light_resonance_and_the_function/the_dragon_wars#w9275
+- **physical sound** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w192
+- **tearing** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w3568
+- **reality** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w62
+- **Violet energy** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w7220occ3
+- **lashed** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w4865
+- **viciously** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w13128
+- **upwards** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w11934
+- **implosion** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w13129
+- **absolute** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w972
+- **blinding gold** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w4848occ3
+- **Luminaire’s song** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w11797occ7
+- **whole** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w2524
+- **triumphant** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w13130
+- **harmonious** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w6688
+- **sealed** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w5138
+- **Gleaming obsidian** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w13131
+- **weeping wounds** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w7063occ5
+- **cosmic battle** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w58occ4
+- **pure resonance** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w39occ2
+- **Martian dunes** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w13030occ3
+- **Geralt’s gauntlet** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w6822occ39
+- **cooled** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w7051
+- **Luminara’s voice** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w12253occ18
+- **Anchor secured. Pathway stabilized.** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w11030occ7
+- **engulfed** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w10987
+- **promise** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w2467
+- **approval** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w4364
+- **awaited** ×1 (lines 52): light_resonance_and_the_function/the_dragon_wars#w3829
+
+## Not found in the cited line (kept for review)
+
+- L16: dragonmail
+- L16: sigil
+- L28: chroniton signatures
+- L28: starlight
+- L28: Anunnaki dreadnoughts
+- L28: metal
+- L28: nebulae
+- L28: temporal weapons
+- L28: probability cascades
+- L28: singularities
+- L28: bio-electric pulses
+- L28: green and violet lightning
+- L28: neon auroras
+- L28: detonations
+- L28: Oreck
+- L32: sky
+- L32: spire’s corruption
+- L38: Death
+- L38: spark
+- L38: cosmic fire
+- L38: elemental
+- L38: Earthborn
+- L38: swirling dust
+- L38: pinprick
+- L38: gods
+- L38: wyrms
+- L38: four figures
+- L38: Youthful faces
+- L38: Recognition
+- L38: Geralt’s chest
+- L38: impossible recognition
+- L42: rewoven
+- L50: severed

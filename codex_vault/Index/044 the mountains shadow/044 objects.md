@@ -1,0 +1,492 @@
+---
+chapter_number: '044'
+chapter: the_vigil_of_the_anchor/the_mountains_shadow
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/044_the_mountains_shadow.md
+source_sha256: 7a35f04046aa83db41e9d309d68e0b9e755b5d14d2479797462687e24d832b3a
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/the_mountains_shadow
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The silence** ×1 (lines 4) [variant of the silence]: the_vigil_of_the_anchor/the_mountains_shadow#w10
+- **the Plains Needle** ×2 (lines 4, 165) [variant of The Plains Needle]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ2, the_vigil_of_the_anchor/the_mountains_shadow#w20occ147
+- **Plains Needle** ×4 (lines 4, 46, 159, 165) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w13762, the_vigil_of_the_anchor/the_mountains_shadow#w13762occ3, the_vigil_of_the_anchor/the_mountains_shadow#w13762occ4, the_vigil_of_the_anchor/the_mountains_shadow#w13762occ5
+- **the quiet** ×3 (lines 4, 131, 135): the_vigil_of_the_anchor/the_mountains_shadow#w20occ3, the_vigil_of_the_anchor/the_mountains_shadow#w20occ111, the_vigil_of_the_anchor/the_mountains_shadow#w20occ118
+- **air** ×9 (lines 4, 52, 101, 157, 189, 195, 275, 293, 297): the_vigil_of_the_anchor/the_mountains_shadow#w1245, the_vigil_of_the_anchor/the_mountains_shadow#w1245occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1245occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1245occ4, the_vigil_of_the_anchor/the_mountains_shadow#w1245occ5, the_vigil_of_the_anchor/the_mountains_shadow#w1245occ6 …
+- **being** ×14 (lines 4, 30, 38, 133, 135, 141, 157, 183, 189, 219, 251, 273, 289, 293): the_vigil_of_the_anchor/the_mountains_shadow#w80, the_vigil_of_the_anchor/the_mountains_shadow#w80occ2, the_vigil_of_the_anchor/the_mountains_shadow#w80occ3, the_vigil_of_the_anchor/the_mountains_shadow#w80occ4, the_vigil_of_the_anchor/the_mountains_shadow#w80occ5, the_vigil_of_the_anchor/the_mountains_shadow#w80occ6 …
+- **the wind** ×5 (lines 4, 133, 201, 243, 263): the_vigil_of_the_anchor/the_mountains_shadow#w20occ7, the_vigil_of_the_anchor/the_mountains_shadow#w20occ112, the_vigil_of_the_anchor/the_mountains_shadow#w20occ183, the_vigil_of_the_anchor/the_mountains_shadow#w20occ222, the_vigil_of_the_anchor/the_mountains_shadow#w20occ241
+- **wind** ×7 (lines 4, 133, 197, 201, 225, 243, 263): the_vigil_of_the_anchor/the_mountains_shadow#w579, the_vigil_of_the_anchor/the_mountains_shadow#w579occ2, the_vigil_of_the_anchor/the_mountains_shadow#w579occ4, the_vigil_of_the_anchor/the_mountains_shadow#w579occ5, the_vigil_of_the_anchor/the_mountains_shadow#w579occ6, the_vigil_of_the_anchor/the_mountains_shadow#w579occ7 …
+- **his eyes** ×7 (lines 6, 10, 50, 103, 231, 263, 297): the_vigil_of_the_anchor/the_mountains_shadow#w136, the_vigil_of_the_anchor/the_mountains_shadow#w136occ4, the_vigil_of_the_anchor/the_mountains_shadow#w136occ13, the_vigil_of_the_anchor/the_mountains_shadow#w136occ16, the_vigil_of_the_anchor/the_mountains_shadow#w136occ38, the_vigil_of_the_anchor/the_mountains_shadow#w136occ43 …
+- **eyes** ×11 (lines 6, 10, 26, 50, 103, 111, 203, 205, 231, 263, 297): the_vigil_of_the_anchor/the_mountains_shadow#w1180, the_vigil_of_the_anchor/the_mountains_shadow#w1180occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1180occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1180occ4, the_vigil_of_the_anchor/the_mountains_shadow#w1180occ5, the_vigil_of_the_anchor/the_mountains_shadow#w1180occ6 …
+- **the Hub Mountains** ×1 (lines 6): the_vigil_of_the_anchor/the_mountains_shadow#w20occ11
+- **Hub** ×12 (lines 6, 50, 72, 74, 155, 195, 213, 215, 237, 269, 279, 283) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w13950, the_vigil_of_the_anchor/the_mountains_shadow#w13950occ2, the_vigil_of_the_anchor/the_mountains_shadow#w13950occ3, the_vigil_of_the_anchor/the_mountains_shadow#w13950occ4, the_vigil_of_the_anchor/the_mountains_shadow#w13950occ6, the_vigil_of_the_anchor/the_mountains_shadow#w13950occ7 …
+- **Zaron** ×26 (lines 6, 12, 22, 26, 30, 34, 36, 48, 50, 56, 60, 64, 78, 82, 101, 111, 125, 129, 137, 157, 181, 203, 205, 209, 265, 285) [capitalised mid-sentence, also a Codex name: character Zaron]: the_vigil_of_the_anchor/the_mountains_shadow#w8917, the_vigil_of_the_anchor/the_mountains_shadow#w8917occ2, the_vigil_of_the_anchor/the_mountains_shadow#w8917occ3, the_vigil_of_the_anchor/the_mountains_shadow#w8917occ4, the_vigil_of_the_anchor/the_mountains_shadow#w8917occ5, the_vigil_of_the_anchor/the_mountains_shadow#w8917occ6 …
+- **The dark** ×1 (lines 8): the_vigil_of_the_anchor/the_mountains_shadow#w10occ3
+- **stone** ×4 (lines 10, 123, 197, 225): the_vigil_of_the_anchor/the_mountains_shadow#w340, the_vigil_of_the_anchor/the_mountains_shadow#w340occ2, the_vigil_of_the_anchor/the_mountains_shadow#w340occ3, the_vigil_of_the_anchor/the_mountains_shadow#w340occ4
+- **the silence** ×1 (lines 10) [variant of The silence]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ15
+- **the bond** ×4 (lines 10, 74, 221, 291): the_vigil_of_the_anchor/the_mountains_shadow#w20occ16, the_vigil_of_the_anchor/the_mountains_shadow#w20occ64, the_vigil_of_the_anchor/the_mountains_shadow#w20occ202, the_vigil_of_the_anchor/the_mountains_shadow#w20occ277
+- **Luminaire** ×9 (lines 10, 20, 54, 66, 80, 83, 119, 151, 271) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w11797, the_vigil_of_the_anchor/the_mountains_shadow#w11797occ2, the_vigil_of_the_anchor/the_mountains_shadow#w11797occ3, the_vigil_of_the_anchor/the_mountains_shadow#w11797occ4, the_vigil_of_the_anchor/the_mountains_shadow#w11797occ5, the_vigil_of_the_anchor/the_mountains_shadow#w11797occ6 …
+- **hum** ×3 (lines 10, 167, 215): the_vigil_of_the_anchor/the_mountains_shadow#w4495, the_vigil_of_the_anchor/the_mountains_shadow#w4495occ2, the_vigil_of_the_anchor/the_mountains_shadow#w4495occ3
+- **precision** ×3 (lines 10, 149, 201): the_vigil_of_the_anchor/the_mountains_shadow#w153, the_vigil_of_the_anchor/the_mountains_shadow#w153occ2, the_vigil_of_the_anchor/the_mountains_shadow#w153occ3
+- **the pull** ×1 (lines 14): the_vigil_of_the_anchor/the_mountains_shadow#w20occ18
+- **Dawn** ×2 (lines 16, 269): the_vigil_of_the_anchor/the_mountains_shadow#w6949, the_vigil_of_the_anchor/the_mountains_shadow#w6949occ2
+- **sky** ×3 (lines 16, 103, 197): the_vigil_of_the_anchor/the_mountains_shadow#w445, the_vigil_of_the_anchor/the_mountains_shadow#w445occ2, the_vigil_of_the_anchor/the_mountains_shadow#w445occ3
+- **The grief** ×1 (lines 16): the_vigil_of_the_anchor/the_mountains_shadow#w10occ4
+- **resonance** ×15 (lines 16, 30, 50, 56, 72, 137, 141, 169, 179, 229, 231, 241, 251, 291): the_vigil_of_the_anchor/the_mountains_shadow#w496, the_vigil_of_the_anchor/the_mountains_shadow#w496occ2, the_vigil_of_the_anchor/the_mountains_shadow#w496occ3, the_vigil_of_the_anchor/the_mountains_shadow#w496occ4, the_vigil_of_the_anchor/the_mountains_shadow#w496occ5, the_vigil_of_the_anchor/the_mountains_shadow#w496occ6 …
+- **Elara** ×7 (lines 18, 111, 121, 143, 203, 253, 285) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w11016, the_vigil_of_the_anchor/the_mountains_shadow#w11016occ2, the_vigil_of_the_anchor/the_mountains_shadow#w11016occ3, the_vigil_of_the_anchor/the_mountains_shadow#w11016occ4, the_vigil_of_the_anchor/the_mountains_shadow#w11016occ5, the_vigil_of_the_anchor/the_mountains_shadow#w11016occ6 …
+- **the Forest** ×4 (lines 18, 26, 135, 163): the_vigil_of_the_anchor/the_mountains_shadow#w20occ22, the_vigil_of_the_anchor/the_mountains_shadow#w20occ26, the_vigil_of_the_anchor/the_mountains_shadow#w20occ119, the_vigil_of_the_anchor/the_mountains_shadow#w20occ144
+- **Kael** ×7 (lines 18, 103, 109, 149, 207, 253, 285) [capitalised mid-sentence, also a Codex name: character Kael]: the_vigil_of_the_anchor/the_mountains_shadow#w8998, the_vigil_of_the_anchor/the_mountains_shadow#w8998occ2, the_vigil_of_the_anchor/the_mountains_shadow#w8998occ3, the_vigil_of_the_anchor/the_mountains_shadow#w8998occ4, the_vigil_of_the_anchor/the_mountains_shadow#w8998occ5, the_vigil_of_the_anchor/the_mountains_shadow#w8998occ6 …
+- **path** ×5 (lines 22, 103, 191, 211, 301): the_vigil_of_the_anchor/the_mountains_shadow#w5188, the_vigil_of_the_anchor/the_mountains_shadow#w5188occ2, the_vigil_of_the_anchor/the_mountains_shadow#w5188occ3, the_vigil_of_the_anchor/the_mountains_shadow#w5188occ4, the_vigil_of_the_anchor/the_mountains_shadow#w5188occ5
+- **question** ×4 (lines 22, 70, 89, 185): the_vigil_of_the_anchor/the_mountains_shadow#w1776, the_vigil_of_the_anchor/the_mountains_shadow#w1776occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1776occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1776occ4
+- **Forest Needle** ×2 (lines 26, 93) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w2444occ2, the_vigil_of_the_anchor/the_mountains_shadow#w2444occ3
+- **The word** ×1 (lines 28): the_vigil_of_the_anchor/the_mountains_shadow#w10occ6
+- **the resonance** ×2 (lines 30, 165): the_vigil_of_the_anchor/the_mountains_shadow#w20occ27, the_vigil_of_the_anchor/the_mountains_shadow#w20occ146
+- **horror** ×2 (lines 30, 78): the_vigil_of_the_anchor/the_mountains_shadow#w1348, the_vigil_of_the_anchor/the_mountains_shadow#w1348occ2
+- **observation** ×3 (lines 30, 189, 253) [variant of Observation]: the_vigil_of_the_anchor/the_mountains_shadow#w137, the_vigil_of_the_anchor/the_mountains_shadow#w137occ2, the_vigil_of_the_anchor/the_mountains_shadow#w137occ3
+- **mountain** ×5 (lines 34, 52, 155, 209, 211): the_vigil_of_the_anchor/the_mountains_shadow#w717, the_vigil_of_the_anchor/the_mountains_shadow#w717occ2, the_vigil_of_the_anchor/the_mountains_shadow#w717occ3, the_vigil_of_the_anchor/the_mountains_shadow#w717occ4, the_vigil_of_the_anchor/the_mountains_shadow#w717occ5
+- **rock** ×2 (lines 36, 201): the_vigil_of_the_anchor/the_mountains_shadow#w632, the_vigil_of_the_anchor/the_mountains_shadow#w632occ2
+- **Sound** ×16 (lines 40, 44, 48, 50, 60, 72, 80, 87, 93, 157, 159, 231, 273, 279, 293) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w1297, the_vigil_of_the_anchor/the_mountains_shadow#w1297occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1297occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1297occ4, the_vigil_of_the_anchor/the_mountains_shadow#w1297occ5, the_vigil_of_the_anchor/the_mountains_shadow#w1297occ6 …
+- **knowledge** ×4 (lines 40, 93, 101, 279): the_vigil_of_the_anchor/the_mountains_shadow#w270, the_vigil_of_the_anchor/the_mountains_shadow#w270occ3, the_vigil_of_the_anchor/the_mountains_shadow#w270occ4, the_vigil_of_the_anchor/the_mountains_shadow#w270occ5
+- **Light** ×15 (lines 42, 44, 46, 48, 50, 60, 72, 80, 87, 157, 219, 231, 267, 301) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w6849, the_vigil_of_the_anchor/the_mountains_shadow#w6849occ2, the_vigil_of_the_anchor/the_mountains_shadow#w6849occ3, the_vigil_of_the_anchor/the_mountains_shadow#w6849occ4, the_vigil_of_the_anchor/the_mountains_shadow#w6849occ5, the_vigil_of_the_anchor/the_mountains_shadow#w6849occ6 …
+- **Anchor** ×30 (lines 44, 48, 50, 56, 60, 66, 72, 80, 87, 97, 115, 137, 157, 173, 177, 189, 223, 231, 233, 239, 241, 263, 273, 275, 293, 299) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w11030, the_vigil_of_the_anchor/the_mountains_shadow#w11030occ2, the_vigil_of_the_anchor/the_mountains_shadow#w11030occ3, the_vigil_of_the_anchor/the_mountains_shadow#w11030occ4, the_vigil_of_the_anchor/the_mountains_shadow#w11030occ5, the_vigil_of_the_anchor/the_mountains_shadow#w11030occ6 …
+- **The tether** ×2 (lines 44, 261): the_vigil_of_the_anchor/the_mountains_shadow#w10occ15, the_vigil_of_the_anchor/the_mountains_shadow#w10occ68
+- **The Plains Needle** ×1 (lines 46) [variant of the Plains Needle]: the_vigil_of_the_anchor/the_mountains_shadow#w10occ16
+- **the Anchor** ×9 (lines 48, 115, 157, 173, 177, 223, 231, 263, 299): the_vigil_of_the_anchor/the_mountains_shadow#w20occ44, the_vigil_of_the_anchor/the_mountains_shadow#w20occ99, the_vigil_of_the_anchor/the_mountains_shadow#w20occ132, the_vigil_of_the_anchor/the_mountains_shadow#w20occ154, the_vigil_of_the_anchor/the_mountains_shadow#w20occ156, the_vigil_of_the_anchor/the_mountains_shadow#w20occ206 …
+- **form** ×10 (lines 48, 66, 72, 93, 97, 155, 189, 255, 275): the_vigil_of_the_anchor/the_mountains_shadow#w25, the_vigil_of_the_anchor/the_mountains_shadow#w25occ2, the_vigil_of_the_anchor/the_mountains_shadow#w25occ3, the_vigil_of_the_anchor/the_mountains_shadow#w25occ4, the_vigil_of_the_anchor/the_mountains_shadow#w25occ5, the_vigil_of_the_anchor/the_mountains_shadow#w25occ6 …
+- **the Hub** ×7 (lines 50, 72, 74, 195, 237, 269, 283): the_vigil_of_the_anchor/the_mountains_shadow#w20occ48, the_vigil_of_the_anchor/the_mountains_shadow#w20occ62, the_vigil_of_the_anchor/the_mountains_shadow#w20occ65, the_vigil_of_the_anchor/the_mountains_shadow#w20occ171, the_vigil_of_the_anchor/the_mountains_shadow#w20occ218, the_vigil_of_the_anchor/the_mountains_shadow#w20occ248 …
+- **power source** ×3 (lines 50, 60, 87): the_vigil_of_the_anchor/the_mountains_shadow#w2566occ2, the_vigil_of_the_anchor/the_mountains_shadow#w2566occ3, the_vigil_of_the_anchor/the_mountains_shadow#w2566occ4
+- **external** ×4 (lines 50, 72, 237, 293): the_vigil_of_the_anchor/the_mountains_shadow#w2117, the_vigil_of_the_anchor/the_mountains_shadow#w2117occ2, the_vigil_of_the_anchor/the_mountains_shadow#w2117occ3, the_vigil_of_the_anchor/the_mountains_shadow#w2117occ4
+- **meeting** ×2 (lines 50, 103): the_vigil_of_the_anchor/the_mountains_shadow#w1954, the_vigil_of_the_anchor/the_mountains_shadow#w1954occ2
+- **environment** ×4 (lines 50, 72, 83): the_vigil_of_the_anchor/the_mountains_shadow#w5874, the_vigil_of_the_anchor/the_mountains_shadow#w5874occ2, the_vigil_of_the_anchor/the_mountains_shadow#w5874occ3, the_vigil_of_the_anchor/the_mountains_shadow#w5874occ4
+- **soul** ×4 (lines 52, 183, 243, 261): the_vigil_of_the_anchor/the_mountains_shadow#w4523, the_vigil_of_the_anchor/the_mountains_shadow#w4523occ3, the_vigil_of_the_anchor/the_mountains_shadow#w4523occ4, the_vigil_of_the_anchor/the_mountains_shadow#w4523occ5
+- **seed** ×3 (lines 54, 82, 83): the_vigil_of_the_anchor/the_mountains_shadow#w970, the_vigil_of_the_anchor/the_mountains_shadow#w970occ2, the_vigil_of_the_anchor/the_mountains_shadow#w970occ3
+- **the soil** ×2 (lines 54, 82): the_vigil_of_the_anchor/the_mountains_shadow#w20occ55, the_vigil_of_the_anchor/the_mountains_shadow#w20occ68
+- **symbiotic terrarium** ×1 (lines 56): the_vigil_of_the_anchor/the_mountains_shadow#w3039
+- **terrarium** ×2 (lines 56, 83): the_vigil_of_the_anchor/the_mountains_shadow#w13996, the_vigil_of_the_anchor/the_mountains_shadow#w13996occ2
+- **Void Spire** ×4 (lines 60, 83, 87, 173) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w5570, the_vigil_of_the_anchor/the_mountains_shadow#w5570occ2, the_vigil_of_the_anchor/the_mountains_shadow#w5570occ3, the_vigil_of_the_anchor/the_mountains_shadow#w5570occ4
+- **suicide note** ×1 (lines 62): the_vigil_of_the_anchor/the_mountains_shadow#w4677
+- **blueprint for a resurrection** ×1 (lines 62): the_vigil_of_the_anchor/the_mountains_shadow#w11466
+- **lightning-struck tree** ×1 (lines 64): the_vigil_of_the_anchor/the_mountains_shadow#w6078
+- **tree** ×2 (lines 64, 83): the_vigil_of_the_anchor/the_mountains_shadow#w1371, the_vigil_of_the_anchor/the_mountains_shadow#w1371occ2
+- **translucent** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w1225
+- **reconfigured** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w5682
+- **golden light** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w3008occ2
+- **silver-white lines** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w7438
+- **pure sound** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w39
+- **visible frequencies** ×1 (lines 66): the_vigil_of_the_anchor/the_mountains_shadow#w1552
+- **dark-blue pulse** ×2 (lines 66, 231): the_vigil_of_the_anchor/the_mountains_shadow#w1698occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1698occ7
+- **Coherence** ×1 (lines 68): the_vigil_of_the_anchor/the_mountains_shadow#w14005
+- **Sound matrices** ×1 (lines 68): the_vigil_of_the_anchor/the_mountains_shadow#w1297occ7
+- **Light reserves** ×1 (lines 68): the_vigil_of_the_anchor/the_mountains_shadow#w6849occ8
+- **Anchor stability** ×1 (lines 68): the_vigil_of_the_anchor/the_mountains_shadow#w11030occ10
+- **integrated form** ×1 (lines 72): the_vigil_of_the_anchor/the_mountains_shadow#w3547
+- **manifest capacity** ×1 (lines 72): the_vigil_of_the_anchor/the_mountains_shadow#w692occ2
+- **knowledge protocols** ×1 (lines 72): the_vigil_of_the_anchor/the_mountains_shadow#w270occ2
+- **core resonance** ×1 (lines 72): the_vigil_of_the_anchor/the_mountains_shadow#w104occ5
+- **biological substrate** ×1 (lines 72): the_vigil_of_the_anchor/the_mountains_shadow#w1040
+- **Hub Needle** ×1 (lines 76): the_vigil_of_the_anchor/the_mountains_shadow#w13950occ5
+- **network architecture** ×1 (lines 76): the_vigil_of_the_anchor/the_mountains_shadow#w2800occ2
+- **casualties** ×1 (lines 76): the_vigil_of_the_anchor/the_mountains_shadow#w3633
+- **vessel** ×7 (lines 76, 80, 179, 249, 253, 267): the_vigil_of_the_anchor/the_mountains_shadow#w2960, the_vigil_of_the_anchor/the_mountains_shadow#w2960occ2, the_vigil_of_the_anchor/the_mountains_shadow#w2960occ3, the_vigil_of_the_anchor/the_mountains_shadow#w2960occ4, the_vigil_of_the_anchor/the_mountains_shadow#w2960occ5, the_vigil_of_the_anchor/the_mountains_shadow#w2960occ6 …
+- **mental voice** ×2 (lines 78, 249): the_vigil_of_the_anchor/the_mountains_shadow#w2670, the_vigil_of_the_anchor/the_mountains_shadow#w2670occ3
+- **admiration** ×1 (lines 78): the_vigil_of_the_anchor/the_mountains_shadow#w14013
+- **emotional metaphor** ×1 (lines 80): the_vigil_of_the_anchor/the_mountains_shadow#w1043
+- **resonant anchor** ×1 (lines 80): the_vigil_of_the_anchor/the_mountains_shadow#w1409occ2
+- **Observation** ×1 (lines 82) [capitalised mid-sentence, variant of observation]: the_vigil_of_the_anchor/the_mountains_shadow#w7350
+- **biological analogy** ×1 (lines 83): the_vigil_of_the_anchor/the_mountains_shadow#w1040occ2
+- **voice in my head** ×1 (lines 85): the_vigil_of_the_anchor/the_mountains_shadow#w1472occ5
+- **manual** ×2 (lines 85, 257): the_vigil_of_the_anchor/the_mountains_shadow#w8694, the_vigil_of_the_anchor/the_mountains_shadow#w8694occ2
+- **harmonizer** ×1 (lines 87): the_vigil_of_the_anchor/the_mountains_shadow#w14018
+- **Probability** ×2 (lines 87, 223): the_vigil_of_the_anchor/the_mountains_shadow#w4433, the_vigil_of_the_anchor/the_mountains_shadow#w4433occ2
+- **utility** ×1 (lines 89): the_vigil_of_the_anchor/the_mountains_shadow#w2572
+- **network’s function** ×1 (lines 91): the_vigil_of_the_anchor/the_mountains_shadow#w2800occ5
+- **critical node** ×1 (lines 91): the_vigil_of_the_anchor/the_mountains_shadow#w3491occ2
+- **hand** ×1 (lines 93): the_vigil_of_the_anchor/the_mountains_shadow#w1919
+- **Fragment One** ×1 (lines 93) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w14021
+- **Sound Matrix** ×1 (lines 93) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w1297occ11
+- **crystalline knot** ×1 (lines 93): the_vigil_of_the_anchor/the_mountains_shadow#w36
+- **tool** ×1 (lines 93): the_vigil_of_the_anchor/the_mountains_shadow#w3145
+- **song** ×1 (lines 95): the_vigil_of_the_anchor/the_mountains_shadow#w2881
+- **dark-blue Anchor pulse** ×2 (lines 97, 189): the_vigil_of_the_anchor/the_mountains_shadow#w1698occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1698occ5
+- **atmospheric pressure** ×1 (lines 101): the_vigil_of_the_anchor/the_mountains_shadow#w3117
+- **cold, pink sky** ×1 (lines 103): the_vigil_of_the_anchor/the_mountains_shadow#w2268occ4
+- **the den** ×1 (lines 109): the_vigil_of_the_anchor/the_mountains_shadow#w20occ92
+- **the pack** ×1 (lines 109): the_vigil_of_the_anchor/the_mountains_shadow#w20occ93
+- **pack** ×2 (lines 109, 167): the_vigil_of_the_anchor/the_mountains_shadow#w4497, the_vigil_of_the_anchor/the_mountains_shadow#w4497occ2
+- **the trap** ×1 (lines 109): the_vigil_of_the_anchor/the_mountains_shadow#w20occ94
+- **the Needles** ×1 (lines 111): the_vigil_of_the_anchor/the_mountains_shadow#w20occ97
+- **Needles** ×3 (lines 111, 169, 237) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w4176, the_vigil_of_the_anchor/the_mountains_shadow#w4176occ2, the_vigil_of_the_anchor/the_mountains_shadow#w4176occ3
+- **fear** ×6 (lines 115, 135, 151, 191, 221, 243): the_vigil_of_the_anchor/the_mountains_shadow#w1397, the_vigil_of_the_anchor/the_mountains_shadow#w1397occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1397occ3, the_vigil_of_the_anchor/the_mountains_shadow#w1397occ4, the_vigil_of_the_anchor/the_mountains_shadow#w1397occ5, the_vigil_of_the_anchor/the_mountains_shadow#w1397occ6
+- **hope** ×4 (lines 115, 127, 253) [variant of Hope]: the_vigil_of_the_anchor/the_mountains_shadow#w3297, the_vigil_of_the_anchor/the_mountains_shadow#w3297occ2, the_vigil_of_the_anchor/the_mountains_shadow#w3297occ3, the_vigil_of_the_anchor/the_mountains_shadow#w3297occ4
+- **evening** ×2 (lines 123, 203): the_vigil_of_the_anchor/the_mountains_shadow#w2889, the_vigil_of_the_anchor/the_mountains_shadow#w2889occ2
+- **strategic dispersal** ×2 (lines 125, 219): the_vigil_of_the_anchor/the_mountains_shadow#w3068occ4, the_vigil_of_the_anchor/the_mountains_shadow#w3068occ5
+- **Hope** ×1 (lines 129) [variant of hope]: the_vigil_of_the_anchor/the_mountains_shadow#w1962
+- **the grass** ×1 (lines 133): the_vigil_of_the_anchor/the_mountains_shadow#w20occ113
+- **the heat-haze** ×1 (lines 133): the_vigil_of_the_anchor/the_mountains_shadow#w20occ115
+- **the rocks** ×1 (lines 133): the_vigil_of_the_anchor/the_mountains_shadow#w20occ116
+- **The storm of fatigue** ×1 (lines 135): the_vigil_of_the_anchor/the_mountains_shadow#w10occ31
+- **the Anchor’s resonance** ×1 (lines 137): the_vigil_of_the_anchor/the_mountains_shadow#w20occ120
+- **The anchor point** ×1 (lines 141): the_vigil_of_the_anchor/the_mountains_shadow#w10occ33
+- **the scent** ×1 (lines 143): the_vigil_of_the_anchor/the_mountains_shadow#w20occ123
+- **the shoulder** ×1 (lines 149): the_vigil_of_the_anchor/the_mountains_shadow#w20occ126
+- **calm** ×6 (lines 149, 191, 243, 249, 261, 295): the_vigil_of_the_anchor/the_mountains_shadow#w3914, the_vigil_of_the_anchor/the_mountains_shadow#w3914occ2, the_vigil_of_the_anchor/the_mountains_shadow#w3914occ3, the_vigil_of_the_anchor/the_mountains_shadow#w3914occ4, the_vigil_of_the_anchor/the_mountains_shadow#w3914occ5, the_vigil_of_the_anchor/the_mountains_shadow#w3914occ6
+- **the creeping sense** ×1 (lines 151): the_vigil_of_the_anchor/the_mountains_shadow#w20occ128
+- **The fear** ×2 (lines 151, 191): the_vigil_of_the_anchor/the_mountains_shadow#w10occ37, the_vigil_of_the_anchor/the_mountains_shadow#w10occ48
+- **the mountain pass** ×1 (lines 155): the_vigil_of_the_anchor/the_mountains_shadow#w20occ129
+- **the Hub valley** ×1 (lines 155) [variant of The Hub Valley]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ130
+- **The glorious, full-body luminescence** ×1 (lines 157): the_vigil_of_the_anchor/the_mountains_shadow#w10occ38
+- **the Light-layer** ×1 (lines 157): the_vigil_of_the_anchor/the_mountains_shadow#w20occ133
+- **blueprint** ×2 (lines 157, 183): the_vigil_of_the_anchor/the_mountains_shadow#w11466occ2, the_vigil_of_the_anchor/the_mountains_shadow#w11466occ3
+- **silver-wireframe hands** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w7438occ4
+- **complex knot** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w1313occ3
+- **resonating lines** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w1442
+- **Sound lattice** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w1297occ15
+- **crystalline lattice** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w36occ2
+- **wind over grass** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w579occ3
+- **stampeding herds** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w14061
+- **seismic code of the deep plains** ×1 (lines 161): the_vigil_of_the_anchor/the_mountains_shadow#w2075
+- **fragment** ×3 (lines 163, 237): the_vigil_of_the_anchor/the_mountains_shadow#w975, the_vigil_of_the_anchor/the_mountains_shadow#w975occ2, the_vigil_of_the_anchor/the_mountains_shadow#w975occ3
+- **Forest fragment** ×1 (lines 163): the_vigil_of_the_anchor/the_mountains_shadow#w2444occ5
+- **environmental recovery algorithms** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w3421
+- **hostile ecosystem neutralization protocols** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w2182occ2
+- **grassland biomes** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w14064
+- **resonance keys** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w496occ9
+- **geomantic taps** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w118
+- **Red Hand** ×1 (lines 165) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_mountains_shadow#w3506
+- **redundancy model** ×1 (lines 165): the_vigil_of_the_anchor/the_mountains_shadow#w8493
+- **discord** ×1 (lines 167): the_vigil_of_the_anchor/the_mountains_shadow#w5952
+- **harmony** ×1 (lines 167): the_vigil_of_the_anchor/the_mountains_shadow#w720
+- **Sound fragments** ×1 (lines 169): the_vigil_of_the_anchor/the_mountains_shadow#w1297occ16
+- **cleansed Vrill flow** ×1 (lines 169): the_vigil_of_the_anchor/the_mountains_shadow#w11960
+- **low-level harmonized resonance field** ×1 (lines 169): the_vigil_of_the_anchor/the_mountains_shadow#w1365occ4
+- **detectable signature** ×1 (lines 169): the_vigil_of_the_anchor/the_mountains_shadow#w14070
+- **beacon** ×3 (lines 169, 171, 279): the_vigil_of_the_anchor/the_mountains_shadow#w10707, the_vigil_of_the_anchor/the_mountains_shadow#w10707occ2, the_vigil_of_the_anchor/the_mountains_shadow#w10707occ3
+- **proper frequency** ×1 (lines 169): the_vigil_of_the_anchor/the_mountains_shadow#w273
+- **clinical absurdity** ×1 (lines 175): the_vigil_of_the_anchor/the_mountains_shadow#w3335occ3
+- **world-saving** ×1 (lines 175): the_vigil_of_the_anchor/the_mountains_shadow#w510occ4
+- **soul-rending** ×1 (lines 175): the_vigil_of_the_anchor/the_mountains_shadow#w4523occ2
+- **cumulative mathematics** ×1 (lines 175): the_vigil_of_the_anchor/the_mountains_shadow#w14075
+- **integration** ×1 (lines 177): the_vigil_of_the_anchor/the_mountains_shadow#w1817
+- **insight** ×1 (lines 181): the_vigil_of_the_anchor/the_mountains_shadow#w4050
+- **cold merger** ×1 (lines 181): the_vigil_of_the_anchor/the_mountains_shadow#w2268occ8
+- **clean fusion** ×1 (lines 181): the_vigil_of_the_anchor/the_mountains_shadow#w4719occ3
+- **data-gathering** ×1 (lines 185): the_vigil_of_the_anchor/the_mountains_shadow#w1804occ2
+- **answer** ×1 (lines 187): the_vigil_of_the_anchor/the_mountains_shadow#w1491
+- **accept** ×1 (lines 187): the_vigil_of_the_anchor/the_mountains_shadow#w4458
+- **silver wires** ×1 (lines 189): the_vigil_of_the_anchor/the_mountains_shadow#w7438occ5
+- **Sound-structure** ×1 (lines 189): the_vigil_of_the_anchor/the_mountains_shadow#w1297occ17
+- **perfect, lonely star** ×1 (lines 189): the_vigil_of_the_anchor/the_mountains_shadow#w585
+- **core of Geralt’s being** ×1 (lines 189): the_vigil_of_the_anchor/the_mountains_shadow#w104occ9
+- **centering gravity** ×1 (lines 191): the_vigil_of_the_anchor/the_mountains_shadow#w14082
+- **site** ×1 (lines 193): the_vigil_of_the_anchor/the_mountains_shadow#w1260
+- **dismantling** ×1 (lines 193): the_vigil_of_the_anchor/the_mountains_shadow#w4879
+- **long, shared watch** ×1 (lines 193): the_vigil_of_the_anchor/the_mountains_shadow#w2024occ7
+- **thorned** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w14084
+- **shrubs** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w14085
+- **cracks** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w629
+- **canyons** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w14087
+- **mindless fury** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w4859
+- **healing wound** ×1 (lines 197): the_vigil_of_the_anchor/the_mountains_shadow#w417occ2
+- **poisoned heart** ×1 (lines 199): the_vigil_of_the_anchor/the_mountains_shadow#w4064
+- **Morale** ×1 (lines 201): the_vigil_of_the_anchor/the_mountains_shadow#w14088
+- **purpose** ×2 (lines 201, 297): the_vigil_of_the_anchor/the_mountains_shadow#w292, the_vigil_of_the_anchor/the_mountains_shadow#w292occ2
+- **resonant instability** ×1 (lines 201): the_vigil_of_the_anchor/the_mountains_shadow#w1409occ4
+- **energy flow** ×1 (lines 201): the_vigil_of_the_anchor/the_mountains_shadow#w375occ5
+- **sheltered lees** ×1 (lines 201): the_vigil_of_the_anchor/the_mountains_shadow#w10772
+- **scream** ×1 (lines 201): the_vigil_of_the_anchor/the_mountains_shadow#w3638
+- **hours** ×2 (lines 201, 275): the_vigil_of_the_anchor/the_mountains_shadow#w1693, the_vigil_of_the_anchor/the_mountains_shadow#w1693occ2
+- **outcrop** ×1 (lines 203): the_vigil_of_the_anchor/the_mountains_shadow#w14091
+- **violet dusk** ×1 (lines 203): the_vigil_of_the_anchor/the_mountains_shadow#w7233
+- **calibration** ×1 (lines 205): the_vigil_of_the_anchor/the_mountains_shadow#w9345
+- **Anchor bond** ×1 (lines 205): the_vigil_of_the_anchor/the_mountains_shadow#w11030occ21
+- **subconscious harmonization** ×1 (lines 205): the_vigil_of_the_anchor/the_mountains_shadow#w7395
+- **core frequency** ×1 (lines 205): the_vigil_of_the_anchor/the_mountains_shadow#w104occ10
+- **dagger** ×1 (lines 207): the_vigil_of_the_anchor/the_mountains_shadow#w11916
+- **river** ×1 (lines 209): the_vigil_of_the_anchor/the_mountains_shadow#w1361
+- **geographical feature** ×1 (lines 209): the_vigil_of_the_anchor/the_mountains_shadow#w14093
+- **the pass** ×1 (lines 211): the_vigil_of_the_anchor/the_mountains_shadow#w20occ185
+- **a path** ×1 (lines 211): the_vigil_of_the_anchor/the_mountains_shadow#w27occ178
+- **a cruel slash in the mountain’s face** ×1 (lines 211): the_vigil_of_the_anchor/the_mountains_shadow#w27occ179
+- **a narrow gouge of shattered black basalt** ×1 (lines 211): the_vigil_of_the_anchor/the_mountains_shadow#w27occ180
+- **The Hub Valley** ×1 (lines 213) [variant of the Hub valley]: the_vigil_of_the_anchor/the_mountains_shadow#w10occ57
+- **a valley of green or life** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w27occ181
+- **a colossal, circular sinkhole** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w27occ182
+- **ten miles across** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w1951occ2
+- **its walls sheer and dark** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w265occ6
+- **the Hub Needle** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w20occ190
+- **Pulsing, sickly green light** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w14094
+- **the pure, undiluted Vrill-drain of a continent** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w20occ192
+- **a continent** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w27occ183
+- **the valley** ×2 (lines 215, 283): the_vigil_of_the_anchor/the_mountains_shadow#w20occ193, the_vigil_of_the_anchor/the_mountains_shadow#w20occ271
+- **nightmarish, periodic waves** ×1 (lines 215): the_vigil_of_the_anchor/the_mountains_shadow#w14096
+- **No one spoke** ×1 (lines 217): the_vigil_of_the_anchor/the_mountains_shadow#w1865occ2
+- **a physical blow** ×1 (lines 217): the_vigil_of_the_anchor/the_mountains_shadow#w27occ185
+- **the maw of the machine** ×1 (lines 219): the_vigil_of_the_anchor/the_mountains_shadow#w20occ195
+- **the machine** ×2 (lines 219): the_vigil_of_the_anchor/the_mountains_shadow#w20occ196, the_vigil_of_the_anchor/the_mountains_shadow#w20occ199
+- **the last visible shred of the being** ×1 (lines 219): the_vigil_of_the_anchor/the_mountains_shadow#w20occ197
+- **a scalpel** ×1 (lines 221): the_vigil_of_the_anchor/the_mountains_shadow#w27occ186
+- **Target acquired** ×1 (lines 223): the_vigil_of_the_anchor/the_mountains_shadow#w4798
+- **the hybrid voice of the Anchor** ×1 (lines 223): the_vigil_of_the_anchor/the_mountains_shadow#w20occ205
+- **Reconfiguration parameters** ×1 (lines 223): the_vigil_of_the_anchor/the_mountains_shadow#w14103
+- **Hostile energy field density** ×1 (lines 223): the_vigil_of_the_anchor/the_mountains_shadow#w9656
+- **localized reality distortion** ×1 (lines 223): the_vigil_of_the_anchor/the_mountains_shadow#w1306occ2
+- **a mask of wind-carved stone** ×1 (lines 225): the_vigil_of_the_anchor/the_mountains_shadow#w27occ187
+- **Check every piece of gear** ×1 (lines 225): the_vigil_of_the_anchor/the_mountains_shadow#w10778
+- **second chances** ×1 (lines 225): the_vigil_of_the_anchor/the_mountains_shadow#w1449occ5
+- **soldiers** ×1 (lines 227): the_vigil_of_the_anchor/the_mountains_shadow#w4818
+- **charges** ×1 (lines 227): the_vigil_of_the_anchor/the_mountains_shadow#w12073
+- **a dam** ×1 (lines 227): the_vigil_of_the_anchor/the_mountains_shadow#w27occ188
+- **a space of pure, structured resonance** ×1 (lines 231): the_vigil_of_the_anchor/the_mountains_shadow#w27occ191
+- **a vast, dark crystal** ×1 (lines 231): the_vigil_of_the_anchor/the_mountains_shadow#w27occ192
+- **flowing lines of silver and gold** ×1 (lines 231): the_vigil_of_the_anchor/the_mountains_shadow#w94
+- **echoes of her Sound** ×1 (lines 231): the_vigil_of_the_anchor/the_mountains_shadow#w2400occ2
+- **the fading memory of her Light** ×1 (lines 231): the_vigil_of_the_anchor/the_mountains_shadow#w20occ212
+- **Luminaire’s voice** ×1 (lines 233): the_vigil_of_the_anchor/the_mountains_shadow#w11797occ9
+- **The point of no return** ×1 (lines 235): the_vigil_of_the_anchor/the_mountains_shadow#w10occ60
+- **the Forest and Plains Needles** ×1 (lines 237): the_vigil_of_the_anchor/the_mountains_shadow#w20occ217
+- **an automated lockbox** ×1 (lines 237): the_vigil_of_the_anchor/the_mountains_shadow#w1138occ11
+- **my core operational protocols for network oversight** ×1 (lines 237): the_vigil_of_the_anchor/the_mountains_shadow#w1074occ9
+- **You are integral** ×1 (lines 237): the_vigil_of_the_anchor/the_mountains_shadow#w1445occ15
+- **The spinning Anchor sigil** ×1 (lines 239): the_vigil_of_the_anchor/the_mountains_shadow#w10occ63
+- **A single, thread-like filament of profound darkness** ×1 (lines 239): the_vigil_of_the_anchor/the_mountains_shadow#w233occ21
+- **colder and denser than space** ×1 (lines 239): the_vigil_of_the_anchor/the_mountains_shadow#w6962
+- **the representation of Geralt’s own consciousness** ×1 (lines 239): the_vigil_of_the_anchor/the_mountains_shadow#w20occ219
+- **the Anchor Tether** ×1 (lines 241): the_vigil_of_the_anchor/the_mountains_shadow#w20occ220
+- **My continuity** ×1 (lines 241): the_vigil_of_the_anchor/the_mountains_shadow#w3848occ7
+- **your continuity** ×1 (lines 241): the_vigil_of_the_anchor/the_mountains_shadow#w3890occ9
+- **The filament** ×1 (lines 243): the_vigil_of_the_anchor/the_mountains_shadow#w10occ64
+- **the voice** ×3 (lines 245, 275, 279): the_vigil_of_the_anchor/the_mountains_shadow#w20occ225, the_vigil_of_the_anchor/the_mountains_shadow#w20occ254, the_vigil_of_the_anchor/the_mountains_shadow#w20occ259
+- **biological processes** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w1040occ3
+- **cognitive decay** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w4960
+- **You will persist** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w1445occ16
+- **stable reality-substrate** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w159occ5
+- **The Fourth Fragment** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w10occ65
+- **operating system of this bond** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w3838
+- **guidance protocols for network maintenance** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w728
+- **encoded in your instincts and dreams** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w1592
+- **companionship algorithms** ×1 (lines 245) [variant of Companionship algorithms]: the_vigil_of_the_anchor/the_mountains_shadow#w6681
+- **psychological atrophy** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w3809
+- **extended dormancy periods** ×1 (lines 245): the_vigil_of_the_anchor/the_mountains_shadow#w135occ2
+- **Companionship algorithms** ×1 (lines 247) [variant of companionship algorithms]: the_vigil_of_the_anchor/the_mountains_shadow#w14118
+- **Why** ×3 (lines 249): the_vigil_of_the_anchor/the_mountains_shadow#w1435, the_vigil_of_the_anchor/the_mountains_shadow#w1435occ2, the_vigil_of_the_anchor/the_mountains_shadow#w1435occ3
+- **a deep bell being struck** ×1 (lines 251): the_vigil_of_the_anchor/the_mountains_shadow#w27occ205
+- **My analysis of your species** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w3848occ8
+- **isolated consciousness** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w2157
+- **rapid degeneracy** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w2120
+- **A vessel that degrades** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w233occ25
+- **not a stable vessel** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w51occ44
+- **preventative maintenance subroutine** ×1 (lines 253): the_vigil_of_the_anchor/the_mountains_shadow#w14125
+- **a persistent observer** ×1 (lines 259): the_vigil_of_the_anchor/the_mountains_shadow#w27occ209
+- **anchored within the observed** ×1 (lines 259): the_vigil_of_the_anchor/the_mountains_shadow#w1205
+- **A novel experimental condition** ×1 (lines 259): the_vigil_of_the_anchor/the_mountains_shadow#w233occ28
+- **Duration: indefinite** ×1 (lines 259): the_vigil_of_the_anchor/the_mountains_shadow#w5698
+- **The calm** ×2 (lines 261, 295): the_vigil_of_the_anchor/the_mountains_shadow#w10occ69, the_vigil_of_the_anchor/the_mountains_shadow#w10occ87
+- **the resident scientist in his soul** ×1 (lines 261): the_vigil_of_the_anchor/the_mountains_shadow#w20occ239
+- **the physical world** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w20occ240
+- **The night** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w10occ70
+- **the vibration** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w20occ242
+- **his bones** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w136occ44
+- **His heartbeat** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w3129occ7
+- **the Anchor sigil** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w20occ243
+- **his hands** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w136occ45
+- **The boy from the forest** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w10occ71
+- **The weapon from Kaer Morhen** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w10occ72
+- **Geralt of the Anchor** ×2 (lines 263, 299): the_vigil_of_the_anchor/the_mountains_shadow#w6822occ39, the_vigil_of_the_anchor/the_mountains_shadow#w6822occ45
+- **The keeper of a watch** ×1 (lines 263): the_vigil_of_the_anchor/the_mountains_shadow#w10occ73
+- **The vessel** ×1 (lines 267): the_vigil_of_the_anchor/the_mountains_shadow#w10occ75
+- **the Light** ×2 (lines 267, 301) [variant of the light]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ246, the_vigil_of_the_anchor/the_mountains_shadow#w20occ296
+- **the day of descent** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w20occ247
+- **a silent meal** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w27occ214
+- **Gear** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w12571
+- **The monstrous pulse of the Hub Needle** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w10occ76
+- **the seconds** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w20occ249
+- **a diseased heart** ×1 (lines 269): the_vigil_of_the_anchor/the_mountains_shadow#w27occ215
+- **the silver Sound-wireframe** ×1 (lines 273): the_vigil_of_the_anchor/the_mountains_shadow#w20occ250
+- **the morning mist** ×1 (lines 273): the_vigil_of_the_anchor/the_mountains_shadow#w20occ251
+- **the dark-blue Anchor sigil** ×1 (lines 273) [variant of The dark-blue Anchor sigil]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ252
+- **the memory of a schematic** ×1 (lines 273): the_vigil_of_the_anchor/the_mountains_shadow#w20occ253
+- **the apparition** ×1 (lines 275): the_vigil_of_the_anchor/the_mountains_shadow#w20occ256
+- **post-operative care instructions** ×1 (lines 277): the_vigil_of_the_anchor/the_mountains_shadow#w4975
+- **the Hub reconfiguration** ×1 (lines 279): the_vigil_of_the_anchor/the_mountains_shadow#w20occ258
+- **the equation** ×1 (lines 285): the_vigil_of_the_anchor/the_mountains_shadow#w20occ274
+- **gratitude** ×1 (lines 289): the_vigil_of_the_anchor/the_mountains_shadow#w1800
+- **a cosmic being** ×1 (lines 289): the_vigil_of_the_anchor/the_mountains_shadow#w27occ227
+- **A note in a lab report** ×1 (lines 289): the_vigil_of_the_anchor/the_mountains_shadow#w233occ31
+- **The waiting** ×1 (lines 291): the_vigil_of_the_anchor/the_mountains_shadow#w10occ82
+- **the light** ×1 (lines 291) [variant of the Light]: the_vigil_of_the_anchor/the_mountains_shadow#w20occ279
+- **the stillness** ×1 (lines 291): the_vigil_of_the_anchor/the_mountains_shadow#w20occ280
+- **the anchor in your deep** ×1 (lines 291): the_vigil_of_the_anchor/the_mountains_shadow#w20occ281
+- **The vigil** ×1 (lines 291): the_vigil_of_the_anchor/the_mountains_shadow#w10occ83
+- **The wireframe** ×1 (lines 293): the_vigil_of_the_anchor/the_mountains_shadow#w10occ84
+- **the silver lines** ×1 (lines 293): the_vigil_of_the_anchor/the_mountains_shadow#w20occ282
+- **the cold air** ×1 (lines 293): the_vigil_of_the_anchor/the_mountains_shadow#w20occ283
+- **The dark-blue Anchor sigil** ×1 (lines 293) [variant of the dark-blue Anchor sigil]: the_vigil_of_the_anchor/the_mountains_shadow#w10occ85
+- **The world** ×1 (lines 293): the_vigil_of_the_anchor/the_mountains_shadow#w10occ86
+- **The deep, grounding stability** ×1 (lines 295): the_vigil_of_the_anchor/the_mountains_shadow#w10occ88
+- **a new, quiet space** ×1 (lines 295): the_vigil_of_the_anchor/the_mountains_shadow#w27occ234
+- **a chamber** ×1 (lines 295): the_vigil_of_the_anchor/the_mountains_shadow#w27occ235
+- **the “companion protocol”** ×1 (lines 295): the_vigil_of_the_anchor/the_mountains_shadow#w20occ288
+- **a deep, steady breath** ×1 (lines 297): the_vigil_of_the_anchor/the_mountains_shadow#w27occ236
+- **The air of the doomed valley** ×1 (lines 297): the_vigil_of_the_anchor/the_mountains_shadow#w10occ89
+- **his lungs** ×1 (lines 297): the_vigil_of_the_anchor/the_mountains_shadow#w136occ51
+- **his purpose** ×1 (lines 297): the_vigil_of_the_anchor/the_mountains_shadow#w136occ53
+- **a backward glance** ×1 (lines 301): the_vigil_of_the_anchor/the_mountains_shadow#w27occ238
+- **the treacherous path** ×1 (lines 301): the_vigil_of_the_anchor/the_mountains_shadow#w20occ292
+- **the screaming, green-pulsed heart of the darkness** ×1 (lines 301): the_vigil_of_the_anchor/the_mountains_shadow#w20occ293
+- **the last of the Light** ×1 (lines 301): the_vigil_of_the_anchor/the_mountains_shadow#w20occ295
+- **chapter 044-the mountains shadow** ×1 (lines 303): the_vigil_of_the_anchor/the_mountains_shadow#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L4: the bell
+- L4: the ozone
+- L4: the blood
+- L6: the bandage
+- L8: the granite bluff
+- L8: the blanket
+- L8: the fire
+- L10: the Luminaire
+- L10: the spire
+- L12: the Saltwick ledger | ?
+- L14: the thread
+- L16: the lead-gray sky
+- L18: the blade
+- L18: the coordinates
+- L20: the resonance
+- L22: the change
+- L24: the resonance
+- L26: the resonance
+- L32: the resonance
+- L34: the resonance
+- L36: the notes
+- L36: the rock
+- L38: the diagram
+- L40: the Sound
+- L42: the Light
+- L44: the Anchor
+- L48: the Sound
+- L48: the Light
+- L50: the needles
+- L50: the resonance
+- L52: the merger
+- L54: the dormant seed
+- L58: none
+- L62: Saltwick ledger | ?
+- L70: life’s resonance
+- L95: crystal
+- L97: dark-blue pulse
+- L99: knowledge
+- L105: hunter
+- L105: path
+- L105: gravel
+- L107: scholar
+- L107: frequencies
+- L107: tri-whatsit
+- L109: the coat
+- L117: the waiting
+- L119: the waiting
+- L121: the tear
+- L123: the cold meal
+- L125: the cold meal
+- L131: the Foundation
+- L135: the grief
+- L135: the dread
+- L137: the neural noise
+- L137: the mental touch
+- L139: the panic
+- L141: the hybrid resonance
+- L141: the triune being
+- L141: the tuning fork
+- L143: the plains-beast
+- L143: the furred thing
+- L143: the teeth
+- L143: the exhaustion
+- L145: the blade
+- L147: the sword
+- L151: the survival plan
+- L153: the waiting
+- L157: the wireframe model
+- L157: the silver sound-frequency lines
+- L157: the dark-blue light
+- L157: the gaps
+- L157: the Sound-structure
+- L159: the Second Fragment extraction
+- L159: the Plains Needle Sound Matrix
+- L161: hum
+- L167: fragment
+- L171: Anchor
+- L171: Void Spire
+- L171: long-range sensors
+- L171: geological process
+- L173: integration
+- L173: biological synchronization
+- L173: neural noise suppression
+- L173: entropic decay modulation
+- L173: stable vessel
+- L173: symbiosis
+- L173: resonance
+- L177: resonance
+- L181: Anchor
+- L181: anomalous variable
+- L181: resonance
+- L194: land
+- L194: plains
+- L194: foothills
+- L194: rocky
+- L194: stubborn
+- L194: foothills
+- L194: air
+- L194: thin
+- L194: iron
+- L194: old ice
+- L194: step
+- L194: jagged black teeth
+- L194: Hub Mountains
+- L194: continent
+- L194: poisoned heart
+- L197: land
+- L197: plains
+- L197: rocky
+- L197: stubborn
+- L197: foothills
+- L197: scream
+- L199: land
+- L199: plains
+- L199: foothills
+- L199: Hub Mountains
+- L203: silhouette
+- L219: the essence of the blight
+- L225: the final night
+- L229: the final night
+- L241: a bonding of my fundamental resonance point to your ontological signature
+- L255: a manual
+- L255: a witness
+- L261: a calm
+- L261: an immortal
+- L275: the Sound fragments
+- L275: the beacons
+- L275: the clean needles
+- L275: his own endurance
+- L279: the objectives
+- L279: the Aeon drain protocols
+- L279: seismic events
+- L279: temporal eddies
+- L279: reality fractures
+- L279: the valley rim
+- L281: the reconfiguration of the Hub
+- L281: the beacon network
+- L281: the guardians
+- L283: the spire
+- L287: the wireframe
+- L287: the data set
+- L287: the survival rates
+- L287: the initial projections
+- L299: the future
+- L301: the waiting to be spent

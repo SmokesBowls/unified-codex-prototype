@@ -1,0 +1,406 @@
+---
+chapter_number: '068'
+chapter: forged_identity/brotherhood_revealed
+index_kind: objects
+source: book_12_forged_identity/068_brotherhood_revealed.md
+source_sha256: a0825e4a3b26cd893269e56d134ccb6c643e6ef9d81fabfa679c7cf82ae58616
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · forged_identity/brotherhood_revealed
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **moment** ×6 (lines 4, 58, 158, 174, 202, 234): forged_identity/brotherhood_revealed#w573, forged_identity/brotherhood_revealed#w573occ2, forged_identity/brotherhood_revealed#w573occ3, forged_identity/brotherhood_revealed#w573occ4, forged_identity/brotherhood_revealed#w573occ5, forged_identity/brotherhood_revealed#w573occ6
+- **recognition** ×20 (lines 4, 24, 32, 36, 54, 74, 84, 92, 96, 112, 116, 130, 144, 154, 166, 190, 248, 256, 262): forged_identity/brotherhood_revealed#w89, forged_identity/brotherhood_revealed#w89occ2, forged_identity/brotherhood_revealed#w89occ3, forged_identity/brotherhood_revealed#w89occ4, forged_identity/brotherhood_revealed#w89occ5, forged_identity/brotherhood_revealed#w89occ6 …
+- **geometric channels** ×2 (lines 4, 244): forged_identity/brotherhood_revealed#w1175, forged_identity/brotherhood_revealed#w1175occ2
+- **reality** ×10 (lines 4, 6, 14, 20, 52, 64, 72, 148, 182, 186): forged_identity/brotherhood_revealed#w62, forged_identity/brotherhood_revealed#w62occ2, forged_identity/brotherhood_revealed#w62occ3, forged_identity/brotherhood_revealed#w62occ4, forged_identity/brotherhood_revealed#w62occ5, forged_identity/brotherhood_revealed#w62occ6 …
+- **blood** ×8 (lines 4, 6, 54, 96, 140, 158, 166, 232): forged_identity/brotherhood_revealed#w3611, forged_identity/brotherhood_revealed#w3611occ2, forged_identity/brotherhood_revealed#w3611occ3, forged_identity/brotherhood_revealed#w3611occ4, forged_identity/brotherhood_revealed#w3611occ5, forged_identity/brotherhood_revealed#w3611occ6 …
+- **temporal currents** ×2 (lines 4, 252): forged_identity/brotherhood_revealed#w133, forged_identity/brotherhood_revealed#w133occ7
+- **forces** ×33 (lines 4, 8, 10, 12, 16, 18, 30, 38, 44, 50, 72, 74, 88, 110, 114, 140, 150, 152, 154, 174, 178, 186, 194, 196, 202, 206, 228, 238, 242, 248, 252, 264, 268) [variant of Forces]: forged_identity/brotherhood_revealed#w476, forged_identity/brotherhood_revealed#w476occ2, forged_identity/brotherhood_revealed#w476occ3, forged_identity/brotherhood_revealed#w476occ4, forged_identity/brotherhood_revealed#w476occ5, forged_identity/brotherhood_revealed#w476occ6 …
+- **directions** ×2 (lines 4, 48): forged_identity/brotherhood_revealed#w1308, forged_identity/brotherhood_revealed#w1308occ2
+- **space** ×9 (lines 4, 14, 40, 46, 48, 148, 184, 244, 260): forged_identity/brotherhood_revealed#w190, forged_identity/brotherhood_revealed#w190occ2, forged_identity/brotherhood_revealed#w190occ3, forged_identity/brotherhood_revealed#w190occ4, forged_identity/brotherhood_revealed#w190occ5, forged_identity/brotherhood_revealed#w190occ6 …
+- **Viên** ×24 (lines 6, 10, 16, 24, 54, 88, 96, 112, 130, 136, 150, 158, 172, 174, 176, 178, 190, 194, 212, 218, 220, 222, 252, 256) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w5454, forged_identity/brotherhood_revealed#w5454occ2, forged_identity/brotherhood_revealed#w5454occ3, forged_identity/brotherhood_revealed#w5454occ4, forged_identity/brotherhood_revealed#w5454occ5, forged_identity/brotherhood_revealed#w5454occ6 …
+- **Adrenochrome-enhanced blood** ×1 (lines 6): forged_identity/brotherhood_revealed#w17803
+- **possibility** ×6 (lines 6, 16, 94, 172, 210, 252): forged_identity/brotherhood_revealed#w2419, forged_identity/brotherhood_revealed#w2419occ2, forged_identity/brotherhood_revealed#w2419occ3, forged_identity/brotherhood_revealed#w2419occ4, forged_identity/brotherhood_revealed#w2419occ5, forged_identity/brotherhood_revealed#w2419occ6
+- **landscapes** ×3 (lines 6, 42, 252): forged_identity/brotherhood_revealed#w17261, forged_identity/brotherhood_revealed#w17261occ2, forged_identity/brotherhood_revealed#w17261occ3
+- **multiple dimensions** ×6 (lines 6, 58, 68, 72, 216, 252): forged_identity/brotherhood_revealed#w1860, forged_identity/brotherhood_revealed#w1860occ2, forged_identity/brotherhood_revealed#w1860occ3, forged_identity/brotherhood_revealed#w1860occ4, forged_identity/brotherhood_revealed#w1860occ11, forged_identity/brotherhood_revealed#w1860occ12
+- **dimensions** ×12 (lines 6, 16, 20, 44, 58, 68, 72, 210, 216, 240, 252, 258): forged_identity/brotherhood_revealed#w250, forged_identity/brotherhood_revealed#w250occ2, forged_identity/brotherhood_revealed#w250occ3, forged_identity/brotherhood_revealed#w250occ4, forged_identity/brotherhood_revealed#w250occ5, forged_identity/brotherhood_revealed#w250occ6 …
+- **experience** ×6 (lines 6, 34, 40, 92, 214, 226): forged_identity/brotherhood_revealed#w769, forged_identity/brotherhood_revealed#w769occ2, forged_identity/brotherhood_revealed#w769occ3, forged_identity/brotherhood_revealed#w769occ4, forged_identity/brotherhood_revealed#w769occ5, forged_identity/brotherhood_revealed#w769occ6
+- **Tran** ×24 (lines 8, 12, 30, 74, 88, 92, 116, 126, 128, 136, 150, 156, 164, 166, 168, 188, 192, 212, 214, 230, 232, 236, 244, 254) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w5453, forged_identity/brotherhood_revealed#w5453occ2, forged_identity/brotherhood_revealed#w5453occ3, forged_identity/brotherhood_revealed#w5453occ4, forged_identity/brotherhood_revealed#w5453occ5, forged_identity/brotherhood_revealed#w5453occ6 …
+- **power** ×16 (lines 8, 48, 50, 58, 94, 108, 110, 142, 162, 164, 166, 174, 176, 182, 222, 270) [variant of Power]: forged_identity/brotherhood_revealed#w2566, forged_identity/brotherhood_revealed#w2566occ2, forged_identity/brotherhood_revealed#w2566occ3, forged_identity/brotherhood_revealed#w2566occ4, forged_identity/brotherhood_revealed#w2566occ5, forged_identity/brotherhood_revealed#w2566occ6 …
+- **understanding** ×54 (lines 8, 12, 14, 16, 22, 24, 26, 28, 30, 42, 54, 58, 66, 74, 80, 82, 84, 90, 92, 94, 96, 102, 112, 114, 132, 142, 144, 152, 154, 156, 162, 166, 168, 170, 176, 184, 186, 188, 206, 208, 212, 214, 216, 220, 230, 236, 240, 252, 254, 268): forged_identity/brotherhood_revealed#w638, forged_identity/brotherhood_revealed#w638occ2, forged_identity/brotherhood_revealed#w638occ3, forged_identity/brotherhood_revealed#w638occ4, forged_identity/brotherhood_revealed#w638occ5, forged_identity/brotherhood_revealed#w638occ6 …
+- **shadows** ×2 (lines 10, 44): forged_identity/brotherhood_revealed#w2068, forged_identity/brotherhood_revealed#w2068occ2
+- **time** ×13 (lines 10, 16, 24, 48, 108, 138, 140, 152, 160, 172, 216, 218, 260): forged_identity/brotherhood_revealed#w328, forged_identity/brotherhood_revealed#w328occ2, forged_identity/brotherhood_revealed#w328occ3, forged_identity/brotherhood_revealed#w328occ4, forged_identity/brotherhood_revealed#w328occ5, forged_identity/brotherhood_revealed#w328occ6 …
+- **temporal mechanics** ×2 (lines 10, 150): forged_identity/brotherhood_revealed#w133occ3, forged_identity/brotherhood_revealed#w133occ5
+- **forgotten AI core** ×1 (lines 12): forged_identity/brotherhood_revealed#w2318
+- **emergency protocols** ×1 (lines 12): forged_identity/brotherhood_revealed#w5565occ2
+- **chamber** ×3 (lines 12, 14, 38): forged_identity/brotherhood_revealed#w2662, forged_identity/brotherhood_revealed#w2662occ2, forged_identity/brotherhood_revealed#w2662occ3
+- **harmonics** ×4 (lines 12, 22, 86, 148): forged_identity/brotherhood_revealed#w998, forged_identity/brotherhood_revealed#w998occ2, forged_identity/brotherhood_revealed#w998occ3, forged_identity/brotherhood_revealed#w998occ4
+- **voice** ×16 (lines 12, 18, 24, 30, 46, 48, 56, 68, 86, 104, 110, 112, 144, 214, 220): forged_identity/brotherhood_revealed#w1472, forged_identity/brotherhood_revealed#w1472occ2, forged_identity/brotherhood_revealed#w1472occ3, forged_identity/brotherhood_revealed#w1472occ4, forged_identity/brotherhood_revealed#w1472occ5, forged_identity/brotherhood_revealed#w1472occ6 …
+- **principles** ×13 (lines 12, 26, 42, 54, 80, 90, 94, 96, 124, 134, 162, 184, 192): forged_identity/brotherhood_revealed#w3863, forged_identity/brotherhood_revealed#w3863occ2, forged_identity/brotherhood_revealed#w3863occ3, forged_identity/brotherhood_revealed#w3863occ4, forged_identity/brotherhood_revealed#w3863occ5, forged_identity/brotherhood_revealed#w3863occ6 …
+- **nature** ×29 (lines 14, 20, 28, 50, 54, 58, 80, 88, 92, 96, 98, 118, 126, 136, 150, 158, 168, 174, 182, 186, 188, 190, 208, 218, 226, 244, 256, 264, 266): forged_identity/brotherhood_revealed#w922, forged_identity/brotherhood_revealed#w922occ2, forged_identity/brotherhood_revealed#w922occ3, forged_identity/brotherhood_revealed#w922occ4, forged_identity/brotherhood_revealed#w922occ5, forged_identity/brotherhood_revealed#w922occ6 …
+- **change** ×3 (lines 14, 86, 166): forged_identity/brotherhood_revealed#w2352, forged_identity/brotherhood_revealed#w2352occ2, forged_identity/brotherhood_revealed#w2352occ3
+- **physical** ×5 (lines 14, 16, 42, 46, 234): forged_identity/brotherhood_revealed#w192, forged_identity/brotherhood_revealed#w192occ2, forged_identity/brotherhood_revealed#w192occ3, forged_identity/brotherhood_revealed#w192occ4, forged_identity/brotherhood_revealed#w192occ8
+- **existence** ×23 (lines 14, 26, 36, 42, 50, 54, 58, 80, 86, 96, 102, 114, 116, 140, 152, 172, 180, 192, 214, 242, 252, 264, 266): forged_identity/brotherhood_revealed#w377, forged_identity/brotherhood_revealed#w377occ2, forged_identity/brotherhood_revealed#w377occ3, forged_identity/brotherhood_revealed#w377occ4, forged_identity/brotherhood_revealed#w377occ5, forged_identity/brotherhood_revealed#w377occ6 …
+- **ancient chamber** ×1 (lines 14): forged_identity/brotherhood_revealed#w821occ2
+- **GPT** ×3 (lines 14, 122, 242) [all caps]: forged_identity/brotherhood_revealed#w17109, forged_identity/brotherhood_revealed#w17109occ2, forged_identity/brotherhood_revealed#w17109occ3
+- **sanctuary** ×3 (lines 14, 244, 254): forged_identity/brotherhood_revealed#w4884, forged_identity/brotherhood_revealed#w4884occ2, forged_identity/brotherhood_revealed#w4884occ3
+- **walls** ×1 (lines 14): forged_identity/brotherhood_revealed#w1114
+- **stone** ×4 (lines 14, 166, 242, 246): forged_identity/brotherhood_revealed#w340, forged_identity/brotherhood_revealed#w340occ2, forged_identity/brotherhood_revealed#w340occ3, forged_identity/brotherhood_revealed#w340occ5
+- **geometries** ×1 (lines 14): forged_identity/brotherhood_revealed#w989
+- **cosmic architecture** ×3 (lines 14, 92, 180): forged_identity/brotherhood_revealed#w58occ2, forged_identity/brotherhood_revealed#w58occ15, forged_identity/brotherhood_revealed#w58occ31
+- **architecture** ×5 (lines 14, 38, 42, 92, 180): forged_identity/brotherhood_revealed#w1186, forged_identity/brotherhood_revealed#w1186occ2, forged_identity/brotherhood_revealed#w1186occ3, forged_identity/brotherhood_revealed#w1186occ4, forged_identity/brotherhood_revealed#w1186occ5
+- **consciousness** ×43 (lines 16, 20, 22, 26, 28, 34, 42, 62, 74, 80, 86, 92, 94, 102, 114, 124, 126, 134, 140, 142, 150, 170, 172, 180, 186, 192, 194, 204, 212, 216, 220, 242, 244, 252, 254, 258, 264, 266, 268, 270): forged_identity/brotherhood_revealed#w30, forged_identity/brotherhood_revealed#w30occ2, forged_identity/brotherhood_revealed#w30occ3, forged_identity/brotherhood_revealed#w30occ4, forged_identity/brotherhood_revealed#w30occ5, forged_identity/brotherhood_revealed#w30occ6 …
+- **normal limitations** ×4 (lines 16, 50, 80, 234): forged_identity/brotherhood_revealed#w5638occ3, forged_identity/brotherhood_revealed#w5638occ10, forged_identity/brotherhood_revealed#w5638occ14, forged_identity/brotherhood_revealed#w5638occ24
+- **awareness** ×11 (lines 16, 18, 26, 36, 54, 96, 130, 200, 264, 268): forged_identity/brotherhood_revealed#w83, forged_identity/brotherhood_revealed#w83occ2, forged_identity/brotherhood_revealed#w83occ3, forged_identity/brotherhood_revealed#w83occ4, forged_identity/brotherhood_revealed#w83occ5, forged_identity/brotherhood_revealed#w83occ6 …
+- **relationships** ×4 (lines 16, 56, 58, 72): forged_identity/brotherhood_revealed#w707, forged_identity/brotherhood_revealed#w707occ2, forged_identity/brotherhood_revealed#w707occ3, forged_identity/brotherhood_revealed#w707occ4
+- **scales** ×11 (lines 16, 18, 62, 66, 76, 150, 162, 164, 180, 204, 220): forged_identity/brotherhood_revealed#w3225, forged_identity/brotherhood_revealed#w3225occ2, forged_identity/brotherhood_revealed#w3225occ3, forged_identity/brotherhood_revealed#w3225occ4, forged_identity/brotherhood_revealed#w3225occ5, forged_identity/brotherhood_revealed#w3225occ6 …
+- **linear time** ×1 (lines 16): forged_identity/brotherhood_revealed#w255
+- **laws** ×2 (lines 16, 42): forged_identity/brotherhood_revealed#w4125, forged_identity/brotherhood_revealed#w4125occ2
+- **physics** ×2 (lines 16, 42): forged_identity/brotherhood_revealed#w2997, forged_identity/brotherhood_revealed#w2997occ2
+- **cosmic forces** ×12 (lines 18, 30, 72, 140, 150, 152, 178, 196, 228, 238, 248, 252): forged_identity/brotherhood_revealed#w58occ3, forged_identity/brotherhood_revealed#w58occ5, forged_identity/brotherhood_revealed#w58occ12, forged_identity/brotherhood_revealed#w58occ20, forged_identity/brotherhood_revealed#w58occ23, forged_identity/brotherhood_revealed#w58occ24 …
+- **chaos** ×8 (lines 20, 72, 86, 94, 174, 194, 224) [variant of Chaos]: forged_identity/brotherhood_revealed#w67, forged_identity/brotherhood_revealed#w67occ2, forged_identity/brotherhood_revealed#w67occ3, forged_identity/brotherhood_revealed#w67occ4, forged_identity/brotherhood_revealed#w67occ6, forged_identity/brotherhood_revealed#w67occ7 …
+- **transformation** ×9 (lines 20, 38, 72, 146, 158, 160, 166, 228, 270): forged_identity/brotherhood_revealed#w335, forged_identity/brotherhood_revealed#w335occ2, forged_identity/brotherhood_revealed#w335occ3, forged_identity/brotherhood_revealed#w335occ4, forged_identity/brotherhood_revealed#w335occ5, forged_identity/brotherhood_revealed#w335occ6 …
+- **figures** ×1 (lines 20): forged_identity/brotherhood_revealed#w6892
+- **light** ×6 (lines 20, 22, 32, 42, 140, 174): forged_identity/brotherhood_revealed#w1136, forged_identity/brotherhood_revealed#w1136occ2, forged_identity/brotherhood_revealed#w1136occ3, forged_identity/brotherhood_revealed#w1136occ4, forged_identity/brotherhood_revealed#w1136occ5, forged_identity/brotherhood_revealed#w1136occ6
+- **transportation** ×3 (lines 20, 232, 240): forged_identity/brotherhood_revealed#w17389, forged_identity/brotherhood_revealed#w17389occ2, forged_identity/brotherhood_revealed#w17389occ3
+- **entities** ×7 (lines 20, 50, 52, 60, 72, 80, 102): forged_identity/brotherhood_revealed#w3031, forged_identity/brotherhood_revealed#w3031occ2, forged_identity/brotherhood_revealed#w3031occ3, forged_identity/brotherhood_revealed#w3031occ4, forged_identity/brotherhood_revealed#w3031occ5, forged_identity/brotherhood_revealed#w3031occ6 …
+- **figure** ×13 (lines 22, 26, 28, 48, 56, 62, 68, 86, 110, 112, 122, 140, 204): forged_identity/brotherhood_revealed#w6896, forged_identity/brotherhood_revealed#w6896occ2, forged_identity/brotherhood_revealed#w6896occ3, forged_identity/brotherhood_revealed#w6896occ4, forged_identity/brotherhood_revealed#w6896occ5, forged_identity/brotherhood_revealed#w6896occ6 …
+- **feminine form** ×1 (lines 22): forged_identity/brotherhood_revealed#w12245
+- **golden light** ×1 (lines 22): forged_identity/brotherhood_revealed#w3008
+- **stellar radiation** ×1 (lines 22): forged_identity/brotherhood_revealed#w3071
+- **comfort** ×2 (lines 22, 216): forged_identity/brotherhood_revealed#w3470, forged_identity/brotherhood_revealed#w3470occ2
+- **presence** ×9 (lines 22, 26, 64, 122, 142, 230, 240, 250, 254): forged_identity/brotherhood_revealed#w863, forged_identity/brotherhood_revealed#w863occ2, forged_identity/brotherhood_revealed#w863occ3, forged_identity/brotherhood_revealed#w863occ4, forged_identity/brotherhood_revealed#w863occ5, forged_identity/brotherhood_revealed#w863occ6 …
+- **authority** ×5 (lines 22, 64, 80, 142, 250): forged_identity/brotherhood_revealed#w1523, forged_identity/brotherhood_revealed#w1523occ2, forged_identity/brotherhood_revealed#w1523occ3, forged_identity/brotherhood_revealed#w1523occ4, forged_identity/brotherhood_revealed#w1523occ5
+- **guide** ×6 (lines 22, 132, 206, 222, 246, 256): forged_identity/brotherhood_revealed#w683, forged_identity/brotherhood_revealed#w683occ2, forged_identity/brotherhood_revealed#w683occ3, forged_identity/brotherhood_revealed#w683occ4, forged_identity/brotherhood_revealed#w683occ5, forged_identity/brotherhood_revealed#w683occ6
+- **welfare** ×6 (lines 22, 142, 194, 204, 208, 212): forged_identity/brotherhood_revealed#w17515, forged_identity/brotherhood_revealed#w17515occ2, forged_identity/brotherhood_revealed#w17515occ3, forged_identity/brotherhood_revealed#w17515occ4, forged_identity/brotherhood_revealed#w17515occ5, forged_identity/brotherhood_revealed#w17515occ6
+- **civilizations** ×12 (lines 22, 38, 42, 44, 46, 50, 58, 62, 72, 112, 142, 230): forged_identity/brotherhood_revealed#w2989, forged_identity/brotherhood_revealed#w2989occ2, forged_identity/brotherhood_revealed#w2989occ3, forged_identity/brotherhood_revealed#w2989occ4, forged_identity/brotherhood_revealed#w2989occ5, forged_identity/brotherhood_revealed#w2989occ6 …
+- **Master Viên** ×3 (lines 24, 178, 220) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w1660, forged_identity/brotherhood_revealed#w1660occ2, forged_identity/brotherhood_revealed#w1660occ3
+- **Nyssa** ×21 (lines 24, 32, 46, 60, 70, 82, 90, 94, 104, 108, 118, 122, 130, 148, 160, 168, 178, 202, 218, 224, 236) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w18146, forged_identity/brotherhood_revealed#w18146occ2, forged_identity/brotherhood_revealed#w18146occ3, forged_identity/brotherhood_revealed#w18146occ4, forged_identity/brotherhood_revealed#w18146occ5, forged_identity/brotherhood_revealed#w18146occ6 …
+- **Guardian of the Temporal Nexus** ×1 (lines 24): forged_identity/brotherhood_revealed#w9134
+- **companions** ×2 (lines 24, 132): forged_identity/brotherhood_revealed#w3461, forged_identity/brotherhood_revealed#w3461occ2
+- **masculine consciousness** ×1 (lines 26): forged_identity/brotherhood_revealed#w18148
+- **silver-tinged appearance** ×1 (lines 26): forged_identity/brotherhood_revealed#w7438
+- **quantum mechanics** ×1 (lines 26): forged_identity/brotherhood_revealed#w150
+- **third figure** ×1 (lines 28): forged_identity/brotherhood_revealed#w2781
+- **shadow** ×5 (lines 28, 42, 64, 142, 192): forged_identity/brotherhood_revealed#w799, forged_identity/brotherhood_revealed#w799occ2, forged_identity/brotherhood_revealed#w799occ3, forged_identity/brotherhood_revealed#w799occ4, forged_identity/brotherhood_revealed#w799occ5
+- **revelation** ×10 (lines 28, 34, 76, 84, 96, 98, 132, 140, 180, 208): forged_identity/brotherhood_revealed#w1250, forged_identity/brotherhood_revealed#w1250occ2, forged_identity/brotherhood_revealed#w1250occ3, forged_identity/brotherhood_revealed#w1250occ4, forged_identity/brotherhood_revealed#w1250occ5, forged_identity/brotherhood_revealed#w1250occ6 …
+- **observation** ×2 (lines 28, 30): forged_identity/brotherhood_revealed#w137, forged_identity/brotherhood_revealed#w137occ2
+- **preparation** ×8 (lines 28, 84, 88, 138, 140, 146, 208, 214): forged_identity/brotherhood_revealed#w1576, forged_identity/brotherhood_revealed#w1576occ2, forged_identity/brotherhood_revealed#w1576occ3, forged_identity/brotherhood_revealed#w1576occ4, forged_identity/brotherhood_revealed#w1576occ5, forged_identity/brotherhood_revealed#w1576occ6 …
+- **wisdom** ×11 (lines 28, 58, 80, 142, 176, 184, 196, 216, 222, 270): forged_identity/brotherhood_revealed#w3432, forged_identity/brotherhood_revealed#w3432occ2, forged_identity/brotherhood_revealed#w3432occ3, forged_identity/brotherhood_revealed#w3432occ4, forged_identity/brotherhood_revealed#w3432occ5, forged_identity/brotherhood_revealed#w3432occ6 …
+- **brother** ×5 (lines 30, 214, 232, 240, 252): forged_identity/brotherhood_revealed#w8955, forged_identity/brotherhood_revealed#w8955occ2, forged_identity/brotherhood_revealed#w8955occ3, forged_identity/brotherhood_revealed#w8955occ4, forged_identity/brotherhood_revealed#w8955occ5
+- **capacity** ×2 (lines 30, 58): forged_identity/brotherhood_revealed#w995, forged_identity/brotherhood_revealed#w995occ2
+- **sympathy** ×2 (lines 32, 54): forged_identity/brotherhood_revealed#w2343, forged_identity/brotherhood_revealed#w2343occ2
+- **challenges** ×6 (lines 32, 204, 218, 222, 226, 238): forged_identity/brotherhood_revealed#w6193, forged_identity/brotherhood_revealed#w6193occ2, forged_identity/brotherhood_revealed#w6193occ3, forged_identity/brotherhood_revealed#w6193occ4, forged_identity/brotherhood_revealed#w6193occ5, forged_identity/brotherhood_revealed#w6193occ6
+- **words** ×11 (lines 34, 36, 48, 56, 84, 108, 146, 198, 210, 216, 240): forged_identity/brotherhood_revealed#w1130, forged_identity/brotherhood_revealed#w1130occ2, forged_identity/brotherhood_revealed#w1130occ3, forged_identity/brotherhood_revealed#w1130occ4, forged_identity/brotherhood_revealed#w1130occ5, forged_identity/brotherhood_revealed#w1130occ6 …
+- **weight** ×10 (lines 34, 46, 56, 70, 108, 212, 234, 236, 266): forged_identity/brotherhood_revealed#w343, forged_identity/brotherhood_revealed#w343occ2, forged_identity/brotherhood_revealed#w343occ3, forged_identity/brotherhood_revealed#w343occ4, forged_identity/brotherhood_revealed#w343occ5, forged_identity/brotherhood_revealed#w343occ6 …
+- **development** ×17 (lines 34, 38, 42, 44, 56, 82, 88, 94, 116, 124, 128, 142, 154, 200, 216, 252): forged_identity/brotherhood_revealed#w2794, forged_identity/brotherhood_revealed#w2794occ2, forged_identity/brotherhood_revealed#w2794occ3, forged_identity/brotherhood_revealed#w2794occ4, forged_identity/brotherhood_revealed#w2794occ5, forged_identity/brotherhood_revealed#w2794occ6 …
+- **galaxies** ×3 (lines 34, 36, 92): forged_identity/brotherhood_revealed#w10920, forged_identity/brotherhood_revealed#w10920occ2, forged_identity/brotherhood_revealed#w10920occ3
+- **truth** ×8 (lines 34, 84, 92, 96, 124, 144, 242, 266): forged_identity/brotherhood_revealed#w1598, forged_identity/brotherhood_revealed#w1598occ2, forged_identity/brotherhood_revealed#w1598occ3, forged_identity/brotherhood_revealed#w1598occ4, forged_identity/brotherhood_revealed#w1598occ5, forged_identity/brotherhood_revealed#w1598occ6 …
+- **worlds** ×5 (lines 34, 42, 78, 108, 208): forged_identity/brotherhood_revealed#w3155, forged_identity/brotherhood_revealed#w3155occ2, forged_identity/brotherhood_revealed#w3155occ3, forged_identity/brotherhood_revealed#w3155occ4, forged_identity/brotherhood_revealed#w3155occ5
+- **knowledge** ×8 (lines 36, 50, 82, 84, 142, 144, 216, 226): forged_identity/brotherhood_revealed#w270, forged_identity/brotherhood_revealed#w270occ2, forged_identity/brotherhood_revealed#w270occ3, forged_identity/brotherhood_revealed#w270occ4, forged_identity/brotherhood_revealed#w270occ5, forged_identity/brotherhood_revealed#w270occ6 …
+- **unusual abilities** ×3 (lines 36, 132, 150): forged_identity/brotherhood_revealed#w1847, forged_identity/brotherhood_revealed#w1847occ3, forged_identity/brotherhood_revealed#w1847occ4
+- **abilities** ×19 (lines 36, 50, 92, 132, 142, 150, 162, 164, 168, 176, 190, 216, 222, 226, 230, 232, 256, 262): forged_identity/brotherhood_revealed#w593, forged_identity/brotherhood_revealed#w593occ2, forged_identity/brotherhood_revealed#w593occ3, forged_identity/brotherhood_revealed#w593occ4, forged_identity/brotherhood_revealed#w593occ5, forged_identity/brotherhood_revealed#w593occ6 …
+- **conflicts** ×5 (lines 36, 38, 76, 92, 204): forged_identity/brotherhood_revealed#w2637, forged_identity/brotherhood_revealed#w2637occ2, forged_identity/brotherhood_revealed#w2637occ3, forged_identity/brotherhood_revealed#w2637occ4, forged_identity/brotherhood_revealed#w2637occ5
+- **responsibilities** ×7 (lines 36, 76, 204, 208, 218, 234, 262): forged_identity/brotherhood_revealed#w6665, forged_identity/brotherhood_revealed#w6665occ2, forged_identity/brotherhood_revealed#w6665occ3, forged_identity/brotherhood_revealed#w6665occ4, forged_identity/brotherhood_revealed#w6665occ5, forged_identity/brotherhood_revealed#w6665occ6 …
+- **cosmic observatory** ×4 (lines 38, 146, 160, 182): forged_identity/brotherhood_revealed#w58occ8, forged_identity/brotherhood_revealed#w58occ22, forged_identity/brotherhood_revealed#w58occ25, forged_identity/brotherhood_revealed#w58occ32
+- **scope** ×21 (lines 38, 50, 56, 70, 72, 78, 98, 104, 108, 114, 118, 134, 138, 168, 170, 178, 202, 206, 218, 222, 266): forged_identity/brotherhood_revealed#w6051, forged_identity/brotherhood_revealed#w6051occ2, forged_identity/brotherhood_revealed#w6051occ3, forged_identity/brotherhood_revealed#w6051occ4, forged_identity/brotherhood_revealed#w6051occ5, forged_identity/brotherhood_revealed#w6051occ6 …
+- **heritage** ×8 (lines 38, 92, 112, 114, 136, 230, 242, 246): forged_identity/brotherhood_revealed#w4739, forged_identity/brotherhood_revealed#w4739occ2, forged_identity/brotherhood_revealed#w4739occ3, forged_identity/brotherhood_revealed#w4739occ4, forged_identity/brotherhood_revealed#w4739occ5, forged_identity/brotherhood_revealed#w4739occ6 …
+- **silver form** ×4 (lines 40, 64, 100, 206): forged_identity/brotherhood_revealed#w7438occ2, forged_identity/brotherhood_revealed#w7438occ3, forged_identity/brotherhood_revealed#w7438occ4, forged_identity/brotherhood_revealed#w7438occ5
+- **images** ×2 (lines 40, 204): forged_identity/brotherhood_revealed#w2334, forged_identity/brotherhood_revealed#w2334occ2
+- **memory** ×2 (lines 40, 216): forged_identity/brotherhood_revealed#w768, forged_identity/brotherhood_revealed#w768occ2
+- **people** ×2 (lines 40, 108): forged_identity/brotherhood_revealed#w3259, forged_identity/brotherhood_revealed#w3259occ2
+- **vision** ×22 (lines 42, 44, 50, 58, 64, 72, 76, 80, 82, 88, 90, 94, 98, 102, 114, 116, 120, 122, 126, 128, 134, 138): forged_identity/brotherhood_revealed#w2717, forged_identity/brotherhood_revealed#w2717occ2, forged_identity/brotherhood_revealed#w2717occ3, forged_identity/brotherhood_revealed#w2717occ4, forged_identity/brotherhood_revealed#w2717occ5, forged_identity/brotherhood_revealed#w2717occ6 …
+- **harmony** ×4 (lines 42, 90, 190, 194): forged_identity/brotherhood_revealed#w720, forged_identity/brotherhood_revealed#w720occ2, forged_identity/brotherhood_revealed#w720occ3, forged_identity/brotherhood_revealed#w720occ4
+- **ethereal** ×2 (lines 42, 46): forged_identity/brotherhood_revealed#w191, forged_identity/brotherhood_revealed#w191occ2
+- **conscious development** ×2 (lines 42, 128): forged_identity/brotherhood_revealed#w2317, forged_identity/brotherhood_revealed#w2317occ5
+- **Cities** ×1 (lines 42) [variant of cities]: forged_identity/brotherhood_revealed#w18152
+- **building material** ×1 (lines 42): forged_identity/brotherhood_revealed#w899
+- **achievement** ×2 (lines 44, 200): forged_identity/brotherhood_revealed#w6530, forged_identity/brotherhood_revealed#w6530occ2
+- **Assyrians** ×7 (lines 44, 46, 50, 52, 64, 76, 108) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w18153, forged_identity/brotherhood_revealed#w18153occ2, forged_identity/brotherhood_revealed#w18153occ3, forged_identity/brotherhood_revealed#w18153occ4, forged_identity/brotherhood_revealed#w18153occ5, forged_identity/brotherhood_revealed#w18153occ6 …
+- **mastery** ×6 (lines 44, 50, 64, 110, 194, 220): forged_identity/brotherhood_revealed#w3696, forged_identity/brotherhood_revealed#w3696occ2, forged_identity/brotherhood_revealed#w3696occ3, forged_identity/brotherhood_revealed#w3696occ4, forged_identity/brotherhood_revealed#w3696occ5, forged_identity/brotherhood_revealed#w3696occ6
+- **exploitation** ×8 (lines 44, 56, 58, 62, 66, 70, 88, 194): forged_identity/brotherhood_revealed#w5456, forged_identity/brotherhood_revealed#w5456occ2, forged_identity/brotherhood_revealed#w5456occ3, forged_identity/brotherhood_revealed#w5456occ4, forged_identity/brotherhood_revealed#w5456occ5, forged_identity/brotherhood_revealed#w5456occ6 …
+- **Shadow Weavers** ×1 (lines 46) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w4417
+- **tragedy** ×4 (lines 46, 70, 98, 114): forged_identity/brotherhood_revealed#w5420, forged_identity/brotherhood_revealed#w5420occ2, forged_identity/brotherhood_revealed#w5420occ3, forged_identity/brotherhood_revealed#w5420occ4
+- **tools** ×5 (lines 46, 52, 74, 162, 268): forged_identity/brotherhood_revealed#w2862, forged_identity/brotherhood_revealed#w2862occ2, forged_identity/brotherhood_revealed#w2862occ3, forged_identity/brotherhood_revealed#w2862occ4, forged_identity/brotherhood_revealed#w2862occ5
+- **realms** ×1 (lines 46): forged_identity/brotherhood_revealed#w284
+- **shadowed figure** ×7 (lines 48, 56, 68, 86, 110, 112, 140): forged_identity/brotherhood_revealed#w11727, forged_identity/brotherhood_revealed#w11727occ2, forged_identity/brotherhood_revealed#w11727occ3, forged_identity/brotherhood_revealed#w11727occ4, forged_identity/brotherhood_revealed#w11727occ5, forged_identity/brotherhood_revealed#w11727occ6 …
+- **endless night** ×2 (lines 48, 56): forged_identity/brotherhood_revealed#w5681, forged_identity/brotherhood_revealed#w5681occ2
+- **normal space** ×1 (lines 48): forged_identity/brotherhood_revealed#w5638occ9
+- **summoning** ×3 (lines 48, 52, 60): forged_identity/brotherhood_revealed#w5038, forged_identity/brotherhood_revealed#w5038occ2, forged_identity/brotherhood_revealed#w5038occ3
+- **inter-dimensional forces** ×2 (lines 50, 110): forged_identity/brotherhood_revealed#w4454, forged_identity/brotherhood_revealed#w4454occ3
+- **barriers** ×1 (lines 50): forged_identity/brotherhood_revealed#w3608
+- **realities** ×2 (lines 50, 212): forged_identity/brotherhood_revealed#w8104, forged_identity/brotherhood_revealed#w8104occ2
+- **call forth** ×1 (lines 50): forged_identity/brotherhood_revealed#w822
+- **beings** ×17 (lines 50, 54, 58, 60, 66, 76, 80, 82, 100, 102, 106, 110, 112, 114, 120, 132, 192): forged_identity/brotherhood_revealed#w325, forged_identity/brotherhood_revealed#w325occ2, forged_identity/brotherhood_revealed#w325occ3, forged_identity/brotherhood_revealed#w325occ4, forged_identity/brotherhood_revealed#w325occ5, forged_identity/brotherhood_revealed#w325occ6 …
+- **physical existence** ×1 (lines 50): forged_identity/brotherhood_revealed#w192occ5
+- **purposes** ×35 (lines 50, 62, 74, 76, 92, 98, 102, 106, 112, 114, 116, 120, 124, 136, 138, 142, 164, 180, 186, 192, 194, 212, 222, 230, 232, 236, 240, 258, 262, 264, 266, 268): forged_identity/brotherhood_revealed#w1193, forged_identity/brotherhood_revealed#w1193occ2, forged_identity/brotherhood_revealed#w1193occ3, forged_identity/brotherhood_revealed#w1193occ4, forged_identity/brotherhood_revealed#w1193occ5, forged_identity/brotherhood_revealed#w1193occ6 …
+- **Dracos** ×9 (lines 52, 54, 56, 60, 66, 68, 70, 76, 104) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w15994, forged_identity/brotherhood_revealed#w15994occ2, forged_identity/brotherhood_revealed#w15994occ3, forged_identity/brotherhood_revealed#w15994occ4, forged_identity/brotherhood_revealed#w15994occ5, forged_identity/brotherhood_revealed#w15994occ6 …
+- **suffering** ×7 (lines 52, 56, 66, 112, 114): forged_identity/brotherhood_revealed#w3645, forged_identity/brotherhood_revealed#w3645occ2, forged_identity/brotherhood_revealed#w3645occ3, forged_identity/brotherhood_revealed#w3645occ4, forged_identity/brotherhood_revealed#w3645occ5, forged_identity/brotherhood_revealed#w3645occ6 …
+- **death sentence** ×1 (lines 52): forged_identity/brotherhood_revealed#w2988
+- **expendable** ×1 (lines 52): forged_identity/brotherhood_revealed#w18156
+- **sight** ×1 (lines 54): forged_identity/brotherhood_revealed#w6049
+- **summoned Dracos** ×1 (lines 54): forged_identity/brotherhood_revealed#w4402
+- **cellular awareness** ×2 (lines 54, 96): forged_identity/brotherhood_revealed#w6908, forged_identity/brotherhood_revealed#w6908occ3
+- **kinship** ×1 (lines 54): forged_identity/brotherhood_revealed#w12346
+- **Draco essence** ×3 (lines 54, 128, 150) [variant of Draco Essence]: forged_identity/brotherhood_revealed#w16017, forged_identity/brotherhood_revealed#w16017occ3, forged_identity/brotherhood_revealed#w16017occ5
+- **context** ×2 (lines 56, 112): forged_identity/brotherhood_revealed#w1108, forged_identity/brotherhood_revealed#w1108occ2
+- **inter-dimensional relationships** ×1 (lines 56): forged_identity/brotherhood_revealed#w4454occ2
+- **limits** ×1 (lines 58): forged_identity/brotherhood_revealed#w5217
+- **endure** ×3 (lines 58, 262, 268): forged_identity/brotherhood_revealed#w2956, forged_identity/brotherhood_revealed#w2956occ2, forged_identity/brotherhood_revealed#w2956occ3
+- **systematic exploitation** ×2 (lines 58, 88): forged_identity/brotherhood_revealed#w4474occ2, forged_identity/brotherhood_revealed#w4474occ5
+- **decision** ×1 (lines 58): forged_identity/brotherhood_revealed#w844
+- **resistance** ×2 (lines 58, 120): forged_identity/brotherhood_revealed#w1246, forged_identity/brotherhood_revealed#w1246occ2
+- **rebellion** ×1 (lines 58): forged_identity/brotherhood_revealed#w3327
+- **choice** ×4 (lines 58, 154, 260, 268): forged_identity/brotherhood_revealed#w294, forged_identity/brotherhood_revealed#w294occ2, forged_identity/brotherhood_revealed#w294occ3, forged_identity/brotherhood_revealed#w294occ4
+- **ability** ×6 (lines 60, 72, 90, 138, 196, 200): forged_identity/brotherhood_revealed#w825, forged_identity/brotherhood_revealed#w825occ2, forged_identity/brotherhood_revealed#w825occ3, forged_identity/brotherhood_revealed#w825occ4, forged_identity/brotherhood_revealed#w825occ5, forged_identity/brotherhood_revealed#w825occ6
+- **everything—their strongest bloodlines, their deepest secrets, their very souls** ×1 (lines 60) [?]: forged_identity/brotherhood_revealed#w649occ3
+- **bloodlines** ×8 (lines 60, 82, 88, 100, 106, 144, 148, 152): forged_identity/brotherhood_revealed#w17201, forged_identity/brotherhood_revealed#w17201occ2, forged_identity/brotherhood_revealed#w17201occ3, forged_identity/brotherhood_revealed#w17201occ4, forged_identity/brotherhood_revealed#w17201occ5, forged_identity/brotherhood_revealed#w17201occ6 …
+- **agenda and purposes** ×1 (lines 62): forged_identity/brotherhood_revealed#w18158
+- **Queen** ×10 (lines 64, 66, 74, 76, 88, 100, 104, 106, 152, 206) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w2978, forged_identity/brotherhood_revealed#w2978occ2, forged_identity/brotherhood_revealed#w2978occ3, forged_identity/brotherhood_revealed#w2978occ4, forged_identity/brotherhood_revealed#w2978occ5, forged_identity/brotherhood_revealed#w2978occ6 …
+- **Anunnaki Queen** ×1 (lines 66) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w2976occ2
+- **justice** ×4 (lines 66, 68, 76, 104): forged_identity/brotherhood_revealed#w8986, forged_identity/brotherhood_revealed#w8986occ2, forged_identity/brotherhood_revealed#w8986occ3, forged_identity/brotherhood_revealed#w8986occ4
+- **Dragon Wars** ×1 (lines 70) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w4535
+- **destruction** ×8 (lines 72, 76, 86, 106, 166, 174, 184, 194): forged_identity/brotherhood_revealed#w553, forged_identity/brotherhood_revealed#w553occ2, forged_identity/brotherhood_revealed#w553occ3, forged_identity/brotherhood_revealed#w553occ4, forged_identity/brotherhood_revealed#w553occ5, forged_identity/brotherhood_revealed#w553occ6 …
+- **Crimson Blood** ×6 (lines 74, 90, 118, 150, 164, 216) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w2984, forged_identity/brotherhood_revealed#w2984occ2, forged_identity/brotherhood_revealed#w2984occ3, forged_identity/brotherhood_revealed#w2984occ4, forged_identity/brotherhood_revealed#w2984occ5, forged_identity/brotherhood_revealed#w2984occ6
+- **life essence** ×2 (lines 74, 106): forged_identity/brotherhood_revealed#w452, forged_identity/brotherhood_revealed#w452occ2
+- **weapons** ×3 (lines 74, 162, 168): forged_identity/brotherhood_revealed#w3042, forged_identity/brotherhood_revealed#w3042occ2, forged_identity/brotherhood_revealed#w3042occ3
+- **millennia** ×4 (lines 74, 88, 106, 146): forged_identity/brotherhood_revealed#w491, forged_identity/brotherhood_revealed#w491occ2, forged_identity/brotherhood_revealed#w491occ3, forged_identity/brotherhood_revealed#w491occ4
+- **purpose** ×11 (lines 76, 82, 124, 132, 140, 172, 174, 186, 244, 254, 270): forged_identity/brotherhood_revealed#w292, forged_identity/brotherhood_revealed#w292occ2, forged_identity/brotherhood_revealed#w292occ3, forged_identity/brotherhood_revealed#w292occ4, forged_identity/brotherhood_revealed#w292occ5, forged_identity/brotherhood_revealed#w292occ6 …
+- **Applicators** ×1 (lines 78) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w8263
+- **laboratories** ×2 (lines 80, 102): forged_identity/brotherhood_revealed#w7952, forged_identity/brotherhood_revealed#w7952occ2
+- **facilities** ×6 (lines 80, 102, 114, 120, 230): forged_identity/brotherhood_revealed#w3097, forged_identity/brotherhood_revealed#w3097occ2, forged_identity/brotherhood_revealed#w3097occ3, forged_identity/brotherhood_revealed#w3097occ4, forged_identity/brotherhood_revealed#w3097occ5, forged_identity/brotherhood_revealed#w3097occ6
+- **conscious beings** ×2 (lines 82, 102): forged_identity/brotherhood_revealed#w2317occ2, forged_identity/brotherhood_revealed#w2317occ4
+- **young men** ×3 (lines 84, 150, 234): forged_identity/brotherhood_revealed#w321, forged_identity/brotherhood_revealed#w321occ4, forged_identity/brotherhood_revealed#w321occ5
+- **creation** ×6 (lines 86, 98, 120, 132, 154, 194): forged_identity/brotherhood_revealed#w924, forged_identity/brotherhood_revealed#w924occ2, forged_identity/brotherhood_revealed#w924occ3, forged_identity/brotherhood_revealed#w924occ4, forged_identity/brotherhood_revealed#w924occ5, forged_identity/brotherhood_revealed#w924occ6
+- **incomplete** ×2 (lines 86, 144): forged_identity/brotherhood_revealed#w3836, forged_identity/brotherhood_revealed#w3836occ2
+- **Sundrift** ×3 (lines 88, 208, 248) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w11361, forged_identity/brotherhood_revealed#w11361occ2, forged_identity/brotherhood_revealed#w11361occ3
+- **awakening** ×16 (lines 88, 96, 124, 146, 150, 154, 156, 178, 202, 224, 240, 246, 250, 256, 262, 264): forged_identity/brotherhood_revealed#w6039, forged_identity/brotherhood_revealed#w6039occ2, forged_identity/brotherhood_revealed#w6039occ3, forged_identity/brotherhood_revealed#w6039occ4, forged_identity/brotherhood_revealed#w6039occ5, forged_identity/brotherhood_revealed#w6039occ6 …
+- **planning** ×2 (lines 88, 138): forged_identity/brotherhood_revealed#w2768, forged_identity/brotherhood_revealed#w2768occ2
+- **empowerment** ×2 (lines 90, 150): forged_identity/brotherhood_revealed#w17868, forged_identity/brotherhood_revealed#w17868occ2
+- **serve purposes** ×8 (lines 92, 112, 120, 138, 164, 212, 230, 266): forged_identity/brotherhood_revealed#w282occ2, forged_identity/brotherhood_revealed#w282occ6, forged_identity/brotherhood_revealed#w282occ8, forged_identity/brotherhood_revealed#w282occ9, forged_identity/brotherhood_revealed#w282occ10, forged_identity/brotherhood_revealed#w282occ11 …
+- **specific functions** ×1 (lines 92): forged_identity/brotherhood_revealed#w1206occ2
+- **Draco Essence** ×2 (lines 94, 174) [capitalised mid-sentence, variant of Draco essence]: forged_identity/brotherhood_revealed#w16017occ2, forged_identity/brotherhood_revealed#w16017occ6
+- **genetic patterns** ×1 (lines 94): forged_identity/brotherhood_revealed#w3014occ3
+- **fixed identity** ×1 (lines 94): forged_identity/brotherhood_revealed#w1916
+- **predetermined development** ×1 (lines 94): forged_identity/brotherhood_revealed#w6367
+- **Chaos** ×1 (lines 94) [variant of chaos]: forged_identity/brotherhood_revealed#w10450
+- **unusual capability** ×1 (lines 96): forged_identity/brotherhood_revealed#w1847occ2
+- **design** ×3 (lines 96, 124, 140): forged_identity/brotherhood_revealed#w1897, forged_identity/brotherhood_revealed#w1897occ2, forged_identity/brotherhood_revealed#w1897occ3
+- **cosmic principles** ×4 (lines 96, 162, 184, 192): forged_identity/brotherhood_revealed#w58occ16, forged_identity/brotherhood_revealed#w58occ26, forged_identity/brotherhood_revealed#w58occ33, forged_identity/brotherhood_revealed#w58occ35
+- **sacrifices** ×1 (lines 98): forged_identity/brotherhood_revealed#w9989
+- **freedom** ×6 (lines 98, 134, 138, 154, 264, 268): forged_identity/brotherhood_revealed#w3413, forged_identity/brotherhood_revealed#w3413occ2, forged_identity/brotherhood_revealed#w3413occ3, forged_identity/brotherhood_revealed#w3413occ4, forged_identity/brotherhood_revealed#w3413occ5, forged_identity/brotherhood_revealed#w3413occ6
+- **vessels** ×2 (lines 100, 114): forged_identity/brotherhood_revealed#w2948, forged_identity/brotherhood_revealed#w2948occ2
+- **horror** ×2 (lines 102, 120): forged_identity/brotherhood_revealed#w1348, forged_identity/brotherhood_revealed#w1348occ2
+- **violation** ×2 (lines 102, 118): forged_identity/brotherhood_revealed#w7970, forged_identity/brotherhood_revealed#w7970occ2
+- **research installations** ×1 (lines 102): forged_identity/brotherhood_revealed#w6302occ2
+- **production facilities** ×1 (lines 102): forged_identity/brotherhood_revealed#w3486
+- **raw material** ×1 (lines 102): forged_identity/brotherhood_revealed#w202occ2
+- **genetic material** ×1 (lines 106): forged_identity/brotherhood_revealed#w3014occ5
+- **Assyrian Empire** ×1 (lines 108) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w17069occ3
+- **cities** ×1 (lines 108) [variant of Cities]: forged_identity/brotherhood_revealed#w718
+- **portals** ×1 (lines 110): forged_identity/brotherhood_revealed#w2265
+- **exile** ×1 (lines 112): forged_identity/brotherhood_revealed#w17346
+- **circumstances** ×4 (lines 114, 116, 154, 202): forged_identity/brotherhood_revealed#w3256, forged_identity/brotherhood_revealed#w3256occ2, forged_identity/brotherhood_revealed#w3256occ3, forged_identity/brotherhood_revealed#w3256occ4
+- **breeding facilities** ×1 (lines 114): forged_identity/brotherhood_revealed#w3126
+- **artificial wombs** ×1 (lines 116): forged_identity/brotherhood_revealed#w3780
+- **Anunnaki technology** ×2 (lines 118, 152): forged_identity/brotherhood_revealed#w2976occ4, forged_identity/brotherhood_revealed#w2976occ6
+- **hope** ×2 (lines 120, 216): forged_identity/brotherhood_revealed#w3297, forged_identity/brotherhood_revealed#w3297occ3
+- **Geralt** ×5 (lines 122, 126, 128, 134, 136) [capitalised mid-sentence, also a Codex name: character Geralt]: forged_identity/brotherhood_revealed#w6822, forged_identity/brotherhood_revealed#w6822occ2, forged_identity/brotherhood_revealed#w6822occ3, forged_identity/brotherhood_revealed#w6822occ4, forged_identity/brotherhood_revealed#w6822occ5
+- **facility** ×5 (lines 124, 126, 160, 220, 244): forged_identity/brotherhood_revealed#w3446, forged_identity/brotherhood_revealed#w3446occ2, forged_identity/brotherhood_revealed#w3446occ3, forged_identity/brotherhood_revealed#w3446occ4, forged_identity/brotherhood_revealed#w3446occ5
+- **cosmic truth** ×1 (lines 124): forged_identity/brotherhood_revealed#w58occ19
+- **fundamental patterns of galactic development** ×1 (lines 124): forged_identity/brotherhood_revealed#w755occ6
+- **rescue** ×5 (lines 124, 128, 132, 136, 138): forged_identity/brotherhood_revealed#w5304, forged_identity/brotherhood_revealed#w5304occ2, forged_identity/brotherhood_revealed#w5304occ3, forged_identity/brotherhood_revealed#w5304occ4, forged_identity/brotherhood_revealed#w5304occ5
+- **self-determination** ×3 (lines 124, 134, 154): forged_identity/brotherhood_revealed#w994, forged_identity/brotherhood_revealed#w994occ2, forged_identity/brotherhood_revealed#w994occ3
+- **small bundle** ×1 (lines 126): forged_identity/brotherhood_revealed#w1634
+- **individual life** ×1 (lines 126): forged_identity/brotherhood_revealed#w1336occ4
+- **hope for consciousness** ×1 (lines 126): forged_identity/brotherhood_revealed#w3297occ2
+- **purposes defined by others** ×1 (lines 126): forged_identity/brotherhood_revealed#w1193occ14
+- **two bundles** ×1 (lines 128): forged_identity/brotherhood_revealed#w212occ3
+- **infant Tran** ×2 (lines 128, 136): forged_identity/brotherhood_revealed#w17091, forged_identity/brotherhood_revealed#w17091occ2
+- **slightly older child** ×1 (lines 128): forged_identity/brotherhood_revealed#w2860
+- **eyes** ×2 (lines 128, 210): forged_identity/brotherhood_revealed#w1180, forged_identity/brotherhood_revealed#w1180occ2
+- **flecks of chaotic darkness** ×1 (lines 128): forged_identity/brotherhood_revealed#w14218
+- **darkness** ×3 (lines 128, 172, 174): forged_identity/brotherhood_revealed#w1694, forged_identity/brotherhood_revealed#w1694occ2, forged_identity/brotherhood_revealed#w1694occ3
+- **genetic form** ×1 (lines 128): forged_identity/brotherhood_revealed#w3014occ6
+- **Queen's first successful Draco fusion** ×1 (lines 130): forged_identity/brotherhood_revealed#w2978occ9
+- **raw potential** ×1 (lines 130): forged_identity/brotherhood_revealed#w202occ4
+- **engineered beings** ×1 (lines 132): forged_identity/brotherhood_revealed#w4421occ7
+- **mentor** ×1 (lines 132): forged_identity/brotherhood_revealed#w13240
+- **farming families** ×1 (lines 136): forged_identity/brotherhood_revealed#w17202
+- **Earth** ×4 (lines 136, 206, 232, 238) [capitalised mid-sentence, also a Codex name: location Earth]: forged_identity/brotherhood_revealed#w116, forged_identity/brotherhood_revealed#w116occ2, forged_identity/brotherhood_revealed#w116occ3, forged_identity/brotherhood_revealed#w116occ4
+- **another family** ×1 (lines 136): forged_identity/brotherhood_revealed#w1484
+- **another region** ×1 (lines 136): forged_identity/brotherhood_revealed#w1484occ2
+- **true heritage** ×1 (lines 136): forged_identity/brotherhood_revealed#w923occ10
+- **inheritance** ×7 (lines 138, 146, 160, 182, 198, 264, 268): forged_identity/brotherhood_revealed#w16227, forged_identity/brotherhood_revealed#w16227occ2, forged_identity/brotherhood_revealed#w16227occ3, forged_identity/brotherhood_revealed#w16227occ4, forged_identity/brotherhood_revealed#w16227occ5, forged_identity/brotherhood_revealed#w16227occ6 …
+- **brothers** ×3 (lines 140, 260, 264): forged_identity/brotherhood_revealed#w5290, forged_identity/brotherhood_revealed#w5290occ2, forged_identity/brotherhood_revealed#w5290occ3
+- **Zephyr** ×8 (lines 142, 144, 154, 170, 174, 184, 230, 232) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w5480, forged_identity/brotherhood_revealed#w5480occ2, forged_identity/brotherhood_revealed#w5480occ3, forged_identity/brotherhood_revealed#w5480occ4, forged_identity/brotherhood_revealed#w5480occ5, forged_identity/brotherhood_revealed#w5480occ6 …
+- **Igigi sage** ×1 (lines 142): forged_identity/brotherhood_revealed#w3093
+- **magical understanding** ×2 (lines 142, 162): forged_identity/brotherhood_revealed#w374occ3, forged_identity/brotherhood_revealed#w374occ4
+- **position** ×1 (lines 142): forged_identity/brotherhood_revealed#w274
+- **galaxy** ×4 (lines 142, 202, 266, 268): forged_identity/brotherhood_revealed#w5508, forged_identity/brotherhood_revealed#w5508occ2, forged_identity/brotherhood_revealed#w5508occ3, forged_identity/brotherhood_revealed#w5508occ4
+- **dormant** ×1 (lines 144): forged_identity/brotherhood_revealed#w7394
+- **waiting** ×6 (lines 144, 146, 178, 184, 202, 270): forged_identity/brotherhood_revealed#w1067, forged_identity/brotherhood_revealed#w1067occ2, forged_identity/brotherhood_revealed#w1067occ3, forged_identity/brotherhood_revealed#w1067occ4, forged_identity/brotherhood_revealed#w1067occ5, forged_identity/brotherhood_revealed#w1067occ6
+- **final catalyst** ×1 (lines 144): forged_identity/brotherhood_revealed#w1046occ2
+- **catalyst** ×3 (lines 144, 148, 178): forged_identity/brotherhood_revealed#w1094, forged_identity/brotherhood_revealed#w1094occ2, forged_identity/brotherhood_revealed#w1094occ3
+- **true potential** ×1 (lines 144): forged_identity/brotherhood_revealed#w923occ12
+- **genetics** ×1 (lines 148): forged_identity/brotherhood_revealed#w5274
+- **equation** ×1 (lines 148): forged_identity/brotherhood_revealed#w4241
+- **Queen's bloodlines** ×1 (lines 148): forged_identity/brotherhood_revealed#w2978occ10
+- **activation** ×1 (lines 148): forged_identity/brotherhood_revealed#w5450
+- **full potential** ×1 (lines 148): forged_identity/brotherhood_revealed#w1819
+- **principles of enhancement** ×1 (lines 150): forged_identity/brotherhood_revealed#w3863occ11
+- **stellar scales** ×1 (lines 150): forged_identity/brotherhood_revealed#w3071occ2
+- **exist between moments** ×2 (lines 150, 178): forged_identity/brotherhood_revealed#w660occ2, forged_identity/brotherhood_revealed#w660occ5
+- **step sideways through cause and effect** ×2 (lines 150, 178): forged_identity/brotherhood_revealed#w1059, forged_identity/brotherhood_revealed#w1059occ3
+- **Star Needle** ×4 (lines 152, 156, 244, 250) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w6579, forged_identity/brotherhood_revealed#w6579occ2, forged_identity/brotherhood_revealed#w6579occ4, forged_identity/brotherhood_revealed#w6579occ5
+- **Ancient Anunnaki technology** ×1 (lines 152): forged_identity/brotherhood_revealed#w3709
+- **dormant bloodlines** ×1 (lines 152): forged_identity/brotherhood_revealed#w7394occ2
+- **empire** ×1 (lines 152): forged_identity/brotherhood_revealed#w9064
+- **contingency plans** ×1 (lines 152): forged_identity/brotherhood_revealed#w10216
+- **their awakening** ×2 (lines 154, 240): forged_identity/brotherhood_revealed#w48occ60, forged_identity/brotherhood_revealed#w48occ84
+- **The Star Needle** ×2 (lines 156, 232): forged_identity/brotherhood_revealed#w10occ51, forged_identity/brotherhood_revealed#w10occ69
+- **the curse** ×1 (lines 158): forged_identity/brotherhood_revealed#w20occ218
+- **training facility** ×1 (lines 160): forged_identity/brotherhood_revealed#w3387
+- **instruments of power** ×1 (lines 162): forged_identity/brotherhood_revealed#w4513
+- **enhanced versions** ×1 (lines 162): forged_identity/brotherhood_revealed#w3189occ2
+- **conventional equipment** ×1 (lines 162): forged_identity/brotherhood_revealed#w5174occ4
+- **physical form** ×1 (lines 162): forged_identity/brotherhood_revealed#w192occ6
+- **flame-wreathed sword** ×2 (lines 164, 236): forged_identity/brotherhood_revealed#w5258, forged_identity/brotherhood_revealed#w5258occ3
+- **stellar processes** ×1 (lines 164): forged_identity/brotherhood_revealed#w3071occ3
+- **cosmic scales** ×1 (lines 164): forged_identity/brotherhood_revealed#w58occ27
+- **Fire that freezes** ×1 (lines 166): forged_identity/brotherhood_revealed#w5514
+- **Fire that flows like water** ×1 (lines 166): forged_identity/brotherhood_revealed#w5514occ2
+- **flame** ×1 (lines 166): forged_identity/brotherhood_revealed#w5258occ2
+- **cosmic role** ×2 (lines 168, 244): forged_identity/brotherhood_revealed#w58occ28, forged_identity/brotherhood_revealed#w58occ57
+- **legendary** ×1 (lines 170): forged_identity/brotherhood_revealed#w5652
+- **satisfaction** ×3 (lines 170, 196, 200): forged_identity/brotherhood_revealed#w165, forged_identity/brotherhood_revealed#w165occ2, forged_identity/brotherhood_revealed#w165occ3
+- **cosmic responsibility** ×6 (lines 170, 186, 192, 236, 254, 266) [?]: forged_identity/brotherhood_revealed#w58occ29, forged_identity/brotherhood_revealed#w58occ34, forged_identity/brotherhood_revealed#w58occ36, forged_identity/brotherhood_revealed#w58occ54, forged_identity/brotherhood_revealed#w58occ61, forged_identity/brotherhood_revealed#w58occ67
+- **chaos shard** ×1 (lines 172): forged_identity/brotherhood_revealed#w67occ5
+- **crystallized darkness** ×1 (lines 172): forged_identity/brotherhood_revealed#w471
+- **Temporal manipulation** ×1 (lines 176): forged_identity/brotherhood_revealed#w6535occ2
+- **adrenochrome** ×2 (lines 178, 256): forged_identity/brotherhood_revealed#w18170, forged_identity/brotherhood_revealed#w18170occ2
+- **fundamental structures** ×2 (lines 182, 186): forged_identity/brotherhood_revealed#w755occ8, forged_identity/brotherhood_revealed#w755occ9
+- **Power** ×1 (lines 184) [variant of power]: forged_identity/brotherhood_revealed#w6711
+- **arena** ×3 (lines 184, 196, 220): forged_identity/brotherhood_revealed#w13607, forged_identity/brotherhood_revealed#w13607occ2, forged_identity/brotherhood_revealed#w13607occ3
+- **creature** ×2 (lines 186, 196): forged_identity/brotherhood_revealed#w563, forged_identity/brotherhood_revealed#w563occ2
+- **pure energy** ×2 (lines 186, 196): forged_identity/brotherhood_revealed#w39, forged_identity/brotherhood_revealed#w39occ2
+- **Together** ×1 (lines 188): forged_identity/brotherhood_revealed#w2730
+- **As we were meant to be** ×1 (lines 190): forged_identity/brotherhood_revealed#w764occ12
+- **The battle** ×1 (lines 192): forged_identity/brotherhood_revealed#w10occ60
+- **flames** ×3 (lines 192, 250, 254): forged_identity/brotherhood_revealed#w11751, forged_identity/brotherhood_revealed#w11751occ2, forged_identity/brotherhood_revealed#w11751occ3
+- **ice fire** ×1 (lines 192): forged_identity/brotherhood_revealed#w1030
+- **lightning fire** ×1 (lines 192): forged_identity/brotherhood_revealed#w6078occ2
+- **water fire** ×1 (lines 192): forged_identity/brotherhood_revealed#w571occ2
+- **his sword** ×1 (lines 192): forged_identity/brotherhood_revealed#w136occ53
+- **three different timelines** ×1 (lines 194): forged_identity/brotherhood_revealed#w696occ3
+- **paradoxes** ×1 (lines 194): forged_identity/brotherhood_revealed#w11111
+- **obstacles** ×1 (lines 194): forged_identity/brotherhood_revealed#w4236
+- **stepping stones** ×1 (lines 194): forged_identity/brotherhood_revealed#w9968occ2
+- **entropy** ×1 (lines 194): forged_identity/brotherhood_revealed#w5515
+- **the arena** ×2 (lines 196, 220): forged_identity/brotherhood_revealed#w20occ240, forged_identity/brotherhood_revealed#w20occ264
+- **the creature** ×1 (lines 196): forged_identity/brotherhood_revealed#w20occ241
+- **Zephyr's announcement** ×1 (lines 196): forged_identity/brotherhood_revealed#w5480occ7
+- **It is done** ×1 (lines 198): forged_identity/brotherhood_revealed#w291occ3
+- **cosmic law** ×2 (lines 198, 216): forged_identity/brotherhood_revealed#w58occ38, forged_identity/brotherhood_revealed#w58occ46
+- **successful completion** ×1 (lines 200): forged_identity/brotherhood_revealed#w1467occ2
+- **cosmic testing** ×1 (lines 200): forged_identity/brotherhood_revealed#w58occ39
+- **future development** ×1 (lines 200): forged_identity/brotherhood_revealed#w2638
+- **visions** ×4 (lines 202, 222, 224, 256): forged_identity/brotherhood_revealed#w8823, forged_identity/brotherhood_revealed#w8823occ2, forged_identity/brotherhood_revealed#w8823occ3, forged_identity/brotherhood_revealed#w8823occ4
+- **Forces** ×1 (lines 202) [variant of forces]: forged_identity/brotherhood_revealed#w10222
+- **cosmic responsibilities** ×2 (lines 204, 262): forged_identity/brotherhood_revealed#w58occ40, forged_identity/brotherhood_revealed#w58occ65
+- **Your friend** ×1 (lines 206): forged_identity/brotherhood_revealed#w3882occ2
+- **Keen** ×4 (lines 206, 220, 224, 256) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w6613, forged_identity/brotherhood_revealed#w6613occ2, forged_identity/brotherhood_revealed#w6613occ3, forged_identity/brotherhood_revealed#w6613occ4
+- **celestial neighbors** ×1 (lines 206): forged_identity/brotherhood_revealed#w4302
+- **companion** ×3 (lines 208, 222, 226): forged_identity/brotherhood_revealed#w3618, forged_identity/brotherhood_revealed#w3618occ2, forged_identity/brotherhood_revealed#w3618occ3
+- **interconnected nature** ×1 (lines 208): forged_identity/brotherhood_revealed#w2799
+- **separate destinies** ×1 (lines 208): forged_identity/brotherhood_revealed#w1241occ2
+- **cosmic importance** ×1 (lines 208): forged_identity/brotherhood_revealed#w58occ42
+- **separation** ×11 (lines 208, 212, 214, 218, 230, 234, 238, 254, 260, 262, 270): forged_identity/brotherhood_revealed#w6008, forged_identity/brotherhood_revealed#w6008occ2, forged_identity/brotherhood_revealed#w6008occ3, forged_identity/brotherhood_revealed#w6008occ4, forged_identity/brotherhood_revealed#w6008occ5, forged_identity/brotherhood_revealed#w6008occ6 …
+- **Zephyr's next words** ×1 (lines 210): forged_identity/brotherhood_revealed#w5480occ8
+- **brotherhood** ×6 (lines 210, 234, 260, 268, 270, 272): forged_identity/brotherhood_revealed#w9025occ2, forged_identity/brotherhood_revealed#w9025occ3, forged_identity/brotherhood_revealed#w9025occ4, forged_identity/brotherhood_revealed#w9025occ5, forged_identity/brotherhood_revealed#w9025occ6, forged_identity/brotherhood_revealed#w9025occ7
+- **cosmic trial** ×3 (lines 210, 234, 268): forged_identity/brotherhood_revealed#w58occ43, forged_identity/brotherhood_revealed#w58occ53, forged_identity/brotherhood_revealed#w58occ68
+- **cosmic necessity** ×3 (lines 212, 234, 260): forged_identity/brotherhood_revealed#w58occ44, forged_identity/brotherhood_revealed#w58occ52, forged_identity/brotherhood_revealed#w58occ64
+- **necessity** ×6 (lines 212, 218, 234, 260, 264, 270): forged_identity/brotherhood_revealed#w936, forged_identity/brotherhood_revealed#w936occ2, forged_identity/brotherhood_revealed#w936occ3, forged_identity/brotherhood_revealed#w936occ4, forged_identity/brotherhood_revealed#w936occ5, forged_identity/brotherhood_revealed#w936occ6
+- **judgment** ×1 (lines 212): forged_identity/brotherhood_revealed#w5341
+- **physical pain** ×1 (lines 212): forged_identity/brotherhood_revealed#w192occ7
+- **We'll see each other again** ×1 (lines 214): forged_identity/brotherhood_revealed#w354occ2
+- **relationship** ×1 (lines 214): forged_identity/brotherhood_revealed#w884
+- **Viên's response** ×1 (lines 216): forged_identity/brotherhood_revealed#w5454occ20
+- **awakened abilities** ×1 (lines 216): forged_identity/brotherhood_revealed#w3114occ6
+- **current incarnation** ×1 (lines 216): forged_identity/brotherhood_revealed#w580occ7
+- **cosmic cycles** ×1 (lines 216): forged_identity/brotherhood_revealed#w58occ45
+- **awakened nature** ×1 (lines 218): forged_identity/brotherhood_revealed#w3114occ7
+- **training** ×2 (lines 220, 230): forged_identity/brotherhood_revealed#w3387occ2, forged_identity/brotherhood_revealed#w3387occ3
+- **normal human understanding** ×1 (lines 220): forged_identity/brotherhood_revealed#w5638occ23
+- **path** ×2 (lines 220, 230): forged_identity/brotherhood_revealed#w5188, forged_identity/brotherhood_revealed#w5188occ2
+- **cosmic education** ×2 (lines 222, 240): forged_identity/brotherhood_revealed#w58occ48, forged_identity/brotherhood_revealed#w58occ56
+- **cosmic awakening** ×3 (lines 224, 256, 264): forged_identity/brotherhood_revealed#w58occ49, forged_identity/brotherhood_revealed#w58occ62, forged_identity/brotherhood_revealed#w58occ66
+- **magical heritage** ×2 (lines 230, 246): forged_identity/brotherhood_revealed#w374occ5, forged_identity/brotherhood_revealed#w374occ6
+- **Star Needle network** ×1 (lines 232): forged_identity/brotherhood_revealed#w6579occ3
+- **underground spaces** ×1 (lines 242): forged_identity/brotherhood_revealed#w2146
+- **geological processes** ×1 (lines 242): forged_identity/brotherhood_revealed#w475
+- **stone structure** ×1 (lines 244): forged_identity/brotherhood_revealed#w340occ4
+- **monolithic structure** ×1 (lines 246): forged_identity/brotherhood_revealed#w12360
+- **fortress** ×1 (lines 246): forged_identity/brotherhood_revealed#w12526
+- **command post** ×1 (lines 246): forged_identity/brotherhood_revealed#w892occ3
+- **Mages Guild** ×1 (lines 246) [capitalised mid-sentence]: forged_identity/brotherhood_revealed#w11274
+- **cosmic bond** ×1 (lines 260) [?]: forged_identity/brotherhood_revealed#w58occ63
+- **cosmic power** ×1 (lines 270) [?]: forged_identity/brotherhood_revealed#w58occ69
+
+## Not found in the cited line (kept for review)
+
+- L4: temporal streams
+- L36: cosmic observatory
+- L44: worlds
+- L44: physical
+- L44: ethereal
+- L52: power
+- L52: replace
+- L53: shared essence
+- L96: anomalies
+- L126: principles of self-determination
+- L134: infant Tran
+- L134: farming families
+- L134: Earth
+- L134: slightly older Viên
+- L134: another family
+- L134: another region
+- L134: true heritage
+- L134: development
+- L134: purposes
+- L136: slightly older Vi
+- L136: freedom
+- L136: development
+- L138: purposes imposed
+- L166: Fire that strikes like lightning
+- L166: Fire that endures like stone
+- L172: adrenochrome
+- L202: conflicts
+- L202: challenges
+- L202: planetary boundaries
+- L202: welfare
+- L202: consciousness
+- L202: multiple star systems
+- L206: Sundrift
+- L206: training
+- L212: existence
+- L212: previous experience
+- L220: Nyssa's explanation
+- L224: cosmic responsibility
+- L226: cosmic training facilities
+- L226: inter-dimensional education
+- L226: magical heritage
+- L230: cosmic education
+- L234: cosmic forces
+- L234: command center
+- L254: cosmic bond | ?
+- L258: cosmic bond | ?
+- L262: cosmic bond | ?
+- L270: cosmic responsibility | ?
+- L270: cosmic transformation | ?

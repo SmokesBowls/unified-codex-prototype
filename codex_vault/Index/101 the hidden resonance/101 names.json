@@ -1,0 +1,625 @@
+{
+ "chapter": "worthy_opponents_north/the_hidden_resonance",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.char.zaron": {
+   "title": "Zaron",
+   "group": "Characters",
+   "note": "Characters/Zaron",
+   "occurrences": [
+    {
+     "occ": "w8917",
+     "line": 13,
+     "start": 1130,
+     "end": 1135,
+     "text": "Zaron"
+    },
+    {
+     "occ": "w8917occ2",
+     "line": 177,
+     "start": 14335,
+     "end": 14340,
+     "text": "Zaron"
+    }
+   ],
+   "surfaces": {
+    "Zaron": 2
+   }
+  },
+  "proposed.loc.earth": {
+   "title": "Earth",
+   "group": "Locations",
+   "note": "Locations/Earth",
+   "occurrences": [
+    {
+     "occ": "w116",
+     "line": 11,
+     "start": 808,
+     "end": 813,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ2",
+     "line": 13,
+     "start": 1243,
+     "end": 1248,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ3",
+     "line": 19,
+     "start": 2078,
+     "end": 2083,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ4",
+     "line": 65,
+     "start": 5185,
+     "end": 5190,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ5",
+     "line": 95,
+     "start": 7712,
+     "end": 7717,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ6",
+     "line": 121,
+     "start": 10134,
+     "end": 10139,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ7",
+     "line": 133,
+     "start": 11064,
+     "end": 11069,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ8",
+     "line": 169,
+     "start": 13635,
+     "end": 13640,
+     "text": "Earth"
+    },
+    {
+     "occ": "w116occ9",
+     "line": 179,
+     "start": 14591,
+     "end": 14596,
+     "text": "Earth"
+    }
+   ],
+   "surfaces": {
+    "Earth": 9
+   }
+  },
+  "proposed.faction.anunnaki": {
+   "title": "Anunnaki",
+   "group": "Factions",
+   "note": "Factions/Anunnaki",
+   "occurrences": [
+    {
+     "occ": "w2976",
+     "line": 9,
+     "start": 669,
+     "end": 677,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ2",
+     "line": 115,
+     "start": 9605,
+     "end": 9613,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ3",
+     "line": 121,
+     "start": 10243,
+     "end": 10251,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ4",
+     "line": 135,
+     "start": 11306,
+     "end": 11314,
+     "text": "Anunnaki"
+    }
+   ],
+   "surfaces": {
+    "Anunnaki": 4
+   }
+  }
+ },
+ "candidates": {
+  "Luminara": [
+   {
+    "occ": "w12253",
+    "line": 113,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w12253occ2",
+    "line": 117,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ3",
+    "line": 125,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ4",
+    "line": 129,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ5",
+    "line": 133,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w12253occ6",
+    "line": 145,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ7",
+    "line": 153,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w12253occ8",
+    "line": 155,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ9",
+    "line": 159,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ10",
+    "line": 163,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w12253occ11",
+    "line": 169,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w12253occ12",
+    "line": 179,
+    "sentence_initial": true
+   }
+  ],
+  "GPT": [
+   {
+    "occ": "w17109",
+    "line": 9,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ2",
+    "line": 35,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ3",
+    "line": 61,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ4",
+    "line": 63,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ5",
+    "line": 83,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ6",
+    "line": 105,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ7",
+    "line": 115,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ8",
+    "line": 135,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ9",
+    "line": 151,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ10",
+    "line": 169,
+    "sentence_initial": true
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 15,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 41,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ3",
+    "line": 49,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ4",
+    "line": 53,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ5",
+    "line": 83,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ6",
+    "line": 99,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ7",
+    "line": 153,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ8",
+    "line": 157,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ9",
+    "line": 161,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ10",
+    "line": 163,
+    "sentence_initial": false
+   }
+  ],
+  "Tran": [
+   {
+    "occ": "w5453",
+    "line": 13,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ2",
+    "line": 27,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ3",
+    "line": 29,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ4",
+    "line": 77,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ5",
+    "line": 83,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ6",
+    "line": 107,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ7",
+    "line": 123,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ8",
+    "line": 147,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ9",
+    "line": 177,
+    "sentence_initial": true
+   }
+  ],
+  "Ulric": [
+   {
+    "occ": "w17574",
+    "line": 15,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17574occ2",
+    "line": 43,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17574occ3",
+    "line": 55,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17574occ4",
+    "line": 85,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17574occ5",
+    "line": 139,
+    "sentence_initial": true
+   }
+  ],
+  "Isla": [
+   {
+    "occ": "w17249",
+    "line": 11,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ2",
+    "line": 69,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ3",
+    "line": 89,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ4",
+    "line": 127,
+    "sentence_initial": true
+   }
+  ],
+  "Sathinee": [
+   {
+    "occ": "w19393",
+    "line": 19,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ2",
+    "line": 73,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ3",
+    "line": 83,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19393occ4",
+    "line": 103,
+    "sentence_initial": true
+   }
+  ],
+  "Viên": [
+   {
+    "occ": "w5454",
+    "line": 123,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5454occ2",
+    "line": 125,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5454occ3",
+    "line": 173,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5454occ4",
+    "line": 175,
+    "sentence_initial": true
+   }
+  ],
+  "Korvax": [
+   {
+    "occ": "w19687",
+    "line": 25,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19687occ2",
+    "line": 39,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19687occ3",
+    "line": 141,
+    "sentence_initial": true
+   }
+  ],
+  "Thang": [
+   {
+    "occ": "w17125",
+    "line": 27,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17125occ2",
+    "line": 75,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17125occ3",
+    "line": 83,
+    "sentence_initial": true
+   }
+  ],
+  "Nefaretti": [
+   {
+    "occ": "w19677",
+    "line": 61,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19677occ2",
+    "line": 65,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19677occ3",
+    "line": 137,
+    "sentence_initial": true
+   }
+  ],
+  "Enkialu": [
+   {
+    "occ": "w19418",
+    "line": 4,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19418occ2",
+    "line": 165,
+    "sentence_initial": false
+   }
+  ],
+  "Caelum": [
+   {
+    "occ": "w18671",
+    "line": 37,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18671occ2",
+    "line": 101,
+    "sentence_initial": true
+   }
+  ],
+  "Onyx": [
+   {
+    "occ": "w18349",
+    "line": 37,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18349occ2",
+    "line": 101,
+    "sentence_initial": false
+   }
+  ],
+  "Pyroclast": [
+   {
+    "occ": "w15266",
+    "line": 9,
+    "sentence_initial": false
+   }
+  ],
+  "Xytheria": [
+   {
+    "occ": "w15268",
+    "line": 9,
+    "sentence_initial": false
+   }
+  ],
+  "Kelvin": [
+   {
+    "occ": "w19127",
+    "line": 17,
+    "sentence_initial": false
+   }
+  ],
+  "Vistrani": [
+   {
+    "occ": "w19103",
+    "line": 23,
+    "sentence_initial": true
+   }
+  ],
+  "Archmage": [
+   {
+    "occ": "w19102",
+    "line": 23,
+    "sentence_initial": false
+   }
+  ],
+  "Elara": [
+   {
+    "occ": "w11016",
+    "line": 33,
+    "sentence_initial": true
+   }
+  ],
+  "Aeon": [
+   {
+    "occ": "w45",
+    "line": 65,
+    "sentence_initial": false
+   }
+  ],
+  "Nephoretti": [
+   {
+    "occ": "w688",
+    "line": 65,
+    "sentence_initial": false
+   }
+  ],
+  "Veylan": [
+   {
+    "occ": "w19665",
+    "line": 141,
+    "sentence_initial": true
+   }
+  ],
+  "Eve": [
+   {
+    "occ": "w19726",
+    "line": 165,
+    "sentence_initial": false
+   }
+  ],
+  "Rongtai": [
+   {
+    "occ": "w17130",
+    "line": 173,
+    "sentence_initial": false
+   }
+  ],
+  "Martian": [
+   {
+    "occ": "w13030",
+    "line": 175,
+    "sentence_initial": false
+   }
+  ]
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/101_the_hidden_resonance.md",
+  "sha256": "94fc593d14739182685ea1924796d5ad30fb92a722c4b6ba047ca87bee6a2bc2",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

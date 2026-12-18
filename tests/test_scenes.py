@@ -91,6 +91,44 @@ class SceneEmitTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             emit_scenes(self.export, A, "res://kit", self.out)
 
+    # --- cast scenes: one capsule per cast character, linked to its record ---
+    def cast_export(self):
+        ground = {"id": "ground", "kind": "ground", "asset": "temp:wall.png", "at": [0, 0], "size": [10, 8],
+                  "region": [0, 0, 16, 16], "tile": 1.5}
+        self.export["records"][1]["properties"]["structures"].append(ground)
+        for name, prof in (("ana", True), ("bram", False)):
+            self.export["records"].append({"record_ref": f"proposed.char.{name}", "category": "character",
+                                           "title": name.title(), "document_ref": {"path": f"{name}.md"},
+                                           "properties": {"profile": {}} if prof else {}})
+        return [{"label": "036", "cast": [{"record_ref": "proposed.char.ana"}, {"record_ref": "proposed.char.bram"},
+                                          {"record_ref": "proposed.char.hero"}]}]
+
+    def test_cast_scene_has_a_capsule_per_character_and_the_player(self):
+        res = emit_scenes(self.export, "proposed.char.hero", "res://kit", self.out, self.cast_export(), A)
+        self.assertTrue(res["ok"], res)
+        self.assertIn("scene.codex_cast_036", res["scenes"])
+        doc = json.load(open(os.path.join(self.out, "scenes", "scene.codex_cast_036.json")))
+        by_type = {}
+        for e in doc["entities"]:
+            by_type.setdefault(e["type"], []).append(e)
+        self.assertEqual([e["name"] for e in by_type["character"]], ["Ana", "Bram"])   # the player is not a capsule
+        self.assertEqual([e["codex_record_ref"] for e in by_type["character"]], ["proposed.char.ana", "proposed.char.bram"])
+        self.assertEqual(len(by_type["player"]), 1)
+        self.assertEqual(len(by_type["ground"]), 1)
+        pack = json.load(open(os.path.join(self.out, "assets.manifest.json")))["entities"]
+        ana = pack["cast_036__ana"]
+        self.assertEqual(ana["mode"], "procedural_capsule")
+        self.assertEqual((ana["codex"]["record_ref"], ana["codex"]["profile"]), ("proposed.char.ana", True))
+        self.assertFalse(pack["cast_036__bram"]["codex"]["profile"])
+        self.assertEqual(pack["cast_036__ground"]["codex"]["region"], [0, 0, 16, 16])
+
+    def test_cast_member_must_be_a_character_record(self):
+        casts = self.cast_export()
+        casts[0]["cast"].append({"record_ref": "proposed.char.nobody"})
+        res = emit_scenes(self.export, "proposed.char.hero", "res://kit", self.out, casts, A)
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("proposed.char.nobody is not a character record" in e for e in res["errors"]), res)
+
 
 if __name__ == "__main__":
     unittest.main()

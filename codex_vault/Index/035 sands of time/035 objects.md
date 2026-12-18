@@ -1,0 +1,617 @@
+---
+chapter_number: '035'
+chapter: the_ragnarok/sands_of_time
+index_kind: objects
+source: book_06_the_ragnarok/035_sands_of_time.md
+source_sha256: 6e073686ff7f500a74733a84472332f45dff5d4ea7c5c784dbf9a166717f26c5
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/sands_of_time
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **ice** ×14 (lines 4, 8, 10, 20, 22, 34, 36, 38, 46, 48, 50) [variant of Ice]: the_ragnarok/sands_of_time#w1030, the_ragnarok/sands_of_time#w1030occ2, the_ragnarok/sands_of_time#w1030occ3, the_ragnarok/sands_of_time#w1030occ6, the_ragnarok/sands_of_time#w1030occ7, the_ragnarok/sands_of_time#w1030occ8 …
+- **frozen stone** ×2 (lines 4, 36): the_ragnarok/sands_of_time#w1921, the_ragnarok/sands_of_time#w1921occ6
+- **stone** ×14 (lines 4, 36, 38, 58, 60, 62, 64, 72, 102, 136, 154, 162): the_ragnarok/sands_of_time#w340, the_ragnarok/sands_of_time#w340occ2, the_ragnarok/sands_of_time#w340occ3, the_ragnarok/sands_of_time#w340occ4, the_ragnarok/sands_of_time#w340occ6, the_ragnarok/sands_of_time#w340occ7 …
+- **Kaelen** ×69 (lines 4, 8, 10, 14, 18, 20, 22, 24, 26, 30, 34, 36, 38, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 66, 68, 70, 72, 74, 78, 84, 86, 88, 90, 92, 94, 96, 98, 100) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w10929, the_ragnarok/sands_of_time#w10929occ2, the_ragnarok/sands_of_time#w10929occ3, the_ragnarok/sands_of_time#w10929occ4, the_ragnarok/sands_of_time#w10929occ5, the_ragnarok/sands_of_time#w10929occ6 …
+- **frozen waterfall** ×2 (lines 4, 10): the_ragnarok/sands_of_time#w1921occ2, the_ragnarok/sands_of_time#w1921occ3
+- **deep, dark pool** ×1 (lines 4): the_ragnarok/sands_of_time#w494
+- **icefall** ×1 (lines 4): the_ragnarok/sands_of_time#w11513
+- **raw chroniton nodes** ×1 (lines 4): the_ragnarok/sands_of_time#w202
+- **chroniton** ×10 (lines 4, 26, 50, 62, 88, 156, 162): the_ragnarok/sands_of_time#w10964, the_ragnarok/sands_of_time#w10964occ2, the_ragnarok/sands_of_time#w10964occ4, the_ragnarok/sands_of_time#w10964occ7, the_ragnarok/sands_of_time#w10964occ8, the_ragnarok/sands_of_time#w10964occ12 …
+- **corrupted Spire** ×3 (lines 4, 26, 34): the_ragnarok/sands_of_time#w4792, the_ragnarok/sands_of_time#w4792occ2, the_ragnarok/sands_of_time#w4792occ3
+- **Spire** ×16 (lines 4, 26, 30, 34, 36, 38, 42, 44) [capitalised mid-sentence, variant of spire]: the_ragnarok/sands_of_time#w11128, the_ragnarok/sands_of_time#w11128occ2, the_ragnarok/sands_of_time#w11128occ3, the_ragnarok/sands_of_time#w11128occ4, the_ragnarok/sands_of_time#w11128occ5, the_ragnarok/sands_of_time#w11128occ6 …
+- **Chronohounds** ×7 (lines 4, 6, 8, 18, 20, 36, 160) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11148, the_ragnarok/sands_of_time#w11148occ2, the_ragnarok/sands_of_time#w11148occ3, the_ragnarok/sands_of_time#w11148occ4, the_ragnarok/sands_of_time#w11148occ5, the_ragnarok/sands_of_time#w11148occ6 …
+- **Geralt** ×122 (lines 4, 6, 10, 12, 16, 18, 20, 22, 24, 28, 30, 32, 34, 36, 38, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 98, 100, 104, 108, 112, 114, 116, 122, 126, 128, 130, 136, 138, 148, 150, 152, 156, 160, 162, 164, 166, 168, 170) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/sands_of_time#w6822, the_ragnarok/sands_of_time#w6822occ2, the_ragnarok/sands_of_time#w6822occ3, the_ragnarok/sands_of_time#w6822occ4, the_ragnarok/sands_of_time#w6822occ5, the_ragnarok/sands_of_time#w6822occ6 …
+- **The applicator** ×20 (lines 4, 8, 16, 22, 24, 28, 38, 42, 58, 72, 78, 84, 86, 154, 162, 164, 170) [variant of the applicator]: the_ragnarok/sands_of_time#w10occ2, the_ragnarok/sands_of_time#w10occ6, the_ragnarok/sands_of_time#w10occ14, the_ragnarok/sands_of_time#w10occ16, the_ragnarok/sands_of_time#w10occ18, the_ragnarok/sands_of_time#w10occ25 …
+- **applicator** ×48 (lines 4, 6, 8, 16, 20, 22, 24, 28, 36, 38, 42, 46, 52, 54, 58, 66, 68, 70, 72, 76, 78, 80, 82, 84, 86, 88, 90, 98, 152, 154, 156, 160, 162, 164, 170) [variant of Applicator]: the_ragnarok/sands_of_time#w10896, the_ragnarok/sands_of_time#w10896occ2, the_ragnarok/sands_of_time#w10896occ3, the_ragnarok/sands_of_time#w10896occ4, the_ragnarok/sands_of_time#w10896occ5, the_ragnarok/sands_of_time#w10896occ6 …
+- **resonance** ×16 (lines 4, 16, 28, 36, 68, 70, 90, 92, 96, 102, 150, 152, 156, 164, 166): the_ragnarok/sands_of_time#w496, the_ragnarok/sands_of_time#w496occ2, the_ragnarok/sands_of_time#w496occ3, the_ragnarok/sands_of_time#w496occ4, the_ragnarok/sands_of_time#w496occ5, the_ragnarok/sands_of_time#w496occ6 …
+- **The armor** ×12 (lines 4, 8, 28, 38, 42, 48, 70, 72, 76, 160, 164) [variant of the armor]: the_ragnarok/sands_of_time#w10occ3, the_ragnarok/sands_of_time#w10occ7, the_ragnarok/sands_of_time#w10occ31, the_ragnarok/sands_of_time#w10occ42, the_ragnarok/sands_of_time#w10occ49, the_ragnarok/sands_of_time#w10occ53 …
+- **armor** ×50 (lines 4, 6, 8, 16, 20, 24, 28, 36, 38, 42, 46, 48, 52, 54, 68, 70, 72, 76, 78, 80, 84, 88, 98, 104, 128, 138, 150, 152, 154, 156, 160, 162, 164, 166, 168, 170): the_ragnarok/sands_of_time#w7457, the_ragnarok/sands_of_time#w7457occ2, the_ragnarok/sands_of_time#w7457occ3, the_ragnarok/sands_of_time#w7457occ4, the_ragnarok/sands_of_time#w7457occ5, the_ragnarok/sands_of_time#w7457occ6 …
+- **tripartite signature** ×3 (lines 4, 36, 90): the_ragnarok/sands_of_time#w10934, the_ragnarok/sands_of_time#w10934occ5, the_ragnarok/sands_of_time#w10934occ12
+- **node** ×10 (lines 4, 6, 8, 10, 14, 16): the_ragnarok/sands_of_time#w6219, the_ragnarok/sands_of_time#w6219occ2, the_ragnarok/sands_of_time#w6219occ3, the_ragnarok/sands_of_time#w6219occ4, the_ragnarok/sands_of_time#w6219occ5, the_ragnarok/sands_of_time#w6219occ6 …
+- **the applicator** ×15 (lines 6, 20, 46, 52, 66, 70, 76, 78, 86, 88, 90, 152, 156, 160) [variant of The applicator]: the_ragnarok/sands_of_time#w20occ9, the_ragnarok/sands_of_time#w20occ64, the_ragnarok/sands_of_time#w20occ168, the_ragnarok/sands_of_time#w20occ187, the_ragnarok/sands_of_time#w20occ192, the_ragnarok/sands_of_time#w20occ264 …
+- **the armor** ×12 (lines 6, 16, 46, 52, 78, 138, 152, 154, 156, 164, 166) [variant of The armor]: the_ragnarok/sands_of_time#w20occ10, the_ragnarok/sands_of_time#w20occ45, the_ragnarok/sands_of_time#w20occ169, the_ragnarok/sands_of_time#w20occ188, the_ragnarok/sands_of_time#w20occ326, the_ragnarok/sands_of_time#w20occ449 …
+- **will** ×22 (lines 6, 14, 16, 18, 28, 34, 38, 42, 52, 54, 68, 70, 76, 80, 84, 92, 96, 98): the_ragnarok/sands_of_time#w872, the_ragnarok/sands_of_time#w872occ2, the_ragnarok/sands_of_time#w872occ3, the_ragnarok/sands_of_time#w872occ4, the_ragnarok/sands_of_time#w872occ5, the_ragnarok/sands_of_time#w872occ6 …
+- **hum** ×11 (lines 6, 28, 38, 66, 70, 72, 100, 128, 138): the_ragnarok/sands_of_time#w4495, the_ragnarok/sands_of_time#w4495occ2, the_ragnarok/sands_of_time#w4495occ3, the_ragnarok/sands_of_time#w4495occ4, the_ragnarok/sands_of_time#w4495occ5, the_ragnarok/sands_of_time#w4495occ6 …
+- **tripartite harmony** ×5 (lines 6, 28, 42, 68, 84): the_ragnarok/sands_of_time#w10934occ2, the_ragnarok/sands_of_time#w10934occ3, the_ragnarok/sands_of_time#w10934occ6, the_ragnarok/sands_of_time#w10934occ8, the_ragnarok/sands_of_time#w10934occ11
+- **structure** ×8 (lines 6, 22, 26, 28, 34, 42, 80, 102): the_ragnarok/sands_of_time#w1594, the_ragnarok/sands_of_time#w1594occ2, the_ragnarok/sands_of_time#w1594occ3, the_ragnarok/sands_of_time#w1594occ4, the_ragnarok/sands_of_time#w1594occ5, the_ragnarok/sands_of_time#w1594occ6 …
+- **Queen’s hunters** ×2 (lines 8, 96): the_ragnarok/sands_of_time#w2978occ2, the_ragnarok/sands_of_time#w2978occ7
+- **galactic eyes** ×8 (lines 10, 18, 30, 46, 68, 78, 90, 96): the_ragnarok/sands_of_time#w3018, the_ragnarok/sands_of_time#w3018occ2, the_ragnarok/sands_of_time#w3018occ3, the_ragnarok/sands_of_time#w3018occ4, the_ragnarok/sands_of_time#w3018occ5, the_ragnarok/sands_of_time#w3018occ6 …
+- **Zaryonic Pattern** ×2 (lines 10, 18) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11535, the_ragnarok/sands_of_time#w11535occ2
+- **Pattern** ×5 (lines 10, 14, 18, 58) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w9788, the_ragnarok/sands_of_time#w9788occ2, the_ragnarok/sands_of_time#w9788occ3, the_ragnarok/sands_of_time#w9788occ4, the_ragnarok/sands_of_time#w9788occ5
+- **time** ×27 (lines 12, 14, 20, 30, 36, 38, 52, 56, 58, 60, 64, 78, 82, 84, 86, 88, 94, 98, 100, 136, 138, 164, 172) [variant of Time]: the_ragnarok/sands_of_time#w328occ2, the_ragnarok/sands_of_time#w328occ3, the_ragnarok/sands_of_time#w328occ4, the_ragnarok/sands_of_time#w328occ5, the_ragnarok/sands_of_time#w328occ6, the_ragnarok/sands_of_time#w328occ7 …
+- **paradoxes** ×2 (lines 14, 68): the_ragnarok/sands_of_time#w11111, the_ragnarok/sands_of_time#w11111occ2
+- **fracture** ×20 (lines 14, 46, 48, 50, 52, 54, 56, 68, 88): the_ragnarok/sands_of_time#w4355, the_ragnarok/sands_of_time#w4355occ3, the_ragnarok/sands_of_time#w4355occ4, the_ragnarok/sands_of_time#w4355occ5, the_ragnarok/sands_of_time#w4355occ6, the_ragnarok/sands_of_time#w4355occ7 …
+- **final node** ×2 (lines 14, 16): the_ragnarok/sands_of_time#w1046, the_ragnarok/sands_of_time#w1046occ2
+- **dragon armor** ×13 (lines 16, 24, 38, 88, 98, 104, 128, 150, 154, 156, 162, 168): the_ragnarok/sands_of_time#w9129, the_ragnarok/sands_of_time#w9129occ2, the_ragnarok/sands_of_time#w9129occ3, the_ragnarok/sands_of_time#w9129occ4, the_ragnarok/sands_of_time#w9129occ5, the_ragnarok/sands_of_time#w9129occ6 …
+- **Applicator** ×1 (lines 16) [variant of applicator]: the_ragnarok/sands_of_time#w7907
+- **waveform** ×3 (lines 16, 70): the_ragnarok/sands_of_time#w11550, the_ragnarok/sands_of_time#w11550occ2, the_ragnarok/sands_of_time#w11550occ3
+- **deep** ×14 (lines 16, 24, 30, 36, 38, 42, 46, 70, 72, 100, 102, 152, 154, 164): the_ragnarok/sands_of_time#w494occ2, the_ragnarok/sands_of_time#w494occ3, the_ragnarok/sands_of_time#w494occ4, the_ragnarok/sands_of_time#w494occ5, the_ragnarok/sands_of_time#w494occ6, the_ragnarok/sands_of_time#w494occ7 …
+- **flagging will** ×1 (lines 16): the_ragnarok/sands_of_time#w11553
+- **synthesized tone** ×1 (lines 16): the_ragnarok/sands_of_time#w5958
+- **jagged pulse** ×1 (lines 16): the_ragnarok/sands_of_time#w11110occ3
+- **steady amber glow** ×1 (lines 16): the_ragnarok/sands_of_time#w348
+- **ice wall** ×1 (lines 18): the_ragnarok/sands_of_time#w1030occ4
+- **screeching** ×1 (lines 18): the_ragnarok/sands_of_time#w11158
+- **Mika** ×23 (lines 18, 20, 28, 32, 34, 42, 52, 56, 70, 72, 76, 78, 80, 82, 86, 126, 128, 130, 140, 142, 150) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/sands_of_time#w7362, the_ragnarok/sands_of_time#w7362occ2, the_ragnarok/sands_of_time#w7362occ3, the_ragnarok/sands_of_time#w7362occ4, the_ragnarok/sands_of_time#w7362occ5, the_ragnarok/sands_of_time#w7362occ6 …
+- **Five** ×9 (lines 18, 20, 32, 34, 70, 78, 80, 82) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w2023, the_ragnarok/sands_of_time#w2023occ2, the_ragnarok/sands_of_time#w2023occ3, the_ragnarok/sands_of_time#w2023occ4, the_ragnarok/sands_of_time#w2023occ5, the_ragnarok/sands_of_time#w2023occ6 …
+- **Harbinger** ×6 (lines 18, 20, 32, 82, 84, 140) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w10249, the_ragnarok/sands_of_time#w10249occ2, the_ragnarok/sands_of_time#w10249occ3, the_ragnarok/sands_of_time#w10249occ4, the_ragnarok/sands_of_time#w10249occ5, the_ragnarok/sands_of_time#w10249occ6
+- **ice tunnel** ×2 (lines 18, 56): the_ragnarok/sands_of_time#w1030occ5, the_ragnarok/sands_of_time#w1030occ18
+- **tunnel** ×11 (lines 18, 20, 22, 42, 46, 48, 56, 58): the_ragnarok/sands_of_time#w2838, the_ragnarok/sands_of_time#w2838occ2, the_ragnarok/sands_of_time#w2838occ3, the_ragnarok/sands_of_time#w2838occ4, the_ragnarok/sands_of_time#w2838occ5, the_ragnarok/sands_of_time#w2838occ6 …
+- **unmaking point** ×2 (lines 18, 78): the_ragnarok/sands_of_time#w10277, the_ragnarok/sands_of_time#w10277occ2
+- **Temporal Guardian essence** ×1 (lines 18): the_ragnarok/sands_of_time#w6535
+- **anchor** ×20 (lines 18, 30, 32, 34, 36, 42, 44, 56, 58, 60, 74, 76, 88, 90, 92, 100): the_ragnarok/sands_of_time#w278, the_ragnarok/sands_of_time#w278occ2, the_ragnarok/sands_of_time#w278occ3, the_ragnarok/sands_of_time#w278occ4, the_ragnarok/sands_of_time#w278occ5, the_ragnarok/sands_of_time#w278occ6 …
+- **temporal arts** ×1 (lines 18): the_ragnarok/sands_of_time#w133occ3
+- **the 250** ×9 (lines 18, 20, 34, 70, 72, 78, 82, 90, 94) [variant of The 250]: the_ragnarok/sands_of_time#w20occ58, the_ragnarok/sands_of_time#w20occ71, the_ragnarok/sands_of_time#w20occ115, the_ragnarok/sands_of_time#w20occ279, the_ragnarok/sands_of_time#w20occ291, the_ragnarok/sands_of_time#w20occ324 …
+- **250** ×14 (lines 18, 20, 32, 34, 70, 72, 78, 80, 82, 86, 90, 94) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11511, the_ragnarok/sands_of_time#w11511occ2, the_ragnarok/sands_of_time#w11511occ3, the_ragnarok/sands_of_time#w11511occ4, the_ragnarok/sands_of_time#w11511occ5, the_ragnarok/sands_of_time#w11511occ6 …
+- **stabilized nodes** ×1 (lines 20): the_ragnarok/sands_of_time#w1073occ2
+- **metallic** ×5 (lines 20, 22, 42, 100, 160): the_ragnarok/sands_of_time#w7271, the_ragnarok/sands_of_time#w7271occ2, the_ragnarok/sands_of_time#w7271occ3, the_ragnarok/sands_of_time#w7271occ4, the_ragnarok/sands_of_time#w7271occ5
+- **boots** ×6 (lines 22, 36, 46, 100, 152, 162): the_ragnarok/sands_of_time#w11037, the_ragnarok/sands_of_time#w11037occ2, the_ragnarok/sands_of_time#w11037occ3, the_ragnarok/sands_of_time#w11037occ4, the_ragnarok/sands_of_time#w11037occ5, the_ragnarok/sands_of_time#w11037occ6
+- **thermal gradients** ×1 (lines 22): the_ragnarok/sands_of_time#w229
+- **Ambient temperature** ×1 (lines 22): the_ragnarok/sands_of_time#w11568
+- **Ice** ×1 (lines 22) [variant of ice]: the_ragnarok/sands_of_time#w5820
+- **canyon** ×1 (lines 22): the_ragnarok/sands_of_time#w10662
+- **bio-luminescent glow** ×1 (lines 22): the_ragnarok/sands_of_time#w3034
+- **colossal fungi** ×1 (lines 22): the_ragnarok/sands_of_time#w11571
+- **city** ×10 (lines 22, 24, 26, 50, 52, 76, 156, 160, 162): the_ragnarok/sands_of_time#w2632, the_ragnarok/sands_of_time#w2632occ2, the_ragnarok/sands_of_time#w2632occ3, the_ragnarok/sands_of_time#w2632occ4, the_ragnarok/sands_of_time#w2632occ5, the_ragnarok/sands_of_time#w2632occ7 …
+- **Crumbling towers** ×1 (lines 22): the_ragnarok/sands_of_time#w11572
+- **cavern roof** ×1 (lines 22): the_ragnarok/sands_of_time#w7142occ5
+- **air** ×21 (lines 22, 30, 42, 46, 50, 52, 58, 62, 66, 70, 72, 76, 80, 88, 100, 102, 152, 160, 162, 164): the_ragnarok/sands_of_time#w1245, the_ragnarok/sands_of_time#w1245occ2, the_ragnarok/sands_of_time#w1245occ3, the_ragnarok/sands_of_time#w1245occ4, the_ragnarok/sands_of_time#w1245occ5, the_ragnarok/sands_of_time#w1245occ6 …
+- **dust** ×3 (lines 22, 62, 152): the_ragnarok/sands_of_time#w2508, the_ragnarok/sands_of_time#w2508occ3, the_ragnarok/sands_of_time#w2508occ4
+- **chroniton sinkhole** ×1 (lines 24): the_ragnarok/sands_of_time#w10964occ3
+- **sinkhole** ×13 (lines 24, 26, 28, 30, 34, 36, 42, 44, 46, 156): the_ragnarok/sands_of_time#w11029, the_ragnarok/sands_of_time#w11029occ2, the_ragnarok/sands_of_time#w11029occ3, the_ragnarok/sands_of_time#w11029occ4, the_ragnarok/sands_of_time#w11029occ5, the_ragnarok/sands_of_time#w11029occ6 …
+- **Time pools** ×1 (lines 24): the_ragnarok/sands_of_time#w15
+- **Chroniton saturation** ×1 (lines 24): the_ragnarok/sands_of_time#w11004
+- **Temporal inertia** ×1 (lines 24): the_ragnarok/sands_of_time#w6535occ2
+- **sluggish pulse** ×1 (lines 24): the_ragnarok/sands_of_time#w4057
+- **external drag** ×1 (lines 26): the_ragnarok/sands_of_time#w2117
+- **vine-choked structure** ×1 (lines 26): the_ragnarok/sands_of_time#w11297
+- **sickly green light** ×3 (lines 26, 34, 38): the_ragnarok/sands_of_time#w11127, the_ragnarok/sands_of_time#w11127occ2, the_ragnarok/sands_of_time#w11127occ3
+- **defiant will** ×1 (lines 28): the_ragnarok/sands_of_time#w7020
+- **blazing core** ×3 (lines 28, 30, 74): the_ragnarok/sands_of_time#w5582, the_ragnarok/sands_of_time#w5582occ2, the_ragnarok/sands_of_time#w5582occ3
+- **core** ×19 (lines 28, 30, 34, 36, 38, 42, 44, 50, 72, 74, 80, 92, 154): the_ragnarok/sands_of_time#w104, the_ragnarok/sands_of_time#w104occ2, the_ragnarok/sands_of_time#w104occ3, the_ragnarok/sands_of_time#w104occ4, the_ragnarok/sands_of_time#w104occ5, the_ragnarok/sands_of_time#w104occ6 …
+- **solidified intent** ×1 (lines 28): the_ragnarok/sands_of_time#w1210
+- **chroniton sludge** ×1 (lines 28): the_ragnarok/sands_of_time#w10964occ5
+- **internal rhythm** ×1 (lines 28): the_ragnarok/sands_of_time#w2116occ2
+- **heartbeat** ×1 (lines 28): the_ragnarok/sands_of_time#w1450
+- **Time** ×5 (lines 30, 56, 74, 90, 102) [variant of time]: the_ragnarok/sands_of_time#w15occ2, the_ragnarok/sands_of_time#w15occ3, the_ragnarok/sands_of_time#w15occ4, the_ragnarok/sands_of_time#w15occ5, the_ragnarok/sands_of_time#w15occ6
+- **dust motes** ×1 (lines 30): the_ragnarok/sands_of_time#w2508occ2
+- **thick air** ×1 (lines 30): the_ragnarok/sands_of_time#w6862occ5
+- **oblivion** ×1 (lines 32): the_ragnarok/sands_of_time#w11593
+- **Ragnarok** ×1 (lines 32) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/sands_of_time#w8560
+- **chains** ×1 (lines 32): the_ragnarok/sands_of_time#w427
+- **physics** ×1 (lines 32): the_ragnarok/sands_of_time#w2997
+- **The 250** ×4 (lines 32, 78, 82, 86) [variant of the 250]: the_ragnarok/sands_of_time#w10occ33, the_ragnarok/sands_of_time#w10occ127, the_ragnarok/sands_of_time#w10occ138, the_ragnarok/sands_of_time#w10occ145
+- **cold light** ×1 (lines 32): the_ragnarok/sands_of_time#w2268occ2
+- **reptilian scales** ×1 (lines 32): the_ragnarok/sands_of_time#w6990
+- **alien suns** ×1 (lines 32): the_ragnarok/sands_of_time#w3010
+- **shields** ×1 (lines 32): the_ragnarok/sands_of_time#w9578
+- **temporal tar** ×2 (lines 32, 42): the_ragnarok/sands_of_time#w133occ6, the_ragnarok/sands_of_time#w133occ9
+- **collapsed archway** ×1 (lines 34): the_ragnarok/sands_of_time#w1910
+- **glowing ice-vines** ×1 (lines 34) [variant of Glowing ice-vines]: the_ragnarok/sands_of_time#w1837
+- **rubble** ×3 (lines 34, 38): the_ragnarok/sands_of_time#w2514, the_ragnarok/sands_of_time#w2514occ2, the_ragnarok/sands_of_time#w2514occ4
+- **fissure** ×7 (lines 34, 36, 38, 44): the_ragnarok/sands_of_time#w11114, the_ragnarok/sands_of_time#w11114occ2, the_ragnarok/sands_of_time#w11114occ3, the_ragnarok/sands_of_time#w11114occ4, the_ragnarok/sands_of_time#w11114occ5, the_ragnarok/sands_of_time#w11114occ6 …
+- **tripartite core** ×3 (lines 34, 50, 80): the_ragnarok/sands_of_time#w10934occ4, the_ragnarok/sands_of_time#w10934occ7, the_ragnarok/sands_of_time#w10934occ10
+- **applicator structure** ×1 (lines 34): the_ragnarok/sands_of_time#w10896occ13
+- **temporal signature** ×1 (lines 34): the_ragnarok/sands_of_time#w133occ7
+- **armor power** ×1 (lines 34): the_ragnarok/sands_of_time#w7457occ12
+- **iron will** ×1 (lines 34): the_ragnarok/sands_of_time#w3390
+- **Resonance spike** ×1 (lines 36): the_ragnarok/sands_of_time#w6556
+- **rubble pile** ×1 (lines 36): the_ragnarok/sands_of_time#w2514occ3
+- **Glowing ice-vines** ×1 (lines 36) [variant of glowing ice-vines]: the_ragnarok/sands_of_time#w11603
+- **stasis** ×7 (lines 36, 38, 42): the_ragnarok/sands_of_time#w388, the_ragnarok/sands_of_time#w388occ2, the_ragnarok/sands_of_time#w388occ3, the_ragnarok/sands_of_time#w388occ4, the_ragnarok/sands_of_time#w388occ5, the_ragnarok/sands_of_time#w388occ6 …
+- **the dragon armor** ×8 (lines 38, 98, 128, 150, 154, 156, 162, 168): the_ragnarok/sands_of_time#w20occ128, the_ragnarok/sands_of_time#w20occ395, the_ragnarok/sands_of_time#w20occ441, the_ragnarok/sands_of_time#w20occ475, the_ragnarok/sands_of_time#w20occ498, the_ragnarok/sands_of_time#w20occ517 …
+- **blade** ×8 (lines 38, 48, 50, 52, 156, 162, 166): the_ragnarok/sands_of_time#w4553, the_ragnarok/sands_of_time#w4553occ2, the_ragnarok/sands_of_time#w4553occ3, the_ragnarok/sands_of_time#w4553occ4, the_ragnarok/sands_of_time#w4553occ5, the_ragnarok/sands_of_time#w4553occ6 …
+- **Spire’s core** ×1 (lines 42): the_ragnarok/sands_of_time#w11128occ12
+- **chroniton engine** ×1 (lines 42): the_ragnarok/sands_of_time#w10964occ6
+- **obsidian platform** ×1 (lines 42): the_ragnarok/sands_of_time#w4603
+- **anchors** ×5 (lines 42, 56, 92, 100, 150): the_ragnarok/sands_of_time#w5124, the_ragnarok/sands_of_time#w5124occ2, the_ragnarok/sands_of_time#w5124occ3, the_ragnarok/sands_of_time#w5124occ4, the_ragnarok/sands_of_time#w5124occ5
+- **golden light** ×5 (lines 42, 44, 64, 72, 82): the_ragnarok/sands_of_time#w3008, the_ragnarok/sands_of_time#w3008occ3, the_ragnarok/sands_of_time#w3008occ5, the_ragnarok/sands_of_time#w3008occ6, the_ragnarok/sands_of_time#w3008occ7
+- **sickly green** ×4 (lines 44, 162, 168, 170): the_ragnarok/sands_of_time#w11127occ5, the_ragnarok/sands_of_time#w11127occ8, the_ragnarok/sands_of_time#w11127occ9, the_ragnarok/sands_of_time#w11127occ10
+- **fracture locus** ×1 (lines 44): the_ragnarok/sands_of_time#w4355occ2
+- **Gravity** ×1 (lines 44): the_ragnarok/sands_of_time#w10828
+- **pitch-black tunnel** ×1 (lines 46): the_ragnarok/sands_of_time#w8042
+- **ancient ice** ×1 (lines 46): the_ragnarok/sands_of_time#w821occ2
+- **temporal light** ×2 (lines 46, 48): the_ragnarok/sands_of_time#w133occ10, the_ragnarok/sands_of_time#w133occ11
+- **ice walls** ×1 (lines 46): the_ragnarok/sands_of_time#w1030occ14
+- **Chroniton readings** ×1 (lines 46): the_ragnarok/sands_of_time#w11004occ2
+- **cavernous ice chamber** ×1 (lines 48): the_ragnarok/sands_of_time#w11625
+- **slick floor** ×1 (lines 48): the_ragnarok/sands_of_time#w11165occ3
+- **wolf cubs** ×1 (lines 48): the_ragnarok/sands_of_time#w11627
+- **frost-coated fur** ×1 (lines 48): the_ragnarok/sands_of_time#w2137
+- **claw mark** ×1 (lines 48): the_ragnarok/sands_of_time#w11629
+- **crude archway** ×1 (lines 48): the_ragnarok/sands_of_time#w614
+- **unstable light** ×1 (lines 48): the_ragnarok/sands_of_time#w4425occ3
+- **his blade** ×5 (lines 48, 50, 156, 162, 166): the_ragnarok/sands_of_time#w136occ40, the_ragnarok/sands_of_time#w136occ43, the_ragnarok/sands_of_time#w136occ111, the_ragnarok/sands_of_time#w136occ115, the_ragnarok/sands_of_time#w136occ121
+- **the frozen cubs** ×3 (lines 48, 54, 56): the_ragnarok/sands_of_time#w20occ175, the_ragnarok/sands_of_time#w20occ209, the_ragnarok/sands_of_time#w20occ213
+- **reality** ×8 (lines 50, 68, 70, 72, 80, 82, 84, 90): the_ragnarok/sands_of_time#w62, the_ragnarok/sands_of_time#w62occ2, the_ragnarok/sands_of_time#w62occ3, the_ragnarok/sands_of_time#w62occ4, the_ragnarok/sands_of_time#w62occ5, the_ragnarok/sands_of_time#w62occ6 …
+- **spire** ×16 (lines 50, 90, 92, 96, 98, 100, 102, 142, 148) [variant of Spire]: the_ragnarok/sands_of_time#w4655, the_ragnarok/sands_of_time#w4655occ2, the_ragnarok/sands_of_time#w4655occ3, the_ragnarok/sands_of_time#w4655occ4, the_ragnarok/sands_of_time#w4655occ5, the_ragnarok/sands_of_time#w4655occ6 …
+- **vortex** ×12 (lines 50, 54, 74, 76, 78, 86, 88, 92): the_ragnarok/sands_of_time#w1942, the_ragnarok/sands_of_time#w1942occ2, the_ragnarok/sands_of_time#w1942occ3, the_ragnarok/sands_of_time#w1942occ4, the_ragnarok/sands_of_time#w1942occ5, the_ragnarok/sands_of_time#w1942occ6 …
+- **the vortex** ×6 (lines 50, 74, 76, 78, 88, 92) [variant of The vortex]: the_ragnarok/sands_of_time#w20occ186, the_ragnarok/sands_of_time#w20occ302, the_ragnarok/sands_of_time#w20occ316, the_ragnarok/sands_of_time#w20occ330, the_ragnarok/sands_of_time#w20occ355, the_ragnarok/sands_of_time#w20occ382
+- **chroniton claws** ×1 (lines 52): the_ragnarok/sands_of_time#w10964occ9
+- **stolen city street scene** ×1 (lines 52): the_ragnarok/sands_of_time#w8140occ4
+- **lion’s roar** ×1 (lines 54): the_ragnarok/sands_of_time#w11638occ2
+- **raindrop** ×1 (lines 54): the_ragnarok/sands_of_time#w11663
+- **sealed fracture point** ×1 (lines 56): the_ragnarok/sands_of_time#w5138occ2
+- **gold light** ×1 (lines 56): the_ragnarok/sands_of_time#w7454
+- **echo** ×15 (lines 56, 60, 66, 68, 72, 78, 80, 154, 156, 170): the_ragnarok/sands_of_time#w3708, the_ragnarok/sands_of_time#w3708occ2, the_ragnarok/sands_of_time#w3708occ3, the_ragnarok/sands_of_time#w3708occ4, the_ragnarok/sands_of_time#w3708occ5, the_ragnarok/sands_of_time#w3708occ6 …
+- **settlement** ×11 (lines 56, 58, 60, 64): the_ragnarok/sands_of_time#w10750, the_ragnarok/sands_of_time#w10750occ2, the_ragnarok/sands_of_time#w10750occ3, the_ragnarok/sands_of_time#w10750occ4, the_ragnarok/sands_of_time#w10750occ5, the_ragnarok/sands_of_time#w10750occ6 …
+- **the echo** ×5 (lines 56, 72, 78, 154, 170): the_ragnarok/sands_of_time#w20occ221, the_ragnarok/sands_of_time#w20occ284, the_ragnarok/sands_of_time#w20occ323, the_ragnarok/sands_of_time#w20occ495, the_ragnarok/sands_of_time#w20occ591
+- **golden glow** ×1 (lines 56): the_ragnarok/sands_of_time#w3008occ4
+- **windswept plateau** ×1 (lines 58): the_ragnarok/sands_of_time#w11683
+- **plateau** ×2 (lines 58, 68): the_ragnarok/sands_of_time#w11402, the_ragnarok/sands_of_time#w11402occ2
+- **valley** ×5 (lines 58, 66, 68, 70, 72): the_ragnarok/sands_of_time#w2643, the_ragnarok/sands_of_time#w2643occ2, the_ragnarok/sands_of_time#w2643occ3, the_ragnarok/sands_of_time#w2643occ4, the_ragnarok/sands_of_time#w2643occ5
+- **dense, alien forest** ×1 (lines 58): the_ragnarok/sands_of_time#w3098
+- **forest** ×6 (lines 58, 74, 76, 88, 94, 100): the_ragnarok/sands_of_time#w1413, the_ragnarok/sands_of_time#w1413occ2, the_ragnarok/sands_of_time#w1413occ3, the_ragnarok/sands_of_time#w1413occ4, the_ragnarok/sands_of_time#w1413occ5, the_ragnarok/sands_of_time#w1413occ6
+- **crude stone huts** ×1 (lines 58): the_ragnarok/sands_of_time#w614occ3
+- **central plaza** ×1 (lines 58): the_ragnarok/sands_of_time#w2636occ2
+- **plaza** ×3 (lines 58, 60, 64): the_ragnarok/sands_of_time#w11686, the_ragnarok/sands_of_time#w11686occ2, the_ragnarok/sands_of_time#w11686occ3
+- **Smoke** ×1 (lines 58): the_ragnarok/sands_of_time#w11687
+- **chimneys** ×1 (lines 58): the_ragnarok/sands_of_time#w11689
+- **pine resin** ×1 (lines 58): the_ragnarok/sands_of_time#w11691
+- **damp earth** ×1 (lines 58): the_ragnarok/sands_of_time#w11693
+- **chroniton perception** ×1 (lines 58): the_ragnarok/sands_of_time#w10964occ10
+- **temporal boundary** ×2 (lines 58, 60): the_ragnarok/sands_of_time#w133occ17, the_ragnarok/sands_of_time#w133occ18
+- **ghost-images** ×2 (lines 58, 64) [variant of Ghost-images]: the_ragnarok/sands_of_time#w10957, the_ragnarok/sands_of_time#w10957occ2
+- **farmer** ×2 (lines 58, 60): the_ragnarok/sands_of_time#w8610, the_ragnarok/sands_of_time#w8610occ2
+- **grivet team** ×1 (lines 58): the_ragnarok/sands_of_time#w11645occ3
+- **hut** ×1 (lines 58): the_ragnarok/sands_of_time#w8105
+- **children** ×1 (lines 58): the_ragnarok/sands_of_time#w640
+- **leather ball** ×1 (lines 58): the_ragnarok/sands_of_time#w11251
+- **stone carving** ×1 (lines 58): the_ragnarok/sands_of_time#w340occ5
+- **stylized grivet mother** ×1 (lines 58): the_ragnarok/sands_of_time#w10760
+- **chroniton shard** ×2 (lines 60, 64): the_ragnarok/sands_of_time#w10964occ11, the_ragnarok/sands_of_time#w10964occ13
+- **external timeline** ×1 (lines 60): the_ragnarok/sands_of_time#w2117occ2
+- **shimmering boundary** ×1 (lines 60): the_ragnarok/sands_of_time#w4844occ3
+- **Xal'Zirith** ×8 (lines 60, 66, 68, 70, 72, 80, 84, 86) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w10250, the_ragnarok/sands_of_time#w10250occ2, the_ragnarok/sands_of_time#w10250occ3, the_ragnarok/sands_of_time#w10250occ4, the_ragnarok/sands_of_time#w10250occ5, the_ragnarok/sands_of_time#w10250occ7 …
+- **glowing shard** ×1 (lines 60): the_ragnarok/sands_of_time#w1837occ3
+- **overshirt** ×1 (lines 60): the_ragnarok/sands_of_time#w11706
+- **Sully** ×12 (lines 60, 62, 64, 66) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11709, the_ragnarok/sands_of_time#w11709occ2, the_ragnarok/sands_of_time#w11709occ3, the_ragnarok/sands_of_time#w11709occ4, the_ragnarok/sands_of_time#w11709occ5, the_ragnarok/sands_of_time#w11709occ6 …
+- **carved grivet kit** ×1 (lines 62): the_ragnarok/sands_of_time#w443occ2
+- **sun-warmed rocks** ×2 (lines 62): the_ragnarok/sands_of_time#w797occ2, the_ragnarok/sands_of_time#w797occ3
+- **stone mother** ×1 (lines 62): the_ragnarok/sands_of_time#w340occ8
+- **Ghost-images** ×1 (lines 64) [variant of ghost-images]: the_ragnarok/sands_of_time#w11719
+- **sun-warmth** ×1 (lines 64): the_ragnarok/sands_of_time#w797occ4
+- **settlers** ×1 (lines 66): the_ragnarok/sands_of_time#w11723
+- **memories** ×1 (lines 66): the_ragnarok/sands_of_time#w542
+- **cliff path** ×1 (lines 66): the_ragnarok/sands_of_time#w624occ3
+- **obsidian archway** ×1 (lines 68): the_ragnarok/sands_of_time#w4603occ2
+- **psychic imprint** ×1 (lines 68): the_ragnarok/sands_of_time#w4646
+- **stain** ×5 (lines 68, 72, 84, 142): the_ragnarok/sands_of_time#w11426, the_ragnarok/sands_of_time#w11426occ2, the_ragnarok/sands_of_time#w11426occ3, the_ragnarok/sands_of_time#w11426occ4, the_ragnarok/sands_of_time#w11426occ5
+- **scavengers** ×1 (lines 68): the_ragnarok/sands_of_time#w5533
+- **obsidian arch** ×2 (lines 70, 72): the_ragnarok/sands_of_time#w4603occ3, the_ragnarok/sands_of_time#w4603occ4
+- **discordant hum** ×2 (lines 70, 72): the_ragnarok/sands_of_time#w4902occ5, the_ragnarok/sands_of_time#w4902occ6
+- **jagged peaks** ×2 (lines 72, 102): the_ragnarok/sands_of_time#w11110occ8, the_ragnarok/sands_of_time#w11110occ10
+- **peaks** ×6 (lines 72, 74, 102, 120, 148): the_ragnarok/sands_of_time#w2577, the_ragnarok/sands_of_time#w2577occ2, the_ragnarok/sands_of_time#w2577occ3, the_ragnarok/sands_of_time#w2577occ4, the_ragnarok/sands_of_time#w2577occ5, the_ragnarok/sands_of_time#w2577occ6
+- **Fracture Nexus** ×2 (lines 72, 74) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w3946, the_ragnarok/sands_of_time#w3946occ2
+- **Nexus** ×14 (lines 72, 74, 84, 88, 90, 92, 98, 100, 102, 154) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w2766, the_ragnarok/sands_of_time#w2766occ2, the_ragnarok/sands_of_time#w2766occ3, the_ragnarok/sands_of_time#w2766occ4, the_ragnarok/sands_of_time#w2766occ5, the_ragnarok/sands_of_time#w2766occ6 …
+- **gateway** ×2 (lines 72, 74): the_ragnarok/sands_of_time#w8896, the_ragnarok/sands_of_time#w8896occ2
+- **Chroniton winds** ×1 (lines 74): the_ragnarok/sands_of_time#w11004occ3
+- **warship** ×2 (lines 74, 94): the_ragnarok/sands_of_time#w11745, the_ragnarok/sands_of_time#w11745occ3
+- **city street** ×1 (lines 74): the_ragnarok/sands_of_time#w2632occ6
+- **chroniton streams** ×2 (lines 74, 76): the_ragnarok/sands_of_time#w10964occ14, the_ragnarok/sands_of_time#w10964occ15
+- **filing pocket** ×2 (lines 74, 76): the_ragnarok/sands_of_time#w7127, the_ragnarok/sands_of_time#w7127occ2
+- **warship deck** ×1 (lines 76): the_ragnarok/sands_of_time#w11745occ2
+- **petrified forest** ×3 (lines 76, 88, 94): the_ragnarok/sands_of_time#w11746occ2, the_ragnarok/sands_of_time#w11746occ3, the_ragnarok/sands_of_time#w11746occ4
+- **the rain** ×4 (lines 76, 78, 86, 94): the_ragnarok/sands_of_time#w20occ317, the_ragnarok/sands_of_time#w20occ321, the_ragnarok/sands_of_time#w20occ352, the_ragnarok/sands_of_time#w20occ389
+- **rain-locked street** ×3 (lines 76, 86, 94): the_ragnarok/sands_of_time#w2740occ3, the_ragnarok/sands_of_time#w2740occ5, the_ragnarok/sands_of_time#w2740occ6
+- **The vortex** ×3 (lines 76, 78, 86) [variant of the vortex]: the_ragnarok/sands_of_time#w10occ123, the_ragnarok/sands_of_time#w10occ125, the_ragnarok/sands_of_time#w10occ144
+- **Xal'Zirith’s scar** ×1 (lines 78): the_ragnarok/sands_of_time#w10250occ6
+- **the scar** ×7 (lines 78, 82, 84, 156): the_ragnarok/sands_of_time#w20occ325, the_ragnarok/sands_of_time#w20occ329, the_ragnarok/sands_of_time#w20occ334, the_ragnarok/sands_of_time#w20occ340, the_ragnarok/sands_of_time#w20occ342, the_ragnarok/sands_of_time#w20occ346 …
+- **Zaron’s spirit** ×5 (lines 82, 90, 154, 160, 164): the_ragnarok/sands_of_time#w8917occ3, the_ragnarok/sands_of_time#w8917occ6, the_ragnarok/sands_of_time#w8917occ7, the_ragnarok/sands_of_time#w8917occ8, the_ragnarok/sands_of_time#w8917occ9
+- **cold iron** ×1 (lines 90): the_ragnarok/sands_of_time#w2268occ8
+- **the Star Needle** ×4 (lines 90, 98, 102, 170): the_ragnarok/sands_of_time#w20occ364, the_ragnarok/sands_of_time#w20occ397, the_ragnarok/sands_of_time#w20occ417, the_ragnarok/sands_of_time#w20occ593
+- **Star Needle spire** ×4 (lines 90, 92, 98, 100): the_ragnarok/sands_of_time#w6579, the_ragnarok/sands_of_time#w6579occ2, the_ragnarok/sands_of_time#w6579occ3, the_ragnarok/sands_of_time#w6579occ4
+- **chroniton code** ×1 (lines 90): the_ragnarok/sands_of_time#w10964occ18
+- **harmonic lattice** ×1 (lines 90): the_ragnarok/sands_of_time#w112occ2
+- **shimmering strand of corrupted light** ×1 (lines 90): the_ragnarok/sands_of_time#w4844occ5
+- **fractured applicator** ×1 (lines 90): the_ragnarok/sands_of_time#w2541occ13
+- **Void Spires** ×2 (lines 90, 92) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w5570, the_ragnarok/sands_of_time#w5570occ2
+- **Resonant Keepers** ×1 (lines 90) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11796
+- **Luminaire** ×7 (lines 90, 94, 96, 100, 142) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11797, the_ragnarok/sands_of_time#w11797occ2, the_ragnarok/sands_of_time#w11797occ3, the_ragnarok/sands_of_time#w11797occ4, the_ragnarok/sands_of_time#w11797occ5, the_ragnarok/sands_of_time#w11797occ6 …
+- **First** ×1 (lines 90) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w1678
+- **chroniton core** ×1 (lines 92): the_ragnarok/sands_of_time#w10964occ19
+- **chroniton resonance** ×1 (lines 92): the_ragnarok/sands_of_time#w10964occ20
+- **chroniton pulse** ×1 (lines 98): the_ragnarok/sands_of_time#w10964occ21
+- **tripartite rhythm** ×1 (lines 98): the_ragnarok/sands_of_time#w10934occ13
+- **shattered trees** ×1 (lines 100): the_ragnarok/sands_of_time#w307occ4
+- **wreckage** ×4 (lines 100, 124, 162): the_ragnarok/sands_of_time#w2529, the_ragnarok/sands_of_time#w2529occ2, the_ragnarok/sands_of_time#w2529occ3, the_ragnarok/sands_of_time#w2529occ4
+- **airship** ×1 (lines 100): the_ragnarok/sands_of_time#w10889
+- **twisted metal** ×1 (lines 100): the_ragnarok/sands_of_time#w4034occ2
+- **mountain wind** ×1 (lines 100): the_ragnarok/sands_of_time#w717
+- **chroniton signature** ×1 (lines 100): the_ragnarok/sands_of_time#w10964occ22
+- **Highlands** ×2 (lines 102, 142) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11809, the_ragnarok/sands_of_time#w11809occ2
+- **overcast sky** ×1 (lines 102): the_ragnarok/sands_of_time#w11810
+- **scree fields** ×1 (lines 102): the_ragnarok/sands_of_time#w4483
+- **Star Needle** ×5 (lines 102, 150, 152, 156, 170) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w6579occ5, the_ragnarok/sands_of_time#w6579occ7, the_ragnarok/sands_of_time#w6579occ8, the_ragnarok/sands_of_time#w6579occ9, the_ragnarok/sands_of_time#w6579occ10
+- **crevice** ×1 (lines 102): the_ragnarok/sands_of_time#w11821
+- **crash scar** ×1 (lines 102): the_ragnarok/sands_of_time#w10400occ3
+- **Rough-hewn stone walls** ×1 (lines 102): the_ragnarok/sands_of_time#w11823
+- **timber scaffolding** ×1 (lines 102): the_ragnarok/sands_of_time#w11825
+- **figures** ×1 (lines 102): the_ragnarok/sands_of_time#w6892
+- **timber** ×1 (lines 102): the_ragnarok/sands_of_time#w11825occ2
+- **homespun clothes** ×1 (lines 104): the_ragnarok/sands_of_time#w11834
+- **timber beam** ×1 (lines 110): the_ragnarok/sands_of_time#w11825occ3
+- **Crescent Mountains** ×2 (lines 140, 142) [capitalised mid-sentence, also a Codex name: location Crescent Mountains]: the_ragnarok/sands_of_time#w11861, the_ragnarok/sands_of_time#w11861occ2
+- **pamphlet** ×2 (lines 142, 150): the_ragnarok/sands_of_time#w11864, the_ragnarok/sands_of_time#w11864occ2
+- **Scorch** ×3 (lines 142, 146, 152) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11870, the_ragnarok/sands_of_time#w11870occ2, the_ragnarok/sands_of_time#w11870occ3
+- **Lowland Desert** ×1 (lines 142) [capitalised mid-sentence]: the_ragnarok/sands_of_time#w11873
+- **Edge of the World Chasm** ×1 (lines 142): the_ragnarok/sands_of_time#w11875
+- **water skin** ×1 (lines 146): the_ragnarok/sands_of_time#w571occ7
+- **Star Needle emblem** ×1 (lines 148): the_ragnarok/sands_of_time#w6579occ6
+- **sparse grass** ×1 (lines 152): the_ragnarok/sands_of_time#w11896
+- **rocky slopes** ×1 (lines 152): the_ragnarok/sands_of_time#w10361
+- **scarf** ×1 (lines 152): the_ragnarok/sands_of_time#w11900
+- **The Heart** ×2 (lines 156, 160) [variant of the Heart]: the_ragnarok/sands_of_time#w10occ190, the_ragnarok/sands_of_time#w10occ195
+- **fused glass** ×4 (lines 160, 162, 170): the_ragnarok/sands_of_time#w4842occ3, the_ragnarok/sands_of_time#w4842occ4, the_ragnarok/sands_of_time#w4842occ5, the_ragnarok/sands_of_time#w4842occ6
+- **chroniton decay** ×1 (lines 160): the_ragnarok/sands_of_time#w10964occ24
+- **the Heart** ×5 (lines 162, 164, 168, 170) [variant of The Heart]: the_ragnarok/sands_of_time#w20occ542, the_ragnarok/sands_of_time#w20occ559, the_ragnarok/sands_of_time#w20occ582, the_ragnarok/sands_of_time#w20occ586, the_ragnarok/sands_of_time#w20occ594
+- **the ship’s spine** ×2 (lines 162, 164): the_ragnarok/sands_of_time#w20occ543, the_ragnarok/sands_of_time#w20occ553
+- **The land** ×2 (lines 162, 168): the_ragnarok/sands_of_time#w10occ197, the_ragnarok/sands_of_time#w10occ209
+- **The tendrils** ×2 (lines 164, 170): the_ragnarok/sands_of_time#w10occ198, the_ragnarok/sands_of_time#w10occ211
+- **The lashing tendrils** ×2 (lines 164, 168): the_ragnarok/sands_of_time#w10occ202, the_ragnarok/sands_of_time#w10occ206
+- **The green light** ×1 (lines 164): the_ragnarok/sands_of_time#w10occ203
+- **The desert** ×2 (lines 164, 170): the_ragnarok/sands_of_time#w10occ204, the_ragnarok/sands_of_time#w10occ215
+- **The Heart of Faraxar** ×1 (lines 168): the_ragnarok/sands_of_time#w10occ205
+- **The groaning earth** ×1 (lines 168): the_ragnarok/sands_of_time#w10occ207
+- **The psychic pressure** ×1 (lines 168): the_ragnarok/sands_of_time#w10occ208
+- **the desert’s lament** ×1 (lines 168): the_ragnarok/sands_of_time#w20occ581
+- **The obsidian plain** ×1 (lines 170): the_ragnarok/sands_of_time#w10occ212
+- **the sickly green veins** ×1 (lines 170): the_ragnarok/sands_of_time#w20occ585
+- **The armor’s empathetic glow** ×1 (lines 170): the_ragnarok/sands_of_time#w10occ214
+- **the glassy scar** ×1 (lines 170): the_ragnarok/sands_of_time#w20occ588
+- **the chasm’s edge** ×1 (lines 170): the_ragnarok/sands_of_time#w20occ592
+
+## Not found in the cited line (kept for review)
+
+- L10: applicator
+- L10: armor
+- L12: applicator
+- L12: armor
+- L14: applicator
+- L14: armor
+- L26: internal chroniton flow
+- L30: chroniton sludge
+- L36: temporal inertia
+- L38: tripartite signature
+- L40: 
+- L46: frigid water
+- L46: narrow tunnel
+- L48: small furry corpses
+- L49: sun-drenched savannah
+- L49: rain-lashed city street
+- L49: frozen cavern
+- L49: chroniton threads
+- L49: locus fracture
+- L49: jagged ice spire
+- L49: frozen grivet kit
+- L49: skeletal tromino
+- L49: mismatched bones
+- L49: single eye
+- L49: swirling vortex of stolen screams
+- L50: applicator
+- L50: armor
+- L58: grivet kits
+- L59: chroniton shard
+- L62: grivet carving
+- L62: stone kits
+- L66: armor
+- L66: obsidian archway
+- L69: air
+- L69: obsidian arch
+- L69: hum
+- L69: Xal'Zirith
+- L69: resonance
+- L69: applicator
+- L69: armor
+- L69: will
+- L69: Mika
+- L69: Five
+- L69: 250
+- L76: Chroniton winds
+- L76: peaks
+- L76: Fracture Nexus
+- L78: the tripartite core
+- L78: the applicator structure
+- L78: the armor power
+- L78: the tripartite harmony
+- L78: the negation
+- L78: the anti-presence
+- L78: the 250 ghosts
+- L78: the scar’s edge
+- L78: the shockwave
+- L78: the scar recoiled
+- L78: the scar pulsed
+- L78: the 250 were clear
+- L78: the scar still pulsed
+- L78: the scar was weakened
+- L78: the scar was alive
+- L78: the Harbinger’s fingerprint
+- L78: the negation
+- L78: the scar convulsed
+- L78: the conceptual stain
+- L78: the scar shattered
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripartite core
+- L78: the will
+- L78: the negation
+- L78: the anti-light
+- L78: the scar’s edge
+- L78: the scar convulsed
+- L78: the Nexus
+- L78: the tripart
+- L90: chroniton resonance
+- L96: Star Needle spire
+- L96: dragon armor
+- L96: applicator
+- L96: tripartite rhythm
+- L96: chroniton pulse
+- L108: dragon armor
+- L112: dragon armor
+- L114: dragon armor
+- L116: dragon armor
+- L120: timber beam
+- L122: dragon armor
+- L124: dragon armor
+- L126: dragon armor
+- L130: dragon armor
+- L132: dragon armor
+- L134: timber beam
+- L136: dragon armor
+- L138: dragon armor
+- L140: dragon armor
+- L144: pamphlet
+- L150: Star Needle emblem
+- L158: 
+- L166: the Heart of Faraxar
+- L166: the lashing tendrils
+- L166: the psychic pressure
+- L169: the tendrils
+- L169: the fused glass
+- L169: the obsidian plain
+- L169: the sickly green veins
+- L169: the Heart’s essence
+- L169: the applicator
+- L169: the armor’s empathetic glow
+- L169: the Star Needle
+- L169: the chasm’s edge
+- L169: the glassy scar
+- L170: the Heart’s essence
+
+> Output cut off at the token cap for lines 78–88: objects late in those lines may be missing.

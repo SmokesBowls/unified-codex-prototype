@@ -1,0 +1,601 @@
+{
+ "chapter": "worthy_opponents_north/convergence_at_ironspire",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.char.zaron": {
+   "title": "Zaron",
+   "group": "Characters",
+   "note": "Characters/Zaron",
+   "occurrences": [
+    {
+     "occ": "w8917",
+     "line": 49,
+     "start": 4297,
+     "end": 4302,
+     "text": "Zaron"
+    },
+    {
+     "occ": "w8917occ2",
+     "line": 67,
+     "start": 5644,
+     "end": 5649,
+     "text": "Zaron"
+    },
+    {
+     "occ": "w8917occ3",
+     "line": 99,
+     "start": 8785,
+     "end": 8790,
+     "text": "Zaron"
+    }
+   ],
+   "surfaces": {
+    "Zaron": 3
+   }
+  },
+  "proposed.faction.anunnaki": {
+   "title": "Anunnaki",
+   "group": "Factions",
+   "note": "Factions/Anunnaki",
+   "occurrences": [
+    {
+     "occ": "w2976",
+     "line": 57,
+     "start": 4917,
+     "end": 4925,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ2",
+     "line": 89,
+     "start": 7664,
+     "end": 7672,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ3",
+     "line": 127,
+     "start": 11247,
+     "end": 11255,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ4",
+     "line": 175,
+     "start": 15698,
+     "end": 15706,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ5",
+     "line": 179,
+     "start": 16071,
+     "end": 16079,
+     "text": "Anunnaki"
+    }
+   ],
+   "surfaces": {
+    "Anunnaki": 5
+   }
+  }
+ },
+ "candidates": {
+  "GPT": [
+   {
+    "occ": "w17109",
+    "line": 11,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ2",
+    "line": 27,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ3",
+    "line": 45,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ4",
+    "line": 47,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ5",
+    "line": 69,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ6",
+    "line": 95,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ7",
+    "line": 105,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ8",
+    "line": 131,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17109occ9",
+    "line": 167,
+    "sentence_initial": true
+   }
+  ],
+  "Stormhelm": [
+   {
+    "occ": "w17585",
+    "line": 15,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ2",
+    "line": 21,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ3",
+    "line": 55,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ4",
+    "line": 77,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ5",
+    "line": 87,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ6",
+    "line": 115,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17585occ7",
+    "line": 117,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17585occ8",
+    "line": 133,
+    "sentence_initial": false
+   }
+  ],
+  "Tran": [
+   {
+    "occ": "w5453",
+    "line": 41,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5453occ2",
+    "line": 45,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ3",
+    "line": 49,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ4",
+    "line": 49,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5453occ5",
+    "line": 67,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5453occ6",
+    "line": 99,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5453occ7",
+    "line": 133,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5453occ8",
+    "line": 169,
+    "sentence_initial": true
+   }
+  ],
+  "Lord": [
+   {
+    "occ": "w5601",
+    "line": 15,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5601occ2",
+    "line": 21,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5601occ3",
+    "line": 55,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5601occ4",
+    "line": 77,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5601occ5",
+    "line": 87,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5601occ6",
+    "line": 115,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5601occ7",
+    "line": 133,
+    "sentence_initial": false
+   }
+  ],
+  "Isla": [
+   {
+    "occ": "w17249",
+    "line": 15,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ2",
+    "line": 37,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ3",
+    "line": 71,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w17249occ4",
+    "line": 103,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17249occ5",
+    "line": 171,
+    "sentence_initial": true
+   }
+  ],
+  "Caelum": [
+   {
+    "occ": "w18671",
+    "line": 23,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18671occ2",
+    "line": 25,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18671occ3",
+    "line": 35,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18671occ4",
+    "line": 111,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w18671occ5",
+    "line": 133,
+    "sentence_initial": true
+   }
+  ],
+  "Sathinee": [
+   {
+    "occ": "w19393",
+    "line": 13,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ2",
+    "line": 75,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ3",
+    "line": 109,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19393occ4",
+    "line": 173,
+    "sentence_initial": true
+   }
+  ],
+  "Thang": [
+   {
+    "occ": "w17125",
+    "line": 43,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17125occ2",
+    "line": 79,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17125occ3",
+    "line": 99,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w17125occ4",
+    "line": 133,
+    "sentence_initial": true
+   }
+  ],
+  "Nefaretti": [
+   {
+    "occ": "w19677",
+    "line": 43,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19677occ2",
+    "line": 111,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19677occ3",
+    "line": 113,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19677occ4",
+    "line": 123,
+    "sentence_initial": true
+   }
+  ],
+  "Sundering": [
+   {
+    "occ": "w3810",
+    "line": 75,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ2",
+    "line": 139,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w3810occ3",
+    "line": 151,
+    "sentence_initial": false
+   }
+  ],
+  "Enkialu": [
+   {
+    "occ": "w19418",
+    "line": 6,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19418occ2",
+    "line": 161,
+    "sentence_initial": false
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 17,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 99,
+    "sentence_initial": true
+   }
+  ],
+  "Onyx": [
+   {
+    "occ": "w18349",
+    "line": 23,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w18349occ2",
+    "line": 133,
+    "sentence_initial": false
+   }
+  ],
+  "Veylan": [
+   {
+    "occ": "w19665",
+    "line": 23,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w19665occ2",
+    "line": 29,
+    "sentence_initial": true
+   }
+  ],
+  "Syvanna": [
+   {
+    "occ": "w19669",
+    "line": 23,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19669occ2",
+    "line": 39,
+    "sentence_initial": true
+   }
+  ],
+  "Aeon": [
+   {
+    "occ": "w45",
+    "line": 43,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w45occ2",
+    "line": 113,
+    "sentence_initial": false
+   }
+  ],
+  "Priestess": [
+   {
+    "occ": "w19682",
+    "line": 57,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19682occ2",
+    "line": 73,
+    "sentence_initial": false
+   }
+  ],
+  "Amara": [
+   {
+    "occ": "w19683",
+    "line": 57,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19683occ2",
+    "line": 73,
+    "sentence_initial": false
+   }
+  ],
+  "Oakenheart": [
+   {
+    "occ": "w19426",
+    "line": 147,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19426occ2",
+    "line": 153,
+    "sentence_initial": true
+   }
+  ],
+  "Primarch": [
+   {
+    "occ": "w19537",
+    "line": 147,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19537occ2",
+    "line": 155,
+    "sentence_initial": false
+   }
+  ],
+  "Kronocht": [
+   {
+    "occ": "w19227",
+    "line": 147,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w19227occ2",
+    "line": 159,
+    "sentence_initial": true
+   }
+  ],
+  "Althurion": [
+   {
+    "occ": "w12170",
+    "line": 147,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w12170occ2",
+    "line": 157,
+    "sentence_initial": true
+   }
+  ],
+  "Elara": [
+   {
+    "occ": "w11016",
+    "line": 23,
+    "sentence_initial": false
+   }
+  ],
+  "Ulric": [
+   {
+    "occ": "w17574",
+    "line": 23,
+    "sentence_initial": false
+   }
+  ],
+  "Korvax": [
+   {
+    "occ": "w19687",
+    "line": 59,
+    "sentence_initial": false
+   }
+  ],
+  "Elias": [
+   {
+    "occ": "w19688",
+    "line": 61,
+    "sentence_initial": false
+   }
+  ],
+  "ENOUGH": [
+   {
+    "occ": "w5302",
+    "line": 65,
+    "sentence_initial": true
+   }
+  ],
+  "Nephoretti": [
+   {
+    "occ": "w688",
+    "line": 113,
+    "sentence_initial": false
+   }
+  ],
+  "Tidecallers": [
+   {
+    "occ": "w2692",
+    "line": 147,
+    "sentence_initial": false
+   }
+  ],
+  "Patriarch": [
+   {
+    "occ": "w19425",
+    "line": 147,
+    "sentence_initial": false
+   }
+  ],
+  "Nibiru": [
+   {
+    "occ": "w4120",
+    "line": 169,
+    "sentence_initial": true
+   }
+  ]
+ },
+ "source": {
+  "path": "book_19_worthy_opponents_north/100_convergence_at_ironspire.md",
+  "sha256": "d5e57feea7a06a751e07c8505292fc9d5fc0770775cd0a5e429c3000c834442d",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

@@ -1,0 +1,196 @@
+---
+chapter_number: '010'
+chapter: the_reckoning/shadow_returns_second_coming
+index_kind: objects
+source: book_03_the_reckoning/010_shadow_returns_second_coming.md
+source_sha256: 97200bd1696ff4b675c962fcc9a84c8b69bbddf5fd453da47e8cc9ae18ac7c1c
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_reckoning/shadow_returns_second_coming
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year 10,500** ×3 (lines 7, 58, 107): the_reckoning/shadow_returns_second_coming#w2972, the_reckoning/shadow_returns_second_coming#w2972occ2, the_reckoning/shadow_returns_second_coming#w2972occ3
+- **scene meta** ×3 (lines 11, 62, 111): L11, L62, L111
+- **location** ×3 (lines 12, 63, 112): L12, L63, L112
+- **time** ×4 (lines 13, 22, 64, 113): L13, the_reckoning/shadow_returns_second_coming#w328, L64, L113
+- **participants** ×3 (lines 14, 65, 114): L14, L65, L114
+- **continuity** ×3 (lines 16, 67, 116): L16, L67, L116
+- **presentation** ×3 (lines 17, 68, 117): the_reckoning/shadow_returns_second_coming#w2463, the_reckoning/shadow_returns_second_coming#w2463occ2, the_reckoning/shadow_returns_second_coming#w2463occ3
+- **network** ×3 (lines 24, 124, 140): the_reckoning/shadow_returns_second_coming#w2800, the_reckoning/shadow_returns_second_coming#w2800occ2, the_reckoning/shadow_returns_second_coming#w2800occ3
+- **three millennia** ×2 (lines 24, 73): the_reckoning/shadow_returns_second_coming#w696, the_reckoning/shadow_returns_second_coming#w696occ2
+- **consciousness** ×12 (lines 28, 44, 48, 73, 75, 79, 85, 97, 120, 122, 134, 140): the_reckoning/shadow_returns_second_coming#w30, the_reckoning/shadow_returns_second_coming#w30occ2, the_reckoning/shadow_returns_second_coming#w30occ3, the_reckoning/shadow_returns_second_coming#w30occ4, the_reckoning/shadow_returns_second_coming#w30occ5, the_reckoning/shadow_returns_second_coming#w30occ6 …
+- **The Sundering** ×2 (lines 30, 103): the_reckoning/shadow_returns_second_coming#w10occ7, the_reckoning/shadow_returns_second_coming#w10occ20
+- **Giants** ×20 (lines 34, 44, 48, 66, 69, 83, 85, 101, 114, 115, 120, 124, 126, 136, 148, 154) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w1378, the_reckoning/shadow_returns_second_coming#w1378occ2, the_reckoning/shadow_returns_second_coming#w1378occ3, L66, L66, the_reckoning/shadow_returns_second_coming#w1378occ4 …
+- **landscape** ×2 (lines 34, 132): the_reckoning/shadow_returns_second_coming#w782, the_reckoning/shadow_returns_second_coming#w782occ2
+- **isolation** ×3 (lines 40, 101, 146): the_reckoning/shadow_returns_second_coming#w4161, the_reckoning/shadow_returns_second_coming#w4161occ2, the_reckoning/shadow_returns_second_coming#w4161occ3
+- **Gruulith** ×19 (lines 50, 65, 66, 69, 71, 73, 79, 83, 85, 95, 97, 116, 118, 128, 130, 132, 136, 154) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w4465, L65, L66, the_reckoning/shadow_returns_second_coming#w4465occ2, the_reckoning/shadow_returns_second_coming#w4465occ3, the_reckoning/shadow_returns_second_coming#w4465occ4 …
+- **Dregans** ×3 (lines 50, 87, 93) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w4466, the_reckoning/shadow_returns_second_coming#w4466occ2, the_reckoning/shadow_returns_second_coming#w4466occ3
+- **Brajor** ×3 (lines 50, 89, 93) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w4467, the_reckoning/shadow_returns_second_coming#w4467occ2, the_reckoning/shadow_returns_second_coming#w4467occ3
+- **scene 010.2** ×2 (lines 60, 116): L60, L116
+- **maturation** ×2 (lines 60, 93): L60, the_reckoning/shadow_returns_second_coming#w3218
+- **first generation** ×2 (lines 66, 73): L66, the_reckoning/shadow_returns_second_coming#w70
+- **stone-flesh** ×5 (lines 66, 73, 87, 97, 120): L66, the_reckoning/shadow_returns_second_coming#w340occ2, the_reckoning/shadow_returns_second_coming#w340occ4, the_reckoning/shadow_returns_second_coming#w340occ5, the_reckoning/shadow_returns_second_coming#w340occ6
+- **Ash Giants** ×5 (lines 66, 69, 101, 115, 136) [capitalised mid-sentence]: L66, the_reckoning/shadow_returns_second_coming#w4450occ2, the_reckoning/shadow_returns_second_coming#w4450occ4, L115, the_reckoning/shadow_returns_second_coming#w4450occ5
+- **biological engineering expertise** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w1040occ2
+- **seventeen conquered worlds** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w298
+- **uniform twelve feet tall** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w1291
+- **living stone** ×2 (lines 73, 126): the_reckoning/shadow_returns_second_coming#w470, the_reckoning/shadow_returns_second_coming#w470occ3
+- **Giants' stone-flesh** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w1378occ5
+- **tectonic evolution** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w431
+- **mineral deposits** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w436
+- **fossilized history** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w4482
+- **scree-slope** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w4483
+- **crude aggregate** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w614
+- **granite** ×2 (lines 73, 128): the_reckoning/shadow_returns_second_coming#w2554, the_reckoning/shadow_returns_second_coming#w2554occ2
+- **magma** ×2 (lines 73, 122): the_reckoning/shadow_returns_second_coming#w4489, the_reckoning/shadow_returns_second_coming#w4489occ2
+- **threat assessment algorithms** ×1 (lines 73): the_reckoning/shadow_returns_second_coming#w788
+- **Cognitive capacity** ×1 (lines 75): the_reckoning/shadow_returns_second_coming#w3353
+- **data-packet** ×1 (lines 75): the_reckoning/shadow_returns_second_coming#w1804occ4
+- **tactical consciousness** ×1 (lines 75): the_reckoning/shadow_returns_second_coming#w2992
+- **genesis AI** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w3096occ2
+- **Neural tissue** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w1195
+- **basic threat recognition** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w1185
+- **pack-coordination combat response** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4497
+- **territorial imperative** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w505occ3
+- **Abstract reasoning** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4499
+- **Emotional complexity** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4502
+- **Obedience to Anunnaki command-hierarchy** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4504
+- **command** ×3 (lines 77, 91, 97): the_reckoning/shadow_returns_second_coming#w892, the_reckoning/shadow_returns_second_coming#w892occ2, the_reckoning/shadow_returns_second_coming#w892occ3
+- **recursive loop** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4506
+- **perceive Giant** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w115
+- **eliminate Giant** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4508
+- **secure the space where the Giant stood** ×1 (lines 77): the_reckoning/shadow_returns_second_coming#w4509
+- **Giants' greatest strength** ×1 (lines 79): the_reckoning/shadow_returns_second_coming#w1378occ6
+- **planet-linked consciousness** ×1 (lines 79): the_reckoning/shadow_returns_second_coming#w268occ2
+- **ability to adapt** ×1 (lines 79): the_reckoning/shadow_returns_second_coming#w825
+- **genetic source material** ×1 (lines 81): the_reckoning/shadow_returns_second_coming#w3014
+- **Giants captured during the First Coming pacification** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w1378occ7
+- **Genetic sequences** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w4179
+- **consciousness-integration pathways** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w30occ7
+- **resilience factors** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w3749occ2
+- **stripped of everything that makes them people** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w3281
+- **optimized purely for combat functionality** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w4004
+- **echo of a species** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w3708
+- **soul edited out** ×1 (lines 83): the_reckoning/shadow_returns_second_coming#w4523
+- **micro-expression** ×1 (lines 85): the_reckoning/shadow_returns_second_coming#w4525
+- **second generation** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w1449occ2
+- **forced hybridization** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w1027
+- **unstable genetic material** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4425occ2
+- **failed Dragon-kin experiments** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w1642
+- **massive** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w420
+- **vestigial wings** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4536
+- **biology** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w1194
+- **cage** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4538
+- **perpetual, seething rage** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4539
+- **sonic artillery** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4541
+- **cries** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w4543
+- **crystalline dust** ×1 (lines 87): the_reckoning/shadow_returns_second_coming#w36occ2
+- **suspended** ×1 (lines 89): the_reckoning/shadow_returns_second_coming#w2491
+- **luminous aquatic tanks** ×1 (lines 89): the_reckoning/shadow_returns_second_coming#w4545
+- **third generation** ×1 (lines 89): the_reckoning/shadow_returns_second_coming#w2781
+- **silent neutrality** ×1 (lines 89): the_reckoning/shadow_returns_second_coming#w2944
+- **Tidecallers** ×5 (lines 89, 115, 126, 148, 154) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w2692, L115, the_reckoning/shadow_returns_second_coming#w2692occ2, the_reckoning/shadow_returns_second_coming#w2692occ3, the_reckoning/shadow_returns_second_coming#w2692occ4
+- **Deployment timeline** ×1 (lines 91): the_reckoning/shadow_returns_second_coming#w3073
+- **Gruulith generation one** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w4465occ8
+- **combat-ready** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w3380occ4
+- **Population** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w4554
+- **eight hundred units** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w2110
+- **forty-seven solar cycles** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w467
+- **ninety-three solar cycles** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w4555
+- **thermal-regulation instabilities** ×1 (lines 93): the_reckoning/shadow_returns_second_coming#w229
+- **Deploy the Gruulith** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w3374
+- **northern mountain ranges** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w958
+- **Ash Giant territories** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w4450occ3
+- **forward operating bases** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w1994
+- **response patterns** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w581occ4
+- **tactical adaptations** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w2992occ2
+- **psychological impact assessments** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w3809occ2
+- **military action** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w3049
+- **field test** ×1 (lines 95): the_reckoning/shadow_returns_second_coming#w125
+- **chamber's systems** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w2662occ2
+- **sound like grinding tectonic plates** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w567
+- **slow, inexorable march** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w473occ2
+- **transport vessels** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w3094
+- **texture** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w1510
+- **color** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w1504
+- **surrounding alloy** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w2685
+- **minimal consciousness** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w3051
+- **locked compass needle** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w4568
+- **singular directive** ×1 (lines 97): the_reckoning/shadow_returns_second_coming#w4570
+- **divided house** ×1 (lines 101): the_reckoning/shadow_returns_second_coming#w3944
+- **next phase** ×1 (lines 103): the_reckoning/shadow_returns_second_coming#w1869
+- **descending** ×2 (lines 103, 122): the_reckoning/shadow_returns_second_coming#w2966, the_reckoning/shadow_returns_second_coming#w2966occ2
+- **force of nature** ×1 (lines 103): the_reckoning/shadow_returns_second_coming#w620occ2
+- **murder** ×1 (lines 103): the_reckoning/shadow_returns_second_coming#w4581
+- **mirror image** ×1 (lines 103): the_reckoning/shadow_returns_second_coming#w4582
+- **Month 3** ×1 (lines 107) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w2974occ3
+- **Day 7** ×1 (lines 107) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w1841occ3
+- **scene 010.3** ×1 (lines 109): L109
+- **cracks in the mountain** ×1 (lines 109): L109
+- **assault on the singing peaks** ×1 (lines 109): L109
+- **The Aerie of the Singing Peaks** ×1 (lines 112): L112
+- **Singing Peaks** ×4 (lines 112, 115, 118, 122) [capitalised mid-sentence]: L112, L115, the_reckoning/shadow_returns_second_coming#w4585, the_reckoning/shadow_returns_second_coming#w4585occ2
+- **Ash Giant Territory** ×1 (lines 112) [capitalised mid-sentence]: L112
+- **Korrhan** ×12 (lines 114, 115, 118, 120, 122, 124, 130, 134, 138, 142, 154) [capitalised mid-sentence]: L114, L115, the_reckoning/shadow_returns_second_coming#w4587, the_reckoning/shadow_returns_second_coming#w4587occ2, the_reckoning/shadow_returns_second_coming#w4587occ3, the_reckoning/shadow_returns_second_coming#w4587occ4 …
+- **Ash Giants of the Aerie** ×1 (lines 114): L114
+- **Gruulith swarm** ×2 (lines 114, 115): L114, L115
+- **ambushes** ×1 (lines 115): L115
+- **isolated Ash Giants** ×1 (lines 115): L115
+- **fatal flaw** ×1 (lines 115): L115
+- **isolationist pride** ×1 (lines 115): L115
+- **projects** ×1 (lines 115): L115
+- **desperate distress call** ×2 (lines 115, 118): L115, the_reckoning/shadow_returns_second_coming#w2402occ2
+- **kha** ×8 (lines 115, 118, 120, 122, 134, 136, 138, 154): L115, the_reckoning/shadow_returns_second_coming#w4588, the_reckoning/shadow_returns_second_coming#w4588occ2, the_reckoning/shadow_returns_second_coming#w4588occ3, the_reckoning/shadow_returns_second_coming#w4588occ4, the_reckoning/shadow_returns_second_coming#w4588occ5 …
+- **Forest Giants** ×4 (lines 115, 126, 148, 154) [capitalised mid-sentence]: L115, the_reckoning/shadow_returns_second_coming#w2444occ2, the_reckoning/shadow_returns_second_coming#w2444occ3, the_reckoning/shadow_returns_second_coming#w2444occ4
+- **33 days after the Gruulith deployment** ×1 (lines 116): L116
+- **escalation** ×1 (lines 116): L116
+- **chapter 011** ×1 (lines 116): L116
+- **gameplay-to-cutscene** ×1 (lines 117): the_reckoning/shadow_returns_second_coming#w2826
+- **burnt-red stone-flesh** ×1 (lines 120): the_reckoning/shadow_returns_second_coming#w1385
+- **Song of the Singing Peaks** ×1 (lines 122): the_reckoning/shadow_returns_second_coming#w4591
+- **Mountain Giants** ×2 (lines 126, 148) [capitalised mid-sentence]: the_reckoning/shadow_returns_second_coming#w2439occ2, the_reckoning/shadow_returns_second_coming#w2439occ3
+- **clay-state flesh** ×1 (lines 130): the_reckoning/shadow_returns_second_coming#w4620occ2
+- **stone barriers** ×1 (lines 136): the_reckoning/shadow_returns_second_coming#w340occ11
+- **rockfalls** ×1 (lines 136): the_reckoning/shadow_returns_second_coming#w4652
+- **central spire** ×1 (lines 138): the_reckoning/shadow_returns_second_coming#w2636
+- **stone on stone** ×1 (lines 144): the_reckoning/shadow_returns_second_coming#w340occ13
+- **foundational lies** ×1 (lines 146): the_reckoning/shadow_returns_second_coming#w4676
+- **identity** ×1 (lines 150): the_reckoning/shadow_returns_second_coming#w986
+- **proud, solitary death** ×1 (lines 152): the_reckoning/shadow_returns_second_coming#w4609occ2
+- **humbled, unified chance** ×1 (lines 152): the_reckoning/shadow_returns_second_coming#w4688
+
+## Not found in the cited line (kept for review)
+
+- L1: Crimson Citadel
+- L2: High Orbital Position
+- L3: observation aperture
+- L4: Probability matrices
+- L5: Tidecaller/Desert Giant
+- L6: Mountain/Forest Giant
+- L7: Highland/Subterranean
+- L8: Ash Giant
+- L9: Genesis Chambers
+- L10: crystalline wombs
+- L79: ability to feel
+- L79: ability to sacrifice
+- L79: crude, moving statues
+- L79: grotesque parody
+- L79: future
+- L79: defying us
+- L79: slaves
+- L79: tools
+- L79: history
+- L79: substance
+- L89: drifting
+- L97: Kill. Secure. Obey.
+- L105: 
+- L124: kha
+- L128: obsidian and basalt
+- L142: kha
+- L156: kha

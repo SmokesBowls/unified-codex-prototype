@@ -1,0 +1,463 @@
+---
+chapter_number: '037'
+chapter: light_resonance_and_the_function/the_circle_of_progress
+index_kind: objects
+source: book_07_light_resonance_and_the_function/037_the_circle_of_progress.md
+source_sha256: e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · light_resonance_and_the_function/the_circle_of_progress
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Tower** ×9 (lines 4, 12, 30, 34, 38, 46, 56, 64, 80) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w10880, light_resonance_and_the_function/the_circle_of_progress#w10880occ2, light_resonance_and_the_function/the_circle_of_progress#w10880occ3, light_resonance_and_the_function/the_circle_of_progress#w10880occ4, light_resonance_and_the_function/the_circle_of_progress#w10880occ5, light_resonance_and_the_function/the_circle_of_progress#w10880occ6 …
+- **core** ×12 (lines 4, 20, 22, 32, 40, 50, 52, 62, 66, 80, 90): light_resonance_and_the_function/the_circle_of_progress#w104, light_resonance_and_the_function/the_circle_of_progress#w104occ2, light_resonance_and_the_function/the_circle_of_progress#w104occ3, light_resonance_and_the_function/the_circle_of_progress#w104occ4, light_resonance_and_the_function/the_circle_of_progress#w104occ5, light_resonance_and_the_function/the_circle_of_progress#w104occ7 …
+- **ozone** ×5 (lines 4, 46, 56, 70, 74): light_resonance_and_the_function/the_circle_of_progress#w9894, light_resonance_and_the_function/the_circle_of_progress#w9894occ2, light_resonance_and_the_function/the_circle_of_progress#w9894occ3, light_resonance_and_the_function/the_circle_of_progress#w9894occ4, light_resonance_and_the_function/the_circle_of_progress#w9894occ5
+- **chroniton blue** ×2 (lines 4, 14): light_resonance_and_the_function/the_circle_of_progress#w10964, light_resonance_and_the_function/the_circle_of_progress#w10964occ2
+- **Mika** ×35 (lines 4, 12, 14, 16, 20, 26, 28, 30, 32, 34, 38, 42, 46, 50, 56, 60, 66, 68, 70, 84, 86, 90, 92, 94, 96) [capitalised mid-sentence, also a Codex name: character Mika]: light_resonance_and_the_function/the_circle_of_progress#w7362, light_resonance_and_the_function/the_circle_of_progress#w7362occ2, light_resonance_and_the_function/the_circle_of_progress#w7362occ3, light_resonance_and_the_function/the_circle_of_progress#w7362occ4, light_resonance_and_the_function/the_circle_of_progress#w7362occ5, light_resonance_and_the_function/the_circle_of_progress#w7362occ6 …
+- **dragon armor** ×6 (lines 4, 6, 16, 34, 56, 94): light_resonance_and_the_function/the_circle_of_progress#w9129, light_resonance_and_the_function/the_circle_of_progress#w9129occ2, light_resonance_and_the_function/the_circle_of_progress#w9129occ3, light_resonance_and_the_function/the_circle_of_progress#w9129occ4, light_resonance_and_the_function/the_circle_of_progress#w9129occ5, light_resonance_and_the_function/the_circle_of_progress#w9129occ8
+- **armor** ×19 (lines 4, 6, 12, 16, 18, 28, 30, 34, 56, 60, 62, 64, 66, 68, 80, 84, 92, 94): light_resonance_and_the_function/the_circle_of_progress#w7457, light_resonance_and_the_function/the_circle_of_progress#w7457occ2, light_resonance_and_the_function/the_circle_of_progress#w7457occ3, light_resonance_and_the_function/the_circle_of_progress#w7457occ4, light_resonance_and_the_function/the_circle_of_progress#w7457occ5, light_resonance_and_the_function/the_circle_of_progress#w7457occ6 …
+- **control plinth** ×1 (lines 4): light_resonance_and_the_function/the_circle_of_progress#w687
+- **Wild grey hair** ×1 (lines 4): light_resonance_and_the_function/the_circle_of_progress#w12323
+- **mismatched robes** ×1 (lines 4): light_resonance_and_the_function/the_circle_of_progress#w10784
+- **Zypher** ×8 (lines 4, 8, 12, 20, 22, 26, 42) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w11982, light_resonance_and_the_function/the_circle_of_progress#w11982occ2, light_resonance_and_the_function/the_circle_of_progress#w11982occ3, light_resonance_and_the_function/the_circle_of_progress#w11982occ4, light_resonance_and_the_function/the_circle_of_progress#w11982occ5, light_resonance_and_the_function/the_circle_of_progress#w11982occ6 …
+- **glyphs** ×2 (lines 4, 80): light_resonance_and_the_function/the_circle_of_progress#w9137, light_resonance_and_the_function/the_circle_of_progress#w9137occ2
+- **harmonic** ×3 (lines 4, 60, 80): light_resonance_and_the_function/the_circle_of_progress#w112, light_resonance_and_the_function/the_circle_of_progress#w112occ2, light_resonance_and_the_function/the_circle_of_progress#w112occ3
+- **Remission Chambers** ×2 (lines 6, 20) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12338, light_resonance_and_the_function/the_circle_of_progress#w12338occ3
+- **Five** ×6 (lines 6, 40, 42, 58, 86) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w2023, light_resonance_and_the_function/the_circle_of_progress#w2023occ2, light_resonance_and_the_function/the_circle_of_progress#w2023occ3, light_resonance_and_the_function/the_circle_of_progress#w2023occ4, light_resonance_and_the_function/the_circle_of_progress#w2023occ5, light_resonance_and_the_function/the_circle_of_progress#w2023occ6
+- **crystalline cylinders** ×1 (lines 6): light_resonance_and_the_function/the_circle_of_progress#w36
+- **crimson** ×4 (lines 6, 20, 74, 76): light_resonance_and_the_function/the_circle_of_progress#w7797, light_resonance_and_the_function/the_circle_of_progress#w7797occ2, light_resonance_and_the_function/the_circle_of_progress#w7797occ4, light_resonance_and_the_function/the_circle_of_progress#w7797occ5
+- **emerald** ×2 (lines 6, 20): light_resonance_and_the_function/the_circle_of_progress#w12340, light_resonance_and_the_function/the_circle_of_progress#w12340occ2
+- **sapphire** ×2 (lines 6, 20): light_resonance_and_the_function/the_circle_of_progress#w12341, light_resonance_and_the_function/the_circle_of_progress#w12341occ2
+- **violet** ×2 (lines 6, 20): light_resonance_and_the_function/the_circle_of_progress#w7233, light_resonance_and_the_function/the_circle_of_progress#w7233occ2
+- **amber** ×10 (lines 6, 20, 28, 54, 72, 74, 86, 92): light_resonance_and_the_function/the_circle_of_progress#w7781, light_resonance_and_the_function/the_circle_of_progress#w7781occ2, light_resonance_and_the_function/the_circle_of_progress#w7781occ4, light_resonance_and_the_function/the_circle_of_progress#w7781occ6, light_resonance_and_the_function/the_circle_of_progress#w7781occ7, light_resonance_and_the_function/the_circle_of_progress#w7781occ10 …
+- **recognition** ×2 (lines 6, 60) [emphasis]: light_resonance_and_the_function/the_circle_of_progress#w89, light_resonance_and_the_function/the_circle_of_progress#w89occ2
+- **glyph** ×4 (lines 8, 52, 54, 76): light_resonance_and_the_function/the_circle_of_progress#w7043, light_resonance_and_the_function/the_circle_of_progress#w7043occ2, light_resonance_and_the_function/the_circle_of_progress#w7043occ3, light_resonance_and_the_function/the_circle_of_progress#w7043occ4
+- **quantum knot** ×1 (lines 8): light_resonance_and_the_function/the_circle_of_progress#w150
+- **spire** ×10 (lines 8, 40, 48, 52, 58, 62, 86, 90): light_resonance_and_the_function/the_circle_of_progress#w4655, light_resonance_and_the_function/the_circle_of_progress#w4655occ2, light_resonance_and_the_function/the_circle_of_progress#w4655occ3, light_resonance_and_the_function/the_circle_of_progress#w4655occ4, light_resonance_and_the_function/the_circle_of_progress#w4655occ5, light_resonance_and_the_function/the_circle_of_progress#w4655occ6 …
+- **Anunnaki guard signatures** ×1 (lines 8): light_resonance_and_the_function/the_circle_of_progress#w2976
+- **temporal anchors** ×1 (lines 8): light_resonance_and_the_function/the_circle_of_progress#w133
+- **Walking paradoxes** ×1 (lines 8): light_resonance_and_the_function/the_circle_of_progress#w10567
+- **Echo Tower** ×2 (lines 12, 30) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w9131, light_resonance_and_the_function/the_circle_of_progress#w9131occ2
+- **crystalline data-cubes** ×1 (lines 12): light_resonance_and_the_function/the_circle_of_progress#w36occ2
+- **containment units** ×1 (lines 12): light_resonance_and_the_function/the_circle_of_progress#w3056occ2
+- **weapons** ×4 (lines 12, 30, 40, 50): light_resonance_and_the_function/the_circle_of_progress#w3042, light_resonance_and_the_function/the_circle_of_progress#w3042occ2, light_resonance_and_the_function/the_circle_of_progress#w3042occ3, light_resonance_and_the_function/the_circle_of_progress#w3042occ4
+- **Star Needle applicator** ×1 (lines 12): light_resonance_and_the_function/the_circle_of_progress#w6579
+- **blade** ×4 (lines 12, 16, 70, 74): light_resonance_and_the_function/the_circle_of_progress#w4553, light_resonance_and_the_function/the_circle_of_progress#w4553occ2, light_resonance_and_the_function/the_circle_of_progress#w4553occ3, light_resonance_and_the_function/the_circle_of_progress#w4553occ4
+- **monolithic server stack** ×1 (lines 12): light_resonance_and_the_function/the_circle_of_progress#w12360
+- **Oreck** ×37 (lines 12, 14, 16, 18, 24, 30, 34, 40, 48, 54, 56, 60, 64, 68, 72, 74, 76, 78, 80, 86, 92, 94) [capitalised mid-sentence, also a Codex name: character Oreck]: light_resonance_and_the_function/the_circle_of_progress#w8879, light_resonance_and_the_function/the_circle_of_progress#w8879occ2, light_resonance_and_the_function/the_circle_of_progress#w8879occ3, light_resonance_and_the_function/the_circle_of_progress#w8879occ4, light_resonance_and_the_function/the_circle_of_progress#w8879occ5, light_resonance_and_the_function/the_circle_of_progress#w8879occ6 …
+- **green arrows** ×6 (lines 14, 18, 34, 54, 56, 86): light_resonance_and_the_function/the_circle_of_progress#w1119, light_resonance_and_the_function/the_circle_of_progress#w1119occ2, light_resonance_and_the_function/the_circle_of_progress#w1119occ4, light_resonance_and_the_function/the_circle_of_progress#w1119occ5, light_resonance_and_the_function/the_circle_of_progress#w1119occ6, light_resonance_and_the_function/the_circle_of_progress#w1119occ11
+- **armored greaves** ×1 (lines 14): light_resonance_and_the_function/the_circle_of_progress#w9031
+- **greaves** ×7 (lines 14, 18, 34, 54, 68, 74): light_resonance_and_the_function/the_circle_of_progress#w9287, light_resonance_and_the_function/the_circle_of_progress#w9287occ2, light_resonance_and_the_function/the_circle_of_progress#w9287occ3, light_resonance_and_the_function/the_circle_of_progress#w9287occ4, light_resonance_and_the_function/the_circle_of_progress#w9287occ5, light_resonance_and_the_function/the_circle_of_progress#w9287occ6 …
+- **scaled face** ×1 (lines 14): light_resonance_and_the_function/the_circle_of_progress#w3786
+- **amber irises** ×1 (lines 14): light_resonance_and_the_function/the_circle_of_progress#w7781occ3
+- **horned head** ×1 (lines 14): light_resonance_and_the_function/the_circle_of_progress#w12367
+- **Zaron’s spirit** ×3 (lines 16, 56, 68): light_resonance_and_the_function/the_circle_of_progress#w8917, light_resonance_and_the_function/the_circle_of_progress#w8917occ3, light_resonance_and_the_function/the_circle_of_progress#w8917occ5
+- **Anunnaki pursuit-tech** ×1 (lines 16): light_resonance_and_the_function/the_circle_of_progress#w2976occ2
+- **armored boots** ×1 (lines 16): light_resonance_and_the_function/the_circle_of_progress#w9031occ2
+- **Anunnaki** ×5 (lines 16, 52, 58, 68, 84) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: light_resonance_and_the_function/the_circle_of_progress#w2976occ3, light_resonance_and_the_function/the_circle_of_progress#w2976occ4, light_resonance_and_the_function/the_circle_of_progress#w2976occ5, light_resonance_and_the_function/the_circle_of_progress#w2976occ7, light_resonance_and_the_function/the_circle_of_progress#w2976occ8
+- **cleaver** ×9 (lines 16, 56, 74, 76, 78, 92): light_resonance_and_the_function/the_circle_of_progress#w12374, light_resonance_and_the_function/the_circle_of_progress#w12374occ2, light_resonance_and_the_function/the_circle_of_progress#w12374occ3, light_resonance_and_the_function/the_circle_of_progress#w12374occ4, light_resonance_and_the_function/the_circle_of_progress#w12374occ5, light_resonance_and_the_function/the_circle_of_progress#w12374occ6 …
+- **hunt** ×11 (lines 16, 32, 34, 54, 60, 64, 68, 76, 80, 90, 96): light_resonance_and_the_function/the_circle_of_progress#w4970, light_resonance_and_the_function/the_circle_of_progress#w4970occ2, light_resonance_and_the_function/the_circle_of_progress#w4970occ3, light_resonance_and_the_function/the_circle_of_progress#w4970occ4, light_resonance_and_the_function/the_circle_of_progress#w4970occ5, light_resonance_and_the_function/the_circle_of_progress#w4970occ6 …
+- **legionnaires** ×5 (lines 18, 60, 68, 86, 94): light_resonance_and_the_function/the_circle_of_progress#w11941, light_resonance_and_the_function/the_circle_of_progress#w11941occ2, light_resonance_and_the_function/the_circle_of_progress#w11941occ3, light_resonance_and_the_function/the_circle_of_progress#w11941occ4, light_resonance_and_the_function/the_circle_of_progress#w11941occ5
+- **fractured light** ×2 (lines 20, 88): light_resonance_and_the_function/the_circle_of_progress#w2541occ2, light_resonance_and_the_function/the_circle_of_progress#w2541occ11
+- **five cylinders** ×1 (lines 20): light_resonance_and_the_function/the_circle_of_progress#w1670
+- **gems** ×2 (lines 20, 22): light_resonance_and_the_function/the_circle_of_progress#w11222, light_resonance_and_the_function/the_circle_of_progress#w11222occ2
+- **ancient Igigi** ×1 (lines 22): light_resonance_and_the_function/the_circle_of_progress#w821occ3
+- **chroniton lattice** ×1 (lines 22): light_resonance_and_the_function/the_circle_of_progress#w10964occ3
+- **sapphire cylinder** ×1 (lines 22): light_resonance_and_the_function/the_circle_of_progress#w12341occ3
+- **Affinity Cores** ×1 (lines 22) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12392
+- **crimson cylinder** ×1 (lines 22): light_resonance_and_the_function/the_circle_of_progress#w7797occ3
+- **emerald core** ×1 (lines 22): light_resonance_and_the_function/the_circle_of_progress#w12340occ3
+- **amber chamber** ×1 (lines 24): light_resonance_and_the_function/the_circle_of_progress#w7781occ5
+- **star** ×2 (lines 26, 52): light_resonance_and_the_function/the_circle_of_progress#w3013, light_resonance_and_the_function/the_circle_of_progress#w3013occ2
+- **Zaron** ×2 (lines 28, 92) [capitalised mid-sentence, also a Codex name: character Zaron]: light_resonance_and_the_function/the_circle_of_progress#w8917occ2, light_resonance_and_the_function/the_circle_of_progress#w8917occ6
+- **upper chambers** ×1 (lines 30): light_resonance_and_the_function/the_circle_of_progress#w2535occ2
+- **central dais** ×1 (lines 30): light_resonance_and_the_function/the_circle_of_progress#w2636occ2
+- **Eddy** ×2 (lines 32, 42) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12278, light_resonance_and_the_function/the_circle_of_progress#w12278occ2
+- **obsidian wall** ×2 (lines 34, 48): light_resonance_and_the_function/the_circle_of_progress#w4603occ3, light_resonance_and_the_function/the_circle_of_progress#w4603occ4
+- **Mothership** ×1 (lines 38) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12431
+- **Retractor fields** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w12433
+- **flank** ×6 (lines 40, 56, 72, 78, 86, 96): light_resonance_and_the_function/the_circle_of_progress#w10768, light_resonance_and_the_function/the_circle_of_progress#w10768occ2, light_resonance_and_the_function/the_circle_of_progress#w10768occ3, light_resonance_and_the_function/the_circle_of_progress#w10768occ4, light_resonance_and_the_function/the_circle_of_progress#w10768occ5, light_resonance_and_the_function/the_circle_of_progress#w10768occ6
+- **stabilization pulse** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w6158
+- **breach** ×2 (lines 40, 72): light_resonance_and_the_function/the_circle_of_progress#w4599, light_resonance_and_the_function/the_circle_of_progress#w4599occ2
+- **pilot core** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w10424
+- **Applicator** ×1 (lines 40) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w7907
+- **navigation** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w5680
+- **life support** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w452
+- **Sentinels** ×7 (lines 40, 74, 76, 78, 80) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12436, light_resonance_and_the_function/the_circle_of_progress#w12436occ2, light_resonance_and_the_function/the_circle_of_progress#w12436occ3, light_resonance_and_the_function/the_circle_of_progress#w12436occ4, light_resonance_and_the_function/the_circle_of_progress#w12436occ5, light_resonance_and_the_function/the_circle_of_progress#w12436occ6 …
+- **command spire** ×3 (lines 40, 58, 62): light_resonance_and_the_function/the_circle_of_progress#w892occ2, light_resonance_and_the_function/the_circle_of_progress#w892occ3, light_resonance_and_the_function/the_circle_of_progress#w892occ4
+- **shields** ×2 (lines 40, 68): light_resonance_and_the_function/the_circle_of_progress#w9578, light_resonance_and_the_function/the_circle_of_progress#w9578occ2
+- **umbilical corridor** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w12438
+- **core chamber** ×1 (lines 40): light_resonance_and_the_function/the_circle_of_progress#w104occ6
+- **falcon** ×2 (lines 40, 42): light_resonance_and_the_function/the_circle_of_progress#w10949, light_resonance_and_the_function/the_circle_of_progress#w10949occ2
+- **temporal bleed** ×2 (lines 40, 42): light_resonance_and_the_function/the_circle_of_progress#w133occ3, light_resonance_and_the_function/the_circle_of_progress#w133occ4
+- **Blood trails** ×1 (lines 42): light_resonance_and_the_function/the_circle_of_progress#w7258
+- **Tattered wingtip feather** ×1 (lines 42): light_resonance_and_the_function/the_circle_of_progress#w12447
+- **thornvine** ×1 (lines 42): light_resonance_and_the_function/the_circle_of_progress#w12450
+- **Legion** ×5 (lines 42, 68, 70, 72, 84) [capitalised mid-sentence, variant of legion, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/the_circle_of_progress#w10923, light_resonance_and_the_function/the_circle_of_progress#w10923occ2, light_resonance_and_the_function/the_circle_of_progress#w10923occ4, light_resonance_and_the_function/the_circle_of_progress#w10923occ5, light_resonance_and_the_function/the_circle_of_progress#w10923occ7
+- **worn leathers** ×1 (lines 46): light_resonance_and_the_function/the_circle_of_progress#w7185
+- **pauldron** ×1 (lines 46): light_resonance_and_the_function/the_circle_of_progress#w12069
+- **Luminaire** ×7 (lines 46, 50, 52, 54, 80, 86) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w11797, light_resonance_and_the_function/the_circle_of_progress#w11797occ2, light_resonance_and_the_function/the_circle_of_progress#w11797occ3, light_resonance_and_the_function/the_circle_of_progress#w11797occ4, light_resonance_and_the_function/the_circle_of_progress#w11797occ5, light_resonance_and_the_function/the_circle_of_progress#w11797occ7 …
+- **Akashic Records** ×1 (lines 46) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w259
+- **Void Spires** ×2 (lines 48, 50) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w5570, light_resonance_and_the_function/the_circle_of_progress#w5570occ2
+- **Gravitons** ×2 (lines 48, 52) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12456, light_resonance_and_the_function/the_circle_of_progress#w12456occ2
+- **Akashic** ×2 (lines 50, 52) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w259occ2, light_resonance_and_the_function/the_circle_of_progress#w259occ3
+- **Needle Spires** ×1 (lines 52) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w3448occ2
+- **chroniton-flecked amber eyes** ×1 (lines 54): light_resonance_and_the_function/the_circle_of_progress#w10964occ6
+- **northwest** ×6 (lines 54, 68, 72, 80, 86): light_resonance_and_the_function/the_circle_of_progress#w12466, light_resonance_and_the_function/the_circle_of_progress#w12466occ2, light_resonance_and_the_function/the_circle_of_progress#w12466occ3, light_resonance_and_the_function/the_circle_of_progress#w12466occ4, light_resonance_and_the_function/the_circle_of_progress#w12466occ5, light_resonance_and_the_function/the_circle_of_progress#w12466occ6
+- **outer doors** ×1 (lines 56): light_resonance_and_the_function/the_circle_of_progress#w12468
+- **legion** ×1 (lines 56) [variant of Legion, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/the_circle_of_progress#w4755
+- **jagged ravines** ×1 (lines 56): light_resonance_and_the_function/the_circle_of_progress#w11110occ3
+- **crystalline debris** ×1 (lines 56): light_resonance_and_the_function/the_circle_of_progress#w36occ3
+- **column** ×2 (lines 56, 90): light_resonance_and_the_function/the_circle_of_progress#w7062, light_resonance_and_the_function/the_circle_of_progress#w7062occ2
+- **charred alloy** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w10981
+- **spilled coolant** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w3612
+- **wreck** ×5 (lines 58, 60, 66, 80, 88): light_resonance_and_the_function/the_circle_of_progress#w11057, light_resonance_and_the_function/the_circle_of_progress#w11057occ2, light_resonance_and_the_function/the_circle_of_progress#w11057occ3, light_resonance_and_the_function/the_circle_of_progress#w11057occ4, light_resonance_and_the_function/the_circle_of_progress#w11057occ5
+- **Void Dancer** ×2 (lines 58, 72) [emphasis]: light_resonance_and_the_function/the_circle_of_progress#w5570occ3, light_resonance_and_the_function/the_circle_of_progress#w5570occ4
+- **durasteel ribs** ×2 (lines 58, 84): light_resonance_and_the_function/the_circle_of_progress#w12472, light_resonance_and_the_function/the_circle_of_progress#w12472occ2
+- **shattered engine cores** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w307occ3
+- **Scavenger clans** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w12474
+- **Ironjaw Bruisers** ×1 (lines 58) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12476
+- **Dustsniffers** ×2 (lines 58, 86) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12478, light_resonance_and_the_function/the_circle_of_progress#w12478occ2
+- **conduits** ×2 (lines 58, 76): light_resonance_and_the_function/the_circle_of_progress#w364, light_resonance_and_the_function/the_circle_of_progress#w364occ2
+- **enviro-suits** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w12482
+- **suits** ×2 (lines 58, 68): light_resonance_and_the_function/the_circle_of_progress#w12483, light_resonance_and_the_function/the_circle_of_progress#w12483occ2
+- **scavenged Anunnaki tech** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w8488
+- **glowing gauntlets** ×2 (lines 58, 66): light_resonance_and_the_function/the_circle_of_progress#w1837occ2, light_resonance_and_the_function/the_circle_of_progress#w1837occ4
+- **multi-lensed visors** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w4830
+- **visors** ×2 (lines 58, 70): light_resonance_and_the_function/the_circle_of_progress#w12485, light_resonance_and_the_function/the_circle_of_progress#w12485occ2
+- **power-packs** ×1 (lines 58): light_resonance_and_the_function/the_circle_of_progress#w2566occ3
+- **shield generator** ×2 (lines 58, 90): light_resonance_and_the_function/the_circle_of_progress#w3634, light_resonance_and_the_function/the_circle_of_progress#w3634occ10
+- **armored form** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w9031occ4
+- **visor lenses** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w12488
+- **gasp** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w7449
+- **vox-grille** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w12491
+- **team** ×4 (lines 60, 66, 70, 72): light_resonance_and_the_function/the_circle_of_progress#w9754, light_resonance_and_the_function/the_circle_of_progress#w9754occ2, light_resonance_and_the_function/the_circle_of_progress#w9754occ3, light_resonance_and_the_function/the_circle_of_progress#w9754occ4
+- **tools** ×5 (lines 60, 62, 66, 68, 80): light_resonance_and_the_function/the_circle_of_progress#w2862, light_resonance_and_the_function/the_circle_of_progress#w2862occ2, light_resonance_and_the_function/the_circle_of_progress#w2862occ3, light_resonance_and_the_function/the_circle_of_progress#w2862occ4, light_resonance_and_the_function/the_circle_of_progress#w2862occ5
+- **goggles** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w12493
+- **dragon-scale plates** ×2 (lines 60, 96): light_resonance_and_the_function/the_circle_of_progress#w9129occ6, light_resonance_and_the_function/the_circle_of_progress#w9129occ9
+- **inner light** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w5954
+- **dead metal** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w3669
+- **Professor Ambyrl Sahvant** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w12494
+- **Captain** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w11015
+- **pistol grip** ×2 (lines 60, 96): light_resonance_and_the_function/the_circle_of_progress#w10802, light_resonance_and_the_function/the_circle_of_progress#w10802occ2
+- **Circle** ×10 (lines 60, 62, 64, 66, 68, 80, 90, 96) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12499, light_resonance_and_the_function/the_circle_of_progress#w12499occ2, light_resonance_and_the_function/the_circle_of_progress#w12499occ3, light_resonance_and_the_function/the_circle_of_progress#w12499occ4, light_resonance_and_the_function/the_circle_of_progress#w12499occ5, light_resonance_and_the_function/the_circle_of_progress#w12499occ6 …
+- **warlord** ×2 (lines 60, 64): light_resonance_and_the_function/the_circle_of_progress#w12505, light_resonance_and_the_function/the_circle_of_progress#w12505occ2
+- **reclaimed warriors** ×1 (lines 60): light_resonance_and_the_function/the_circle_of_progress#w9391
+- **scavengers** ×2 (lines 60, 74): light_resonance_and_the_function/the_circle_of_progress#w5533, light_resonance_and_the_function/the_circle_of_progress#w5533occ2
+- **massive form** ×2 (lines 60, 92): light_resonance_and_the_function/the_circle_of_progress#w420occ3, light_resonance_and_the_function/the_circle_of_progress#w420occ7
+- **amber eyes** ×2 (lines 60, 68): light_resonance_and_the_function/the_circle_of_progress#w7781occ8, light_resonance_and_the_function/the_circle_of_progress#w7781occ9
+- **tech-fused suit** ×1 (lines 62): light_resonance_and_the_function/the_circle_of_progress#w11540occ4
+- **Anunnaki gauntlets** ×1 (lines 62): light_resonance_and_the_function/the_circle_of_progress#w2976occ6
+- **power-pack grafts** ×1 (lines 62): light_resonance_and_the_function/the_circle_of_progress#w2566occ4
+- **Professor** ×3 (lines 62, 68, 94) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12494occ2, light_resonance_and_the_function/the_circle_of_progress#w12494occ3, light_resonance_and_the_function/the_circle_of_progress#w12494occ4
+- **clawed gauntlet** ×3 (lines 62, 66, 88): light_resonance_and_the_function/the_circle_of_progress#w7172occ2, light_resonance_and_the_function/the_circle_of_progress#w7172occ3, light_resonance_and_the_function/the_circle_of_progress#w7172occ4
+- **conduit** ×8 (lines 62, 64, 66, 70, 78): light_resonance_and_the_function/the_circle_of_progress#w1458, light_resonance_and_the_function/the_circle_of_progress#w1458occ2, light_resonance_and_the_function/the_circle_of_progress#w1458occ3, light_resonance_and_the_function/the_circle_of_progress#w1458occ4, light_resonance_and_the_function/the_circle_of_progress#w1458occ5, light_resonance_and_the_function/the_circle_of_progress#w1458occ6 …
+- **multi-lensed visor** ×2 (lines 64, 88): light_resonance_and_the_function/the_circle_of_progress#w4830occ2, light_resonance_and_the_function/the_circle_of_progress#w4830occ4
+- **visor** ×7 (lines 64, 70, 74, 76, 80, 88): light_resonance_and_the_function/the_circle_of_progress#w12488occ2, light_resonance_and_the_function/the_circle_of_progress#w12488occ3, light_resonance_and_the_function/the_circle_of_progress#w12488occ4, light_resonance_and_the_function/the_circle_of_progress#w12488occ5, light_resonance_and_the_function/the_circle_of_progress#w12488occ6, light_resonance_and_the_function/the_circle_of_progress#w12488occ7 …
+- **Azure energy** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w12530
+- **scaled plates** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w3786occ4
+- **spectral outline** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w9149
+- **Zaron’s draconic spirit** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w8917occ4
+- **draconic spirit** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w9285occ2
+- **ghostly talon** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w11006
+- **chroniton bleed** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w10964occ8
+- **junction** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w11122
+- **temporal stabilizer** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w133occ7
+- **tertiary harmonics** ×2 (lines 66, 70): light_resonance_and_the_function/the_circle_of_progress#w12536, light_resonance_and_the_function/the_circle_of_progress#w12536occ2
+- **spectral** ×1 (lines 66): light_resonance_and_the_function/the_circle_of_progress#w9149occ2
+- **precision tools** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w153occ2
+- **adapted Anunnaki sensors** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w520
+- **smoking wreckage** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w7178
+- **chroniton-bleed sources** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w10964occ9
+- **spectral analysis** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w9149occ3
+- **Legion’s position** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w10923occ3
+- **green arrows on his greaves** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w1119occ7
+- **chroniton light** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w10964occ10
+- **wariness** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w1518
+- **Akashic echoes** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w259occ4
+- **Luminaire’s fractured song** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w11797occ6
+- **desolate sands** ×1 (lines 68): light_resonance_and_the_function/the_circle_of_progress#w11408occ2
+- **stabilized conduit** ×1 (lines 70): light_resonance_and_the_function/the_circle_of_progress#w1073
+- **shield nodes** ×1 (lines 70): light_resonance_and_the_function/the_circle_of_progress#w3634occ3
+- **chroniton resonance** ×1 (lines 70): light_resonance_and_the_function/the_circle_of_progress#w10964occ11
+- **Ironjaw Bruiser** ×1 (lines 70) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12476occ2
+- **plasma cutter** ×1 (lines 70): light_resonance_and_the_function/the_circle_of_progress#w10801
+- **Garth** ×1 (lines 70) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w12561
+- **crude detector** ×1 (lines 70): light_resonance_and_the_function/the_circle_of_progress#w614
+- **engine nacelle** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w11611occ2
+- **Secondary hull breach** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w12566
+- **Logistics Sector Gamma** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w12567
+- **Armories** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w12570
+- **Shield generators** ×1 (lines 72) [variant of shield generators]: light_resonance_and_the_function/the_circle_of_progress#w12370occ3
+- **bulkheads** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w12572
+- **coolant leak** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w11342occ2
+- **whetstone** ×1 (lines 72): light_resonance_and_the_function/the_circle_of_progress#w12580
+- **shock-lances** ×3 (lines 74, 80, 90) [variant of Shock-lances]: light_resonance_and_the_function/the_circle_of_progress#w482occ2, light_resonance_and_the_function/the_circle_of_progress#w482occ5, light_resonance_and_the_function/the_circle_of_progress#w482occ7
+- **shield generators** ×5 (lines 74, 78, 80, 84, 92) [variant of Shield generators]: light_resonance_and_the_function/the_circle_of_progress#w3634occ4, light_resonance_and_the_function/the_circle_of_progress#w3634occ5, light_resonance_and_the_function/the_circle_of_progress#w3634occ6, light_resonance_and_the_function/the_circle_of_progress#w3634occ7, light_resonance_and_the_function/the_circle_of_progress#w3634occ11
+- **staff** ×3 (lines 74, 76, 78): light_resonance_and_the_function/the_circle_of_progress#w12596, light_resonance_and_the_function/the_circle_of_progress#w12596occ2, light_resonance_and_the_function/the_circle_of_progress#w12596occ3
+- **spilled lubricant** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w3612occ2
+- **shock-lance** ×2 (lines 76, 78): light_resonance_and_the_function/the_circle_of_progress#w482occ3, light_resonance_and_the_function/the_circle_of_progress#w482occ4
+- **obsidian alloy** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w4603occ5
+- **optic lenses** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w7986
+- **deck plates** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w10953occ2
+- **chroniton-lit cleaver** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w10964occ15
+- **scorch marks** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w10147
+- **jagged tear** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w11110occ5
+- **Preservation mode** ×1 (lines 76) [emphasis]: light_resonance_and_the_function/the_circle_of_progress#w12607
+- **tactical instincts** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w2992occ3
+- **core signatures** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w104occ11
+- **chroniton stabilizers** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w10964occ16
+- **proximity sensors** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w885occ2
+- **Legion sigil** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w10923occ6
+- **crimson lens** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w7797occ6
+- **claws** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w3703
+- **proximity warning** ×1 (lines 76): light_resonance_and_the_function/the_circle_of_progress#w885occ3
+- **proximity alarm** ×1 (lines 78): light_resonance_and_the_function/the_circle_of_progress#w885occ4
+- **power conduit** ×1 (lines 78): light_resonance_and_the_function/the_circle_of_progress#w2566occ6
+- **grav-sleds** ×1 (lines 78): light_resonance_and_the_function/the_circle_of_progress#w12629
+- **power cells** ×2 (lines 80, 90): light_resonance_and_the_function/the_circle_of_progress#w2566occ7, light_resonance_and_the_function/the_circle_of_progress#w2566occ8
+- **crystalline core resonator** ×1 (lines 80): light_resonance_and_the_function/the_circle_of_progress#w36occ4
+- **resonance matrix** ×1 (lines 80): light_resonance_and_the_function/the_circle_of_progress#w496occ10
+- **Shock-lances** ×1 (lines 84) [variant of shock-lances]: light_resonance_and_the_function/the_circle_of_progress#w12653
+- **longbows** ×1 (lines 84): light_resonance_and_the_function/the_circle_of_progress#w12659
+- **braided sinew** ×1 (lines 84): light_resonance_and_the_function/the_circle_of_progress#w12660
+- **humming shield projector** ×1 (lines 86): light_resonance_and_the_function/the_circle_of_progress#w6827occ12
+- **Ironspire Refuge** ×2 (lines 86, 90) [capitalised mid-sentence]: light_resonance_and_the_function/the_circle_of_progress#w2635occ2, light_resonance_and_the_function/the_circle_of_progress#w2635occ4
+- **scavenged rifle stock** ×1 (lines 86): light_resonance_and_the_function/the_circle_of_progress#w8488occ6
+- **squad** ×1 (lines 86): light_resonance_and_the_function/the_circle_of_progress#w9981
+- **Sahvant’s tech hub** ×1 (lines 86): light_resonance_and_the_function/the_circle_of_progress#w12496occ16
+- **rear staging ground** ×1 (lines 86): light_resonance_and_the_function/the_circle_of_progress#w9765
+- **fireteam** ×2 (lines 86, 90): light_resonance_and_the_function/the_circle_of_progress#w12680, light_resonance_and_the_function/the_circle_of_progress#w12680occ2
+- **dying engines** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w1620occ3
+- **azure resonance** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w12684
+- **emitter** ×2 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w12685, light_resonance_and_the_function/the_circle_of_progress#w12685occ2
+- **grafted gauntlets** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w4743occ4
+- **green light** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w1119occ12
+- **blue arcs** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w449occ4
+- **unstable green glow** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w4425occ4
+- **humming sphere** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w6827occ13
+- **harmonic readouts** ×1 (lines 88): light_resonance_and_the_function/the_circle_of_progress#w112occ4
+- **pack-lizards** ×1 (lines 90) [variant of Pack-lizards]: light_resonance_and_the_function/the_circle_of_progress#w4497occ2
+- **Sentinel core** ×1 (lines 90): light_resonance_and_the_function/the_circle_of_progress#w12612occ6
+- **cloaks** ×1 (lines 92): light_resonance_and_the_function/the_circle_of_progress#w12708
+- **Pack-lizards** ×1 (lines 92) [variant of pack-lizards]: light_resonance_and_the_function/the_circle_of_progress#w10589
+- **sandstorms** ×1 (lines 92): light_resonance_and_the_function/the_circle_of_progress#w2762
+- **water sleds** ×1 (lines 92): light_resonance_and_the_function/the_circle_of_progress#w571occ3
+- **filaments** ×2 (lines 94, 96): light_resonance_and_the_function/the_circle_of_progress#w10993, light_resonance_and_the_function/the_circle_of_progress#w10993occ2
+- **rig** ×2 (lines 94, 96): light_resonance_and_the_function/the_circle_of_progress#w12738, light_resonance_and_the_function/the_circle_of_progress#w12738occ2
+- **grafted arm** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w4743occ5
+- **monolith** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w4866
+- **Sentinel sparks** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w12612occ7
+- **Bio-scanner diagnostics** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w12752
+- **cellular decay** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w6908
+- **Preventative field maintenance** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w12754
+- **desert night** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w1508occ5
+- **armored silhouette** ×1 (lines 96): light_resonance_and_the_function/the_circle_of_progress#w9031occ7
+
+## Not found in the cited line (kept for review)
+
+- L6: Star Needle applicator
+- L8: glyphs
+- L18: Star Needle applicator
+- L18: Mika
+- L22: amber chamber
+- L26: Legionnaires
+- L26: armor
+- L26: weapons
+- L26: packs
+- L40: thornvine
+- L41: chroniton storm
+- L41: temporal Guardian
+- L44: ozone
+- L44: worn leathers
+- L44: pauldron
+- L44: Tower
+- L44: Luminaire
+- L44: Akashic Records
+- L52: fractured lines
+- L60: the Saltwick ledger | ?
+- L60: tech-fused suit
+- L60: Anunnaki gauntlets
+- L60: power-pack grafts
+- L61: armored form
+- L61: visor lenses
+- L61: gasp
+- L61: recognition
+- L61: the Saltwick ledger | ?
+- L61: team
+- L61: tools
+- L61: goggles
+- L61: legionnaires
+- L61: dragon-scale plates
+- L61: inner light
+- L61: dead metal
+- L61: wreck
+- L61: Professor Ambyrl Sahvant
+- L61: tech-fused suit
+- L61: Anunnaki gauntlets
+- L61: power-pack grafts
+- L61: vox-grille
+- L61: Mika
+- L61: pistol grip
+- L61: Captain
+- L61: Circle
+- L61: scavengers
+- L61: Oreck
+- L61: massive form
+- L61: amber eyes
+- L61: hunt
+- L61: warlord
+- L61: reclaimed warriors
+- L62: armored form
+- L62: visor lenses
+- L62: gasp
+- L62: recognition
+- L62: the Saltwick ledger | ?
+- L62: team
+- L62: goggles
+- L62: legionnaires
+- L62: dragon-scale plates
+- L62: inner light
+- L62: dead metal
+- L62: wreck
+- L62: Professor Ambyrl Sahvant
+- L62: vox-grille
+- L62: Mika
+- L62: pistol grip
+- L62: Captain
+- L62: scavengers
+- L62: Oreck
+- L62: massive form
+- L62: amber eyes
+- L62: hunt
+- L62: warlord
+- L62: reclaimed warriors
+- L63: armored form
+- L63: visor lenses
+- L63: gasp
+- L63: recognition
+- L63: the Saltwick ledger | ?
+- L63: team
+- L63: tools
+- L63: goggles
+- L63: legionnaires
+- L63: dragon-scale plates
+- L63: inner light
+- L63: dead metal
+- L63: wreck
+- L63: Professor Ambyrl Sahvant
+- L63: tech-fused suit
+- L63: Anunnaki gauntlets
+- L63: power-pack grafts
+- L63: vox-grille
+- L63: Mika
+- L63: pistol grip
+- L63: Captain
+- L63: Circle
+- L63: scavengers
+- L63: Oreck
+- L63: massive form
+- L63: amber eyes
+- L63: hunt
+- L63: warlord
+- L63: reclaimed warriors
+- L64: armored form
+- L64: visor lenses
+- L64: gasp
+- L64: recognition
+- L64: the Saltwick ledger | ?
+- L64: team
+- L64: tools
+- L64: goggles
+- L64: legionnaires
+- L64: dragon-scale plates
+- L64: inner light
+- L64: dead metal
+- L64: wreck
+- L64: Professor Ambyrl Sahvant
+- L64: tech-fused suit
+- L64: Anunnaki gauntlets
+- L64: power-pack grafts
+- L64: vox-grille
+- L64: Mika
+- L64: pistol grip
+- L64: Captain
+- L64: scavengers
+- L64: massive form
+- L64: amber eyes
+- L64: reclaimed warriors
+- L66: armored form
+- L66: scavengers
+- L66: Oreck
+- L66: massive form
+- L66: amber eyes
+- L66: hunt
+- L66: warlord
+- L66: reclaimed warriors
+- L70: gloves
+- L70: scanner
+- L71: enviro-suit
+- L71: sensors
+- L72: cleaver
+- L72: deck plating
+- L72: breaching charge
+- L72: gridlines
+- L72: chroniton spike
+- L72: green arrows
+- L72: cleaver
+- L72: ceramite
+- L72: multi-lens visor
+- L72: shock-lances
+- L72: dust
+- L72: generator stacks
+- L73: Lifesign
+- L73: chroniton fire
+- L76: power conduit
+- L76: power cells
+- L76: shield generators
+- L76: grav-sleds
+- L78: power cells
+- L80: durasteel ribs
+- L80: braided sinew
+- L80: longbows
+- L82: 
+- L86: shock-lances
+- L86: power cells
+- L88: Sentinel core
+- L89: shield generator
+- L89: scaled reptilian pack-lizards
+- L89: fireteam
+- L89: shock-lances
+- L80: power cells
+- L89: Circle
+- L89: resonator
+- L89: chroniton crystals
+- L90: dragon armor
+- L90: Zaron
+- L90: cloaks
+- L90: water sleds
+- L91: desert heat
+- L91: salt flats
+- L91: Dragon-armor plates
+- L91: Radiant waves
+- L91: bowstrings
+- L91: sandstone monoliths
+- L91: shield generators
+- L91: water ration logs
+- L91: supply crates
+- L92: chroniton-enhanced frame
+- L92: dragon armor
+- L92: moonlight
+- L92: Medicae Rig
+- L93: enviro-suit
+- L93: bio-conductive filaments
+- L93: messy bun
+- L93: Medicae Rig
+- L93: primary injector nozzle
+- L93: energy residue

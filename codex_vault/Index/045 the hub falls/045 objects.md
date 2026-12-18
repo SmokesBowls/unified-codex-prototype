@@ -1,0 +1,707 @@
+---
+chapter_number: '045'
+chapter: the_vigil_of_the_anchor/the_hub_falls
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/045_the_hub_falls.md
+source_sha256: 7c3dad2853c639de97b8aa039e33a4e461f8f8a41994c1871b02791285b8902f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/the_hub_falls
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The mountain** ×6 (lines 6, 232, 296, 334, 403, 414) [variant of the mountain]: the_vigil_of_the_anchor/the_hub_falls#w10, the_vigil_of_the_anchor/the_hub_falls#w10occ66, the_vigil_of_the_anchor/the_hub_falls#w10occ90, the_vigil_of_the_anchor/the_hub_falls#w10occ98, the_vigil_of_the_anchor/the_hub_falls#w10occ112, the_vigil_of_the_anchor/the_hub_falls#w10occ117
+- **mountain** ×32 (lines 6, 8, 22, 25, 44, 50, 81, 87, 140, 156, 179, 188, 192, 196, 204, 232, 252, 286, 290, 296, 334, 403, 414, 440, 446, 448, 469, 481, 518, 524): the_vigil_of_the_anchor/the_hub_falls#w717, the_vigil_of_the_anchor/the_hub_falls#w717occ2, the_vigil_of_the_anchor/the_hub_falls#w717occ3, the_vigil_of_the_anchor/the_hub_falls#w717occ4, the_vigil_of_the_anchor/the_hub_falls#w717occ5, the_vigil_of_the_anchor/the_hub_falls#w717occ6 …
+- **It** ×54 (lines 6, 8, 36, 41, 61, 74, 108, 114, 116, 118, 126, 143, 164, 177, 202, 218, 234, 258, 262, 263, 271, 306, 307, 309, 312, 318, 319, 323, 338, 341, 353, 355, 358, 366, 383, 406, 432, 438, 466, 520, 539, 547, 553) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w291, the_vigil_of_the_anchor/the_hub_falls#w291occ2, the_vigil_of_the_anchor/the_hub_falls#w291occ3, the_vigil_of_the_anchor/the_hub_falls#w291occ4, the_vigil_of_the_anchor/the_hub_falls#w291occ5, the_vigil_of_the_anchor/the_hub_falls#w291occ6 …
+- **dawn** ×3 (lines 8, 25, 466): the_vigil_of_the_anchor/the_hub_falls#w1674, the_vigil_of_the_anchor/the_hub_falls#w1674occ2, the_vigil_of_the_anchor/the_hub_falls#w1674occ3
+- **the Hub Needle** ×4 (lines 8, 61, 366, 450): the_vigil_of_the_anchor/the_hub_falls#w20occ5, the_vigil_of_the_anchor/the_hub_falls#w20occ75, the_vigil_of_the_anchor/the_hub_falls#w20occ323, the_vigil_of_the_anchor/the_hub_falls#w20occ385
+- **Hub** ×9 (lines 8, 61, 355, 366, 401, 450, 471, 486, 535) [capitalised mid-sentence, variant of hub]: the_vigil_of_the_anchor/the_hub_falls#w13950, the_vigil_of_the_anchor/the_hub_falls#w13950occ2, the_vigil_of_the_anchor/the_hub_falls#w13950occ3, the_vigil_of_the_anchor/the_hub_falls#w13950occ4, the_vigil_of_the_anchor/the_hub_falls#w13950occ5, the_vigil_of_the_anchor/the_hub_falls#w13950occ7 …
+- **corruption** ×7 (lines 8, 102, 110, 307, 312, 316, 410) [variant of Corruption]: the_vigil_of_the_anchor/the_hub_falls#w5265, the_vigil_of_the_anchor/the_hub_falls#w5265occ2, the_vigil_of_the_anchor/the_hub_falls#w5265occ3, the_vigil_of_the_anchor/the_hub_falls#w5265occ4, the_vigil_of_the_anchor/the_hub_falls#w5265occ5, the_vigil_of_the_anchor/the_hub_falls#w5265occ6 …
+- **fortress** ×12 (lines 8, 13, 25, 41, 68, 74, 147, 150, 153, 188, 286, 448): the_vigil_of_the_anchor/the_hub_falls#w12526, the_vigil_of_the_anchor/the_hub_falls#w12526occ2, the_vigil_of_the_anchor/the_hub_falls#w12526occ3, the_vigil_of_the_anchor/the_hub_falls#w12526occ4, the_vigil_of_the_anchor/the_hub_falls#w12526occ5, the_vigil_of_the_anchor/the_hub_falls#w12526occ6 …
+- **the mountain** ×22 (lines 8, 25, 44, 50, 81, 87, 140, 179, 188, 192, 196, 204, 252, 286, 290, 440, 446, 448, 481, 524) [variant of The mountain]: the_vigil_of_the_anchor/the_hub_falls#w20occ8, the_vigil_of_the_anchor/the_hub_falls#w20occ34, the_vigil_of_the_anchor/the_hub_falls#w20occ56, the_vigil_of_the_anchor/the_hub_falls#w20occ65, the_vigil_of_the_anchor/the_hub_falls#w20occ91, the_vigil_of_the_anchor/the_hub_falls#w20occ97 …
+- **living stone** ×1 (lines 8): the_vigil_of_the_anchor/the_hub_falls#w470
+- **stone** ×14 (lines 8, 102, 106, 116, 120, 122, 160, 196, 210, 294, 361, 446): the_vigil_of_the_anchor/the_hub_falls#w340, the_vigil_of_the_anchor/the_hub_falls#w340occ2, the_vigil_of_the_anchor/the_hub_falls#w340occ3, the_vigil_of_the_anchor/the_hub_falls#w340occ4, the_vigil_of_the_anchor/the_hub_falls#w340occ5, the_vigil_of_the_anchor/the_hub_falls#w340occ8 …
+- **Legion** ×13 (lines 10, 35, 72, 76, 92, 96, 108, 114, 147, 175, 294, 487, 526) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: the_vigil_of_the_anchor/the_hub_falls#w10923, the_vigil_of_the_anchor/the_hub_falls#w10923occ3, the_vigil_of_the_anchor/the_hub_falls#w10923occ4, the_vigil_of_the_anchor/the_hub_falls#w10923occ5, the_vigil_of_the_anchor/the_hub_falls#w10923occ6, the_vigil_of_the_anchor/the_hub_falls#w10923occ7 …
+- **Forest** ×5 (lines 10, 122, 400, 484, 497) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w2444, the_vigil_of_the_anchor/the_hub_falls#w2444occ2, the_vigil_of_the_anchor/the_hub_falls#w2444occ4, the_vigil_of_the_anchor/the_hub_falls#w2444occ6, the_vigil_of_the_anchor/the_hub_falls#w2444occ7
+- **Plains** ×6 (lines 10, 74, 122, 400, 485, 498) [capitalised mid-sentence, variant of plains]: the_vigil_of_the_anchor/the_hub_falls#w13762, the_vigil_of_the_anchor/the_hub_falls#w13762occ2, the_vigil_of_the_anchor/the_hub_falls#w13762occ3, the_vigil_of_the_anchor/the_hub_falls#w13762occ5, the_vigil_of_the_anchor/the_hub_falls#w13762occ7, the_vigil_of_the_anchor/the_hub_falls#w13762occ8
+- **boots** ×3 (lines 10, 188, 281): the_vigil_of_the_anchor/the_hub_falls#w11037, the_vigil_of_the_anchor/the_hub_falls#w11037occ2, the_vigil_of_the_anchor/the_hub_falls#w11037occ3
+- **scree** ×2 (lines 10, 166): the_vigil_of_the_anchor/the_hub_falls#w4483, the_vigil_of_the_anchor/the_hub_falls#w4483occ2
+- **blades** ×4 (lines 10, 202, 210, 248): the_vigil_of_the_anchor/the_hub_falls#w5734, the_vigil_of_the_anchor/the_hub_falls#w5734occ2, the_vigil_of_the_anchor/the_hub_falls#w5734occ3, the_vigil_of_the_anchor/the_hub_falls#w5734occ4
+- **the wind** ×3 (lines 10, 518, 554): the_vigil_of_the_anchor/the_hub_falls#w20occ22, the_vigil_of_the_anchor/the_hub_falls#w20occ406, the_vigil_of_the_anchor/the_hub_falls#w20occ453
+- **wind** ×4 (lines 10, 140, 518, 554): the_vigil_of_the_anchor/the_hub_falls#w579, the_vigil_of_the_anchor/the_hub_falls#w579occ2, the_vigil_of_the_anchor/the_hub_falls#w579occ3, the_vigil_of_the_anchor/the_hub_falls#w579occ4
+- **the fortress** ×10 (lines 13, 25, 41, 74, 92, 147, 150, 153, 188, 290): the_vigil_of_the_anchor/the_hub_falls#w20occ25, the_vigil_of_the_anchor/the_hub_falls#w20occ35, the_vigil_of_the_anchor/the_hub_falls#w20occ55, the_vigil_of_the_anchor/the_hub_falls#w20occ83, the_vigil_of_the_anchor/the_hub_falls#w20occ102, the_vigil_of_the_anchor/the_hub_falls#w20occ143 …
+- **energy shield emitters** ×1 (lines 13): the_vigil_of_the_anchor/the_hub_falls#w375
+- **the walls** ×6 (lines 13, 68, 147, 175, 210, 355): the_vigil_of_the_anchor/the_hub_falls#w20occ26, the_vigil_of_the_anchor/the_hub_falls#w20occ78, the_vigil_of_the_anchor/the_hub_falls#w20occ145, the_vigil_of_the_anchor/the_hub_falls#w20occ177, the_vigil_of_the_anchor/the_hub_falls#w20occ203, the_vigil_of_the_anchor/the_hub_falls#w20occ315
+- **walls** ×7 (lines 13, 68, 94, 147, 175, 210, 355): the_vigil_of_the_anchor/the_hub_falls#w1114, the_vigil_of_the_anchor/the_hub_falls#w1114occ2, the_vigil_of_the_anchor/the_hub_falls#w1114occ3, the_vigil_of_the_anchor/the_hub_falls#w1114occ4, the_vigil_of_the_anchor/the_hub_falls#w1114occ5, the_vigil_of_the_anchor/the_hub_falls#w1114occ6 …
+- **plasma turrets** ×2 (lines 13, 68): the_vigil_of_the_anchor/the_hub_falls#w10801, the_vigil_of_the_anchor/the_hub_falls#w10801occ2
+- **turrets** ×3 (lines 13, 68, 175): the_vigil_of_the_anchor/the_hub_falls#w13841, the_vigil_of_the_anchor/the_hub_falls#w13841occ2, the_vigil_of_the_anchor/the_hub_falls#w13841occ3
+- **reptilian guards** ×2 (lines 13, 175): the_vigil_of_the_anchor/the_hub_falls#w6990, the_vigil_of_the_anchor/the_hub_falls#w6990occ2
+- **Legion Status – Final Count:** ×1 (lines 15): the_vigil_of_the_anchor/the_hub_falls#w10923occ2
+- **North Front (Mika): 240 soldiers. The hammer.** ×1 (lines 17): the_vigil_of_the_anchor/the_hub_falls#w5647
+- **Mika** ×20 (lines 17, 29, 30, 56, 57, 74, 81, 89, 92, 120, 126, 128, 152, 192, 290, 292, 458, 526, 545) [capitalised mid-sentence, also a Codex name: character Mika]: the_vigil_of_the_anchor/the_hub_falls#w7362, the_vigil_of_the_anchor/the_hub_falls#w7362occ2, the_vigil_of_the_anchor/the_hub_falls#w7362occ3, the_vigil_of_the_anchor/the_hub_falls#w7362occ4, the_vigil_of_the_anchor/the_hub_falls#w7362occ5, the_vigil_of_the_anchor/the_hub_falls#w7362occ6 …
+- **soldiers** ×12 (lines 17, 39, 68, 70, 114, 116, 138, 154, 175, 290): the_vigil_of_the_anchor/the_hub_falls#w4818, the_vigil_of_the_anchor/the_hub_falls#w4818occ2, the_vigil_of_the_anchor/the_hub_falls#w4818occ3, the_vigil_of_the_anchor/the_hub_falls#w4818occ4, the_vigil_of_the_anchor/the_hub_falls#w4818occ5, the_vigil_of_the_anchor/the_hub_falls#w4818occ6 …
+- **hammer** ×5 (lines 17, 114, 153, 216, 242): the_vigil_of_the_anchor/the_hub_falls#w8594, the_vigil_of_the_anchor/the_hub_falls#w8594occ2, the_vigil_of_the_anchor/the_hub_falls#w8594occ3, the_vigil_of_the_anchor/the_hub_falls#w8594occ4, the_vigil_of_the_anchor/the_hub_falls#w8594occ5
+- **South Front (Jorik): 35 scouts. The scalpel.** ×1 (lines 18): the_vigil_of_the_anchor/the_hub_falls#w5644
+- **Jorik** ×10 (lines 18, 38, 39, 41, 56, 58, 175, 181, 516, 535) [capitalised mid-sentence, also a Codex name: character Jorik]: the_vigil_of_the_anchor/the_hub_falls#w12089, the_vigil_of_the_anchor/the_hub_falls#w12089occ2, the_vigil_of_the_anchor/the_hub_falls#w12089occ3, the_vigil_of_the_anchor/the_hub_falls#w12089occ4, the_vigil_of_the_anchor/the_hub_falls#w12089occ5, the_vigil_of_the_anchor/the_hub_falls#w12089occ6 …
+- **Interior (Red Hand + Geralt): 13 + 1. The poison.** ×1 (lines 19): the_vigil_of_the_anchor/the_hub_falls#w14162
+- **Geralt** ×50 (lines 19, 25, 43, 46, 49, 56, 59, 81, 84, 87, 126, 145, 196, 224, 230, 236, 240, 242, 248, 282, 298, 309, 312, 314, 316, 323, 329, 330, 346, 349, 360, 368, 375, 380, 383, 394, 401, 403, 406, 410, 414, 440, 446, 512, 524, 531, 537, 545, 547, 550) [capitalised mid-sentence, also a Codex name: character Geralt]: the_vigil_of_the_anchor/the_hub_falls#w6822, the_vigil_of_the_anchor/the_hub_falls#w6822occ2, the_vigil_of_the_anchor/the_hub_falls#w6822occ3, the_vigil_of_the_anchor/the_hub_falls#w6822occ4, the_vigil_of_the_anchor/the_hub_falls#w6822occ5, the_vigil_of_the_anchor/the_hub_falls#w6822occ6 …
+- **Rear Support (Oreck & the wounded): 50 non-combatants. The keepers of the flame.** ×1 (lines 20): the_vigil_of_the_anchor/the_hub_falls#w14163
+- **Oreck** ×5 (lines 20, 74, 179, 456, 529) [capitalised mid-sentence, also a Codex name: character Oreck]: the_vigil_of_the_anchor/the_hub_falls#w8879, the_vigil_of_the_anchor/the_hub_falls#w8879occ2, the_vigil_of_the_anchor/the_hub_falls#w8879occ3, the_vigil_of_the_anchor/the_hub_falls#w8879occ4, the_vigil_of_the_anchor/the_hub_falls#w8879occ5
+- **non-combatants** ×2 (lines 20, 179): the_vigil_of_the_anchor/the_hub_falls#w1850, the_vigil_of_the_anchor/the_hub_falls#w1850occ2
+- **Two hundred and ninety to storm a mountain. The mathematics were a suicide note. They signed it anyway.** ×1 (lines 22): the_vigil_of_the_anchor/the_hub_falls#w215occ2
+- **a mountain** ×3 (lines 22, 156, 518): the_vigil_of_the_anchor/the_hub_falls#w27occ8, the_vigil_of_the_anchor/the_hub_falls#w27occ61, the_vigil_of_the_anchor/the_hub_falls#w27occ207
+- **The Synchronization:** ×1 (lines 24): the_vigil_of_the_anchor/the_hub_falls#w10occ11
+- **The plan was brutally simple. All three fronts would strike at the precise moment the first direct ray of dawn touched the Needle’s peak. A three-pronged assault to split defenses, overwhelm response, and get Geralt’s team inside. The interior team had thirty minutes from that moment to reach the core and trigger the mountain’s collapse before the fortress could crush them. One chance. No second attempt. The timing was not optimistic; it was liturgical.** ×1 (lines 25): the_vigil_of_the_anchor/the_hub_falls#w10occ12
+- **minutes** ×17 (lines 25, 46, 133, 135, 136, 145, 158, 189, 190, 196, 250, 271, 334, 364, 371, 373, 391): the_vigil_of_the_anchor/the_hub_falls#w1690, the_vigil_of_the_anchor/the_hub_falls#w1690occ2, the_vigil_of_the_anchor/the_hub_falls#w1690occ3, the_vigil_of_the_anchor/the_hub_falls#w1690occ4, the_vigil_of_the_anchor/the_hub_falls#w1690occ5, the_vigil_of_the_anchor/the_hub_falls#w1690occ6 …
+- **The Moment Before:** ×1 (lines 27): the_vigil_of_the_anchor/the_hub_falls#w10occ15
+- **North Front – Mika’s Position:** ×1 (lines 29): the_vigil_of_the_anchor/the_hub_falls#w5647occ2
+- **silver-chased armor** ×1 (lines 30): the_vigil_of_the_anchor/the_hub_falls#w7438
+- **armor** ×10 (lines 30, 70, 94, 124, 210, 216, 403, 406, 456, 529): the_vigil_of_the_anchor/the_hub_falls#w7457, the_vigil_of_the_anchor/the_hub_falls#w7457occ2, the_vigil_of_the_anchor/the_hub_falls#w7457occ3, the_vigil_of_the_anchor/the_hub_falls#w7457occ4, the_vigil_of_the_anchor/the_hub_falls#w7457occ5, the_vigil_of_the_anchor/the_hub_falls#w7457occ6 …
+- **She** ×20 (lines 30, 32, 120, 126, 140, 154, 218, 265, 267, 442, 458, 503, 504, 505, 526): the_vigil_of_the_anchor/the_hub_falls#w771, the_vigil_of_the_anchor/the_hub_falls#w771occ2, the_vigil_of_the_anchor/the_hub_falls#w771occ3, the_vigil_of_the_anchor/the_hub_falls#w771occ4, the_vigil_of_the_anchor/the_hub_falls#w771occ5, the_vigil_of_the_anchor/the_hub_falls#w771occ6 …
+- **words** ×6 (lines 30, 240, 309, 380, 512, 545): the_vigil_of_the_anchor/the_hub_falls#w1130, the_vigil_of_the_anchor/the_hub_falls#w1130occ2, the_vigil_of_the_anchor/the_hub_falls#w1130occ3, the_vigil_of_the_anchor/the_hub_falls#w1130occ4, the_vigil_of_the_anchor/the_hub_falls#w1130occ5, the_vigil_of_the_anchor/the_hub_falls#w1130occ6
+- **Halvar** ×10 (lines 30, 72, 79, 106, 112, 124, 126, 128, 514, 528) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w12427, the_vigil_of_the_anchor/the_hub_falls#w12427occ2, the_vigil_of_the_anchor/the_hub_falls#w12427occ3, the_vigil_of_the_anchor/the_hub_falls#w12427occ4, the_vigil_of_the_anchor/the_hub_falls#w12427occ5, the_vigil_of_the_anchor/the_hub_falls#w12427occ6 …
+- **axe** ×6 (lines 30, 112, 124, 202, 263, 514): the_vigil_of_the_anchor/the_hub_falls#w13247, the_vigil_of_the_anchor/the_hub_falls#w13247occ2, the_vigil_of_the_anchor/the_hub_falls#w13247occ3, the_vigil_of_the_anchor/the_hub_falls#w13247occ4, the_vigil_of_the_anchor/the_hub_falls#w13247occ5, the_vigil_of_the_anchor/the_hub_falls#w13247occ6
+- **Lyra** ×4 (lines 30, 179, 456) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w10622, the_vigil_of_the_anchor/the_hub_falls#w10622occ2, the_vigil_of_the_anchor/the_hub_falls#w10622occ3, the_vigil_of_the_anchor/the_hub_falls#w10622occ4
+- **voice** ×20 (lines 32, 53, 83, 141, 153, 179, 196, 238, 290, 292, 298, 356, 417, 421, 424, 442, 459, 516, 524, 547): the_vigil_of_the_anchor/the_hub_falls#w1472, the_vigil_of_the_anchor/the_hub_falls#w1472occ2, the_vigil_of_the_anchor/the_hub_falls#w1472occ3, the_vigil_of_the_anchor/the_hub_falls#w1472occ4, the_vigil_of_the_anchor/the_hub_falls#w1472occ5, the_vigil_of_the_anchor/the_hub_falls#w1472occ6 …
+- **air** ×14 (lines 32, 50, 72, 152, 196, 206, 304, 312, 318, 368, 406, 454, 539): the_vigil_of_the_anchor/the_hub_falls#w1245, the_vigil_of_the_anchor/the_hub_falls#w1245occ2, the_vigil_of_the_anchor/the_hub_falls#w1245occ3, the_vigil_of_the_anchor/the_hub_falls#w1245occ4, the_vigil_of_the_anchor/the_hub_falls#w1245occ5, the_vigil_of_the_anchor/the_hub_falls#w1245occ6 …
+- **Light of the Five.** ×1 (lines 33): the_vigil_of_the_anchor/the_hub_falls#w6849
+- **Five** ×5 (lines 33, 106, 116, 234, 283) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w2023, the_vigil_of_the_anchor/the_hub_falls#w2023occ2, the_vigil_of_the_anchor/the_hub_falls#w2023occ3, the_vigil_of_the_anchor/the_hub_falls#w2023occ4, the_vigil_of_the_anchor/the_hub_falls#w2023occ5
+- **South Front – Jorik’s Scouts:** ×1 (lines 38): the_vigil_of_the_anchor/the_hub_falls#w5644occ2
+- **thirty-four** ×2 (lines 39, 516): the_vigil_of_the_anchor/the_hub_falls#w466occ2, the_vigil_of_the_anchor/the_hub_falls#w466occ3
+- **talus slopes** ×1 (lines 39): the_vigil_of_the_anchor/the_hub_falls#w14172
+- **arrows** ×3 (lines 39, 90, 175): the_vigil_of_the_anchor/the_hub_falls#w12134, the_vigil_of_the_anchor/the_hub_falls#w12134occ2, the_vigil_of_the_anchor/the_hub_falls#w12134occ3
+- **silence** ×7 (lines 39, 66, 160, 424, 452, 512, 543): the_vigil_of_the_anchor/the_hub_falls#w665, the_vigil_of_the_anchor/the_hub_falls#w665occ2, the_vigil_of_the_anchor/the_hub_falls#w665occ3, the_vigil_of_the_anchor/the_hub_falls#w665occ4, the_vigil_of_the_anchor/the_hub_falls#w665occ5, the_vigil_of_the_anchor/the_hub_falls#w665occ6 …
+- **saved** ×6 (lines 39, 177, 358, 423, 500, 516): the_vigil_of_the_anchor/the_hub_falls#w808, the_vigil_of_the_anchor/the_hub_falls#w808occ2, the_vigil_of_the_anchor/the_hub_falls#w808occ3, the_vigil_of_the_anchor/the_hub_falls#w808occ4, the_vigil_of_the_anchor/the_hub_falls#w808occ5, the_vigil_of_the_anchor/the_hub_falls#w808occ6
+- **Positions** ×1 (lines 41): the_vigil_of_the_anchor/the_hub_falls#w9783
+- **triage** ×2 (lines 41, 170): the_vigil_of_the_anchor/the_hub_falls#w10706, the_vigil_of_the_anchor/the_hub_falls#w10706occ2
+- **Interior – Red Hand & Geralt:** ×1 (lines 43): the_vigil_of_the_anchor/the_hub_falls#w14162occ2
+- **ancient volcanic tubes** ×1 (lines 44): the_vigil_of_the_anchor/the_hub_falls#w821
+- **volcanic tubes** ×2 (lines 44, 196): the_vigil_of_the_anchor/the_hub_falls#w1511, the_vigil_of_the_anchor/the_hub_falls#w1511occ2
+- **maintenance tunnels** ×2 (lines 44, 196): the_vigil_of_the_anchor/the_hub_falls#w673, the_vigil_of_the_anchor/the_hub_falls#w673occ2
+- **Kael** ×19 (lines 44, 46, 48, 200, 214, 228, 234, 236, 238, 242, 244, 256, 260, 269, 271, 279, 288, 448, 479) [capitalised mid-sentence, also a Codex name: character Kael]: the_vigil_of_the_anchor/the_hub_falls#w8998, the_vigil_of_the_anchor/the_hub_falls#w8998occ2, the_vigil_of_the_anchor/the_hub_falls#w8998occ3, the_vigil_of_the_anchor/the_hub_falls#w8998occ4, the_vigil_of_the_anchor/the_hub_falls#w8998occ6, the_vigil_of_the_anchor/the_hub_falls#w8998occ7 …
+- **thirteen** ×5 (lines 44, 46, 56, 196, 234): the_vigil_of_the_anchor/the_hub_falls#w4122, the_vigil_of_the_anchor/the_hub_falls#w4122occ2, the_vigil_of_the_anchor/the_hub_falls#w4122occ3, the_vigil_of_the_anchor/the_hub_falls#w4122occ4, the_vigil_of_the_anchor/the_hub_falls#w4122occ5
+- **survivors** ×6 (lines 44, 234, 294, 452, 520, 537) [variant of Survivors]: the_vigil_of_the_anchor/the_hub_falls#w903, the_vigil_of_the_anchor/the_hub_falls#w903occ2, the_vigil_of_the_anchor/the_hub_falls#w903occ3, the_vigil_of_the_anchor/the_hub_falls#w903occ4, the_vigil_of_the_anchor/the_hub_falls#w903occ5, the_vigil_of_the_anchor/the_hub_falls#w903occ6
+- **the Southern Schism** ×2 (lines 44, 275): the_vigil_of_the_anchor/the_hub_falls#w20occ58, the_vigil_of_the_anchor/the_hub_falls#w20occ262
+- **the Dragon Mail** ×4 (lines 46, 224, 410, 446): the_vigil_of_the_anchor/the_hub_falls#w20occ59, the_vigil_of_the_anchor/the_hub_falls#w20occ214, the_vigil_of_the_anchor/the_hub_falls#w20occ361, the_vigil_of_the_anchor/the_hub_falls#w20occ379
+- **Dragon Mail** ×6 (lines 46, 224, 330, 385, 410, 446) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w4535, the_vigil_of_the_anchor/the_hub_falls#w4535occ2, the_vigil_of_the_anchor/the_hub_falls#w4535occ3, the_vigil_of_the_anchor/the_hub_falls#w4535occ4, the_vigil_of_the_anchor/the_hub_falls#w4535occ5, the_vigil_of_the_anchor/the_hub_falls#w4535occ6
+- **energy** ×8 (lines 46, 68, 96, 248, 252, 262, 267, 376): the_vigil_of_the_anchor/the_hub_falls#w375occ2, the_vigil_of_the_anchor/the_hub_falls#w375occ3, the_vigil_of_the_anchor/the_hub_falls#w375occ5, the_vigil_of_the_anchor/the_hub_falls#w375occ9, the_vigil_of_the_anchor/the_hub_falls#w375occ10, the_vigil_of_the_anchor/the_hub_falls#w375occ11 …
+- **Luminaire** ×18 (lines 46, 83, 87, 196, 204, 286, 298, 336, 344, 387, 406, 415, 436, 446, 502, 512, 537, 547) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w11797, the_vigil_of_the_anchor/the_hub_falls#w11797occ3, the_vigil_of_the_anchor/the_hub_falls#w11797occ4, the_vigil_of_the_anchor/the_hub_falls#w11797occ5, the_vigil_of_the_anchor/the_hub_falls#w11797occ6, the_vigil_of_the_anchor/the_hub_falls#w11797occ7 …
+- **bond** ×12 (lines 46, 53, 81, 87, 126, 282, 336, 406, 412, 442, 512, 537): the_vigil_of_the_anchor/the_hub_falls#w5738, the_vigil_of_the_anchor/the_hub_falls#w5738occ2, the_vigil_of_the_anchor/the_hub_falls#w5738occ3, the_vigil_of_the_anchor/the_hub_falls#w5738occ4, the_vigil_of_the_anchor/the_hub_falls#w5738occ5, the_vigil_of_the_anchor/the_hub_falls#w5738occ6 …
+- **cascade** ×6 (lines 46, 234, 271, 285, 298, 446): the_vigil_of_the_anchor/the_hub_falls#w871, the_vigil_of_the_anchor/the_hub_falls#w871occ2, the_vigil_of_the_anchor/the_hub_falls#w871occ3, the_vigil_of_the_anchor/the_hub_falls#w871occ4, the_vigil_of_the_anchor/the_hub_falls#w871occ5, the_vigil_of_the_anchor/the_hub_falls#w871occ6
+- **We** ×18 (lines 48, 74, 153, 238, 242, 279, 507, 514, 526, 529, 531): the_vigil_of_the_anchor/the_hub_falls#w354, the_vigil_of_the_anchor/the_hub_falls#w354occ2, the_vigil_of_the_anchor/the_hub_falls#w354occ3, the_vigil_of_the_anchor/the_hub_falls#w354occ4, the_vigil_of_the_anchor/the_hub_falls#w354occ5, the_vigil_of_the_anchor/the_hub_falls#w354occ6 …
+- **The understanding** ×1 (lines 50): the_vigil_of_the_anchor/the_hub_falls#w10occ17
+- **black sky** ×1 (lines 52): the_vigil_of_the_anchor/the_hub_falls#w2923
+- **deep indigo** ×1 (lines 52): the_vigil_of_the_anchor/the_hub_falls#w494
+- **horizon** ×1 (lines 52): the_vigil_of_the_anchor/the_hub_falls#w1613
+- **Luminaire’s voice** ×1 (lines 53): the_vigil_of_the_anchor/the_hub_falls#w11797occ2
+- **First light contact with peak in sixty seconds. All fronts: synchronize.** ×1 (lines 54): the_vigil_of_the_anchor/the_hub_falls#w1678
+- **seconds** ×14 (lines 54, 70, 175, 202, 220, 300, 397, 400, 404, 409, 412, 416, 427): the_vigil_of_the_anchor/the_hub_falls#w8417, the_vigil_of_the_anchor/the_hub_falls#w8417occ2, the_vigil_of_the_anchor/the_hub_falls#w8417occ3, the_vigil_of_the_anchor/the_hub_falls#w8417occ4, the_vigil_of_the_anchor/the_hub_falls#w8417occ5, the_vigil_of_the_anchor/the_hub_falls#w8417occ6 …
+- **fire** ×10 (lines 56, 72, 76, 94, 147, 160, 162, 175, 288, 341): the_vigil_of_the_anchor/the_hub_falls#w3135, the_vigil_of_the_anchor/the_hub_falls#w3135occ2, the_vigil_of_the_anchor/the_hub_falls#w3135occ3, the_vigil_of_the_anchor/the_hub_falls#w3135occ4, the_vigil_of_the_anchor/the_hub_falls#w3135occ5, the_vigil_of_the_anchor/the_hub_falls#w3135occ6 …
+- **thought** ×5 (lines 57, 275, 356, 424): the_vigil_of_the_anchor/the_hub_falls#w23, the_vigil_of_the_anchor/the_hub_falls#w23occ2, the_vigil_of_the_anchor/the_hub_falls#w23occ3, the_vigil_of_the_anchor/the_hub_falls#w23occ4, the_vigil_of_the_anchor/the_hub_falls#w23occ5
+- **the first razor-thin beam of sunlight** ×1 (lines 61): the_vigil_of_the_anchor/the_hub_falls#w20occ73
+- **the obsidian tip of the Hub Needle** ×1 (lines 61): the_vigil_of_the_anchor/the_hub_falls#w20occ74
+- **ALL THREE FRONTS ATTACK.** ×1 (lines 64) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w5238
+- **The silence shattered.** ×1 (lines 66): the_vigil_of_the_anchor/the_hub_falls#w10occ19
+- **the North Front** ×3 (lines 68, 160, 196): the_vigil_of_the_anchor/the_hub_falls#w20occ76, the_vigil_of_the_anchor/the_hub_falls#w20occ158, the_vigil_of_the_anchor/the_hub_falls#w20occ192
+- **North Front** ×6 (lines 68, 84, 160, 186, 196, 474) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w5647occ4, the_vigil_of_the_anchor/the_hub_falls#w5647occ5, the_vigil_of_the_anchor/the_hub_falls#w5647occ6, the_vigil_of_the_anchor/the_hub_falls#w5647occ7, the_vigil_of_the_anchor/the_hub_falls#w5647occ8, the_vigil_of_the_anchor/the_hub_falls#w5647occ9
+- **chest** ×7 (lines 70, 126, 216, 230, 330, 406, 440): the_vigil_of_the_anchor/the_hub_falls#w1927, the_vigil_of_the_anchor/the_hub_falls#w1927occ2, the_vigil_of_the_anchor/the_hub_falls#w1927occ3, the_vigil_of_the_anchor/the_hub_falls#w1927occ4, the_vigil_of_the_anchor/the_hub_falls#w1927occ5, the_vigil_of_the_anchor/the_hub_falls#w1927occ6 …
+- **KIA** ×7 (lines 70, 78, 473, 484, 485, 486, 487) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w13956, the_vigil_of_the_anchor/the_hub_falls#w13956occ2, the_vigil_of_the_anchor/the_hub_falls#w13956occ4, the_vigil_of_the_anchor/the_hub_falls#w13956occ5, the_vigil_of_the_anchor/the_hub_falls#w13956occ6, the_vigil_of_the_anchor/the_hub_falls#w13956occ7 …
+- **tower shields** ×1 (lines 72): the_vigil_of_the_anchor/the_hub_falls#w3501
+- **The air** ×7 (lines 72, 206, 304, 312, 368, 454, 539) [variant of the air]: the_vigil_of_the_anchor/the_hub_falls#w10occ24, the_vigil_of_the_anchor/the_hub_falls#w10occ57, the_vigil_of_the_anchor/the_hub_falls#w10occ92, the_vigil_of_the_anchor/the_hub_falls#w10occ93, the_vigil_of_the_anchor/the_hub_falls#w10occ107, the_vigil_of_the_anchor/the_hub_falls#w10occ129 …
+- **ozone** ×3 (lines 72, 196, 454): the_vigil_of_the_anchor/the_hub_falls#w9894, the_vigil_of_the_anchor/the_hub_falls#w9894occ2, the_vigil_of_the_anchor/the_hub_falls#w9894occ3
+- **energy barrier** ×1 (lines 74): the_vigil_of_the_anchor/the_hub_falls#w375occ4
+- **axes** ×2 (lines 76, 90) [variant of Axes]: the_vigil_of_the_anchor/the_hub_falls#w13894, the_vigil_of_the_anchor/the_hub_falls#w13894occ2
+- **mauls** ×1 (lines 76): the_vigil_of_the_anchor/the_hub_falls#w14201
+- **rune-casters** ×1 (lines 76): the_vigil_of_the_anchor/the_hub_falls#w13354
+- **blood** ×6 (lines 76, 124, 260, 454, 458, 554): the_vigil_of_the_anchor/the_hub_falls#w3611, the_vigil_of_the_anchor/the_hub_falls#w3611occ2, the_vigil_of_the_anchor/the_hub_falls#w3611occ3, the_vigil_of_the_anchor/the_hub_falls#w3611occ4, the_vigil_of_the_anchor/the_hub_falls#w3611occ5, the_vigil_of_the_anchor/the_hub_falls#w3611occ6
+- **bodies** ×6 (lines 78, 102, 147, 226, 456): the_vigil_of_the_anchor/the_hub_falls#w316, the_vigil_of_the_anchor/the_hub_falls#w316occ2, the_vigil_of_the_anchor/the_hub_falls#w316occ3, the_vigil_of_the_anchor/the_hub_falls#w316occ4, the_vigil_of_the_anchor/the_hub_falls#w316occ5, the_vigil_of_the_anchor/the_hub_falls#w316occ6
+- **wave** ×2 (lines 87, 288): the_vigil_of_the_anchor/the_hub_falls#w2499, the_vigil_of_the_anchor/the_hub_falls#w2499occ2
+- **resonance** ×4 (lines 87, 391, 407, 420): the_vigil_of_the_anchor/the_hub_falls#w496, the_vigil_of_the_anchor/the_hub_falls#w496occ2, the_vigil_of_the_anchor/the_hub_falls#w496occ3, the_vigil_of_the_anchor/the_hub_falls#w496occ4
+- **kinetic blasts** ×1 (lines 90): the_vigil_of_the_anchor/the_hub_falls#w9908occ2
+- **fortress’s outer courtyard** ×1 (lines 92): the_vigil_of_the_anchor/the_hub_falls#w12526occ7
+- **shield walls** ×1 (lines 94): the_vigil_of_the_anchor/the_hub_falls#w3634occ7
+- **elevated platforms** ×1 (lines 94): the_vigil_of_the_anchor/the_hub_falls#w4443
+- **their eyes** ×4 (lines 94, 162, 200, 531): the_vigil_of_the_anchor/the_hub_falls#w48occ6, the_vigil_of_the_anchor/the_hub_falls#w48occ9, the_vigil_of_the_anchor/the_hub_falls#w48occ13, the_vigil_of_the_anchor/the_hub_falls#w48occ30
+- **the Queen** ×4 (lines 94, 102, 212, 385): the_vigil_of_the_anchor/the_hub_falls#w20occ103, the_vigil_of_the_anchor/the_hub_falls#w20occ112, the_vigil_of_the_anchor/the_hub_falls#w20occ206, the_vigil_of_the_anchor/the_hub_falls#w20occ342
+- **steel** ×1 (lines 96): the_vigil_of_the_anchor/the_hub_falls#w8619
+- **gates to the inner keep** ×1 (lines 98): the_vigil_of_the_anchor/the_hub_falls#w8396occ2
+- **the Proto-Gruulith** ×2 (lines 100, 448): the_vigil_of_the_anchor/the_hub_falls#w20occ109, the_vigil_of_the_anchor/the_hub_falls#w20occ382
+- **Proto-Gruulith** ×4 (lines 100, 150, 294, 448) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13808, the_vigil_of_the_anchor/the_hub_falls#w13808occ2, the_vigil_of_the_anchor/the_hub_falls#w13808occ3, the_vigil_of_the_anchor/the_hub_falls#w13808occ4
+- **Gruulith** ×18 (lines 100, 108, 110, 112, 114, 116, 122, 124, 126, 129, 147, 150, 210, 212, 290, 294, 448) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w4465, the_vigil_of_the_anchor/the_hub_falls#w4465occ2, the_vigil_of_the_anchor/the_hub_falls#w4465occ3, the_vigil_of_the_anchor/the_hub_falls#w4465occ4, the_vigil_of_the_anchor/the_hub_falls#w4465occ5, the_vigil_of_the_anchor/the_hub_falls#w4465occ6 …
+- **veins of violet corruption** ×1 (lines 102): the_vigil_of_the_anchor/the_hub_falls#w1423
+- **heads** ×2 (lines 102, 210): the_vigil_of_the_anchor/the_hub_falls#w6923, the_vigil_of_the_anchor/the_hub_falls#w6923occ2
+- **rock** ×8 (lines 102, 122, 162, 188, 288, 290, 421, 448): the_vigil_of_the_anchor/the_hub_falls#w632, the_vigil_of_the_anchor/the_hub_falls#w632occ2, the_vigil_of_the_anchor/the_hub_falls#w632occ3, the_vigil_of_the_anchor/the_hub_falls#w632occ4, the_vigil_of_the_anchor/the_hub_falls#w632occ5, the_vigil_of_the_anchor/the_hub_falls#w632occ6 …
+- **the stone** ×3 (lines 106, 120, 196): the_vigil_of_the_anchor/the_hub_falls#w20occ114, the_vigil_of_the_anchor/the_hub_falls#w20occ127, the_vigil_of_the_anchor/the_hub_falls#w20occ193
+- **Tidecaller stone** ×1 (lines 106): the_vigil_of_the_anchor/the_hub_falls#w2699
+- **stone fist** ×1 (lines 108): the_vigil_of_the_anchor/the_hub_falls#w340occ6
+- **Weapons** ×1 (lines 110): the_vigil_of_the_anchor/the_hub_falls#w3589
+- **hardened** ×2 (lines 110, 216): the_vigil_of_the_anchor/the_hub_falls#w9848, the_vigil_of_the_anchor/the_hub_falls#w9848occ2
+- **Swords** ×1 (lines 110): the_vigil_of_the_anchor/the_hub_falls#w14222
+- **Axes** ×1 (lines 110) [variant of axes]: the_vigil_of_the_anchor/the_hub_falls#w14223
+- **body** ×5 (lines 110, 218, 227, 307, 385): the_vigil_of_the_anchor/the_hub_falls#w565, the_vigil_of_the_anchor/the_hub_falls#w565occ2, the_vigil_of_the_anchor/the_hub_falls#w565occ3, the_vigil_of_the_anchor/the_hub_falls#w565occ4, the_vigil_of_the_anchor/the_hub_falls#w565occ5
+- **squads** ×1 (lines 114): the_vigil_of_the_anchor/the_hub_falls#w9979
+- **stone limb** ×1 (lines 116): the_vigil_of_the_anchor/the_hub_falls#w340occ7
+- **formula** ×1 (lines 118): the_vigil_of_the_anchor/the_hub_falls#w14228
+- **silver lance** ×2 (lines 120, 458): the_vigil_of_the_anchor/the_hub_falls#w7438occ2, the_vigil_of_the_anchor/the_hub_falls#w7438occ6
+- **the sea** ×4 (lines 120, 526, 539, 554): the_vigil_of_the_anchor/the_hub_falls#w20occ129, the_vigil_of_the_anchor/the_hub_falls#w20occ420, the_vigil_of_the_anchor/the_hub_falls#w20occ431, the_vigil_of_the_anchor/the_hub_falls#w20occ452
+- **weight** ×5 (lines 120, 186, 248, 462, 550): the_vigil_of_the_anchor/the_hub_falls#w343, the_vigil_of_the_anchor/the_hub_falls#w343occ2, the_vigil_of_the_anchor/the_hub_falls#w343occ3, the_vigil_of_the_anchor/the_hub_falls#w343occ4, the_vigil_of_the_anchor/the_hub_falls#w343occ5
+- **a red stain** ×1 (lines 122): the_vigil_of_the_anchor/the_hub_falls#w27occ54
+- **three tons of rock** ×1 (lines 122): the_vigil_of_the_anchor/the_hub_falls#w696occ4
+- **fight** ×5 (lines 126, 240, 242, 323, 490): the_vigil_of_the_anchor/the_hub_falls#w1421, the_vigil_of_the_anchor/the_hub_falls#w1421occ2, the_vigil_of_the_anchor/the_hub_falls#w1421occ3, the_vigil_of_the_anchor/the_hub_falls#w1421occ4, the_vigil_of_the_anchor/the_hub_falls#w1421occ5
+- **violet light** ×4 (lines 126, 200, 307, 398): the_vigil_of_the_anchor/the_hub_falls#w7233occ4, the_vigil_of_the_anchor/the_hub_falls#w7233occ5, the_vigil_of_the_anchor/the_hub_falls#w7233occ6, the_vigil_of_the_anchor/the_hub_falls#w7233occ11
+- **twelve more Gruulith** ×1 (lines 129): the_vigil_of_the_anchor/the_hub_falls#w3037
+- **The Tipping Point:** ×1 (lines 131): the_vigil_of_the_anchor/the_hub_falls#w10occ41
+- **Mika’s mind** ×1 (lines 132): the_vigil_of_the_anchor/the_hub_falls#w7362occ13
+- **KIA: 67** ×1 (lines 133) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w13956occ3
+- **Gruulith Destroyed: 8** ×1 (lines 134): the_vigil_of_the_anchor/the_hub_falls#w4465occ12
+- **Time Elapsed: 18 minutes** ×1 (lines 135): the_vigil_of_the_anchor/the_hub_falls#w15
+- **Geralt’s team** ×1 (lines 136): the_vigil_of_the_anchor/the_hub_falls#w6822occ12
+- **twelve more** ×1 (lines 138): the_vigil_of_the_anchor/the_hub_falls#w3037occ2
+- **THE INNER KEEP DOOR** ×1 (lines 141) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w5472occ4
+- **twelve unstoppable killing machines** ×1 (lines 143): the_vigil_of_the_anchor/the_hub_falls#w3037occ3
+- **massive doors to the fortress interior** ×1 (lines 147): the_vigil_of_the_anchor/the_hub_falls#w420occ3
+- **the Gruulith** ×3 (lines 147, 210, 212): the_vigil_of_the_anchor/the_hub_falls#w20occ144, the_vigil_of_the_anchor/the_hub_falls#w20occ205, the_vigil_of_the_anchor/the_hub_falls#w20occ207
+- **bleeding** ×2 (lines 147, 234): the_vigil_of_the_anchor/the_hub_falls#w1145, the_vigil_of_the_anchor/the_hub_falls#w1145occ2
+- **grand, dark hallways** ×1 (lines 149): the_vigil_of_the_anchor/the_hub_falls#w7018
+- **hallways** ×2 (lines 149, 206): the_vigil_of_the_anchor/the_hub_falls#w14248, the_vigil_of_the_anchor/the_hub_falls#w14248occ2
+- **twelve remaining Proto-Gruulith** ×1 (lines 150): the_vigil_of_the_anchor/the_hub_falls#w3037occ4
+- **a cold wall** ×1 (lines 152): the_vigil_of_the_anchor/the_hub_falls#w27occ59
+- **the 164 soldiers** ×1 (lines 154): the_vigil_of_the_anchor/the_hub_falls#w20occ156
+- **Time** ×4 (lines 158, 250, 298, 326): the_vigil_of_the_anchor/the_hub_falls#w15occ2, the_vigil_of_the_anchor/the_hub_falls#w15occ4, the_vigil_of_the_anchor/the_hub_falls#w15occ5, the_vigil_of_the_anchor/the_hub_falls#w15occ6
+- **South Front** ×2 (lines 160, 475) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w5644occ4, the_vigil_of_the_anchor/the_hub_falls#w5644occ5
+- **Jorik’s scouts** ×1 (lines 162): the_vigil_of_the_anchor/the_hub_falls#w12089occ7
+- **A trickle** ×1 (lines 166): the_vigil_of_the_anchor/the_hub_falls#w233occ14
+- **a flood** ×1 (lines 166): the_vigil_of_the_anchor/the_hub_falls#w27occ64
+- **Jorik’s signal** ×1 (lines 168): the_vigil_of_the_anchor/the_hub_falls#w12089occ8
+- **pre-marked staging areas** ×1 (lines 168): the_vigil_of_the_anchor/the_hub_falls#w3045
+- **Rally Point Beta** ×1 (lines 171) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14257
+- **Gamma** ×10 (lines 172, 304, 312, 318, 330, 341, 346, 351, 353, 360) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w12569, the_vigil_of_the_anchor/the_hub_falls#w12569occ2, the_vigil_of_the_anchor/the_hub_falls#w12569occ3, the_vigil_of_the_anchor/the_hub_falls#w12569occ4, the_vigil_of_the_anchor/the_hub_falls#w12569occ5, the_vigil_of_the_anchor/the_hub_falls#w12569occ6 …
+- **hand** ×9 (lines 173, 242, 263, 277, 302, 312, 458, 466, 545): the_vigil_of_the_anchor/the_hub_falls#w1919, the_vigil_of_the_anchor/the_hub_falls#w1919occ2, the_vigil_of_the_anchor/the_hub_falls#w1919occ3, the_vigil_of_the_anchor/the_hub_falls#w1919occ4, the_vigil_of_the_anchor/the_hub_falls#w1919occ5, the_vigil_of_the_anchor/the_hub_falls#w1919occ6 …
+- **shifting** ×4 (lines 175, 302, 307, 351): the_vigil_of_the_anchor/the_hub_falls#w173, the_vigil_of_the_anchor/the_hub_falls#w173occ2, the_vigil_of_the_anchor/the_hub_falls#w173occ3, the_vigil_of_the_anchor/the_hub_falls#w173occ4
+- **two more** ×2 (lines 175, 224): the_vigil_of_the_anchor/the_hub_falls#w212occ5, the_vigil_of_the_anchor/the_hub_falls#w212occ6
+- **A mathematics of mercy** ×1 (lines 177): the_vigil_of_the_anchor/the_hub_falls#w233occ16
+- **The Evacuation Chain** ×1 (lines 179): the_vigil_of_the_anchor/the_hub_falls#w10occ46
+- **hidden paths** ×1 (lines 179): the_vigil_of_the_anchor/the_hub_falls#w2715occ2
+- **the rear camp** ×1 (lines 179): the_vigil_of_the_anchor/the_hub_falls#w20occ180
+- **medics** ×2 (lines 179, 456): the_vigil_of_the_anchor/the_hub_falls#w14268, the_vigil_of_the_anchor/the_hub_falls#w14268occ2
+- **pain** ×3 (lines 179, 444, 456): the_vigil_of_the_anchor/the_hub_falls#w1199, the_vigil_of_the_anchor/the_hub_falls#w1199occ2, the_vigil_of_the_anchor/the_hub_falls#w1199occ3
+- **Rescued & Stable: 34** ×1 (lines 182): the_vigil_of_the_anchor/the_hub_falls#w14271
+- **Died During Evacuation: 8** ×1 (lines 183): the_vigil_of_the_anchor/the_hub_falls#w3635
+- **charges** ×2 (lines 188, 286): the_vigil_of_the_anchor/the_hub_falls#w12073, the_vigil_of_the_anchor/the_hub_falls#w12073occ2
+- **Time Elapsed: 20 minutes** ×1 (lines 189): the_vigil_of_the_anchor/the_hub_falls#w15occ3
+- **an arrow** ×1 (lines 192): the_vigil_of_the_anchor/the_hub_falls#w1138occ4
+- **the keep entrance** ×1 (lines 192): the_vigil_of_the_anchor/the_hub_falls#w20occ189
+- **rescue** ×2 (lines 192, 516): the_vigil_of_the_anchor/the_hub_falls#w5304, the_vigil_of_the_anchor/the_hub_falls#w5304occ2
+- **The muffled thunder** ×1 (lines 196): the_vigil_of_the_anchor/the_hub_falls#w10occ52
+- **the minutes** ×1 (lines 196): the_vigil_of_the_anchor/the_hub_falls#w20occ194
+- **the air** ×3 (lines 196, 368, 406) [variant of The air]: the_vigil_of_the_anchor/the_hub_falls#w20occ197, the_vigil_of_the_anchor/the_hub_falls#w20occ330, the_vigil_of_the_anchor/the_hub_falls#w20occ357
+- **sulfur** ×1 (lines 196): the_vigil_of_the_anchor/the_hub_falls#w14277
+- **compass** ×2 (lines 196, 434): the_vigil_of_the_anchor/the_hub_falls#w4569, the_vigil_of_the_anchor/the_hub_falls#w4569occ2
+- **ancient, repurposed maintenance tunnels** ×1 (lines 196): the_vigil_of_the_anchor/the_hub_falls#w821occ2
+- **Structural weakness** ×1 (lines 198): the_vigil_of_the_anchor/the_hub_falls#w4168
+- **Left junction** ×1 (lines 198): the_vigil_of_the_anchor/the_hub_falls#w1889
+- **Plant charge Alpha** ×1 (lines 198): the_vigil_of_the_anchor/the_hub_falls#w14278
+- **the first major junction** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w20occ199
+- **a cavernous space** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w27occ80
+- **Anunnaki conduits** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w2976occ2
+- **conduits** ×2 (lines 200, 222): the_vigil_of_the_anchor/the_hub_falls#w364, the_vigil_of_the_anchor/the_hub_falls#w364occ2
+- **Eight Corrupted Igigi** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w5783occ2
+- **their movements** ×2 (lines 200, 224): the_vigil_of_the_anchor/the_hub_falls#w48occ12, the_vigil_of_the_anchor/the_hub_falls#w48occ16
+- **movements** ×3 (lines 200, 224, 312): the_vigil_of_the_anchor/the_hub_falls#w477, the_vigil_of_the_anchor/the_hub_falls#w477occ2, the_vigil_of_the_anchor/the_hub_falls#w477occ3
+- **empty pits** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w6677
+- **rebels** ×2 (lines 200, 307): the_vigil_of_the_anchor/the_hub_falls#w14279, the_vigil_of_the_anchor/the_hub_falls#w14279occ2
+- **captured** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w2748
+- **reprogrammed** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w13918
+- **Hollow weapons** ×1 (lines 200): the_vigil_of_the_anchor/the_hub_falls#w14280
+- **The Red Hand** ×3 (lines 202, 216, 222) [variant of the Red Hand]: the_vigil_of_the_anchor/the_hub_falls#w10occ53, the_vigil_of_the_anchor/the_hub_falls#w10occ59, the_vigil_of_the_anchor/the_hub_falls#w10occ64
+- **Kael’s axe** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w8998occ5
+- **the lead guard** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w20occ200
+- **dark fluid** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w1698occ4
+- **sparks** ×3 (lines 202, 222, 316): the_vigil_of_the_anchor/the_hub_falls#w7640, the_vigil_of_the_anchor/the_hub_falls#w7640occ2, the_vigil_of_the_anchor/the_hub_falls#w7640occ3
+- **Two Red Hand** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w215occ6
+- **fresh, sizzling wounds** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w7657
+- **energy blades** ×1 (lines 202) [variant of Energy blades]: the_vigil_of_the_anchor/the_hub_falls#w375occ6
+- **Geralt’s look** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w6822occ15
+- **rough bandage** ×1 (lines 202): the_vigil_of_the_anchor/the_hub_falls#w1334
+- **the first demolition charge** ×1 (lines 204): the_vigil_of_the_anchor/the_hub_falls#w20occ201
+- **a sweating, warm section of wall** ×1 (lines 204): the_vigil_of_the_anchor/the_hub_falls#w27occ84
+- **a primary stress conduit** ×1 (lines 204): the_vigil_of_the_anchor/the_hub_falls#w27occ85
+- **sub-levels** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w11463
+- **impossible geometry** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w802
+- **curved upward** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w990
+- **chambers** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w2656
+- **gravity** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w1274
+- **antiseptic** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w14283
+- **hot metal** ×1 (lines 206): the_vigil_of_the_anchor/the_hub_falls#w1168occ2
+- **The Advanced War-Constructs** ×1 (lines 208): the_vigil_of_the_anchor/the_hub_falls#w10occ58
+- **War-Constructs** ×2 (lines 208, 254) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w5613, the_vigil_of_the_anchor/the_hub_falls#w5613occ2
+- **Constructs** ×5 (lines 208, 222, 244, 254, 288) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w2938, the_vigil_of_the_anchor/the_hub_falls#w2938occ2, the_vigil_of_the_anchor/the_hub_falls#w2938occ3, the_vigil_of_the_anchor/the_hub_falls#w2938occ4, the_vigil_of_the_anchor/the_hub_falls#w2938occ5
+- **smooth metal** ×1 (lines 210): the_vigil_of_the_anchor/the_hub_falls#w2732occ2
+- **liquid** ×1 (lines 210): the_vigil_of_the_anchor/the_hub_falls#w33
+- **six sleek, humanoid forms** ×1 (lines 210): the_vigil_of_the_anchor/the_hub_falls#w44
+- **humanoid** ×2 (lines 210, 307): the_vigil_of_the_anchor/the_hub_falls#w1179, the_vigil_of_the_anchor/the_hub_falls#w1179occ2
+- **Energy blades** ×1 (lines 210) [variant of energy blades]: the_vigil_of_the_anchor/the_hub_falls#w5725occ2
+- **sensor arrays** ×2 (lines 210, 254): the_vigil_of_the_anchor/the_hub_falls#w4282, the_vigil_of_the_anchor/the_hub_falls#w4282occ3
+- **intelligent blue light** ×1 (lines 210): the_vigil_of_the_anchor/the_hub_falls#w516
+- **Pattern Breakers** ×1 (lines 214): the_vigil_of_the_anchor/the_hub_falls#w9788
+- **Harran** ×4 (lines 216, 218, 479) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14288, the_vigil_of_the_anchor/the_hub_falls#w14288occ2, the_vigil_of_the_anchor/the_hub_falls#w14288occ3, the_vigil_of_the_anchor/the_hub_falls#w14288occ4
+- **a Construct’s knee** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w27occ90
+- **Construct** ×14 (lines 216, 218, 224, 258, 262, 263, 265, 267, 269, 273, 278) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14290, the_vigil_of_the_anchor/the_hub_falls#w14290occ2, the_vigil_of_the_anchor/the_hub_falls#w14290occ3, the_vigil_of_the_anchor/the_hub_falls#w14290occ4, the_vigil_of_the_anchor/the_hub_falls#w14290occ5, the_vigil_of_the_anchor/the_hub_falls#w14290occ6 …
+- **darkened** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w7537
+- **The second strike** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w10occ61
+- **the same angle** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w20occ209
+- **barely scratched it** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w1249occ3
+- **The Construct’s bladed arm** ×1 (lines 216): the_vigil_of_the_anchor/the_hub_falls#w10occ62
+- **energy blade** ×2 (lines 216, 229): the_vigil_of_the_anchor/the_hub_falls#w375occ7, the_vigil_of_the_anchor/the_hub_falls#w375occ8
+- **Vellis** ×2 (lines 218, 479) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14291, the_vigil_of_the_anchor/the_hub_falls#w14291occ2
+- **her brother’s name** ×1 (lines 218): the_vigil_of_the_anchor/the_hub_falls#w109occ20
+- **the Construct** ×4 (lines 218, 263, 265): the_vigil_of_the_anchor/the_hub_falls#w20occ211, the_vigil_of_the_anchor/the_hub_falls#w20occ251, the_vigil_of_the_anchor/the_hub_falls#w20occ253, the_vigil_of_the_anchor/the_hub_falls#w20occ254
+- **spine** ×1 (lines 218): the_vigil_of_the_anchor/the_hub_falls#w7819
+- **Two dead** ×1 (lines 220): the_vigil_of_the_anchor/the_hub_falls#w215occ7
+- **environment** ×1 (lines 222): the_vigil_of_the_anchor/the_hub_falls#w5874
+- **humming consoles** ×1 (lines 222): the_vigil_of_the_anchor/the_hub_falls#w6827occ2
+- **preternatural speed** ×1 (lines 224): the_vigil_of_the_anchor/the_hub_falls#w11740
+- **one Construct’s sensor-head** ×1 (lines 224): the_vigil_of_the_anchor/the_hub_falls#w556occ6
+- **pommel strike** ×1 (lines 224): the_vigil_of_the_anchor/the_hub_falls#w14296
+- **perfectly coordinated dance** ×1 (lines 224): the_vigil_of_the_anchor/the_hub_falls#w1905
+- **Zaron** ×7 (lines 224, 315, 323, 336, 442, 446, 512) [capitalised mid-sentence, also a Codex name: character Zaron]: the_vigil_of_the_anchor/the_hub_falls#w8917, the_vigil_of_the_anchor/the_hub_falls#w8917occ2, the_vigil_of_the_anchor/the_hub_falls#w8917occ3, the_vigil_of_the_anchor/the_hub_falls#w8917occ5, the_vigil_of_the_anchor/the_hub_falls#w8917occ7, the_vigil_of_the_anchor/the_hub_falls#w8917occ8 …
+- **a moving battle** ×1 (lines 226): the_vigil_of_the_anchor/the_hub_falls#w27occ95
+- **trail** ×1 (lines 226): the_vigil_of_the_anchor/the_hub_falls#w11288
+- **broken machinery** ×1 (lines 226): the_vigil_of_the_anchor/the_hub_falls#w2530occ5
+- **sparking wires** ×1 (lines 226): the_vigil_of_the_anchor/the_hub_falls#w11782
+- **Torrhen** ×2 (lines 227, 480): the_vigil_of_the_anchor/the_hub_falls#w5046, the_vigil_of_the_anchor/the_hub_falls#w5046occ2
+- **choke-point** ×1 (lines 227): the_vigil_of_the_anchor/the_hub_falls#w13510
+- **micro-blasts** ×1 (lines 227): the_vigil_of_the_anchor/the_hub_falls#w4525
+- **Salla** ×2 (lines 228, 480) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14299, the_vigil_of_the_anchor/the_hub_falls#w14299occ2
+- **Mikken** ×2 (lines 229, 480) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14300, the_vigil_of_the_anchor/the_hub_falls#w14300occ2
+- **Revas** ×2 (lines 230, 480) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14302, the_vigil_of_the_anchor/the_hub_falls#w14302occ2
+- **the sixth charge** ×1 (lines 232): the_vigil_of_the_anchor/the_hub_falls#w20occ216
+- **massive, central support column** ×1 (lines 232): the_vigil_of_the_anchor/the_hub_falls#w420occ4
+- **gloom** ×1 (lines 232): the_vigil_of_the_anchor/the_hub_falls#w6989
+- **Grenn** ×5 (lines 234, 256, 258, 262, 479) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14305, the_vigil_of_the_anchor/the_hub_falls#w14305occ2, the_vigil_of_the_anchor/the_hub_falls#w14305occ3, the_vigil_of_the_anchor/the_hub_falls#w14305occ4, the_vigil_of_the_anchor/the_hub_falls#w14305occ5
+- **Valth** ×6 (lines 234, 256, 258, 263, 479) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14306, the_vigil_of_the_anchor/the_hub_falls#w14306occ2, the_vigil_of_the_anchor/the_hub_falls#w14306occ3, the_vigil_of_the_anchor/the_hub_falls#w14306occ4, the_vigil_of_the_anchor/the_hub_falls#w14306occ5, the_vigil_of_the_anchor/the_hub_falls#w14306occ6
+- **Kessa** ×6 (lines 234, 256, 258, 265, 479) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13859, the_vigil_of_the_anchor/the_hub_falls#w13859occ2, the_vigil_of_the_anchor/the_hub_falls#w13859occ3, the_vigil_of_the_anchor/the_hub_falls#w13859occ4, the_vigil_of_the_anchor/the_hub_falls#w13859occ5, the_vigil_of_the_anchor/the_hub_falls#w13859occ6
+- **Yhanna** ×5 (lines 234, 256, 258, 267, 480) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14307, the_vigil_of_the_anchor/the_hub_falls#w14307occ2, the_vigil_of_the_anchor/the_hub_falls#w14307occ3, the_vigil_of_the_anchor/the_hub_falls#w14307occ4, the_vigil_of_the_anchor/the_hub_falls#w14307occ5
+- **ragged, pained gasps** ×1 (lines 234): the_vigil_of_the_anchor/the_hub_falls#w11043occ2
+- **Wolf** ×2 (lines 242, 275) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14054, the_vigil_of_the_anchor/the_hub_falls#w14054occ2
+- **bargain** ×1 (lines 242): the_vigil_of_the_anchor/the_hub_falls#w5013
+- **song** ×1 (lines 242): the_vigil_of_the_anchor/the_hub_falls#w2881
+- **A distant hum** ×1 (lines 244): the_vigil_of_the_anchor/the_hub_falls#w233occ17
+- **the Red Hand** ×2 (lines 248, 448) [variant of The Red Hand]: the_vigil_of_the_anchor/the_hub_falls#w20occ233, the_vigil_of_the_anchor/the_hub_falls#w20occ383
+- **Red Hand’s defiant shouts** ×1 (lines 248): the_vigil_of_the_anchor/the_hub_falls#w3506occ9
+- **screech of energy blades** ×1 (lines 248): the_vigil_of_the_anchor/the_hub_falls#w11147
+- **chamber** ×9 (lines 252, 288, 302, 366, 398, 414, 434, 512): the_vigil_of_the_anchor/the_hub_falls#w2662, the_vigil_of_the_anchor/the_hub_falls#w2662occ2, the_vigil_of_the_anchor/the_hub_falls#w2662occ3, the_vigil_of_the_anchor/the_hub_falls#w2662occ4, the_vigil_of_the_anchor/the_hub_falls#w2662occ5, the_vigil_of_the_anchor/the_hub_falls#w2662occ6 …
+- **The seventh charge** ×1 (lines 252): the_vigil_of_the_anchor/the_hub_falls#w10occ71
+- **containment** ×2 (lines 252, 288): the_vigil_of_the_anchor/the_hub_falls#w3056, the_vigil_of_the_anchor/the_hub_falls#w3056occ3
+- **the bedrock** ×1 (lines 252): the_vigil_of_the_anchor/the_hub_falls#w20occ240
+- **console** ×2 (lines 260, 403): the_vigil_of_the_anchor/the_hub_falls#w7501, the_vigil_of_the_anchor/the_hub_falls#w7501occ2
+- **the column** ×1 (lines 260): the_vigil_of_the_anchor/the_hub_falls#w20occ247
+- **the final charge** ×2 (lines 260, 269): the_vigil_of_the_anchor/the_hub_falls#w20occ248, the_vigil_of_the_anchor/the_hub_falls#w20occ259
+- **magnetic clamps** ×1 (lines 260): the_vigil_of_the_anchor/the_hub_falls#w6028
+- **plasma cutter** ×1 (lines 263): the_vigil_of_the_anchor/the_hub_falls#w10801occ5
+- **mining charge** ×1 (lines 267): the_vigil_of_the_anchor/the_hub_falls#w7046
+- **containment field generator** ×1 (lines 267): the_vigil_of_the_anchor/the_hub_falls#w3056occ2
+- **manual trigger override** ×1 (lines 271): the_vigil_of_the_anchor/the_hub_falls#w8694
+- **physical plunger** ×1 (lines 271): the_vigil_of_the_anchor/the_hub_falls#w192
+- **dead-man’s switch** ×1 (lines 271): the_vigil_of_the_anchor/the_hub_falls#w3669occ5
+- **his people** ×1 (lines 275): the_vigil_of_the_anchor/the_hub_falls#w136occ40
+- **the forest girl** ×1 (lines 275): the_vigil_of_the_anchor/the_hub_falls#w20occ263
+- **Marek** ×1 (lines 275) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13695
+- **the Wolf** ×1 (lines 275): the_vigil_of_the_anchor/the_hub_falls#w20occ264
+- **hope** ×1 (lines 275): the_vigil_of_the_anchor/the_hub_falls#w3297
+- **manual trigger** ×1 (lines 277): the_vigil_of_the_anchor/the_hub_falls#w8694occ2
+- **subsonic THUMP** ×1 (lines 281): the_vigil_of_the_anchor/the_hub_falls#w12913
+- **Charge Seven** ×1 (lines 283): the_vigil_of_the_anchor/the_hub_falls#w14324
+- **Charge Six** ×1 (lines 283) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14324occ2
+- **Charge Five** ×1 (lines 283) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14324occ3
+- **supporting columns** ×1 (lines 286): the_vigil_of_the_anchor/the_hub_falls#w5200
+- **Fault lines** ×1 (lines 286): the_vigil_of_the_anchor/the_hub_falls#w14326
+- **ceiling** ×5 (lines 288, 290, 334, 355, 403): the_vigil_of_the_anchor/the_hub_falls#w4928, the_vigil_of_the_anchor/the_hub_falls#w4928occ2, the_vigil_of_the_anchor/the_hub_falls#w4928occ3, the_vigil_of_the_anchor/the_hub_falls#w4928occ4, the_vigil_of_the_anchor/the_hub_falls#w4928occ5
+- **geothermal chamber** ×1 (lines 288): the_vigil_of_the_anchor/the_hub_falls#w14308occ3
+- **torrent** ×1 (lines 288): the_vigil_of_the_anchor/the_hub_falls#w11949
+- **molten rock** ×1 (lines 288): the_vigil_of_the_anchor/the_hub_falls#w1681occ2
+- **liquid fire** ×1 (lines 288): the_vigil_of_the_anchor/the_hub_falls#w33occ2
+- **consumed** ×2 (lines 288, 307): the_vigil_of_the_anchor/the_hub_falls#w5555, the_vigil_of_the_anchor/the_hub_falls#w5555occ2
+- **fortress interior** ×1 (lines 290): the_vigil_of_the_anchor/the_hub_falls#w12526occ13
+- **floor** ×2 (lines 290, 403): the_vigil_of_the_anchor/the_hub_falls#w3710, the_vigil_of_the_anchor/the_hub_falls#w3710occ2
+- **Dust** ×1 (lines 290) [variant of dust]: the_vigil_of_the_anchor/the_hub_falls#w2497
+- **the ceiling** ×3 (lines 290, 355, 403): the_vigil_of_the_anchor/the_hub_falls#w20occ280, the_vigil_of_the_anchor/the_hub_falls#w20occ316, the_vigil_of_the_anchor/the_hub_falls#w20occ354
+- **instinct** ×3 (lines 294, 349, 444): the_vigil_of_the_anchor/the_hub_falls#w636, the_vigil_of_the_anchor/the_hub_falls#w636occ2, the_vigil_of_the_anchor/the_hub_falls#w636occ3
+- **archways** ×1 (lines 294): the_vigil_of_the_anchor/the_hub_falls#w14330
+- **thousand-ton slabs** ×1 (lines 294): the_vigil_of_the_anchor/the_hub_falls#w143occ2
+- **Upper spire access** ×1 (lines 300): the_vigil_of_the_anchor/the_hub_falls#w10485
+- **Corridor** ×1 (lines 300): the_vigil_of_the_anchor/the_hub_falls#w14331
+- **seismic collapse** ×1 (lines 300): the_vigil_of_the_anchor/the_hub_falls#w2075occ2
+- **core door** ×2 (lines 300, 360): the_vigil_of_the_anchor/the_hub_falls#w104occ5, the_vigil_of_the_anchor/the_hub_falls#w104occ11
+- **vast** ×2 (lines 302, 522): the_vigil_of_the_anchor/the_hub_falls#w2181, the_vigil_of_the_anchor/the_hub_falls#w2181occ3
+- **circular door** ×1 (lines 302): the_vigil_of_the_anchor/the_hub_falls#w8194
+- **black alloy** ×1 (lines 302): the_vigil_of_the_anchor/the_hub_falls#w2923occ2
+- **non-Euclidian patterns** ×1 (lines 302): the_vigil_of_the_anchor/the_hub_falls#w1850occ3
+- **Needle’s core chamber** ×1 (lines 302): the_vigil_of_the_anchor/the_hub_falls#w3448occ5
+- **the door** ×4 (lines 304, 326, 362, 368): the_vigil_of_the_anchor/the_hub_falls#w20occ287, the_vigil_of_the_anchor/the_hub_falls#w20occ296, the_vigil_of_the_anchor/the_hub_falls#w20occ320, the_vigil_of_the_anchor/the_hub_falls#w20occ325
+- **fracture** ×2 (lines 304): the_vigil_of_the_anchor/the_hub_falls#w4355, the_vigil_of_the_anchor/the_hub_falls#w4355occ2
+- **reality** ×2 (lines 304, 307): the_vigil_of_the_anchor/the_hub_falls#w62, the_vigil_of_the_anchor/the_hub_falls#w62occ2
+- **Node Gamma** ×6 (lines 304, 312, 318, 330, 351, 360) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13200, the_vigil_of_the_anchor/the_hub_falls#w13200occ2, the_vigil_of_the_anchor/the_hub_falls#w13200occ3, the_vigil_of_the_anchor/the_hub_falls#w13200occ4, the_vigil_of_the_anchor/the_hub_falls#w13200occ7, the_vigil_of_the_anchor/the_hub_falls#w13200occ9
+- **data** ×6 (lines 307, 353, 368, 428, 446): the_vigil_of_the_anchor/the_hub_falls#w1804, the_vigil_of_the_anchor/the_hub_falls#w1804occ2, the_vigil_of_the_anchor/the_hub_falls#w1804occ3, the_vigil_of_the_anchor/the_hub_falls#w1804occ4, the_vigil_of_the_anchor/the_hub_falls#w1804occ5, the_vigil_of_the_anchor/the_hub_falls#w1804occ6
+- **information** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w1799
+- **predatory form** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w4624
+- **edges** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w203
+- **blurred** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w7074
+- **pixelated** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w14333
+- **stolen data** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w8140
+- **Forest’s corruption** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w2444occ3
+- **Plains’ screaming ash** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w13762occ4
+- **faces of dead rebels** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w773occ3
+- **malicious self** ×1 (lines 307): the_vigil_of_the_anchor/the_hub_falls#w14334
+- **PATTERN-RECOGNITION** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w13376
+- **GERALT OF THE ANCHOR** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w12300
+- **TRIUNE SYNCHRONIZATION** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w14336
+- **ADAPTIVE PROTOCOLS** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w14338
+- **ENGAGED** ×1 (lines 310) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w13225
+- **a lunge** ×1 (lines 312): the_vigil_of_the_anchor/the_hub_falls#w27occ127
+- **a gelid morass** ×1 (lines 312): the_vigil_of_the_anchor/the_hub_falls#w27occ128
+- **a blade of coherent corruption** ×1 (lines 312): the_vigil_of_the_anchor/the_hub_falls#w27occ130
+- **His limbs** ×1 (lines 314): the_vigil_of_the_anchor/the_hub_falls#w3129occ9
+- **syrup** ×1 (lines 314): the_vigil_of_the_anchor/the_hub_falls#w11588
+- **The dragon’s fury** ×1 (lines 316): the_vigil_of_the_anchor/the_hub_falls#w10occ94
+- **a burst of pure metabolic override** ×1 (lines 316): the_vigil_of_the_anchor/the_hub_falls#w27occ131
+- **his sword** ×1 (lines 316): the_vigil_of_the_anchor/the_hub_falls#w136occ44
+- **the core light** ×1 (lines 316): the_vigil_of_the_anchor/the_hub_falls#w20occ294
+- **his back plate** ×1 (lines 319): the_vigil_of_the_anchor/the_hub_falls#w136occ45
+- **//LEARNED FROM FOREST ENGAGEMENT. PHYSICALITY IS A VARIABLE.//** ×1 (lines 321) [all caps]: the_vigil_of_the_anchor/the_hub_falls#p4439occ5
+- **The fight** ×1 (lines 323): the_vigil_of_the_anchor/the_hub_falls#w10occ95
+- **Tripartite Discord** ×1 (lines 325): the_vigil_of_the_anchor/the_hub_falls#w13652
+- **Geralt (Tactical)** ×1 (lines 326): the_vigil_of_the_anchor/the_hub_falls#w6822occ29
+- **Zaron (Primordial)** ×1 (lines 327): the_vigil_of_the_anchor/the_hub_falls#w8917occ4
+- **BURN IT! UNLEASH ME!** ×1 (lines 327) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w13813
+- **Luminaire (Analytical)** ×1 (lines 328): the_vigil_of_the_anchor/the_hub_falls#w11797occ9
+- **his chest plate** ×1 (lines 330): the_vigil_of_the_anchor/the_hub_falls#w136occ46
+- **//LEARNED FROM PLAINS ENGAGEMENT. DISCORD IS WEAKNESS.//** ×1 (lines 332) [all caps]: the_vigil_of_the_anchor/the_hub_falls#p4439occ9
+- **Desperation** ×1 (lines 334): the_vigil_of_the_anchor/the_hub_falls#w5360
+- **a long, dying sound** ×1 (lines 334): the_vigil_of_the_anchor/the_hub_falls#w27occ137
+- **The corridor ceiling** ×1 (lines 334): the_vigil_of_the_anchor/the_hub_falls#w10occ99
+- **“TOGETHER! NOW! PERFECT SYNC OR WE DIE HERE!”** ×1 (lines 336) [all caps]: the_vigil_of_the_anchor/the_hub_falls#p6739occ50
+- **It wasn’t gradual. It was a SNAP.** ×1 (lines 338): the_vigil_of_the_anchor/the_hub_falls#w291occ38
+- **A three-part consciousness** ×1 (lines 339): the_vigil_of_the_anchor/the_hub_falls#w233occ22
+- **consciousness** ×4 (lines 339, 358, 395, 406): the_vigil_of_the_anchor/the_hub_falls#w30, the_vigil_of_the_anchor/the_hub_falls#w30occ2, the_vigil_of_the_anchor/the_hub_falls#w30occ3, the_vigil_of_the_anchor/the_hub_falls#w30occ4
+- **Understanding** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w2319
+- **Node Gamma’s phase-shift** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w13200occ5
+- **a harmonic defense** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w27occ141
+- **the sound of a sword swing** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w20occ299
+- **the build-up of dragon-fire** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w20occ300
+- **build** ×4 (lines 341, 526, 529, 556): the_vigil_of_the_anchor/the_hub_falls#w706, the_vigil_of_the_anchor/the_hub_falls#w706occ2, the_vigil_of_the_anchor/the_hub_falls#w706occ3, the_vigil_of_the_anchor/the_hub_falls#w706occ4
+- **the focus of will** ×1 (lines 341): the_vigil_of_the_anchor/the_hub_falls#w20occ301
+- **The counter** ×1 (lines 343): the_vigil_of_the_anchor/the_hub_falls#w10occ101
+- **to hide intent** ×1 (lines 343): the_vigil_of_the_anchor/the_hub_falls#w71occ71
+- **to bury it** ×1 (lines 343): the_vigil_of_the_anchor/the_hub_falls#w71occ72
+- **the last of her coherent strength** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w20occ303
+- **a storm of harmonic noise** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w27occ144
+- **A cacophony of simulated threats** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w233occ23
+- **a thousand sword swings** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w27occ145
+- **a hundred dragon roars** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w27occ146
+- **a legion’s worth of battle cries** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w27occ147
+- **worth** ×2 (lines 344, 552): the_vigil_of_the_anchor/the_hub_falls#w2894, the_vigil_of_the_anchor/the_hub_falls#w2894occ2
+- **all false** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w148occ7
+- **all layered over the true signal** ×1 (lines 344): the_vigil_of_the_anchor/the_hub_falls#w148occ8
+- **Node Gamma’s senses** ×1 (lines 346): the_vigil_of_the_anchor/the_hub_falls#w13200occ6
+- **It paused** ×1 (lines 347): the_vigil_of_the_anchor/the_hub_falls#w291occ43
+- **its processing** ×1 (lines 347): the_vigil_of_the_anchor/the_hub_falls#w265occ20
+- **a critical nanosecond** ×1 (lines 347): the_vigil_of_the_anchor/the_hub_falls#w27occ149
+- **Zaron’s predatory instinct** ×1 (lines 349): the_vigil_of_the_anchor/the_hub_falls#w8917occ6
+- **Luminaire’s pinpoint calculation** ×1 (lines 349): the_vigil_of_the_anchor/the_hub_falls#w11797occ12
+- **his blade** ×1 (lines 349): the_vigil_of_the_anchor/the_hub_falls#w136occ48
+- **a vector the noise had hidden** ×1 (lines 349): the_vigil_of_the_anchor/the_hub_falls#w27occ150
+- **The silver sword** ×1 (lines 351): the_vigil_of_the_anchor/the_hub_falls#w10occ103
+- **the focused gold light of the Vrill** ×1 (lines 351): the_vigil_of_the_anchor/the_hub_falls#w20occ309
+- **gold** ×6 (lines 351, 385, 392, 401, 410, 450): the_vigil_of_the_anchor/the_hub_falls#w7454, the_vigil_of_the_anchor/the_hub_falls#w7454occ2, the_vigil_of_the_anchor/the_hub_falls#w7454occ3, the_vigil_of_the_anchor/the_hub_falls#w7454occ4, the_vigil_of_the_anchor/the_hub_falls#w7454occ5, the_vigil_of_the_anchor/the_hub_falls#w7454occ8
+- **The scream** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w10occ104
+- **the screech of corrupted data dying** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w20occ313
+- **of a malicious intelligence unraveling** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w38occ121
+- **Node Gamma’s form** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w13200occ8
+- **a storm of fragmented code** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w27occ154
+- **lost memories** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w314occ2
+- **shattered protocols** ×1 (lines 353): the_vigil_of_the_anchor/the_hub_falls#w307occ7
+- **the violet core light** ×1 (lines 355): the_vigil_of_the_anchor/the_hub_falls#w20occ314
+- **a dozen shards** ×1 (lines 355): the_vigil_of_the_anchor/the_hub_falls#w27occ155
+- **the very systems of the Hub** ×1 (lines 355): the_vigil_of_the_anchor/the_hub_falls#w20occ317
+- **//ADAPTATION… INCOMPLETE… DATA PRESERVED…//** ×1 (lines 356) [all caps]: the_vigil_of_the_anchor/the_hub_falls#p4439occ13
+- **its fading thought-voice** ×1 (lines 356): the_vigil_of_the_anchor/the_hub_falls#w265occ21
+- **a promise and a curse** ×1 (lines 356): the_vigil_of_the_anchor/the_hub_falls#w27occ156
+- **//NEXT… ARCHITECTURE… WILL… INTEGRATE… THIS… LESSON…//** ×1 (lines 356) [all caps]: the_vigil_of_the_anchor/the_hub_falls#p4439occ17
+- **Its central consciousness** ×1 (lines 358): the_vigil_of_the_anchor/the_hub_falls#w1403occ3
+- **its learning** ×1 (lines 358): the_vigil_of_the_anchor/the_hub_falls#w265occ22
+- **scattered to survive and rebuild somewhere, sometime** ×1 (lines 358): the_vigil_of_the_anchor/the_hub_falls#w783occ2
+- **The core door** ×1 (lines 360): the_vigil_of_the_anchor/the_hub_falls#w10occ105
+- **the corridor** ×1 (lines 361): the_vigil_of_the_anchor/the_hub_falls#w20occ319
+- **dust** ×4 (lines 361, 403, 448, 454) [variant of Dust]: the_vigil_of_the_anchor/the_hub_falls#w2508, the_vigil_of_the_anchor/the_hub_falls#w2508occ2, the_vigil_of_the_anchor/the_hub_falls#w2508occ3, the_vigil_of_the_anchor/the_hub_falls#w2508occ4
+- **Time remaining** ×1 (lines 364): the_vigil_of_the_anchor/the_hub_falls#w15occ7
+- **3 minutes** ×2 (lines 364, 373): the_vigil_of_the_anchor/the_hub_falls#w3232, the_vigil_of_the_anchor/the_hub_falls#w3232occ2
+- **The core chamber of the Hub Needle** ×1 (lines 366): the_vigil_of_the_anchor/the_hub_falls#w10occ106
+- **a pressure that went beyond sound** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w27occ163
+- **the Source Conduit** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w20occ329
+- **a column of molten, corrupted light** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w27occ164
+- **violet and black and angry green** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w7233occ10
+- **twisting like a tormented serpent** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w1223
+- **concentric rings of holographic interfaces** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w1257
+- **holographic interfaces** ×2 (lines 368, 385): the_vigil_of_the_anchor/the_hub_falls#w7302, the_vigil_of_the_anchor/the_hub_falls#w7302occ2
+- **torrents of alien data** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w12930
+- **the control nexus for all five** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w20occ331
+- **The font of the continent’s poison** ×1 (lines 368): the_vigil_of_the_anchor/the_hub_falls#w10occ108
+- **continent** ×3 (lines 368, 401, 541): the_vigil_of_the_anchor/the_hub_falls#w3498, the_vigil_of_the_anchor/the_hub_falls#w3498occ2, the_vigil_of_the_anchor/the_hub_falls#w3498occ3
+- **Luminaire’s presence** ×1 (lines 370): the_vigil_of_the_anchor/the_hub_falls#w11797occ13
+- **Network topology** ×1 (lines 371): the_vigil_of_the_anchor/the_hub_falls#w3171
+- **Corruption source integrity** ×1 (lines 371): the_vigil_of_the_anchor/the_hub_falls#w13032
+- **Reconfiguration time estimate** ×1 (lines 371): the_vigil_of_the_anchor/the_hub_falls#w14103
+- **Mountain structural integrity** ×1 (lines 373): the_vigil_of_the_anchor/the_hub_falls#w2439occ2
+- **Total collapse** ×1 (lines 373): the_vigil_of_the_anchor/the_hub_falls#w6025
+- **Temporal constraint** ×1 (lines 373): the_vigil_of_the_anchor/the_hub_falls#w6535
+- **Analysis** ×1 (lines 376): the_vigil_of_the_anchor/the_hub_falls#w2990
+- **remaining coherent energy** ×1 (lines 376): the_vigil_of_the_anchor/the_hub_falls#w2683occ7
+- **300% of safe capacity** ×1 (lines 376): the_vigil_of_the_anchor/the_hub_falls#w8553
+- **Probability of successful reconfiguration before dissolution** ×1 (lines 376): the_vigil_of_the_anchor/the_hub_falls#w4433
+- **Probability of my coherent survival post-reconfiguration** ×1 (lines 376): the_vigil_of_the_anchor/the_hub_falls#w4433occ2
+- **question** ×5 (lines 378, 553, 554): the_vigil_of_the_anchor/the_hub_falls#w1776, the_vigil_of_the_anchor/the_hub_falls#w1776occ2, the_vigil_of_the_anchor/the_hub_falls#w1776occ3, the_vigil_of_the_anchor/the_hub_falls#w1776occ4, the_vigil_of_the_anchor/the_hub_falls#w1776occ5
+- **All of it** ×1 (lines 378): the_vigil_of_the_anchor/the_hub_falls#w1071occ5
+- **raw place** ×1 (lines 380): the_vigil_of_the_anchor/the_hub_falls#w202occ3
+- **terminal reconfiguration protocol** ×1 (lines 382): the_vigil_of_the_anchor/the_hub_falls#w8285
+- **emotional plea** ×1 (lines 383): the_vigil_of_the_anchor/the_hub_falls#w1043
+- **function** ×4 (lines 383, 438, 547, 550) [variant of Function]: the_vigil_of_the_anchor/the_hub_falls#w3276, the_vigil_of_the_anchor/the_hub_falls#w3276occ2, the_vigil_of_the_anchor/the_hub_falls#w3276occ3, the_vigil_of_the_anchor/the_hub_falls#w3276occ4
+- **Luminaire’s manifest will** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w11797occ14
+- **corruption algorithms** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w5265occ7
+- **life-code** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w452
+- **forests** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w2401
+- **plains** ×1 (lines 385) [variant of Plains]: the_vigil_of_the_anchor/the_hub_falls#w11349
+- **tundras** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w14388
+- **seas** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w14389
+- **Queen’s will** ×1 (lines 385): the_vigil_of_the_anchor/the_hub_falls#w2978occ4
+- **primary broadcast layer** ×1 (lines 391): the_vigil_of_the_anchor/the_hub_falls#w948occ2
+- **base resonance** ×1 (lines 391): the_vigil_of_the_anchor/the_hub_falls#w2480occ4
+- **corrosive** ×1 (lines 391): the_vigil_of_the_anchor/the_hub_falls#w4973
+- **purgative** ×1 (lines 391): the_vigil_of_the_anchor/the_hub_falls#w14395
+- **twisting light** ×1 (lines 392): the_vigil_of_the_anchor/the_hub_falls#w1223occ2
+- **clean, gold light** ×1 (lines 392): the_vigil_of_the_anchor/the_hub_falls#w4719occ3
+- **synapses** ×1 (lines 394): the_vigil_of_the_anchor/the_hub_falls#w6880
+- **vessel** ×1 (lines 395): the_vigil_of_the_anchor/the_hub_falls#w2960
+- **Queen’s remote command links** ×1 (lines 397): the_vigil_of_the_anchor/the_hub_falls#w2978occ5
+- **cosmic bones** ×1 (lines 398): the_vigil_of_the_anchor/the_hub_falls#w58occ2
+- **tertiary Needle** ×1 (lines 400): the_vigil_of_the_anchor/the_hub_falls#w12536
+- **Needle sub-protocols** ×1 (lines 400): the_vigil_of_the_anchor/the_hub_falls#w3448occ8
+- **permanent purification network** ×1 (lines 400): the_vigil_of_the_anchor/the_hub_falls#w942
+- **purification** ×2 (lines 400, 410): the_vigil_of_the_anchor/the_hub_falls#w5270, the_vigil_of_the_anchor/the_hub_falls#w5270occ2
+- **network** ×3 (lines 400, 423, 535) [variant of Network]: the_vigil_of_the_anchor/the_hub_falls#w2800, the_vigil_of_the_anchor/the_hub_falls#w2800occ2, the_vigil_of_the_anchor/the_hub_falls#w2800occ3
+- **ghostly map** ×1 (lines 401): the_vigil_of_the_anchor/the_hub_falls#w11006
+- **Forest Needle** ×1 (lines 401) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w2444occ5
+- **Plains Needle** ×1 (lines 401) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13762occ6
+- **third, unknown spire** ×1 (lines 401): the_vigil_of_the_anchor/the_hub_falls#w2781occ2
+- **golden web** ×1 (lines 401): the_vigil_of_the_anchor/the_hub_falls#w3008
+- **security protocols** ×1 (lines 404): the_vigil_of_the_anchor/the_hub_falls#w1821
+- **Core fragment** ×1 (lines 404): the_vigil_of_the_anchor/the_hub_falls#w13941
+- **crystal** ×3 (lines 406, 440, 458): the_vigil_of_the_anchor/the_hub_falls#w1113, the_vigil_of_the_anchor/the_hub_falls#w1113occ2, the_vigil_of_the_anchor/the_hub_falls#w1113occ3
+- **perfect, complex harmonics** ×1 (lines 406): the_vigil_of_the_anchor/the_hub_falls#w585occ3
+- **Key** ×3 (lines 407, 440, 550) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14405, the_vigil_of_the_anchor/the_hub_falls#w14405occ2, the_vigil_of_the_anchor/the_hub_falls#w14405occ3
+- **debris** ×1 (lines 407): the_vigil_of_the_anchor/the_hub_falls#w124
+- **Retrieval** ×1 (lines 407): the_vigil_of_the_anchor/the_hub_falls#w14406
+- **Network** ×2 (lines 409, 548) [variant of network]: the_vigil_of_the_anchor/the_hub_falls#w3171occ2, the_vigil_of_the_anchor/the_hub_falls#w3171occ4
+- **Physical form** ×1 (lines 412): the_vigil_of_the_anchor/the_hub_falls#w344
+- **Echo fragment** ×1 (lines 412): the_vigil_of_the_anchor/the_hub_falls#w9131
+- **stabilization** ×1 (lines 412): the_vigil_of_the_anchor/the_hub_falls#w6158
+- **Function** ×2 (lines 412, 420) [variant of function]: the_vigil_of_the_anchor/the_hub_falls#w6976, the_vigil_of_the_anchor/the_hub_falls#w6976occ2
+- **dissolution process** ×1 (lines 418): the_vigil_of_the_anchor/the_hub_falls#w5133occ3
+- **emotional state** ×1 (lines 420): the_vigil_of_the_anchor/the_hub_falls#w1043occ2
+- **gold light** ×2 (lines 423, 434): the_vigil_of_the_anchor/the_hub_falls#w7454occ6, the_vigil_of_the_anchor/the_hub_falls#w7454occ7
+- **Hub Needle** ×1 (lines 423) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w13950occ6
+- **caring** ×3 (lines 425, 512, 547): the_vigil_of_the_anchor/the_hub_falls#w8941, the_vigil_of_the_anchor/the_hub_falls#w8941occ2, the_vigil_of_the_anchor/the_hub_falls#w8941occ3
+- **meaning** ×1 (lines 428): the_vigil_of_the_anchor/the_hub_falls#w1131
+- **connection** ×1 (lines 432): the_vigil_of_the_anchor/the_hub_falls#w302
+- **vast, complex presence** ×1 (lines 434): the_vigil_of_the_anchor/the_hub_falls#w2181occ2
+- **library** ×1 (lines 434): the_vigil_of_the_anchor/the_hub_falls#w262
+- **companion** ×1 (lines 434): the_vigil_of_the_anchor/the_hub_falls#w3618
+- **golden light** ×1 (lines 440): the_vigil_of_the_anchor/the_hub_falls#w3008occ3
+- **dragon-fueled reflex** ×1 (lines 444): the_vigil_of_the_anchor/the_hub_falls#w9129occ4
+- **the final slopes** ×1 (lines 452): the_vigil_of_the_anchor/the_hub_falls#w20occ387
+- **the survivors** ×1 (lines 452) [variant of The survivors]: the_vigil_of_the_anchor/the_hub_falls#w20occ388
+- **The Triage** ×1 (lines 456): the_vigil_of_the_anchor/the_hub_falls#w10occ130
+- **gray ash** ×1 (lines 458): the_vigil_of_the_anchor/the_hub_falls#w13555
+- **dried blood** ×1 (lines 458): the_vigil_of_the_anchor/the_hub_falls#w8025
+- **sling** ×1 (lines 458): the_vigil_of_the_anchor/the_hub_falls#w14419
+- **the crystal** ×1 (lines 458): the_vigil_of_the_anchor/the_hub_falls#w20occ394
+- **two pillars** ×1 (lines 462): the_vigil_of_the_anchor/the_hub_falls#w212occ7
+- **The Count** ×1 (lines 464): the_vigil_of_the_anchor/the_hub_falls#w10occ132
+- **Mika’s final map entry** ×1 (lines 466): the_vigil_of_the_anchor/the_hub_falls#w7362occ20
+- **her hand** ×1 (lines 466): the_vigil_of_the_anchor/the_hub_falls#w109occ38
+- **names** ×3 (lines 466, 481, 550): the_vigil_of_the_anchor/the_hub_falls#w3016, the_vigil_of_the_anchor/the_hub_falls#w3016occ2, the_vigil_of_the_anchor/the_hub_falls#w3016occ3
+- **[Sketch of the collapsed mountain, the golden Needle tip]** ×1 (lines 469): the_vigil_of_the_anchor/the_hub_falls#p10871
+- **the golden Needle** ×2 (lines 469, 522): the_vigil_of_the_anchor/the_hub_falls#w20occ400, the_vigil_of_the_anchor/the_hub_falls#w20occ408
+- **Day 17 - The Hub Falls** ×1 (lines 471): the_vigil_of_the_anchor/the_hub_falls#w1841
+- **Interior (Red Hand)** ×1 (lines 476) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w14162occ5
+- **Red Hand Names (Recovered)** ×1 (lines 478): the_vigil_of_the_anchor/the_hub_falls#w3506occ12
+- **Two names unrecovered** ×1 (lines 481): the_vigil_of_the_anchor/the_hub_falls#w215occ9
+- **Campaign Totals** ×1 (lines 483): the_vigil_of_the_anchor/the_hub_falls#w13946
+- **TOTAL** ×1 (lines 487) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w8301
+- **Survivors** ×1 (lines 489) [variant of survivors]: the_vigil_of_the_anchor/the_hub_falls#w1481
+- **138 souls** ×2 (lines 489, 537): the_vigil_of_the_anchor/the_hub_falls#w14429, the_vigil_of_the_anchor/the_hub_falls#w14429occ2
+- **Wounded (will not fight again)** ×1 (lines 490): the_vigil_of_the_anchor/the_hub_falls#w13939occ3
+- **Network Status** ×1 (lines 492): the_vigil_of_the_anchor/the_hub_falls#w3171occ3
+- **Queen's Door** ×1 (lines 493): the_vigil_of_the_anchor/the_hub_falls#w2978occ7
+- **Corruption** ×1 (lines 494) [variant of corruption]: the_vigil_of_the_anchor/the_hub_falls#w13032occ2
+- **Land Saved (Estimated)** ×1 (lines 496): the_vigil_of_the_anchor/the_hub_falls#w14435
+- **Three Unknown Regions** ×1 (lines 499): the_vigil_of_the_anchor/the_hub_falls#w142occ3
+- **Average** ×1 (lines 500): the_vigil_of_the_anchor/the_hub_falls#w14437
+- **annihilation** ×1 (lines 509): the_vigil_of_the_anchor/the_hub_falls#w4838
+- **The Presence of Absence** ×1 (lines 512): the_vigil_of_the_anchor/the_hub_falls#w10occ134
+- **the golden peak** ×1 (lines 512): the_vigil_of_the_anchor/the_hub_falls#w20occ404
+- **The bond** ×1 (lines 512): the_vigil_of_the_anchor/the_hub_falls#w10occ135
+- **an already-spotless axe** ×1 (lines 514): the_vigil_of_the_anchor/the_hub_falls#w1138occ9
+- **quiver** ×1 (lines 516): the_vigil_of_the_anchor/the_hub_falls#w12133
+- **A hundred and fifty-two** ×1 (lines 516): the_vigil_of_the_anchor/the_hub_falls#w233occ34
+- **the fresh grave of a mountain** ×1 (lines 518): the_vigil_of_the_anchor/the_hub_falls#w20occ407
+- **The council of survivors** ×1 (lines 520): the_vigil_of_the_anchor/the_hub_falls#w10occ136
+- **a gathering of ghosts** ×1 (lines 520): the_vigil_of_the_anchor/the_hub_falls#w27occ209
+- **a windy bluff** ×1 (lines 522): the_vigil_of_the_anchor/the_hub_falls#w27occ210
+- **the vast, uncorrupted expanse of the coastal lowlands** ×1 (lines 522): the_vigil_of_the_anchor/the_hub_falls#w20occ409
+- **the shimmering sea** ×1 (lines 522): the_vigil_of_the_anchor/the_hub_falls#w20occ411
+- **a dark, familiar scar on a green headland** ×1 (lines 522): the_vigil_of_the_anchor/the_hub_falls#w27occ211
+- **the wreck of the Heaven** ×1 (lines 522): the_vigil_of_the_anchor/the_hub_falls#w20occ413
+- **the crash** ×2 (lines 526, 531): the_vigil_of_the_anchor/the_hub_falls#w20occ419, the_vigil_of_the_anchor/the_hub_falls#w20occ422
+- **Resources** ×1 (lines 526): the_vigil_of_the_anchor/the_hub_falls#w3109
+- **Salvage** ×1 (lines 526): the_vigil_of_the_anchor/the_hub_falls#w12520
+- **Defensible ground** ×1 (lines 526): the_vigil_of_the_anchor/the_hub_falls#w3127
+- **Close to the sea** ×1 (lines 526): the_vigil_of_the_anchor/the_hub_falls#w8524
+- **scales** ×1 (lines 529): the_vigil_of_the_anchor/the_hub_falls#w3225
+- **Ironspire** ×2 (lines 531) [capitalised mid-sentence]: the_vigil_of_the_anchor/the_hub_falls#w2635, the_vigil_of_the_anchor/the_hub_falls#w2635occ2
+- **a slow, collective exhalation** ×1 (lines 533): the_vigil_of_the_anchor/the_hub_falls#w27occ214
+- **The teleport** ×1 (lines 535): the_vigil_of_the_anchor/the_hub_falls#w10occ138
+- **Kessa’s final gift** ×1 (lines 535): the_vigil_of_the_anchor/the_hub_falls#w13859occ7
+- **access codes** ×1 (lines 535): the_vigil_of_the_anchor/the_hub_falls#w2032occ3
+- **the Hub’s transport grid** ×1 (lines 535): the_vigil_of_the_anchor/the_hub_falls#w20occ426
+- **The survivors** ×1 (lines 537) [variant of the survivors]: the_vigil_of_the_anchor/the_hub_falls#w10occ139
+- **71 wounded** ×1 (lines 537): the_vigil_of_the_anchor/the_hub_falls#w4171occ2
+- **litters** ×1 (lines 537): the_vigil_of_the_anchor/the_hub_falls#w14444
+- **the faint, algorithmic ghost of Luminaire’s echo** ×1 (lines 537): the_vigil_of_the_anchor/the_hub_falls#w20occ429
+- **the sequence** ×1 (lines 537): the_vigil_of_the_anchor/the_hub_falls#w20occ430
+- **windswept, grassy cliff** ×1 (lines 539): the_vigil_of_the_anchor/the_hub_falls#w11683
+- **The war** ×2 (lines 541, 545): the_vigil_of_the_anchor/the_hub_falls#w10occ143, the_vigil_of_the_anchor/the_hub_falls#w10occ145
+- **peace** ×2 (lines 543, 556): the_vigil_of_the_anchor/the_hub_falls#w4310, the_vigil_of_the_anchor/the_hub_falls#w4310occ2
+- **small, defiant fires** ×1 (lines 543): the_vigil_of_the_anchor/the_hub_falls#w1634occ3
+- **cliff’s edge** ×1 (lines 545): the_vigil_of_the_anchor/the_hub_falls#w624occ2
+- **moon** ×1 (lines 545): the_vigil_of_the_anchor/the_hub_falls#w269
+- **dark water** ×1 (lines 545): the_vigil_of_the_anchor/the_hub_falls#w1698occ6
+- **structured pulse** ×1 (lines 547): the_vigil_of_the_anchor/the_hub_falls#w6205
+- **programmed echo** ×1 (lines 547): the_vigil_of_the_anchor/the_hub_falls#w3360
+- **comfort algorithm** ×1 (lines 547): the_vigil_of_the_anchor/the_hub_falls#w3470
+- **vigil** ×1 (lines 548): the_vigil_of_the_anchor/the_hub_falls#w50
+- **284 names** ×1 (lines 550): the_vigil_of_the_anchor/the_hub_falls#w14427occ3
+- **saved third of a world** ×1 (lines 550): the_vigil_of_the_anchor/the_hub_falls#w808occ7
+- **silent Key** ×1 (lines 550): the_vigil_of_the_anchor/the_hub_falls#w2944occ6
+- **cosmic function** ×1 (lines 550): the_vigil_of_the_anchor/the_hub_falls#w58occ4
+- **answer** ×1 (lines 553): the_vigil_of_the_anchor/the_hub_falls#w1491
+- **tomorrows** ×1 (lines 554): the_vigil_of_the_anchor/the_hub_falls#w14452
+- **paid for** ×1 (lines 556): the_vigil_of_the_anchor/the_hub_falls#w5463occ2
+- **THE LEGION'S WAR** ×1 (lines 561) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w5472occ6
+- **WAR** ×1 (lines 561) [all caps]: the_vigil_of_the_anchor/the_hub_falls#w14455
+- **end of chapter** ×1 (lines 563): the_vigil_of_the_anchor/the_hub_falls#w1091occ2
+- **chapter** ×1 (lines 563): the_vigil_of_the_anchor/the_hub_falls#w1092occ2
+- **hub** ×1 (lines 563) [variant of Hub]: the_vigil_of_the_anchor/the_hub_falls#w6294occ2
+- **falls** ×1 (lines 563): the_vigil_of_the_anchor/the_hub_falls#w14148occ2
+
+## Not found in the cited line (kept for review)
+
+- L12: the single approach road
+- L12: mountainside
+- L12: switchbacking
+- L12: fortress gates
+- L32: lance
+- L34: Strength of the Legion.
+- L70: plasma turrets
+- L76: tower shields
+- L79: tower shields
+- L83: bond
+- L84: bond
+- L85: bond
+- L89: shield
+- L104: Gruulith
+- L124: a notched axe
+- L126: a lance
+- L128: a cold wall
+- L140: a mountain wind
+- L145: the Legion
+- L153: the inner keep door
+- L164: the First Wounded Came
+- L173: Rally Point Beta
+- L175: Jorik’s vantage point
+- L181: Jorik’s running tally
+- L184: the North Front
+- L186: a survival rate
+- L196: the maze
+- L210: a long, narrow transit corridor
+- L222: sparking
+- L224: movement
+- L236: the seventh and final charge
+- L236: cascade
+- L236: the heart of the main geothermal tap
+- L236: heavily defended point
+- L238: Geralt
+- L238: the unspoken truth
+- L240: Kael
+- L242: Dragon Mail
+- L246: four
+- L265: mining charge
+- L265: containment field generator
+- L271: the final charge
+- L279: Construct
+- L294: Proto-Gruul,ith
+- L306: data
+- L306: semi-corporeal horror
+- L309: Node Gamma
+- L316: a blade of coherent corruption
+- L318: a blade
+- L323: The mountain
+- L323: a long, dying sound
+- L323: the corridor ceiling
+- L323: minutes
+- L341: a resonant frequency
+- L346: a thousand sword swings
+- L346: a hundred dragon roars
+- L346: a legion’s worth of battle cries
+- L346: all false
+- L346: all layered over the true signal
+- L351: a single clean note in the symphony of lies
+- L366: a screaming nexus of a dying world
+- L368: vibrations in his teeth
+- L368: vibrations in his bones
+- L368: vibrations in the fillings of his soul
+- L389: emotional plea
+- L417: emotional state
+- L419: resonance
+- L419: reluctance
+- L421: observation
+- L421: resilience
+- L421: stubbornness
+- L421: anomaly
+- L422: dissolution
+- L422: gold light
+- L422: Hub Needle
+- L422: network
+- L422: saved
+- L424: vault
+- L424: gold light
+- L430: seconds
+- L450: the scarred plateau
+- L450: the gentle, unwavering gold
+- L459: the crystal
+- L460: the crystal
+- L468: 
+- L479: Torrhen
+- L479: Salla
+- L479: Mikken
+- L479: Revas
+- L479: Yhanna
+- L510: 
+- L524: the ocean
+- L537: the bond
+- L554: peace

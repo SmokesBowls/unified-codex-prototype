@@ -1,0 +1,240 @@
+{
+	"name": "Ob-Scene Test Bench",
+	"columns": 12,
+	"functions": [],
+	"triggers": [],
+	"modifiers": [],
+	"modifierGroups": [],
+	"components": [
+		{
+			"id": "identity",
+			"type": "passport",
+			"label": "Identity",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 1,
+				"width": 12,
+				"height": 2
+			},
+			"fields": [
+				{
+					"key": "config_id",
+					"name": "Config"
+				},
+				{
+					"key": "purpose",
+					"name": "Purpose"
+				},
+				{
+					"key": "schema_version",
+					"name": "Schema"
+				},
+				{
+					"key": "aliases",
+					"name": "Aliases",
+					"list": true
+				}
+			]
+		},
+		{
+			"id": "categories",
+			"type": "tab-set",
+			"label": "Categories",
+			"hideLabel": true,
+			"position": {
+				"col": 1,
+				"row": 3,
+				"width": 12,
+				"height": 8
+			},
+			"children": [
+				{
+					"id": "tab_tp",
+					"type": "group",
+					"label": "TP",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "tp",
+							"type": "table",
+							"label": "Turn points",
+							"rowHeader": "override",
+							"columns": [
+								{
+									"key": "parameter"
+								},
+								{
+									"key": "scope",
+									"type": "level",
+									"levels": [
+										"—",
+										"global",
+										"encounter",
+										"side",
+										"character"
+									],
+									"input": "select"
+								},
+								{
+									"key": "target"
+								},
+								{
+									"key": "value",
+									"type": "number",
+									"min": 0
+								},
+								{
+									"key": "original"
+								},
+								{
+									"key": "note",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_actions",
+					"type": "group",
+					"label": "Actions",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "actions",
+							"type": "table",
+							"label": "Action costs",
+							"rowHeader": "override",
+							"columns": [
+								{
+									"key": "parameter"
+								},
+								{
+									"key": "scope",
+									"type": "level",
+									"levels": [
+										"—",
+										"global",
+										"encounter",
+										"side",
+										"character"
+									],
+									"input": "select"
+								},
+								{
+									"key": "target"
+								},
+								{
+									"key": "value",
+									"type": "number",
+									"min": 0
+								},
+								{
+									"key": "original"
+								},
+								{
+									"key": "note",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				},
+				{
+					"id": "tab_resources",
+					"type": "group",
+					"label": "Resources",
+					"position": {
+						"col": 1,
+						"row": 1,
+						"width": 12,
+						"height": 8
+					},
+					"children": [
+						{
+							"id": "resources",
+							"type": "table",
+							"label": "Resource consumption and recovery",
+							"rowHeader": "override",
+							"columns": [
+								{
+									"key": "parameter"
+								},
+								{
+									"key": "scope",
+									"type": "level",
+									"levels": [
+										"—",
+										"global",
+										"encounter",
+										"side",
+										"character"
+									],
+									"input": "select"
+								},
+								{
+									"key": "target"
+								},
+								{
+									"key": "value",
+									"type": "number",
+									"min": 0
+								},
+								{
+									"key": "original"
+								},
+								{
+									"key": "note",
+									"secondary": true
+								}
+							],
+							"position": {
+								"col": 1,
+								"row": 1,
+								"width": 12,
+								"height": 8
+							},
+							"openRows": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "notes",
+			"type": "rich-text",
+			"label": "Notes",
+			"position": {
+				"col": 1,
+				"row": 11,
+				"width": 12,
+				"height": 3
+			}
+		}
+	]
+}

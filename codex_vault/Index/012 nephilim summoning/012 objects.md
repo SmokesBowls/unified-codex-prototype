@@ -1,0 +1,178 @@
+---
+chapter_number: '012'
+chapter: the_reckoning/nephilim_summoning
+index_kind: objects
+source: book_03_the_reckoning/012_nephilim_summoning.md
+source_sha256: 04809a4149a6f80975ee31af9089f3de8b5d436cc94896fb2bb93a21b50c1d9f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_reckoning/nephilim_summoning
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene meta:** ×2 (lines 8, 77): L8, L77
+- **Torhh** ×11 (lines 11, 12, 15, 19, 33, 45, 53, 61, 80, 98, 142) [capitalised mid-sentence]: L11, L12, the_reckoning/nephilim_summoning#w1711, the_reckoning/nephilim_summoning#w1711occ2, the_reckoning/nephilim_summoning#w1711occ3, the_reckoning/nephilim_summoning#w1711occ4 …
+- **Korrhan** ×8 (lines 11, 23, 35, 55, 65, 80, 130, 144) [capitalised mid-sentence]: L11, the_reckoning/nephilim_summoning#w4587occ2, the_reckoning/nephilim_summoning#w4587occ3, the_reckoning/nephilim_summoning#w4587occ4, the_reckoning/nephilim_summoning#w4587occ5, L80 …
+- **Pazuzu** ×8 (lines 11, 12, 15, 37, 49, 57, 80, 88) [capitalised mid-sentence]: L11, L12, the_reckoning/nephilim_summoning#w3236, the_reckoning/nephilim_summoning#w3236occ3, the_reckoning/nephilim_summoning#w3236occ4, the_reckoning/nephilim_summoning#w3236occ5 …
+- **tribal representatives** ×2 (lines 11, 146): L11, the_reckoning/nephilim_summoning#w4085occ3
+- **central valley** ×4 (lines 12, 15, 17, 128): L12, the_reckoning/nephilim_summoning#w2636, the_reckoning/nephilim_summoning#w2636occ2, the_reckoning/nephilim_summoning#w2636occ3
+- **Anunnaki** ×10 (lines 12, 15, 19, 27, 31, 49, 63, 67, 138) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: L12, L12, the_reckoning/nephilim_summoning#w2976, the_reckoning/nephilim_summoning#w2976occ2, the_reckoning/nephilim_summoning#w2976occ3, the_reckoning/nephilim_summoning#w2976occ4 …
+- **Aeon Keepers** ×14 (lines 12, 15, 49, 55, 61, 63, 69, 80, 81, 84, 100, 108, 132, 148) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: L12, the_reckoning/nephilim_summoning#w45, the_reckoning/nephilim_summoning#w45occ2, the_reckoning/nephilim_summoning#w45occ3, the_reckoning/nephilim_summoning#w45occ5, the_reckoning/nephilim_summoning#w45occ6 …
+- **planetary consciousness** ×7 (lines 12, 47, 59, 61, 67, 90, 104): L12, the_reckoning/nephilim_summoning#w103occ2, the_reckoning/nephilim_summoning#w103occ4, the_reckoning/nephilim_summoning#w103occ5, the_reckoning/nephilim_summoning#w103occ6, the_reckoning/nephilim_summoning#w103occ8 …
+- **consciousness** ×26 (lines 12, 39, 45, 47, 53, 57, 59, 61, 67, 80, 81, 90, 94, 98, 104, 108, 120, 122, 128, 132, 140, 142, 152): L12, the_reckoning/nephilim_summoning#w30occ2, the_reckoning/nephilim_summoning#w30occ3, the_reckoning/nephilim_summoning#w30occ4, the_reckoning/nephilim_summoning#w30occ5, the_reckoning/nephilim_summoning#w30occ6 …
+- **defense** ×2 (lines 12, 23): L12, the_reckoning/nephilim_summoning#w2083
+- **Brajor** ×3 (lines 13, 29, 33) [capitalised mid-sentence]: L13, the_reckoning/nephilim_summoning#w4467, the_reckoning/nephilim_summoning#w4467occ2
+- **presentation: playable-cutscene** ×2 (lines 14, 83): the_reckoning/nephilim_summoning#w2463, the_reckoning/nephilim_summoning#w2463occ2
+- **confession** ×2 (lines 15, 41): the_reckoning/nephilim_summoning#w5044, the_reckoning/nephilim_summoning#w5044occ2
+- **ruins of what had once been the Garden's central valley** ×1 (lines 17): the_reckoning/nephilim_summoning#w1110occ2
+- **faint resonance of the cooperation that had built paradise** ×1 (lines 17): the_reckoning/nephilim_summoning#w1839
+- **cooperation** ×5 (lines 17, 31, 37, 100, 146): the_reckoning/nephilim_summoning#w931, the_reckoning/nephilim_summoning#w931occ2, the_reckoning/nephilim_summoning#w931occ3, the_reckoning/nephilim_summoning#w931occ4, the_reckoning/nephilim_summoning#w931occ5
+- **Tidecallers** ×4 (lines 19, 29, 86, 122) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w2692, the_reckoning/nephilim_summoning#w2692occ2, the_reckoning/nephilim_summoning#w2692occ3, the_reckoning/nephilim_summoning#w2692occ4
+- **jade-green Giant** ×1 (lines 19): the_reckoning/nephilim_summoning#w1384
+- **Korrhan of the Ash Giants** ×1 (lines 19): the_reckoning/nephilim_summoning#w4587
+- **Giants** ×10 (lines 19, 27, 35, 67, 81, 86, 88, 124, 152) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w1378, the_reckoning/nephilim_summoning#w1378occ2, the_reckoning/nephilim_summoning#w1378occ3, the_reckoning/nephilim_summoning#w1378occ4, L81, the_reckoning/nephilim_summoning#w1378occ5 …
+- **burnt-red stone-flesh** ×1 (lines 19): the_reckoning/nephilim_summoning#w1385
+- **stone** ×8 (lines 19, 25, 63, 94, 96, 120, 132): the_reckoning/nephilim_summoning#w340, the_reckoning/nephilim_summoning#w340occ2, the_reckoning/nephilim_summoning#w340occ4, the_reckoning/nephilim_summoning#w340occ5, the_reckoning/nephilim_summoning#w340occ6, the_reckoning/nephilim_summoning#w340occ7 …
+- **Gruulith assault** ×1 (lines 19): the_reckoning/nephilim_summoning#w4465
+- **Saresh limped forward** ×1 (lines 19): the_reckoning/nephilim_summoning#w4829
+- **desert tribes** ×1 (lines 19): the_reckoning/nephilim_summoning#w1508
+- **tribes** ×13 (lines 19, 27, 29, 39, 47, 61, 80, 81, 86, 122, 128, 140): the_reckoning/nephilim_summoning#w4393, the_reckoning/nephilim_summoning#w4393occ2, the_reckoning/nephilim_summoning#w4393occ3, the_reckoning/nephilim_summoning#w4393occ4, the_reckoning/nephilim_summoning#w4393occ5, the_reckoning/nephilim_summoning#w4393occ6 …
+- **Dregan sonic attacks** ×1 (lines 19): the_reckoning/nephilim_summoning#w4701
+- **Subterranean populations** ×3 (lines 19, 27, 126): the_reckoning/nephilim_summoning#w4155, the_reckoning/nephilim_summoning#w4155occ2, the_reckoning/nephilim_summoning#w4155occ5
+- **wounds that spoke of coordinated Anunnaki pressure across all territories** ×1 (lines 19): the_reckoning/nephilim_summoning#w3672
+- **Pazuzu—elder of the Igigi** ×1 (lines 21): the_reckoning/nephilim_summoning#w3236occ2
+- **Igigi** ×5 (lines 21, 39, 80, 81, 88) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w3093, the_reckoning/nephilim_summoning#w3093occ3, L80, L81, the_reckoning/nephilim_summoning#w3093occ4
+- **elongated form** ×1 (lines 21): the_reckoning/nephilim_summoning#w3237
+- **diminished by age** ×1 (lines 21): the_reckoning/nephilim_summoning#w2161
+- **consciousness sharper than ever** ×1 (lines 21): the_reckoning/nephilim_summoning#w30
+- **Ash Giant population** ×1 (lines 23): the_reckoning/nephilim_summoning#w4450occ2
+- **Gruulith** ×1 (lines 23) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w4465occ2
+- **mountains** ×1 (lines 23): the_reckoning/nephilim_summoning#w2184
+- **desert** ×2 (lines 25, 120): the_reckoning/nephilim_summoning#w1508occ2, the_reckoning/nephilim_summoning#w1508occ3
+- **Dregans** ×1 (lines 25) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w4466
+- **glass** ×1 (lines 25): the_reckoning/nephilim_summoning#w1227
+- **reflective prisons** ×1 (lines 25): the_reckoning/nephilim_summoning#w5059
+- **screams** ×1 (lines 25): the_reckoning/nephilim_summoning#w4891
+- **deepest chambers** ×1 (lines 25): the_reckoning/nephilim_summoning#w301
+- **Forest Giants** ×2 (lines 27, 86) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w2444occ2, the_reckoning/nephilim_summoning#w2444occ4
+- **Highland tribes** ×1 (lines 27): the_reckoning/nephilim_summoning#w4023occ2
+- **settlements** ×1 (lines 27): the_reckoning/nephilim_summoning#w4662
+- **hidden strongholds** ×1 (lines 27): the_reckoning/nephilim_summoning#w2715
+- **aquatic allies** ×1 (lines 29): the_reckoning/nephilim_summoning#w515
+- **additional enemies** ×1 (lines 29): the_reckoning/nephilim_summoning#w3663
+- **Mountain Giant** ×1 (lines 31) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w2439occ2
+- **ocean-dwellers** ×1 (lines 31): the_reckoning/nephilim_summoning#w1255
+- **golden ones** ×4 (lines 33, 47, 55, 112): the_reckoning/nephilim_summoning#w3008, the_reckoning/nephilim_summoning#w3008occ2, the_reckoning/nephilim_summoning#w3008occ3, the_reckoning/nephilim_summoning#w3008occ4
+- **ocean attacks** ×1 (lines 33): the_reckoning/nephilim_summoning#w1255occ2
+- **three thousand years** ×3 (lines 35, 39, 140): the_reckoning/nephilim_summoning#w696occ4, the_reckoning/nephilim_summoning#w696occ5, the_reckoning/nephilim_summoning#w696occ7
+- **planted suspicions** ×1 (lines 35): the_reckoning/nephilim_summoning#w3992
+- **bioluminescence** ×1 (lines 37): the_reckoning/nephilim_summoning#w1655
+- **sharp patterns** ×1 (lines 37): the_reckoning/nephilim_summoning#w4707
+- **rising tensions** ×1 (lines 37): the_reckoning/nephilim_summoning#w1124occ2
+- **calculated** ×4 (lines 37, 43, 112, 146): the_reckoning/nephilim_summoning#w748, the_reckoning/nephilim_summoning#w748occ2, the_reckoning/nephilim_summoning#w748occ3, the_reckoning/nephilim_summoning#w748occ4
+- **Igigi elder** ×1 (lines 39): the_reckoning/nephilim_summoning#w3093occ2
+- **mathematical consciousness** ×1 (lines 39): the_reckoning/nephilim_summoning#w590
+- **probabilities** ×2 (lines 39, 130): the_reckoning/nephilim_summoning#w3326, the_reckoning/nephilim_summoning#w3326occ2
+- **millennia of observation** ×1 (lines 39): the_reckoning/nephilim_summoning#w491occ3
+- **weapons** ×6 (lines 39, 47, 55, 63, 114, 126): the_reckoning/nephilim_summoning#w3042, the_reckoning/nephilim_summoning#w3042occ2, the_reckoning/nephilim_summoning#w3042occ3, the_reckoning/nephilim_summoning#w3042occ4, the_reckoning/nephilim_summoning#w3042occ5, the_reckoning/nephilim_summoning#w3042occ6
+- **Thoughts that feel like mine but taste like implanted poison** ×1 (lines 39): the_reckoning/nephilim_summoning#w5080
+- **Forest Giant** ×1 (lines 43) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w2444occ3
+- **fractures** ×2 (lines 43, 144): the_reckoning/nephilim_summoning#w4814, the_reckoning/nephilim_summoning#w4814occ2
+- **persistent** ×1 (lines 43): the_reckoning/nephilim_summoning#w2405
+- **mathematics** ×4 (lines 45, 55, 156, 158): the_reckoning/nephilim_summoning#w2474, the_reckoning/nephilim_summoning#w2474occ2, the_reckoning/nephilim_summoning#w2474occ3, the_reckoning/nephilim_summoning#w2474occ4
+- **stone beneath our feet** ×1 (lines 45): the_reckoning/nephilim_summoning#w340occ3
+- **water that flows through ancient channels** ×1 (lines 45): the_reckoning/nephilim_summoning#w571
+- **Nephoretti** ×4 (lines 45, 49, 53, 110) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w688, the_reckoning/nephilim_summoning#w688occ2, the_reckoning/nephilim_summoning#w688occ3, the_reckoning/nephilim_summoning#w688occ4
+- **techniques** ×2 (lines 45, 86): the_reckoning/nephilim_summoning#w488, the_reckoning/nephilim_summoning#w488occ2
+- **lifetimes** ×1 (lines 45): the_reckoning/nephilim_summoning#w4359
+- **The Aeon Keepers** ×4 (lines 49, 63, 100, 108) [also a Codex name: faction Aeon Keepers]: the_reckoning/nephilim_summoning#w10occ18, the_reckoning/nephilim_summoning#w10occ24, the_reckoning/nephilim_summoning#w10occ31, the_reckoning/nephilim_summoning#w10occ34
+- **Ethereal** ×4 (lines 49, 51, 104, 108) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w11, the_reckoning/nephilim_summoning#w11occ2, the_reckoning/nephilim_summoning#w11occ3, the_reckoning/nephilim_summoning#w11occ4
+- **the Veil** ×3 (lines 51, 61, 81): the_reckoning/nephilim_summoning#w20occ50, the_reckoning/nephilim_summoning#w20occ65, L81
+- **Veil** ×5 (lines 51, 61, 81, 104, 106) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w187, the_reckoning/nephilim_summoning#w187occ2, L81, the_reckoning/nephilim_summoning#w187occ3, the_reckoning/nephilim_summoning#w187occ4
+- **the planetary matrix** ×2 (lines 53, 81): the_reckoning/nephilim_summoning#w20occ54, L81
+- **planetary matrix** ×2 (lines 53, 81): the_reckoning/nephilim_summoning#w103occ3, L81
+- **The golden ones** ×1 (lines 55): the_reckoning/nephilim_summoning#w10occ21
+- **Needle structures** ×1 (lines 57): the_reckoning/nephilim_summoning#w3448
+- **Nephilim protocols** ×1 (lines 57): the_reckoning/nephilim_summoning#w3771
+- **Aeon Keeper architecture** ×1 (lines 57): the_reckoning/nephilim_summoning#w45occ4
+- **Anunnaki conquest** ×1 (lines 57): the_reckoning/nephilim_summoning#w2976occ6
+- **vrill-energy** ×2 (lines 57, 114): the_reckoning/nephilim_summoning#w92, the_reckoning/nephilim_summoning#w92occ2
+- **physical realm** ×2 (lines 57, 104): the_reckoning/nephilim_summoning#w192, the_reckoning/nephilim_summoning#w192occ4
+- **Nephilim** ×8 (lines 59, 81, 82, 110, 114, 118, 134, 138) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w3771occ2, L81, L82, the_reckoning/nephilim_summoning#w3771occ4, the_reckoning/nephilim_summoning#w3771occ5, the_reckoning/nephilim_summoning#w3771occ6 …
+- **communion** ×9 (lines 61, 65, 75, 86, 90, 108, 130, 142, 152): the_reckoning/nephilim_summoning#w248, the_reckoning/nephilim_summoning#w248occ2, L75, the_reckoning/nephilim_summoning#w248occ3, the_reckoning/nephilim_summoning#w248occ4, the_reckoning/nephilim_summoning#w248occ5 …
+- **Torrhen's embedded teachings** ×2 (lines 61, 104): the_reckoning/nephilim_summoning#w5046occ3, the_reckoning/nephilim_summoning#w5046occ7
+- **weapon** ×2 (lines 61, 112): the_reckoning/nephilim_summoning#w3144, the_reckoning/nephilim_summoning#w3144occ2
+- **Year 10,550, Month 1, Day 4** ×1 (lines 73): the_reckoning/nephilim_summoning#w2972occ2
+- **scene 012.2 — the deep communion** ×1 (lines 75): L75
+- **location: Central Valley Ruins / Planetary Consciousness Network** ×1 (lines 78): L78
+- **time: year 10,550, month 1, day 4** ×1 (lines 79): L79
+- **participants: Torhh, Korrhan, Saresh, Giant tribes, Pazuzu, allied Igigi, Torrhen (embedded consciousness), Aeon Keepers (consciousness contact)** ×1 (lines 80): L80
+- **The Giant tribes and allied Igigi** ×1 (lines 81): L81
+- **Torrhen's embedded awareness** ×1 (lines 81): L81
+- **Nephilim summoning protocol** ×2 (lines 81, 84): L81, the_reckoning/nephilim_summoning#w3771occ3
+- **elemental convergence conditions** ×2 (lines 81, 84): L81, the_reckoning/nephilim_summoning#w602
+- **ritual** ×9 (lines 81, 118, 134, 138, 140, 142, 144, 148, 154): L81, the_reckoning/nephilim_summoning#w4089, the_reckoning/nephilim_summoning#w4089occ3, the_reckoning/nephilim_summoning#w4089occ4, the_reckoning/nephilim_summoning#w4089occ5, the_reckoning/nephilim_summoning#w4089occ6 …
+- **council of desperation** ×1 (lines 82): L82
+- **chapter 014** ×1 (lines 82): L82
+- **cutscene purpose: The Deep Communion** ×1 (lines 84): the_reckoning/nephilim_summoning#w2827occ4
+- **Torrhen and the Aeon Keepers** ×1 (lines 84): the_reckoning/nephilim_summoning#w5046occ4
+- **consciousness-touches** ×1 (lines 86): the_reckoning/nephilim_summoning#w30occ10
+- **planetary awareness** ×1 (lines 86): the_reckoning/nephilim_summoning#w103occ7
+- **Mountain Giants** ×2 (lines 86, 124) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w2439occ3, the_reckoning/nephilim_summoning#w2439occ4
+- **meditation** ×2 (lines 86, 152): the_reckoning/nephilim_summoning#w2449, the_reckoning/nephilim_summoning#w2449occ2
+- **Desert populations** ×1 (lines 86): the_reckoning/nephilim_summoning#w2441
+- **Subterranean tribes** ×1 (lines 86): the_reckoning/nephilim_summoning#w4155occ4
+- **deep-earth minerals** ×1 (lines 86): the_reckoning/nephilim_summoning#w494occ3
+- **collective** ×6 (lines 86, 88, 90, 98, 110, 112): the_reckoning/nephilim_summoning#w405, the_reckoning/nephilim_summoning#w405occ2, the_reckoning/nephilim_summoning#w405occ3, the_reckoning/nephilim_summoning#w405occ4, the_reckoning/nephilim_summoning#w405occ5, the_reckoning/nephilim_summoning#w405occ6
+- **consciousness-crafting** ×1 (lines 88): the_reckoning/nephilim_summoning#w30occ11
+- **mathematical precision** ×1 (lines 88): the_reckoning/nephilim_summoning#w590occ3
+- **Individual consciousness** ×1 (lines 90): the_reckoning/nephilim_summoning#w5126
+- **personal identity** ×1 (lines 90): the_reckoning/nephilim_summoning#w2107
+- **tapestry** ×1 (lines 90): the_reckoning/nephilim_summoning#w5128
+- **entire Giant species** ×1 (lines 90): the_reckoning/nephilim_summoning#w381
+- **water** ×3 (lines 94, 96, 122): the_reckoning/nephilim_summoning#w571occ2, the_reckoning/nephilim_summoning#w571occ3, the_reckoning/nephilim_summoning#w571occ4
+- **Deep Tongue** ×1 (lines 94) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w4156occ2
+- **quantum structures** ×1 (lines 94): the_reckoning/nephilim_summoning#w150
+- **patterns in stone** ×1 (lines 96): the_reckoning/nephilim_summoning#w97occ2
+- **currents in water** ×1 (lines 96): the_reckoning/nephilim_summoning#w93
+- **frequencies in air** ×1 (lines 96): the_reckoning/nephilim_summoning#w113
+- **channel** ×1 (lines 104): the_reckoning/nephilim_summoning#w3502
+- **light/dark balance** ×1 (lines 114): the_reckoning/nephilim_summoning#w1136
+- **Heat** ×1 (lines 120): the_reckoning/nephilim_summoning#w5150
+- **Cold** ×1 (lines 122): the_reckoning/nephilim_summoning#w5153
+- **Atmospheric pressure** ×1 (lines 124): the_reckoning/nephilim_summoning#w171
+- **Gravitational flux** ×1 (lines 126): the_reckoning/nephilim_summoning#w5156
+- **ritual space** ×1 (lines 128): the_reckoning/nephilim_summoning#w4089occ2
+- **Third Coming** ×1 (lines 138) [capitalised mid-sentence]: the_reckoning/nephilim_summoning#w5172
+- **collective consciousness** ×1 (lines 140): the_reckoning/nephilim_summoning#w405occ7
+- **solar cycles** ×1 (lines 148): the_reckoning/nephilim_summoning#w3083
+- **elemental forces** ×1 (lines 148): the_reckoning/nephilim_summoning#w602occ3
+- **bonds** ×2 (lines 148, 150): the_reckoning/nephilim_summoning#w2533, the_reckoning/nephilim_summoning#w2533occ2
+- **individual awareness** ×1 (lines 152): the_reckoning/nephilim_summoning#w1336occ3
+
+## Not found in the cited line (kept for review)
+
+- L17: scars of millennia of occupation
+- L19: fragmented body
+- L19: Forest populations
+- L19: Mountain populations
+- L19: Highland populations
+- L31: ocean attacks
+- L39: whispers
+- L39: suspicions
+- L39: Queen
+- L39: First Coming
+- L45: planetary consciousness
+- L65: Anunnaki forces
+- L69: Anunnaki
+- L71: 
+- L81: manifest-either-way condition
+- L81: alliance-survival requirement
+- L92: planetary consciousness
+- L94: Torrhen
+- L134: Anunnaki

@@ -1,0 +1,1401 @@
+---
+chapter_number: '024'
+chapter: the_nameless_one/the_first_spark
+index_kind: objects
+source: book_05_the_nameless_one/024_the_first_spark.md
+source_sha256: 40968861ef6d535744aa5bed0abfe7d8ea783228390bb601c413f49fbe227037
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_nameless_one/the_first_spark
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene** ×22 (lines 4, 6, 139, 142, 250, 352, 355, 433, 436, 526, 529, 643, 646, 748, 751, 861, 863, 865, 992, 995, 1112): L4, L6, the_nameless_one/the_first_spark#w6124, the_nameless_one/the_first_spark#w6124occ2, the_nameless_one/the_first_spark#w6124occ3, the_nameless_one/the_first_spark#w6124occ4 …
+- **awakening** ×5 (lines 4, 35, 67, 496, 1260): L4, the_nameless_one/the_first_spark#w6039, the_nameless_one/the_first_spark#w6039occ2, the_nameless_one/the_first_spark#w6039occ3, the_nameless_one/the_first_spark#w6039occ4
+- **chamber** ×24 (lines 4, 10, 27, 35, 51, 53, 77, 81, 95, 99, 107, 173, 361, 444, 496, 543, 547, 652, 666, 678, 712, 759): L4, the_nameless_one/the_first_spark#w2662, the_nameless_one/the_first_spark#w2662occ2, the_nameless_one/the_first_spark#w2662occ4, the_nameless_one/the_first_spark#w2662occ5, the_nameless_one/the_first_spark#w2662occ6 …
+- **meta** ×11 (lines 6, 137, 245, 350, 431, 524, 641, 746, 863, 990, 1107): L6, L137, L245, L350, L431, L524 …
+- **location** ×4 (lines 7, 747, 864, 1027): the_nameless_one/the_first_spark#w5048, the_nameless_one/the_first_spark#w5048occ8, the_nameless_one/the_first_spark#w5048occ9, the_nameless_one/the_first_spark#w5048occ11
+- **Anunnaki** ×79 (lines 7, 8, 9, 51, 69, 77, 79, 123, 138, 189, 201, 282, 351, 353, 354, 357, 359, 361, 365, 367, 369, 373, 381, 385, 389, 405, 415, 478, 527, 528, 549, 553, 557, 563, 567, 569, 599, 603, 621, 629, 642, 644, 645, 648, 652, 658, 662, 672, 676, 678, 686, 690, 692, 696, 712, 750, 777, 797, 817, 993, 994, 997, 1027, 1035, 1037, 1039, 1049, 1051, 1055, 1063, 1067, 1081, 1097, 1111, 1232, 1248, 1262) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_nameless_one/the_first_spark#w2976, the_nameless_one/the_first_spark#w2976occ2, the_nameless_one/the_first_spark#w2976occ3, the_nameless_one/the_first_spark#w2976occ4, the_nameless_one/the_first_spark#w2976occ5, the_nameless_one/the_first_spark#w2976occ6 …
+- **time** ×22 (lines 8, 109, 193, 231, 484, 496, 504, 526, 547, 748, 805, 823, 865, 974, 1017, 1033, 1035, 1069, 1118, 1198, 1206, 1220) [variant of Time]: the_nameless_one/the_first_spark#w328, the_nameless_one/the_first_spark#w328occ2, the_nameless_one/the_first_spark#w328occ4, the_nameless_one/the_first_spark#w328occ5, the_nameless_one/the_first_spark#w328occ9, the_nameless_one/the_first_spark#w328occ10 …
+- **year** ×10 (lines 8, 139, 247, 352, 433, 526, 643, 865, 992, 1109) [variant of Year]: the_nameless_one/the_first_spark#w2461, the_nameless_one/the_first_spark#w2461occ2, the_nameless_one/the_first_spark#w2461occ3, the_nameless_one/the_first_spark#w2461occ4, the_nameless_one/the_first_spark#w2461occ5, the_nameless_one/the_first_spark#w2461occ6 …
+- **17,503** ×21 (lines 8, 133, 139, 241, 247, 346, 352, 427, 433, 520, 526, 637, 643, 742, 748, 859, 865, 986, 992, 1103, 1109) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w3807, the_nameless_one/the_first_spark#w3807occ2, the_nameless_one/the_first_spark#w3807occ3, the_nameless_one/the_first_spark#w3807occ4, the_nameless_one/the_first_spark#w3807occ5, the_nameless_one/the_first_spark#w3807occ6 …
+- **The Nameless One** ×81 (lines 9, 10, 25, 39, 49, 55, 63, 69, 79, 89, 109, 140, 151, 157, 169, 197, 209, 223, 231, 248, 260, 264, 290, 312, 322, 434, 448, 460, 482, 486, 500, 527, 535, 557, 573, 585, 589, 607, 644, 660, 706, 716, 734, 749, 750, 765, 769, 781, 797, 803, 815, 821, 835, 849, 866, 882, 892, 906, 920, 934, 942, 948, 993, 1001, 1015, 1027, 1065, 1087, 1110, 1120, 1124, 1130, 1140, 1162, 1174, 1182, 1194, 1210, 1222, 1254) [capitalised mid-sentence, variant of the Nameless One]: the_nameless_one/the_first_spark#w10, the_nameless_one/the_first_spark#w10occ2, the_nameless_one/the_first_spark#w10occ5, the_nameless_one/the_first_spark#w10occ13, the_nameless_one/the_first_spark#w10occ18, the_nameless_one/the_first_spark#w10occ22 …
+- **Nameless One** ×150 (lines 9, 10, 25, 29, 39, 49, 55, 63, 69, 79, 87, 89, 109, 113, 119, 140, 141, 151, 157, 169, 177, 183, 197, 209, 215, 223, 229, 231, 248, 249, 260, 264, 268, 276, 284, 290, 298, 304, 312, 322, 324, 334, 336, 342, 363, 371, 403, 411, 434, 435, 442, 456, 460, 462, 466, 482, 486, 488, 490, 500, 514, 527, 528, 535, 557, 561, 563, 573, 585, 589, 607, 625, 644, 660, 700, 706, 716, 722, 724, 734, 749, 750, 763, 765, 767, 769, 771, 781, 789, 797, 803, 805, 815, 821, 835, 849, 866, 874, 880, 882, 892, 900, 906, 916, 920, 924, 932, 934, 936, 938, 942, 948, 954, 976, 993, 1001, 1005, 1007, 1015, 1027, 1035, 1057, 1065, 1071, 1073, 1087, 1110, 1111, 1120, 1124, 1130, 1140, 1146, 1150, 1156, 1162, 1174, 1182, 1194, 1202, 1210, 1222, 1228, 1238, 1242, 1254) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w6821, the_nameless_one/the_first_spark#w6821occ3, the_nameless_one/the_first_spark#w6821occ4, the_nameless_one/the_first_spark#w6821occ5, the_nameless_one/the_first_spark#w6821occ7, the_nameless_one/the_first_spark#w6821occ8 …
+- **Geralt** ×14 (lines 9, 11, 13, 35, 237, 252, 354, 357, 438, 531, 753, 867, 870, 1114) [capitalised mid-sentence, also a Codex name: character Geralt]: the_nameless_one/the_first_spark#w6822, the_nameless_one/the_first_spark#w6822occ2, the_nameless_one/the_first_spark#w6822occ3, the_nameless_one/the_first_spark#w6822occ4, the_nameless_one/the_first_spark#w6822occ5, the_nameless_one/the_first_spark#w6822occ6 …
+- **Nameless Ones** ×15 (lines 9, 35, 79, 101, 107, 140, 144, 153, 183, 191, 201, 262, 294, 328, 387) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w6821occ2, the_nameless_one/the_first_spark#w6821occ6, the_nameless_one/the_first_spark#w6821occ13, the_nameless_one/the_first_spark#w6821occ16, the_nameless_one/the_first_spark#w6821occ17, the_nameless_one/the_first_spark#w6821occ22 …
+- **Reptilian** ×50 (lines 9, 97, 113, 115, 140, 179, 231, 248, 270, 272, 306, 310, 644, 645, 650, 658, 662, 668, 672, 674, 676, 688, 690, 694, 698, 700, 706, 749, 750, 753, 759, 767, 769, 775, 779, 783, 787, 795, 803, 805, 807, 821, 827, 839, 849, 1110, 1111, 1202, 1206) [capitalised mid-sentence, variant of reptilian]: the_nameless_one/the_first_spark#w3095, the_nameless_one/the_first_spark#w3095occ2, the_nameless_one/the_first_spark#w3095occ3, the_nameless_one/the_first_spark#w3095occ4, the_nameless_one/the_first_spark#w3095occ5, the_nameless_one/the_first_spark#w3095occ7 …
+- **Overseers** ×28 (lines 9, 97, 140, 223, 320, 328, 336, 397, 535, 559, 658, 666, 696, 710, 716, 815, 866, 878, 886, 952, 1005, 1011, 1033, 1051, 1079, 1136, 1148) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w6825, the_nameless_one/the_first_spark#w6825occ2, the_nameless_one/the_first_spark#w6825occ3, the_nameless_one/the_first_spark#w6825occ4, the_nameless_one/the_first_spark#w6825occ5, the_nameless_one/the_first_spark#w6825occ6 …
+- **cold** ×16 (lines 10, 19, 37, 47, 53, 59, 63, 357, 460, 557, 682, 759, 775, 956, 1067, 1128): the_nameless_one/the_first_spark#w2268, the_nameless_one/the_first_spark#w2268occ2, the_nameless_one/the_first_spark#w2268occ5, the_nameless_one/the_first_spark#w2268occ6, the_nameless_one/the_first_spark#w2268occ7, the_nameless_one/the_first_spark#w2268occ8 …
+- **chains** ×33 (lines 10, 29, 31, 47, 55, 63, 99, 107, 113, 153, 181, 219, 328, 336, 417, 472, 480, 484, 496, 508, 516, 609, 629, 688, 700, 706, 722, 767, 789, 843, 1148, 1232, 1240) [variant of Chains]: the_nameless_one/the_first_spark#w427, the_nameless_one/the_first_spark#w427occ2, the_nameless_one/the_first_spark#w427occ3, the_nameless_one/the_first_spark#w427occ4, the_nameless_one/the_first_spark#w427occ5, the_nameless_one/the_first_spark#w427occ6 …
+- **the first** ×20 (lines 10, 21, 31, 93, 109, 231, 243, 247, 367, 395, 464, 496, 498, 547, 753, 805, 1035, 1256, 1268): the_nameless_one/the_first_spark#w20occ2, the_nameless_one/the_first_spark#w20occ6, the_nameless_one/the_first_spark#w20occ23, the_nameless_one/the_first_spark#w20occ75, the_nameless_one/the_first_spark#w20occ93, the_nameless_one/the_first_spark#w20occ171 …
+- **spark** ×54 (lines 10, 13, 61, 65, 69, 93, 111, 173, 177, 185, 203, 211, 229, 235, 264, 280, 298, 302, 314, 413, 452, 460, 464, 480, 484, 504, 514, 537, 609, 627, 660, 702, 718, 728, 763, 781, 819, 841, 853, 884, 908, 928, 956, 964, 976, 1047, 1059, 1067, 1075, 1128, 1148, 1240, 1260, 1268): the_nameless_one/the_first_spark#w4623occ2, the_nameless_one/the_first_spark#w4623occ3, the_nameless_one/the_first_spark#w4623occ4, the_nameless_one/the_first_spark#w4623occ5, the_nameless_one/the_first_spark#w4623occ6, the_nameless_one/the_first_spark#w4623occ7 …
+- **defiance** ×11 (lines 10, 13, 67, 209, 243, 357, 480, 936, 964, 1260): the_nameless_one/the_first_spark#w5276, the_nameless_one/the_first_spark#w5276occ2, the_nameless_one/the_first_spark#w5276occ3, the_nameless_one/the_first_spark#w5276occ4, L243, the_nameless_one/the_first_spark#w5276occ5 …
+- **the mines** ×18 (lines 10, 129, 146, 383, 474, 535, 664, 867, 874, 876, 916, 922, 952, 1001, 1085, 1095, 1248) [variant of The mines]: the_nameless_one/the_first_spark#w20occ3, the_nameless_one/the_first_spark#w20occ105, the_nameless_one/the_first_spark#w20occ111, the_nameless_one/the_first_spark#w20occ265, the_nameless_one/the_first_spark#w20occ326, the_nameless_one/the_first_spark#w20occ354 …
+- **mines** ×23 (lines 10, 81, 93, 129, 135, 146, 383, 474, 535, 664, 714, 867, 874, 876, 916, 922, 952, 1001, 1011, 1085, 1095, 1248): the_nameless_one/the_first_spark#w6830, the_nameless_one/the_first_spark#w6830occ2, the_nameless_one/the_first_spark#w6830occ3, the_nameless_one/the_first_spark#w6830occ4, L135, the_nameless_one/the_first_spark#w6830occ5 …
+- **story** ×4 (lines 11, 506, 508, 1264): the_nameless_one/the_first_spark#w1966, the_nameless_one/the_first_spark#w1966occ2, the_nameless_one/the_first_spark#w1966occ3, the_nameless_one/the_first_spark#w1966occ4
+- **presentation: cutscene** ×9 (lines 12, 251, 356, 437, 530, 647, 752, 996, 1113): the_nameless_one/the_first_spark#w2463, the_nameless_one/the_first_spark#w2463occ3, the_nameless_one/the_first_spark#w2463occ4, the_nameless_one/the_first_spark#w2463occ5, the_nameless_one/the_first_spark#w2463occ6, the_nameless_one/the_first_spark#w2463occ7 …
+- **purpose** ×21 (lines 13, 51, 91, 99, 144, 157, 252, 357, 438, 531, 648, 662, 753, 870, 894, 997, 1021, 1114, 1154, 1180, 1184): the_nameless_one/the_first_spark#w292, the_nameless_one/the_first_spark#w292occ2, the_nameless_one/the_first_spark#w292occ3, the_nameless_one/the_first_spark#w292occ4, the_nameless_one/the_first_spark#w292occ5, the_nameless_one/the_first_spark#w292occ6 …
+- **air** ×13 (lines 21, 27, 31, 115, 217, 221, 249, 286, 306, 656, 672, 678, 876) [variant of Air]: the_nameless_one/the_first_spark#w1245, the_nameless_one/the_first_spark#w1245occ2, the_nameless_one/the_first_spark#w1245occ3, the_nameless_one/the_first_spark#w1245occ4, the_nameless_one/the_first_spark#w1245occ5, the_nameless_one/the_first_spark#w1245occ6 …
+- **shock** ×4 (lines 21, 706, 759, 1222): the_nameless_one/the_first_spark#w482, the_nameless_one/the_first_spark#w482occ2, the_nameless_one/the_first_spark#w482occ3, the_nameless_one/the_first_spark#w482occ4
+- **cold that pressed into bones** ×1 (lines 21): the_nameless_one/the_first_spark#w2268occ3
+- **bones that had never known warmth** ×1 (lines 21): the_nameless_one/the_first_spark#w3286
+- **warmth** ×8 (lines 21, 53, 63, 97, 460, 498, 607, 1122): the_nameless_one/the_first_spark#w1744, the_nameless_one/the_first_spark#w1744occ2, the_nameless_one/the_first_spark#w1744occ3, the_nameless_one/the_first_spark#w1744occ4, the_nameless_one/the_first_spark#w1744occ5, the_nameless_one/the_first_spark#w1744occ6 …
+- **cold that seeped through flesh still wet from creation** ×1 (lines 21): the_nameless_one/the_first_spark#w2268occ4
+- **consciousness** ×37 (lines 21, 63, 77, 87, 157, 173, 221, 264, 276, 371, 391, 407, 470, 478, 480, 488, 571, 589, 593, 672, 789, 900, 910, 980, 1041, 1045, 1095, 1111, 1124, 1178, 1184, 1194, 1206, 1216, 1236, 1242, 1262): the_nameless_one/the_first_spark#w30, the_nameless_one/the_first_spark#w30occ2, the_nameless_one/the_first_spark#w30occ3, the_nameless_one/the_first_spark#w30occ4, the_nameless_one/the_first_spark#w30occ5, the_nameless_one/the_first_spark#w30occ6 …
+- **language** ×14 (lines 21, 101, 165, 411, 478, 553, 571, 682, 777, 807, 912, 1027, 1037): the_nameless_one/the_first_spark#w645, the_nameless_one/the_first_spark#w645occ2, the_nameless_one/the_first_spark#w645occ3, the_nameless_one/the_first_spark#w645occ4, the_nameless_one/the_first_spark#w645occ5, the_nameless_one/the_first_spark#w645occ6 …
+- **awareness** ×17 (lines 23, 43, 87, 165, 290, 387, 403, 571, 710, 757, 775, 821, 910, 928, 1124, 1154, 1238): the_nameless_one/the_first_spark#w83, the_nameless_one/the_first_spark#w83occ2, the_nameless_one/the_first_spark#w83occ3, the_nameless_one/the_first_spark#w83occ4, the_nameless_one/the_first_spark#w83occ5, the_nameless_one/the_first_spark#w83occ6 …
+- **thought** ×18 (lines 23, 93, 165, 177, 201, 276, 324, 450, 452, 466, 478, 736, 815, 1069, 1089, 1174, 1196, 1212) [variant of Thought]: the_nameless_one/the_first_spark#w23, the_nameless_one/the_first_spark#w23occ2, the_nameless_one/the_first_spark#w23occ3, the_nameless_one/the_first_spark#w23occ4, the_nameless_one/the_first_spark#w23occ5, the_nameless_one/the_first_spark#w23occ6 …
+- **neural pathways** ×6 (lines 23, 109, 282, 312, 1111, 1194): the_nameless_one/the_first_spark#w1037, the_nameless_one/the_first_spark#w1037occ2, the_nameless_one/the_first_spark#w1037occ3, the_nameless_one/the_first_spark#w1037occ4, the_nameless_one/the_first_spark#w1037occ5, the_nameless_one/the_first_spark#w1037occ7
+- **pathways** ×10 (lines 23, 31, 109, 282, 312, 367, 1111, 1194, 1220, 1246): the_nameless_one/the_first_spark#w122, the_nameless_one/the_first_spark#w122occ2, the_nameless_one/the_first_spark#w122occ3, the_nameless_one/the_first_spark#w122occ4, the_nameless_one/the_first_spark#w122occ5, the_nameless_one/the_first_spark#w122occ6 …
+- **Stone** ×1 (lines 23) [variant of stone]: the_nameless_one/the_first_spark#w2395
+- **skin** ×18 (lines 23, 37, 39, 53, 151, 193, 219, 221, 448, 553, 563, 587, 607, 688, 724, 789, 1182, 1232): the_nameless_one/the_first_spark#w1045, the_nameless_one/the_first_spark#w1045occ2, the_nameless_one/the_first_spark#w1045occ3, the_nameless_one/the_first_spark#w1045occ4, the_nameless_one/the_first_spark#w1045occ5, the_nameless_one/the_first_spark#w1045occ6 …
+- **Chains** ×2 (lines 23, 37) [variant of chains]: the_nameless_one/the_first_spark#w6841, the_nameless_one/the_first_spark#w6841occ2
+- **hummed** ×4 (lines 23, 37, 472, 904): the_nameless_one/the_first_spark#w2680, the_nameless_one/the_first_spark#w2680occ2, the_nameless_one/the_first_spark#w2680occ3, the_nameless_one/the_first_spark#w2680occ4
+- **shackles** ×7 (lines 23, 37, 119, 690, 694, 700, 759): the_nameless_one/the_first_spark#w6842, the_nameless_one/the_first_spark#w6842occ2, the_nameless_one/the_first_spark#w6842occ3, the_nameless_one/the_first_spark#w6842occ4, the_nameless_one/the_first_spark#w6842occ5, the_nameless_one/the_first_spark#w6842occ6 …
+- **ankles that had never taken a step** ×1 (lines 23): the_nameless_one/the_first_spark#w6844
+- **Air** ×2 (lines 23, 31) [variant of air]: the_nameless_one/the_first_spark#w6845, the_nameless_one/the_first_spark#w6845occ2
+- **nerve endings** ×1 (lines 23): the_nameless_one/the_first_spark#w6846
+- **scents of mineral dust** ×1 (lines 23): the_nameless_one/the_first_spark#w3309
+- **dust** ×4 (lines 23, 221, 549, 952): the_nameless_one/the_first_spark#w2508, the_nameless_one/the_first_spark#w2508occ3, the_nameless_one/the_first_spark#w2508occ4, the_nameless_one/the_first_spark#w2508occ5
+- **ancient rock** ×1 (lines 23): the_nameless_one/the_first_spark#w821
+- **rock** ×4 (lines 23, 193, 219, 779): the_nameless_one/the_first_spark#w632, the_nameless_one/the_first_spark#w632occ2, the_nameless_one/the_first_spark#w632occ3, the_nameless_one/the_first_spark#w632occ5
+- **something** ×70 (lines 23, 53, 59, 87, 91, 109, 115, 151, 167, 169, 183, 211, 227, 237, 316, 322, 328, 330, 391, 413, 421, 452, 458, 460, 466, 472, 478, 496, 498, 504, 514, 547, 557, 559, 561, 601, 613, 686, 702, 708, 716, 722, 757, 775, 783, 815, 839, 922, 950, 966, 1003, 1011, 1065, 1079, 1138, 1142, 1152, 1162, 1178, 1206, 1240, 1248, 1254, 1258, 1260) [variant of Something]: the_nameless_one/the_first_spark#w128, the_nameless_one/the_first_spark#w128occ3, the_nameless_one/the_first_spark#w128occ4, the_nameless_one/the_first_spark#w128occ6, the_nameless_one/the_first_spark#w128occ7, the_nameless_one/the_first_spark#w128occ8 …
+- **something organic and sour** ×1 (lines 23): the_nameless_one/the_first_spark#w128occ2
+- **fear** ×13 (lines 23, 59, 221, 288, 322, 342, 718, 761, 920, 1049, 1067, 1075) [variant of Fear]: the_nameless_one/the_first_spark#w1397, the_nameless_one/the_first_spark#w1397occ2, the_nameless_one/the_first_spark#w1397occ3, the_nameless_one/the_first_spark#w1397occ4, the_nameless_one/the_first_spark#w1397occ5, the_nameless_one/the_first_spark#w1397occ6 …
+- **opened** ×9 (lines 25, 101, 217, 482, 694, 777, 805, 896, 1130): the_nameless_one/the_first_spark#w1407, the_nameless_one/the_first_spark#w1407occ2, the_nameless_one/the_first_spark#w1407occ3, the_nameless_one/the_first_spark#w1407occ4, the_nameless_one/the_first_spark#w1407occ5, the_nameless_one/the_first_spark#w1407occ6 …
+- **eyes that had never blinked** ×1 (lines 25): the_nameless_one/the_first_spark#w1180
+- **Light** ×3 (lines 27, 95, 686) [variant of light]: the_nameless_one/the_first_spark#w6849, the_nameless_one/the_first_spark#w6849occ2, the_nameless_one/the_first_spark#w6849occ3
+- **cracks in a vast, vaulted ceiling** ×1 (lines 27): the_nameless_one/the_first_spark#w629
+- **ceiling** ×5 (lines 27, 444, 446, 482, 545): the_nameless_one/the_first_spark#w4928, the_nameless_one/the_first_spark#w4928occ2, the_nameless_one/the_first_spark#w4928occ3, the_nameless_one/the_first_spark#w4928occ4, the_nameless_one/the_first_spark#w4928occ5
+- **weak, filtered illumination** ×2 (lines 27, 543): the_nameless_one/the_first_spark#w6147, the_nameless_one/the_first_spark#w6147occ7
+- **illumination** ×5 (lines 27, 217, 543, 686, 876): the_nameless_one/the_first_spark#w5909, the_nameless_one/the_first_spark#w5909occ2, the_nameless_one/the_first_spark#w5909occ3, the_nameless_one/the_first_spark#w5909occ4, the_nameless_one/the_first_spark#w5909occ5
+- **oppressive darkness** ×2 (lines 27, 444): the_nameless_one/the_first_spark#w6853, the_nameless_one/the_first_spark#w6853occ2
+- **darkness of the chamber** ×1 (lines 27): the_nameless_one/the_first_spark#w1694
+- **the chamber** ×15 (lines 27, 51, 53, 77, 81, 95, 107, 361, 547, 678, 712, 759): the_nameless_one/the_first_spark#w20occ9, the_nameless_one/the_first_spark#w20occ12, the_nameless_one/the_first_spark#w20occ39, the_nameless_one/the_first_spark#w20occ43, the_nameless_one/the_first_spark#w20occ61, the_nameless_one/the_first_spark#w20occ69 …
+- **Motes of dust** ×1 (lines 27): the_nameless_one/the_first_spark#w6854
+- **dust danced in the pale beams** ×1 (lines 27): the_nameless_one/the_first_spark#w2508occ2
+- **pale beams** ×1 (lines 27): the_nameless_one/the_first_spark#w4951
+- **space** ×15 (lines 27, 189, 306, 361, 547, 559, 658, 759, 1015, 1017, 1071, 1194, 1210, 1260): the_nameless_one/the_first_spark#w190, the_nameless_one/the_first_spark#w190occ2, the_nameless_one/the_first_spark#w190occ3, the_nameless_one/the_first_spark#w190occ4, the_nameless_one/the_first_spark#w190occ5, the_nameless_one/the_first_spark#w190occ6 …
+- **blackened stone** ×1 (lines 27): the_nameless_one/the_first_spark#w6858
+- **stone** ×39 (lines 27, 29, 31, 47, 95, 101, 129, 153, 193, 217, 219, 260, 268, 310, 442, 444, 486, 561, 654, 658, 666, 678, 690, 700, 714, 722, 734, 779, 837, 974, 1011, 1053, 1118, 1194, 1210, 1250) [variant of Stone]: the_nameless_one/the_first_spark#w340, the_nameless_one/the_first_spark#w340occ2, the_nameless_one/the_first_spark#w340occ3, the_nameless_one/the_first_spark#w340occ4, the_nameless_one/the_first_spark#w340occ5, the_nameless_one/the_first_spark#w340occ6 …
+- **walls sweating the accumulated moisture of millennia** ×1 (lines 27): the_nameless_one/the_first_spark#w1114
+- **heavy** ×3 (lines 27, 113, 496): the_nameless_one/the_first_spark#w4146, the_nameless_one/the_first_spark#w4146occ2, the_nameless_one/the_first_spark#w4146occ3
+- **thick** ×2 (lines 27, 221): the_nameless_one/the_first_spark#w6862, the_nameless_one/the_first_spark#w6862occ3
+- **chamber breathed with slow, ponderous rhythm** ×1 (lines 27): the_nameless_one/the_first_spark#w2662occ3
+- **rhythm** ×9 (lines 27, 153, 472, 654, 658, 714, 837, 1118, 1250): the_nameless_one/the_first_spark#w2060, the_nameless_one/the_first_spark#w2060occ2, the_nameless_one/the_first_spark#w2060occ3, the_nameless_one/the_first_spark#w2060occ4, the_nameless_one/the_first_spark#w2060occ5, the_nameless_one/the_first_spark#w2060occ6 …
+- **it** ×118 (lines 29, 43, 59, 63, 95, 101, 117, 119, 127, 155, 169, 175, 177, 181, 217, 223, 227, 266, 302, 308, 310, 314, 336, 361, 379, 383, 387, 389, 397, 407, 444, 464, 482, 490, 492, 547, 563, 565, 589, 613, 617, 621, 629, 658, 664, 674, 676, 698, 704, 706, 716, 736, 757, 761, 767, 773, 777, 785, 795, 799, 827, 829, 835, 841, 843, 849, 894, 910, 932, 936, 940, 954, 966, 1017, 1029, 1031, 1071, 1083, 1118, 1120, 1128, 1130, 1134, 1146, 1154, 1156, 1160, 1162, 1164, 1166, 1176, 1184, 1194, 1196, 1224, 1240) [variant of It]: the_nameless_one/the_first_spark#w281, the_nameless_one/the_first_spark#w281occ2, the_nameless_one/the_first_spark#w281occ3, the_nameless_one/the_first_spark#w281occ4, the_nameless_one/the_first_spark#w281occ5, the_nameless_one/the_first_spark#w281occ6 …
+- **pulse** ×1 (lines 29): the_nameless_one/the_first_spark#w1838
+- **floor** ×9 (lines 29, 35, 37, 95, 444, 446, 779, 789, 805): the_nameless_one/the_first_spark#w3710, the_nameless_one/the_first_spark#w3710occ2, the_nameless_one/the_first_spark#w3710occ3, the_nameless_one/the_first_spark#w3710occ4, the_nameless_one/the_first_spark#w3710occ5, the_nameless_one/the_first_spark#w3710occ6 …
+- **thing** ×7 (lines 29, 215, 342, 1148, 1184, 1194, 1218): the_nameless_one/the_first_spark#w1271, the_nameless_one/the_first_spark#w1271occ2, the_nameless_one/the_first_spark#w1271occ3, the_nameless_one/the_first_spark#w1271occ4, the_nameless_one/the_first_spark#w1271occ5, the_nameless_one/the_first_spark#w1271occ6 …
+- **world** ×5 (lines 29, 577, 793, 849, 972): the_nameless_one/the_first_spark#w510, the_nameless_one/the_first_spark#w510occ2, the_nameless_one/the_first_spark#w510occ3, the_nameless_one/the_first_spark#w510occ4, the_nameless_one/the_first_spark#w510occ5
+- **thrust** ×2 (lines 29, 890): the_nameless_one/the_first_spark#w6867, the_nameless_one/the_first_spark#w6867occ2
+- **warning** ×5 (lines 29, 660, 1011, 1128, 1148): the_nameless_one/the_first_spark#w1410, the_nameless_one/the_first_spark#w1410occ2, the_nameless_one/the_first_spark#w1410occ3, the_nameless_one/the_first_spark#w1410occ4, the_nameless_one/the_first_spark#w1410occ5
+- **walls** ×11 (lines 29, 153, 157, 219, 361, 367, 409, 510, 878, 1130): the_nameless_one/the_first_spark#w1114occ2, the_nameless_one/the_first_spark#w1114occ3, the_nameless_one/the_first_spark#w1114occ4, the_nameless_one/the_first_spark#w1114occ5, the_nameless_one/the_first_spark#w1114occ6, the_nameless_one/the_first_spark#w1114occ7 …
+- **the Nameless One** ×67 (lines 29, 87, 113, 119, 141, 177, 183, 215, 229, 231, 249, 268, 276, 298, 324, 334, 336, 342, 363, 371, 403, 411, 435, 442, 456, 462, 466, 488, 490, 514, 528, 561, 563, 625, 700, 722, 724, 763, 765, 767, 771, 789, 805, 874, 880, 900, 916, 924, 932, 936, 938, 954, 976, 1005, 1007, 1035, 1057, 1071, 1073, 1111, 1150, 1156, 1202, 1228, 1238, 1242) [variant of The Nameless One]: the_nameless_one/the_first_spark#w20occ20, the_nameless_one/the_first_spark#w20occ72, the_nameless_one/the_first_spark#w20occ96, the_nameless_one/the_first_spark#w20occ99, the_nameless_one/the_first_spark#w20occ106, the_nameless_one/the_first_spark#w20occ124 …
+- **knowledge** ×12 (lines 29, 51, 63, 237, 391, 478, 627, 801, 900, 1001, 1095, 1128): the_nameless_one/the_first_spark#w270, the_nameless_one/the_first_spark#w270occ2, the_nameless_one/the_first_spark#w270occ3, the_nameless_one/the_first_spark#w270occ4, the_nameless_one/the_first_spark#w270occ5, the_nameless_one/the_first_spark#w270occ6 …
+- **place** ×11 (lines 29, 179, 211, 300, 442, 629, 676, 684, 795, 833, 1118): the_nameless_one/the_first_spark#w2711, the_nameless_one/the_first_spark#w2711occ2, the_nameless_one/the_first_spark#w2711occ3, the_nameless_one/the_first_spark#w2711occ4, the_nameless_one/the_first_spark#w2711occ5, the_nameless_one/the_first_spark#w2711occ6 …
+- **suffering** ×12 (lines 29, 256, 512, 535, 625, 694, 761, 797, 851, 916, 1049, 1128): the_nameless_one/the_first_spark#w3645, the_nameless_one/the_first_spark#w3645occ3, the_nameless_one/the_first_spark#w3645occ4, the_nameless_one/the_first_spark#w3645occ5, the_nameless_one/the_first_spark#w3645occ6, the_nameless_one/the_first_spark#w3645occ7 …
+- **Movement** ×2 (lines 31, 1136) [variant of movement]: the_nameless_one/the_first_spark#w1370, the_nameless_one/the_first_spark#w1370occ2
+- **Fingers** ×4 (lines 31, 43, 686, 904): the_nameless_one/the_first_spark#w6872, the_nameless_one/the_first_spark#w6872occ2, the_nameless_one/the_first_spark#w6872occ3, the_nameless_one/the_first_spark#w6872occ4
+- **Breath** ×1 (lines 31) [variant of breath]: the_nameless_one/the_first_spark#w6874
+- **throat that had never drawn air** ×1 (lines 31): the_nameless_one/the_first_spark#w6875
+- **Lungs** ×1 (lines 31) [variant of lungs]: the_nameless_one/the_first_spark#w6876
+- **muscles** ×4 (lines 31, 109, 256, 904) [variant of Muscles]: the_nameless_one/the_first_spark#w1034, the_nameless_one/the_first_spark#w1034occ2, the_nameless_one/the_first_spark#w1034occ3, the_nameless_one/the_first_spark#w1034occ4
+- **synapses** ×1 (lines 31): the_nameless_one/the_first_spark#w6880
+- **forced** ×4 (lines 31, 775, 997, 1240): the_nameless_one/the_first_spark#w1027, the_nameless_one/the_first_spark#w1027occ2, the_nameless_one/the_first_spark#w1027occ3, the_nameless_one/the_first_spark#w1027occ4
+- **assembly** ×4 (lines 31, 859, 1013, 1033) [variant of Assembly]: the_nameless_one/the_first_spark#w185, the_nameless_one/the_first_spark#w185occ2, the_nameless_one/the_first_spark#w185occ3, the_nameless_one/the_first_spark#w185occ4
+- **Ribs** ×1 (lines 31): the_nameless_one/the_first_spark#w6882
+- **Diaphragm** ×1 (lines 31): the_nameless_one/the_first_spark#w6884
+- **body** ×17 (lines 31, 191, 256, 262, 448, 486, 563, 674, 759, 783, 916, 1027, 1037, 1162, 1178, 1194, 1216): the_nameless_one/the_first_spark#w565, the_nameless_one/the_first_spark#w565occ2, the_nameless_one/the_first_spark#w565occ3, the_nameless_one/the_first_spark#w565occ4, the_nameless_one/the_first_spark#w565occ5, the_nameless_one/the_first_spark#w565occ6 …
+- **sound** ×12 (lines 33, 77, 95, 101, 219, 223, 272, 310, 593, 694, 777, 1041): the_nameless_one/the_first_spark#w567, the_nameless_one/the_first_spark#w567occ2, the_nameless_one/the_first_spark#w567occ3, the_nameless_one/the_first_spark#w567occ4, the_nameless_one/the_first_spark#w567occ5, the_nameless_one/the_first_spark#w567occ6 …
+- **vast chamber** ×2 (lines 35, 444): the_nameless_one/the_first_spark#w2181occ2, the_nameless_one/the_first_spark#w2181occ5
+- **figures** ×7 (lines 35, 51, 97, 403, 1027, 1035, 1136): the_nameless_one/the_first_spark#w6892, the_nameless_one/the_first_spark#w6892occ2, the_nameless_one/the_first_spark#w6892occ3, the_nameless_one/the_first_spark#w6892occ4, the_nameless_one/the_first_spark#w6892occ5, the_nameless_one/the_first_spark#w6892occ6 …
+- **existence** ×5 (lines 35, 59, 678, 1001, 1031): the_nameless_one/the_first_spark#w377, the_nameless_one/the_first_spark#w377occ2, the_nameless_one/the_first_spark#w377occ3, the_nameless_one/the_first_spark#w377occ4, the_nameless_one/the_first_spark#w377occ5
+- **confusion** ×3 (lines 35, 59, 306): the_nameless_one/the_first_spark#w1489, the_nameless_one/the_first_spark#w1489occ2, the_nameless_one/the_first_spark#w1489occ3
+- **trembled** ×4 (lines 35, 300, 759, 888): the_nameless_one/the_first_spark#w2115, the_nameless_one/the_first_spark#w2115occ2, the_nameless_one/the_first_spark#w2115occ3, the_nameless_one/the_first_spark#w2115occ4
+- **the one** ×6 (lines 35, 125, 322, 330, 835, 1258): the_nameless_one/the_first_spark#w20occ27, the_nameless_one/the_first_spark#w20occ103, the_nameless_one/the_first_spark#w20occ228, the_nameless_one/the_first_spark#w20occ234, the_nameless_one/the_first_spark#w20occ563, the_nameless_one/the_first_spark#w20occ867
+- **one** ×56 (lines 35, 117, 125, 167, 189, 211, 219, 223, 231, 268, 322, 330, 365, 397, 456, 488, 498, 504, 559, 561, 633, 658, 706, 720, 757, 761, 769, 795, 823, 835, 853, 855, 880, 882, 910, 938, 940, 956, 1007, 1015, 1027, 1065, 1071, 1087, 1120, 1196, 1238, 1258, 1262, 1266): the_nameless_one/the_first_spark#w556, the_nameless_one/the_first_spark#w556occ2, the_nameless_one/the_first_spark#w556occ3, the_nameless_one/the_first_spark#w556occ4, the_nameless_one/the_first_spark#w556occ5, the_nameless_one/the_first_spark#w556occ6 …
+- **thick, ornate shackles** ×1 (lines 37): the_nameless_one/the_first_spark#w6862occ2
+- **power** ×23 (lines 37, 51, 91, 175, 181, 282, 312, 456, 557, 648, 750, 757, 767, 817, 960, 1025, 1063, 1065, 1085, 1099, 1174, 1248, 1262): the_nameless_one/the_first_spark#w2566, the_nameless_one/the_first_spark#w2566occ2, the_nameless_one/the_first_spark#w2566occ3, the_nameless_one/the_first_spark#w2566occ4, the_nameless_one/the_first_spark#w2566occ5, the_nameless_one/the_first_spark#w2566occ6 …
+- **polished** ×2 (lines 37, 151): the_nameless_one/the_first_spark#w2731, the_nameless_one/the_first_spark#w2731occ2
+- **metal** ×7 (lines 37, 81, 153, 268, 700, 1021): the_nameless_one/the_first_spark#w6899, the_nameless_one/the_first_spark#w6899occ2, the_nameless_one/the_first_spark#w6899occ3, the_nameless_one/the_first_spark#w6899occ4, the_nameless_one/the_first_spark#w6899occ5, the_nameless_one/the_first_spark#w6899occ6 …
+- **glowing symbols** ×2 (lines 37, 157): the_nameless_one/the_first_spark#w1837, the_nameless_one/the_first_spark#w1837occ4
+- **symbols** ×8 (lines 37, 39, 157, 165, 181, 805, 807, 1023): the_nameless_one/the_first_spark#w6460, the_nameless_one/the_first_spark#w6460occ2, the_nameless_one/the_first_spark#w6460occ4, the_nameless_one/the_first_spark#w6460occ5, the_nameless_one/the_first_spark#w6460occ6, the_nameless_one/the_first_spark#w6460occ7 …
+- **alien script** ×2 (lines 37, 365): the_nameless_one/the_first_spark#w3010occ3, the_nameless_one/the_first_spark#w3010occ5
+- **shift** ×15 (lines 37, 144, 201, 241, 247, 379, 427, 446, 448, 734, 815, 920, 1001, 1023, 1035): the_nameless_one/the_first_spark#w73, the_nameless_one/the_first_spark#w73occ2, the_nameless_one/the_first_spark#w73occ3, the_nameless_one/the_first_spark#w73occ4, the_nameless_one/the_first_spark#w73occ5, the_nameless_one/the_first_spark#w73occ6 …
+- **marks of creation** ×1 (lines 37): the_nameless_one/the_first_spark#w6902
+- **brand of ownership** ×1 (lines 37): the_nameless_one/the_first_spark#w6903
+- **symbol** ×2 (lines 37, 169): the_nameless_one/the_first_spark#w5365, the_nameless_one/the_first_spark#w5365occ2
+- **light** ×23 (lines 37, 53, 193, 217, 260, 272, 369, 405, 444, 535, 541, 547, 621, 686, 874, 900, 1031, 1118, 1138, 1186, 1230, 1232) [variant of Light]: the_nameless_one/the_first_spark#w1136, the_nameless_one/the_first_spark#w1136occ2, the_nameless_one/the_first_spark#w1136occ3, the_nameless_one/the_first_spark#w1136occ4, the_nameless_one/the_first_spark#w1136occ6, the_nameless_one/the_first_spark#w1136occ7 …
+- **harsh** ×5 (lines 37, 95, 101, 974, 1013): the_nameless_one/the_first_spark#w6145, the_nameless_one/the_first_spark#w6145occ2, the_nameless_one/the_first_spark#w6145occ3, the_nameless_one/the_first_spark#w6145occ6, the_nameless_one/the_first_spark#w6145occ7
+- **shadows** ×3 (lines 37, 652, 1017): the_nameless_one/the_first_spark#w2068, the_nameless_one/the_first_spark#w2068occ2, the_nameless_one/the_first_spark#w2068occ3
+- **pale, newly-formed skin** ×1 (lines 37): the_nameless_one/the_first_spark#w4951occ2
+- **limbs** ×2 (lines 39, 314): the_nameless_one/the_first_spark#w1319, the_nameless_one/the_first_spark#w1319occ2
+- **forearms** ×1 (lines 39): the_nameless_one/the_first_spark#w1392
+- **wrists** ×3 (lines 39, 688, 759): the_nameless_one/the_first_spark#w6906, the_nameless_one/the_first_spark#w6906occ2, the_nameless_one/the_first_spark#w6906occ3
+- **ankles** ×5 (lines 39, 472, 688, 759, 1232): the_nameless_one/the_first_spark#w6844occ2, the_nameless_one/the_first_spark#w6844occ3, the_nameless_one/the_first_spark#w6844occ4, the_nameless_one/the_first_spark#w6844occ5, the_nameless_one/the_first_spark#w6844occ6
+- **The symbols** ×4 (lines 39, 43, 181, 807): the_nameless_one/the_first_spark#w10occ14, the_nameless_one/the_first_spark#w10occ17, the_nameless_one/the_first_spark#w10occ64, the_nameless_one/the_first_spark#w10occ275
+- **structure** ×4 (lines 39, 79, 1075, 1081): the_nameless_one/the_first_spark#w1594, the_nameless_one/the_first_spark#w1594occ2, the_nameless_one/the_first_spark#w1594occ3, the_nameless_one/the_first_spark#w1594occ4
+- **Genetic branding** ×1 (lines 39): the_nameless_one/the_first_spark#w4179
+- **Proof of manufacture** ×1 (lines 39): the_nameless_one/the_first_spark#w6909
+- **I** ×13 (lines 41, 45, 205, 225, 407, 454, 468, 490) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w337, the_nameless_one/the_first_spark#w337occ2, the_nameless_one/the_first_spark#w337occ6, the_nameless_one/the_first_spark#w337occ7, the_nameless_one/the_first_spark#w337occ8, the_nameless_one/the_first_spark#w337occ10 …
+- **question** ×5 (lines 43, 389, 926, 932, 1218): the_nameless_one/the_first_spark#w1776, the_nameless_one/the_first_spark#w1776occ2, the_nameless_one/the_first_spark#w1776occ3, the_nameless_one/the_first_spark#w1776occ4, the_nameless_one/the_first_spark#w1776occ5
+- **words** ×11 (lines 43, 67, 165, 411, 583, 593, 674, 682, 757, 771, 1037) [variant of Words]: the_nameless_one/the_first_spark#w1130, the_nameless_one/the_first_spark#w1130occ2, the_nameless_one/the_first_spark#w1130occ3, the_nameless_one/the_first_spark#w1130occ4, the_nameless_one/the_first_spark#w1130occ5, the_nameless_one/the_first_spark#w1130occ6 …
+- **recognition** ×13 (lines 43, 51, 93, 179, 183, 328, 330, 613, 706, 708, 775, 908, 1047) [variant of Recognition]: the_nameless_one/the_first_spark#w89, the_nameless_one/the_first_spark#w89occ2, the_nameless_one/the_first_spark#w89occ3, the_nameless_one/the_first_spark#w89occ4, the_nameless_one/the_first_spark#w89occ5, the_nameless_one/the_first_spark#w89occ6 …
+- **expression** ×13 (lines 43, 83, 123, 405, 411, 601, 785, 805, 835, 902, 920, 940, 1238): the_nameless_one/the_first_spark#w1756, the_nameless_one/the_first_spark#w1756occ2, the_nameless_one/the_first_spark#w1756occ3, the_nameless_one/the_first_spark#w1756occ4, the_nameless_one/the_first_spark#w1756occ5, the_nameless_one/the_first_spark#w1756occ6 …
+- **glowing marks** ×1 (lines 43): the_nameless_one/the_first_spark#w1837occ3
+- **contours** ×2 (lines 43, 1164): the_nameless_one/the_first_spark#w6910, the_nameless_one/the_first_spark#w6910occ2
+- **touch** ×6 (lines 43, 197, 223, 462, 563, 589): the_nameless_one/the_first_spark#w597, the_nameless_one/the_first_spark#w597occ2, the_nameless_one/the_first_spark#w597occ3, the_nameless_one/the_first_spark#w597occ4, the_nameless_one/the_first_spark#w597occ5, the_nameless_one/the_first_spark#w597occ6
+- **arm** ×4 (lines 43, 272, 769, 1007): the_nameless_one/the_first_spark#w4872, the_nameless_one/the_first_spark#w4872occ2, the_nameless_one/the_first_spark#w4872occ3, the_nameless_one/the_first_spark#w4872occ4
+- **pain** ×12 (lines 43, 179, 272, 322, 874, 1128, 1176, 1178, 1198, 1208, 1242): the_nameless_one/the_first_spark#w1199, the_nameless_one/the_first_spark#w1199occ2, the_nameless_one/the_first_spark#w1199occ3, the_nameless_one/the_first_spark#w1199occ4, the_nameless_one/the_first_spark#w1199occ5, the_nameless_one/the_first_spark#w1199occ6 …
+- **symbols responded to contact** ×1 (lines 43): the_nameless_one/the_first_spark#w6460occ3
+- **brightening fractionally** ×1 (lines 43): the_nameless_one/the_first_spark#w6914
+- **Why** ×5 (lines 45, 803, 926) [capitalised mid-sentence, variant of why]: the_nameless_one/the_first_spark#w1435, the_nameless_one/the_first_spark#w1435occ2, the_nameless_one/the_first_spark#w1435occ3, the_nameless_one/the_first_spark#w1435occ4, the_nameless_one/the_first_spark#w1435occ5
+- **answers** ×3 (lines 47, 470, 928): the_nameless_one/the_first_spark#w6915, the_nameless_one/the_first_spark#w6915occ2, the_nameless_one/the_first_spark#w6915occ3
+- **the cold** ×5 (lines 47, 59, 63, 682, 1128): the_nameless_one/the_first_spark#w20occ36, the_nameless_one/the_first_spark#w20occ50, the_nameless_one/the_first_spark#w20occ53, the_nameless_one/the_first_spark#w20occ453, the_nameless_one/the_first_spark#w20occ790
+- **platform** ×11 (lines 51, 123, 549, 559, 561, 569, 585, 658, 660, 676, 1035): the_nameless_one/the_first_spark#w2842, the_nameless_one/the_first_spark#w2842occ2, the_nameless_one/the_first_spark#w2842occ3, the_nameless_one/the_first_spark#w2842occ4, the_nameless_one/the_first_spark#w2842occ5, the_nameless_one/the_first_spark#w2842occ6 …
+- **Golden forms** ×1 (lines 51): the_nameless_one/the_first_spark#w6917
+- **crushing indifference** ×1 (lines 51): the_nameless_one/the_first_spark#w1272
+- **The Anunnaki** ×15 (lines 51, 77, 415, 567, 599, 652, 678, 686, 690, 712, 777, 1027, 1039, 1055, 1097) [variant of the Anunnaki, also a Codex name: faction Anunnaki]: the_nameless_one/the_first_spark#w10occ19, the_nameless_one/the_first_spark#w10occ29, the_nameless_one/the_first_spark#w10occ150, the_nameless_one/the_first_spark#w10occ185, the_nameless_one/the_first_spark#w10occ197, the_nameless_one/the_first_spark#w10occ211 …
+- **makers** ×7 (lines 51, 77, 93, 203, 227, 421, 504): the_nameless_one/the_first_spark#w5028, the_nameless_one/the_first_spark#w5028occ2, the_nameless_one/the_first_spark#w5028occ3, the_nameless_one/the_first_spark#w5028occ4, the_nameless_one/the_first_spark#w5028occ5, the_nameless_one/the_first_spark#w5028occ6 …
+- **designers** ×1 (lines 51): the_nameless_one/the_first_spark#w6920
+- **architects** ×1 (lines 51): the_nameless_one/the_first_spark#w5491
+- **a knife** ×2 (lines 53, 332): the_nameless_one/the_first_spark#w27occ12, the_nameless_one/the_first_spark#w27occ47
+- **golden skin** ×1 (lines 53): the_nameless_one/the_first_spark#w3008
+- **the weak light** ×1 (lines 53): the_nameless_one/the_first_spark#w20occ42
+- **geometric patterns** ×2 (lines 53, 1023): the_nameless_one/the_first_spark#w1175, the_nameless_one/the_first_spark#w1175occ3
+- **patterns** ×4 (lines 53, 555, 900, 1023): the_nameless_one/the_first_spark#w97, the_nameless_one/the_first_spark#w97occ2, the_nameless_one/the_first_spark#w97occ3, the_nameless_one/the_first_spark#w97occ4
+- **eyes** ×46 (lines 53, 55, 69, 97, 113, 123, 151, 183, 193, 195, 268, 292, 306, 322, 336, 369, 371, 383, 405, 411, 446, 482, 500, 553, 674, 690, 706, 712, 716, 769, 775, 795, 805, 849, 908, 932, 940, 1027, 1130, 1140, 1202, 1228, 1230, 1238): the_nameless_one/the_first_spark#w1180occ2, the_nameless_one/the_first_spark#w1180occ3, the_nameless_one/the_first_spark#w1180occ4, the_nameless_one/the_first_spark#w1180occ5, the_nameless_one/the_first_spark#w1180occ6, the_nameless_one/the_first_spark#w1180occ7 …
+- **camera lenses** ×1 (lines 53): the_nameless_one/the_first_spark#w6925
+- **pupils** ×5 (lines 53, 674, 706, 767, 1202): the_nameless_one/the_first_spark#w1991, the_nameless_one/the_first_spark#w1991occ2, the_nameless_one/the_first_spark#w1991occ3, the_nameless_one/the_first_spark#w1991occ4, the_nameless_one/the_first_spark#w1991occ5
+- **their creations** ×3 (lines 53, 77, 599): the_nameless_one/the_first_spark#w48occ7, the_nameless_one/the_first_spark#w48occ10, the_nameless_one/the_first_spark#w48occ75
+- **position** ×12 (lines 55, 113, 589, 662, 674, 787, 835, 924, 932, 1061, 1087, 1146): the_nameless_one/the_first_spark#w274, the_nameless_one/the_first_spark#w274occ2, the_nameless_one/the_first_spark#w274occ3, the_nameless_one/the_first_spark#w274occ4, the_nameless_one/the_first_spark#w274occ5, the_nameless_one/the_first_spark#w274occ6 …
+- **the weight of scrutiny** ×1 (lines 55): the_nameless_one/the_first_spark#w20occ45
+- **the sensation of being measured** ×1 (lines 55): the_nameless_one/the_first_spark#w20occ46
+- **the urge to hide** ×1 (lines 55): the_nameless_one/the_first_spark#w20occ47
+- **to make themselves small and unnoticed** ×1 (lines 55): the_nameless_one/the_first_spark#w71occ18
+- **small** ×7 (lines 55, 59, 464, 561, 964, 1005, 1138): the_nameless_one/the_first_spark#w1634, the_nameless_one/the_first_spark#w1634occ2, the_nameless_one/the_first_spark#w1634occ3, the_nameless_one/the_first_spark#w1634occ4, the_nameless_one/the_first_spark#w1634occ5, the_nameless_one/the_first_spark#w1634occ6 …
+- **primal intensity** ×1 (lines 55): the_nameless_one/the_first_spark#w6939
+- **nowhere to hide** ×1 (lines 55): the_nameless_one/the_first_spark#w6064
+- **Nowhere to run** ×1 (lines 55): the_nameless_one/the_first_spark#w6940
+- **The chains** ×8 (lines 55, 153, 181, 472, 496, 700, 767, 1148): the_nameless_one/the_first_spark#w10occ23, the_nameless_one/the_first_spark#w10occ53, the_nameless_one/the_first_spark#w10occ65, the_nameless_one/the_first_spark#w10occ162, the_nameless_one/the_first_spark#w10occ170, the_nameless_one/the_first_spark#w10occ234 …
+- **I am seen** ×1 (lines 57): the_nameless_one/the_first_spark#w337occ3
+- **seen** ×8 (lines 57, 185, 264, 330, 336, 757, 1027, 1138): the_nameless_one/the_first_spark#w1376, the_nameless_one/the_first_spark#w1376occ2, the_nameless_one/the_first_spark#w1376occ3, the_nameless_one/the_first_spark#w1376occ4, the_nameless_one/the_first_spark#w1376occ5, the_nameless_one/the_first_spark#w1376occ6 …
+- **I am known** ×1 (lines 57): the_nameless_one/the_first_spark#w337occ4
+- **I am owned** ×1 (lines 57): the_nameless_one/the_first_spark#w337occ5
+- **The realization** ×3 (lines 59, 93, 613): the_nameless_one/the_first_spark#w10occ24, the_nameless_one/the_first_spark#w10occ41, the_nameless_one/the_first_spark#w10occ203
+- **despair** ×8 (lines 59, 183, 217, 466, 613, 757, 789, 880): the_nameless_one/the_first_spark#w3675, the_nameless_one/the_first_spark#w3675occ2, the_nameless_one/the_first_spark#w3675occ3, the_nameless_one/the_first_spark#w3675occ4, the_nameless_one/the_first_spark#w3675occ5, the_nameless_one/the_first_spark#w3675occ6 …
+- **the overwhelming strangeness of existence** ×1 (lines 59): the_nameless_one/the_first_spark#w20occ51
+- **Something** ×22 (lines 59, 316, 322, 330, 458, 476, 504, 656, 660, 674, 1126, 1128, 1138, 1184, 1212, 1216) [variant of something]: the_nameless_one/the_first_spark#w392, the_nameless_one/the_first_spark#w392occ2, the_nameless_one/the_first_spark#w392occ3, the_nameless_one/the_first_spark#w392occ4, the_nameless_one/the_first_spark#w392occ5, the_nameless_one/the_first_spark#w392occ6 …
+- **A spark** ×1 (lines 61): the_nameless_one/the_first_spark#w233occ2
+- **It** ×25 (lines 63, 101, 211, 213, 310, 381, 492, 494, 541, 547, 672, 676, 690, 698, 777, 779, 910, 940, 1017, 1142, 1152, 1154, 1164, 1170, 1220) [variant of it]: the_nameless_one/the_first_spark#w291, the_nameless_one/the_first_spark#w291occ2, the_nameless_one/the_first_spark#w291occ3, the_nameless_one/the_first_spark#w291occ4, the_nameless_one/the_first_spark#w291occ7, the_nameless_one/the_first_spark#w291occ8 …
+- **a flicker at the edge of consciousness** ×1 (lines 63): the_nameless_one/the_first_spark#w27occ14
+- **a warmth that had no physical source** ×1 (lines 63): the_nameless_one/the_first_spark#w27occ15
+- **physical** ×15 (lines 63, 77, 157, 223, 256, 361, 496, 795, 876, 1041, 1164, 1178, 1198, 1206): the_nameless_one/the_first_spark#w192, the_nameless_one/the_first_spark#w192occ2, the_nameless_one/the_first_spark#w192occ3, the_nameless_one/the_first_spark#w192occ5, the_nameless_one/the_first_spark#w192occ6, the_nameless_one/the_first_spark#w192occ7 …
+- **source** ×2 (lines 63, 543): the_nameless_one/the_first_spark#w1477, the_nameless_one/the_first_spark#w1477occ2
+- **A tiny ember** ×1 (lines 63): the_nameless_one/the_first_spark#w233occ3
+- **tiny ember** ×3 (lines 63, 173, 1260): the_nameless_one/the_first_spark#w1294, the_nameless_one/the_first_spark#w1294occ3, the_nameless_one/the_first_spark#w1294occ4
+- **something that refused the cold** ×1 (lines 63): the_nameless_one/the_first_spark#w128occ5
+- **property** ×9 (lines 63, 648, 736, 750, 817, 956, 1136, 1240): the_nameless_one/the_first_spark#w6946, the_nameless_one/the_first_spark#w6946occ2, the_nameless_one/the_first_spark#w6946occ3, the_nameless_one/the_first_spark#w6946occ4, the_nameless_one/the_first_spark#w6946occ5, the_nameless_one/the_first_spark#w6946occ6 …
+- **The spark** ×14 (lines 65, 111, 173, 185, 264, 314, 413, 452, 537, 627, 781, 1059, 1075, 1148) [variant of the spark]: the_nameless_one/the_first_spark#w10occ26, the_nameless_one/the_first_spark#w10occ46, the_nameless_one/the_first_spark#w10occ62, the_nameless_one/the_first_spark#w10occ67, the_nameless_one/the_first_spark#w10occ95, the_nameless_one/the_first_spark#w10occ121 …
+- **No** ×16 (lines 65, 85, 615, 694, 777, 882, 886, 1037, 1172, 1174, 1184) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w1865, the_nameless_one/the_first_spark#w1865occ2, the_nameless_one/the_first_spark#w1865occ5, the_nameless_one/the_first_spark#w1865occ6, the_nameless_one/the_first_spark#w1865occ7, the_nameless_one/the_first_spark#w1865occ8 …
+- **Nothing more** ×1 (lines 67): the_nameless_one/the_first_spark#w1499
+- **A single syllable of defiance** ×1 (lines 67): the_nameless_one/the_first_spark#w233occ4
+- **no voice** ×1 (lines 67): the_nameless_one/the_first_spark#w828occ6
+- **no words** ×3 (lines 67, 411, 1037): the_nameless_one/the_first_spark#w828occ7, the_nameless_one/the_first_spark#w828occ15, the_nameless_one/the_first_spark#w828occ36
+- **no form** ×1 (lines 67): the_nameless_one/the_first_spark#w828occ8
+- **it was there** ×1 (lines 67): the_nameless_one/the_first_spark#w281occ8
+- **closed** ×9 (lines 69, 231, 500, 698, 795, 849, 1210, 1228, 1230): the_nameless_one/the_first_spark#w5535, the_nameless_one/the_first_spark#w5535occ2, the_nameless_one/the_first_spark#w5535occ3, the_nameless_one/the_first_spark#w5535occ4, the_nameless_one/the_first_spark#w5535occ5, the_nameless_one/the_first_spark#w5535occ6 …
+- **the surveilling gaze of the Anunnaki** ×1 (lines 69): the_nameless_one/the_first_spark#w20occ56
+- **the Anunnaki** ×37 (lines 69, 79, 123, 201, 282, 354, 357, 361, 478, 528, 549, 553, 557, 563, 603, 645, 658, 662, 672, 676, 692, 696, 797, 817, 890, 994, 1035, 1037, 1049, 1063, 1067, 1081, 1085, 1111, 1136, 1248, 1262) [variant of The Anunnaki, also a Codex name: faction Anunnaki]: the_nameless_one/the_first_spark#w20occ57, the_nameless_one/the_first_spark#w20occ68, the_nameless_one/the_first_spark#w20occ101, the_nameless_one/the_first_spark#w20occ144, the_nameless_one/the_first_spark#w20occ199, the_nameless_one/the_first_spark#w20occ247 …
+- **the spark** ×32 (lines 69, 93, 177, 203, 211, 229, 302, 460, 464, 480, 484, 504, 514, 609, 660, 702, 718, 728, 763, 819, 841, 853, 884, 908, 928, 956, 964, 1047, 1067, 1128, 1240, 1260) [variant of The spark]: the_nameless_one/the_first_spark#w20occ58, the_nameless_one/the_first_spark#w20occ76, the_nameless_one/the_first_spark#w20occ125, the_nameless_one/the_first_spark#w20occ145, the_nameless_one/the_first_spark#w20occ148, the_nameless_one/the_first_spark#w20occ167 …
+- **settle somewhere deep inside** ×1 (lines 69): the_nameless_one/the_first_spark#w2904
+- **hidden and patient** ×1 (lines 69): the_nameless_one/the_first_spark#w2715
+- **Waiting** ×4 (lines 71, 480): the_nameless_one/the_first_spark#w1622, the_nameless_one/the_first_spark#w1622occ2, the_nameless_one/the_first_spark#w1622occ3, the_nameless_one/the_first_spark#w1622occ4
+- **The First Dawn** ×1 (lines 75): the_nameless_one/the_first_spark#w10occ28
+- **beings** ×15 (lines 77, 95, 209, 488, 551, 555, 597, 676, 710, 757, 827, 900, 920, 956, 1031) [variant of Beings]: the_nameless_one/the_first_spark#w325, the_nameless_one/the_first_spark#w325occ2, the_nameless_one/the_first_spark#w325occ3, the_nameless_one/the_first_spark#w325occ4, the_nameless_one/the_first_spark#w325occ5, the_nameless_one/the_first_spark#w325occ6 …
+- **communication** ×5 (lines 77, 787, 805, 823, 1220): the_nameless_one/the_first_spark#w996, the_nameless_one/the_first_spark#w996occ2, the_nameless_one/the_first_spark#w996occ3, the_nameless_one/the_first_spark#w996occ4, the_nameless_one/the_first_spark#w996occ5
+- **resonant tones** ×1 (lines 77): the_nameless_one/the_first_spark#w1409
+- **vibration** ×4 (lines 77, 472, 890, 1011): the_nameless_one/the_first_spark#w1473, the_nameless_one/the_first_spark#w1473occ2, the_nameless_one/the_first_spark#w1473occ3, the_nameless_one/the_first_spark#w1473occ4
+- **bone and tissue** ×1 (lines 77): the_nameless_one/the_first_spark#w1282
+- **the nascent consciousness** ×1 (lines 77): the_nameless_one/the_first_spark#w20occ62
+- **the builders** ×1 (lines 79): the_nameless_one/the_first_spark#w20occ64
+- **genetic structure** ×1 (lines 79): the_nameless_one/the_first_spark#w3014occ3
+- **tools** ×9 (lines 79, 219, 282, 381, 413, 446, 543, 722, 817): the_nameless_one/the_first_spark#w2862, the_nameless_one/the_first_spark#w2862occ3, the_nameless_one/the_first_spark#w2862occ4, the_nameless_one/the_first_spark#w2862occ5, the_nameless_one/the_first_spark#w2862occ6, the_nameless_one/the_first_spark#w2862occ7 …
+- **Vocal cords** ×2 (lines 79, 694): the_nameless_one/the_first_spark#w6953, the_nameless_one/the_first_spark#w6953occ2
+- **Mouth and tongue and lips** ×1 (lines 79): the_nameless_one/the_first_spark#w6955
+- **lips** ×5 (lines 79, 115, 391, 767, 936): the_nameless_one/the_first_spark#w6957, the_nameless_one/the_first_spark#w6957occ2, the_nameless_one/the_first_spark#w6957occ3, the_nameless_one/the_first_spark#w6957occ4, the_nameless_one/the_first_spark#w6957occ5
+- **coordination** ×4 (lines 79, 771, 777, 1031): the_nameless_one/the_first_spark#w1551, the_nameless_one/the_first_spark#w1551occ2, the_nameless_one/the_first_spark#w1551occ3, the_nameless_one/the_first_spark#w1551occ4
+- **speech** ×7 (lines 79, 645, 692, 694, 781, 805): the_nameless_one/the_first_spark#w3866, the_nameless_one/the_first_spark#w3866occ2, the_nameless_one/the_first_spark#w3866occ3, the_nameless_one/the_first_spark#w3866occ4, the_nameless_one/the_first_spark#w3866occ5, the_nameless_one/the_first_spark#w3866occ6 …
+- **The Nameless Ones** ×1 (lines 79) [variant of the Nameless Ones]: the_nameless_one/the_first_spark#w10occ31
+- **gods** ×6 (lines 79, 91, 409, 710, 1027, 1065): the_nameless_one/the_first_spark#w3287, the_nameless_one/the_first_spark#w3287occ2, the_nameless_one/the_first_spark#w3287occ3, the_nameless_one/the_first_spark#w3287occ4, the_nameless_one/the_first_spark#w3287occ5, the_nameless_one/the_first_spark#w3287occ6
+- **Prepare them.** ×1 (lines 81): the_nameless_one/the_first_spark#w1068
+- **The mines** ×3 (lines 81, 714, 1011) [variant of the mines]: the_nameless_one/the_first_spark#w10occ33, the_nameless_one/the_first_spark#w10occ240, the_nameless_one/the_first_spark#w10occ339
+- **extraction schedule** ×1 (lines 81): the_nameless_one/the_first_spark#w3026
+- **fallen** ×11 (lines 81, 262, 272, 559, 696, 753, 759, 763, 801, 849, 886): the_nameless_one/the_first_spark#w1374, the_nameless_one/the_first_spark#w1374occ2, the_nameless_one/the_first_spark#w1374occ3, the_nameless_one/the_first_spark#w1374occ4, the_nameless_one/the_first_spark#w1374occ5, the_nameless_one/the_first_spark#w1374occ6 …
+- **acceptable parameters** ×1 (lines 81): the_nameless_one/the_first_spark#w3166
+- **telekinetic capabilities** ×1 (lines 83): the_nameless_one/the_first_spark#w6961
+- **baseline** ×1 (lines 83): the_nameless_one/the_first_spark#w4440
+- **another generation cycle** ×1 (lines 83): the_nameless_one/the_first_spark#w1484
+- **gene-expression optimization** ×1 (lines 83): the_nameless_one/the_first_spark#w6963
+- **authority** ×9 (lines 85, 373, 555, 595, 767, 1023, 1025, 1049, 1079): the_nameless_one/the_first_spark#w1523, the_nameless_one/the_first_spark#w1523occ2, the_nameless_one/the_first_spark#w1523occ3, the_nameless_one/the_first_spark#w1523occ4, the_nameless_one/the_first_spark#w1523occ5, the_nameless_one/the_first_spark#w1523occ6 …
+- **Refinement** ×1 (lines 85): the_nameless_one/the_first_spark#w6967
+- **field deployment** ×1 (lines 85): the_nameless_one/the_first_spark#w125
+- **transport vessels** ×1 (lines 85): the_nameless_one/the_first_spark#w3094
+- **The weak** ×2 (lines 85, 201): the_nameless_one/the_first_spark#w10occ36, the_nameless_one/the_first_spark#w10occ73
+- **The strong** ×1 (lines 85): the_nameless_one/the_first_spark#w10occ37
+- **Natural selection** ×2 (lines 85, 201): the_nameless_one/the_first_spark#w2784, the_nameless_one/the_first_spark#w2784occ2
+- **genetic engineering** ×2 (lines 85, 391): the_nameless_one/the_first_spark#w3014occ4, the_nameless_one/the_first_spark#w3014occ8
+- **Words** ×1 (lines 87) [variant of words]: the_nameless_one/the_first_spark#w6971
+- **ears** ×5 (lines 87, 320, 448, 571, 1041): the_nameless_one/the_first_spark#w2271, the_nameless_one/the_first_spark#w2271occ2, the_nameless_one/the_first_spark#w2271occ3, the_nameless_one/the_first_spark#w2271occ4, the_nameless_one/the_first_spark#w2271occ5
+- **Telepathic projection** ×1 (lines 87): the_nameless_one/the_first_spark#w6972
+- **meaning** ×11 (lines 89, 105, 157, 169, 260, 535, 571, 757, 771, 807, 823): the_nameless_one/the_first_spark#w1131, the_nameless_one/the_first_spark#w1131occ2, the_nameless_one/the_first_spark#w1131occ3, the_nameless_one/the_first_spark#w1131occ4, the_nameless_one/the_first_spark#w1131occ5, the_nameless_one/the_first_spark#w1131occ6 …
+- **Tool** ×1 (lines 89) [capitalised mid-sentence, variant of tool]: the_nameless_one/the_first_spark#w6975
+- **Function** ×1 (lines 89): the_nameless_one/the_first_spark#w6976
+- **Expendable** ×1 (lines 89): the_nameless_one/the_first_spark#w6977
+- **workers** ×4 (lines 91, 191, 223, 585): the_nameless_one/the_first_spark#w3305, the_nameless_one/the_first_spark#w3305occ2, the_nameless_one/the_first_spark#w3305occ3, the_nameless_one/the_first_spark#w3305occ4
+- **slavery** ×13 (lines 91, 153, 209, 528, 535, 654, 700, 763, 882, 884, 912, 974, 1001): the_nameless_one/the_first_spark#w3331, the_nameless_one/the_first_spark#w3331occ2, the_nameless_one/the_first_spark#w3331occ3, the_nameless_one/the_first_spark#w3331occ4, the_nameless_one/the_first_spark#w3331occ5, the_nameless_one/the_first_spark#w3331occ6 …
+- **darkness** ×15 (lines 93, 217, 403, 417, 444, 478, 500, 710, 849, 874, 952, 1118, 1140, 1224, 1240) [variant of Darkness]: the_nameless_one/the_first_spark#w1694occ2, the_nameless_one/the_first_spark#w1694occ3, the_nameless_one/the_first_spark#w1694occ4, the_nameless_one/the_first_spark#w1694occ5, the_nameless_one/the_first_spark#w1694occ6, the_nameless_one/the_first_spark#w1694occ7 …
+- **comfort** ×6 (lines 93, 231, 498, 789, 837, 964): the_nameless_one/the_first_spark#w3470, the_nameless_one/the_first_spark#w3470occ2, the_nameless_one/the_first_spark#w3470occ3, the_nameless_one/the_first_spark#w3470occ4, the_nameless_one/the_first_spark#w3470occ5, the_nameless_one/the_first_spark#w3470occ6
+- **bitter** ×5 (lines 93, 811, 908, 1001, 1047): the_nameless_one/the_first_spark#w4333, the_nameless_one/the_first_spark#w4333occ2, the_nameless_one/the_first_spark#w4333occ3, the_nameless_one/the_first_spark#w4333occ4, the_nameless_one/the_first_spark#w4333occ5
+- **They had been created for mines** ×1 (lines 93): the_nameless_one/the_first_spark#w257occ2
+- **For labor** ×1 (lines 93): the_nameless_one/the_first_spark#w572occ2
+- **For service that would consume and discard them** ×1 (lines 93): the_nameless_one/the_first_spark#w572occ3
+- **service** ×4 (lines 93, 692, 787, 815): the_nameless_one/the_first_spark#w6445, the_nameless_one/the_first_spark#w6445occ2, the_nameless_one/the_first_spark#w6445occ3, the_nameless_one/the_first_spark#w6445occ4
+- **The grinding sound of stone on stone** ×1 (lines 95): the_nameless_one/the_first_spark#w10occ42
+- **A massive door** ×1 (lines 95): the_nameless_one/the_first_spark#w233occ6
+- **massive** ×8 (lines 95, 193, 223, 334, 698, 867, 878, 1029) [variant of Massive]: the_nameless_one/the_first_spark#w420, the_nameless_one/the_first_spark#w420occ2, the_nameless_one/the_first_spark#w420occ4, the_nameless_one/the_first_spark#w420occ5, the_nameless_one/the_first_spark#w420occ6, the_nameless_one/the_first_spark#w420occ7 …
+- **scale** ×4 (lines 95, 779, 789, 870): the_nameless_one/the_first_spark#w2729, the_nameless_one/the_first_spark#w2729occ2, the_nameless_one/the_first_spark#w2729occ3, the_nameless_one/the_first_spark#w2729occ4
+- **chained** ×6 (lines 95, 151, 209, 484, 880, 1202): the_nameless_one/the_first_spark#w6986, the_nameless_one/the_first_spark#w6986occ2, the_nameless_one/the_first_spark#w6986occ3, the_nameless_one/the_first_spark#w6986occ4, the_nameless_one/the_first_spark#w6986occ5, the_nameless_one/the_first_spark#w6986occ6
+- **open** ×8 (lines 95, 256, 549, 674, 904, 920, 1170, 1238): the_nameless_one/the_first_spark#w4455, the_nameless_one/the_first_spark#w4455occ2, the_nameless_one/the_first_spark#w4455occ3, the_nameless_one/the_first_spark#w4455occ4, the_nameless_one/the_first_spark#w4455occ6, the_nameless_one/the_first_spark#w4455occ7 …
+- **ancient hinges** ×1 (lines 95): the_nameless_one/the_first_spark#w821occ2
+- **passage beyond** ×1 (lines 95): the_nameless_one/the_first_spark#w1718
+- **after** ×16 (lines 95, 115, 250, 427, 490, 526, 529, 652, 865, 868, 874, 876, 992, 994, 995, 1001): the_nameless_one/the_first_spark#w2590, the_nameless_one/the_first_spark#w2590occ2, the_nameless_one/the_first_spark#w2590occ3, the_nameless_one/the_first_spark#w2590occ4, the_nameless_one/the_first_spark#w2590occ5, the_nameless_one/the_first_spark#w2590occ6 …
+- **gloom** ×4 (lines 95, 623, 874, 1130): the_nameless_one/the_first_spark#w6989, the_nameless_one/the_first_spark#w6989occ2, the_nameless_one/the_first_spark#w6989occ3, the_nameless_one/the_first_spark#w6989occ4
+- **Two figures** ×1 (lines 97): the_nameless_one/the_first_spark#w215
+- **Massive** ×1 (lines 97) [variant of massive]: the_nameless_one/the_first_spark#w455
+- **scaled** ×6 (lines 97, 645, 662, 668, 759, 1200): the_nameless_one/the_first_spark#w3786, the_nameless_one/the_first_spark#w3786occ3, the_nameless_one/the_first_spark#w3786occ4, the_nameless_one/the_first_spark#w3786occ5, the_nameless_one/the_first_spark#w3786occ6, the_nameless_one/the_first_spark#w3786occ7
+- **reptilian** ×2 (lines 97, 639) [variant of Reptilian]: the_nameless_one/the_first_spark#w6990, L639
+- **predatory grace** ×1 (lines 97): the_nameless_one/the_first_spark#w4624
+- **size** ×1 (lines 97): the_nameless_one/the_first_spark#w1502
+- **coiled violence** ×1 (lines 97): the_nameless_one/the_first_spark#w5616
+- **slitted eyes** ×3 (lines 97, 306, 775): the_nameless_one/the_first_spark#w6992, the_nameless_one/the_first_spark#w6992occ3, the_nameless_one/the_first_spark#w6992occ6
+- **mouths** ×3 (lines 97, 219, 904): the_nameless_one/the_first_spark#w6995, the_nameless_one/the_first_spark#w6995occ2, the_nameless_one/the_first_spark#w6995occ3
+- **expressions** ×6 (lines 97, 328, 591, 666, 880, 1027): the_nameless_one/the_first_spark#w1347, the_nameless_one/the_first_spark#w1347occ2, the_nameless_one/the_first_spark#w1347occ3, the_nameless_one/the_first_spark#w1347occ4, the_nameless_one/the_first_spark#w1347occ5, the_nameless_one/the_first_spark#w1347occ6
+- **no warmth** ×1 (lines 97): the_nameless_one/the_first_spark#w828occ10
+- **anticipation of prey recognized** ×1 (lines 97): the_nameless_one/the_first_spark#w2049
+- **weakness identified** ×1 (lines 97): the_nameless_one/the_first_spark#w5336
+- **suffering promised** ×1 (lines 97): the_nameless_one/the_first_spark#w3645occ2
+- **Heavy chains** ×1 (lines 99): the_nameless_one/the_first_spark#w2078
+- **collars and restraints** ×1 (lines 99): the_nameless_one/the_first_spark#w6999
+- **instruments of transport** ×1 (lines 99): the_nameless_one/the_first_spark#w4513
+- **control** ×5 (lines 99, 109, 292, 690, 1262): the_nameless_one/the_first_spark#w687, the_nameless_one/the_first_spark#w687occ2, the_nameless_one/the_first_spark#w687occ3, the_nameless_one/the_first_spark#w687occ5, the_nameless_one/the_first_spark#w687occ6
+- **transition from creation chamber to work site** ×1 (lines 99): the_nameless_one/the_first_spark#w1063
+- **work** ×11 (lines 99, 225, 247, 256, 264, 336, 446, 652, 706, 1001, 1007) [variant of Work]: the_nameless_one/the_first_spark#w371, the_nameless_one/the_first_spark#w371occ2, the_nameless_one/the_first_spark#w371occ3, the_nameless_one/the_first_spark#w371occ4, the_nameless_one/the_first_spark#w371occ5, the_nameless_one/the_first_spark#w371occ6 …
+- **One of the Reptilians** ×1 (lines 101): the_nameless_one/the_first_spark#w621occ13
+- **scaled foot** ×1 (lines 101): the_nameless_one/the_first_spark#w3786occ2
+- **loose stone** ×1 (lines 101): the_nameless_one/the_first_spark#w1416
+- **mouth** ×5 (lines 101, 151, 314, 674, 694): the_nameless_one/the_first_spark#w1406, the_nameless_one/the_first_spark#w1406occ2, the_nameless_one/the_first_spark#w1406occ3, the_nameless_one/the_first_spark#w1406occ4, the_nameless_one/the_first_spark#w1406occ5
+- **guttural** ×1 (lines 101): the_nameless_one/the_first_spark#w7001
+- **barking commands** ×1 (lines 101): the_nameless_one/the_first_spark#w7002
+- **a language** ×1 (lines 101): the_nameless_one/the_first_spark#w27occ16
+- **the Nameless Ones** ×4 (lines 101, 107, 191, 201) [variant of The Nameless Ones]: the_nameless_one/the_first_spark#w20occ87, the_nameless_one/the_first_spark#w20occ89, the_nameless_one/the_first_spark#w20occ134, the_nameless_one/the_first_spark#w20occ143
+- **genetic programming** ×1 (lines 101) [variant of Genetic programming]: the_nameless_one/the_first_spark#w3014occ5
+- **tools embedded in their construction** ×1 (lines 101): the_nameless_one/the_first_spark#w2862occ2
+- **Rise. Move. Obey.** ×1 (lines 103): the_nameless_one/the_first_spark#w7003
+- **Simple commands** ×1 (lines 105): the_nameless_one/the_first_spark#w3892
+- **Unmistakable meaning** ×1 (lines 105): the_nameless_one/the_first_spark#w7005
+- **teeth** ×4 (lines 105, 115, 767, 904): the_nameless_one/the_first_spark#w7008, the_nameless_one/the_first_spark#w7008occ2, the_nameless_one/the_first_spark#w7008occ3, the_nameless_one/the_first_spark#w7008occ4
+- **ground** ×6 (lines 107, 448, 874, 888, 900, 922): the_nameless_one/the_first_spark#w196, the_nameless_one/the_first_spark#w196occ2, the_nameless_one/the_first_spark#w196occ3, the_nameless_one/the_first_spark#w196occ4, the_nameless_one/the_first_spark#w196occ5, the_nameless_one/the_first_spark#w196occ6
+- **bodies** ×18 (lines 107, 153, 262, 446, 456, 757, 886, 900, 904, 910, 922, 1015, 1071, 1118, 1120, 1122, 1228) [variant of Bodies]: the_nameless_one/the_first_spark#w316, the_nameless_one/the_first_spark#w316occ2, the_nameless_one/the_first_spark#w316occ3, the_nameless_one/the_first_spark#w316occ4, the_nameless_one/the_first_spark#w316occ5, the_nameless_one/the_first_spark#w316occ6 …
+- **cruelty** ×4 (lines 107, 797, 1005, 1148): the_nameless_one/the_first_spark#w2342, the_nameless_one/the_first_spark#w2342occ2, the_nameless_one/the_first_spark#w2342occ3, the_nameless_one/the_first_spark#w2342occ4
+- **weapons** ×6 (lines 107, 223, 769, 878, 1031): the_nameless_one/the_first_spark#w3042, the_nameless_one/the_first_spark#w3042occ2, the_nameless_one/the_first_spark#w3042occ3, the_nameless_one/the_first_spark#w3042occ4, the_nameless_one/the_first_spark#w3042occ5, the_nameless_one/the_first_spark#w3042occ6
+- **compliance** ×6 (lines 107, 165, 472, 579, 672, 1061): the_nameless_one/the_first_spark#w7013, the_nameless_one/the_first_spark#w7013occ2, the_nameless_one/the_first_spark#w7013occ3, the_nameless_one/the_first_spark#w7013occ4, the_nameless_one/the_first_spark#w7013occ5, the_nameless_one/the_first_spark#w7013occ6
+- **Legs** ×1 (lines 109): the_nameless_one/the_first_spark#w1182
+- **motor control** ×1 (lines 109): the_nameless_one/the_first_spark#w1759
+- **accomplishment** ×1 (lines 111): the_nameless_one/the_first_spark#w5252
+- **the Reptilian** ×13 (lines 113, 155, 306, 310, 672, 688, 700, 769, 783, 803, 807, 821, 839) [variant of The Reptilian]: the_nameless_one/the_first_spark#w20occ95, the_nameless_one/the_first_spark#w20occ117, the_nameless_one/the_first_spark#w20occ219, the_nameless_one/the_first_spark#w20occ222, the_nameless_one/the_first_spark#w20occ440, the_nameless_one/the_first_spark#w20occ455 …
+- **clanking** ×2 (lines 113, 219): the_nameless_one/the_first_spark#w7019, the_nameless_one/the_first_spark#w7019occ2
+- **submission** ×2 (lines 113, 211): the_nameless_one/the_first_spark#w2380, the_nameless_one/the_first_spark#w2380occ2
+- **The Reptilian** ×14 (lines 115, 272, 674, 690, 694, 706, 767, 775, 779, 787, 795, 805, 827) [variant of the Reptilian]: the_nameless_one/the_first_spark#w10occ47, the_nameless_one/the_first_spark#w10occ100, the_nameless_one/the_first_spark#w10occ221, the_nameless_one/the_first_spark#w10occ222, the_nameless_one/the_first_spark#w10occ227, the_nameless_one/the_first_spark#w10occ228 …
+- **nostrils** ×1 (lines 115): the_nameless_one/the_first_spark#w7021
+- **companion** ×1 (lines 117): the_nameless_one/the_first_spark#w3618
+- **the chain** ×3 (lines 119, 179, 231): the_nameless_one/the_first_spark#w20occ98, the_nameless_one/the_first_spark#w20occ127, the_nameless_one/the_first_spark#w20occ168
+- **The march** ×2 (lines 121, 187): the_nameless_one/the_first_spark#w10occ48, the_nameless_one/the_first_spark#w10occ68
+- **observation platform** ×1 (lines 123): the_nameless_one/the_first_spark#w137
+- **mechanical eyes** ×5 (lines 123, 369, 405, 712, 1027): the_nameless_one/the_first_spark#w5604occ2, the_nameless_one/the_first_spark#w5604occ4, the_nameless_one/the_first_spark#w5604occ5, the_nameless_one/the_first_spark#w5604occ9, the_nameless_one/the_first_spark#w5604occ11
+- **tool** ×9 (lines 123, 223, 231, 256, 268, 385, 391, 502) [variant of Tool]: the_nameless_one/the_first_spark#w3145, the_nameless_one/the_first_spark#w3145occ2, the_nameless_one/the_first_spark#w3145occ3, the_nameless_one/the_first_spark#w3145occ4, the_nameless_one/the_first_spark#w3145occ5, the_nameless_one/the_first_spark#w3145occ6 …
+- **the Overseer** ×4 (lines 125, 306, 310, 322): the_nameless_one/the_first_spark#w20occ104, the_nameless_one/the_first_spark#w20occ218, the_nameless_one/the_first_spark#w20occ221, the_nameless_one/the_first_spark#w20occ227
+- **Overseer** ×14 (lines 125, 248, 270, 286, 292, 300, 306, 310, 322, 644, 708, 736, 1045) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w3087, the_nameless_one/the_first_spark#w3087occ2, the_nameless_one/the_first_spark#w3087occ3, the_nameless_one/the_first_spark#w3087occ4, the_nameless_one/the_first_spark#w3087occ5, the_nameless_one/the_first_spark#w3087occ6 …
+- **efficiency** ×10 (lines 129, 654, 694, 759, 815, 886, 894, 896, 918, 1033): the_nameless_one/the_first_spark#w3121, the_nameless_one/the_first_spark#w3121occ2, the_nameless_one/the_first_spark#w3121occ3, the_nameless_one/the_first_spark#w3121occ4, the_nameless_one/the_first_spark#w3121occ5, the_nameless_one/the_first_spark#w3121occ6 …
+- **voices** ×2 (lines 129, 219): the_nameless_one/the_first_spark#w2284, the_nameless_one/the_first_spark#w2284occ2
+- **Year 17,503** ×3 (lines 133, 346, 637) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w2972, the_nameless_one/the_first_spark#w2972occ3, the_nameless_one/the_first_spark#w2972occ6
+- **scene 024.2 — march into the obsidian mines** ×1 (lines 135): L135
+- **obsidian** ×3 (lines 135, 141, 151): L135, the_nameless_one/the_first_spark#w4603, the_nameless_one/the_first_spark#w4603occ2
+- **scene meta:** ×8 (lines 137, 245, 431, 524, 641, 746, 990, 1107): L137, L245, L431, L524, L641, L746 …
+- **location: Anunnaki Obsidian Mine Tunnels** ×1 (lines 138): the_nameless_one/the_first_spark#w5048occ2
+- **time: year 17,503 (Immediately following scene 024.1)** ×1 (lines 139): the_nameless_one/the_first_spark#w328occ3
+- **participants: The Nameless One, five responsive Nameless Ones, Reptilian Overseers, Gruuliths, Dregans** ×1 (lines 140): the_nameless_one/the_first_spark#w6117occ2
+- **five** ×52 (lines 140, 141, 144, 183, 229, 264, 268, 296, 330, 336, 387, 411, 456, 466, 488, 498, 514, 535, 585, 722, 765, 835, 849, 882, 924, 942, 948, 962, 964, 976, 1005, 1007, 1015, 1065, 1071, 1087, 1120, 1122, 1154, 1226, 1228, 1236, 1238, 1244, 1256) [variant of Five]: the_nameless_one/the_first_spark#w1670, the_nameless_one/the_first_spark#w1670occ2, the_nameless_one/the_first_spark#w1670occ3, the_nameless_one/the_first_spark#w1670occ4, the_nameless_one/the_first_spark#w1670occ5, the_nameless_one/the_first_spark#w1670occ6 …
+- **Gruuliths** ×11 (lines 140, 193, 262, 320, 559, 666, 698, 700, 710, 880, 1053) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7040, the_nameless_one/the_first_spark#w7040occ2, the_nameless_one/the_first_spark#w7040occ3, the_nameless_one/the_first_spark#w7040occ4, the_nameless_one/the_first_spark#w7040occ5, the_nameless_one/the_first_spark#w7040occ6 …
+- **Dregans** ×4 (lines 140, 195, 320, 1053) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w4466, the_nameless_one/the_first_spark#w4466occ2, the_nameless_one/the_first_spark#w4466occ3, the_nameless_one/the_first_spark#w4466occ4
+- **focus: Chained slaves are marched through shifting geometry in obsidian corridors; the Nameless One witnesses a wall glyph change from "Obey" to "Choice" and connects with five observant slaves.** ×1 (lines 141): the_nameless_one/the_first_spark#w2564occ2
+- **slaves** ×59 (lines 141, 191, 195, 219, 320, 357, 403, 421, 444, 446, 531, 543, 547, 551, 571, 583, 623, 654, 666, 688, 698, 716, 759, 761, 775, 777, 789, 817, 874, 880, 882, 910, 918, 920, 928, 930, 944, 962, 978, 994, 1003, 1011, 1013, 1015, 1025, 1033, 1037, 1049, 1057, 1073, 1079, 1085, 1095, 1122, 1152, 1154, 1262) [variant of Slaves]: the_nameless_one/the_first_spark#w3584, the_nameless_one/the_first_spark#w3584occ2, the_nameless_one/the_first_spark#w3584occ3, the_nameless_one/the_first_spark#w3584occ4, the_nameless_one/the_first_spark#w3584occ5, the_nameless_one/the_first_spark#w3584occ6 …
+- **corridors** ×6 (lines 141, 151, 155, 191, 201, 371): the_nameless_one/the_first_spark#w2206, the_nameless_one/the_first_spark#w2206occ2, the_nameless_one/the_first_spark#w2206occ3, the_nameless_one/the_first_spark#w2206occ4, the_nameless_one/the_first_spark#w2206occ5, the_nameless_one/the_first_spark#w2206occ6
+- **glyph** ×7 (lines 141, 167, 169, 183, 229, 264, 330): the_nameless_one/the_first_spark#w7043, the_nameless_one/the_first_spark#w7043occ2, the_nameless_one/the_first_spark#w7043occ3, the_nameless_one/the_first_spark#w7043occ4, the_nameless_one/the_first_spark#w7043occ5, the_nameless_one/the_first_spark#w7043occ6 …
+- **change** ×7 (lines 141, 264, 330, 597, 884, 1049): the_nameless_one/the_first_spark#w2352, the_nameless_one/the_first_spark#w2352occ2, the_nameless_one/the_first_spark#w2352occ3, the_nameless_one/the_first_spark#w2352occ4, the_nameless_one/the_first_spark#w2352occ5, the_nameless_one/the_first_spark#w2352occ6 …
+- **continuity: Immediately follows scene 024.1** ×1 (lines 142): the_nameless_one/the_first_spark#w5573occ2
+- **presentation: playable-cutscene** ×2 (lines 143, 869): the_nameless_one/the_first_spark#w2463occ2, the_nameless_one/the_first_spark#w2463occ9
+- **playable-cutscene** ×2 (lines 143, 869): the_nameless_one/the_first_spark#w4828, the_nameless_one/the_first_spark#w4828occ2
+- **cutscene purpose: Introduce the mining complex environment, the shift toward internal choice, and the initial connection with the five responsive Nameless Ones.** ×1 (lines 144): the_nameless_one/the_first_spark#w2827occ4
+- **mining complex** ×4 (lines 144, 361, 543, 591): the_nameless_one/the_first_spark#w7046, the_nameless_one/the_first_spark#w7046occ6, the_nameless_one/the_first_spark#w7046occ8, the_nameless_one/the_first_spark#w7046occ9
+- **choice** ×4 (lines 144, 227, 980) [variant of CHOICE]: the_nameless_one/the_first_spark#w294, the_nameless_one/the_first_spark#w294occ2, the_nameless_one/the_first_spark#w294occ3, the_nameless_one/the_first_spark#w294occ4
+- **connection** ×2 (lines 144, 488): the_nameless_one/the_first_spark#w302, the_nameless_one/the_first_spark#w302occ2
+- **the five** ×27 (lines 144, 264, 268, 330, 336, 387, 411, 535, 585, 835, 849, 882, 924, 964, 1007, 1015, 1065, 1071, 1087, 1120, 1122, 1154, 1236, 1238, 1244) [variant of The Five, variant of The five]: the_nameless_one/the_first_spark#w20occ110, the_nameless_one/the_first_spark#w20occ189, the_nameless_one/the_first_spark#w20occ193, the_nameless_one/the_first_spark#w20occ232, the_nameless_one/the_first_spark#w20occ240, the_nameless_one/the_first_spark#w20occ268 …
+- **First Steps Into Captivity** ×1 (lines 149) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w1678occ3
+- **volcanic glass** ×1 (lines 151): the_nameless_one/the_first_spark#w1511
+- **lava** ×1 (lines 151): the_nameless_one/the_first_spark#w4590
+- **mirror-smoothness** ×1 (lines 151): the_nameless_one/the_first_spark#w4582
+- **procession** ×5 (lines 151, 195, 706, 876, 1015): the_nameless_one/the_first_spark#w7054, the_nameless_one/the_first_spark#w7054occ2, the_nameless_one/the_first_spark#w7054occ3, the_nameless_one/the_first_spark#w7054occ4, the_nameless_one/the_first_spark#w7054occ5
+- **depths** ×5 (lines 151, 217, 482, 486, 553): the_nameless_one/the_first_spark#w1088, the_nameless_one/the_first_spark#w1088occ2, the_nameless_one/the_first_spark#w1088occ3, the_nameless_one/the_first_spark#w1088occ4, the_nameless_one/the_first_spark#w1088occ5
+- **exhaustion** ×9 (lines 151, 268, 298, 314, 500, 551, 761, 837, 1222): the_nameless_one/the_first_spark#w1736, the_nameless_one/the_first_spark#w1736occ2, the_nameless_one/the_first_spark#w1736occ3, the_nameless_one/the_first_spark#w1736occ4, the_nameless_one/the_first_spark#w1736occ5, the_nameless_one/the_first_spark#w1736occ6 …
+- **face** ×10 (lines 151, 310, 371, 1063, 1162, 1164, 1182, 1202, 1210): the_nameless_one/the_first_spark#w625, the_nameless_one/the_first_spark#w625occ2, the_nameless_one/the_first_spark#w625occ3, the_nameless_one/the_first_spark#w625occ4, the_nameless_one/the_first_spark#w625occ5, the_nameless_one/the_first_spark#w625occ6 …
+- **others** ×13 (lines 153, 185, 264, 373, 383, 393, 460, 484, 514, 535, 924, 948, 1240): the_nameless_one/the_first_spark#w114, the_nameless_one/the_first_spark#w114occ2, the_nameless_one/the_first_spark#w114occ3, the_nameless_one/the_first_spark#w114occ4, the_nameless_one/the_first_spark#w114occ5, the_nameless_one/the_first_spark#w114occ6 …
+- **weeping** ×4 (lines 153, 510, 757, 1130): the_nameless_one/the_first_spark#w7063, the_nameless_one/the_first_spark#w7063occ3, the_nameless_one/the_first_spark#w7063occ4, the_nameless_one/the_first_spark#w7063occ5
+- **Dimensions** ×2 (lines 155, 361): the_nameless_one/the_first_spark#w7067, the_nameless_one/the_first_spark#w7067occ2
+- **ceilings** ×1 (lines 155): the_nameless_one/the_first_spark#w7068
+- **Reptilian guards** ×1 (lines 155): the_nameless_one/the_first_spark#w3095occ6
+- **Angles** ×2 (lines 155, 169): the_nameless_one/the_first_spark#w7072, the_nameless_one/the_first_spark#w7072occ2
+- **corners** ×1 (lines 155): the_nameless_one/the_first_spark#w7073
+- **passages** ×6 (lines 155, 195, 876, 952, 974, 1015) [variant of Passages]: the_nameless_one/the_first_spark#w2737, the_nameless_one/the_first_spark#w2737occ2, the_nameless_one/the_first_spark#w2737occ3, the_nameless_one/the_first_spark#w2737occ4, the_nameless_one/the_first_spark#w2737occ5, the_nameless_one/the_first_spark#w2737occ6
+- **architecture** ×1 (lines 155): the_nameless_one/the_first_spark#w1186
+- **alien meaning** ×1 (lines 157): the_nameless_one/the_first_spark#w3010occ4
+- **writing** ×2 (lines 157, 805): the_nameless_one/the_first_spark#w7077, the_nameless_one/the_first_spark#w7077occ2
+- **packets of information** ×1 (lines 157): the_nameless_one/the_first_spark#w7078
+- **information** ×5 (lines 157, 195, 763, 801): the_nameless_one/the_first_spark#w1799, the_nameless_one/the_first_spark#w1799occ2, the_nameless_one/the_first_spark#w1799occ3, the_nameless_one/the_first_spark#w1799occ4, the_nameless_one/the_first_spark#w1799occ5
+- **command** ×5 (lines 157, 276, 672, 698, 1021): the_nameless_one/the_first_spark#w892, the_nameless_one/the_first_spark#w892occ2, the_nameless_one/the_first_spark#w892occ3, the_nameless_one/the_first_spark#w892occ4, the_nameless_one/the_first_spark#w892occ5
+- **OBEY** ×1 (lines 159) [all caps]: the_nameless_one/the_first_spark#w7079
+- **SERVE** ×1 (lines 161) [all caps]: the_nameless_one/the_first_spark#w7080
+- **ENDURE** ×1 (lines 163) [all caps]: the_nameless_one/the_first_spark#w7081
+- **Genetic programming** ×1 (lines 165) [variant of genetic programming]: the_nameless_one/the_first_spark#w4179occ2
+- **cellular level** ×1 (lines 165): the_nameless_one/the_first_spark#w6908occ2
+- **Muscles** ×3 (lines 165, 286, 448) [variant of muscles]: the_nameless_one/the_first_spark#w1189, the_nameless_one/the_first_spark#w1189occ2, the_nameless_one/the_first_spark#w1189occ3
+- **changed** ×9 (lines 169, 183, 316, 539, 716, 833, 1009, 1017, 1252): the_nameless_one/the_first_spark#w99, the_nameless_one/the_first_spark#w99occ2, the_nameless_one/the_first_spark#w99occ3, the_nameless_one/the_first_spark#w99occ4, the_nameless_one/the_first_spark#w99occ5, the_nameless_one/the_first_spark#w99occ6 …
+- **Edges** ×1 (lines 169): the_nameless_one/the_first_spark#w7085
+- **OBEDIENCE** ×1 (lines 169) [all caps]: the_nameless_one/the_first_spark#w7087
+- **CHOICE** ×1 (lines 171) [all caps, variant of choice]: the_nameless_one/the_first_spark#w5473
+- **word** ×5 (lines 173, 377, 672, 1204, 1216): the_nameless_one/the_first_spark#w2569, the_nameless_one/the_first_spark#w2569occ2, the_nameless_one/the_first_spark#w2569occ3, the_nameless_one/the_first_spark#w2569occ4, the_nameless_one/the_first_spark#w2569occ5
+- **silence** ×7 (lines 173, 722, 744, 769, 781, 1037, 1250) [variant of Silence]: the_nameless_one/the_first_spark#w665, the_nameless_one/the_first_spark#w665occ2, L744, the_nameless_one/the_first_spark#w665occ3, the_nameless_one/the_first_spark#w665occ4, the_nameless_one/the_first_spark#w665occ5 …
+- **belief** ×2 (lines 175, 528): the_nameless_one/the_first_spark#w7092, the_nameless_one/the_first_spark#w7092occ2
+- **knew** ×6 (lines 177, 625, 803, 882, 1242): the_nameless_one/the_first_spark#w2776, the_nameless_one/the_first_spark#w2776occ2, the_nameless_one/the_first_spark#w2776occ3, the_nameless_one/the_first_spark#w2776occ4, the_nameless_one/the_first_spark#w2776occ5, the_nameless_one/the_first_spark#w2776occ6
+- **A Reptilian guard** ×1 (lines 179): the_nameless_one/the_first_spark#w233occ8
+- **ankle joints** ×1 (lines 179): the_nameless_one/the_first_spark#w7100
+- **we** ×25 (lines 181, 326, 383, 387, 391, 450, 609, 629, 728, 813, 926, 956, 960, 970, 972, 1093, 1240): the_nameless_one/the_first_spark#w309, the_nameless_one/the_first_spark#w309occ2, the_nameless_one/the_first_spark#w309occ3, the_nameless_one/the_first_spark#w309occ4, the_nameless_one/the_first_spark#w309occ5, the_nameless_one/the_first_spark#w309occ6 …
+- **The commands** ×1 (lines 181): the_nameless_one/the_first_spark#w10occ66
+- **collapse** ×5 (lines 183, 262, 795, 886, 1118): the_nameless_one/the_first_spark#w2479, the_nameless_one/the_first_spark#w2479occ2, the_nameless_one/the_first_spark#w2479occ3, the_nameless_one/the_first_spark#w2479occ4, the_nameless_one/the_first_spark#w2479occ5
+- **individuals** ×2 (lines 183, 765): the_nameless_one/the_first_spark#w1785, the_nameless_one/the_first_spark#w1785occ2
+- **the glyph** ×3 (lines 183, 264, 330): the_nameless_one/the_first_spark#w20occ131, the_nameless_one/the_first_spark#w20occ190, the_nameless_one/the_first_spark#w20occ233
+- **Five** ×14 (lines 183, 248, 403, 434, 435, 438, 527, 749, 866, 870, 993, 1110, 1111, 1114) [capitalised mid-sentence, variant of five]: the_nameless_one/the_first_spark#w2023, the_nameless_one/the_first_spark#w2023occ2, the_nameless_one/the_first_spark#w2023occ3, the_nameless_one/the_first_spark#w2023occ4, the_nameless_one/the_first_spark#w2023occ5, the_nameless_one/the_first_spark#w2023occ6 …
+- **seed** ×2 (lines 183, 839): the_nameless_one/the_first_spark#w970, the_nameless_one/the_first_spark#w970occ2
+- **possibility** ×6 (lines 183, 328, 498, 827, 839, 922): the_nameless_one/the_first_spark#w2419, the_nameless_one/the_first_spark#w2419occ2, the_nameless_one/the_first_spark#w2419occ3, the_nameless_one/the_first_spark#w2419occ4, the_nameless_one/the_first_spark#w2419occ5, the_nameless_one/the_first_spark#w2419occ6
+- **relationship** ×2 (lines 189, 1258): the_nameless_one/the_first_spark#w884, the_nameless_one/the_first_spark#w884occ2
+- **Passages** ×1 (lines 189) [variant of passages]: the_nameless_one/the_first_spark#w7102
+- **Stairways** ×1 (lines 189): the_nameless_one/the_first_spark#w7103
+- **The Anunnaki complex** ×1 (lines 189): the_nameless_one/the_first_spark#w10occ69
+- **a three-dimensional labyrinth** ×1 (lines 189): the_nameless_one/the_first_spark#w27occ24
+- **Other slaves** ×1 (lines 191): the_nameless_one/the_first_spark#w1412
+- **established** ×5 (lines 191, 1033, 1120, 1208, 1262): the_nameless_one/the_first_spark#w941, the_nameless_one/the_first_spark#w941occ2, the_nameless_one/the_first_spark#w941occ3, the_nameless_one/the_first_spark#w941occ4, the_nameless_one/the_first_spark#w941occ5
+- **long** ×13 (lines 191, 371, 383, 478, 484, 490, 652, 769, 819, 876, 932, 1017, 1158): the_nameless_one/the_first_spark#w2024, the_nameless_one/the_first_spark#w2024occ2, the_nameless_one/the_first_spark#w2024occ3, the_nameless_one/the_first_spark#w2024occ4, the_nameless_one/the_first_spark#w2024occ5, the_nameless_one/the_first_spark#w2024occ6 …
+- **the mining operation** ×3 (lines 191, 229, 268) [variant of The mining operation]: the_nameless_one/the_first_spark#w20occ135, the_nameless_one/the_first_spark#w20occ165, the_nameless_one/the_first_spark#w20occ196
+- **species** ×7 (lines 191, 553, 567, 753, 880, 900, 1023): the_nameless_one/the_first_spark#w1944, the_nameless_one/the_first_spark#w1944occ2, the_nameless_one/the_first_spark#w1944occ3, the_nameless_one/the_first_spark#w1944occ4, the_nameless_one/the_first_spark#w1944occ5, the_nameless_one/the_first_spark#w1944occ6 …
+- **internal light** ×1 (lines 193): the_nameless_one/the_first_spark#w2116occ4
+- **Leathery wings** ×1 (lines 195): the_nameless_one/the_first_spark#w7119
+- **wings** ×2 (lines 195, 1053): the_nameless_one/the_first_spark#w4537, the_nameless_one/the_first_spark#w4537occ2
+- **spaces** ×4 (lines 195, 920, 1055, 1178): the_nameless_one/the_first_spark#w21, the_nameless_one/the_first_spark#w21occ2, the_nameless_one/the_first_spark#w21occ3, the_nameless_one/the_first_spark#w21occ4
+- **life** ×4 (lines 195, 595, 791, 916): the_nameless_one/the_first_spark#w452, the_nameless_one/the_first_spark#w452occ2, the_nameless_one/the_first_spark#w452occ3, the_nameless_one/the_first_spark#w452occ4
+- **clicked** ×2 (lines 195, 904): the_nameless_one/the_first_spark#w7124, the_nameless_one/the_first_spark#w7124occ2
+- **obsidian floors** ×1 (lines 195): the_nameless_one/the_first_spark#w4603occ3
+- **movement** ×6 (lines 195, 1071, 1077, 1136, 1140, 1148) [variant of Movement]: the_nameless_one/the_first_spark#w1276, the_nameless_one/the_first_spark#w1276occ2, the_nameless_one/the_first_spark#w1276occ3, the_nameless_one/the_first_spark#w1276occ4, the_nameless_one/the_first_spark#w1276occ5, the_nameless_one/the_first_spark#w1276occ6
+- **use** ×3 (lines 195, 357, 819): the_nameless_one/the_first_spark#w654, the_nameless_one/the_first_spark#w654occ2, the_nameless_one/the_first_spark#w654occ3
+- **gazes** ×2 (lines 197, 906): the_nameless_one/the_first_spark#w7128, the_nameless_one/the_first_spark#w7128occ2
+- **physical touch** ×1 (lines 197): the_nameless_one/the_first_spark#w192occ4
+- **Fresh meat** ×1 (lines 197): the_nameless_one/the_first_spark#w7129
+- **New blood** ×1 (lines 197): the_nameless_one/the_first_spark#w5887
+- **Potential prey** ×1 (lines 197): the_nameless_one/the_first_spark#w7131
+- **potential competition** ×1 (lines 197): the_nameless_one/the_first_spark#w40
+- **days** ×3 (lines 197, 199, 260) [variant of Days]: the_nameless_one/the_first_spark#w2003, the_nameless_one/the_first_spark#w2003occ2, the_nameless_one/the_first_spark#w2003occ3
+- **weeks** ×3 (lines 197, 199, 535): the_nameless_one/the_first_spark#w6274, the_nameless_one/the_first_spark#w6274occ2, the_nameless_one/the_first_spark#w6274occ3
+- **outcome** ×3 (lines 203, 1037, 1266): the_nameless_one/the_first_spark#w3248, the_nameless_one/the_first_spark#w3248occ2, the_nameless_one/the_first_spark#w3248occ3
+- **will not be weak** ×1 (lines 205): the_nameless_one/the_first_spark#w872occ4
+- **I will be free** ×1 (lines 207): the_nameless_one/the_first_spark#w337occ9
+- **absolute** ×11 (lines 209, 500, 555, 557, 648, 757, 1025, 1049, 1065, 1085, 1097): the_nameless_one/the_first_spark#w972, the_nameless_one/the_first_spark#w972occ2, the_nameless_one/the_first_spark#w972occ3, the_nameless_one/the_first_spark#w972occ4, the_nameless_one/the_first_spark#w972occ5, the_nameless_one/the_first_spark#w972occ6 …
+- **certainty** ×4 (lines 209, 555, 1051, 1242): the_nameless_one/the_first_spark#w2147, the_nameless_one/the_first_spark#w2147occ2, the_nameless_one/the_first_spark#w2147occ3, the_nameless_one/the_first_spark#w2147occ4
+- **branded** ×2 (lines 209, 880): the_nameless_one/the_first_spark#w7138, the_nameless_one/the_first_spark#w7138occ2
+- **cruel** ×4 (lines 209, 334, 535, 815): the_nameless_one/the_first_spark#w4854, the_nameless_one/the_first_spark#w4854occ2, the_nameless_one/the_first_spark#w4854occ3, the_nameless_one/the_first_spark#w4854occ4
+- **logic** ×3 (lines 211, 385, 452): the_nameless_one/the_first_spark#w929, the_nameless_one/the_first_spark#w929occ2, the_nameless_one/the_first_spark#w929occ3
+- **burned** ×4 (lines 211, 213, 464, 627): the_nameless_one/the_first_spark#w4571, the_nameless_one/the_first_spark#w4571occ2, the_nameless_one/the_first_spark#w4571occ3, the_nameless_one/the_first_spark#w4571occ4
+- **calculation** ×3 (lines 211, 1001, 1067): the_nameless_one/the_first_spark#w3464, the_nameless_one/the_first_spark#w3464occ2, the_nameless_one/the_first_spark#w3464occ3
+- **careful planning** ×1 (lines 211): the_nameless_one/the_first_spark#w1580
+- **patience** ×2 (lines 211, 1033): the_nameless_one/the_first_spark#w474, the_nameless_one/the_first_spark#w474occ2
+- **acceptance** ×2 (lines 211, 831): the_nameless_one/the_first_spark#w4797, the_nameless_one/the_first_spark#w4797occ2
+- **hope** ×10 (lines 213, 215, 237, 276, 328, 613, 716, 1003, 1049) [variant of Hope]: the_nameless_one/the_first_spark#w3297, the_nameless_one/the_first_spark#w3297occ2, the_nameless_one/the_first_spark#w3297occ3, the_nameless_one/the_first_spark#w3297occ4, the_nameless_one/the_first_spark#w3297occ5, the_nameless_one/the_first_spark#w3297occ6 …
+- **slave** ×22 (lines 215, 249, 252, 268, 272, 292, 334, 409, 502, 520, 528, 567, 700, 708, 805, 819, 867, 870, 904, 1007, 1029, 1045) [variant of Slave]: the_nameless_one/the_first_spark#w3274, the_nameless_one/the_first_spark#w3274occ2, the_nameless_one/the_first_spark#w3274occ3, the_nameless_one/the_first_spark#w3274occ4, the_nameless_one/the_first_spark#w3274occ5, the_nameless_one/the_first_spark#w3274occ6 …
+- **The corridor** ×1 (lines 217): the_nameless_one/the_first_spark#w10occ76
+- **a vast cavern** ×1 (lines 217): the_nameless_one/the_first_spark#w27occ26
+- **breath** ×5 (lines 217, 221, 892, 942, 1140) [variant of Breath]: the_nameless_one/the_first_spark#w2163, the_nameless_one/the_first_spark#w2163occ2, the_nameless_one/the_first_spark#w2163occ3, the_nameless_one/the_first_spark#w2163occ4, the_nameless_one/the_first_spark#w2163occ5
+- **The mining operation** ×1 (lines 217) [variant of the mining operation]: the_nameless_one/the_first_spark#w10occ77
+- **sprawled** ×5 (lines 217, 262, 837, 1118, 1250): the_nameless_one/the_first_spark#w1341, the_nameless_one/the_first_spark#w1341occ2, the_nameless_one/the_first_spark#w1341occ3, the_nameless_one/the_first_spark#w1341occ4, the_nameless_one/the_first_spark#w1341occ5
+- **vision** ×4 (lines 217, 1071, 1210, 1222): the_nameless_one/the_first_spark#w2717, the_nameless_one/the_first_spark#w2717occ2, the_nameless_one/the_first_spark#w2717occ3, the_nameless_one/the_first_spark#w2717occ4
+- **excavated stone** ×1 (lines 217): the_nameless_one/the_first_spark#w2782
+- **harsh illumination** ×1 (lines 217): the_nameless_one/the_first_spark#w6145occ4
+- **floating light-spheres** ×1 (lines 217): the_nameless_one/the_first_spark#w5223
+- **captured stars** ×1 (lines 217): the_nameless_one/the_first_spark#w2748
+- **Thousands of slaves** ×6 (lines 219, 320, 543, 666, 880, 1015): the_nameless_one/the_first_spark#w7148, the_nameless_one/the_first_spark#w7148occ3, the_nameless_one/the_first_spark#w7148occ4, the_nameless_one/the_first_spark#w7148occ5, the_nameless_one/the_first_spark#w7148occ6, the_nameless_one/the_first_spark#w7148occ7
+- **excavation** ×3 (lines 219, 543, 652): the_nameless_one/the_first_spark#w3551, the_nameless_one/the_first_spark#w3551occ2, the_nameless_one/the_first_spark#w3551occ3
+- **crude tools** ×2 (lines 219, 282): the_nameless_one/the_first_spark#w614, the_nameless_one/the_first_spark#w614occ4
+- **massive baskets** ×1 (lines 219): the_nameless_one/the_first_spark#w420occ3
+- **baskets** ×3 (lines 219, 714, 734) [variant of Baskets]: the_nameless_one/the_first_spark#w7151, the_nameless_one/the_first_spark#w7151occ2, the_nameless_one/the_first_spark#w7151occ3
+- **ore** ×3 (lines 219, 282, 654) [variant of Ore]: the_nameless_one/the_first_spark#w7152, the_nameless_one/the_first_spark#w7152occ2, the_nameless_one/the_first_spark#w7152occ3
+- **narrow walkways** ×1 (lines 219): the_nameless_one/the_first_spark#w7153
+- **tunnel mouths** ×1 (lines 219): the_nameless_one/the_first_spark#w2838
+- **pickaxes** ×1 (lines 219) [variant of Pickaxes]: the_nameless_one/the_first_spark#w7158
+- **shouting commands** ×1 (lines 219): the_nameless_one/the_first_spark#w7159
+- **languages** ×1 (lines 219): the_nameless_one/the_first_spark#w6056
+- **groan** ×1 (lines 219): the_nameless_one/the_first_spark#w7160
+- **crack** ×1 (lines 219): the_nameless_one/the_first_spark#w2416
+- **rock dust** ×1 (lines 221): the_nameless_one/the_first_spark#w632occ4
+- **suspended** ×3 (lines 221, 286, 1158): the_nameless_one/the_first_spark#w2491, the_nameless_one/the_first_spark#w2491occ2, the_nameless_one/the_first_spark#w2491occ3
+- **halos** ×1 (lines 221): the_nameless_one/the_first_spark#w7161
+- **light-spheres** ×1 (lines 221): the_nameless_one/the_first_spark#w1136occ5
+- **lungs** ×1 (lines 221) [variant of Lungs]: the_nameless_one/the_first_spark#w1358
+- **grit** ×1 (lines 221): the_nameless_one/the_first_spark#w7163
+- **struggle** ×5 (lines 221, 336, 387, 698, 827): the_nameless_one/the_first_spark#w4020, the_nameless_one/the_first_spark#w4020occ2, the_nameless_one/the_first_spark#w4020occ3, the_nameless_one/the_first_spark#w4020occ4, the_nameless_one/the_first_spark#w4020occ5
+- **Reptilian Overseers** ×3 (lines 223, 696, 878) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w3095occ8, the_nameless_one/the_first_spark#w3095occ28, the_nameless_one/the_first_spark#w3095occ51
+- **water** ×6 (lines 223, 510, 886, 1095, 1130, 1194): the_nameless_one/the_first_spark#w571, the_nameless_one/the_first_spark#w571occ2, the_nameless_one/the_first_spark#w571occ3, the_nameless_one/the_first_spark#w571occ4, the_nameless_one/the_first_spark#w571occ5, the_nameless_one/the_first_spark#w571occ6
+- **energy whips** ×2 (lines 223, 952): the_nameless_one/the_first_spark#w375, the_nameless_one/the_first_spark#w375occ10
+- **whips** ×7 (lines 223, 761, 797, 847, 952, 1148): the_nameless_one/the_first_spark#w7171, the_nameless_one/the_first_spark#w7171occ2, the_nameless_one/the_first_spark#w7171occ3, the_nameless_one/the_first_spark#w7171occ4, the_nameless_one/the_first_spark#w7171occ5, the_nameless_one/the_first_spark#w7171occ6 …
+- **clawed hands** ×3 (lines 223, 310, 779): the_nameless_one/the_first_spark#w7172, the_nameless_one/the_first_spark#w7172occ2, the_nameless_one/the_first_spark#w7172occ4
+- **hands** ×9 (lines 223, 231, 256, 310, 334, 698, 779, 1182, 1210) [variant of Hands]: the_nameless_one/the_first_spark#w570, the_nameless_one/the_first_spark#w570occ2, the_nameless_one/the_first_spark#w570occ3, the_nameless_one/the_first_spark#w570occ4, the_nameless_one/the_first_spark#w570occ5, the_nameless_one/the_first_spark#w570occ6 …
+- **a Gruulith** ×2 (lines 223, 334): the_nameless_one/the_first_spark#w27occ32, the_nameless_one/the_first_spark#w27occ48
+- **Gruulith** ×6 (lines 223, 248, 334, 336, 403, 644) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w4465, the_nameless_one/the_first_spark#w4465occ2, the_nameless_one/the_first_spark#w4465occ3, the_nameless_one/the_first_spark#w4465occ4, the_nameless_one/the_first_spark#w4465occ5, the_nameless_one/the_first_spark#w4465occ6
+- **rest** ×6 (lines 223, 444, 456, 837, 1118, 1222): the_nameless_one/the_first_spark#w3791, the_nameless_one/the_first_spark#w3791occ2, the_nameless_one/the_first_spark#w3791occ3, the_nameless_one/the_first_spark#w3791occ4, the_nameless_one/the_first_spark#w3791occ5, the_nameless_one/the_first_spark#w3791occ6
+- **together** ×8 (lines 223, 264, 535, 682, 825, 1001, 1015, 1093): the_nameless_one/the_first_spark#w1230, the_nameless_one/the_first_spark#w1230occ2, the_nameless_one/the_first_spark#w1230occ3, the_nameless_one/the_first_spark#w1230occ4, the_nameless_one/the_first_spark#w1230occ5, the_nameless_one/the_first_spark#w1230occ6 …
+- **This is where I will work. This is where I will break. Or this is where I will begin.** ×1 (lines 225): the_nameless_one/the_first_spark#w1999occ4
+- **The choice—if it could be called a choice—crystallized with terrible clarity. Break or begin. Submit or resist. Die as designed or survive as something the makers hadn't intended.** ×1 (lines 227): the_nameless_one/the_first_spark#w10occ84
+- **The five who had noticed the changing glyph were scattered through the new arrivals being processed into the mining operation, but the Nameless One felt their presence like distant stars—dim, but there. Potential allies. Potential kindling for the spark that refused to die.** ×1 (lines 229): the_nameless_one/the_first_spark#w10occ85
+- **The Reptilian guard yanked the chain one final time, pulling the Nameless One toward a tool station where crude implements waited. A pickaxe. Heavy, poorly balanced, designed for function rather than comfort. The Nameless One's hands closed around the worn handle—the first tool they had ever held, the first object they had ever chosen to grip.** ×1 (lines 231): the_nameless_one/the_first_spark#w10occ86
+- **It felt like a weapon.** ×1 (lines 233): the_nameless_one/the_first_spark#w291occ5
+- **The spark flared.** ×1 (lines 235): the_nameless_one/the_first_spark#w10occ88
+- **And deep in the cavity of their chest, something that would later be called Geralt began—without knowledge, without intention, without anything except blind, desperate hope—to form.** ×1 (lines 237): the_nameless_one/the_first_spark#w658occ7
+- **chest** ×7 (lines 237, 268, 298, 849, 892, 954, 1087): the_nameless_one/the_first_spark#w1927, the_nameless_one/the_first_spark#w1927occ2, the_nameless_one/the_first_spark#w1927occ3, the_nameless_one/the_first_spark#w1927occ4, the_nameless_one/the_first_spark#w1927occ5, the_nameless_one/the_first_spark#w1927occ6 …
+- **~Year 17,503 (Hours into first shift)** ×1 (lines 241): the_nameless_one/the_first_spark#p4416occ9
+- **Year** ×2 (lines 241, 859) [capitalised mid-sentence, variant of year]: the_nameless_one/the_first_spark#w2972occ2, the_nameless_one/the_first_spark#w2972occ8
+- **scene 024.3 — the first telekinetic defiance** ×1 (lines 243): L243
+- **location: Main Mining Excavation Cavern** ×1 (lines 246): the_nameless_one/the_first_spark#w5048occ3
+- **time: year 17,503 (Hours into the first work shift)** ×1 (lines 247): the_nameless_one/the_first_spark#w328occ6
+- **participants: The Nameless One, Reptilian Overseer, Exhausted Slave, The Five, Gruulith Guard** ×1 (lines 248): the_nameless_one/the_first_spark#w6117occ3
+- **Slave** ×5 (lines 248, 432, 864, 991, 1108) [capitalised mid-sentence, variant of slave]: the_nameless_one/the_first_spark#w7193, the_nameless_one/the_first_spark#w7193occ2, the_nameless_one/the_first_spark#w7193occ4, the_nameless_one/the_first_spark#w7193occ5, the_nameless_one/the_first_spark#w7193occ6
+- **The Five** ×6 (lines 248, 434, 527, 749, 866, 993) [capitalised mid-sentence, variant of the five, variant of The five]: the_nameless_one/the_first_spark#w10occ90, the_nameless_one/the_first_spark#w10occ152, the_nameless_one/the_first_spark#w10occ175, the_nameless_one/the_first_spark#w10occ247, the_nameless_one/the_first_spark#w10occ290, the_nameless_one/the_first_spark#w10occ328
+- **focus: When an overseer moves to strike an exhausted slave, the Nameless One's latent telekinesis erupts, freezing the energy whip in mid-air and striking the overseer before guards intervene.** ×1 (lines 249): the_nameless_one/the_first_spark#w2564occ3
+- **continuity: Hours after scene 024.2** ×1 (lines 250): the_nameless_one/the_first_spark#w5573occ3
+- **cutscene purpose: Demonstrate Geralt's first telekinetic breakthrough and its effect on slave and overseer morale.** ×1 (lines 252): the_nameless_one/the_first_spark#w2827occ6
+- **The First Rebellion** ×1 (lines 254): the_nameless_one/the_first_spark#w10occ91
+- **The work was brutal in ways that transcended physical suffering. Yes, the body screamed—muscles tearing themselves apart with exertion they'd never been prepared for, bones grinding in joints that hadn't properly seated, hands splitting open as crude tool handles abraded flesh that had never known calluses. But the true agony was mental.** ×1 (lines 256): the_nameless_one/the_first_spark#w10occ92
+- **brutal** ×4 (lines 256, 759, 815, 1124): the_nameless_one/the_first_spark#w3302, the_nameless_one/the_first_spark#w3302occ2, the_nameless_one/the_first_spark#w3302occ3, the_nameless_one/the_first_spark#w3302occ4
+- **Every strike of the pickaxe reinforced the reality: This is what you are. This is what you will always be.** ×1 (lines 258): the_nameless_one/the_first_spark#w1797
+- **Hours passed. Or days. Time lost meaning in the eternal half-light of the cavern, where no sun rose or set to mark the passage of moments. The Nameless One swung the pickaxe. Felt the impact shudder up their arms. Watched stone chip and crumble. Filled the basket. Emptied the basket. Returned for more.** ×1 (lines 260): the_nameless_one/the_first_spark#w6772occ4
+- **Time** ×2 (lines 260, 535) [variant of time]: the_nameless_one/the_first_spark#w15, the_nameless_one/the_first_spark#w15occ3
+- **Around them, other Nameless Ones labored in various states of collapse. Some had already fallen, bodies sprawled where they'd dropped, dragged away by Gruuliths when they failed to rise. Others persisted through what could only be described as mechanical function—mind gone, body continuing through momentum alone.** ×1 (lines 262): the_nameless_one/the_first_spark#w1207occ3
+- **But the five—those five who had seen the glyph change—they remained aware. The Nameless One felt them scattered through the work site, each struggling with their own assignment, each barely holding consciousness together. Yet aware. Present. The spark recognizing itself in others.** ×1 (lines 264): the_nameless_one/the_first_spark#w285occ16
+- **Then it happened.** ×1 (lines 266): the_nameless_one/the_first_spark#w576occ5
+- **A figure three positions down the line—one of the five, though the Nameless One didn't yet think of them that way—dropped their tool. The clatter of metal against stone seemed impossibly loud despite the ambient noise of the mining operation. The slave stood there, swaying, chest heaving with exhaustion, eyes glazed.** ×1 (lines 268): the_nameless_one/the_first_spark#w233occ10
+- **positions** ×7 (lines 268, 498, 710, 1033, 1073, 1118, 1236): the_nameless_one/the_first_spark#w2082, the_nameless_one/the_first_spark#w2082occ2, the_nameless_one/the_first_spark#w2082occ3, the_nameless_one/the_first_spark#w2082occ4, the_nameless_one/the_first_spark#w2082occ5, the_nameless_one/the_first_spark#w2082occ6 …
+- **The Reptilian Overseer was on them instantly.** ×1 (lines 270): the_nameless_one/the_first_spark#w10occ98
+- **The energy whip uncoiled with a sound like tearing fabric. Violet light danced along its length, hungry for flesh, for pain, for the satisfaction of enforcing discipline through agony. The Reptilian's arm drew back, preparing to strike. The fallen slave remained motionless, too exhausted even to flinch.** ×1 (lines 272): the_nameless_one/the_first_spark#w10occ99
+- **motionless** ×3 (lines 272, 696, 1238): the_nameless_one/the_first_spark#w6454, the_nameless_one/the_first_spark#w6454occ2, the_nameless_one/the_first_spark#w6454occ3
+- **No.** ×2 (lines 274, 375) [variant of NO.]: the_nameless_one/the_first_spark#w1865occ3, the_nameless_one/the_first_spark#w1865occ4
+- **The thought formed with crystal clarity in the Nameless One's consciousness. Not a plea. Not a hope. A command.** ×1 (lines 276): the_nameless_one/the_first_spark#w10occ102
+- **crystal** ×11 (lines 276, 367, 589, 593, 607, 625, 724, 849, 954, 976, 1087): the_nameless_one/the_first_spark#w1113, the_nameless_one/the_first_spark#w1113occ2, the_nameless_one/the_first_spark#w1113occ3, the_nameless_one/the_first_spark#w1113occ4, the_nameless_one/the_first_spark#w1113occ5, the_nameless_one/the_first_spark#w1113occ6 …
+- **NO.** ×1 (lines 278) [all caps, variant of No.]: the_nameless_one/the_first_spark#w7227
+- **The spark erupted.** ×1 (lines 280): the_nameless_one/the_first_spark#w10occ103
+- **Power flooded through neural pathways that suddenly blazed with capability the Anunnaki had woven into genetic code for their own purposes—telekinesis, the ability to manipulate matter through force of will alone. Meant to be used for moving ore, for clearing rubble, for tasks that required precision beyond what crude tools could provide. But power, once granted, couldn't be limited to approved applications.** ×1 (lines 282): the_nameless_one/the_first_spark#w6711
+- **capability** ×6 (lines 282, 601, 880, 918, 1162, 1190): the_nameless_one/the_first_spark#w1971, the_nameless_one/the_first_spark#w1971occ2, the_nameless_one/the_first_spark#w1971occ3, the_nameless_one/the_first_spark#w1971occ4, the_nameless_one/the_first_spark#w1971occ5, the_nameless_one/the_first_spark#w1971occ6
+- **The Nameless One's hand shot out, fingers splaying. Consciousness latched onto the whip mid-strike with desperate intensity. And the whip—the terrible, searing instrument of torment—stopped.** ×1 (lines 284): the_nameless_one/the_first_spark#w10occ104
+- **hand** ×9 (lines 284, 462, 488, 668, 686, 805, 936, 1200, 1206): the_nameless_one/the_first_spark#w1919, the_nameless_one/the_first_spark#w1919occ2, the_nameless_one/the_first_spark#w1919occ3, the_nameless_one/the_first_spark#w1919occ4, the_nameless_one/the_first_spark#w1919occ5, the_nameless_one/the_first_spark#w1919occ6 …
+- **the whip** ×12 (lines 284, 286, 304, 330, 365, 379, 387, 403, 456, 708, 1007) [variant of The whip]: the_nameless_one/the_first_spark#w20occ201, the_nameless_one/the_first_spark#w20occ202, the_nameless_one/the_first_spark#w20occ206, the_nameless_one/the_first_spark#w20occ217, the_nameless_one/the_first_spark#w20occ235, the_nameless_one/the_first_spark#w20occ254 …
+- **It hung suspended in the air, frozen mid-arc, violet energy crackling with frustrated hunger. The Overseer roared in fury, pulling against the invisible resistance. Muscles bunched beneath scales. Claws dug into the whip's handle. But the weapon didn't move. Couldn't move.** ×1 (lines 286): the_nameless_one/the_first_spark#w291occ6
+- **scales** ×8 (lines 286, 567, 658, 769, 890, 1029, 1033, 1085): the_nameless_one/the_first_spark#w3225, the_nameless_one/the_first_spark#w3225occ2, the_nameless_one/the_first_spark#w3225occ3, the_nameless_one/the_first_spark#w3225occ4, the_nameless_one/the_first_spark#w3225occ5, the_nameless_one/the_first_spark#w3225occ6 …
+- **The first rule of cages: they're made of the keeper's fear, not your bars.** ×1 (lines 288): the_nameless_one/the_first_spark#w10occ106
+- **Time seemed to slow. The Nameless One felt awareness expanding, hyperfocusing on the moment with intensity that bordered on painful. Every detail crystallized with impossible clarity:** ×1 (lines 290): the_nameless_one/the_first_spark#w15occ2
+- **The Overseer's eyes widening with disbelief that a newly-created slave could manifest this level of control.** ×1 (lines 292): the_nameless_one/the_first_spark#w10occ108
+- **The other Nameless Ones freezing mid-motion, heads turning, witnessing the impossible.** ×1 (lines 294): the_nameless_one/the_first_spark#w10occ109
+- **The five—all five—straightening from their labor, attention locked on the confrontation with laser focus.** ×1 (lines 296): the_nameless_one/the_first_spark#w10occ110
+- **The spark within the Nameless One's chest blazing like a star gone supernova, feeding on anger and desperation and the sheer, bloody-minded refusal to watch another being tortured for the crime of exhaustion.** ×1 (lines 298): the_nameless_one/the_first_spark#w10occ111
+- **The whip** ×3 (lines 300, 306, 310) [variant of the whip]: the_nameless_one/the_first_spark#w10occ112, the_nameless_one/the_first_spark#w10occ115, the_nameless_one/the_first_spark#w10occ117
+- **The Nameless One's fingers** ×1 (lines 304): the_nameless_one/the_first_spark#w10occ114
+- **breathing** ×5 (lines 304, 446, 510, 1130, 1244): the_nameless_one/the_first_spark#w587, the_nameless_one/the_first_spark#w587occ2, the_nameless_one/the_first_spark#w587occ3, the_nameless_one/the_first_spark#w587occ4, the_nameless_one/the_first_spark#w587occ5
+- **The weapon** ×1 (lines 306): the_nameless_one/the_first_spark#w10occ116
+- **Blood** ×2 (lines 310, 448): the_nameless_one/the_first_spark#w7258, the_nameless_one/the_first_spark#w7258occ2
+- **hundreds of Overseers** ×1 (lines 320): the_nameless_one/the_first_spark#w713
+- **nose** ×2 (lines 320, 448): the_nameless_one/the_first_spark#w7275, the_nameless_one/the_first_spark#w7275occ2
+- **eye** ×9 (lines 322, 1111, 1168, 1170, 1174, 1180, 1182, 1210): the_nameless_one/the_first_spark#w2211, the_nameless_one/the_first_spark#w2211occ3, the_nameless_one/the_first_spark#w2211occ4, the_nameless_one/the_first_spark#w2211occ5, the_nameless_one/the_first_spark#w2211occ6, the_nameless_one/the_first_spark#w2211occ7 …
+- **faces** ×4 (lines 328, 543, 920, 1228): the_nameless_one/the_first_spark#w773, the_nameless_one/the_first_spark#w773occ2, the_nameless_one/the_first_spark#w773occ3, the_nameless_one/the_first_spark#w773occ4
+- **whispered** ×13 (lines 330, 472, 484, 609, 702, 819, 843, 884, 908, 966, 1047, 1196, 1240): the_nameless_one/the_first_spark#w1566, the_nameless_one/the_first_spark#w1566occ2, the_nameless_one/the_first_spark#w1566occ3, the_nameless_one/the_first_spark#w1566occ4, the_nameless_one/the_first_spark#w1566occ5, the_nameless_one/the_first_spark#w1566occ6 …
+- **The moment** ×1 (lines 332): the_nameless_one/the_first_spark#w10occ126
+- **Fear** ×2 (lines 338, 1049) [variant of fear]: the_nameless_one/the_first_spark#w1676, the_nameless_one/the_first_spark#w1676occ2
+- **masters** ×12 (lines 340, 557, 609, 718, 757, 815, 1027, 1035, 1051, 1124, 1136): the_nameless_one/the_first_spark#w4649, the_nameless_one/the_first_spark#w4649occ2, the_nameless_one/the_first_spark#w4649occ3, the_nameless_one/the_first_spark#w4649occ4, the_nameless_one/the_first_spark#w4649occ5, the_nameless_one/the_first_spark#w4649occ6 …
+- **valuable** ×4 (lines 342, 383, 391, 801): the_nameless_one/the_first_spark#w1806, the_nameless_one/the_first_spark#w1806occ2, the_nameless_one/the_first_spark#w1806occ3, the_nameless_one/the_first_spark#w1806occ4
+- **scene 024.4** ×1 (lines 348): L348
+- **scene meta** ×1 (lines 350): L350
+- **location: Anunnaki Crystalline Observatory** ×1 (lines 351): the_nameless_one/the_first_spark#w5048occ4
+- **time: year 17,503** ×2 (lines 352, 643): the_nameless_one/the_first_spark#w328occ7, the_nameless_one/the_first_spark#w328occ14
+- **participants: Anunnaki Elders / Observers** ×1 (lines 353): the_nameless_one/the_first_spark#w6117occ4
+- **focus: Observing Geralt's telekinetic outburst** ×1 (lines 354): the_nameless_one/the_first_spark#w2564occ5
+- **continuity: Immediately follows scene 024.3** ×1 (lines 355): the_nameless_one/the_first_spark#w5573occ4
+- **cutscene purpose: Reveal the Anunnaki's cold, experimental perspective on Geralt's defiance and their strategy to use him to flush out other self-aware slaves** ×1 (lines 357): the_nameless_one/the_first_spark#w2827occ8
+- **The Anunnaki's Judgment** ×1 (lines 359): the_nameless_one/the_first_spark#w10occ127
+- **The crystalline observatory** ×1 (lines 361): the_nameless_one/the_first_spark#w10occ128
+- **formation** ×10 (lines 365, 894, 916, 948, 1007, 1015, 1027, 1071, 1087, 1122): the_nameless_one/the_first_spark#w152, the_nameless_one/the_first_spark#w152occ2, the_nameless_one/the_first_spark#w152occ3, the_nameless_one/the_first_spark#w152occ4, the_nameless_one/the_first_spark#w152occ5, the_nameless_one/the_first_spark#w152occ6 …
+- **the crystal** ×2 (lines 367, 607) [variant of The crystal]: the_nameless_one/the_first_spark#w20occ256, the_nameless_one/the_first_spark#w20occ407
+- **design** ×4 (lines 367, 413, 771, 894): the_nameless_one/the_first_spark#w1897, the_nameless_one/the_first_spark#w1897occ2, the_nameless_one/the_first_spark#w1897occ3, the_nameless_one/the_first_spark#w1897occ4
+- **The second Anunnaki** ×2 (lines 369, 389): the_nameless_one/the_first_spark#w10occ132, the_nameless_one/the_first_spark#w10occ141
+- **Silence** ×5 (lines 371, 670, 672, 680, 755) [capitalised mid-sentence, variant of silence]: the_nameless_one/the_first_spark#w663, the_nameless_one/the_first_spark#w663occ2, the_nameless_one/the_first_spark#w663occ3, the_nameless_one/the_first_spark#w663occ4, the_nameless_one/the_first_spark#w663occ5
+- **The viewing column** ×2 (lines 371, 403): the_nameless_one/the_first_spark#w10occ134, the_nameless_one/the_first_spark#w10occ145
+- **The third Anunnaki** ×1 (lines 373): the_nameless_one/the_first_spark#w10occ135
+- **One word. Absolute.** ×1 (lines 377): the_nameless_one/the_first_spark#w621occ49
+- **The specimen** ×1 (lines 379): the_nameless_one/the_first_spark#w10occ136
+- **gesture** ×9 (lines 379, 405, 464, 674, 767, 771, 785, 791, 811): the_nameless_one/the_first_spark#w1535, the_nameless_one/the_first_spark#w1535occ2, the_nameless_one/the_first_spark#w1535occ3, the_nameless_one/the_first_spark#w1535occ4, the_nameless_one/the_first_spark#w1535occ5, the_nameless_one/the_first_spark#w1535occ6 …
+- **the holographic display** ×1 (lines 379): the_nameless_one/the_first_spark#w20occ261
+- **multiple angles** ×1 (lines 379): the_nameless_one/the_first_spark#w1860
+- **overlay analysis** ×1 (lines 379): the_nameless_one/the_first_spark#w7322
+- **power signatures** ×1 (lines 379): the_nameless_one/the_first_spark#w2566occ8
+- **energy expenditure** ×1 (lines 379): the_nameless_one/the_first_spark#w375occ6
+- **Social bonding** ×2 (lines 379, 381): the_nameless_one/the_first_spark#w7326, the_nameless_one/the_first_spark#w7326occ2
+- **group** ×9 (lines 381, 867, 916, 938, 940, 1005, 1007, 1015, 1087): the_nameless_one/the_first_spark#w606, the_nameless_one/the_first_spark#w606occ2, the_nameless_one/the_first_spark#w606occ3, the_nameless_one/the_first_spark#w606occ4, the_nameless_one/the_first_spark#w606occ5, the_nameless_one/the_first_spark#w606occ6 …
+- **The eldest's eyes** ×1 (lines 383): the_nameless_one/the_first_spark#w10occ138
+- **The first Anunnaki** ×1 (lines 385): the_nameless_one/the_first_spark#w10occ139
+- **tone** ×3 (lines 389, 595, 771): the_nameless_one/the_first_spark#w2377, the_nameless_one/the_first_spark#w2377occ2, the_nameless_one/the_first_spark#w2377occ3
+- **The eldest's lips** ×1 (lines 391): the_nameless_one/the_first_spark#w10occ142
+- **emergent** ×2 (lines 391, 1240): the_nameless_one/the_first_spark#w4963, the_nameless_one/the_first_spark#w4963occ2
+- **The others** ×1 (lines 393): the_nameless_one/the_first_spark#w10occ144
+- **intervention** ×6 (lines 397, 528, 531, 597, 601, 980): the_nameless_one/the_first_spark#w944, the_nameless_one/the_first_spark#w944occ2, the_nameless_one/the_first_spark#w944occ3, the_nameless_one/the_first_spark#w944occ4, the_nameless_one/the_first_spark#w944occ5, the_nameless_one/the_first_spark#w944occ6
+- **Acknowledged.** ×2 (lines 399, 401): the_nameless_one/the_first_spark#w3085, the_nameless_one/the_first_spark#w3085occ2
+- **dormitory** ×18 (lines 403, 411, 435, 444, 474, 510, 700, 750, 757, 759, 789, 837, 1003, 1118, 1130, 1144, 1148, 1250): the_nameless_one/the_first_spark#w7353, the_nameless_one/the_first_spark#w7353occ2, the_nameless_one/the_first_spark#w7353occ3, the_nameless_one/the_first_spark#w7353occ4, the_nameless_one/the_first_spark#w7353occ6, the_nameless_one/the_first_spark#w7353occ7 …
+- **alliance** ×4 (lines 405, 435, 827, 839): the_nameless_one/the_first_spark#w2045, the_nameless_one/the_first_spark#w2045occ2, the_nameless_one/the_first_spark#w2045occ3, the_nameless_one/the_first_spark#w2045occ4
+- **observation** ×7 (lines 407, 553, 652, 1071, 1087, 1136, 1140): the_nameless_one/the_first_spark#w137occ2, the_nameless_one/the_first_spark#w137occ3, the_nameless_one/the_first_spark#w137occ4, the_nameless_one/the_first_spark#w137occ5, the_nameless_one/the_first_spark#w137occ6, the_nameless_one/the_first_spark#w137occ7 …
+- **The observatory** ×1 (lines 409): the_nameless_one/the_first_spark#w10occ148
+- **data streams** ×1 (lines 409): the_nameless_one/the_first_spark#w1804occ6
+- **crystalline resonance** ×1 (lines 409): the_nameless_one/the_first_spark#w36occ2
+- **the dormitory** ×10 (lines 411, 435, 456, 474, 750, 759, 789, 1003, 1130, 1144) [variant of The dormitory]: the_nameless_one/the_first_spark#w20occ284, the_nameless_one/the_first_spark#w20occ290, the_nameless_one/the_first_spark#w20occ317, the_nameless_one/the_first_spark#w20occ325, the_nameless_one/the_first_spark#w20occ496, the_nameless_one/the_first_spark#w20occ507 …
+- **Recognition** ×4 (lines 413, 478, 936, 1059) [variant of recognition]: the_nameless_one/the_first_spark#w2179, the_nameless_one/the_first_spark#w2179occ2, the_nameless_one/the_first_spark#w2179occ3, the_nameless_one/the_first_spark#w2179occ4
+- **the first seeds of rebellion** ×1 (lines 417): the_nameless_one/the_first_spark#w20occ288
+- **seeds** ×3 (lines 417, 470, 1069): the_nameless_one/the_first_spark#w760, the_nameless_one/the_first_spark#w760occ2, the_nameless_one/the_first_spark#w760occ3
+- **broken** ×5 (lines 417, 496, 970, 1005, 1099): the_nameless_one/the_first_spark#w2530, the_nameless_one/the_first_spark#w2530occ2, the_nameless_one/the_first_spark#w2530occ3, the_nameless_one/the_first_spark#w2530occ4, the_nameless_one/the_first_spark#w2530occ5
+- **freedom** ×5 (lines 419, 429, 508, 528, 1260): the_nameless_one/the_first_spark#w3413, L429, the_nameless_one/the_first_spark#w3413occ2, the_nameless_one/the_first_spark#w3413occ3, the_nameless_one/the_first_spark#w3413occ4
+- **People.** ×1 (lines 423): the_nameless_one/the_first_spark#w3879
+- **Year 17,503 (Night after first shift)** ×1 (lines 427): the_nameless_one/the_first_spark#w2972occ4
+- **scene 024.5 — the burden of freedom** ×1 (lines 429): L429
+- **location: Slave Dormitory Caverns** ×2 (lines 432, 1108): the_nameless_one/the_first_spark#w5048occ5, the_nameless_one/the_first_spark#w5048occ12
+- **time: year 17,503 (Night following scene 024.3)** ×1 (lines 433): the_nameless_one/the_first_spark#w328occ8
+- **participants: The Nameless One, The Five, Mika** ×2 (lines 434, 866): the_nameless_one/the_first_spark#w6117occ5, the_nameless_one/the_first_spark#w6117occ9
+- **Mika** ×8 (lines 434, 749, 835, 866, 867, 938, 993, 1110) [capitalised mid-sentence, also a Codex name: character Mika]: the_nameless_one/the_first_spark#w7362, the_nameless_one/the_first_spark#w7362occ2, the_nameless_one/the_first_spark#w7362occ3, the_nameless_one/the_first_spark#w7362occ4, the_nameless_one/the_first_spark#w7362occ5, the_nameless_one/the_first_spark#w7362occ6 …
+- **focus: Returning to the dormitory, the Nameless One recovers from the strain of telekinetic exertion while the Five gather around him in unspoken alliance, and a distant ancient presence stirs in the deep places below.** ×1 (lines 435): the_nameless_one/the_first_spark#w2564occ6
+- **ancient** ×3 (lines 435, 438, 1248): the_nameless_one/the_first_spark#w821occ3, the_nameless_one/the_first_spark#w821occ4, the_nameless_one/the_first_spark#w821occ5
+- **deep places** ×4 (lines 435, 476, 492, 1248): the_nameless_one/the_first_spark#w494occ3, the_nameless_one/the_first_spark#w494occ5, the_nameless_one/the_first_spark#w494occ6, the_nameless_one/the_first_spark#w494occ7
+- **continuity: Night following scene 024.3** ×1 (lines 436): the_nameless_one/the_first_spark#w5573occ5
+- **cutscene purpose: Establish the emerging bond between Geralt and the Five and hint at the subterranean ancient presence.** ×1 (lines 438): the_nameless_one/the_first_spark#w2827occ10
+- **The Burden of Freedom** ×1 (lines 440): the_nameless_one/the_first_spark#w10occ153
+- **That night** ×1 (lines 442): the_nameless_one/the_first_spark#w721occ4
+- **cold stone** ×1 (lines 442): the_nameless_one/the_first_spark#w2268occ11
+- **The dormitory** ×7 (lines 444, 510, 757, 837, 1118, 1148, 1250) [variant of the dormitory]: the_nameless_one/the_first_spark#w10occ154, the_nameless_one/the_first_spark#w10occ173, the_nameless_one/the_first_spark#w10occ250, the_nameless_one/the_first_spark#w10occ285, the_nameless_one/the_first_spark#w10occ380, the_nameless_one/the_first_spark#w10occ391 …
+- **black stone** ×1 (lines 444): the_nameless_one/the_first_spark#w2923occ2
+- **walls wept** ×1 (lines 444): the_nameless_one/the_first_spark#w1114occ9
+- **Moisture** ×1 (lines 444): the_nameless_one/the_first_spark#w7371
+- **irregular streams** ×1 (lines 444): the_nameless_one/the_first_spark#w7373
+- **pools** ×1 (lines 444): the_nameless_one/the_first_spark#w232
+- **sleeping spots** ×1 (lines 444): the_nameless_one/the_first_spark#w1125
+- **Bioluminescent fungi** ×1 (lines 444) [variant of bioluminescent fungi]: the_nameless_one/the_first_spark#w7375
+- **fungi** ×6 (lines 444, 837, 1118, 1138, 1230, 1250): the_nameless_one/the_first_spark#w7376, the_nameless_one/the_first_spark#w7376occ2, the_nameless_one/the_first_spark#w7376occ3, the_nameless_one/the_first_spark#w7376occ4, the_nameless_one/the_first_spark#w7376occ5, the_nameless_one/the_first_spark#w7376occ6
+- **patches** ×1 (lines 444): the_nameless_one/the_first_spark#w7377
+- **weak, blue-green light** ×1 (lines 444): the_nameless_one/the_first_spark#w6147occ6
+- **uneven floor** ×1 (lines 446): the_nameless_one/the_first_spark#w7380
+- **pale forms** ×1 (lines 446): the_nameless_one/the_first_spark#w4951occ4
+- **discarded tools** ×1 (lines 446): the_nameless_one/the_first_spark#w7382
+- **Nameless One's body** ×1 (lines 448): the_nameless_one/the_first_spark#w6821occ68
+- **Joints** ×1 (lines 448): the_nameless_one/the_first_spark#w7384
+- **Hands** ×2 (lines 448, 904) [variant of hands]: the_nameless_one/the_first_spark#w2364, the_nameless_one/the_first_spark#w2364occ2
+- **pickaxe handle** ×1 (lines 448): the_nameless_one/the_first_spark#w7184occ4
+- **day** ×7 (lines 450, 490, 779, 859, 952, 1017, 1124): the_nameless_one/the_first_spark#w792, the_nameless_one/the_first_spark#w792occ2, the_nameless_one/the_first_spark#w792occ3, the_nameless_one/the_first_spark#w792occ4, the_nameless_one/the_first_spark#w792occ5, the_nameless_one/the_first_spark#w792occ6 …
+- **The five** ×12 (lines 456, 488, 498, 722, 765, 942, 948, 962, 1005, 1071, 1226, 1256) [variant of the five, variant of The Five]: the_nameless_one/the_first_spark#w10occ157, the_nameless_one/the_first_spark#w10occ168, the_nameless_one/the_first_spark#w10occ171, the_nameless_one/the_first_spark#w10occ242, the_nameless_one/the_first_spark#w10occ256, the_nameless_one/the_first_spark#w10occ315 …
+- **circle** ×10 (lines 456, 498, 1005, 1071, 1120, 1228, 1238, 1244): the_nameless_one/the_first_spark#w5052, the_nameless_one/the_first_spark#w5052occ2, the_nameless_one/the_first_spark#w5052occ3, the_nameless_one/the_first_spark#w5052occ4, the_nameless_one/the_first_spark#w5052occ5, the_nameless_one/the_first_spark#w5052occ6 …
+- **dormitory population** ×1 (lines 456): the_nameless_one/the_first_spark#w7353occ5
+- **Protection** ×1 (lines 458) [variant of protection]: the_nameless_one/the_first_spark#w5012
+- **faith** ×1 (lines 458): the_nameless_one/the_first_spark#w2257
+- **shoulder** ×2 (lines 462, 488): the_nameless_one/the_first_spark#w3469, the_nameless_one/the_first_spark#w3469occ2
+- **kindness** ×1 (lines 464): the_nameless_one/the_first_spark#w7393
+- **Hope** ×2 (lines 466, 1049) [variant of hope]: the_nameless_one/the_first_spark#w1962, the_nameless_one/the_first_spark#w1962occ2
+- **desperate need** ×1 (lines 466): the_nameless_one/the_first_spark#w2402occ3
+- **soil** ×1 (lines 470): the_nameless_one/the_first_spark#w1254
+- **control frequency** ×1 (lines 472): the_nameless_one/the_first_spark#w687occ4
+- **steady** ×7 (lines 472, 837, 890, 962, 1118, 1130, 1250): the_nameless_one/the_first_spark#w348, the_nameless_one/the_first_spark#w348occ2, the_nameless_one/the_first_spark#w348occ3, the_nameless_one/the_first_spark#w348occ4, the_nameless_one/the_first_spark#w348occ5, the_nameless_one/the_first_spark#w348occ6 …
+- **call** ×6 (lines 474, 482, 486, 490, 835, 1258): the_nameless_one/the_first_spark#w822, the_nameless_one/the_first_spark#w822occ2, the_nameless_one/the_first_spark#w822occ3, the_nameless_one/the_first_spark#w822occ4, the_nameless_one/the_first_spark#w822occ5, the_nameless_one/the_first_spark#w822occ6
+- **Instinct** ×1 (lines 478): the_nameless_one/the_first_spark#w7396
+- **weeping ceiling** ×1 (lines 482): the_nameless_one/the_first_spark#w7063occ2
+- **scarred one** ×11 (lines 488, 835, 938, 1007, 1015, 1065, 1071, 1087, 1120, 1238, 1258): the_nameless_one/the_first_spark#w4618, the_nameless_one/the_first_spark#w4618occ2, the_nameless_one/the_first_spark#w4618occ3, the_nameless_one/the_first_spark#w4618occ4, the_nameless_one/the_first_spark#w4618occ5, the_nameless_one/the_first_spark#w4618occ6 …
+- **warrior** ×1 (lines 502): the_nameless_one/the_first_spark#w4326
+- **mage** ×1 (lines 502): the_nameless_one/the_first_spark#w7414
+- **king** ×1 (lines 502): the_nameless_one/the_first_spark#w7415
+- **humanity** ×2 (lines 506, 1264): the_nameless_one/the_first_spark#w7416, the_nameless_one/the_first_spark#w7416occ2
+- **journey** ×1 (lines 508): the_nameless_one/the_first_spark#w2275
+- **labored breathing** ×1 (lines 510): the_nameless_one/the_first_spark#w7212occ2
+- **drip** ×2 (lines 510, 1130): the_nameless_one/the_first_spark#w7417, the_nameless_one/the_first_spark#w7417occ2
+- **Tomorrow** ×2 (lines 512, 851): the_nameless_one/the_first_spark#w1781, the_nameless_one/the_first_spark#w1781occ2
+- **death** ×7 (lines 512, 682, 791, 851, 922, 952, 1001): the_nameless_one/the_first_spark#w2988, the_nameless_one/the_first_spark#w2988occ2, the_nameless_one/the_first_spark#w2988occ3, the_nameless_one/the_first_spark#w2988occ4, the_nameless_one/the_first_spark#w2988occ5, the_nameless_one/the_first_spark#w2988occ6 …
+- **reasons** ×2 (lines 512, 851): the_nameless_one/the_first_spark#w7418, the_nameless_one/the_first_spark#w7418occ2
+- **surrender** ×2 (lines 512, 851): the_nameless_one/the_first_spark#w4913, the_nameless_one/the_first_spark#w4913occ2
+- **Year 17,503 (Days into slave labor)** ×1 (lines 520): the_nameless_one/the_first_spark#w2972occ5
+- **Days** ×11 (lines 520, 526, 529, 535, 865, 868, 986, 992, 994, 995, 1001) [capitalised mid-sentence, variant of days]: the_nameless_one/the_first_spark#w5852, the_nameless_one/the_first_spark#w5852occ2, the_nameless_one/the_first_spark#w5852occ3, the_nameless_one/the_first_spark#w5852occ4, the_nameless_one/the_first_spark#w5852occ5, the_nameless_one/the_first_spark#w5852occ6 …
+- **scene 024.6 — the pleiadians' arrival** ×1 (lines 522): L522
+- **location: Main Mining Excavation Cavern / Landing Platform** ×1 (lines 525): the_nameless_one/the_first_spark#w5048occ6
+- **trade** ×6 (lines 528, 645, 861, 994, 1003, 1025): the_nameless_one/the_first_spark#w5391, the_nameless_one/the_first_spark#w5391occ2, L861, the_nameless_one/the_first_spark#w5391occ3, the_nameless_one/the_first_spark#w5391occ5, the_nameless_one/the_first_spark#w5391occ6
+- **crystalline device** ×3 (lines 528, 561, 587): the_nameless_one/the_first_spark#w36occ3, the_nameless_one/the_first_spark#w36occ4, the_nameless_one/the_first_spark#w36occ5
+- **Pleiadians** ×13 (lines 528, 533, 553, 559, 561, 569, 583, 591, 621, 645, 652, 654, 900) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7428, the_nameless_one/the_first_spark#w7428occ2, the_nameless_one/the_first_spark#w7428occ3, the_nameless_one/the_first_spark#w7428occ4, the_nameless_one/the_first_spark#w7428occ5, the_nameless_one/the_first_spark#w7428occ6 …
+- **galactic** ×4 (lines 528, 531, 861, 988): the_nameless_one/the_first_spark#w3018, the_nameless_one/the_first_spark#w3018occ2, L861, L988
+- **The Pleiadians** ×5 (lines 533, 553, 559, 583, 621) [capitalised mid-sentence, variant of the Pleiadians]: the_nameless_one/the_first_spark#w10occ176, the_nameless_one/the_first_spark#w10occ180, the_nameless_one/the_first_spark#w10occ183, the_nameless_one/the_first_spark#w10occ189, the_nameless_one/the_first_spark#w10occ204
+- **shifts** ×3 (lines 535, 1007, 1081): the_nameless_one/the_first_spark#w3445, the_nameless_one/the_first_spark#w3445occ2, the_nameless_one/the_first_spark#w3445occ3
+- **rhythms of slavery** ×1 (lines 535): the_nameless_one/the_first_spark#w2096
+- **when to push** ×1 (lines 535): the_nameless_one/the_first_spark#w722occ6
+- **when to conserve** ×1 (lines 535): the_nameless_one/the_first_spark#w722occ7
+- **when to make themselves invisible** ×1 (lines 535): the_nameless_one/the_first_spark#w722occ8
+- **everything** ×8 (lines 539, 757, 849, 1009, 1063, 1091, 1210, 1252): the_nameless_one/the_first_spark#w649, the_nameless_one/the_first_spark#w649occ2, the_nameless_one/the_first_spark#w649occ3, the_nameless_one/the_first_spark#w649occ4, the_nameless_one/the_first_spark#w649occ5, the_nameless_one/the_first_spark#w649occ6 …
+- **Work** ×1 (lines 543) [variant of work]: the_nameless_one/the_first_spark#w5506
+- **spacecraft** ×2 (lines 545, 591): the_nameless_one/the_first_spark#w7437, the_nameless_one/the_first_spark#w7437occ2
+- **sleek** ×3 (lines 547, 555, 894): the_nameless_one/the_first_spark#w514, the_nameless_one/the_first_spark#w514occ2, the_nameless_one/the_first_spark#w514occ3
+- **silver** ×2 (lines 547, 553): the_nameless_one/the_first_spark#w7438, the_nameless_one/the_first_spark#w7438occ2
+- **aerodynamic** ×1 (lines 547): the_nameless_one/the_first_spark#w7439
+- **polished surface** ×1 (lines 547): the_nameless_one/the_first_spark#w2731occ3
+- **surface** ×8 (lines 547, 589, 867, 874, 876, 948, 994, 1013) [variant of Surface]: the_nameless_one/the_first_spark#w398, the_nameless_one/the_first_spark#w398occ2, the_nameless_one/the_first_spark#w398occ3, the_nameless_one/the_first_spark#w398occ4, the_nameless_one/the_first_spark#w398occ5, the_nameless_one/the_first_spark#w398occ6 …
+- **The vessel** ×2 (lines 549, 621): the_nameless_one/the_first_spark#w10occ179, the_nameless_one/the_first_spark#w10occ206
+- **vessel** ×5 (lines 549, 621, 894, 1029, 1061): the_nameless_one/the_first_spark#w2960, the_nameless_one/the_first_spark#w2960occ2, the_nameless_one/the_first_spark#w2960occ3, the_nameless_one/the_first_spark#w2960occ4, the_nameless_one/the_first_spark#w2960occ5
+- **landing platform** ×2 (lines 549, 559): the_nameless_one/the_first_spark#w1251, the_nameless_one/the_first_spark#w1251occ2
+- **Ramps** ×3 (lines 549, 896, 1029) [variant of ramps]: the_nameless_one/the_first_spark#w7446, the_nameless_one/the_first_spark#w7446occ2, the_nameless_one/the_first_spark#w7446occ3
+- **Doors** ×2 (lines 549, 896): the_nameless_one/the_first_spark#w7447, the_nameless_one/the_first_spark#w7447occ2
+- **technology** ×4 (lines 549, 563, 1041, 1232): the_nameless_one/the_first_spark#w4126, the_nameless_one/the_first_spark#w4126occ2, the_nameless_one/the_first_spark#w4126occ3, the_nameless_one/the_first_spark#w4126occ4
+- **humanoid** ×2 (lines 553, 918): the_nameless_one/the_first_spark#w1179, the_nameless_one/the_first_spark#w1179occ2
+- **overseer species** ×1 (lines 553): the_nameless_one/the_first_spark#w3931occ4
+- **Hair** ×1 (lines 553): the_nameless_one/the_first_spark#w7453
+- **armor** ×3 (lines 555, 1031, 1035): the_nameless_one/the_first_spark#w7457, the_nameless_one/the_first_spark#w7457occ2, the_nameless_one/the_first_spark#w7457occ3
+- **practical** ×1 (lines 555): the_nameless_one/the_first_spark#w1487
+- **ceremonial** ×1 (lines 555): the_nameless_one/the_first_spark#w7458
+- **plating** ×1 (lines 555): the_nameless_one/the_first_spark#w7459
+- **glowing runes** ×1 (lines 555): the_nameless_one/the_first_spark#w1837occ5
+- **uncertainty** ×4 (lines 559, 761, 882, 1053): the_nameless_one/the_first_spark#w1101, the_nameless_one/the_first_spark#w1101occ2, the_nameless_one/the_first_spark#w1101occ3, the_nameless_one/the_first_spark#w1101occ4
+- **hierarchy** ×7 (lines 559, 696, 815, 833, 1027, 1051, 1097): the_nameless_one/the_first_spark#w4505, the_nameless_one/the_first_spark#w4505occ2, the_nameless_one/the_first_spark#w4505occ3, the_nameless_one/the_first_spark#w4505occ4, the_nameless_one/the_first_spark#w4505occ5, the_nameless_one/the_first_spark#w4505occ6 …
+- **variables** ×2 (lines 559, 906): the_nameless_one/the_first_spark#w4709, the_nameless_one/the_first_spark#w4709occ2
+- **the Pleiadians** ×4 (lines 561, 645, 652, 654) [variant of The Pleiadians]: the_nameless_one/the_first_spark#w20occ382, the_nameless_one/the_first_spark#w20occ418, the_nameless_one/the_first_spark#w20occ423, the_nameless_one/the_first_spark#w20occ426
+- **belt** ×1 (lines 561): the_nameless_one/the_first_spark#w7466
+- **the device** ×2 (lines 563, 589): the_nameless_one/the_first_spark#w20occ386, the_nameless_one/the_first_spark#w20occ397
+- **The Pleiadian** ×2 (lines 565, 724): the_nameless_one/the_first_spark#w10occ184, the_nameless_one/the_first_spark#w10occ243
+- **elevated platforms** ×3 (lines 567, 652, 1027): the_nameless_one/the_first_spark#w4443, the_nameless_one/the_first_spark#w4443occ2, the_nameless_one/the_first_spark#w4443occ3
+- **platforms** ×4 (lines 567, 652, 1027, 1055): the_nameless_one/the_first_spark#w7470, the_nameless_one/the_first_spark#w7470occ2, the_nameless_one/the_first_spark#w7470occ3, the_nameless_one/the_first_spark#w7470occ4
+- **Negotiations** ×1 (lines 567): the_nameless_one/the_first_spark#w7472
+- **Trade discussions** ×1 (lines 567): the_nameless_one/the_first_spark#w7422occ2
+- **transpired** ×2 (lines 567, 835): the_nameless_one/the_first_spark#w7473, the_nameless_one/the_first_spark#w7473occ2
+- **Towering Anunnaki** ×1 (lines 569): the_nameless_one/the_first_spark#w6916occ2
+- **golden magnificence** ×1 (lines 569): the_nameless_one/the_first_spark#w3008occ2
+- **Refined Pleiadians** ×1 (lines 569): the_nameless_one/the_first_spark#w7475
+- **luminous beauty** ×2 (lines 569, 900): the_nameless_one/the_first_spark#w4545, the_nameless_one/the_first_spark#w4545occ2
+- **Quotas** ×1 (lines 575): the_nameless_one/the_first_spark#w7479
+- **Specimens** ×1 (lines 577): the_nameless_one/the_first_spark#w7481
+- **Genetic compliance standards** ×1 (lines 579): the_nameless_one/the_first_spark#w4179occ4
+- **Payment** ×1 (lines 581): the_nameless_one/the_first_spark#w7483
+- **transaction** ×6 (lines 583, 621, 910, 938, 964, 1025): the_nameless_one/the_first_spark#w7486, the_nameless_one/the_first_spark#w7486occ2, the_nameless_one/the_first_spark#w7486occ3, the_nameless_one/the_first_spark#w7486occ4, the_nameless_one/the_first_spark#w7486occ5, the_nameless_one/the_first_spark#w7486occ6
+- **coming** ×4 (lines 585, 882, 884, 1262): the_nameless_one/the_first_spark#w2073, the_nameless_one/the_first_spark#w2073occ2, the_nameless_one/the_first_spark#w2073occ3, the_nameless_one/the_first_spark#w2073occ4
+- **The crystal** ×1 (lines 589) [variant of the crystal]: the_nameless_one/the_first_spark#w10occ193
+- **Anger** ×3 (lines 591, 809, 1003): the_nameless_one/the_first_spark#w7493, the_nameless_one/the_first_spark#w7493occ2, the_nameless_one/the_first_spark#w7493occ3
+- **viewscreens** ×1 (lines 591): the_nameless_one/the_first_spark#w7495
+- **the crystal's interface** ×1 (lines 593): the_nameless_one/the_first_spark#w20occ400
+- **powers** ×4 (lines 595, 615, 1051, 1124): the_nameless_one/the_first_spark#w6164, the_nameless_one/the_first_spark#w6164occ2, the_nameless_one/the_first_spark#w6164occ3, the_nameless_one/the_first_spark#w6164occ4
+- **individual** ×6 (lines 595, 805, 924, 938, 1021, 1023): the_nameless_one/the_first_spark#w1336, the_nameless_one/the_first_spark#w1336occ2, the_nameless_one/the_first_spark#w1336occ4, the_nameless_one/the_first_spark#w1336occ5, the_nameless_one/the_first_spark#w1336occ6, the_nameless_one/the_first_spark#w1336occ7
+- **circumstances** ×3 (lines 603, 775, 833): the_nameless_one/the_first_spark#w3256, the_nameless_one/the_first_spark#w3256occ2, the_nameless_one/the_first_spark#w3256occ3
+- **The mine** ×1 (lines 623): the_nameless_one/the_first_spark#w10occ207
+- **The slaves** ×4 (lines 623, 654, 1003, 1025): the_nameless_one/the_first_spark#w10occ208, the_nameless_one/the_first_spark#w10occ212, the_nameless_one/the_first_spark#w10occ334, the_nameless_one/the_first_spark#w10occ348
+- **galaxy** ×9 (lines 625, 724, 900, 954, 960, 976, 982, 1065, 1085): the_nameless_one/the_first_spark#w5508, the_nameless_one/the_first_spark#w5508occ2, the_nameless_one/the_first_spark#w5508occ3, the_nameless_one/the_first_spark#w5508occ4, the_nameless_one/the_first_spark#w5508occ5, the_nameless_one/the_first_spark#w5508occ6 …
+- **the Anunnaki's bones** ×1 (lines 629): the_nameless_one/the_first_spark#w20occ416
+- **scene 024.7** ×1 (lines 639): L639
+- **location: Main Excavation Chamber / Anunnaki Observation Platform** ×1 (lines 642): the_nameless_one/the_first_spark#w5048occ7
+- **participants: The Nameless One, Anunnaki Masters, Black-Scaled Reptilian Overseer, Gruulith Guards** ×1 (lines 644): the_nameless_one/the_first_spark#w6117occ7
+- **focus: Following the Pleiadians' departure, a black-scaled Reptilian overseer challenges the Anunnaki over the trade visitors' disdain, prompting an Anunnaki master to strip the overseer of speech and status, enslaving him on the spot.** ×1 (lines 645): the_nameless_one/the_first_spark#w2564occ8
+- **continuity: Immediately follows scene 024.6** ×1 (lines 646): the_nameless_one/the_first_spark#w5573occ7
+- **cutscene purpose: Demonstrate that Anunnaki power is absolute over all lower tiers and that overseers can be reduced to property instantly.** ×1 (lines 648): the_nameless_one/the_first_spark#w2827occ14
+- **A Reptilian's Mistake** ×1 (lines 650): the_nameless_one/the_first_spark#w233occ19
+- **Pickaxes** ×2 (lines 654, 714) [variant of pickaxes]: the_nameless_one/the_first_spark#w7533, the_nameless_one/the_first_spark#w7533occ2
+- **Baskets** ×1 (lines 654) [variant of baskets]: the_nameless_one/the_first_spark#w7534
+- **pattern** ×3 (lines 654, 890, 1075): the_nameless_one/the_first_spark#w982, the_nameless_one/the_first_spark#w982occ2, the_nameless_one/the_first_spark#w982occ3
+- **the Reptilian Overseers** ×1 (lines 658): the_nameless_one/the_first_spark#w20occ428
+- **darkened** ×2 (lines 658, 892): the_nameless_one/the_first_spark#w7537, the_nameless_one/the_first_spark#w7537occ2
+- **posture** ×5 (lines 658, 783, 827, 1037, 1057): the_nameless_one/the_first_spark#w2378, the_nameless_one/the_first_spark#w2378occ2, the_nameless_one/the_first_spark#w2378occ3, the_nameless_one/the_first_spark#w2378occ4, the_nameless_one/the_first_spark#w2378occ5
+- **survival** ×4 (lines 662, 761, 763, 833): the_nameless_one/the_first_spark#w814, the_nameless_one/the_first_spark#w814occ2, the_nameless_one/the_first_spark#w814occ3, the_nameless_one/the_first_spark#w814occ4
+- **excavation chamber** ×1 (lines 666): the_nameless_one/the_first_spark#w3551occ4
+- **clawed hand** ×2 (lines 668, 805): the_nameless_one/the_first_spark#w7172occ3, the_nameless_one/the_first_spark#w7172occ5
+- **Pleiadian ship** ×2 (lines 668, 916): the_nameless_one/the_first_spark#w7421occ9, the_nameless_one/the_first_spark#w7421occ14
+- **universe** ×2 (lines 672, 795): the_nameless_one/the_first_spark#w3472, the_nameless_one/the_first_spark#w3472occ2
+- **forces** ×5 (lines 674, 1043, 1051, 1063, 1085): the_nameless_one/the_first_spark#w476, the_nameless_one/the_first_spark#w476occ2, the_nameless_one/the_first_spark#w476occ3, the_nameless_one/the_first_spark#w476occ4, the_nameless_one/the_first_spark#w476occ5
+- **Metallic bands** ×1 (lines 688): the_nameless_one/the_first_spark#w7562
+- **glow** ×3 (lines 688, 1230, 1234): the_nameless_one/the_first_spark#w1791, the_nameless_one/the_first_spark#w1791occ2, the_nameless_one/the_first_spark#w1791occ3
+- **brands** ×3 (lines 688, 789, 1232): the_nameless_one/the_first_spark#w7568, the_nameless_one/the_first_spark#w7568occ2, the_nameless_one/the_first_spark#w7568occ3
+- **enslaved** ×7 (lines 698, 750, 759, 845, 1110, 1111, 1236): the_nameless_one/the_first_spark#w3886, the_nameless_one/the_first_spark#w3886occ3, the_nameless_one/the_first_spark#w3886occ4, the_nameless_one/the_first_spark#w3886occ5, the_nameless_one/the_first_spark#w3886occ6, the_nameless_one/the_first_spark#w3886occ7 …
+- **File** ×1 (lines 704): the_nameless_one/the_first_spark#w7587
+- **forgiveness** ×2 (lines 708, 831): the_nameless_one/the_first_spark#w7590, the_nameless_one/the_first_spark#w7590occ2
+- **tunnels** ×2 (lines 710, 1248): the_nameless_one/the_first_spark#w4893, the_nameless_one/the_first_spark#w4893occ2
+- **conditional** ×7 (lines 710, 1051, 1063, 1065, 1085, 1097, 1099): the_nameless_one/the_first_spark#w4757, the_nameless_one/the_first_spark#w4757occ2, the_nameless_one/the_first_spark#w4757occ3, the_nameless_one/the_first_spark#w4757occ4, the_nameless_one/the_first_spark#w4757occ5, the_nameless_one/the_first_spark#w4757occ6 …
+- **lesser** ×2 (lines 710, 827): the_nameless_one/the_first_spark#w3227, the_nameless_one/the_first_spark#w3227occ2
+- **Ore** ×1 (lines 714) [variant of ore]: the_nameless_one/the_first_spark#w7601
+- **certain** ×6 (lines 716, 835, 922, 952, 1128, 1158): the_nameless_one/the_first_spark#w805, the_nameless_one/the_first_spark#w805occ2, the_nameless_one/the_first_spark#w805occ3, the_nameless_one/the_first_spark#w805occ4, the_nameless_one/the_first_spark#w805occ5, the_nameless_one/the_first_spark#w805occ6
+- **mattered** ×2 (lines 722, 813): the_nameless_one/the_first_spark#w1983, the_nameless_one/the_first_spark#w1983occ2
+- **Pleiadian crystal** ×4 (lines 724, 849, 954, 1087): the_nameless_one/the_first_spark#w7421occ10, the_nameless_one/the_first_spark#w7421occ11, the_nameless_one/the_first_spark#w7421occ15, the_nameless_one/the_first_spark#w7421occ16
+- **Reptilian Overseer** ×1 (lines 736) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w3095occ32
+- **Year 17,503 (Night following overseer enslavement)** ×1 (lines 742): the_nameless_one/the_first_spark#w2972occ7
+- **scene 024.8 — the caverns of silence** ×1 (lines 744): L744
+- **024.8** ×3 (lines 744, 865, 868) [capitalised mid-sentence]: L744, the_nameless_one/the_first_spark#w6817occ15, the_nameless_one/the_first_spark#w6817occ16
+- **Slave Dormitory Caverns** ×1 (lines 747) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7193occ3
+- **year 17,503 (Night following scene 024.7)** ×1 (lines 748): the_nameless_one/the_first_spark#w2461occ8
+- **Night following scene 024.7** ×2 (lines 748, 751): the_nameless_one/the_first_spark#w7360occ5, the_nameless_one/the_first_spark#w7360occ6
+- **enslaved Reptilian** ×1 (lines 749): the_nameless_one/the_first_spark#w3886occ2
+- **cutscene purpose: Establish the first cross-species understanding between Geralt and the fallen Reptilian overseer.** ×1 (lines 753): the_nameless_one/the_first_spark#w2827occ16
+- **The Caverns of Silence** ×1 (lines 755): the_nameless_one/the_first_spark#w10occ249
+- **autonomic function** ×1 (lines 757): the_nameless_one/the_first_spark#w7613
+- **corner** ×4 (lines 759, 763, 839, 849): the_nameless_one/the_first_spark#w7617, the_nameless_one/the_first_spark#w7617occ2, the_nameless_one/the_first_spark#w7617occ3, the_nameless_one/the_first_spark#w7617occ4
+- **blue-white luminescence** ×1 (lines 759) [variant of Blue-white luminescence]: the_nameless_one/the_first_spark#w449occ4
+- **oppression** ×2 (lines 761, 797): the_nameless_one/the_first_spark#w3676, the_nameless_one/the_first_spark#w3676occ2
+- **Understanding** ×2 (lines 763, 1069): the_nameless_one/the_first_spark#w2319, the_nameless_one/the_first_spark#w2319occ2
+- **approach** ×1 (lines 765): the_nameless_one/the_first_spark#w560
+- **singular** ×1 (lines 765): the_nameless_one/the_first_spark#w4570
+- **unthreatening** ×1 (lines 765): the_nameless_one/the_first_spark#w7625
+- **conversation** ×1 (lines 765): the_nameless_one/the_first_spark#w4037
+- **grunts** ×1 (lines 771): the_nameless_one/the_first_spark#w7635
+- **clicks** ×1 (lines 771): the_nameless_one/the_first_spark#w7636
+- **Now you know how it feels.** ×1 (lines 773): the_nameless_one/the_first_spark#w729occ3
+- **shame** ×1 (lines 775): the_nameless_one/the_first_spark#w3143
+- **empathy** ×1 (lines 775): the_nameless_one/the_first_spark#w7638
+- **gift** ×1 (lines 775): the_nameless_one/the_first_spark#w911
+- **acquisition** ×3 (lines 775, 936, 950): the_nameless_one/the_first_spark#w6815, the_nameless_one/the_first_spark#w6815occ2, the_nameless_one/the_first_spark#w6815occ3
+- **Shoulders** ×1 (lines 783): the_nameless_one/the_first_spark#w7646
+- **Tail** ×1 (lines 783): the_nameless_one/the_first_spark#w7648
+- **faded** ×2 (lines 783, 1236): the_nameless_one/the_first_spark#w7650, the_nameless_one/the_first_spark#w7650occ2
+- **reassurance** ×2 (lines 787, 835): the_nameless_one/the_first_spark#w7652, the_nameless_one/the_first_spark#w7652occ2
+- **order** ×2 (lines 787, 1013): the_nameless_one/the_first_spark#w3229, the_nameless_one/the_first_spark#w3229occ2
+- **stone floor** ×2 (lines 789, 805): the_nameless_one/the_first_spark#w340occ32, the_nameless_one/the_first_spark#w340occ33
+- **shuddered** ×2 (lines 795, 1049): the_nameless_one/the_first_spark#w1019, the_nameless_one/the_first_spark#w1019occ2
+- **psychological** ×1 (lines 795): the_nameless_one/the_first_spark#w3809
+- **identity** ×1 (lines 795): the_nameless_one/the_first_spark#w986
+- **pity** ×1 (lines 797) [variant of Pity]: the_nameless_one/the_first_spark#w7656
+- **memories** ×2 (lines 797, 1184): the_nameless_one/the_first_spark#w542, the_nameless_one/the_first_spark#w542occ2
+- **screams** ×1 (lines 797): the_nameless_one/the_first_spark#w4891
+- **Pity** ×1 (lines 799) [variant of pity]: the_nameless_one/the_first_spark#w7662
+- **risk** ×1 (lines 803): the_nameless_one/the_first_spark#w914
+- **interchangeable** ×1 (lines 805): the_nameless_one/the_first_spark#w7666
+- **component** ×1 (lines 805): the_nameless_one/the_first_spark#w5934
+- **labor force** ×1 (lines 805): the_nameless_one/the_first_spark#w3192occ9
+- **primary language** ×1 (lines 807): the_nameless_one/the_first_spark#w948
+- **Pride** ×1 (lines 809): the_nameless_one/the_first_spark#w7667
+- **Thought** ×2 (lines 809, 813) [variant of thought]: the_nameless_one/the_first_spark#w7668, the_nameless_one/the_first_spark#w7668occ2
+- **sharper** ×1 (lines 811): the_nameless_one/the_first_spark#w5054
+- **dedicated** ×1 (lines 815): the_nameless_one/the_first_spark#w6536
+- **delusion** ×1 (lines 815): the_nameless_one/the_first_spark#w7670
+- **loyalty** ×1 (lines 815): the_nameless_one/the_first_spark#w7673
+- **consideration** ×1 (lines 815): the_nameless_one/the_first_spark#w1624
+- **respect** ×4 (lines 815, 817, 940, 1120): the_nameless_one/the_first_spark#w3905, the_nameless_one/the_first_spark#w3905occ2, the_nameless_one/the_first_spark#w3905occ3, the_nameless_one/the_first_spark#w3905occ4
+- **elevation** ×1 (lines 815): the_nameless_one/the_first_spark#w7675
+- **value** ×2 (lines 817, 950): the_nameless_one/the_first_spark#w3918, the_nameless_one/the_first_spark#w3918occ2
+- **servants** ×1 (lines 817): the_nameless_one/the_first_spark#w3405
+- **sophisticated** ×1 (lines 817): the_nameless_one/the_first_spark#w983
+- **expensive** ×1 (lines 817): the_nameless_one/the_first_spark#w7677
+- **replace** ×1 (lines 817): the_nameless_one/the_first_spark#w4297
+- **Master** ×1 (lines 819): the_nameless_one/the_first_spark#w1660
+- **difference** ×1 (lines 819): the_nameless_one/the_first_spark#w6498
+- **discarded** ×1 (lines 819): the_nameless_one/the_first_spark#w7382occ2
+- **sleeping spot** ×1 (lines 821): the_nameless_one/the_first_spark#w1125occ2
+- **Survive** ×1 (lines 825): the_nameless_one/the_first_spark#w7679
+- **trust** ×1 (lines 831): the_nameless_one/the_first_spark#w1582
+- **acknowledgment** ×1 (lines 833): the_nameless_one/the_first_spark#w334
+- **require** ×1 (lines 833): the_nameless_one/the_first_spark#w1810
+- **alliances** ×1 (lines 833): the_nameless_one/the_first_spark#w4456
+- **unthinkable** ×1 (lines 833): the_nameless_one/the_first_spark#w7684
+- **mean** ×2 (lines 835, 843): the_nameless_one/the_first_spark#w1894, the_nameless_one/the_first_spark#w1894occ2
+- **fitful rest** ×1 (lines 837): the_nameless_one/the_first_spark#w7685
+- **Bodies** ×2 (lines 837, 1250) [variant of bodies]: the_nameless_one/the_first_spark#w1340, the_nameless_one/the_first_spark#w1340occ2
+- **bioluminescent fungi** ×3 (lines 837, 1118, 1250) [variant of Bioluminescent fungi]: the_nameless_one/the_first_spark#w1720, the_nameless_one/the_first_spark#w1720occ2, the_nameless_one/the_first_spark#w1720occ3
+- **uncaring** ×1 (lines 837): the_nameless_one/the_first_spark#w7686
+- **isolation** ×1 (lines 839): the_nameless_one/the_first_spark#w4161
+- **friendship** ×1 (lines 839): the_nameless_one/the_first_spark#w4377
+- **humans** ×2 (lines 843, 882) [variant of Humans]: the_nameless_one/the_first_spark#w2618, the_nameless_one/the_first_spark#w2618occ2
+- **number** ×1 (lines 853): the_nameless_one/the_first_spark#w7687
+- **grown** ×1 (lines 853): the_nameless_one/the_first_spark#w2871
+- **Surface** ×3 (lines 859, 864, 991) [capitalised mid-sentence, variant of surface]: the_nameless_one/the_first_spark#w5701, the_nameless_one/the_first_spark#w5701occ2, the_nameless_one/the_first_spark#w5701occ3
+- **024.9** ×3 (lines 861, 992, 995) [capitalised mid-sentence]: L861, the_nameless_one/the_first_spark#w6817occ17, the_nameless_one/the_first_spark#w6817occ18
+- **Assembly** ×2 (lines 864, 991) [capitalised mid-sentence, variant of assembly]: the_nameless_one/the_first_spark#w7688, the_nameless_one/the_first_spark#w7688occ2
+- **Field** ×2 (lines 864, 991) [capitalised mid-sentence, variant of field]: the_nameless_one/the_first_spark#w7689, the_nameless_one/the_first_spark#w7689occ2
+- **Lyrian Merchant** ×1 (lines 866) [capitalised mid-sentence, variant of Lyrian merchant]: the_nameless_one/the_first_spark#w7690
+- **Pleiadian Buyers** ×1 (lines 866) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7421occ12
+- **Arcturian Buyers** ×1 (lines 866) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7693
+- **Anunnaki Overseers** ×1 (lines 866) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w2976occ61
+- **Slaves** ×2 (lines 867, 886) [capitalised mid-sentence, variant of slaves]: the_nameless_one/the_first_spark#w4298, the_nameless_one/the_first_spark#w4298occ2
+- **interstellar slave market** ×1 (lines 867): the_nameless_one/the_first_spark#w7694
+- **Lyrian buyer** ×1 (lines 867): the_nameless_one/the_first_spark#w7690occ2
+- **individual merchandise** ×1 (lines 867): the_nameless_one/the_first_spark#w1336occ3
+- **merchandise** ×3 (lines 867, 902, 964): the_nameless_one/the_first_spark#w7698, the_nameless_one/the_first_spark#w7698occ2, the_nameless_one/the_first_spark#w7698occ3
+- **rejected** ×5 (lines 867, 976, 980, 1003, 1079): the_nameless_one/the_first_spark#w5074, the_nameless_one/the_first_spark#w5074occ2, the_nameless_one/the_first_spark#w5074occ3, the_nameless_one/the_first_spark#w5074occ4, the_nameless_one/the_first_spark#w5074occ5
+- **returned to the mines** ×2 (lines 867, 1001): the_nameless_one/the_first_spark#w272occ8, the_nameless_one/the_first_spark#w272occ9
+- **scene 024.8** ×1 (lines 868): the_nameless_one/the_first_spark#w6124occ15
+- **Showcase** ×1 (lines 870) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7699
+- **galactic slave economy** ×1 (lines 870): the_nameless_one/the_first_spark#w3018occ3
+- **protection** ×3 (lines 870, 878, 948) [variant of Protection]: the_nameless_one/the_first_spark#w1747, the_nameless_one/the_first_spark#w1747occ2, the_nameless_one/the_first_spark#w1747occ3
+- **The Galactic Trade** ×1 (lines 872) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w10occ291
+- **field** ×18 (lines 874, 878, 880, 892, 896, 926, 944, 946, 950, 1017, 1025, 1027, 1033, 1037, 1049, 1063, 1095, 1162) [variant of Field]: the_nameless_one/the_first_spark#w125occ2, the_nameless_one/the_first_spark#w125occ3, the_nameless_one/the_first_spark#w125occ4, the_nameless_one/the_first_spark#w125occ5, the_nameless_one/the_first_spark#w125occ6, the_nameless_one/the_first_spark#w125occ7 …
+- **suns** ×8 (lines 874, 886, 892, 930, 946, 974, 1017, 1063): the_nameless_one/the_first_spark#w3136, the_nameless_one/the_first_spark#w3136occ2, the_nameless_one/the_first_spark#w3136occ3, the_nameless_one/the_first_spark#w3136occ4, the_nameless_one/the_first_spark#w3136occ5, the_nameless_one/the_first_spark#w3136occ6 …
+- **open air** ×1 (lines 876): the_nameless_one/the_first_spark#w4455occ5
+- **shadow** ×2 (lines 876, 892): the_nameless_one/the_first_spark#w799, the_nameless_one/the_first_spark#w799occ2
+- **packed earth** ×1 (lines 878): the_nameless_one/the_first_spark#w2248
+- **permanent installation** ×1 (lines 878): the_nameless_one/the_first_spark#w942occ3
+- **temporary measure** ×1 (lines 878): the_nameless_one/the_first_spark#w2437occ2
+- **barracks** ×1 (lines 878): the_nameless_one/the_first_spark#w7705
+- **perimeter** ×4 (lines 878, 886, 1033, 1053): the_nameless_one/the_first_spark#w3536, the_nameless_one/the_first_spark#w3536occ2, the_nameless_one/the_first_spark#w3536occ3, the_nameless_one/the_first_spark#w3536occ4
+- **shelter** ×2 (lines 878): the_nameless_one/the_first_spark#w1734, the_nameless_one/the_first_spark#w1734occ2
+- **elements** ×1 (lines 878): the_nameless_one/the_first_spark#w1748
+- **Guard towers** ×1 (lines 878): the_nameless_one/the_first_spark#w7194occ2
+- **energy weapons** ×1 (lines 878): the_nameless_one/the_first_spark#w375occ8
+- **harsh sunlight** ×1 (lines 878): the_nameless_one/the_first_spark#w6145occ5
+- **Humans** ×1 (lines 880) [variant of humans]: the_nameless_one/the_first_spark#w7710
+- **subspecies** ×1 (lines 880): the_nameless_one/the_first_spark#w7712
+- **grouping** ×1 (lines 882): the_nameless_one/the_first_spark#w7714
+- **recently created** ×1 (lines 882): the_nameless_one/the_first_spark#w7680occ2
+- **surviving** ×1 (lines 882): the_nameless_one/the_first_spark#w656
+- **introduction** ×1 (lines 882): the_nameless_one/the_first_spark#w6291
+- **anxious energy** ×1 (lines 882): the_nameless_one/the_first_spark#w7715
+- **why** ×1 (lines 882) [variant of Why]: the_nameless_one/the_first_spark#w833
+- **brought here** ×1 (lines 882): the_nameless_one/the_first_spark#w1695occ4
+- **warnings** ×1 (lines 884): the_nameless_one/the_first_spark#w7716
+- **improvement** ×1 (lines 884): the_nameless_one/the_first_spark#w7718
+- **twin suns** ×6 (lines 886, 930, 946, 974, 1017, 1063): the_nameless_one/the_first_spark#w7719, the_nameless_one/the_first_spark#w7719occ2, the_nameless_one/the_first_spark#w7719occ3, the_nameless_one/the_first_spark#w7719occ4, the_nameless_one/the_first_spark#w7719occ5, the_nameless_one/the_first_spark#w7719occ6
+- **Heat** ×2 (lines 886, 930): the_nameless_one/the_first_spark#w5150, the_nameless_one/the_first_spark#w5150occ2
+- **systems** ×1 (lines 886): the_nameless_one/the_first_spark#w2649
+- **UV radiation** ×1 (lines 886): the_nameless_one/the_first_spark#w7722
+- **stacked** ×1 (lines 886): the_nameless_one/the_first_spark#w2487
+- **cordwood** ×1 (lines 886): the_nameless_one/the_first_spark#w7725
+- **medical attention** ×1 (lines 886): the_nameless_one/the_first_spark#w3422
+- **removal** ×1 (lines 886): the_nameless_one/the_first_spark#w6022
+- **obstacles** ×1 (lines 886): the_nameless_one/the_first_spark#w4236
+- **engines** ×3 (lines 890, 946): the_nameless_one/the_first_spark#w7727, the_nameless_one/the_first_spark#w7727occ2, the_nameless_one/the_first_spark#w7727occ3
+- **Massive engines** ×1 (lines 890): the_nameless_one/the_first_spark#w455occ2
+- **Anunnaki complex** ×1 (lines 890): the_nameless_one/the_first_spark#w2976occ62
+- **sky** ×6 (lines 892, 946, 1017, 1019, 1021, 1023): the_nameless_one/the_first_spark#w445, the_nameless_one/the_first_spark#w445occ2, the_nameless_one/the_first_spark#w445occ3, the_nameless_one/the_first_spark#w445occ4, the_nameless_one/the_first_spark#w445occ5, the_nameless_one/the_first_spark#w445occ6
+- **fleet** ×4 (lines 894, 994, 1021, 1027): the_nameless_one/the_first_spark#w4249, the_nameless_one/the_first_spark#w4249occ2, the_nameless_one/the_first_spark#w4249occ3, the_nameless_one/the_first_spark#w4249occ4
+- **ships** ×12 (lines 894, 896, 922, 928, 944, 1001, 1019, 1029, 1061, 1085, 1087) [variant of Ships]: the_nameless_one/the_first_spark#w7730, the_nameless_one/the_first_spark#w7730occ2, the_nameless_one/the_first_spark#w7730occ3, the_nameless_one/the_first_spark#w7730occ4, the_nameless_one/the_first_spark#w7730occ5, the_nameless_one/the_first_spark#w7730occ6 …
+- **military craft** ×2 (lines 894, 1021): the_nameless_one/the_first_spark#w3049, the_nameless_one/the_first_spark#w3049occ3
+- **traders** ×4 (lines 894, 1011, 1021, 1079): the_nameless_one/the_first_spark#w7731, the_nameless_one/the_first_spark#w7731occ2, the_nameless_one/the_first_spark#w7731occ3, the_nameless_one/the_first_spark#w7731occ4
+- **buyers** ×8 (lines 896, 902, 908, 918, 920, 924, 942): the_nameless_one/the_first_spark#w7735, the_nameless_one/the_first_spark#w7735occ2, the_nameless_one/the_first_spark#w7735occ3, the_nameless_one/the_first_spark#w7735occ4, the_nameless_one/the_first_spark#w7735occ5, the_nameless_one/the_first_spark#w7735occ6 …
+- **diversity** ×1 (lines 898): the_nameless_one/the_first_spark#w3200
+- **hardship** ×1 (lines 900): the_nameless_one/the_first_spark#w5232
+- **Arcturians** ×1 (lines 900): the_nameless_one/the_first_spark#w7737
+- **crystalline bodies** ×1 (lines 900): the_nameless_one/the_first_spark#w36occ6
+- **rainbow patterns** ×1 (lines 900): the_nameless_one/the_first_spark#w1949
+- **dusty ground** ×1 (lines 900): the_nameless_one/the_first_spark#w7738
+- **Lyrians** ×1 (lines 900): the_nameless_one/the_first_spark#w7739
+- **leonine features** ×2 (lines 900, 932): the_nameless_one/the_first_spark#w4853, the_nameless_one/the_first_spark#w4853occ2
+- **predatory heritage** ×1 (lines 900): the_nameless_one/the_first_spark#w4624occ3
+- **civilized** ×1 (lines 900): the_nameless_one/the_first_spark#w7740
+- **Beings** ×1 (lines 900) [variant of beings]: the_nameless_one/the_first_spark#w463
+- **names** ×1 (lines 900): the_nameless_one/the_first_spark#w3016
+- **tentacled** ×1 (lines 900): the_nameless_one/the_first_spark#w7741
+- **multi-limbed** ×1 (lines 900): the_nameless_one/the_first_spark#w4830
+- **floating** ×1 (lines 900): the_nameless_one/the_first_spark#w5223occ2
+- **crawling** ×1 (lines 900): the_nameless_one/the_first_spark#w2335
+- **shapes** ×1 (lines 900): the_nameless_one/the_first_spark#w2934
+- **configurations** ×1 (lines 900): the_nameless_one/the_first_spark#w160
+- **worlds** ×2 (lines 900, 1023): the_nameless_one/the_first_spark#w3155, the_nameless_one/the_first_spark#w3155occ2
+- **physical differences** ×1 (lines 902): the_nameless_one/the_first_spark#w192occ11
+- **common expression** ×1 (lines 902): the_nameless_one/the_first_spark#w6540
+- **calculating assessment** ×1 (lines 902): the_nameless_one/the_first_spark#w3024
+- **examining** ×1 (lines 904): the_nameless_one/the_first_spark#w2528
+- **livestock** ×1 (lines 904): the_nameless_one/the_first_spark#w3260
+- **purchase** ×3 (lines 904, 936, 1001): the_nameless_one/the_first_spark#w5278, the_nameless_one/the_first_spark#w5278occ2, the_nameless_one/the_first_spark#w5278occ3
+- **strength** ×2 (lines 904, 918): the_nameless_one/the_first_spark#w167, the_nameless_one/the_first_spark#w167occ2
+- **scanning devices** ×1 (lines 904): the_nameless_one/the_first_spark#w1404occ2
+- **biometric data** ×1 (lines 904): the_nameless_one/the_first_spark#w7030occ2
+- **genetic markers** ×2 (lines 904, 918): the_nameless_one/the_first_spark#w3014occ10, the_nameless_one/the_first_spark#w3014occ11
+- **potential longevity** ×1 (lines 904): the_nameless_one/the_first_spark#w40occ6
+- **assessing** ×3 (lines 906, 924, 1152): the_nameless_one/the_first_spark#w2509, the_nameless_one/the_first_spark#w2509occ2, the_nameless_one/the_first_spark#w2509occ3
+- **measuring** ×1 (lines 906): the_nameless_one/the_first_spark#w5845
+- **calculating worth** ×1 (lines 906): the_nameless_one/the_first_spark#w3024occ2
+- **dehumanization** ×1 (lines 906): the_nameless_one/the_first_spark#w7749
+- **quantified metrics** ×1 (lines 906): the_nameless_one/the_first_spark#w5915
+- **profit margins** ×1 (lines 906): the_nameless_one/the_first_spark#w7750
+- **equations** ×1 (lines 906): the_nameless_one/the_first_spark#w3454
+- **personhood** ×1 (lines 906): the_nameless_one/the_first_spark#w7752
+- **eye contact** ×1 (lines 910): the_nameless_one/the_first_spark#w2211occ2
+- **data pads** ×2 (lines 910, 1003): the_nameless_one/the_first_spark#w1804occ8, the_nameless_one/the_first_spark#w1804occ10
+- **Ran scanning device** ×1 (lines 916): the_nameless_one/the_first_spark#w4225
+- **glowing display** ×1 (lines 916): the_nameless_one/the_first_spark#w1837occ6
+- **those who remained** ×3 (lines 922, 980, 1001): the_nameless_one/the_first_spark#w407occ19, the_nameless_one/the_first_spark#w407occ23, the_nameless_one/the_first_spark#w407occ24
+- **tight cluster** ×2 (lines 924, 1071): the_nameless_one/the_first_spark#w5966occ2, the_nameless_one/the_first_spark#w5966occ4
+- **Lyrian merchant** ×1 (lines 932) [variant of Lyrian Merchant]: the_nameless_one/the_first_spark#w7690occ3
+- **data pad** ×1 (lines 936): the_nameless_one/the_first_spark#w1804occ9
+- **profit** ×3 (lines 940, 958, 980): the_nameless_one/the_first_spark#w7750occ2, the_nameless_one/the_first_spark#w7750occ3, the_nameless_one/the_first_spark#w7750occ4
+- **maintained** ×5 (lines 942, 1005, 1055, 1236, 1244): the_nameless_one/the_first_spark#w47, the_nameless_one/the_first_spark#w47occ2, the_nameless_one/the_first_spark#w47occ3, the_nameless_one/the_first_spark#w47occ4, the_nameless_one/the_first_spark#w47occ5
+- **constellation** ×3 (lines 948, 1122, 1154): the_nameless_one/the_first_spark#w7801, the_nameless_one/the_first_spark#w7801occ2, the_nameless_one/the_first_spark#w7801occ3
+- **their fellow slaves** ×1 (lines 962): the_nameless_one/the_first_spark#w48occ133
+- **unknown fates** ×1 (lines 962): the_nameless_one/the_first_spark#w1087occ6
+- **Good** ×1 (lines 968): the_nameless_one/the_first_spark#w7814
+- **worthless** ×3 (lines 970, 1001, 1079): the_nameless_one/the_first_spark#w7815, the_nameless_one/the_first_spark#w7815occ2, the_nameless_one/the_first_spark#w7815occ3
+- **unsaleable** ×1 (lines 970): the_nameless_one/the_first_spark#w7817
+- **burn their world to ash** ×1 (lines 972): the_nameless_one/the_first_spark#w3247occ2
+- **Darkness** ×1 (lines 974) [variant of darkness]: the_nameless_one/the_first_spark#w2920
+- **betrayal** ×2 (lines 976, 980): the_nameless_one/the_first_spark#w5320, the_nameless_one/the_first_spark#w5320occ2
+- **The sales** ×1 (lines 978): the_nameless_one/the_first_spark#w10occ326
+- **Ships** ×1 (lines 978) [variant of ships]: the_nameless_one/the_first_spark#w2937
+- **someday** ×2 (lines 982, 1258): the_nameless_one/the_first_spark#w1679, the_nameless_one/the_first_spark#w1679occ2
+- **choices** ×1 (lines 982): the_nameless_one/the_first_spark#w1699
+- **Year 17,503 (Days blurred / Federation arrival)** ×1 (lines 986): the_nameless_one/the_first_spark#w2972occ9
+- **Federation** ×11 (lines 986, 993, 994, 997, 999, 1023, 1033, 1067, 1124, 1262) [capitalised mid-sentence, also a Codex name: faction Federation]: the_nameless_one/the_first_spark#w7822, the_nameless_one/the_first_spark#w7822occ2, the_nameless_one/the_first_spark#w7822occ3, the_nameless_one/the_first_spark#w7822occ4, the_nameless_one/the_first_spark#w7822occ5, the_nameless_one/the_first_spark#w7822occ6 …
+- **scene 024.10 — the galactic federation's arrival** ×1 (lines 988): L988
+- **location: Surface Slave Assembly Field** ×1 (lines 991): the_nameless_one/the_first_spark#w5048occ10
+- **time: year 17,503 (Days after scene 024.9)** ×1 (lines 992): the_nameless_one/the_first_spark#w328occ20
+- **participants: The Nameless One, The Five, Mika, Anunnaki Masters, Galactic Federation Fleet Commander** ×1 (lines 993): the_nameless_one/the_first_spark#w6117occ10
+- **Galactic Federation** ×5 (lines 993, 994, 997, 999, 1023) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7505occ4, the_nameless_one/the_first_spark#w7505occ5, the_nameless_one/the_first_spark#w7505occ6, the_nameless_one/the_first_spark#w7505occ7, the_nameless_one/the_first_spark#w7505occ8
+- **focus: Days after the trade market, all slaves are summoned to the surface as a vast Galactic Federation war fleet arrives, issuing an ultimatum to the Anunnaki to evacuate the planet by dawn.** ×1 (lines 994): the_nameless_one/the_first_spark#w2564occ11
+- **ultimatum** ×4 (lines 994, 1039, 1063, 1188): the_nameless_one/the_first_spark#w7825, the_nameless_one/the_first_spark#w7825occ2, the_nameless_one/the_first_spark#w7825occ3, the_nameless_one/the_first_spark#w7825occ4
+- **planet** ×2 (lines 994, 1043): the_nameless_one/the_first_spark#w268, the_nameless_one/the_first_spark#w268occ2
+- **dawn** ×6 (lines 994, 1043, 1063, 1081, 1091, 1109): the_nameless_one/the_first_spark#w1674, the_nameless_one/the_first_spark#w1674occ2, the_nameless_one/the_first_spark#w1674occ3, the_nameless_one/the_first_spark#w1674occ4, the_nameless_one/the_first_spark#w1674occ5, the_nameless_one/the_first_spark#w1674occ6
+- **continuity: Days after scene 024.9** ×1 (lines 995): the_nameless_one/the_first_spark#w5573occ10
+- **cutscene purpose: Introduce the Galactic Federation's military dominance and the forced Anunnaki evacuation deadline.** ×1 (lines 997): the_nameless_one/the_first_spark#w2827occ20
+- **The Galactic Federation's Arrival** ×1 (lines 999): the_nameless_one/the_first_spark#w10occ329
+- **trade ships** ×1 (lines 1001): the_nameless_one/the_first_spark#w5391occ4
+- **atmosphere** ×3 (lines 1003, 1021, 1029): the_nameless_one/the_first_spark#w1244, the_nameless_one/the_first_spark#w1244occ2, the_nameless_one/the_first_spark#w1244occ3
+- **protective circle** ×4 (lines 1005, 1071, 1120, 1244): the_nameless_one/the_first_spark#w6053occ4, the_nameless_one/the_first_spark#w6053occ5, the_nameless_one/the_first_spark#w6053occ7, the_nameless_one/the_first_spark#w6053occ8
+- **whip mark** ×1 (lines 1007): the_nameless_one/the_first_spark#w4863occ19
+- **chaos** ×2 (lines 1015, 1075): the_nameless_one/the_first_spark#w67, the_nameless_one/the_first_spark#w67occ2
+- **merchant vessels** ×1 (lines 1021): the_nameless_one/the_first_spark#w7761occ3
+- **angular** ×1 (lines 1021): the_nameless_one/the_first_spark#w7846
+- **utilitarian** ×1 (lines 1021): the_nameless_one/the_first_spark#w7847
+- **insignia** ×1 (lines 1023): the_nameless_one/the_first_spark#w7848
+- **physical weight** ×1 (lines 1025): the_nameless_one/the_first_spark#w192occ12
+- **golden figures** ×3 (lines 1027, 1035, 1136): the_nameless_one/the_first_spark#w3008occ5, the_nameless_one/the_first_spark#w3008occ6, the_nameless_one/the_first_spark#w3008occ7
+- **Federation vessel** ×1 (lines 1029): the_nameless_one/the_first_spark#w7822occ7
+- **ramp** ×1 (lines 1029): the_nameless_one/the_first_spark#w7851
+- **trader ships** ×1 (lines 1029): the_nameless_one/the_first_spark#w7798occ2
+- **commander** ×5 (lines 1035, 1037, 1057, 1061): the_nameless_one/the_first_spark#w7859, the_nameless_one/the_first_spark#w7859occ2, the_nameless_one/the_first_spark#w7859occ3, the_nameless_one/the_first_spark#w7859occ4, the_nameless_one/the_first_spark#w7859occ5
+- **markings** ×1 (lines 1035): the_nameless_one/the_first_spark#w7861
+- **unauthorized forces** ×1 (lines 1043): the_nameless_one/the_first_spark#w7873
+- **dignitaries** ×1 (lines 1043): the_nameless_one/the_first_spark#w7876
+- **action** ×3 (lines 1043, 1063, 1174): the_nameless_one/the_first_spark#w1459, the_nameless_one/the_first_spark#w1459occ2, the_nameless_one/the_first_spark#w1459occ3
+- **management** ×2 (lines 1047, 1186): the_nameless_one/the_first_spark#w3059, the_nameless_one/the_first_spark#w3059occ2
+- **cage** ×1 (lines 1047): the_nameless_one/the_first_spark#w4538
+- **foundation** ×3 (lines 1049, 1246, 1262): the_nameless_one/the_first_spark#w1992, the_nameless_one/the_first_spark#w1992occ2, the_nameless_one/the_first_spark#w1992occ3
+- **Federation commander** ×1 (lines 1057): the_nameless_one/the_first_spark#w7822occ9
+- **massive vessel** ×1 (lines 1061): the_nameless_one/the_first_spark#w420occ10
+- **ramps** ×1 (lines 1061) [variant of Ramps]: the_nameless_one/the_first_spark#w7888
+- **revolution** ×2 (lines 1069, 1262): the_nameless_one/the_first_spark#w6011, the_nameless_one/the_first_spark#w6011occ2
+- **formless fear** ×1 (lines 1075): the_nameless_one/the_first_spark#w7901
+- **power structure** ×1 (lines 1081): the_nameless_one/the_first_spark#w2566occ20
+- **begins** ×2 (lines 1083, 1111): the_nameless_one/the_first_spark#w3552, the_nameless_one/the_first_spark#w3552occ2
+- **Federation ships** ×1 (lines 1085): the_nameless_one/the_first_spark#w7822occ12
+- **mechanical moons** ×1 (lines 1085): the_nameless_one/the_first_spark#w5604occ13
+- **Anunnaki's power** ×1 (lines 1085): the_nameless_one/the_first_spark#w2976occ76
+- **protective formation** ×1 (lines 1087): the_nameless_one/the_first_spark#w6053occ6
+- **Year 17,503 (Night before evacuation deadline)** ×1 (lines 1103): the_nameless_one/the_first_spark#w2972occ10
+- **scene 024.11 — a stranger within** ×1 (lines 1105): L1105
+- **time: year 17,503 (Final night before dawn evacuation deadline)** ×1 (lines 1109): the_nameless_one/the_first_spark#w328occ25
+- **participants: The Nameless One, the Applicator, the Five, Mika, enslaved Reptilian** ×1 (lines 1110): the_nameless_one/the_first_spark#w6117occ11
+- **the Applicator** ×7 (lines 1110, 1114, 1194, 1200, 1206, 1220, 1240) [variant of The Applicator]: the_nameless_one/the_first_spark#w20occ771, the_nameless_one/the_first_spark#w20occ779, the_nameless_one/the_first_spark#w20occ827, the_nameless_one/the_first_spark#w20occ830, the_nameless_one/the_first_spark#w20occ835, the_nameless_one/the_first_spark#w20occ841 …
+- **Applicator** ×10 (lines 1110, 1111, 1114, 1194, 1200, 1206, 1208, 1220, 1240, 1246) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w7907, the_nameless_one/the_first_spark#w7907occ2, the_nameless_one/the_first_spark#w7907occ3, the_nameless_one/the_first_spark#w7907occ4, the_nameless_one/the_first_spark#w7907occ5, the_nameless_one/the_first_spark#w7907occ6 …
+- **focus: During the final night before the Anunnaki evacuation deadline, an escaped Anunnaki Applicator selects the Nameless One as a host, enters through his right eye and begins integrating with his neural pathways; the Five simultaneously become linked into an involuntary consciousness network while the enslaved Reptilian witnesses and physically reacts to the event.** ×1 (lines 1111): the_nameless_one/the_first_spark#w2564occ12
+- **host** ×6 (lines 1111, 1190, 1206, 1220, 1246, 1254) [also a Codex name: character Geralt]: the_nameless_one/the_first_spark#w7909, the_nameless_one/the_first_spark#w7909occ2, the_nameless_one/the_first_spark#w7909occ3, the_nameless_one/the_first_spark#w7909occ4, the_nameless_one/the_first_spark#w7909occ5, the_nameless_one/the_first_spark#w7909occ6
+- **network** ×3 (lines 1111, 1256, 1262): the_nameless_one/the_first_spark#w2800, the_nameless_one/the_first_spark#w2800occ2, the_nameless_one/the_first_spark#w2800occ3
+- **continuity: Night following scene 024.10; final scene of Chapter 024** ×1 (lines 1112): the_nameless_one/the_first_spark#w5573occ11
+- **cutscene purpose: Culminate Chapter 024 with Geralt's neural fusion with the Applicator and the activation of the Five's hive link.** ×1 (lines 1114): the_nameless_one/the_first_spark#w2827occ22
+- **A Stranger Within** ×1 (lines 1116) [capitalised mid-sentence]: the_nameless_one/the_first_spark#w233occ26
+- **Night fell—or what passed for night in a place where time had become meaningless.** ×1 (lines 1118): the_nameless_one/the_first_spark#w7360occ9
+- **claimed** ×2 (lines 1120, 1224): the_nameless_one/the_first_spark#w2440, the_nameless_one/the_first_spark#w2440occ2
+- **unconsciousness** ×2 (lines 1124, 1222): the_nameless_one/the_first_spark#w7920, the_nameless_one/the_first_spark#w7920occ2
+- **surface exposure** ×1 (lines 1124): the_nameless_one/the_first_spark#w398occ9
+- **grinding anxiety** ×1 (lines 1124): the_nameless_one/the_first_spark#w966occ8
+- **wrongness** ×2 (lines 1132, 1242): the_nameless_one/the_first_spark#w2903, the_nameless_one/the_first_spark#w2903occ2
+- **Anunnaki's elevated observation posts** ×1 (lines 1136): the_nameless_one/the_first_spark#w2976occ80
+- **survey** ×1 (lines 1136): the_nameless_one/the_first_spark#w3027
+- **shimmer** ×11 (lines 1138, 1140, 1144, 1150, 1154, 1158, 1162, 1164, 1170, 1174, 1180): the_nameless_one/the_first_spark#w1237, the_nameless_one/the_first_spark#w1237occ2, the_nameless_one/the_first_spark#w1237occ3, the_nameless_one/the_first_spark#w1237occ4, the_nameless_one/the_first_spark#w1237occ5, the_nameless_one/the_first_spark#w1237occ6 …
+- **heat distortion** ×1 (lines 1138): the_nameless_one/the_first_spark#w536occ3
+- **bending** ×1 (lines 1138): the_nameless_one/the_first_spark#w5272
+- **near-darkness** ×1 (lines 1140): the_nameless_one/the_first_spark#w1226occ7
+- **The shimmer** ×6 (lines 1144, 1154, 1158, 1164, 1170, 1180): the_nameless_one/the_first_spark#w10occ389, the_nameless_one/the_first_spark#w10occ393, the_nameless_one/the_first_spark#w10occ394, the_nameless_one/the_first_spark#w10occ396, the_nameless_one/the_first_spark#w10occ397, the_nameless_one/the_first_spark#w10occ400
+- **sleeping forms** ×1 (lines 1144): the_nameless_one/the_first_spark#w1125occ3
+- **the Nameless One's position** ×1 (lines 1146): the_nameless_one/the_first_spark#w20occ807
+- **the constellation of slaves** ×1 (lines 1154): the_nameless_one/the_first_spark#w20occ810
+- **Their eye** ×1 (lines 1168) [variant of their eye]: the_nameless_one/the_first_spark#w293occ18
+- **their eye** ×5 (lines 1174, 1180, 1182, 1210) [variant of Their eye]: the_nameless_one/the_first_spark#w48occ175, the_nameless_one/the_first_spark#w48occ176, the_nameless_one/the_first_spark#w48occ178, the_nameless_one/the_first_spark#w48occ187, the_nameless_one/the_first_spark#w48occ189
+- **Anunnaki laboratories** ×1 (lines 1186): the_nameless_one/the_first_spark#w2976occ81
+- **Blue light** ×1 (lines 1186): the_nameless_one/the_first_spark#w7953
+- **crystalline matrix** ×1 (lines 1186): the_nameless_one/the_first_spark#w36occ7
+- **Control mechanisms** ×1 (lines 1186): the_nameless_one/the_first_spark#w7954
+- **Hive-mind nodes** ×1 (lines 1186): the_nameless_one/the_first_spark#w7955
+- **nodes** ×2 (lines 1186, 1256): the_nameless_one/the_first_spark#w5201, the_nameless_one/the_first_spark#w5201occ2
+- **Asset management protocols** ×1 (lines 1186): the_nameless_one/the_first_spark#w7956
+- **protocols** ×3 (lines 1186, 1188, 1246): the_nameless_one/the_first_spark#w3057, the_nameless_one/the_first_spark#w3057occ2, the_nameless_one/the_first_spark#w3057occ3
+- **Federation ultimatum** ×1 (lines 1188): the_nameless_one/the_first_spark#w7822occ14
+- **Emergency protocols** ×1 (lines 1188): the_nameless_one/the_first_spark#w7959
+- **Evacuation** ×1 (lines 1188): the_nameless_one/the_first_spark#w7960
+- **Escape** ×1 (lines 1188): the_nameless_one/the_first_spark#w7961
+- **New host required** ×1 (lines 1190): the_nameless_one/the_first_spark#w5887occ4
+- **Telekinetic capability confirmed** ×1 (lines 1190): the_nameless_one/the_first_spark#w7962
+- **Defiance markers noted** ×1 (lines 1190): the_nameless_one/the_first_spark#w7963
+- **Optimal selection** ×1 (lines 1190): the_nameless_one/the_first_spark#w7964
+- **Integration beginning** ×1 (lines 1192): the_nameless_one/the_first_spark#w6240
+- **the side of their head** ×1 (lines 1198): the_nameless_one/the_first_spark#w20occ828
+- **A scaled hand** ×1 (lines 1200): the_nameless_one/the_first_spark#w233occ28
+- **Clawed** ×1 (lines 1200): the_nameless_one/the_first_spark#w7971
+- **The chained Reptilian** ×1 (lines 1202): the_nameless_one/the_first_spark#w10occ404
+- **The Reptilian's hand** ×1 (lines 1206): the_nameless_one/the_first_spark#w10occ406
+- **The Applicator** ×2 (lines 1208, 1246) [variant of the Applicator]: the_nameless_one/the_first_spark#w10occ408, the_nameless_one/the_first_spark#w10occ417
+- **tears** ×1 (lines 1210): the_nameless_one/the_first_spark#w6463
+- **optic nerve** ×1 (lines 1210): the_nameless_one/the_first_spark#w7986
+- **brain** ×1 (lines 1210): the_nameless_one/the_first_spark#w7988
+- **Sharing** ×1 (lines 1214): the_nameless_one/the_first_spark#w7990
+- **invaded** ×2 (lines 1218, 1262): the_nameless_one/the_first_spark#w7992, the_nameless_one/the_first_spark#w7992occ2
+- **drowning** ×1 (lines 1222): the_nameless_one/the_first_spark#w7994
+- **Blue-white luminescence** ×1 (lines 1232) [variant of blue-white luminescence]: the_nameless_one/the_first_spark#w7953occ2
+- **synchronization** ×2 (lines 1234, 1244): the_nameless_one/the_first_spark#w586, the_nameless_one/the_first_spark#w586occ2
+- **dreams** ×1 (lines 1236): the_nameless_one/the_first_spark#w5886
+- **nightmares** ×1 (lines 1236): the_nameless_one/the_first_spark#w7997
+- **unaffected** ×1 (lines 1238): the_nameless_one/the_first_spark#w7999
+- **deepest chains** ×1 (lines 1240): the_nameless_one/the_first_spark#w301
+- **merger** ×1 (lines 1240): the_nameless_one/the_first_spark#w6042
+- **asleep** ×1 (lines 1244): the_nameless_one/the_first_spark#w8002
+- **destiny** ×2 (lines 1254): the_nameless_one/the_first_spark#w5542, the_nameless_one/the_first_spark#w5542occ2
+- **friend** ×1 (lines 1258): the_nameless_one/the_first_spark#w5901
+- **infinitely older** ×1 (lines 1260): the_nameless_one/the_first_spark#w7139occ2
+- **infinitely more dangerous** ×1 (lines 1260): the_nameless_one/the_first_spark#w7139occ3
+- **liberation** ×1 (lines 1264): the_nameless_one/the_first_spark#w6012
+- **first steps** ×1 (lines 1264): the_nameless_one/the_first_spark#w70occ36
+- **triumph** ×1 (lines 1264): the_nameless_one/the_first_spark#w5458
+- **tragedy** ×1 (lines 1264): the_nameless_one/the_first_spark#w5420
+- **end** ×2 (lines 1266, 1268): the_nameless_one/the_first_spark#w1091, the_nameless_one/the_first_spark#w1091occ2
+- **path** ×1 (lines 1266): the_nameless_one/the_first_spark#w5188
+
+## Not found in the cited line (kept for review)
+
+- L35: movement
+- L35: fingers twitched
+- L35: breath caught in a throat
+- L35: lungs expanded experimentally
+- L35: muscles responding to impulses
+- L35: body
+- L35: chains clattering
+- L37: symbols glowed with cold, blue-white light
+- L39: symbols etched along forearms
+- L41: question
+- L45: question
+- L49: look up
+- L55: an unknown standard
+- L63: something that resisted the weight of chains and scrutiny and the terrible knowledge of being property
+- L79: genetic programming
+- L91: The thought
+- L91: the first truly original cognition
+- L91: the spark struggling to kindle in the darkness
+- L90: expressions that resembled smiles
+- L99: instruments of control
+- L117: the Reptilian
+- L117: chain
+- L117: shackles
+- L127: efficiency metrics
+- L127: extraction quotas
+- L131: 
+- L146: First Steps Into Captivity
+- L148: 
+- L151: chains
+- L151: Reptilian guards
+- L153: Reptilian guards
+- L185: embers
+- L193: movement
+- L197: assessment
+- L197: measurement
+- L197: categorization
+- L201: shifts
+- L209: chains
+- L209: brands
+- L209: power
+- L209: cruelty
+- L213: reason
+- L213: rational hope
+- L215: slaves
+- L215: possession
+- L217: tiers
+- L223: smoke
+- L239: 
+- L312: The spark
+- L316: The cavern
+- L318: Thousands of slaves
+- L326: The Nameless One
+- L328: The Nameless Ones
+- L340: The Nameless One
+- L344: 
+- L363: Three Anunnaki
+- L365: The Nameless One
+- L367: The Nameless One
+- L369: The Nameless One
+- L387: the eldest's lips
+- L387: mechanical eyes
+- L397: observation protocol
+- L407: the observatory
+- L407: data streams
+- L407: crystalline resonance
+- L407: walls
+- L407: slave
+- L407: gods
+- L413: the Nameless One
+- L413: the five
+- L425: 
+- L444: dim light
+- L450: Nameless One
+- L454: spark
+- L462: scarred one
+- L468: questions
+- L486: chains
+- L494: call
+- L565: device
+- L571: apex predators
+- L583: processed materials
+- L595: the crystal's interface
+- L597: the console
+- L601: the crystal's interface
+- L603: the crystal's interface
+- L605: the crystal
+- L611: the spark
+- L613: the spark
+- L615: the spark
+- L617: the spark
+- L619: the Anunnaki
+- L625: the crystal
+- L631: the Anunnaki
+- L633: the Anunnaki
+- L635: 
+- L656: the Reptilian Overseers
+- L658: the tail
+- L662: the Nameless One
+- L664: the Anunnaki
+- L682: silence
+- L684: silence
+- L708: Reptilian
+- L720: the spark
+- L722: baskets
+- L726: the spark
+- L730: the spark
+- L732: the spark
+- L740: 
+- L750: Slave Dormitory Caverns
+- L757: Slave Dormitory Caverns
+- L757: slaves
+- L759: enslaved Reptilian
+- L759: Slave Dormitory Caverns
+- L763: The five
+- L763: approach
+- L763: newly enslaved Reptilian
+- L763: Anunnaki
+- L763: property
+- L767: approach
+- L767: distance
+- L767: respectful
+- L767: fearful
+- L767: study
+- L767: details
+- L767: scales
+- L767: age
+- L767: scarring
+- L767: conflicts
+- L767: claws
+- L767: weapons
+- L769: speak
+- L769: words
+- L769: grunts
+- L769: clicks
+- L769: tongue
+- L769: coordination
+- L769: design
+- L769: meaning
+- L769: tone
+- L769: gesture
+- L771: speak
+- L773: Nameless One
+- L777: The Reptilian
+- L777: clawed hands
+- L777: frustration
+- L777: strike
+- L777: stone floor
+- L777: sparks
+- L777: scale
+- L777: rock
+- L777: tantrum
+- L777: rage
+- L777: resources
+- L777: day's labor
+- L787: gesture
+- L787: expression
+- L789: gesture
+- L789: ankles
+- L799: information
+- L799: currency
+- L803: gesture
+- L803: spoke
+- L823: gesture
+- L829: internal struggle
+- L829: line
+- L833: no longer apply
+- L835: looking
+- L835: gesture
+- L837: pulse
+- L839: kindling
+- L841: army
+- L841: humans
+- L841: alone
+- L841: all
+- L841: enslaved
+- L841: taught
+- L841: break
+- L841: free
+- L843: Nameless One
+- L843: closed
+- L843: eyes
+- L843: darkness
+- L843: claim
+- L843: Pleiadian crystal
+- L843: chest
+- L843: five
+- L843: protective wall
+- L843: fallen Reptilian
+- L843: corner
+- L843: contemplating
+- L843: ruins
+- L843: everything
+- L843: believed
+- L845: tomorrow
+- L845: suffering
+- L845: death
+- L845: reasons
+- L845: surrender
+- L847: number
+- L847: spark
+- L847: grown
+- L847: one
+- L847: enough
+- L847: matter
+- L853: enough
+- L853: matter
+- L857: 
+- L867: The Five
+- L876: darkness
+- L882: shifting
+- L838: whatever
+- L892: fleet
+- L892: ships
+- L892: descending
+- L892: formation
+- L892: vessels
+- L892: cargo transport
+- L894: landed
+- L894: field
+- L894: northern section
+- L894: row
+- L894: sight
+- L900: confidence
+- L904: buyers
+- L904: slaves
+- L906: slaves
+- L908: warnings
+- L908: change
+- L908: slavery
+- L908: improvement
+- L910: buyers
+- L910: eyes
+- L910: economic language
+- L910: legal frameworks
+- L910: cultural relativism
+- L910: slavery
+- L912: selections
+- L918: glowing display
+- L926: Nameless One
+- L940: data pad
+- L944: twin suns
+- L950: Overseers
+- L958: Nameless One
+- L960: Name, spark
+- L966: the five
+- L966: protective barrier
+- L970: they
+- L976: the five
+- L984: 
+- L1005: slave
+- L1005: whip mark
+- L1005: arm
+- L1021: ships
+- L1021: hulls
+- L1043: compliance
+- L1045: slaves
+- L1045: Overseers
+- L1049: Overseers
+- L1059: gaze
+- L1061: suns
+- L1067: gods
+- L1079: knowledge
+- L1089: dawn
+- L1089: everything
+- L1089: better
+- L1089: worse
+- L1089: discover
+- L1093: Anunnaki
+- L1093: hierarchy
+- L1093: power
+- L1093: absolute
+- L1093: conditional
+- L1093: power
+- L1093: broken
+- L1101: 
+- L1119: dormitory
+- L1122: orientation
+- L1124: exhaustion
+- L1134: Nameless One
+- L1142: movement
+- L1142: purposeful grace
+- L1142: intention
+- L1142: random motion
+- L1144: chains
+- L1150: the dormitory
+- L1150: chains
+- L1152: the shimmer
+- L1152: five
+- L1160: the Nameless One
+- L1164: the Nameless One's face
+- L1166: the shimmer
+- L1170: their eye
+- L1172: their eye
+- L1176: their eye
+- L1178: their eye
+- L1184: their eye
+- L1196: the Applicator
+- L1204: the Nameless One
+- L1208: the Nameless One
+- L1218: invasion
+- L1234: pulse
+- L1234: synchronize
+- L1250: pulse
+- L1254: humanity
+- L1254: liberation
+- L1256: established
+- L1256: power
+- L1256: Anunnaki
+- L1256: Federation
+- L1256: slaves
+- L1256: control

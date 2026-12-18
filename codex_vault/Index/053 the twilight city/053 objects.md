@@ -1,0 +1,363 @@
+---
+chapter_number: '053'
+chapter: bureaucratic_debt/the_twilight_city
+index_kind: objects
+source: book_09_bureaucratic_debt/053_the_twilight_city.md
+source_sha256: 7f84b007967dc8dce0ba365789b76833a682ec094b4a37bfe2c447c921e005f0
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/the_twilight_city
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The Void Jump to Umbrageous** ×1 (lines 4) [?]: bureaucratic_debt/the_twilight_city#w10
+- **Umbrageous** ×3 (lines 4, 156, 326) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w15267, bureaucratic_debt/the_twilight_city#w15267occ2, bureaucratic_debt/the_twilight_city#w15267occ3
+- **the Ghost Spire** ×2 (lines 6, 360): bureaucratic_debt/the_twilight_city#w20occ4, bureaucratic_debt/the_twilight_city#w20occ254
+- **Spire** ×11 (lines 6, 22, 42, 76, 84, 174, 178, 224, 360) [capitalised mid-sentence, variant of spire]: bureaucratic_debt/the_twilight_city#w11128, bureaucratic_debt/the_twilight_city#w11128occ2, bureaucratic_debt/the_twilight_city#w11128occ3, bureaucratic_debt/the_twilight_city#w11128occ4, bureaucratic_debt/the_twilight_city#w11128occ6, bureaucratic_debt/the_twilight_city#w11128occ7 …
+- **sound** ×7 (lines 6, 26, 96, 98, 228, 304, 340): bureaucratic_debt/the_twilight_city#w567, bureaucratic_debt/the_twilight_city#w567occ2, bureaucratic_debt/the_twilight_city#w567occ3, bureaucratic_debt/the_twilight_city#w567occ4, bureaucratic_debt/the_twilight_city#w567occ5, bureaucratic_debt/the_twilight_city#w567occ6 …
+- **The ground** ×1 (lines 10): bureaucratic_debt/the_twilight_city#w10occ4
+- **The air** ×3 (lines 10, 64, 68): bureaucratic_debt/the_twilight_city#w10occ5, bureaucratic_debt/the_twilight_city#w10occ16, bureaucratic_debt/the_twilight_city#w10occ18
+- **cold** ×10 (lines 10, 52, 114, 128, 168, 174, 178, 212, 242, 320): bureaucratic_debt/the_twilight_city#w2268, bureaucratic_debt/the_twilight_city#w2268occ2, bureaucratic_debt/the_twilight_city#w2268occ3, bureaucratic_debt/the_twilight_city#w2268occ4, bureaucratic_debt/the_twilight_city#w2268occ5, bureaucratic_debt/the_twilight_city#w2268occ6 …
+- **the applicator** ×4 (lines 12, 38, 190, 224) [variant of the Applicator, variant of The Applicator]: bureaucratic_debt/the_twilight_city#w20occ9, bureaucratic_debt/the_twilight_city#w20occ29, bureaucratic_debt/the_twilight_city#w20occ153, bureaucratic_debt/the_twilight_city#w20occ182
+- **applicator** ×7 (lines 12, 38, 52, 54, 178, 190, 326) [variant of Applicator, variant of APPLICATOR]: bureaucratic_debt/the_twilight_city#w10896, bureaucratic_debt/the_twilight_city#w10896occ2, bureaucratic_debt/the_twilight_city#w10896occ3, bureaucratic_debt/the_twilight_city#w10896occ4, bureaucratic_debt/the_twilight_city#w10896occ5, bureaucratic_debt/the_twilight_city#w10896occ6 …
+- **Geralt** ×59 (lines 12, 20, 38, 48, 52, 56, 78, 80, 82, 90, 102, 110, 116, 118, 124, 126, 128, 152, 156, 160, 162, 168, 178, 180, 186, 192, 194, 196, 202, 206, 222, 234, 236, 238, 242, 256, 264, 268, 272, 274, 280, 284, 292, 294, 302, 320, 322, 324, 326, 328, 334, 338, 340, 346, 352, 356, 362) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/the_twilight_city#w6822, bureaucratic_debt/the_twilight_city#w6822occ2, bureaucratic_debt/the_twilight_city#w6822occ3, bureaucratic_debt/the_twilight_city#w6822occ4, bureaucratic_debt/the_twilight_city#w6822occ5, bureaucratic_debt/the_twilight_city#w6822occ6 …
+- **head** ×11 (lines 12, 38, 48, 110, 156, 168, 268, 294, 340, 346, 362): bureaucratic_debt/the_twilight_city#w1224, bureaucratic_debt/the_twilight_city#w1224occ2, bureaucratic_debt/the_twilight_city#w1224occ3, bureaucratic_debt/the_twilight_city#w1224occ4, bureaucratic_debt/the_twilight_city#w1224occ5, bureaucratic_debt/the_twilight_city#w1224occ6 …
+- **text** ×2 (lines 12, 168): bureaucratic_debt/the_twilight_city#w2093, bureaucratic_debt/the_twilight_city#w2093occ2
+- **star** ×5 (lines 12, 22, 72, 74, 80): bureaucratic_debt/the_twilight_city#w3013, bureaucratic_debt/the_twilight_city#w3013occ2, bureaucratic_debt/the_twilight_city#w3013occ3, bureaucratic_debt/the_twilight_city#w3013occ4, bureaucratic_debt/the_twilight_city#w3013occ5
+- **Oreck** ×19 (lines 14, 28, 44, 102, 104, 122, 144, 164, 186, 192, 194, 236, 238, 270, 288, 324, 354) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/the_twilight_city#w8879, bureaucratic_debt/the_twilight_city#w8879occ2, bureaucratic_debt/the_twilight_city#w8879occ3, bureaucratic_debt/the_twilight_city#w8879occ4, bureaucratic_debt/the_twilight_city#w8879occ5, bureaucratic_debt/the_twilight_city#w8879occ6 …
+- **Kyh** ×11 (lines 16, 102, 108, 122, 134, 146, 172, 202, 204, 258, 358) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w15603, bureaucratic_debt/the_twilight_city#w15603occ2, bureaucratic_debt/the_twilight_city#w15603occ3, bureaucratic_debt/the_twilight_city#w15603occ4, bureaucratic_debt/the_twilight_city#w15603occ5, bureaucratic_debt/the_twilight_city#w15603occ6 …
+- **the ash** ×4 (lines 16, 24, 46, 174): bureaucratic_debt/the_twilight_city#w20occ10, bureaucratic_debt/the_twilight_city#w20occ14, bureaucratic_debt/the_twilight_city#w20occ42, bureaucratic_debt/the_twilight_city#w20occ139
+- **twilight eyes** ×3 (lines 16, 108, 258): bureaucratic_debt/the_twilight_city#w7891occ3, bureaucratic_debt/the_twilight_city#w7891occ5, bureaucratic_debt/the_twilight_city#w7891occ6
+- **eyes** ×14 (lines 16, 106, 108, 156, 160, 168, 172, 206, 228, 234, 258, 280, 322, 346): bureaucratic_debt/the_twilight_city#w1180, bureaucratic_debt/the_twilight_city#w1180occ2, bureaucratic_debt/the_twilight_city#w1180occ3, bureaucratic_debt/the_twilight_city#w1180occ4, bureaucratic_debt/the_twilight_city#w1180occ5, bureaucratic_debt/the_twilight_city#w1180occ6 …
+- **voice** ×19 (lines 18, 34, 42, 44, 50, 58, 74, 78, 110, 118, 158, 166, 186, 198, 238, 278, 326, 330, 346): bureaucratic_debt/the_twilight_city#w1472, bureaucratic_debt/the_twilight_city#w1472occ2, bureaucratic_debt/the_twilight_city#w1472occ3, bureaucratic_debt/the_twilight_city#w1472occ4, bureaucratic_debt/the_twilight_city#w1472occ5, bureaucratic_debt/the_twilight_city#w1472occ6 …
+- **mind** ×9 (lines 20, 90, 196, 198, 234, 272, 302, 320, 336): bureaucratic_debt/the_twilight_city#w1750, bureaucratic_debt/the_twilight_city#w1750occ2, bureaucratic_debt/the_twilight_city#w1750occ3, bureaucratic_debt/the_twilight_city#w1750occ4, bureaucratic_debt/the_twilight_city#w1750occ5, bureaucratic_debt/the_twilight_city#w1750occ6 …
+- **Luminaire** ×7 (lines 22, 78, 178, 208, 278, 326, 360) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w11797, bureaucratic_debt/the_twilight_city#w11797occ2, bureaucratic_debt/the_twilight_city#w11797occ3, bureaucratic_debt/the_twilight_city#w11797occ4, bureaucratic_debt/the_twilight_city#w11797occ5, bureaucratic_debt/the_twilight_city#w11797occ6 …
+- **The Sundering of Light** ×1 (lines 22): bureaucratic_debt/the_twilight_city#w10occ7
+- **Sundering** ×4 (lines 22, 42, 68, 72) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w3810, bureaucratic_debt/the_twilight_city#w3810occ2, bureaucratic_debt/the_twilight_city#w3810occ3, bureaucratic_debt/the_twilight_city#w3810occ4
+- **The Spire** ×4 (lines 22, 74, 178, 224): bureaucratic_debt/the_twilight_city#w10occ8, bureaucratic_debt/the_twilight_city#w10occ21, bureaucratic_debt/the_twilight_city#w10occ57, bureaucratic_debt/the_twilight_city#w10occ70
+- **Proto-Dracos** ×13 (lines 24, 42, 58, 100, 106, 110, 140, 164, 172, 176, 206, 226, 314) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w13808, bureaucratic_debt/the_twilight_city#w13808occ2, bureaucratic_debt/the_twilight_city#w13808occ3, bureaucratic_debt/the_twilight_city#w13808occ5, bureaucratic_debt/the_twilight_city#w13808occ6, bureaucratic_debt/the_twilight_city#w13808occ7 …
+- **signal** ×11 (lines 26, 162, 198, 224, 268, 282, 286, 294, 302, 304, 308): bureaucratic_debt/the_twilight_city#w5600, bureaucratic_debt/the_twilight_city#w5600occ2, L198, bureaucratic_debt/the_twilight_city#w5600occ3, bureaucratic_debt/the_twilight_city#w5600occ4, bureaucratic_debt/the_twilight_city#w5600occ5 …
+- **hand** ×8 (lines 28, 222, 250, 258, 264, 352): bureaucratic_debt/the_twilight_city#w1919, bureaucratic_debt/the_twilight_city#w1919occ2, bureaucratic_debt/the_twilight_city#w1919occ3, bureaucratic_debt/the_twilight_city#w1919occ4, bureaucratic_debt/the_twilight_city#w1919occ5, bureaucratic_debt/the_twilight_city#w1919occ6 …
+- **cleaver** ×3 (lines 28, 104, 122): bureaucratic_debt/the_twilight_city#w12374, bureaucratic_debt/the_twilight_city#w12374occ2, bureaucratic_debt/the_twilight_city#w12374occ3
+- **the Sundered Spine** ×1 (lines 30): bureaucratic_debt/the_twilight_city#w20occ19
+- **the City of Echoes** ×2 (lines 30, 98): bureaucratic_debt/the_twilight_city#w20occ21, bureaucratic_debt/the_twilight_city#w20occ86
+- **City of Echoes** ×2 (lines 30, 98): bureaucratic_debt/the_twilight_city#w15999, bureaucratic_debt/the_twilight_city#w15999occ2
+- **The city** ×1 (lines 32) [variant of the city]: bureaucratic_debt/the_twilight_city#w10occ9
+- **way** ×8 (lines 32, 62, 64, 132, 286, 294, 342, 348): bureaucratic_debt/the_twilight_city#w1104, bureaucratic_debt/the_twilight_city#w1104occ2, bureaucratic_debt/the_twilight_city#w1104occ3, bureaucratic_debt/the_twilight_city#w1104occ4, bureaucratic_debt/the_twilight_city#w1104occ5, bureaucratic_debt/the_twilight_city#w1104occ6 …
+- **soft** ×2 (lines 32, 148): bureaucratic_debt/the_twilight_city#w1723, bureaucratic_debt/the_twilight_city#w1723occ2
+- **Solantri** ×9 (lines 32, 34, 38, 48, 104, 156, 292, 322, 332) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w16002, bureaucratic_debt/the_twilight_city#w16002occ2, bureaucratic_debt/the_twilight_city#w16002occ3, bureaucratic_debt/the_twilight_city#w16002occ4, bureaucratic_debt/the_twilight_city#w16002occ5, bureaucratic_debt/the_twilight_city#w16002occ7 …
+- **the city** ×5 (lines 34, 40, 88, 102) [variant of The city]: bureaucratic_debt/the_twilight_city#w20occ25, bureaucratic_debt/the_twilight_city#w20occ30, bureaucratic_debt/the_twilight_city#w20occ33, bureaucratic_debt/the_twilight_city#w20occ81, bureaucratic_debt/the_twilight_city#w20occ89
+- **The Echo Crown** ×2 (lines 36, 40): bureaucratic_debt/the_twilight_city#w10occ10, bureaucratic_debt/the_twilight_city#w10occ12
+- **words** ×5 (lines 36, 188, 234, 242, 312): bureaucratic_debt/the_twilight_city#w1130, bureaucratic_debt/the_twilight_city#w1130occ2, bureaucratic_debt/the_twilight_city#w1130occ3, bureaucratic_debt/the_twilight_city#w1130occ4, bureaucratic_debt/the_twilight_city#w1130occ5
+- **The Solantri** ×1 (lines 38): bureaucratic_debt/the_twilight_city#w10occ11
+- **parse** ×3 (lines 38, 84, 256): bureaucratic_debt/the_twilight_city#w2066, bureaucratic_debt/the_twilight_city#w2066occ2, bureaucratic_debt/the_twilight_city#w2066occ3
+- **The lead councillor** ×1 (lines 42): bureaucratic_debt/the_twilight_city#w10occ13
+- **Lentharis** ×18 (lines 42, 80, 118, 154, 166, 174, 176, 178, 206, 230, 280, 282, 286, 290, 296, 302, 304, 310) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w15318, bureaucratic_debt/the_twilight_city#w15318occ2, bureaucratic_debt/the_twilight_city#w15318occ3, bureaucratic_debt/the_twilight_city#w15318occ4, bureaucratic_debt/the_twilight_city#w15318occ5, bureaucratic_debt/the_twilight_city#w15318occ6 …
+- **the Proto-Dracos** ×4 (lines 42, 206, 226, 314) [variant of The Proto-Dracos]: bureaucratic_debt/the_twilight_city#w20occ38, bureaucratic_debt/the_twilight_city#w20occ169, bureaucratic_debt/the_twilight_city#w20occ184, bureaucratic_debt/the_twilight_city#w20occ229
+- **you** ×18 (lines 46, 84, 112, 128, 162, 238, 240, 282, 290, 296, 322, 332, 350, 358): bureaucratic_debt/the_twilight_city#w1279, bureaucratic_debt/the_twilight_city#w1279occ2, bureaucratic_debt/the_twilight_city#w1279occ3, bureaucratic_debt/the_twilight_city#w1279occ4, bureaucratic_debt/the_twilight_city#w1279occ5, bureaucratic_debt/the_twilight_city#w1279occ6 …
+- **pulse** ×6 (lines 48, 114, 124, 204, 276, 336): bureaucratic_debt/the_twilight_city#w1838, bureaucratic_debt/the_twilight_city#w1838occ2, bureaucratic_debt/the_twilight_city#w1838occ3, bureaucratic_debt/the_twilight_city#w1838occ4, bureaucratic_debt/the_twilight_city#w1838occ5, bureaucratic_debt/the_twilight_city#w1838occ6
+- **Kethran** ×12 (lines 48, 50, 60, 62, 70, 74, 82, 116, 322, 332, 340, 350) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w16011, bureaucratic_debt/the_twilight_city#w16011occ2, bureaucratic_debt/the_twilight_city#w16011occ3, bureaucratic_debt/the_twilight_city#w16011occ4, bureaucratic_debt/the_twilight_city#w16011occ5, bureaucratic_debt/the_twilight_city#w16011occ6 …
+- **blue** ×2 (lines 48, 154): bureaucratic_debt/the_twilight_city#w449, bureaucratic_debt/the_twilight_city#w449occ2
+- **Anchor** ×4 (lines 50, 84, 286, 360) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w11030, bureaucratic_debt/the_twilight_city#w11030occ2, bureaucratic_debt/the_twilight_city#w11030occ3, bureaucratic_debt/the_twilight_city#w11030occ4
+- **bond** ×4 (lines 50, 178, 208, 254): bureaucratic_debt/the_twilight_city#w5738, bureaucratic_debt/the_twilight_city#w5738occ2, bureaucratic_debt/the_twilight_city#w5738occ3, bureaucratic_debt/the_twilight_city#w5738occ4
+- **the city walls** ×1 (lines 56): bureaucratic_debt/the_twilight_city#w20occ46
+- **walls** ×4 (lines 56, 60, 64, 86): bureaucratic_debt/the_twilight_city#w1114, bureaucratic_debt/the_twilight_city#w1114occ2, bureaucratic_debt/the_twilight_city#w1114occ3, bureaucratic_debt/the_twilight_city#w1114occ4
+- **The Proto-Dracos** ×6 (lines 58, 100, 106, 110, 140, 176) [variant of the Proto-Dracos]: bureaucratic_debt/the_twilight_city#w10occ15, bureaucratic_debt/the_twilight_city#w10occ30, bureaucratic_debt/the_twilight_city#w10occ31, bureaucratic_debt/the_twilight_city#w10occ33, bureaucratic_debt/the_twilight_city#w10occ39, bureaucratic_debt/the_twilight_city#w10occ56
+- **Underchamber** ×3 (lines 60, 66, 86) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w16013, bureaucratic_debt/the_twilight_city#w16013occ2, bureaucratic_debt/the_twilight_city#w16013occ3
+- **will** ×14 (lines 60, 124, 212, 256, 278, 282, 296, 332, 350, 356): bureaucratic_debt/the_twilight_city#w872, bureaucratic_debt/the_twilight_city#w872occ2, bureaucratic_debt/the_twilight_city#w872occ3, bureaucratic_debt/the_twilight_city#w872occ4, bureaucratic_debt/the_twilight_city#w872occ5, bureaucratic_debt/the_twilight_city#w872occ6 …
+- **spiraling ramp** ×1 (lines 64): bureaucratic_debt/the_twilight_city#w1945
+- **pearlescent walls** ×1 (lines 64): bureaucratic_debt/the_twilight_city#w16001occ3
+- **black stone** ×1 (lines 64): bureaucratic_debt/the_twilight_city#w2923occ3
+- **swirling patterns** ×1 (lines 64): bureaucratic_debt/the_twilight_city#w6856occ2
+- **cave** ×1 (lines 66): bureaucratic_debt/the_twilight_city#w4922
+- **frozen light** ×1 (lines 66): bureaucratic_debt/the_twilight_city#w1921
+- **Crystalline formations** ×1 (lines 68): bureaucratic_debt/the_twilight_city#w6114
+- **ceiling** ×2 (lines 68, 154): bureaucratic_debt/the_twilight_city#w4928, bureaucratic_debt/the_twilight_city#w4928occ2
+- **floor** ×2 (lines 68, 154): bureaucratic_debt/the_twilight_city#w3710, bureaucratic_debt/the_twilight_city#w3710occ2
+- **holographic record** ×1 (lines 68): bureaucratic_debt/the_twilight_city#w7302
+- **catastrophic choice** ×1 (lines 68): bureaucratic_debt/the_twilight_city#w2478
+- **choice** ×2 (lines 68, 258): bureaucratic_debt/the_twilight_city#w294, bureaucratic_debt/the_twilight_city#w294occ2
+- **moment of loss** ×1 (lines 68): bureaucratic_debt/the_twilight_city#w573occ3
+- **memory of the world before the Sundering** ×1 (lines 68): bureaucratic_debt/the_twilight_city#w768occ3
+- **archives of our failures** ×1 (lines 70): bureaucratic_debt/the_twilight_city#w303
+- **pulsing** ×2 (lines 70, 148): bureaucratic_debt/the_twilight_city#w2803, bureaucratic_debt/the_twilight_city#w2803occ2
+- **large, central crystal** ×1 (lines 72): bureaucratic_debt/the_twilight_city#w2123
+- **silent, slow motion** ×1 (lines 72): bureaucratic_debt/the_twilight_city#w2944occ6
+- **light tearing away into nothingness** ×1 (lines 72): bureaucratic_debt/the_twilight_city#w1136occ17
+- **weapon** ×2 (lines 74, 292): bureaucratic_debt/the_twilight_city#w3144, bureaucratic_debt/the_twilight_city#w3144occ2
+- **reality** ×2 (lines 74, 286): bureaucratic_debt/the_twilight_city#w62, bureaucratic_debt/the_twilight_city#w62occ2
+- **Spire network** ×1 (lines 74): bureaucratic_debt/the_twilight_city#w11128occ5
+- **network** ×21 (lines 74, 78, 84, 114, 116, 198, 212, 222, 224, 244, 254, 268, 278, 286, 302, 308, 326, 328, 342, 360, 366): bureaucratic_debt/the_twilight_city#w2800, bureaucratic_debt/the_twilight_city#w2800occ2, bureaucratic_debt/the_twilight_city#w2800occ3, bureaucratic_debt/the_twilight_city#w2800occ4, bureaucratic_debt/the_twilight_city#w2800occ5, bureaucratic_debt/the_twilight_city#w2800occ6 …
+- **Protocol Deepest Dusk** ×1 (lines 74) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w15080
+- **spires** ×2 (lines 74, 360): bureaucratic_debt/the_twilight_city#w2586, bureaucratic_debt/the_twilight_city#w2586occ2
+- **dormancy** ×1 (lines 74): bureaucratic_debt/the_twilight_city#w8830
+- **lines of flowing script** ×1 (lines 76): bureaucratic_debt/the_twilight_city#w1176
+- **base** ×2 (lines 76, 202): bureaucratic_debt/the_twilight_city#w2480, bureaucratic_debt/the_twilight_city#w2480occ2
+- **language of light** ×1 (lines 76): bureaucratic_debt/the_twilight_city#w645
+- **First Architect** ×1 (lines 78) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w1678
+- **cornerstone of the network** ×1 (lines 78): bureaucratic_debt/the_twilight_city#w14624
+- **commands** ×2 (lines 78, 190): bureaucratic_debt/the_twilight_city#w3314, bureaucratic_debt/the_twilight_city#w3314occ2
+- **luminous gaze** ×1 (lines 82): bureaucratic_debt/the_twilight_city#w4545
+- **gaze** ×5 (lines 82, 160, 286, 356, 360): bureaucratic_debt/the_twilight_city#w1648, bureaucratic_debt/the_twilight_city#w1648occ2, bureaucratic_debt/the_twilight_city#w1648occ3, bureaucratic_debt/the_twilight_city#w1648occ4, bureaucratic_debt/the_twilight_city#w1648occ5
+- **strange echo** ×1 (lines 84): bureaucratic_debt/the_twilight_city#w1546
+- **connection to the network** ×1 (lines 84): bureaucratic_debt/the_twilight_city#w302
+- **distant, muffled sounds of conflict** ×1 (lines 86): bureaucratic_debt/the_twilight_city#w1707occ2
+- **subsonic rhythm** ×1 (lines 86): bureaucratic_debt/the_twilight_city#w12913
+- **march of hundreds of heavy feet** ×1 (lines 86): bureaucratic_debt/the_twilight_city#w3392
+- **Proto-Draco surge** ×1 (lines 88): bureaucratic_debt/the_twilight_city#w13808occ4
+- **code of Geralt’s own mind** ×1 (lines 90): bureaucratic_debt/the_twilight_city#w3186
+- **sympathetic frequency** ×3 (lines 90, 162, 286): bureaucratic_debt/the_twilight_city#w5924occ2, bureaucratic_debt/the_twilight_city#w5924occ3, bureaucratic_debt/the_twilight_city#w5924occ5
+- **Epic 2: THE INFECTION** ×1 (lines 92): bureaucratic_debt/the_twilight_city#w15440
+- **ACT 1: THE PROTO-DRACO SURGE** ×1 (lines 94) [all caps]: bureaucratic_debt/the_twilight_city#w13674
+- **battle cry** ×1 (lines 98): bureaucratic_debt/the_twilight_city#w5483
+- **roar of aggression** ×1 (lines 98): bureaucratic_debt/the_twilight_city#w4626
+- **low, synchronized hum** ×1 (lines 98): bureaucratic_debt/the_twilight_city#w1365
+- **hundreds of throats** ×1 (lines 98): bureaucratic_debt/the_twilight_city#w713occ2
+- **pearlescent corridors** ×1 (lines 98): bureaucratic_debt/the_twilight_city#w16001occ4
+- **curved overlook** ×1 (lines 102): bureaucratic_debt/the_twilight_city#w990
+- **tide of scaled bodies** ×1 (lines 102): bureaucratic_debt/the_twilight_city#w2739
+- **lower terraces** ×1 (lines 102): bureaucratic_debt/the_twilight_city#w194
+- **glowing barriers of light** ×1 (lines 106): bureaucratic_debt/the_twilight_city#w1837
+- **Solantri defenders** ×1 (lines 106): bureaucratic_debt/the_twilight_city#w16002occ6
+- **spire** ×4 (lines 106, 118, 326, 362) [variant of Spire]: bureaucratic_debt/the_twilight_city#w4655, bureaucratic_debt/the_twilight_city#w4655occ2, bureaucratic_debt/the_twilight_city#w4655occ3, bureaucratic_debt/the_twilight_city#w4655occ4
+- **Applicator** ×11 (lines 110, 126, 198, 200, 244, 260, 272, 320, 336, 342, 352) [capitalised mid-sentence, variant of applicator, variant of APPLICATOR]: bureaucratic_debt/the_twilight_city#w7907, bureaucratic_debt/the_twilight_city#w7907occ2, bureaucratic_debt/the_twilight_city#w7907occ3, bureaucratic_debt/the_twilight_city#w7907occ4, bureaucratic_debt/the_twilight_city#w7907occ5, bureaucratic_debt/the_twilight_city#w7907occ6 …
+- **carrier wave** ×2 (lines 110, 126): bureaucratic_debt/the_twilight_city#w13975, bureaucratic_debt/the_twilight_city#w13975occ2
+- **confused** ×3 (lines 118, 122, 266): bureaucratic_debt/the_twilight_city#w1462, bureaucratic_debt/the_twilight_city#w1462occ2, bureaucratic_debt/the_twilight_city#w1462occ3
+- **Proto-Draco** ×4 (lines 122, 144, 236, 266) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w13808occ8, bureaucratic_debt/the_twilight_city#w13808occ11, bureaucratic_debt/the_twilight_city#w13808occ17, bureaucratic_debt/the_twilight_city#w13808occ18
+- **dragon armor** ×3 (lines 124, 190, 352): bureaucratic_debt/the_twilight_city#w9129, bureaucratic_debt/the_twilight_city#w9129occ2, bureaucratic_debt/the_twilight_city#w9129occ3
+- **armor** ×7 (lines 124, 188, 190, 194, 204, 332, 352): bureaucratic_debt/the_twilight_city#w7457, bureaucratic_debt/the_twilight_city#w7457occ2, bureaucratic_debt/the_twilight_city#w7457occ3, bureaucratic_debt/the_twilight_city#w7457occ4, bureaucratic_debt/the_twilight_city#w7457occ5, bureaucratic_debt/the_twilight_city#w7457occ6 …
+- **skull** ×4 (lines 124, 206, 340, 348): bureaucratic_debt/the_twilight_city#w3343, bureaucratic_debt/the_twilight_city#w3343occ2, bureaucratic_debt/the_twilight_city#w3343occ3, bureaucratic_debt/the_twilight_city#w3343occ4
+- **the Applicator** ×3 (lines 126, 244, 342) [variant of the applicator, variant of The Applicator]: bureaucratic_debt/the_twilight_city#w20occ107, bureaucratic_debt/the_twilight_city#w20occ192, bureaucratic_debt/the_twilight_city#w20occ242
+- **possibility** ×1 (lines 130): bureaucratic_debt/the_twilight_city#w2419
+- **Old Observatory catacombs** ×1 (lines 132): bureaucratic_debt/the_twilight_city#w15147occ2
+- **catacombs** ×2 (lines 132, 140): bureaucratic_debt/the_twilight_city#w16035, bureaucratic_debt/the_twilight_city#w16035occ2
+- **grand, crumbling archway** ×1 (lines 132): bureaucratic_debt/the_twilight_city#w7018
+- **Proto-Draco river** ×1 (lines 132): bureaucratic_debt/the_twilight_city#w13808occ9
+- **the throat** ×1 (lines 134): bureaucratic_debt/the_twilight_city#w20occ111
+- **ACT** ×2 (lines 138, 220) [all caps]: bureaucratic_debt/the_twilight_city#w13674occ2, bureaucratic_debt/the_twilight_city#w13674occ3
+- **DESCENT TO THE SPIRE** ×1 (lines 138) [all caps]: bureaucratic_debt/the_twilight_city#w15488
+- **tunnels** ×1 (lines 140): bureaucratic_debt/the_twilight_city#w4893
+- **Progress** ×1 (lines 142): bureaucratic_debt/the_twilight_city#w8517
+- **chamber** ×5 (lines 144, 154, 164, 246, 300): bureaucratic_debt/the_twilight_city#w2662, bureaucratic_debt/the_twilight_city#w2662occ2, bureaucratic_debt/the_twilight_city#w2662occ3, bureaucratic_debt/the_twilight_city#w2662occ4, bureaucratic_debt/the_twilight_city#w2662occ5
+- **tunnel** ×2 (lines 148, 164): bureaucratic_debt/the_twilight_city#w2838, bureaucratic_debt/the_twilight_city#w2838occ2
+- **glow** ×3 (lines 148, 206, 340): bureaucratic_debt/the_twilight_city#w1791, bureaucratic_debt/the_twilight_city#w1791occ2, bureaucratic_debt/the_twilight_city#w1791occ3
+- **Resonance Pool Chamber** ×1 (lines 150) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w6556
+- **Pool** ×12 (lines 150, 154, 164, 212, 222, 226, 250, 264, 286, 298, 306, 356) [capitalised mid-sentence, variant of pool]: bureaucratic_debt/the_twilight_city#w16038, bureaucratic_debt/the_twilight_city#w16038occ2, bureaucratic_debt/the_twilight_city#w16038occ3, bureaucratic_debt/the_twilight_city#w16038occ4, bureaucratic_debt/the_twilight_city#w16038occ5, bureaucratic_debt/the_twilight_city#w16038occ6 …
+- **The chamber** ×2 (lines 154, 300): bureaucratic_debt/the_twilight_city#w10occ42, bureaucratic_debt/the_twilight_city#w10occ94
+- **natural cathedral** ×1 (lines 154): bureaucratic_debt/the_twilight_city#w1888occ2
+- **lake** ×1 (lines 154): bureaucratic_debt/the_twilight_city#w12945
+- **liquid** ×5 (lines 154, 166, 206, 222, 302): bureaucratic_debt/the_twilight_city#w33, bureaucratic_debt/the_twilight_city#w33occ2, bureaucratic_debt/the_twilight_city#w33occ4, bureaucratic_debt/the_twilight_city#w33occ5, bureaucratic_debt/the_twilight_city#w33occ6
+- **stabilized light** ×1 (lines 154): bureaucratic_debt/the_twilight_city#w1073
+- **the Resonance Pool** ×3 (lines 154, 222, 298): bureaucratic_debt/the_twilight_city#w20occ120, bureaucratic_debt/the_twilight_city#w20occ181, bureaucratic_debt/the_twilight_city#w20occ222
+- **Resonance Pool** ×3 (lines 154, 222, 298) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w6556occ2, bureaucratic_debt/the_twilight_city#w6556occ3, bureaucratic_debt/the_twilight_city#w6556occ4
+- **glowing** ×2 (lines 154, 172): bureaucratic_debt/the_twilight_city#w1837occ2, bureaucratic_debt/the_twilight_city#w1837occ3
+- **serene** ×1 (lines 154): bureaucratic_debt/the_twilight_city#w4714
+- **ethereal** ×1 (lines 154): bureaucratic_debt/the_twilight_city#w191
+- **Keeper of Umbrageous** ×1 (lines 156): bureaucratic_debt/the_twilight_city#w1052occ2
+- **word** ×2 (lines 162, 336): bureaucratic_debt/the_twilight_city#w2569, bureaucratic_debt/the_twilight_city#w2569occ2
+- **The signal** ×2 (lines 162, 304) [variant of the signal]: bureaucratic_debt/the_twilight_city#w10occ49, bureaucratic_debt/the_twilight_city#w10occ96
+- **Applicators** ×2 (lines 166, 174) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w8263, bureaucratic_debt/the_twilight_city#w8263occ2
+- **Overseers** ×1 (lines 166) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w6825
+- **judges** ×1 (lines 166): bureaucratic_debt/the_twilight_city#w16046
+- **line** ×1 (lines 168): bureaucratic_debt/the_twilight_city#w1372
+- **green** ×1 (lines 168): bureaucratic_debt/the_twilight_city#w1119
+- **scrolled** ×1 (lines 168): bureaucratic_debt/the_twilight_city#w15025
+- **SYMPATHETIC PROTOCOL DETECTED** ×1 (lines 170) [all caps]: bureaucratic_debt/the_twilight_city#w16049
+- **DETECTED** ×2 (lines 170, 252) [all caps]: bureaucratic_debt/the_twilight_city#w10837, bureaucratic_debt/the_twilight_city#w10837occ2
+- **NETWORK QUORUM ACHIEVED** ×1 (lines 170) [all caps]: bureaucratic_debt/the_twilight_city#w6293occ2
+- **AWAITING ACTIVATION COMMAND** ×1 (lines 170) [all caps]: bureaucratic_debt/the_twilight_city#w15742
+- **pool** ×6 (lines 172, 176, 180, 236, 296, 322) [variant of Pool]: bureaucratic_debt/the_twilight_city#w562, bureaucratic_debt/the_twilight_city#w562occ2, bureaucratic_debt/the_twilight_city#w562occ3, bureaucratic_debt/the_twilight_city#w562occ4, bureaucratic_debt/the_twilight_city#w562occ5, bureaucratic_debt/the_twilight_city#w562occ6
+- **platform** ×1 (lines 176): bureaucratic_debt/the_twilight_city#w2842
+- **liquid light** ×1 (lines 176): bureaucratic_debt/the_twilight_city#w33occ3
+- **horror** ×2 (lines 178, 206): bureaucratic_debt/the_twilight_city#w1348, bureaucratic_debt/the_twilight_city#w1348occ2
+- **OPTIMIZATION PROTOCOLS REQUIRE SPIRE-LEVEL AUTHORITY** ×1 (lines 182) [all caps]: bureaucratic_debt/the_twilight_city#w16057
+- **MANUAL OVERRIDE ACCEPTED** ×1 (lines 182) [all caps]: bureaucratic_debt/the_twilight_city#w16060
+- **INITIATING PHYSICAL COMPLIANCE ROUTINES** ×1 (lines 182) [all caps]: bureaucratic_debt/the_twilight_city#w15931
+- **left leg** ×1 (lines 184): bureaucratic_debt/the_twilight_city#w1064
+- **The dragon armor** ×2 (lines 190, 352): bureaucratic_debt/the_twilight_city#w10occ59, bureaucratic_debt/the_twilight_city#w10occ114
+- **system** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w382
+- **Plates** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w14835
+- **defensive** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w2081
+- **offensive** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w9574
+- **control** ×3 (lines 190, 268, 332): bureaucratic_debt/the_twilight_city#w687, bureaucratic_debt/the_twilight_city#w687occ2, bureaucratic_debt/the_twilight_city#w687occ3
+- **wings** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w4537
+- **flight** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w1577
+- **physical presence** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w192occ2
+- **dominate** ×1 (lines 190): bureaucratic_debt/the_twilight_city#w4229
+- **body** ×2 (lines 194, 212): bureaucratic_debt/the_twilight_city#w565, bureaucratic_debt/the_twilight_city#w565occ2
+- **The Applicator** ×7 (lines 198, 200, 260, 272, 320, 336, 352) [capitalised mid-sentence, variant of the applicator, variant of the Applicator]: bureaucratic_debt/the_twilight_city#w10occ63, bureaucratic_debt/the_twilight_city#w10occ64, bureaucratic_debt/the_twilight_city#w10occ83, bureaucratic_debt/the_twilight_city#w10occ88, bureaucratic_debt/the_twilight_city#w10occ101, bureaucratic_debt/the_twilight_city#w10occ107 …
+- **HOST—RESIST—** ×1 (lines 200) [all caps]: bureaucratic_debt/the_twilight_city#w10090
+- **plea** ×2 (lines 200, 276): bureaucratic_debt/the_twilight_city#w7226, bureaucratic_debt/the_twilight_city#w7226occ2
+- **hands** ×3 (lines 202, 272, 340): bureaucratic_debt/the_twilight_city#w570, bureaucratic_debt/the_twilight_city#w570occ2, bureaucratic_debt/the_twilight_city#w570occ3
+- **neural interface port** ×1 (lines 202): bureaucratic_debt/the_twilight_city#w1037
+- **neck** ×1 (lines 202): bureaucratic_debt/the_twilight_city#w9152
+- **spinal array** ×1 (lines 204): bureaucratic_debt/the_twilight_city#w16069
+- **hyper-adaptive energy** ×1 (lines 204): bureaucratic_debt/the_twilight_city#w4785
+- **screaming** ×2 (lines 208, 260): bureaucratic_debt/the_twilight_city#w4663, bureaucratic_debt/the_twilight_city#w4663occ2
+- **APPLICATOR** ×1 (lines 210) [all caps, variant of applicator, variant of Applicator]: bureaucratic_debt/the_twilight_city#w10101
+- **perfect logic** ×2 (lines 212, 256): bureaucratic_debt/the_twilight_city#w585occ2, bureaucratic_debt/the_twilight_city#w585occ3
+- **The enemy** ×4 (lines 214, 215, 296, 358) [variant of the enemy]: bureaucratic_debt/the_twilight_city#w10occ66, bureaucratic_debt/the_twilight_city#w10occ67, bureaucratic_debt/the_twilight_city#w10occ93, bureaucratic_debt/the_twilight_city#w10occ117
+- **gates** ×2 (lines 214, 268): bureaucratic_debt/the_twilight_city#w8396, bureaucratic_debt/the_twilight_city#w8396occ2
+- **mirror** ×1 (lines 215): bureaucratic_debt/the_twilight_city#w4582
+- **thing** ×3 (lines 216, 256, 320): bureaucratic_debt/the_twilight_city#w1271, bureaucratic_debt/the_twilight_city#w1271occ2, bureaucratic_debt/the_twilight_city#w1271occ3
+- **SCREAM** ×1 (lines 220) [all caps]: bureaucratic_debt/the_twilight_city#w16072
+- **STATIC** ×1 (lines 220) [all caps]: bureaucratic_debt/the_twilight_city#w14889
+- **The liquid light** ×2 (lines 222, 302): bureaucratic_debt/the_twilight_city#w10occ68, bureaucratic_debt/the_twilight_city#w10occ95
+- **connection** ×4 (lines 222, 266, 282, 320): bureaucratic_debt/the_twilight_city#w302occ2, bureaucratic_debt/the_twilight_city#w302occ3, bureaucratic_debt/the_twilight_city#w302occ4, bureaucratic_debt/the_twilight_city#w302occ5
+- **Power** ×1 (lines 224): bureaucratic_debt/the_twilight_city#w6711
+- **applicator network** ×1 (lines 224): bureaucratic_debt/the_twilight_city#w10896occ7
+- **bones** ×1 (lines 224): bureaucratic_debt/the_twilight_city#w3286
+- **agony** ×2 (lines 228, 266): bureaucratic_debt/the_twilight_city#w4850, bureaucratic_debt/the_twilight_city#w4850occ2
+- **OPTIMIZATION** ×1 (lines 232) [all caps]: bureaucratic_debt/the_twilight_city#w16057occ2
+- **YIELD** ×1 (lines 232) [all caps]: bureaucratic_debt/the_twilight_city#w16079
+- **crystalline chamber** ×1 (lines 246): bureaucratic_debt/the_twilight_city#w36
+- **deal** ×1 (lines 246): bureaucratic_debt/the_twilight_city#w8326
+- **Partnership** ×2 (lines 246, 248): bureaucratic_debt/the_twilight_city#w1483, bureaucratic_debt/the_twilight_city#w1483occ2
+- **compulsion** ×1 (lines 250): bureaucratic_debt/the_twilight_city#w1565
+- **WARNING** ×1 (lines 252) [all caps]: bureaucratic_debt/the_twilight_city#w13283
+- **HOST** ×1 (lines 252) [all caps, also a Codex name: character Geralt]: bureaucratic_debt/the_twilight_city#w10090occ2
+- **NEURAL** ×1 (lines 252) [all caps]: bureaucratic_debt/the_twilight_city#w13270
+- **INTERFERENCE** ×1 (lines 252) [all caps]: bureaucratic_debt/the_twilight_city#w15194
+- **PARASITIC** ×1 (lines 252) [all caps]: bureaucratic_debt/the_twilight_city#w16083
+- **RESISTANCE** ×1 (lines 252) [all caps]: bureaucratic_debt/the_twilight_city#w15430
+- **partners** ×1 (lines 256): bureaucratic_debt/the_twilight_city#w9116
+- **memories** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w542
+- **data packets** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w1804occ2
+- **Feelings** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w16084
+- **weight** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w343
+- **Oreck’s hand** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w8879occ16
+- **shoulder** ×2 (lines 258, 354): bureaucratic_debt/the_twilight_city#w3469, bureaucratic_debt/the_twilight_city#w3469occ2
+- **Zar’Vokh** ×1 (lines 258) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w15257
+- **silent understanding** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w2944occ8
+- **chorus** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w2285
+- **Five Mikas** ×1 (lines 258) [capitalised mid-sentence]: bureaucratic_debt/the_twilight_city#w2023
+- **blueflowers** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w14786
+- **Mika** ×1 (lines 258) [capitalised mid-sentence, also a Codex name: character Mika]: bureaucratic_debt/the_twilight_city#w7362
+- **grave** ×1 (lines 258): bureaucratic_debt/the_twilight_city#w8648
+- **peace** ×2 (lines 258, 290): bureaucratic_debt/the_twilight_city#w4310, bureaucratic_debt/the_twilight_city#w4310occ2
+- **eight years** ×2 (lines 258, 346): bureaucratic_debt/the_twilight_city#w2110, bureaucratic_debt/the_twilight_city#w2110occ2
+- **amplification** ×1 (lines 266): bureaucratic_debt/the_twilight_city#w8260
+- **transformations** ×1 (lines 266): bureaucratic_debt/the_twilight_city#w6133
+- **mewling** ×1 (lines 266): bureaucratic_debt/the_twilight_city#w16085
+- **glowing shore** ×1 (lines 266): bureaucratic_debt/the_twilight_city#w1837occ4
+- **quiet** ×3 (lines 272, 314, 346): bureaucratic_debt/the_twilight_city#w1783, bureaucratic_debt/the_twilight_city#w1783occ2, bureaucratic_debt/the_twilight_city#w1783occ3
+- **pained hum** ×1 (lines 272): bureaucratic_debt/the_twilight_city#w13686occ2
+- **affirmation** ×1 (lines 276): bureaucratic_debt/the_twilight_city#w8037
+- **Hurts** ×1 (lines 276): bureaucratic_debt/the_twilight_city#w16087
+- **the signal** ×2 (lines 282, 294) [variant of The signal]: bureaucratic_debt/the_twilight_city#w20occ207, bureaucratic_debt/the_twilight_city#w20occ217
+- **link** ×1 (lines 284): bureaucratic_debt/the_twilight_city#w5922
+- **targeting signal** ×1 (lines 286): bureaucratic_debt/the_twilight_city#w8634occ2
+- **coherence** ×1 (lines 286): bureaucratic_debt/the_twilight_city#w5199
+- **You’d be gone.** ×1 (lines 288): bureaucratic_debt/the_twilight_city#w1445occ10
+- **the Solantri elder** ×1 (lines 292): bureaucratic_debt/the_twilight_city#w20occ216
+- **the keening, half-made creatures** ×1 (lines 296): bureaucratic_debt/the_twilight_city#w20occ219
+- **The Pool** ×1 (lines 306): bureaucratic_debt/the_twilight_city#w10occ99
+- **The network signal** ×1 (lines 308): bureaucratic_debt/the_twilight_city#w10occ100
+- **ACT 4: THE CAGE** ×1 (lines 318) [all caps]: bureaucratic_debt/the_twilight_city#w13674occ4
+- **the dark pool** ×1 (lines 322): bureaucratic_debt/the_twilight_city#w20occ235
+- **The network resonance** ×1 (lines 360): bureaucratic_debt/the_twilight_city#w10occ118
+- **the enemy** ×1 (lines 364) [variant of The enemy]: bureaucratic_debt/the_twilight_city#w20occ259
+- **a cage of his own making** ×1 (lines 366) [?]: bureaucratic_debt/the_twilight_city#w27occ154
+
+## Not found in the cited line (kept for review)
+
+- L8: the void
+- L10: the sky
+- L10: the horizon
+- L10: the mist
+- L12: the text
+- L12: the light
+- L12: the sound
+- L12: the star
+- L12: the cosmic structures
+- L14: the cleaver
+- L16: the boots
+- L18: the ash
+- L20: the world
+- L20: the matter
+- L22: the protocol
+- L22: the light
+- L22: the mountains
+- L24: the shapes
+- L24: the figures
+- L24: the shoulders
+- L24: the hides
+- L24: the claws
+- L26: the mist
+- L28: the cleaver
+- L30: the destination
+- L30: the mountains
+- L30: the sky
+- L30: the foothills
+- L30: the rock
+- L32: the structures
+- L32: the material
+- L32: the light
+- L32: the rainbows
+- L32: the Solantri
+- L34: the gate
+- L34: the Solantri
+- L38: the streets
+- L40: the amphitheater
+- L40: the tuning fork
+- L40: the material
+- L40: the rings
+- L40: the stone
+- L44: the Proto-Dracos
+- L46: the Proto-Dracos
+- L48: the city walls
+- L50: the resonance
+- L52: the applicator
+- L54: the applicator
+- L60: the Proto-Dracos
+- L60: the western approach
+- L62: the Underchamber
+- L72: explosion
+- L108: Host
+- L112: applicators
+- L120: Geralt
+- L128: Applicator
+- L156: Lentharis
+- L174: Kyh
+- L176: trembling
+- L188: Geralt
+- L210: network
+- L228: Proto-Dracos
+- L238: Proto-Draco
+- L238: Pool
+- L242: Applicator
+- L242: network node
+- L242: tool
+- L242: partner
+- L256: network
+- L260: network
+- L262: Applicator
+- L262: network
+- L262: partner
+- L268: hand
+- L268: Pool
+- L274: Applicator
+- L278: signal
+- L286: link
+- L290: the keening, half-made creatures
+- L312: the Proto-Dracos
+- L316: 
+- L324: the spire
+- L328: the Applicator
+- L330: the Applicator
+- L332: the Applicator
+- L334: the Applicator
+- L338: the Applicator
+- L340: the Applicator
+- L344: the Applicator
+- L346: the Applicator
+- L348: the Applicator
+- L350: the Applicator
+- L354: the dragon armor
+- L356: the dragon armor
+- L362: the spire

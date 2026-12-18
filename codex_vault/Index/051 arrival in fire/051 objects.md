@@ -1,0 +1,309 @@
+---
+chapter_number: '051'
+chapter: bureaucratic_debt/arrival_in_fire
+index_kind: objects
+source: book_09_bureaucratic_debt/051_arrival_in_fire.md
+source_sha256: ea4a3d52f01552814091a5b4df93ffb5e10085d232f3f1e9f9082fbec429dd4e
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/arrival_in_fire
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **emergency Void Jump** ×1 (lines 6): bureaucratic_debt/arrival_in_fire#w5565
+- **Pyroclast** ×7 (lines 6, 139, 153, 386, 398, 408) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15266, bureaucratic_debt/arrival_in_fire#w15266occ2, bureaucratic_debt/arrival_in_fire#w15266occ3, bureaucratic_debt/arrival_in_fire#w15266occ4, bureaucratic_debt/arrival_in_fire#w15266occ5, bureaucratic_debt/arrival_in_fire#w15266occ6 …
+- **air** ×8 (lines 8, 17, 75, 148, 153, 169, 213, 271): bureaucratic_debt/arrival_in_fire#w1245, bureaucratic_debt/arrival_in_fire#w1245occ2, bureaucratic_debt/arrival_in_fire#w1245occ3, bureaucratic_debt/arrival_in_fire#w1245occ4, bureaucratic_debt/arrival_in_fire#w1245occ5, bureaucratic_debt/arrival_in_fire#w1245occ6 …
+- **world** ×7 (lines 8, 127, 163, 199, 261, 394, 408): bureaucratic_debt/arrival_in_fire#w510, bureaucratic_debt/arrival_in_fire#w510occ2, bureaucratic_debt/arrival_in_fire#w510occ3, bureaucratic_debt/arrival_in_fire#w510occ4, bureaucratic_debt/arrival_in_fire#w510occ5, bureaucratic_debt/arrival_in_fire#w510occ6 …
+- **Twin suns** ×1 (lines 8): bureaucratic_debt/arrival_in_fire#w7701
+- **ash-choked sky** ×1 (lines 8): bureaucratic_debt/arrival_in_fire#w447
+- **sky** ×7 (lines 8, 12, 39, 109, 163, 235, 400): bureaucratic_debt/arrival_in_fire#w445, bureaucratic_debt/arrival_in_fire#w445occ2, bureaucratic_debt/arrival_in_fire#w445occ3, bureaucratic_debt/arrival_in_fire#w445occ4, bureaucratic_debt/arrival_in_fire#w445occ5, bureaucratic_debt/arrival_in_fire#w445occ6 …
+- **Dragon Wars** ×1 (lines 10) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w4535
+- **Golden Flame** ×1 (lines 12) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w6917
+- **Void-touched** ×1 (lines 12): bureaucratic_debt/arrival_in_fire#w5570occ2
+- **Water-callers** ×1 (lines 12): bureaucratic_debt/arrival_in_fire#w208
+- **Earth-wardens** ×1 (lines 12): bureaucratic_debt/arrival_in_fire#w116
+- **fire** ×18 (lines 12, 17, 37, 45, 53, 71, 127, 148, 155, 161, 171, 221, 229, 231, 237, 259, 408, 418) [variant of Fire]: bureaucratic_debt/arrival_in_fire#w3135occ2, bureaucratic_debt/arrival_in_fire#w3135occ3, bureaucratic_debt/arrival_in_fire#w3135occ4, bureaucratic_debt/arrival_in_fire#w3135occ5, bureaucratic_debt/arrival_in_fire#w3135occ6, bureaucratic_debt/arrival_in_fire#w3135occ7 …
+- **VALDRASIL-backed Anunnaki constructs** ×1 (lines 13): bureaucratic_debt/arrival_in_fire#w13055
+- **biomechanical horrors** ×1 (lines 13): bureaucratic_debt/arrival_in_fire#w15549
+- **planet** ×13 (lines 13, 17, 51, 83, 95, 139, 153, 203, 253, 259, 306, 362, 384): bureaucratic_debt/arrival_in_fire#w268, bureaucratic_debt/arrival_in_fire#w268occ2, bureaucratic_debt/arrival_in_fire#w268occ3, bureaucratic_debt/arrival_in_fire#w268occ4, bureaucratic_debt/arrival_in_fire#w268occ5, bureaucratic_debt/arrival_in_fire#w268occ7 …
+- **Arcturian energy-weavers** ×1 (lines 14): bureaucratic_debt/arrival_in_fire#w7693
+- **Lyrian blade-dancers** ×1 (lines 14): bureaucratic_debt/arrival_in_fire#w7690
+- **ground** ×4 (lines 14, 59, 195, 213): bureaucratic_debt/arrival_in_fire#w196, bureaucratic_debt/arrival_in_fire#w196occ2, bureaucratic_debt/arrival_in_fire#w196occ3, bureaucratic_debt/arrival_in_fire#w196occ4
+- **Zeta Reticulan tech-corpses** ×1 (lines 14): bureaucratic_debt/arrival_in_fire#w15550
+- **Pleiadian skim-ships** ×1 (lines 15): bureaucratic_debt/arrival_in_fire#w7421
+- **Magma vents** ×1 (lines 17): bureaucratic_debt/arrival_in_fire#w13886
+- **Geralt's armor** ×1 (lines 19): bureaucratic_debt/arrival_in_fire#w6822
+- **armor** ×7 (lines 19, 25, 35, 65, 320, 330, 344): bureaucratic_debt/arrival_in_fire#w7457, bureaucratic_debt/arrival_in_fire#w7457occ2, bureaucratic_debt/arrival_in_fire#w7457occ3, bureaucratic_debt/arrival_in_fire#w7457occ4, bureaucratic_debt/arrival_in_fire#w7457occ6, bureaucratic_debt/arrival_in_fire#w7457occ7 …
+- **wings** ×4 (lines 19, 25, 51, 148): bureaucratic_debt/arrival_in_fire#w4537, bureaucratic_debt/arrival_in_fire#w4537occ2, bureaucratic_debt/arrival_in_fire#w4537occ3, bureaucratic_debt/arrival_in_fire#w4537occ4
+- **The heat** ×2 (lines 19, 283): bureaucratic_debt/arrival_in_fire#w10occ3, bureaucratic_debt/arrival_in_fire#w10occ44
+- **applicator** ×1 (lines 19): bureaucratic_debt/arrival_in_fire#w10896
+- **Survival** ×2 (lines 19, 63) [variant of survival]: bureaucratic_debt/arrival_in_fire#w8312, bureaucratic_debt/arrival_in_fire#w8312occ2
+- **Fire** ×1 (lines 21) [variant of fire]: bureaucratic_debt/arrival_in_fire#w5514
+- **Red** ×3 (lines 21, 237, 283) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w3506, bureaucratic_debt/arrival_in_fire#w3506occ2, bureaucratic_debt/arrival_in_fire#w3506occ3
+- **The earth** ×2 (lines 23, 282) [also a Codex name: location Earth]: bureaucratic_debt/arrival_in_fire#w10occ5, bureaucratic_debt/arrival_in_fire#w10occ43
+- **earth** ×5 (lines 23, 187, 197, 207, 282) [also a Codex name: location Earth]: bureaucratic_debt/arrival_in_fire#w1717, bureaucratic_debt/arrival_in_fire#w1717occ2, bureaucratic_debt/arrival_in_fire#w1717occ3, bureaucratic_debt/arrival_in_fire#w1717occ4, bureaucratic_debt/arrival_in_fire#w1717occ5
+- **Green** ×5 (lines 23, 85, 197, 282, 326) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w2149, bureaucratic_debt/arrival_in_fire#w2149occ2, bureaucratic_debt/arrival_in_fire#w2149occ3, bureaucratic_debt/arrival_in_fire#w2149occ4, bureaucratic_debt/arrival_in_fire#w2149occ5
+- **dragon armor** ×1 (lines 25): bureaucratic_debt/arrival_in_fire#w9129
+- **molten ash** ×1 (lines 25): bureaucratic_debt/arrival_in_fire#w1681occ2
+- **ash** ×5 (lines 25, 189, 199, 374, 408): bureaucratic_debt/arrival_in_fire#w447occ2, bureaucratic_debt/arrival_in_fire#w447occ3, bureaucratic_debt/arrival_in_fire#w447occ4, bureaucratic_debt/arrival_in_fire#w447occ5, bureaucratic_debt/arrival_in_fire#w447occ6
+- **ACT 2: AELXION'S INTERCEPTION** ×1 (lines 27) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ2
+- **something massive** ×1 (lines 29): bureaucratic_debt/arrival_in_fire#w128occ2
+- **Aelxion** ×14 (lines 31, 39, 45, 51, 57, 59, 71, 95, 150, 213, 215, 217, 253, 388) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w13038, bureaucratic_debt/arrival_in_fire#w13038occ2, bureaucratic_debt/arrival_in_fire#w13038occ3, bureaucratic_debt/arrival_in_fire#w13038occ4, bureaucratic_debt/arrival_in_fire#w13038occ5, bureaucratic_debt/arrival_in_fire#w13038occ6 …
+- **dragon** ×5 (lines 31, 97, 148, 229, 320): bureaucratic_debt/arrival_in_fire#w9129occ2, bureaucratic_debt/arrival_in_fire#w9129occ3, bureaucratic_debt/arrival_in_fire#w9129occ4, bureaucratic_debt/arrival_in_fire#w9129occ5, bureaucratic_debt/arrival_in_fire#w9129occ6
+- **bronze scales** ×1 (lines 31): bureaucratic_debt/arrival_in_fire#w9135
+- **scales** ×6 (lines 31, 148, 179, 189, 205, 211): bureaucratic_debt/arrival_in_fire#w3225, bureaucratic_debt/arrival_in_fire#w3225occ2, bureaucratic_debt/arrival_in_fire#w3225occ3, bureaucratic_debt/arrival_in_fire#w3225occ4, bureaucratic_debt/arrival_in_fire#w3225occ5, bureaucratic_debt/arrival_in_fire#w3225occ6
+- **eyes** ×9 (lines 31, 45, 109, 148, 187, 215, 253, 366, 394): bureaucratic_debt/arrival_in_fire#w1180, bureaucratic_debt/arrival_in_fire#w1180occ2, bureaucratic_debt/arrival_in_fire#w1180occ3, bureaucratic_debt/arrival_in_fire#w1180occ4, bureaucratic_debt/arrival_in_fire#w1180occ5, bureaucratic_debt/arrival_in_fire#w1180occ6 …
+- **light** ×14 (lines 31, 57, 71, 77, 148, 169, 243, 285, 324, 354, 382, 398): bureaucratic_debt/arrival_in_fire#w1136, bureaucratic_debt/arrival_in_fire#w1136occ2, bureaucratic_debt/arrival_in_fire#w1136occ3, bureaucratic_debt/arrival_in_fire#w1136occ4, bureaucratic_debt/arrival_in_fire#w1136occ5, bureaucratic_debt/arrival_in_fire#w1136occ6 …
+- **plasma-gland** ×1 (lines 31): bureaucratic_debt/arrival_in_fire#w10801
+- **voice** ×17 (lines 33, 35, 61, 77, 91, 115, 129, 151, 171, 185, 217, 225, 237, 249, 275, 334, 380): bureaucratic_debt/arrival_in_fire#w1472, bureaucratic_debt/arrival_in_fire#w1472occ2, bureaucratic_debt/arrival_in_fire#w1472occ3, bureaucratic_debt/arrival_in_fire#w1472occ4, bureaucratic_debt/arrival_in_fire#w1472occ5, bureaucratic_debt/arrival_in_fire#w1472occ6 …
+- **Geralt** ×38 (lines 33, 35, 43, 45, 65, 67, 81, 89, 97, 111, 117, 119, 121, 133, 137, 153, 157, 161, 169, 173, 183, 215, 217, 219, 227, 235, 241, 255, 279, 320, 340, 344, 346, 350, 386, 392, 394) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/arrival_in_fire#w6822occ2, bureaucratic_debt/arrival_in_fire#w6822occ3, bureaucratic_debt/arrival_in_fire#w6822occ4, bureaucratic_debt/arrival_in_fire#w6822occ5, bureaucratic_debt/arrival_in_fire#w6822occ6, bureaucratic_debt/arrival_in_fire#w6822occ7 …
+- **bones** ×2 (lines 33, 332): bureaucratic_debt/arrival_in_fire#w3286, bureaucratic_debt/arrival_in_fire#w3286occ2
+- **LUMINAIRE** ×1 (lines 41) [all caps, variant of Luminaire]: bureaucratic_debt/arrival_in_fire#w15566
+- **pulse** ×5 (lines 43, 203, 322, 328, 388): bureaucratic_debt/arrival_in_fire#w1838, bureaucratic_debt/arrival_in_fire#w1838occ2, bureaucratic_debt/arrival_in_fire#w1838occ3, bureaucratic_debt/arrival_in_fire#w1838occ4, bureaucratic_debt/arrival_in_fire#w1838occ5
+- **Keeper-signature** ×1 (lines 43): bureaucratic_debt/arrival_in_fire#w1052
+- **Luminaire's unique resonance** ×1 (lines 43): bureaucratic_debt/arrival_in_fire#w11797
+- **Spire** ×7 (lines 47, 71, 127, 378, 386, 388, 394) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w11128, bureaucratic_debt/arrival_in_fire#w11128occ2, bureaucratic_debt/arrival_in_fire#w11128occ3, bureaucratic_debt/arrival_in_fire#w11128occ4, bureaucratic_debt/arrival_in_fire#w11128occ5, bureaucratic_debt/arrival_in_fire#w11128occ6 …
+- **Aetheric Coil** ×3 (lines 49, 75, 243) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15314, bureaucratic_debt/arrival_in_fire#w15314occ2, bureaucratic_debt/arrival_in_fire#w15314occ3
+- **ACT 3: BATTLEFIELD ALLIANCE** ×1 (lines 55) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ3
+- **Arcturian energy-ward** ×1 (lines 57): bureaucratic_debt/arrival_in_fire#w7693occ2
+- **blue light** ×3 (lines 57, 169, 324): bureaucratic_debt/arrival_in_fire#w449, bureaucratic_debt/arrival_in_fire#w449occ2, bureaucratic_debt/arrival_in_fire#w449occ4
+- **Lyrian commander** ×1 (lines 57): bureaucratic_debt/arrival_in_fire#w7690occ2
+- **skin** ×1 (lines 57): bureaucratic_debt/arrival_in_fire#w1045
+- **Arcturian** ×2 (lines 57, 61) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w7693occ3, bureaucratic_debt/arrival_in_fire#w7693occ4
+- **magma regulation** ×1 (lines 61): bureaucratic_debt/arrival_in_fire#w4489
+- **Chambers** ×1 (lines 61): bureaucratic_debt/arrival_in_fire#w2810
+- **squads** ×1 (lines 61): bureaucratic_debt/arrival_in_fire#w9979
+- **flash-venting** ×1 (lines 61): bureaucratic_debt/arrival_in_fire#w3904
+- **Oreck** ×11 (lines 65, 189, 225, 247, 255, 280, 322, 328, 344, 402) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/arrival_in_fire#w8879, bureaucratic_debt/arrival_in_fire#w8879occ2, bureaucratic_debt/arrival_in_fire#w8879occ3, bureaucratic_debt/arrival_in_fire#w8879occ4, bureaucratic_debt/arrival_in_fire#w8879occ5, bureaucratic_debt/arrival_in_fire#w8879occ6 …
+- **cleaver** ×4 (lines 65, 247, 322, 328): bureaucratic_debt/arrival_in_fire#w12374, bureaucratic_debt/arrival_in_fire#w12374occ2, bureaucratic_debt/arrival_in_fire#w12374occ3, bureaucratic_debt/arrival_in_fire#w12374occ4
+- **Anunnaki alloy** ×1 (lines 65): bureaucratic_debt/arrival_in_fire#w2976occ4
+- **energy blasts** ×1 (lines 65): bureaucratic_debt/arrival_in_fire#w375occ4
+- **plates** ×4 (lines 65, 185, 302, 322): bureaucratic_debt/arrival_in_fire#w157, bureaucratic_debt/arrival_in_fire#w157occ2, bureaucratic_debt/arrival_in_fire#w157occ3, bureaucratic_debt/arrival_in_fire#w157occ4
+- **Violet** ×4 (lines 67, 135, 257, 291) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w7220, bureaucratic_debt/arrival_in_fire#w7220occ2, bureaucratic_debt/arrival_in_fire#w7220occ3, bureaucratic_debt/arrival_in_fire#w7220occ4
+- **survival** ×2 (lines 67, 227) [variant of Survival]: bureaucratic_debt/arrival_in_fire#w814, bureaucratic_debt/arrival_in_fire#w814occ2
+- **ACT 4: MEETING COIL** ×1 (lines 69) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ4
+- **path** ×6 (lines 71, 99, 247, 344, 368, 370): bureaucratic_debt/arrival_in_fire#w5188, bureaucratic_debt/arrival_in_fire#w5188occ2, bureaucratic_debt/arrival_in_fire#w5188occ3, bureaucratic_debt/arrival_in_fire#w5188occ4, bureaucratic_debt/arrival_in_fire#w5188occ5, bureaucratic_debt/arrival_in_fire#w5188occ6
+- **crystalline structure** ×1 (lines 71): bureaucratic_debt/arrival_in_fire#w36
+- **obsidian** ×2 (lines 71, 148): bureaucratic_debt/arrival_in_fire#w4603, bureaucratic_debt/arrival_in_fire#w4603occ2
+- **frozen fire** ×1 (lines 71): bureaucratic_debt/arrival_in_fire#w1921
+- **central caldera** ×1 (lines 71): bureaucratic_debt/arrival_in_fire#w2636
+- **chamber** ×16 (lines 75, 77, 83, 101, 241, 295, 297, 318, 332, 334, 350, 362, 372, 378, 382, 398): bureaucratic_debt/arrival_in_fire#w2662, bureaucratic_debt/arrival_in_fire#w2662occ2, bureaucratic_debt/arrival_in_fire#w2662occ3, bureaucratic_debt/arrival_in_fire#w2662occ4, bureaucratic_debt/arrival_in_fire#w2662occ5, bureaucratic_debt/arrival_in_fire#w2662occ6 …
+- **stabilizing frequency** ×1 (lines 75): bureaucratic_debt/arrival_in_fire#w2610
+- **pool** ×2 (lines 75, 243): bureaucratic_debt/arrival_in_fire#w562, bureaucratic_debt/arrival_in_fire#w562occ2
+- **facets** ×4 (lines 77, 99, 243, 384): bureaucratic_debt/arrival_in_fire#w15586, bureaucratic_debt/arrival_in_fire#w15586occ2, bureaucratic_debt/arrival_in_fire#w15586occ3, bureaucratic_debt/arrival_in_fire#w15586occ4
+- **Anchor** ×5 (lines 79, 113, 171, 249, 257) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w11030, bureaucratic_debt/arrival_in_fire#w11030occ2, bureaucratic_debt/arrival_in_fire#w11030occ3, bureaucratic_debt/arrival_in_fire#w11030occ4, bureaucratic_debt/arrival_in_fire#w11030occ5
+- **Luminaire** ×5 (lines 79, 89, 249, 386, 398) [variant of LUMINAIRE]: bureaucratic_debt/arrival_in_fire#w11797occ2, bureaucratic_debt/arrival_in_fire#w11797occ3, bureaucratic_debt/arrival_in_fire#w11797occ5, bureaucratic_debt/arrival_in_fire#w11797occ6, bureaucratic_debt/arrival_in_fire#w11797occ7
+- **core** ×5 (lines 83, 193, 219, 338, 350): bureaucratic_debt/arrival_in_fire#w104, bureaucratic_debt/arrival_in_fire#w104occ2, bureaucratic_debt/arrival_in_fire#w104occ3, bureaucratic_debt/arrival_in_fire#w104occ4, bureaucratic_debt/arrival_in_fire#w104occ5
+- **thermal flow** ×4 (lines 83, 91, 308, 370): bureaucratic_debt/arrival_in_fire#w229occ3, bureaucratic_debt/arrival_in_fire#w229occ4, bureaucratic_debt/arrival_in_fire#w229occ9, bureaucratic_debt/arrival_in_fire#w229occ11
+- **blockage** ×5 (lines 83, 129, 219, 295, 360): bureaucratic_debt/arrival_in_fire#w15588, bureaucratic_debt/arrival_in_fire#w15588occ2, bureaucratic_debt/arrival_in_fire#w15588occ3, bureaucratic_debt/arrival_in_fire#w15588occ4, bureaucratic_debt/arrival_in_fire#w15588occ5
+- **planetary systems** ×2 (lines 83, 380): bureaucratic_debt/arrival_in_fire#w103, bureaucratic_debt/arrival_in_fire#w103occ3
+- **war** ×12 (lines 83, 119, 148, 223, 229, 233, 386, 390, 394, 402, 408): bureaucratic_debt/arrival_in_fire#w4695, bureaucratic_debt/arrival_in_fire#w4695occ2, bureaucratic_debt/arrival_in_fire#w4695occ3, bureaucratic_debt/arrival_in_fire#w4695occ4, bureaucratic_debt/arrival_in_fire#w4695occ5, bureaucratic_debt/arrival_in_fire#w4695occ6 …
+- **heart** ×8 (lines 85, 201, 219, 233, 295, 306, 340, 408): bureaucratic_debt/arrival_in_fire#w1922, bureaucratic_debt/arrival_in_fire#w1922occ2, bureaucratic_debt/arrival_in_fire#w1922occ3, bureaucratic_debt/arrival_in_fire#w1922occ4, bureaucratic_debt/arrival_in_fire#w1922occ5, bureaucratic_debt/arrival_in_fire#w1922occ6 …
+- **ACT 5: THE DIAGNOSIS** ×1 (lines 87) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ5
+- **perception** ×1 (lines 89): bureaucratic_debt/arrival_in_fire#w3112
+- **Coil's fraying network connection** ×1 (lines 89): bureaucratic_debt/arrival_in_fire#w15315occ5
+- **primary caldera nexus** ×1 (lines 93): bureaucratic_debt/arrival_in_fire#w948
+- **caldera maze** ×2 (lines 95, 243): bureaucratic_debt/arrival_in_fire#w13850occ3, bureaucratic_debt/arrival_in_fire#w13850occ4
+- **Keeper** ×3 (lines 97, 139, 146) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w1052occ2, bureaucratic_debt/arrival_in_fire#w1052occ3, bureaucratic_debt/arrival_in_fire#w1052occ4
+- **shadow** ×7 (lines 101, 135, 245, 275, 289, 324, 394): bureaucratic_debt/arrival_in_fire#w799, bureaucratic_debt/arrival_in_fire#w799occ3, bureaucratic_debt/arrival_in_fire#w799occ4, bureaucratic_debt/arrival_in_fire#w799occ5, bureaucratic_debt/arrival_in_fire#w799occ6, bureaucratic_debt/arrival_in_fire#w799occ7 …
+- **ACT 6: KYH ARRIVES** ×1 (lines 103) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ6
+- **portal** ×4 (lines 105, 121, 370, 372): bureaucratic_debt/arrival_in_fire#w2280, bureaucratic_debt/arrival_in_fire#w2280occ2, bureaucratic_debt/arrival_in_fire#w2280occ3, bureaucratic_debt/arrival_in_fire#w2280occ4
+- **wounded Lyrian** ×3 (lines 105, 109, 127): bureaucratic_debt/arrival_in_fire#w1538, bureaucratic_debt/arrival_in_fire#w1538occ2, bureaucratic_debt/arrival_in_fire#w1538occ4
+- **Kyh** ×16 (lines 107, 123, 127, 245, 255, 273, 287, 324, 344, 366, 370, 372, 392, 394, 400, 404) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15603, bureaucratic_debt/arrival_in_fire#w15603occ2, bureaucratic_debt/arrival_in_fire#w15603occ3, bureaucratic_debt/arrival_in_fire#w15603occ4, bureaucratic_debt/arrival_in_fire#w15603occ5, bureaucratic_debt/arrival_in_fire#w15603occ6 …
+- **battle** ×5 (lines 109, 163, 221, 225, 316): bureaucratic_debt/arrival_in_fire#w5483, bureaucratic_debt/arrival_in_fire#w5483occ2, bureaucratic_debt/arrival_in_fire#w5483occ3, bureaucratic_debt/arrival_in_fire#w5483occ4, bureaucratic_debt/arrival_in_fire#w5483occ5
+- **clothes** ×1 (lines 109): bureaucratic_debt/arrival_in_fire#w7169
+- **Luminaire's presence** ×1 (lines 111): bureaucratic_debt/arrival_in_fire#w11797occ4
+- **spire's tendrils** ×1 (lines 117): bureaucratic_debt/arrival_in_fire#w4655occ2
+- **shadow-paths** ×1 (lines 119): bureaucratic_debt/arrival_in_fire#w799occ2
+- **planet's arteries** ×1 (lines 129): bureaucratic_debt/arrival_in_fire#w268occ6
+- **circle** ×1 (lines 131): bureaucratic_debt/arrival_in_fire#w5052
+- **the Five Mikas** ×2 (lines 133, 255): bureaucratic_debt/arrival_in_fire#w20occ62, bureaucratic_debt/arrival_in_fire#w20occ151
+- **Five Mikas** ×2 (lines 133, 255) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w2023, bureaucratic_debt/arrival_in_fire#w2023occ2
+- **Epic 2 : THE THREE CRYSTALS** ×1 (lines 142): bureaucratic_debt/arrival_in_fire#w15440
+- **ACT 1: NYXTHORIA - CRYSTAL OF WATER** ×1 (lines 144) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ7
+- **reality-wound** ×1 (lines 146): bureaucratic_debt/arrival_in_fire#w62
+- **rift** ×2 (lines 148, 161): bureaucratic_debt/arrival_in_fire#w15012, bureaucratic_debt/arrival_in_fire#w15012occ2
+- **flame** ×4 (lines 148, 179, 221, 229): bureaucratic_debt/arrival_in_fire#w5258, bureaucratic_debt/arrival_in_fire#w5258occ2, bureaucratic_debt/arrival_in_fire#w5258occ3, bureaucratic_debt/arrival_in_fire#w5258occ4
+- **crystal** ×11 (lines 150, 155, 157, 173, 205, 221, 235, 302, 322, 348, 350) [variant of Crystal]: bureaucratic_debt/arrival_in_fire#w1113, bureaucratic_debt/arrival_in_fire#w1113occ2, bureaucratic_debt/arrival_in_fire#w1113occ3, bureaucratic_debt/arrival_in_fire#w1113occ4, bureaucratic_debt/arrival_in_fire#w1113occ5, bureaucratic_debt/arrival_in_fire#w1113occ6 …
+- **the Hydros Crystal** ×4 (lines 153, 167, 279, 324): bureaucratic_debt/arrival_in_fire#w20occ76, bureaucratic_debt/arrival_in_fire#w20occ88, bureaucratic_debt/arrival_in_fire#w20occ164, bureaucratic_debt/arrival_in_fire#w20occ198
+- **Hydros Crystal** ×2 (lines 153, 324) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15613, bureaucratic_debt/arrival_in_fire#w15613occ5
+- **Crystal** ×11 (lines 153, 167, 181, 201, 217, 231, 279, 280, 324, 328, 346) [capitalised mid-sentence, variant of crystal]: bureaucratic_debt/arrival_in_fire#w6504, bureaucratic_debt/arrival_in_fire#w6504occ2, bureaucratic_debt/arrival_in_fire#w6504occ3, bureaucratic_debt/arrival_in_fire#w6504occ4, bureaucratic_debt/arrival_in_fire#w6504occ5, bureaucratic_debt/arrival_in_fire#w6504occ6 …
+- **tool** ×2 (lines 155, 227): bureaucratic_debt/arrival_in_fire#w3145, bureaucratic_debt/arrival_in_fire#w3145occ2
+- **rifts** ×2 (lines 155, 159): bureaucratic_debt/arrival_in_fire#w9195, bureaucratic_debt/arrival_in_fire#w9195occ2
+- **Blue** ×2 (lines 157, 173) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w7953, bureaucratic_debt/arrival_in_fire#w7953occ2
+- **water** ×1 (lines 157): bureaucratic_debt/arrival_in_fire#w571
+- **thermal energy** ×2 (lines 161, 350): bureaucratic_debt/arrival_in_fire#w229occ6, bureaucratic_debt/arrival_in_fire#w229occ10
+- **burning sky** ×2 (lines 163, 400): bureaucratic_debt/arrival_in_fire#w4858occ2, bureaucratic_debt/arrival_in_fire#w4858occ4
+- **scale** ×2 (lines 167, 201): bureaucratic_debt/arrival_in_fire#w2729, bureaucratic_debt/arrival_in_fire#w2729occ2
+- **Hydros** ×3 (lines 167, 241, 279) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15613occ2, bureaucratic_debt/arrival_in_fire#w15613occ3, bureaucratic_debt/arrival_in_fire#w15613occ4
+- **The air** ×2 (lines 169, 271): bureaucratic_debt/arrival_in_fire#w10occ22, bureaucratic_debt/arrival_in_fire#w10occ39
+- **ACT 2: ZERATHUNE - CRYSTAL OF EARTH** ×1 (lines 175) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ8
+- **Zerathune** ×5 (lines 177, 185, 195, 199, 205) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15624, bureaucratic_debt/arrival_in_fire#w15624occ2, bureaucratic_debt/arrival_in_fire#w15624occ3, bureaucratic_debt/arrival_in_fire#w15624occ4, bureaucratic_debt/arrival_in_fire#w15624occ5
+- **shattered basin** ×1 (lines 179): bureaucratic_debt/arrival_in_fire#w307
+- **verdant scales** ×1 (lines 179): bureaucratic_debt/arrival_in_fire#w13655
+- **black glass** ×1 (lines 179): bureaucratic_debt/arrival_in_fire#w2923
+- **red flame** ×1 (lines 179): bureaucratic_debt/arrival_in_fire#w794occ2
+- **fault line** ×2 (lines 179, 205): bureaucratic_debt/arrival_in_fire#w5165, bureaucratic_debt/arrival_in_fire#w5165occ2
+- **Aelxion’s scent** ×1 (lines 181): bureaucratic_debt/arrival_in_fire#w13038occ10
+- **the Terros Crystal** ×3 (lines 181, 201, 280): bureaucratic_debt/arrival_in_fire#w20occ95, bureaucratic_debt/arrival_in_fire#w20occ102, bureaucratic_debt/arrival_in_fire#w20occ168
+- **Terros** ×3 (lines 181, 241, 280) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15627, bureaucratic_debt/arrival_in_fire#w15627occ3, bureaucratic_debt/arrival_in_fire#w15627occ4
+- **emerald eyes** ×1 (lines 187): bureaucratic_debt/arrival_in_fire#w12340
+- **Three hundred years** ×1 (lines 191): bureaucratic_debt/arrival_in_fire#w142
+- **four** ×1 (lines 191): bureaucratic_debt/arrival_in_fire#w296
+- **planet’s core regulation** ×1 (lines 193): bureaucratic_debt/arrival_in_fire#w268occ9
+- **mountain** ×1 (lines 197): bureaucratic_debt/arrival_in_fire#w717
+- **peak** ×1 (lines 197): bureaucratic_debt/arrival_in_fire#w2025
+- **A shorter life on a living world** ×1 (lines 199): bureaucratic_debt/arrival_in_fire#w233occ11
+- **immortality of echoes** ×1 (lines 199): bureaucratic_debt/arrival_in_fire#w15633
+- **dead ash** ×1 (lines 199): bureaucratic_debt/arrival_in_fire#w3669occ2
+- **Terros Crystal** ×2 (lines 201, 328) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15627occ2, bureaucratic_debt/arrival_in_fire#w15627occ5
+- **ACT 3: VAELTHANE - CRYSTAL OF FIRE** ×1 (lines 209) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ9
+- **Vaelthane** ×7 (lines 211, 213, 221, 227, 229, 348, 356) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15637, bureaucratic_debt/arrival_in_fire#w15637occ2, bureaucratic_debt/arrival_in_fire#w15637occ3, bureaucratic_debt/arrival_in_fire#w15637occ4, bureaucratic_debt/arrival_in_fire#w15637occ5, bureaucratic_debt/arrival_in_fire#w15637occ6 …
+- **Anunnaki skirmishers** ×1 (lines 213): bureaucratic_debt/arrival_in_fire#w2976occ6
+- **molten brass** ×1 (lines 215): bureaucratic_debt/arrival_in_fire#w1681occ4
+- **Pyros Crystal** ×3 (lines 217, 231, 346) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15641, bureaucratic_debt/arrival_in_fire#w15641occ2, bureaucratic_debt/arrival_in_fire#w15641occ4
+- **internal flame** ×1 (lines 221): bureaucratic_debt/arrival_in_fire#w2116
+- **combustion** ×1 (lines 221): bureaucratic_debt/arrival_in_fire#w15644
+- **variable** ×1 (lines 227): bureaucratic_debt/arrival_in_fire#w5039
+- **equation** ×1 (lines 227): bureaucratic_debt/arrival_in_fire#w4241
+- **hand** ×3 (lines 235, 350, 402): bureaucratic_debt/arrival_in_fire#w1919, bureaucratic_debt/arrival_in_fire#w1919occ2, bureaucratic_debt/arrival_in_fire#w1919occ3
+- **wildfire** ×1 (lines 237): bureaucratic_debt/arrival_in_fire#w10158
+- **ACT 4: DESCENT PREPARATION** ×1 (lines 239) [all caps]: bureaucratic_debt/arrival_in_fire#w13674occ10
+- **the three crystals** ×2 (lines 241, 255): bureaucratic_debt/arrival_in_fire#w20occ133, bureaucratic_debt/arrival_in_fire#w20occ149
+- **crystals** ×4 (lines 241, 243, 247, 255): bureaucratic_debt/arrival_in_fire#w6263, bureaucratic_debt/arrival_in_fire#w6263occ2, bureaucratic_debt/arrival_in_fire#w6263occ3, bureaucratic_debt/arrival_in_fire#w6263occ4
+- **armor harness** ×1 (lines 241): bureaucratic_debt/arrival_in_fire#w7457occ5
+- **Pyros** ×1 (lines 241) [capitalised mid-sentence]: bureaucratic_debt/arrival_in_fire#w15641occ3
+- **hands** ×4 (lines 245, 273, 370, 394): bureaucratic_debt/arrival_in_fire#w570, bureaucratic_debt/arrival_in_fire#w570occ2, bureaucratic_debt/arrival_in_fire#w570occ3, bureaucratic_debt/arrival_in_fire#w570occ4
+- **nervous habit** ×1 (lines 245): bureaucratic_debt/arrival_in_fire#w1575
+- **environment** ×1 (lines 247): bureaucratic_debt/arrival_in_fire#w5874
+- **the surface network connection** ×1 (lines 249): bureaucratic_debt/arrival_in_fire#w20occ143
+- **the Anchor bond** ×1 (lines 249): bureaucratic_debt/arrival_in_fire#w20occ144
+- **The worm** ×2 (lines 253, 390) [variant of the Worm, variant of The Worm]: bureaucratic_debt/arrival_in_fire#w10occ35, bureaucratic_debt/arrival_in_fire#w10occ79
+- **the Anunnaki seeder** ×1 (lines 253): bureaucratic_debt/arrival_in_fire#w20occ147
+- **The deep dark** ×1 (lines 257): bureaucratic_debt/arrival_in_fire#w10occ36
+- **the lower vents** ×1 (lines 259): bureaucratic_debt/arrival_in_fire#w20occ154
+- **the planet’s scorched arteries** ×1 (lines 259): bureaucratic_debt/arrival_in_fire#w20occ155
+- **the belly of the burning world** ×1 (lines 261): bureaucratic_debt/arrival_in_fire#w20occ156
+- **The caldera** ×1 (lines 269): bureaucratic_debt/arrival_in_fire#w10occ38
+- **The walls** ×2 (lines 271, 295): bureaucratic_debt/arrival_in_fire#w10occ40, bureaucratic_debt/arrival_in_fire#w10occ48
+- **the floor** ×1 (lines 271): bureaucratic_debt/arrival_in_fire#w20occ159
+- **The shadow** ×1 (lines 275): bureaucratic_debt/arrival_in_fire#w10occ41
+- **The way** ×1 (lines 275): bureaucratic_debt/arrival_in_fire#w10occ42
+- **The pressure** ×1 (lines 285): bureaucratic_debt/arrival_in_fire#w10occ45
+- **The light from the walls** ×1 (lines 285): bureaucratic_debt/arrival_in_fire#w10occ46
+- **silence** ×2 (lines 289, 352): bureaucratic_debt/arrival_in_fire#w665, bureaucratic_debt/arrival_in_fire#w665occ2
+- **The paths** ×1 (lines 289): bureaucratic_debt/arrival_in_fire#w10occ47
+- **the heart of the blockage** ×1 (lines 295): bureaucratic_debt/arrival_in_fire#w20occ175
+- **the Worm** ×5 (lines 297, 320, 324, 354, 356) [variant of The worm, variant of The Worm]: bureaucratic_debt/arrival_in_fire#w20occ179, bureaucratic_debt/arrival_in_fire#w20occ189, bureaucratic_debt/arrival_in_fire#w20occ197, bureaucratic_debt/arrival_in_fire#w20occ219, bureaucratic_debt/arrival_in_fire#w20occ220
+- **The Litho-Thanatic Bore Leviathan** ×1 (lines 299): bureaucratic_debt/arrival_in_fire#w10occ49
+- **carapace** ×2 (lines 302, 338): bureaucratic_debt/arrival_in_fire#w12882, bureaucratic_debt/arrival_in_fire#w12882occ2
+- **The bore-ring** ×2 (lines 308, 350): bureaucratic_debt/arrival_in_fire#w10occ50, bureaucratic_debt/arrival_in_fire#w10occ63
+- **The vibration** ×1 (lines 310): bureaucratic_debt/arrival_in_fire#w10occ52
+- **THE FIGHT** ×1 (lines 314) [all caps]: bureaucratic_debt/arrival_in_fire#w5472occ8
+- **The Worm** ×5 (lines 318, 332, 338, 350, 358) [variant of The worm, variant of the Worm]: bureaucratic_debt/arrival_in_fire#w10occ54, bureaucratic_debt/arrival_in_fire#w10occ57, bureaucratic_debt/arrival_in_fire#w10occ58, bureaucratic_debt/arrival_in_fire#w10occ62, bureaucratic_debt/arrival_in_fire#w10occ65
+- **ceiling** ×2 (lines 332, 364): bureaucratic_debt/arrival_in_fire#w4928, bureaucratic_debt/arrival_in_fire#w4928occ2
+- **geothermal energy** ×2 (lines 338, 362): bureaucratic_debt/arrival_in_fire#w14308, bureaucratic_debt/arrival_in_fire#w14308occ2
+- **subsonic scream** ×1 (lines 358): bureaucratic_debt/arrival_in_fire#w12913occ4
+- **wind** ×1 (lines 388): bureaucratic_debt/arrival_in_fire#w579
+- **gate** ×2 (lines 398, 406): bureaucratic_debt/arrival_in_fire#w8675, bureaucratic_debt/arrival_in_fire#w8675occ2
+- **victory** ×1 (lines 410): bureaucratic_debt/arrival_in_fire#w4309
+- **Two spires stabilized.** ×1 (lines 411): bureaucratic_debt/arrival_in_fire#w215
+- **Three to go.** ×1 (lines 412): bureaucratic_debt/arrival_in_fire#w142occ2
+- **A new navigator acquired.** ×1 (lines 413): bureaucratic_debt/arrival_in_fire#w233occ19
+- **The real enemy still hidden in the data-streams, watching, waiting.** ×1 (lines 414): bureaucratic_debt/arrival_in_fire#w10occ82
+- **The campaign continued.** ×1 (lines 416): bureaucratic_debt/arrival_in_fire#w10occ83
+- **end of chapter 051-arrival in fire** ×1 (lines 418): bureaucratic_debt/arrival_in_fire#w1091occ2
+
+## Not found in the cited line (kept for review)
+
+- L35: Luminaire
+- L37: Aelxion
+- L47: Aelxion
+- L51: magma regulation
+- L51: chambers
+- L51: squads
+- L53: Aelxion
+- L59: Arcturian commander
+- L59: voice
+- L73: chamber
+- L77: Aetheric Coil
+- L79: Aetheric Coil
+- L81: planet
+- L81: core temperature
+- L81: magma arteries
+- L81: blockage
+- L99: dragon
+- L121: spire
+- L123: Shadow Weaver
+- L125: party
+- L137: mission
+- L141: 
+- L149: void-fire
+- L150: Nyxthoria
+- L151: Keeper of Void Flames
+- L155: thermal regulation
+- L165: magma vents
+- L167: battle
+- L169: Hydros Crystal
+- L185: Terros Crystal
+- L203: Terros Crystal
+- L205: Terros Crystal
+- L207: A shorter life on a living world
+- L207: immortality of echoes
+- L207: dead ash
+- L219: Pyros Crystal
+- L221: Pyros Crystal
+- L225: Geralt
+- L229: Geralt
+- L229: Pyros Crystal
+- L231: combustion
+- L233: Pyros Crystal
+- L233: crystal
+- L233: fire
+- L233: flame
+- L235: Pyros Crystal
+- L235: fire
+- L235: flame
+- L241: Shadow Weaver’s portals
+- L259: the gaping maw
+- L259: the caldera
+- L259: the labyrinth of collapsed magma tubes
+- L259: the half-molten rock
+- L269: the claustrophobic cathedral of failed geology
+- L271: the maze of collapsed magma arteries
+- L271: the tunnels
+- L273: the shadows
+- L273: the doorways
+- L273: the semi-molten rock
+- L287: the portals
+- L291: the potential
+- L295: the vast, spherical chamber
+- L295: the magma confluence
+- L301: the segmented body
+- L302: the carapace
+- L302: the hexagonal crystal plates
+- L303: the bore-ring
+- L303: the fractal drill-teeth
+- L304: the vibration
+- L306: the thermal flow
+- L312: the attack
+- L316: the chamber
+- L320: the dragon armor
+- L322: the cleaver
+- L334: bones
+- L348: Pyros Crystal
+- L350: Pyros Crystal
+- L356: thermal energy
+- L366: chamber
+- L374: chamber
+- L376: Spire chamber
+- L384: light
+- L390: wind
+- L392: hands
+- L396: chamber
+- L404: hand

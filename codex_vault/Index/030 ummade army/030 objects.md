@@ -1,0 +1,990 @@
+---
+chapter_number: '030'
+chapter: the_ragnarok/ummade_army
+index_kind: objects
+source: book_06_the_ragnarok/030_ummade_army.md
+source_sha256: 89feff8f1868610ae49c1d76ec90b4f62601542dc5b8ac5dd6d9748f1d59fa40
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/ummade_army
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Confidence** ×2 (lines 5, 9) [capitalised mid-sentence, variant of confidence]: the_ragnarok/ummade_army#w9790, the_ragnarok/ummade_army#w9790occ2
+- **They** ×35 (lines 7, 23, 129, 131, 155, 191, 203, 291, 293, 390, 408, 424, 434, 436, 440, 454, 540, 552, 554, 572, 578, 784, 808, 814, 834, 850, 890, 922, 952, 1084, 1200, 1202, 1204): the_ragnarok/ummade_army#w257, the_ragnarok/ummade_army#w257occ2, the_ragnarok/ummade_army#w257occ3, the_ragnarok/ummade_army#w257occ4, the_ragnarok/ummade_army#w257occ5, the_ragnarok/ummade_army#w257occ6 …
+- **Freed five hundred people** ×1 (lines 7): the_ragnarok/ummade_army#w8366
+- **five** ×25 (lines 7, 43, 343, 368, 378, 402, 414, 450, 458, 478, 540, 556, 606, 660, 672, 680, 706, 766, 772, 836, 994, 1024, 1086, 1156, 1192) [variant of Five]: the_ragnarok/ummade_army#w1670, the_ragnarok/ummade_army#w1670occ2, the_ragnarok/ummade_army#w1670occ3, the_ragnarok/ummade_army#w1670occ4, the_ragnarok/ummade_army#w1670occ5, the_ragnarok/ummade_army#w1670occ6 …
+- **people** ×33 (lines 7, 43, 179, 189, 223, 229, 265, 275, 283, 295, 311, 315, 325, 368, 378, 402, 414, 422, 428, 450, 458, 462, 478, 494, 584, 598, 630, 660, 718, 762, 1020, 1034, 1134): the_ragnarok/ummade_army#w3259, the_ragnarok/ummade_army#w3259occ2, the_ragnarok/ummade_army#w3259occ3, the_ragnarok/ummade_army#w3259occ4, the_ragnarok/ummade_army#w3259occ5, the_ragnarok/ummade_army#w3259occ6 …
+- **Defeated Federation enforcer and specialized hunter** ×1 (lines 7): the_ragnarok/ummade_army#w10190
+- **Trained army** ×1 (lines 7): the_ragnarok/ummade_army#w9965
+- **army** ×8 (lines 7, 31, 193, 283, 297, 400, 1098, 1224): the_ragnarok/ummade_army#w4580occ2, the_ragnarok/ummade_army#w4580occ3, the_ragnarok/ummade_army#w4580occ4, the_ragnarok/ummade_army#w4580occ5, the_ragnarok/ummade_army#w4580occ6, the_ragnarok/ummade_army#w4580occ7 …
+- **coordination** ×11 (lines 7, 17, 65, 81, 103, 368, 518, 832, 872, 880, 980): the_ragnarok/ummade_army#w1551, the_ragnarok/ummade_army#w1551occ3, the_ragnarok/ummade_army#w1551occ4, the_ragnarok/ummade_army#w1551occ5, the_ragnarok/ummade_army#w1551occ6, the_ragnarok/ummade_army#w1551occ7 …
+- **desperation** ×4 (lines 7, 195, 568, 794): the_ragnarok/ummade_army#w4403, the_ragnarok/ummade_army#w4403occ2, the_ragnarok/ummade_army#w4403occ3, the_ragnarok/ummade_army#w4403occ4
+- **Forged armor** ×1 (lines 7): the_ragnarok/ummade_army#w10191
+- **armor** ×48 (lines 7, 17, 31, 35, 113, 169, 173, 219, 265, 295, 366, 390, 400, 402, 408, 416, 466, 492, 518, 526, 562, 598, 748, 764, 780, 784, 798, 810, 816, 832, 860, 874, 892, 926, 942, 960, 980, 1018, 1032, 1046, 1064, 1070, 1076, 1096, 1106, 1118, 1142, 1156) [variant of Armor]: the_ragnarok/ummade_army#w7457, the_ragnarok/ummade_army#w7457occ2, the_ragnarok/ummade_army#w7457occ3, the_ragnarok/ummade_army#w7457occ4, the_ragnarok/ummade_army#w7457occ5, the_ragnarok/ummade_army#w7457occ6 …
+- **death** ×7 (lines 7, 45, 295, 844, 928, 1020, 1092): the_ragnarok/ummade_army#w2988, the_ragnarok/ummade_army#w2988occ2, the_ragnarok/ummade_army#w2988occ3, the_ragnarok/ummade_army#w2988occ4, the_ragnarok/ummade_army#w2988occ5, the_ragnarok/ummade_army#w2988occ6 …
+- **capability** ×21 (lines 9, 17, 23, 59, 111, 550, 578, 852, 902, 908, 920, 928, 930, 960, 966, 974, 992, 1018, 1046, 1092, 1100): the_ragnarok/ummade_army#w1971, the_ragnarok/ummade_army#w1971occ2, the_ragnarok/ummade_army#w1971occ3, the_ragnarok/ummade_army#w1971occ4, the_ragnarok/ummade_army#w1971occ5, the_ragnarok/ummade_army#w1971occ6 …
+- **confidence** ×4 (lines 11, 17, 65, 1100) [variant of Confidence]: the_ragnarok/ummade_army#w2108, the_ragnarok/ummade_army#w2108occ2, the_ragnarok/ummade_army#w2108occ3, the_ragnarok/ummade_army#w2108occ4
+- **Geralt** ×97 (lines 11, 17, 27, 81, 89, 93, 105, 111, 123, 169, 179, 193, 209, 211, 221, 229, 239, 251, 265, 277, 281, 285, 295, 309, 321, 337, 366, 372, 384, 390, 394, 398, 402, 412, 430, 438, 440, 452, 460, 478, 492, 514, 526, 532, 556, 562, 568, 582, 598, 616, 648, 672, 680, 684, 698, 710, 748, 764, 778, 786, 796, 810, 816, 822, 832, 840, 860, 874, 880, 888, 892, 902, 910, 918, 924, 938, 942, 954, 960, 964, 980, 992, 1000, 1012, 1016, 1020, 1032, 1044, 1046, 1066, 1080, 1096, 1106, 1110, 1120, 1156, 1208) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/ummade_army#w6822, the_ragnarok/ummade_army#w6822occ2, the_ragnarok/ummade_army#w6822occ3, the_ragnarok/ummade_army#w6822occ4, the_ragnarok/ummade_army#w6822occ5, the_ragnarok/ummade_army#w6822occ6 …
+- **threat** ×5 (lines 11, 177, 257, 876, 886): the_ragnarok/ummade_army#w788, the_ragnarok/ummade_army#w788occ2, the_ragnarok/ummade_army#w788occ3, the_ragnarok/ummade_army#w788occ4, the_ragnarok/ummade_army#w788occ5
+- **compound** ×41 (lines 13, 23, 59, 77, 83, 101, 115, 131, 223, 243, 265, 271, 323, 368, 380, 390, 394, 402, 414, 422, 436, 440, 458, 478, 514, 520, 522, 530, 556, 572, 592, 606, 656, 660, 672, 674, 682, 686, 756, 784): the_ragnarok/ummade_army#w6541, the_ragnarok/ummade_army#w6541occ2, the_ragnarok/ummade_army#w6541occ3, the_ragnarok/ummade_army#w6541occ4, the_ragnarok/ummade_army#w6541occ5, the_ragnarok/ummade_army#w6541occ6 …
+- **Oreck** ×8 (lines 13, 33, 45, 448, 478, 672, 684, 728) [capitalised mid-sentence, also a Codex name: character Oreck]: the_ragnarok/ummade_army#w8879, the_ragnarok/ummade_army#w8879occ2, the_ragnarok/ummade_army#w8879occ3, the_ragnarok/ummade_army#w8879occ4, the_ragnarok/ummade_army#w8879occ5, the_ragnarok/ummade_army#w8879occ6 …
+- **command group** ×3 (lines 13, 672, 734): the_ragnarok/ummade_army#w892, the_ragnarok/ummade_army#w892occ5, the_ragnarok/ummade_army#w892occ9
+- **Overseer's quarters** ×1 (lines 13): the_ragnarok/ummade_army#w3087
+- **coordination center** ×1 (lines 13): the_ragnarok/ummade_army#w1551occ2
+- **Maps** ×1 (lines 13): the_ragnarok/ummade_army#w10196
+- **Anunnaki facilities** ×1 (lines 13): the_ragnarok/ummade_army#w2976
+- **Earth's compound network** ×1 (lines 13): the_ragnarok/ummade_army#w116
+- **network** ×3 (lines 13, 524, 872): the_ragnarok/ummade_army#w2800, the_ragnarok/ummade_army#w2800occ2, the_ragnarok/ummade_army#w2800occ3
+- **slaves** ×14 (lines 13, 23, 81, 101, 121, 243, 524, 532, 604, 674, 760, 792, 822, 1216): the_ragnarok/ummade_army#w3584, the_ragnarok/ummade_army#w3584occ2, the_ragnarok/ummade_army#w3584occ3, the_ragnarok/ummade_army#w3584occ4, the_ragnarok/ummade_army#w3584occ5, the_ragnarok/ummade_army#w3584occ6 …
+- **force** ×37 (lines 13, 31, 39, 83, 101, 111, 121, 209, 217, 221, 229, 281, 313, 408, 414, 524, 550, 560, 722, 760, 784, 786, 800, 842, 844, 864, 882, 886, 902, 908, 910, 914, 928, 930, 938, 956, 974): the_ragnarok/ummade_army#w620, the_ragnarok/ummade_army#w620occ2, the_ragnarok/ummade_army#w620occ3, the_ragnarok/ummade_army#w620occ4, the_ragnarok/ummade_army#w620occ5, the_ragnarok/ummade_army#w620occ6 …
+- **location** ×2 (lines 13, 922): the_ragnarok/ummade_army#w5048, the_ragnarok/ummade_army#w5048occ2
+- **Mika** ×14 (lines 15, 35, 37, 382, 392, 402, 410, 438, 476, 478, 672, 678, 708, 736) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/ummade_army#w7362, the_ragnarok/ummade_army#w7362occ2, the_ragnarok/ummade_army#w7362occ3, the_ragnarok/ummade_army#w7362occ4, the_ragnarok/ummade_army#w7362occ5, the_ragnarok/ummade_army#w7362occ6 …
+- **approach vectors** ×2 (lines 15, 65): the_ragnarok/ummade_army#w560, the_ragnarok/ummade_army#w560occ2
+- **We** ×54 (lines 15, 23, 31, 287, 291, 293, 311, 313, 400, 426, 434, 436, 476, 528, 530, 564, 568, 574, 580, 592, 676, 682, 704, 706, 766, 860, 870, 890, 908, 968, 1002, 1016, 1020, 1078, 1108, 1110) [capitalised mid-sentence]: the_ragnarok/ummade_army#w354, the_ragnarok/ummade_army#w354occ2, the_ragnarok/ummade_army#w354occ3, the_ragnarok/ummade_army#w354occ4, the_ragnarok/ummade_army#w354occ5, the_ragnarok/ummade_army#w354occ6 …
+- **it** ×75 (lines 15, 37, 47, 121, 131, 145, 151, 155, 163, 165, 167, 177, 199, 201, 227, 229, 233, 239, 249, 255, 259, 265, 285, 291, 323, 436, 460, 476, 526, 558, 568, 574, 592, 606, 674, 680, 682, 694, 704, 706, 710, 732, 776, 780, 802, 806, 842, 854, 908, 918, 938, 1006, 1040, 1044, 1064, 1076, 1080, 1084, 1088, 1154) [variant of It]: the_ragnarok/ummade_army#w281, the_ragnarok/ummade_army#w281occ2, the_ragnarok/ummade_army#w281occ3, the_ragnarok/ummade_army#w281occ4, the_ragnarok/ummade_army#w281occ5, the_ragnarok/ummade_army#w281occ6 …
+- **forces** ×19 (lines 15, 35, 43, 299, 394, 572, 682, 758, 788, 790, 804, 878, 938, 944, 952, 962, 978, 1006, 1010): the_ragnarok/ummade_army#w476, the_ragnarok/ummade_army#w476occ2, the_ragnarok/ummade_army#w476occ3, the_ragnarok/ummade_army#w476occ4, the_ragnarok/ummade_army#w476occ5, the_ragnarok/ummade_army#w476occ6 …
+- **feeling armor** ×3 (lines 17, 526, 562): the_ragnarok/ummade_army#w1790, the_ragnarok/ummade_army#w1790occ2, the_ragnarok/ummade_army#w1790occ4
+- **three consciousnesses** ×21 (lines 17, 173, 195, 209, 400, 408, 492, 518, 526, 534, 598, 766, 798, 832, 882, 888, 926, 942, 1032, 1064, 1156) [variant of Three consciousnesses]: the_ragnarok/ummade_army#w696, the_ragnarok/ummade_army#w696occ3, the_ragnarok/ummade_army#w696occ4, the_ragnarok/ummade_army#w696occ5, the_ragnarok/ummade_army#w696occ8, the_ragnarok/ummade_army#w696occ9 …
+- **consciousnesses** ×25 (lines 17, 27, 173, 195, 209, 213, 221, 400, 408, 468, 492, 518, 526, 534, 598, 766, 798, 832, 882, 888, 926, 942, 1032, 1064, 1156): the_ragnarok/ummade_army#w240, the_ragnarok/ummade_army#w240occ2, the_ragnarok/ummade_army#w240occ3, the_ragnarok/ummade_army#w240occ4, the_ragnarok/ummade_army#w240occ5, the_ragnarok/ummade_army#w240occ6 …
+- **It** ×18 (lines 19, 131, 137, 149, 165, 177, 179, 390, 556, 578, 608, 610, 612, 680) [capitalised mid-sentence, variant of it]: the_ragnarok/ummade_army#w291, the_ragnarok/ummade_army#w291occ2, the_ragnarok/ummade_army#w291occ3, the_ragnarok/ummade_army#w291occ4, the_ragnarok/ummade_army#w291occ5, the_ragnarok/ummade_army#w291occ6 …
+- **Paranoia** ×1 (lines 21): the_ragnarok/ummade_army#w10203
+- **sound** ×5 (lines 21, 165, 195, 209, 728): the_ragnarok/ummade_army#w567, the_ragnarok/ummade_army#w567occ2, the_ragnarok/ummade_army#w567occ3, the_ragnarok/ummade_army#w567occ4, the_ragnarok/ummade_army#w567occ5
+- **the Applicator** ×37 (lines 21, 91, 287, 422, 528, 540, 552, 564, 570, 576, 764, 768, 804, 806, 816, 820, 846, 856, 874, 890, 902, 908, 932, 940, 954, 960, 980, 992, 998, 1000, 1002, 1012, 1018, 1046, 1074, 1106, 1108) [variant of The Applicator]: the_ragnarok/ummade_army#w20occ2, the_ragnarok/ummade_army#w20occ12, the_ragnarok/ummade_army#w20occ29, the_ragnarok/ummade_army#w20occ47, the_ragnarok/ummade_army#w20occ58, the_ragnarok/ummade_army#w20occ60 …
+- **Applicator** ×42 (lines 21, 91, 131, 177, 287, 422, 528, 540, 552, 564, 570, 576, 764, 768, 804, 806, 816, 820, 846, 856, 874, 890, 902, 908, 932, 940, 954, 960, 964, 974, 980, 992, 998, 1000, 1002, 1012, 1018, 1026, 1046, 1074, 1106, 1108) [capitalised mid-sentence]: the_ragnarok/ummade_army#w7907, the_ragnarok/ummade_army#w7907occ2, the_ragnarok/ummade_army#w7907occ3, the_ragnarok/ummade_army#w7907occ4, the_ragnarok/ummade_army#w7907occ5, the_ragnarok/ummade_army#w7907occ6 …
+- **trap** ×7 (lines 21, 37, 43, 83, 97, 281, 390): the_ragnarok/ummade_army#w8379, the_ragnarok/ummade_army#w8379occ2, the_ragnarok/ummade_army#w8379occ3, the_ragnarok/ummade_army#w8379occ4, the_ragnarok/ummade_army#w8379occ5, the_ragnarok/ummade_army#w8379occ6 …
+- **Zaron** ×22 (lines 23, 97, 171, 175, 231, 285, 424, 530, 554, 570, 578, 772, 808, 858, 894, 960, 980, 1018, 1046, 1076, 1106) [capitalised mid-sentence, also a Codex name: character Zaron]: the_ragnarok/ummade_army#w8917, the_ragnarok/ummade_army#w8917occ2, the_ragnarok/ummade_army#w8917occ3, the_ragnarok/ummade_army#w8917occ4, the_ragnarok/ummade_army#w8917occ5, the_ragnarok/ummade_army#w8917occ6 …
+- **integrity** ×4 (lines 23, 255, 1018, 1068): the_ragnarok/ummade_army#w5806, the_ragnarok/ummade_army#w5806occ2, the_ragnarok/ummade_army#w5806occ3, the_ragnarok/ummade_army#w5806occ4
+- **time** ×13 (lines 25, 31, 225, 476, 692, 772, 890, 932, 934, 968, 1074, 1108) [variant of Time]: the_ragnarok/ummade_army#w328, the_ragnarok/ummade_army#w328occ2, the_ragnarok/ummade_army#w328occ3, the_ragnarok/ummade_army#w328occ4, the_ragnarok/ummade_army#w328occ5, the_ragnarok/ummade_army#w328occ6 …
+- **planet** ×2 (lines 25, 920): the_ragnarok/ummade_army#w268, the_ragnarok/ummade_army#w268occ2
+- **trust** ×3 (lines 27, 43, 862): the_ragnarok/ummade_army#w1582, the_ragnarok/ummade_army#w1582occ2, the_ragnarok/ummade_army#w1582occ3
+- **patterns** ×3 (lines 27, 201, 962): the_ragnarok/ummade_army#w97, the_ragnarok/ummade_army#w97occ2, the_ragnarok/ummade_army#w97occ3
+- **victories** ×3 (lines 27, 347, 1194): the_ragnarok/ummade_army#w9736, the_ragnarok/ummade_army#w9736occ2, the_ragnarok/ummade_army#w9736occ3
+- **something** ×36 (lines 29, 37, 43, 51, 91, 151, 203, 211, 227, 229, 231, 239, 243, 261, 372, 390, 392, 406, 444, 452, 454, 456, 460, 472, 476, 552, 556, 562, 582, 684, 736, 914, 996, 1076): the_ragnarok/ummade_army#w128, the_ragnarok/ummade_army#w128occ2, the_ragnarok/ummade_army#w128occ3, the_ragnarok/ummade_army#w128occ4, the_ragnarok/ummade_army#w128occ5, the_ragnarok/ummade_army#w128occ6 …
+- **I** ×46 (lines 31, 39, 43, 47, 91, 177, 205, 217, 259, 263, 390, 400, 408, 410, 422, 446, 450, 454, 470, 714, 722, 724, 732, 750, 856, 932, 970, 998, 1074, 1076, 1112, 1114, 1116) [capitalised mid-sentence]: the_ragnarok/ummade_army#w337, the_ragnarok/ummade_army#w337occ2, the_ragnarok/ummade_army#w337occ3, the_ragnarok/ummade_army#w337occ4, the_ragnarok/ummade_army#w337occ5, the_ragnarok/ummade_army#w337occ6 …
+- **assault** ×12 (lines 31, 51, 57, 83, 209, 390, 394, 662, 842, 900, 908, 938): the_ragnarok/ummade_army#w1268, the_ragnarok/ummade_army#w1268occ2, the_ragnarok/ummade_army#w1268occ3, the_ragnarok/ummade_army#w1268occ4, the_ragnarok/ummade_army#w1268occ6, the_ragnarok/ummade_army#w1268occ8 …
+- **simultaneously** ×7 (lines 31, 195, 400, 570, 766, 772, 1042): the_ragnarok/ummade_army#w251, the_ragnarok/ummade_army#w251occ2, the_ragnarok/ummade_army#w251occ3, the_ragnarok/ummade_army#w251occ4, the_ragnarok/ummade_army#w251occ5, the_ragnarok/ummade_army#w251occ6 …
+- **overwhelming force** ×3 (lines 31, 902, 938): the_ragnarok/ummade_army#w1198, the_ragnarok/ummade_army#w1198occ10, the_ragnarok/ummade_army#w1198occ12
+- **training** ×6 (lines 35, 81, 113, 422, 722, 952): the_ragnarok/ummade_army#w3387, the_ragnarok/ummade_army#w3387occ2, the_ragnarok/ummade_army#w3387occ3, the_ragnarok/ummade_army#w3387occ6, the_ragnarok/ummade_army#w3387occ7, the_ragnarok/ummade_army#w3387occ8
+- **weapons** ×10 (lines 35, 113, 167, 265, 307, 880, 908, 952, 958) [variant of Weapons]: the_ragnarok/ummade_army#w3042, the_ragnarok/ummade_army#w3042occ2, the_ragnarok/ummade_army#w3042occ3, the_ragnarok/ummade_army#w3042occ4, the_ragnarok/ummade_army#w3042occ5, the_ragnarok/ummade_army#w3042occ6 …
+- **compounds** ×11 (lines 35, 311, 313, 554, 560, 614, 732, 1000, 1098, 1104, 1148): the_ragnarok/ummade_army#w9789, the_ragnarok/ummade_army#w9789occ2, the_ragnarok/ummade_army#w9789occ3, the_ragnarok/ummade_army#w9789occ4, the_ragnarok/ummade_army#w9789occ5, the_ragnarok/ummade_army#w9789occ6 …
+- **You** ×21 (lines 37, 45, 51, 207, 227, 259, 263, 394, 400, 434, 436, 572, 686, 722, 738, 774): the_ragnarok/ummade_army#w1445, the_ragnarok/ummade_army#w1445occ2, the_ragnarok/ummade_army#w1445occ3, the_ragnarok/ummade_army#w1445occ4, the_ragnarok/ummade_army#w1445occ5, the_ragnarok/ummade_army#w1445occ6 …
+- **probability** ×4 (lines 39, 564, 712, 820): the_ragnarok/ummade_army#w85, the_ragnarok/ummade_army#w85occ2, the_ragnarok/ummade_army#w85occ3, the_ragnarok/ummade_army#w85occ4
+- **He** ×22 (lines 41, 49, 195, 213, 231, 408, 452, 472, 478, 480, 518, 720, 798, 862, 882, 894, 1068, 1098, 1142): the_ragnarok/ummade_army#w3138, the_ragnarok/ummade_army#w3138occ2, the_ragnarok/ummade_army#w3138occ3, the_ragnarok/ummade_army#w3138occ4, the_ragnarok/ummade_army#w3138occ5, the_ragnarok/ummade_army#w3138occ6 …
+- **need** ×12 (lines 43, 229, 408, 470, 472, 476, 490, 710, 724, 1076): the_ragnarok/ummade_army#w537, the_ragnarok/ummade_army#w537occ2, the_ragnarok/ummade_army#w537occ3, the_ragnarok/ummade_army#w537occ4, the_ragnarok/ummade_army#w537occ5, the_ragnarok/ummade_army#w537occ6 …
+- **structure** ×10 (lines 43, 221, 758, 804, 856, 976, 1006, 1030, 1040): the_ragnarok/ummade_army#w1594, the_ragnarok/ummade_army#w1594occ2, the_ragnarok/ummade_army#w1594occ3, the_ragnarok/ummade_army#w1594occ4, the_ragnarok/ummade_army#w1594occ5, the_ragnarok/ummade_army#w1594occ6 …
+- **captured** ×2 (lines 43, 351): the_ragnarok/ummade_army#w2748, the_ragnarok/ummade_army#w2748occ2
+- **Ragnarok** ×15 (lines 43, 351, 574, 612, 726, 780, 860, 884, 930, 1022, 1036, 1094, 1104, 1172, 1222) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/ummade_army#w8560, the_ragnarok/ummade_army#w8560occ2, the_ragnarok/ummade_army#w8560occ3, the_ragnarok/ummade_army#w8560occ4, the_ragnarok/ummade_army#w8560occ5, the_ragnarok/ummade_army#w8560occ6 …
+- **liberation** ×27 (lines 47, 79, 193, 301, 323, 333, 368, 408, 524, 526, 532, 554, 556, 580, 602, 660, 704, 718, 722, 732, 786, 1034, 1104, 1150, 1158, 1196): the_ragnarok/ummade_army#w6012, the_ragnarok/ummade_army#w6012occ2, the_ragnarok/ummade_army#w6012occ3, the_ragnarok/ummade_army#w6012occ4, the_ragnarok/ummade_army#w6012occ5, the_ragnarok/ummade_army#w6012occ6 …
+- **freedom** ×8 (lines 47, 203, 303, 307, 526, 622, 1126, 1164): the_ragnarok/ummade_army#w3413, the_ragnarok/ummade_army#w3413occ2, the_ragnarok/ummade_army#w3413occ3, the_ragnarok/ummade_army#w3413occ4, the_ragnarok/ummade_army#w3413occ5, the_ragnarok/ummade_army#w3413occ6 …
+- **the Five** ×17 (lines 49, 269, 287, 309, 357, 366, 384, 394, 430, 454, 456, 478, 484, 722, 802, 860, 876) [variant of The Five]: the_ragnarok/ummade_army#w20occ6, the_ragnarok/ummade_army#w20occ28, the_ragnarok/ummade_army#w20occ30, the_ragnarok/ummade_army#w20occ31, the_ragnarok/ummade_army#w20occ34, the_ragnarok/ummade_army#w20occ37 …
+- **Five** ×31 (lines 49, 61, 83, 247, 267, 269, 287, 289, 309, 321, 357, 366, 384, 394, 430, 440, 454, 456, 478, 484, 490, 588, 658, 722, 764, 784, 802, 812, 860, 872, 876) [capitalised mid-sentence, variant of five]: the_ragnarok/ummade_army#w2023, the_ragnarok/ummade_army#w2023occ2, the_ragnarok/ummade_army#w2023occ3, the_ragnarok/ummade_army#w2023occ4, the_ragnarok/ummade_army#w2023occ5, the_ragnarok/ummade_army#w2023occ6 …
+- **constellation** ×11 (lines 49, 267, 321, 366, 438, 454, 484, 658, 764, 812, 862): the_ragnarok/ummade_army#w7801, the_ragnarok/ummade_army#w7801occ2, the_ragnarok/ummade_army#w7801occ3, the_ragnarok/ummade_army#w7801occ4, the_ragnarok/ummade_army#w7801occ5, the_ragnarok/ummade_army#w7801occ6 …
+- **trauma** ×18 (lines 49, 61, 249, 309, 321, 366, 412, 428, 454, 490, 492, 512, 578, 708, 748, 862, 872, 1160): the_ragnarok/ummade_army#w2321, the_ragnarok/ummade_army#w2321occ2, the_ragnarok/ummade_army#w2321occ3, the_ragnarok/ummade_army#w2321occ4, the_ragnarok/ummade_army#w2321occ5, the_ragnarok/ummade_army#w2321occ6 …
+- **Jin** ×10 (lines 51, 53, 61, 85, 251, 317, 432, 438, 486, 862) [capitalised mid-sentence, also a Codex name: character Jin]: the_ragnarok/ummade_army#w8997, the_ragnarok/ummade_army#w8997occ2, the_ragnarok/ummade_army#w8997occ3, the_ragnarok/ummade_army#w8997occ4, the_ragnarok/ummade_army#w8997occ5, the_ragnarok/ummade_army#w8997occ6 …
+- **Kael** ×1 (lines 51) [capitalised mid-sentence, also a Codex name: character Kael]: the_ragnarok/ummade_army#w8998
+- **Tess** ×1 (lines 51) [capitalised mid-sentence, also a Codex name: character Tess]: the_ragnarok/ummade_army#w8999
+- **Vale** ×1 (lines 51) [capitalised mid-sentence, also a Codex name: character Vale]: the_ragnarok/ummade_army#w9000
+- **Ren** ×1 (lines 51) [capitalised mid-sentence, also a Codex name: character Ren]: the_ragnarok/ummade_army#w9001
+- **gesture** ×7 (lines 51, 61, 85, 123, 289, 696, 866): the_ragnarok/ummade_army#w1535, the_ragnarok/ummade_army#w1535occ2, the_ragnarok/ummade_army#w1535occ3, the_ragnarok/ummade_army#w1535occ4, the_ragnarok/ummade_army#w1535occ5, the_ragnarok/ummade_army#w1535occ6 …
+- **security** ×8 (lines 51, 490, 710, 770, 838, 848, 922, 974) [variant of Security]: the_ragnarok/ummade_army#w1821, the_ragnarok/ummade_army#w1821occ2, the_ragnarok/ummade_army#w1821occ3, the_ragnarok/ummade_army#w1821occ4, the_ragnarok/ummade_army#w1821occ5, the_ragnarok/ummade_army#w1821occ6 …
+- **hands** ×8 (lines 53, 61, 85, 289, 317, 432, 866, 1012): the_ragnarok/ummade_army#w570, the_ragnarok/ummade_army#w570occ2, the_ragnarok/ummade_army#w570occ3, the_ragnarok/ummade_army#w570occ4, the_ragnarok/ummade_army#w570occ5, the_ragnarok/ummade_army#w570occ6 …
+- **Consciousness** ×2 (lines 59, 1064) [variant of consciousness]: the_ragnarok/ummade_army#w596, the_ragnarok/ummade_army#w596occ2
+- **technology** ×10 (lines 59, 91, 95, 129, 131, 183, 550, 850, 896, 932): the_ragnarok/ummade_army#w4126, the_ragnarok/ummade_army#w4126occ2, the_ragnarok/ummade_army#w4126occ3, the_ragnarok/ummade_army#w4126occ4, the_ragnarok/ummade_army#w4126occ5, the_ragnarok/ummade_army#w4126occ6 …
+- **minds** ×5 (lines 59, 167, 217, 928, 1096): the_ragnarok/ummade_army#w3228, the_ragnarok/ummade_army#w3228occ2, the_ragnarok/ummade_army#w3228occ3, the_ragnarok/ummade_army#w3228occ4, the_ragnarok/ummade_army#w3228occ5
+- **consciousness** ×33 (lines 59, 135, 149, 177, 187, 219, 249, 285, 366, 424, 512, 762, 830, 872, 902, 910, 914, 960, 966, 980, 1010, 1016, 1034, 1044, 1056, 1096, 1106, 1114, 1142, 1154, 1202) [variant of Consciousness]: the_ragnarok/ummade_army#w30, the_ragnarok/ummade_army#w30occ2, the_ragnarok/ummade_army#w30occ3, the_ragnarok/ummade_army#w30occ4, the_ragnarok/ummade_army#w30occ5, the_ragnarok/ummade_army#w30occ6 …
+- **be** ×49 (lines 59, 95, 97, 193, 203, 213, 229, 249, 307, 323, 351, 388, 398, 416, 500, 526, 530, 532, 540, 566, 572, 624, 640, 682, 722, 772, 792, 846, 856, 878, 936, 940, 958, 978, 996, 1002, 1048, 1052, 1128, 1160, 1198, 1216): the_ragnarok/ummade_army#w368, the_ragnarok/ummade_army#w368occ2, the_ragnarok/ummade_army#w368occ3, the_ragnarok/ummade_army#w368occ4, the_ragnarok/ummade_army#w368occ5, the_ragnarok/ummade_army#w368occ6 …
+- **The Five** ×12 (lines 61, 83, 247, 267, 321, 440, 490, 588, 658, 764, 812, 872) [variant of the Five]: the_ragnarok/ummade_army#w10occ3, the_ragnarok/ummade_army#w10occ8, the_ragnarok/ummade_army#w10occ26, the_ragnarok/ummade_army#w10occ27, the_ragnarok/ummade_army#w10occ30, the_ragnarok/ummade_army#w10occ43 …
+- **communication** ×9 (lines 61, 85, 165, 167, 201, 261, 289, 432, 486): the_ragnarok/ummade_army#w996, the_ragnarok/ummade_army#w996occ2, the_ragnarok/ummade_army#w996occ3, the_ragnarok/ummade_army#w996occ4, the_ragnarok/ummade_army#w996occ5, the_ragnarok/ummade_army#w996occ6 …
+- **Then** ×18 (lines 61, 217, 265, 414, 532, 536, 568, 716, 746, 770, 844, 848, 860, 892, 910, 970, 1000, 1020): the_ragnarok/ummade_army#w576, the_ragnarok/ummade_army#w576occ3, the_ragnarok/ummade_army#w576occ4, the_ragnarok/ummade_army#w576occ5, the_ragnarok/ummade_army#w576occ6, the_ragnarok/ummade_army#w576occ7 …
+- **affirmation** ×3 (lines 61, 317, 866): the_ragnarok/ummade_army#w8037, the_ragnarok/ummade_army#w8037occ2, the_ragnarok/ummade_army#w8037occ3
+- **Trust-earned** ×2 (lines 63, 868): the_ragnarok/ummade_army#w2038, the_ragnarok/ummade_army#w2038occ2
+- **timing sequences** ×1 (lines 65): the_ragnarok/ummade_army#w750
+- **contingency protocols** ×1 (lines 65): the_ragnarok/ummade_army#w10216
+- **protocols** ×12 (lines 65, 113, 710, 758, 808, 818, 878, 932, 966, 974, 1008, 1030): the_ragnarok/ummade_army#w3057, the_ragnarok/ummade_army#w3057occ2, the_ragnarok/ummade_army#w3057occ3, the_ragnarok/ummade_army#w3057occ4, the_ragnarok/ummade_army#w3057occ5, the_ragnarok/ummade_army#w3057occ6 …
+- **resistance** ×22 (lines 65, 225, 317, 456, 506, 544, 560, 562, 578, 702, 760, 792, 794, 858, 882, 888, 914, 928, 960, 1028, 1054, 1196): the_ragnarok/ummade_army#w1246, the_ragnarok/ummade_army#w1246occ2, the_ragnarok/ummade_army#w1246occ3, the_ragnarok/ummade_army#w1246occ4, the_ragnarok/ummade_army#w1246occ5, the_ragnarok/ummade_army#w1246occ6 …
+- **hours** ×4 (lines 65, 380, 394, 936): the_ragnarok/ummade_army#w1693, the_ragnarok/ummade_army#w1693occ2, the_ragnarok/ummade_army#w1693occ3, the_ragnarok/ummade_army#w1693occ4
+- **existed** ×23 (lines 67, 151, 191, 203, 223, 239, 251, 283, 291, 293, 307, 315, 366, 408, 428, 434, 436, 468, 494, 672, 756, 804, 1034): the_ragnarok/ummade_army#w18, the_ragnarok/ummade_army#w18occ2, the_ragnarok/ummade_army#w18occ3, the_ragnarok/ummade_army#w18occ4, the_ragnarok/ummade_army#w18occ5, the_ragnarok/ummade_army#w18occ6 …
+- **predated** ×5 (lines 69, 155, 175, 215, 932): the_ragnarok/ummade_army#w2996, the_ragnarok/ummade_army#w2996occ2, the_ragnarok/ummade_army#w2996occ3, the_ragnarok/ummade_army#w2996occ4, the_ragnarok/ummade_army#w2996occ5
+- **Anunnaki** ×22 (lines 69, 91, 135, 313, 524, 546, 558, 674, 680, 682, 702, 710, 762, 766, 804, 814, 896, 906, 932, 976, 1012, 1030) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_ragnarok/ummade_army#w2976occ2, the_ragnarok/ummade_army#w2976occ3, the_ragnarok/ummade_army#w2976occ4, the_ragnarok/ummade_army#w2976occ6, the_ragnarok/ummade_army#w2976occ7, the_ragnarok/ummade_army#w2976occ8 …
+- **occupation** ×12 (lines 69, 135, 552, 674, 706, 758, 770, 788, 852, 920, 1016, 1082): the_ragnarok/ummade_army#w3203, the_ragnarok/ummade_army#w3203occ2, the_ragnarok/ummade_army#w3203occ3, the_ragnarok/ummade_army#w3203occ4, the_ragnarok/ummade_army#w3203occ5, the_ragnarok/ummade_army#w3203occ6 …
+- **possible** ×11 (lines 71, 530, 640, 792, 878, 996, 1048, 1072, 1102, 1152, 1212): the_ragnarok/ummade_army#w238, the_ragnarok/ummade_army#w238occ2, the_ragnarok/ummade_army#w238occ3, the_ragnarok/ummade_army#w238occ4, the_ragnarok/ummade_army#w238occ5, the_ragnarok/ummade_army#w238occ6 …
+- **The Approach** ×1 (lines 75) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ7
+- **third compound** ×2 (lines 77, 394) [also a Codex name: location compound_3]: the_ragnarok/ummade_army#w2781occ2, the_ragnarok/ummade_army#w2781occ4
+- **desert region** ×1 (lines 77) [also a Codex name: location desert_region]: the_ragnarok/ummade_army#w1508
+- **Single story structures** ×1 (lines 77): the_ragnarok/ummade_army#w5664
+- **structures** ×6 (lines 77, 135, 368, 520, 540, 788): the_ragnarok/ummade_army#w779, the_ragnarok/ummade_army#w779occ2, the_ragnarok/ummade_army#w779occ3, the_ragnarok/ummade_army#w779occ4, the_ragnarok/ummade_army#w779occ5, the_ragnarok/ummade_army#w779occ6
+- **multi-level complexes** ×1 (lines 77): the_ragnarok/ummade_army#w4830
+- **Minimal fortification** ×1 (lines 77): the_ragnarok/ummade_army#w3047occ2
+- **Guard towers** ×1 (lines 77): the_ragnarok/ummade_army#w7194
+- **led** ×3 (lines 81, 281, 656): the_ragnarok/ummade_army#w529, the_ragnarok/ummade_army#w529occ2, the_ragnarok/ummade_army#w529occ3
+- **armored warriors** ×1 (lines 81): the_ragnarok/ummade_army#w9031
+- **warriors** ×15 (lines 81, 93, 101, 181, 271, 378, 384, 394, 400, 402, 418, 450, 864, 880, 882) [variant of Warriors]: the_ragnarok/ummade_army#w3368, the_ragnarok/ummade_army#w3368occ2, the_ragnarok/ummade_army#w3368occ3, the_ragnarok/ummade_army#w3368occ4, the_ragnarok/ummade_army#w3368occ5, the_ragnarok/ummade_army#w3368occ6 …
+- **darkness** ×7 (lines 81, 85, 133, 137, 273, 756, 1170) [variant of Darkness]: the_ragnarok/ummade_army#w1694, the_ragnarok/ummade_army#w1694occ2, the_ragnarok/ummade_army#w1694occ3, the_ragnarok/ummade_army#w1694occ4, the_ragnarok/ummade_army#w1694occ5, the_ragnarok/ummade_army#w1694occ6 …
+- **moving** ×14 (lines 81, 366, 414, 492, 784, 810, 860, 872, 874, 880, 1000, 1010, 1144): the_ragnarok/ummade_army#w789, the_ragnarok/ummade_army#w789occ2, the_ragnarok/ummade_army#w789occ3, the_ragnarok/ummade_army#w789occ4, the_ragnarok/ummade_army#w789occ5, the_ragnarok/ummade_army#w789occ6 …
+- **soldiers** ×4 (lines 81, 814, 836, 844): the_ragnarok/ummade_army#w4818, the_ragnarok/ummade_army#w4818occ2, the_ragnarok/ummade_army#w4818occ3, the_ragnarok/ummade_army#w4818occ4
+- **distance** ×7 (lines 83, 85, 482, 486, 490, 514, 764): the_ragnarok/ummade_army#w1516, the_ragnarok/ummade_army#w1516occ2, the_ragnarok/ummade_army#w1516occ3, the_ragnarok/ummade_army#w1516occ4, the_ragnarok/ummade_army#w1516occ5, the_ragnarok/ummade_army#w1516occ6 …
+- **final** ×7 (lines 85, 253, 257, 1026, 1052, 1068, 1080): the_ragnarok/ummade_army#w1046, the_ragnarok/ummade_army#w1046occ2, the_ragnarok/ummade_army#w1046occ3, the_ragnarok/ummade_army#w1046occ5, the_ragnarok/ummade_army#w1046occ6, the_ragnarok/ummade_army#w1046occ7 …
+- **Careful-inside. Something-feels-wrong.** ×1 (lines 87) [emphasis]: the_ragnarok/ummade_army#w10221
+- **damage** ×5 (lines 89, 960, 980, 1080, 1108): the_ragnarok/ummade_army#w2510, the_ragnarok/ummade_army#w2510occ2, the_ragnarok/ummade_army#w2510occ3, the_ragnarok/ummade_army#w2510occ4, the_ragnarok/ummade_army#w2510occ5
+- **Host** ×4 (lines 91, 422, 552, 1074) [also a Codex name: character Geralt]: the_ragnarok/ummade_army#w8296, the_ragnarok/ummade_army#w8296occ3, the_ragnarok/ummade_army#w8296occ4, the_ragnarok/ummade_army#w8296occ5
+- **Scan more carefully** ×1 (lines 93): the_ragnarok/ummade_army#w10226
+- **projected** ×20 (lines 93, 217, 229, 532, 568, 592, 766, 782, 802, 810, 822, 856, 860, 892, 910, 944, 964, 1000, 1016, 1020): the_ragnarok/ummade_army#w186, the_ragnarok/ummade_army#w186occ2, the_ragnarok/ummade_army#w186occ3, the_ragnarok/ummade_army#w186occ4, the_ragnarok/ummade_army#w186occ5, the_ragnarok/ummade_army#w186occ6 …
+- **two hundred fifty warriors** ×4 (lines 93, 378, 384, 418): the_ragnarok/ummade_army#w212occ2, the_ragnarok/ummade_army#w212occ8, the_ragnarok/ummade_army#w212occ10, the_ragnarok/ummade_army#w212occ11
+- **Unknown. The signatures are... fragmentary. Like echoes rather than active systems. Could be dormant technology. Could be geological formations producing unusual readings. Could be—** ×1 (lines 95) [emphasis]: the_ragnarok/ummade_army#w7771
+- **systems** ×30 (lines 95, 564, 680, 710, 770, 800, 804, 816, 848, 850, 856, 874, 876, 886, 888, 900, 910, 920, 932, 936, 954, 960, 992, 1006, 1012, 1040, 1042, 1106, 1108) [variant of Systems]: the_ragnarok/ummade_army#w2649, the_ragnarok/ummade_army#w2649occ2, the_ragnarok/ummade_army#w2649occ3, the_ragnarok/ummade_army#w2649occ4, the_ragnarok/ummade_army#w2649occ5, the_ragnarok/ummade_army#w2649occ6 …
+- **Could be trap** ×1 (lines 97): the_ragnarok/ummade_army#w1267occ4
+- **Then we proceed. But carefully. Ready to abort if anything confirms suspicion.** ×1 (lines 99) [emphasis]: the_ragnarok/ummade_army#w576occ2
+- **assault teams** ×1 (lines 101): the_ragnarok/ummade_army#w1268occ5
+- **numerical advantage** ×2 (lines 103, 960): the_ragnarok/ummade_army#w5944, the_ragnarok/ummade_army#w5944occ2
+- **armored hand** ×1 (lines 105): the_ragnarok/ummade_army#w9031occ2
+- **Three. Two. One.** ×1 (lines 107): the_ragnarok/ummade_army#w142
+- **BREACH.** ×1 (lines 109) [all caps]: the_ragnarok/ummade_army#w10235
+- **Doors** ×1 (lines 111): the_ragnarok/ummade_army#w7447
+- **power** ×4 (lines 111, 281, 596, 960): the_ragnarok/ummade_army#w2566, the_ragnarok/ummade_army#w2566occ2, the_ragnarok/ummade_army#w2566occ3, the_ragnarok/ummade_army#w2566occ4
+- **Warriors** ×5 (lines 113, 159, 167, 434, 436) [variant of warriors]: the_ragnarok/ummade_army#w10236, the_ragnarok/ummade_army#w10236occ2, the_ragnarok/ummade_army#w10236occ3, the_ragnarok/ummade_army#w10236occ4, the_ragnarok/ummade_army#w10236occ5
+- **voices** ×4 (lines 113, 193, 464, 696): the_ragnarok/ummade_army#w2284, the_ragnarok/ummade_army#w2284occ2, the_ragnarok/ummade_army#w2284occ3, the_ragnarok/ummade_army#w2284occ4
+- **Empty.** ×1 (lines 117): the_ragnarok/ummade_army#w8039
+- **Not abandoned. Not evacuated in panic. Not showing evidence of recent departure.** ×1 (lines 119): the_ragnarok/ummade_army#w1028occ3
+- **evidence** ×10 (lines 119, 380, 412, 418, 422, 424, 440, 456, 708, 816): the_ragnarok/ummade_army#w5434, the_ragnarok/ummade_army#w5434occ2, the_ragnarok/ummade_army#w5434occ3, the_ragnarok/ummade_army#w5434occ4, the_ragnarok/ummade_army#w5434occ5, the_ragnarok/ummade_army#w5434occ6 …
+- **Empty in way that suggested it had never been occupied. Structures intact but hollow. Equipment present but inactive. Spaces that should have contained hundred slaves and guard force showing nothing except dust and silence and wrongness that transcended simple absence.** ×1 (lines 121): the_ragnarok/ummade_army#w8039occ2
+- **silence** ×3 (lines 121, 165, 700) [variant of Silence]: the_ragnarok/ummade_army#w665, the_ragnarok/ummade_army#w665occ2, the_ragnarok/ummade_army#w665occ3
+- **absence** ×11 (lines 121, 135, 149, 165, 203, 221, 225, 233, 384, 424, 672): the_ragnarok/ummade_army#w1703, the_ragnarok/ummade_army#w1703occ2, the_ragnarok/ummade_army#w1703occ3, the_ragnarok/ummade_army#w1703occ4, the_ragnarok/ummade_army#w1703occ5, the_ragnarok/ummade_army#w1703occ6 …
+- **Abort** ×1 (lines 123): the_ragnarok/ummade_army#w10240
+- **doors—the entrances they'd just breached—** ×1 (lines 125): the_ragnarok/ummade_army#w10242
+- **Sealed.** ×1 (lines 127): the_ragnarok/ummade_army#w10244
+- **simply** ×14 (lines 129, 159, 171, 175, 213, 311, 444, 544, 612, 674, 782, 896, 900, 906): the_ragnarok/ummade_army#w837, the_ragnarok/ummade_army#w837occ2, the_ragnarok/ummade_army#w837occ3, the_ragnarok/ummade_army#w837occ4, the_ragnarok/ummade_army#w837occ5, the_ragnarok/ummade_army#w837occ6 …
+- **Walls** ×1 (lines 129): the_ragnarok/ummade_army#w8066
+- **physical** ×21 (lines 129, 149, 171, 177, 209, 231, 295, 307, 364, 440, 444, 456, 470, 528, 532, 756, 956, 1000, 1044, 1100, 1114): the_ragnarok/ummade_army#w192, the_ragnarok/ummade_army#w192occ2, the_ragnarok/ummade_army#w192occ3, the_ragnarok/ummade_army#w192occ4, the_ragnarok/ummade_army#w192occ5, the_ragnarok/ummade_army#w192occ6 …
+- **reality** ×15 (lines 129, 151, 155, 175, 193, 223, 245, 249, 398, 428, 444, 454, 476, 506, 698): the_ragnarok/ummade_army#w62, the_ragnarok/ummade_army#w62occ2, the_ragnarok/ummade_army#w62occ3, the_ragnarok/ummade_army#w62occ4, the_ragnarok/ummade_army#w62occ5, the_ragnarok/ummade_army#w62occ6 …
+- **Host!** ×1 (lines 131) [emphasis]: the_ragnarok/ummade_army#w8296occ2
+- **The Applicator** ×4 (lines 131, 177, 974, 1026) [variant of the Applicator]: the_ragnarok/ummade_army#w10occ11, the_ragnarok/ummade_army#w10occ20, the_ragnarok/ummade_army#w10occ95, the_ragnarok/ummade_army#w10occ104
+- **presence** ×21 (lines 131, 203, 225, 233, 422, 448, 520, 538, 552, 558, 560, 572, 596, 682, 702, 758, 860, 874, 910, 926, 1074): the_ragnarok/ummade_army#w863, the_ragnarok/ummade_army#w863occ2, the_ragnarok/ummade_army#w863occ3, the_ragnarok/ummade_army#w863occ4, the_ragnarok/ummade_army#w863occ5, the_ragnarok/ummade_army#w863occ6 …
+- **fundamental** ×6 (lines 131, 209, 211, 231, 372, 996): the_ragnarok/ummade_army#w755, the_ragnarok/ummade_army#w755occ2, the_ragnarok/ummade_army#w755occ3, the_ragnarok/ummade_army#w755occ4, the_ragnarok/ummade_army#w755occ6, the_ragnarok/ummade_army#w755occ8
+- **awareness** ×8 (lines 135, 175, 199, 251, 372, 524, 1064, 1080): the_ragnarok/ummade_army#w83, the_ragnarok/ummade_army#w83occ2, the_ragnarok/ummade_army#w83occ3, the_ragnarok/ummade_army#w83occ4, the_ragnarok/ummade_army#w83occ5, the_ragnarok/ummade_army#w83occ6 …
+- **light** ×4 (lines 135, 173, 219, 798): the_ragnarok/ummade_army#w1136, the_ragnarok/ummade_army#w1136occ2, the_ragnarok/ummade_army#w1136occ3, the_ragnarok/ummade_army#w1136occ4
+- **purpose** ×10 (lines 135, 171, 323, 436, 482, 582, 648, 798, 926, 1016): the_ragnarok/ummade_army#w292, the_ragnarok/ummade_army#w292occ2, the_ragnarok/ummade_army#w292occ3, the_ragnarok/ummade_army#w292occ4, the_ragnarok/ummade_army#w292occ5, the_ragnarok/ummade_army#w292occ6 …
+- **human** ×7 (lines 135, 159, 720, 864, 966, 992): the_ragnarok/ummade_army#w5447, the_ragnarok/ummade_army#w5447occ2, the_ragnarok/ummade_army#w5447occ4, the_ragnarok/ummade_army#w5447occ5, the_ragnarok/ummade_army#w5447occ6, the_ragnarok/ummade_army#w5447occ7 …
+- **creation** ×10 (lines 135, 155, 159, 171, 215, 225, 231, 261, 339): the_ragnarok/ummade_army#w924, the_ragnarok/ummade_army#w924occ2, the_ragnarok/ummade_army#w924occ3, the_ragnarok/ummade_army#w924occ4, the_ragnarok/ummade_army#w924occ5, the_ragnarok/ummade_army#w924occ6 …
+- **itself** ×27 (lines 135, 149, 173, 177, 191, 215, 219, 221, 243, 245, 267, 307, 309, 337, 364, 424, 444, 456, 506, 610, 628, 642, 662, 798, 958, 1042, 1178): the_ragnarok/ummade_army#w271, the_ragnarok/ummade_army#w271occ2, the_ragnarok/ummade_army#w271occ3, the_ragnarok/ummade_army#w271occ4, the_ragnarok/ummade_army#w271occ5, the_ragnarok/ummade_army#w271occ6 …
+- **The Harbinger** ×2 (lines 141, 390) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ15, the_ragnarok/ummade_army#w10occ38
+- **Harbinger** ×3 (lines 141, 145, 390) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10249, the_ragnarok/ummade_army#w10249occ2, the_ragnarok/ummade_army#w10249occ3
+- **Xal'Zirith.** ×1 (lines 143): the_ragnarok/ummade_army#w10250
+- **name** ×5 (lines 145, 408, 410, 472, 1188): the_ragnarok/ummade_army#w969, the_ragnarok/ummade_army#w969occ2, the_ragnarok/ummade_army#w969occ3, the_ragnarok/ummade_army#w969occ4, the_ragnarok/ummade_army#w969occ5
+- **Anunnaki records** ×1 (lines 145): the_ragnarok/ummade_army#w2976occ5
+- **records** ×3 (lines 145, 420, 422): the_ragnarok/ummade_army#w4391, the_ragnarok/ummade_army#w4391occ2, the_ragnarok/ummade_army#w4391occ3
+- **remember** ×15 (lines 145, 159, 259, 283, 285, 287, 293, 315, 426, 434, 436, 488, 656, 1098): the_ragnarok/ummade_army#w819, the_ragnarok/ummade_army#w819occ2, the_ragnarok/ummade_army#w819occ3, the_ragnarok/ummade_army#w819occ4, the_ragnarok/ummade_army#w819occ5, the_ragnarok/ummade_army#w819occ6 …
+- **moment** ×5 (lines 147, 153, 211, 225, 364): the_ragnarok/ummade_army#w573, the_ragnarok/ummade_army#w573occ2, the_ragnarok/ummade_army#w573occ3, the_ragnarok/ummade_army#w573occ4, the_ragnarok/ummade_army#w573occ5
+- **being** ×33 (lines 149, 159, 171, 183, 191, 211, 239, 249, 267, 307, 311, 351, 460, 542, 734, 758, 786, 788, 792, 800, 812, 814, 832, 872, 892, 976, 1008, 1010, 1044): the_ragnarok/ummade_army#w80, the_ragnarok/ummade_army#w80occ2, the_ragnarok/ummade_army#w80occ3, the_ragnarok/ummade_army#w80occ4, the_ragnarok/ummade_army#w80occ5, the_ragnarok/ummade_army#w80occ6 …
+- **intention** ×3 (lines 149, 231, 518): the_ragnarok/ummade_army#w582, the_ragnarok/ummade_army#w582occ2, the_ragnarok/ummade_army#w582occ3
+- **Where** ×4 (lines 151, 153, 384) [variant of where]: the_ragnarok/ummade_army#w2273, the_ragnarok/ummade_army#w2273occ2, the_ragnarok/ummade_army#w2273occ3, the_ragnarok/ummade_army#w2273occ4
+- **manifested** ×3 (lines 151, 193, 1160): the_ragnarok/ummade_army#w701, the_ragnarok/ummade_army#w701occ2, the_ragnarok/ummade_army#w701occ3
+- **where** ×12 (lines 151, 221, 368, 416, 440, 448, 656, 804, 820, 958, 1080) [variant of Where]: the_ragnarok/ummade_army#w29, the_ragnarok/ummade_army#w29occ2, the_ragnarok/ummade_army#w29occ3, the_ragnarok/ummade_army#w29occ4, the_ragnarok/ummade_army#w29occ5, the_ragnarok/ummade_army#w29occ6 …
+- **concept** ×2 (lines 151, 231): the_ragnarok/ummade_army#w327, the_ragnarok/ummade_army#w327occ3
+- **exist** ×22 (lines 151, 179, 207, 213, 217, 221, 229, 259, 263, 275, 311, 337, 422, 528, 532, 572, 682, 788, 886, 1186, 1208): the_ragnarok/ummade_army#w660, the_ragnarok/ummade_army#w660occ2, the_ragnarok/ummade_army#w660occ3, the_ragnarok/ummade_army#w660occ4, the_ragnarok/ummade_army#w660occ5, the_ragnarok/ummade_army#w660occ6 …
+- **timeline** ×5 (lines 151, 191, 283, 424, 858): the_ragnarok/ummade_army#w3204, the_ragnarok/ummade_army#w3204occ2, the_ragnarok/ummade_army#w3204occ3, the_ragnarok/ummade_army#w3204occ4, the_ragnarok/ummade_army#w3204occ5
+- **form** ×7 (lines 153, 171, 221, 231, 259, 1044): the_ragnarok/ummade_army#w25, the_ragnarok/ummade_army#w25occ2, the_ragnarok/ummade_army#w25occ3, the_ragnarok/ummade_army#w25occ4, the_ragnarok/ummade_army#w25occ5, the_ragnarok/ummade_army#w25occ6 …
+- **impossibility** ×9 (lines 153, 193, 568, 698, 718, 734, 764, 810, 902): the_ragnarok/ummade_army#w2963, the_ragnarok/ummade_army#w2963occ2, the_ragnarok/ummade_army#w2963occ3, the_ragnarok/ummade_army#w2963occ4, the_ragnarok/ummade_army#w2963occ5, the_ragnarok/ummade_army#w2963occ6 …
+- **skin** ×1 (lines 155): the_ragnarok/ummade_army#w1045
+- **boundary** ×3 (lines 155, 372, 910): the_ragnarok/ummade_army#w1047, the_ragnarok/ummade_army#w1047occ2, the_ragnarok/ummade_army#w1047occ3
+- **void** ×20 (lines 155, 171, 203, 215, 221, 225, 229, 233, 239, 255, 261, 265, 277, 285, 323, 337, 434, 436, 1186): the_ragnarok/ummade_army#w1123, the_ragnarok/ummade_army#w1123occ2, the_ragnarok/ummade_army#w1123occ3, the_ragnarok/ummade_army#w1123occ4, the_ragnarok/ummade_army#w1123occ5, the_ragnarok/ummade_army#w1123occ6 …
+- **existence** ×15 (lines 155, 173, 185, 211, 219, 223, 255, 259, 265, 285, 436, 642, 718, 1066, 1206): the_ragnarok/ummade_army#w377, the_ragnarok/ummade_army#w377occ2, the_ragnarok/ummade_army#w377occ3, the_ragnarok/ummade_army#w377occ4, the_ragnarok/ummade_army#w377occ5, the_ragnarok/ummade_army#w377occ6 …
+- **temporary** ×9 (lines 155, 205, 231, 245, 287, 674, 758, 1042, 1184): the_ragnarok/ummade_army#w2437, the_ragnarok/ummade_army#w2437occ2, the_ragnarok/ummade_army#w2437occ3, the_ragnarok/ummade_army#w2437occ4, the_ragnarok/ummade_army#w2437occ5, the_ragnarok/ummade_army#w2437occ6 …
+- **face** ×4 (lines 157, 159, 412, 778): the_ragnarok/ummade_army#w625, the_ragnarok/ummade_army#w625occ2, the_ragnarok/ummade_army#w625occ3, the_ragnarok/ummade_army#w625occ4
+- **reflections** ×1 (lines 159): the_ragnarok/ummade_army#w8029
+- **features** ×6 (lines 159, 412, 684, 804, 1014, 1040): the_ragnarok/ummade_army#w3133, the_ragnarok/ummade_army#w3133occ2, the_ragnarok/ummade_army#w3133occ3, the_ragnarok/ummade_army#w3133occ4, the_ragnarok/ummade_army#w3133occ5, the_ragnarok/ummade_army#w3133occ6
+- **whispering** ×1 (lines 159): the_ragnarok/ummade_army#w5081
+- **dying gods** ×1 (lines 159): the_ragnarok/ummade_army#w1620
+- **gods** ×2 (lines 159, 1216): the_ragnarok/ummade_army#w3287, the_ragnarok/ummade_army#w3287occ2
+- **newborn infants** ×1 (lines 159): the_ragnarok/ummade_army#w3409
+- **concept of face** ×1 (lines 159): the_ragnarok/ummade_army#w327occ2
+- **forgetting** ×2 (lines 163, 279): the_ragnarok/ummade_army#w10264, the_ragnarok/ummade_army#w10264occ2
+- **voice** ×5 (lines 165, 311, 400, 470, 736): the_ragnarok/ummade_army#w1472, the_ragnarok/ummade_army#w1472occ2, the_ragnarok/ummade_army#w1472occ3, the_ragnarok/ummade_army#w1472occ4, the_ragnarok/ummade_army#w1472occ5
+- **thunder** ×1 (lines 165): the_ragnarok/ummade_army#w1231
+- **everything** ×20 (lines 165, 173, 199, 209, 221, 269, 295, 454, 522, 542, 558, 564, 756, 862, 882, 888, 1016, 1056): the_ragnarok/ummade_army#w649, the_ragnarok/ummade_army#w649occ2, the_ragnarok/ummade_army#w649occ3, the_ragnarok/ummade_army#w649occ4, the_ragnarok/ummade_army#w649occ5, the_ragnarok/ummade_army#w649occ6 …
+- **forgotten** ×16 (lines 165, 249, 319, 353, 364, 428, 460, 492, 542, 590, 598, 632, 672, 718, 1020, 1136): the_ragnarok/ummade_army#w2318, the_ragnarok/ummade_army#w2318occ2, the_ragnarok/ummade_army#w2318occ3, the_ragnarok/ummade_army#w2318occ4, the_ragnarok/ummade_army#w2318occ5, the_ragnarok/ummade_army#w2318occ6 …
+- **acoustic absence** ×1 (lines 165): the_ragnarok/ummade_army#w2657
+- **Lullabies** ×1 (lines 165): the_ragnarok/ummade_army#w10265
+- **remembered** ×10 (lines 165, 279, 357, 468, 492, 500, 586, 588, 624, 1128): the_ragnarok/ummade_army#w512, the_ragnarok/ummade_army#w512occ2, the_ragnarok/ummade_army#w512occ3, the_ragnarok/ummade_army#w512occ4, the_ragnarok/ummade_army#w512occ5, the_ragnarok/ummade_army#w512occ6 …
+- **Languages** ×1 (lines 165): the_ragnarok/ummade_army#w10266
+- **died** ×1 (lines 165): the_ragnarok/ummade_army#w2941
+- **unrecorded** ×1 (lines 165): the_ragnarok/ummade_army#w10267
+- **Names** ×1 (lines 165) [variant of names]: the_ragnarok/ummade_army#w9419
+- **vanished** ×3 (lines 165, 167, 201): the_ragnarok/ummade_army#w5599, the_ragnarok/ummade_army#w5599occ2, the_ragnarok/ummade_army#w5599occ3
+- **history** ×1 (lines 165): the_ragnarok/ummade_army#w1603
+- **impression** ×1 (lines 165): the_ragnarok/ummade_army#w869
+- **speaking** ×1 (lines 167): the_ragnarok/ummade_army#w2188
+- **omission** ×1 (lines 167): the_ragnarok/ummade_army#w10268
+- **declaration** ×2 (lines 167, 924): the_ragnarok/ummade_army#w4629, the_ragnarok/ummade_army#w4629occ2
+- **thoughts** ×1 (lines 167): the_ragnarok/ummade_army#w110
+- **shout** ×1 (lines 167): the_ragnarok/ummade_army#w10269
+- **warnings** ×1 (lines 167): the_ragnarok/ummade_army#w7716
+- **companions** ×2 (lines 167): the_ragnarok/ummade_army#w3461, the_ragnarok/ummade_army#w3461occ2
+- **saved** ×2 (lines 169, 281): the_ragnarok/ummade_army#w808, the_ragnarok/ummade_army#w808occ2
+- **protection** ×3 (lines 171, 956, 1072): the_ragnarok/ummade_army#w1747, the_ragnarok/ummade_army#w1747occ2, the_ragnarok/ummade_army#w1747occ3
+- **incarnate** ×2 (lines 171, 213): the_ragnarok/ummade_army#w10272, the_ragnarok/ummade_army#w10272occ2
+- **Dragon Mail** ×4 (lines 171, 213, 231, 792) [capitalised mid-sentence]: the_ragnarok/ummade_army#w4535, the_ragnarok/ummade_army#w4535occ2, the_ragnarok/ummade_army#w4535occ3, the_ragnarok/ummade_army#w4535occ4
+- **choice** ×7 (lines 171, 203, 209, 213, 231, 261, 560): the_ragnarok/ummade_army#w294, the_ragnarok/ummade_army#w294occ2, the_ragnarok/ummade_army#w294occ3, the_ragnarok/ummade_army#w294occ4, the_ragnarok/ummade_army#w294occ5, the_ragnarok/ummade_army#w294occ6 …
+- **impose** ×1 (lines 171): the_ragnarok/ummade_army#w6314
+- **sacrifice** ×8 (lines 171, 209, 590, 640, 1020, 1178): the_ragnarok/ummade_army#w2895, the_ragnarok/ummade_army#w2895occ2, the_ragnarok/ummade_army#w2895occ3, the_ragnarok/ummade_army#w2895occ4, the_ragnarok/ummade_army#w2895occ5, the_ragnarok/ummade_army#w2895occ6 …
+- **immortal** ×1 (lines 171): the_ragnarok/ummade_army#w8952
+- **abstraction** ×1 (lines 171): the_ragnarok/ummade_army#w10273
+- **material** ×2 (lines 171, 422): the_ragnarok/ummade_army#w2725, the_ragnarok/ummade_army#w2725occ2
+- **become** ×14 (lines 171, 209, 231, 313, 333, 368, 696, 780, 798, 960, 1030, 1102, 1154, 1210): the_ragnarok/ummade_army#w363, the_ragnarok/ummade_army#w363occ2, the_ragnarok/ummade_army#w363occ3, the_ragnarok/ummade_army#w363occ4, the_ragnarok/ummade_army#w363occ5, the_ragnarok/ummade_army#w363occ6 …
+- **observe** ×2 (lines 171, 734): the_ragnarok/ummade_army#w736, the_ragnarok/ummade_army#w736occ2
+- **blazed** ×5 (lines 173, 213, 860, 958, 1032): the_ragnarok/ummade_army#w7083, the_ragnarok/ummade_army#w7083occ2, the_ragnarok/ummade_army#w7083occ3, the_ragnarok/ummade_army#w7083occ4, the_ragnarok/ummade_army#w7083occ5
+- **reflected** ×3 (lines 173, 219, 798): the_ragnarok/ummade_army#w1653, the_ragnarok/ummade_army#w1653occ2, the_ragnarok/ummade_army#w1653occ3
+- **illumination** ×2 (lines 173, 219): the_ragnarok/ummade_army#w5909, the_ragnarok/ummade_army#w5909occ2
+- **creative fire** ×4 (lines 173, 902, 926, 1204): the_ragnarok/ummade_army#w5925, the_ragnarok/ummade_army#w5925occ16, the_ragnarok/ummade_army#w5925occ18, the_ragnarok/ummade_army#w5925occ20
+- **fire** ×19 (lines 173, 213, 231, 233, 255, 261, 277, 359, 562, 598, 798, 860, 874, 888, 902, 926, 1032, 1044, 1204): the_ragnarok/ummade_army#w3135, the_ragnarok/ummade_army#w3135occ2, the_ragnarok/ummade_army#w3135occ3, the_ragnarok/ummade_army#w3135occ4, the_ragnarok/ummade_army#w3135occ5, the_ragnarok/ummade_army#w3135occ6 …
+- **entropy** ×14 (lines 173, 203, 211, 219, 225, 267, 281, 309, 317, 339, 359, 562, 598, 1204): the_ragnarok/ummade_army#w5515, the_ragnarok/ummade_army#w5515occ2, the_ragnarok/ummade_army#w5515occ3, the_ragnarok/ummade_army#w5515occ4, the_ragnarok/ummade_army#w5515occ5, the_ragnarok/ummade_army#w5515occ6 …
+- **negation** ×4 (lines 173, 209, 219, 696): the_ragnarok/ummade_army#w8063, the_ragnarok/ummade_army#w8063occ2, the_ragnarok/ummade_army#w8063occ3, the_ragnarok/ummade_army#w8063occ4
+- **unified** ×11 (lines 173, 213, 217, 400, 408, 598, 784, 798, 888, 926, 942): the_ragnarok/ummade_army#w870, the_ragnarok/ummade_army#w870occ2, the_ragnarok/ummade_army#w870occ3, the_ragnarok/ummade_army#w870occ4, the_ragnarok/ummade_army#w870occ5, the_ragnarok/ummade_army#w870occ6 …
+- **refusal** ×6 (lines 173, 195, 213, 223, 287, 1186) [variant of Refusal]: the_ragnarok/ummade_army#w3652, the_ragnarok/ummade_army#w3652occ2, the_ragnarok/ummade_army#w3652occ3, the_ragnarok/ummade_army#w3652occ4, the_ragnarok/ummade_army#w3652occ5, the_ragnarok/ummade_army#w3652occ6
+- **meaning** ×11 (lines 173, 201, 205, 213, 219, 255, 277, 287, 574, 1044, 1184) [variant of MEANING]: the_ragnarok/ummade_army#w1131, the_ragnarok/ummade_army#w1131occ2, the_ragnarok/ummade_army#w1131occ3, the_ragnarok/ummade_army#w1131occ4, the_ragnarok/ummade_army#w1131occ5, the_ragnarok/ummade_army#w1131occ6 …
+- **negotiable** ×9 (lines 173, 213, 277, 512, 670, 1034, 1044, 1154, 1214): the_ragnarok/ummade_army#w7945, the_ragnarok/ummade_army#w7945occ2, the_ragnarok/ummade_army#w7945occ3, the_ragnarok/ummade_army#w7945occ4, the_ragnarok/ummade_army#w7945occ5, the_ragnarok/ummade_army#w7945occ6 …
+- **WHAT IS THAT?!** ×1 (lines 175) [all caps, emphasis]: the_ragnarok/ummade_army#w9617
+- **screamed** ×3 (lines 175, 195, 976): the_ragnarok/ummade_army#w5241, the_ragnarok/ummade_army#w5241occ2, the_ragnarok/ummade_army#w5241occ3
+- **fear** ×4 (lines 175, 193, 578, 1190): the_ragnarok/ummade_army#w1397, the_ragnarok/ummade_army#w1397occ2, the_ragnarok/ummade_army#w1397occ3, the_ragnarok/ummade_army#w1397occ4
+- **recognition** ×22 (lines 175, 205, 239, 251, 289, 317, 321, 390, 412, 472, 526, 558, 562, 568, 578, 684, 728, 734, 888, 942, 954, 1020): the_ragnarok/ummade_army#w89, the_ragnarok/ummade_army#w89occ2, the_ragnarok/ummade_army#w89occ3, the_ragnarok/ummade_army#w89occ4, the_ragnarok/ummade_army#w89occ5, the_ragnarok/ummade_army#w89occ6 …
+- **fragmentation** ×1 (lines 175): the_ragnarok/ummade_army#w4114
+- **memory** ×20 (lines 175, 193, 287, 317, 400, 406, 408, 430, 454, 472, 476, 506, 584, 590, 638, 658, 672, 1110, 1116, 1156): the_ragnarok/ummade_army#w768, the_ragnarok/ummade_army#w768occ2, the_ragnarok/ummade_army#w768occ3, the_ragnarok/ummade_army#w768occ4, the_ragnarok/ummade_army#w768occ5, the_ragnarok/ummade_army#w768occ6 …
+- **Aeon Keepers** ×1 (lines 175) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_ragnarok/ummade_army#w45occ2
+- **sealed** ×3 (lines 175, 778, 910): the_ragnarok/ummade_army#w5138, the_ragnarok/ummade_army#w5138occ2, the_ragnarok/ummade_army#w5138occ3
+- **foundation** ×1 (lines 175): the_ragnarok/ummade_army#w1992
+- **observing** ×2 (lines 175, 448): the_ragnarok/ummade_army#w2018, the_ragnarok/ummade_army#w2018occ2
+- **Conceptual threat** ×1 (lines 177): the_ragnarok/ummade_army#w10275
+- **analyzed** ×1 (lines 177): the_ragnarok/ummade_army#w204
+- **frantically** ×2 (lines 177, 954): the_ragnarok/ummade_army#w7554, the_ragnarok/ummade_army#w7554occ2
+- **metaphysical** ×1 (lines 177): the_ragnarok/ummade_army#w4735
+- **erasing** ×1 (lines 177): the_ragnarok/ummade_army#w2931
+- **MEANING** ×1 (lines 177) [all caps, variant of meaning]: the_ragnarok/ummade_army#w10276
+- **destroying** ×5 (lines 177, 233, 568, 1048, 1102): the_ragnarok/ummade_army#w4293, the_ragnarok/ummade_army#w4293occ2, the_ragnarok/ummade_army#w4293occ3, the_ragnarok/ummade_army#w4293occ4, the_ragnarok/ummade_army#w4293occ5
+- **matter** ×9 (lines 177, 259, 261, 285, 642, 654, 724, 1140, 1202): the_ragnarok/ummade_army#w1042, the_ragnarok/ummade_army#w1042occ2, the_ragnarok/ummade_army#w1042occ3, the_ragnarok/ummade_army#w1042occ4, the_ragnarok/ummade_army#w1042occ5, the_ragnarok/ummade_army#w1042occ6 …
+- **coherence** ×3 (lines 177, 245, 1096): the_ragnarok/ummade_army#w5199, the_ragnarok/ummade_army#w5199occ2, the_ragnarok/ummade_army#w5199occ3
+- **targeting** ×1 (lines 177): the_ragnarok/ummade_army#w8634
+- **horror** ×3 (lines 179, 424, 554): the_ragnarok/ummade_army#w1348, the_ragnarok/ummade_army#w1348occ2, the_ragnarok/ummade_army#w1348occ3
+- **experienced** ×3 (lines 179, 225, 444): the_ragnarok/ummade_army#w396, the_ragnarok/ummade_army#w396occ2, the_ragnarok/ummade_army#w396occ3
+- **dying** ×4 (lines 183, 189, 255, 307): the_ragnarok/ummade_army#w1620occ2, the_ragnarok/ummade_army#w1620occ3, the_ragnarok/ummade_army#w1620occ4, the_ragnarok/ummade_army#w1620occ5
+- **collapsing** ×3 (lines 183, 243, 323): the_ragnarok/ummade_army#w64, the_ragnarok/ummade_army#w64occ2, the_ragnarok/ummade_army#w64occ3
+- **destroyed** ×2 (lines 183, 1044): the_ragnarok/ummade_army#w1892, the_ragnarok/ummade_army#w1892occ2
+- **violence** ×5 (lines 183, 702, 930, 1024, 1056): the_ragnarok/ummade_army#w3107, the_ragnarok/ummade_army#w3107occ2, the_ragnarok/ummade_army#w3107occ3, the_ragnarok/ummade_army#w3107occ4, the_ragnarok/ummade_army#w3107occ5
+- **stopping** ×5 (lines 185, 888, 954, 1106, 1110): the_ragnarok/ummade_army#w1872, the_ragnarok/ummade_army#w1872occ2, the_ragnarok/ummade_army#w1872occ3, the_ragnarok/ummade_army#w1872occ4, the_ragnarok/ummade_army#w1872occ5
+- **Armor** ×2 (lines 185, 187) [variant of armor]: the_ragnarok/ummade_army#w8921, the_ragnarok/ummade_army#w8921occ2
+- **Weapons** ×2 (lines 185, 187) [variant of weapons]: the_ragnarok/ummade_army#w3589, the_ragnarok/ummade_army#w3589occ2
+- **Bodies** ×2 (lines 185, 187): the_ragnarok/ummade_army#w1340, the_ragnarok/ummade_army#w1340occ2
+- **Two hundred forty-nine people** ×9 (lines 189, 283, 315, 325, 462, 494, 584, 630, 1134) [variant of two hundred forty-nine people]: the_ragnarok/ummade_army#w215occ5, the_ragnarok/ummade_army#w215occ6, the_ragnarok/ummade_army#w215occ7, the_ragnarok/ummade_army#w215occ8, the_ragnarok/ummade_army#w215occ12, the_ragnarok/ummade_army#w215occ13 …
+- **Erased** ×6 (lines 191, 283, 297, 329, 632, 1136): the_ragnarok/ummade_army#w10281, the_ragnarok/ummade_army#w10281occ2, the_ragnarok/ummade_army#w10281occ3, the_ragnarok/ummade_army#w10281occ4, the_ragnarok/ummade_army#w10281occ5, the_ragnarok/ummade_army#w10281occ6
+- **universe** ×32 (lines 191, 223, 253, 261, 279, 287, 309, 315, 341, 364, 424, 460, 478, 492, 542, 556, 590, 598, 626, 642, 658, 672, 718, 830, 1020, 1064, 1110, 1116, 1130, 1156, 1178, 1208) [variant of Universe]: the_ragnarok/ummade_army#w3472, the_ragnarok/ummade_army#w3472occ2, the_ragnarok/ummade_army#w3472occ3, the_ragnarok/ummade_army#w3472occ4, the_ragnarok/ummade_army#w3472occ5, the_ragnarok/ummade_army#w3472occ6 …
+- **frozen** ×1 (lines 193): the_ragnarok/ummade_army#w1921
+- **witnessing** ×1 (lines 193): the_ragnarok/ummade_army#w5206
+- **trained** ×3 (lines 193, 466, 710): the_ragnarok/ummade_army#w5935, the_ragnarok/ummade_army#w5935occ2, the_ragnarok/ummade_army#w5935occ3
+- **ceased** ×2 (lines 193, 251): the_ragnarok/ummade_army#w2942, the_ragnarok/ummade_army#w2942occ2
+- **beings** ×19 (lines 193, 251, 295, 309, 331, 349, 422, 438, 492, 572, 652, 672, 682, 812, 836, 850, 854, 966, 1184): the_ragnarok/ummade_army#w325, the_ragnarok/ummade_army#w325occ2, the_ragnarok/ummade_army#w325occ3, the_ragnarok/ummade_army#w325occ4, the_ragnarok/ummade_army#w325occ5, the_ragnarok/ummade_army#w325occ6 …
+- **names** ×4 (lines 193, 295, 422, 464) [variant of Names]: the_ragnarok/ummade_army#w3016, the_ragnarok/ummade_army#w3016occ2, the_ragnarok/ummade_army#w3016occ3, the_ragnarok/ummade_army#w3016occ4
+- **identities** ×2 (lines 193, 464): the_ragnarok/ummade_army#w10282, the_ragnarok/ummade_army#w10282occ2
+- **potential** ×1 (lines 193): the_ragnarok/ummade_army#w40
+- **facilitated** ×1 (lines 193): the_ragnarok/ummade_army#w8752
+- **systematically** ×5 (lines 193, 928, 964, 1012, 1044): the_ragnarok/ummade_army#w4878, the_ragnarok/ummade_army#w4878occ2, the_ragnarok/ummade_army#w4878occ3, the_ragnarok/ummade_army#w4878occ4, the_ragnarok/ummade_army#w4878occ5
+- **deleted** ×1 (lines 193): the_ragnarok/ummade_army#w10283
+- **vocally** ×1 (lines 195): the_ragnarok/ummade_army#w10076
+- **mentally** ×1 (lines 195): the_ragnarok/ummade_army#w9326
+- **fury** ×2 (lines 195, 229): the_ragnarok/ummade_army#w4809, the_ragnarok/ummade_army#w4809occ2
+- **amplified** ×2 (lines 195, 902): the_ragnarok/ummade_army#w598, the_ragnarok/ummade_army#w598occ2
+- **rejection** ×1 (lines 195): the_ragnarok/ummade_army#w7810
+- **simple denial** ×1 (lines 195): the_ragnarok/ummade_army#w985occ5
+- **Xal'Zirith** ×8 (lines 199, 225, 233, 235, 255, 285, 390, 532) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10250occ2, the_ragnarok/ummade_army#w10250occ3, the_ragnarok/ummade_army#w10250occ4, the_ragnarok/ummade_army#w10250occ5, the_ragnarok/ummade_army#w10250occ6, the_ragnarok/ummade_army#w10250occ7 …
+- **eyes** ×7 (lines 199, 251, 412, 538, 922, 1066): the_ragnarok/ummade_army#w1180, the_ragnarok/ummade_army#w1180occ2, the_ragnarok/ummade_army#w1180occ3, the_ragnarok/ummade_army#w1180occ4, the_ragnarok/ummade_army#w1180occ5, the_ragnarok/ummade_army#w1180occ6 …
+- **message** ×3 (lines 201, 702, 1220): the_ragnarok/ummade_army#w3773, the_ragnarok/ummade_army#w3773occ2, the_ragnarok/ummade_army#w3773occ3
+- **rebellion** ×5 (lines 203, 554, 596, 702, 724): the_ragnarok/ummade_army#w3327, the_ragnarok/ummade_army#w3327occ2, the_ragnarok/ummade_army#w3327occ3, the_ragnarok/ummade_army#w3327occ4, the_ragnarok/ummade_army#w3327occ5
+- **pretending** ×1 (lines 203): the_ragnarok/ummade_army#w10289
+- **mask** ×1 (lines 203): the_ragnarok/ummade_army#w4691
+- **creative** ×12 (lines 203, 213, 219, 223, 229, 317, 359, 562, 598, 798, 860, 1032): the_ragnarok/ummade_army#w5925occ2, the_ragnarok/ummade_army#w5925occ3, the_ragnarok/ummade_army#w5925occ4, the_ragnarok/ummade_army#w5925occ5, the_ragnarok/ummade_army#w5925occ6, the_ragnarok/ummade_army#w5925occ10 …
+- **delusion** ×7 (lines 203, 408, 428, 434, 436, 456, 708): the_ragnarok/ummade_army#w7670, the_ragnarok/ummade_army#w7670occ2, the_ragnarok/ummade_army#w7670occ3, the_ragnarok/ummade_army#w7670occ4, the_ragnarok/ummade_army#w7670occ5, the_ragnarok/ummade_army#w7670occ6 …
+- **correction** ×2 (lines 205, 211): the_ragnarok/ummade_army#w889, the_ragnarok/ummade_army#w889occ2
+- **truth** ×10 (lines 205, 263, 305, 343, 398, 428, 436, 456, 492, 658) [variant of Truth]: the_ragnarok/ummade_army#w1598, the_ragnarok/ummade_army#w1598occ2, the_ragnarok/ummade_army#w1598occ3, the_ragnarok/ummade_army#w1598occ4, the_ragnarok/ummade_army#w1598occ5, the_ragnarok/ummade_army#w1598occ6 …
+- **fiction** ×2 (lines 205, 1184): the_ragnarok/ummade_army#w10290, the_ragnarok/ummade_army#w10290occ2
+- **imposed** ×2 (lines 205, 221): the_ragnarok/ummade_army#w3545, the_ragnarok/ummade_army#w3545occ2
+- **permanent** ×9 (lines 205, 552, 674, 756, 758, 804, 956, 1082, 1102): the_ragnarok/ummade_army#w942, the_ragnarok/ummade_army#w942occ2, the_ragnarok/ummade_army#w942occ3, the_ragnarok/ummade_army#w942occ4, the_ragnarok/ummade_army#w942occ5, the_ragnarok/ummade_army#w942occ6 …
+- **meaninglessness** ×1 (lines 205): the_ragnarok/ummade_army#w10291
+- **determination** ×15 (lines 209, 223, 253, 582, 728, 810, 888, 980, 1020, 1056, 1064, 1080, 1100, 1186, 1206): the_ragnarok/ummade_army#w735, the_ragnarok/ummade_army#w735occ2, the_ragnarok/ummade_army#w735occ3, the_ragnarok/ummade_army#w735occ4, the_ragnarok/ummade_army#w735occ5, the_ragnarok/ummade_army#w735occ6 …
+- **facing** ×8 (lines 211, 574, 578, 718, 724, 1020, 1092, 1178): the_ragnarok/ummade_army#w3897, the_ragnarok/ummade_army#w3897occ2, the_ragnarok/ummade_army#w3897occ3, the_ragnarok/ummade_army#w3897occ4, the_ragnarok/ummade_army#w3897occ5, the_ragnarok/ummade_army#w3897occ6 …
+- **absolute** ×8 (lines 211, 279, 331, 504, 728, 920, 1056, 1186): the_ragnarok/ummade_army#w972, the_ragnarok/ummade_army#w972occ2, the_ragnarok/ummade_army#w972occ3, the_ragnarok/ummade_army#w972occ4, the_ragnarok/ummade_army#w972occ5, the_ragnarok/ummade_army#w972occ6 …
+- **understood** ×6 (lines 211, 285, 506, 684, 938, 966): the_ragnarok/ummade_army#w1102, the_ragnarok/ummade_army#w1102occ2, the_ragnarok/ummade_army#w1102occ3, the_ragnarok/ummade_army#w1102occ4, the_ragnarok/ummade_army#w1102occ5, the_ragnarok/ummade_army#w1102occ6
+- **Three consciousnesses** ×1 (lines 213) [variant of three consciousnesses]: the_ragnarok/ummade_army#w142occ2
+- **divine** ×3 (lines 213, 792, 896): the_ragnarok/ummade_army#w3158, the_ragnarok/ummade_army#w3158occ2, the_ragnarok/ummade_army#w3158occ4
+- **mandate** ×1 (lines 213): the_ragnarok/ummade_army#w9924
+- **act** ×3 (lines 215, 287, 317): the_ragnarok/ummade_army#w5586, the_ragnarok/ummade_army#w5586occ2, the_ragnarok/ummade_army#w5586occ3
+- **certainty** ×16 (lines 217, 219, 229, 359, 372, 400, 460, 562, 564, 568, 610, 706, 1020, 1034, 1186, 1204): the_ragnarok/ummade_army#w2147, the_ragnarok/ummade_army#w2147occ2, the_ragnarok/ummade_army#w2147occ3, the_ragnarok/ummade_army#w2147occ4, the_ragnarok/ummade_army#w2147occ5, the_ragnarok/ummade_army#w2147occ6 …
+- **three minds** ×3 (lines 217, 928, 1096): the_ragnarok/ummade_army#w696occ6, the_ragnarok/ummade_army#w696occ21, the_ragnarok/ummade_army#w696occ25
+- **mattered** ×10 (lines 219, 315, 317, 341, 496, 562, 780, 812, 1020, 1180): the_ragnarok/ummade_army#w1983, the_ragnarok/ummade_army#w1983occ2, the_ragnarok/ummade_army#w1983occ3, the_ragnarok/ummade_army#w1983occ4, the_ragnarok/ummade_army#w1983occ5, the_ragnarok/ummade_army#w1983occ6 …
+- **telekinetic force** ×5 (lines 221, 786, 800, 882, 928) [variant of Telekinetic force]: the_ragnarok/ummade_army#w6961occ2, the_ragnarok/ummade_army#w6961occ3, the_ragnarok/ummade_army#w6961occ4, the_ragnarok/ummade_army#w6961occ5, the_ragnarok/ummade_army#w6961occ6
+- **erasure** ×9 (lines 223, 253, 279, 287, 331, 424, 426, 504, 1156): the_ragnarok/ummade_army#w10295, the_ragnarok/ummade_army#w10295occ2, the_ragnarok/ummade_army#w10295occ3, the_ragnarok/ummade_army#w10295occ4, the_ragnarok/ummade_army#w10295occ5, the_ragnarok/ummade_army#w10295occ6 …
+- **two hundred forty-nine people** ×7 (lines 223, 265, 275, 598, 718, 1020, 1034) [variant of Two hundred forty-nine people]: the_ragnarok/ummade_army#w212occ4, the_ragnarok/ummade_army#w212occ6, the_ragnarok/ummade_army#w212occ7, the_ragnarok/ummade_army#w212occ13, the_ragnarok/ummade_army#w212occ14, the_ragnarok/ummade_army#w212occ15 …
+- **intensity** ×4 (lines 229, 281, 910, 954): the_ragnarok/ummade_army#w1657, the_ragnarok/ummade_army#w1657occ2, the_ragnarok/ummade_army#w1657occ3, the_ragnarok/ummade_army#w1657occ4
+- **grief** ×10 (lines 229, 251, 281, 366, 460, 482, 512, 628, 1112, 1160): the_ragnarok/ummade_army#w2333, the_ragnarok/ummade_army#w2333occ2, the_ragnarok/ummade_army#w2333occ3, the_ragnarok/ummade_army#w2333occ4, the_ragnarok/ummade_army#w2333occ5, the_ragnarok/ummade_army#w2333occ6 …
+- **lives** ×2 (lines 229, 562): the_ragnarok/ummade_army#w2316, the_ragnarok/ummade_army#w2316occ2
+- **MEANT** ×1 (lines 229) [all caps]: the_ragnarok/ummade_army#w10297
+- **creative energy** ×1 (lines 231): the_ragnarok/ummade_army#w5925occ7
+- **cosmic law** ×1 (lines 231): the_ragnarok/ummade_army#w58
+- **pain** ×3 (lines 239, 1106): the_ragnarok/ummade_army#w1199, the_ragnarok/ummade_army#w1199occ2, the_ragnarok/ummade_army#w1199occ3
+- **Identity** ×1 (lines 241) [variant of identity]: the_ragnarok/ummade_army#w9713
+- **prison** ×3 (lines 243, 259, 323): the_ragnarok/ummade_army#w3307, the_ragnarok/ummade_army#w3307occ2, the_ragnarok/ummade_army#w3307occ3
+- **tomb** ×2 (lines 243, 1030): the_ragnarok/ummade_army#w9083, the_ragnarok/ummade_army#w9083occ2
+- **identity** ×2 (lines 249, 780) [variant of Identity]: the_ragnarok/ummade_army#w986, the_ragnarok/ummade_army#w986occ2
+- **anchors** ×1 (lines 249): the_ragnarok/ummade_army#w5124
+- **mourning** ×6 (lines 251, 498, 512, 628, 1132, 1178): the_ragnarok/ummade_army#w6871, the_ragnarok/ummade_army#w6871occ2, the_ragnarok/ummade_army#w6871occ3, the_ragnarok/ummade_army#w6871occ4, the_ragnarok/ummade_army#w6871occ5, the_ragnarok/ummade_army#w6871occ6
+- **Refusal** ×1 (lines 253) [variant of refusal]: the_ragnarok/ummade_army#w8538
+- **Commitment** ×1 (lines 253): the_ragnarok/ummade_army#w9296
+- **remembering** ×5 (lines 253, 279, 428, 598, 1020): the_ragnarok/ummade_army#w1154, the_ragnarok/ummade_army#w1154occ2, the_ragnarok/ummade_army#w1154occ3, the_ragnarok/ummade_army#w1154occ4, the_ragnarok/ummade_army#w1154occ5
+- **annihilation** ×2 (lines 255): the_ragnarok/ummade_army#w4838, the_ragnarok/ummade_army#w4838occ2
+- **nonexistence** ×2 (lines 255, 285): the_ragnarok/ummade_army#w10304, the_ragnarok/ummade_army#w10304occ2
+- **projection** ×1 (lines 257): the_ragnarok/ummade_army#w3485
+- **accident** ×1 (lines 261): the_ragnarok/ummade_army#w1896
+- **protective constellation** ×5 (lines 267, 366, 484, 658, 764): the_ragnarok/ummade_army#w6053occ2, the_ragnarok/ummade_army#w6053occ4, the_ragnarok/ummade_army#w6053occ7, the_ragnarok/ummade_army#w6053occ8, the_ragnarok/ummade_army#w6053occ9
+- **perimeter positions** ×1 (lines 269): the_ragnarok/ummade_army#w3536occ2
+- **injury** ×3 (lines 281, 412, 882): the_ragnarok/ummade_army#w10308, the_ragnarok/ummade_army#w10308occ2, the_ragnarok/ummade_army#w10308occ3
+- **exhaustion** ×9 (lines 281, 364, 470, 518, 532, 1076, 1106, 1114): the_ragnarok/ummade_army#w1736, the_ragnarok/ummade_army#w1736occ2, the_ragnarok/ummade_army#w1736occ3, the_ragnarok/ummade_army#w1736occ4, the_ragnarok/ummade_army#w1736occ5, the_ragnarok/ummade_army#w1736occ6 …
+- **creative force** ×1 (lines 281): the_ragnarok/ummade_army#w5925occ8
+- **fundamental entropy** ×1 (lines 281): the_ragnarok/ummade_army#w755occ5
+- **himself** ×4 (lines 281, 285, 924, 1080): the_ragnarok/ummade_army#w3219, the_ragnarok/ummade_army#w3219occ2, the_ragnarok/ummade_army#w3219occ3, the_ragnarok/ummade_army#w3219occ4
+- **Half** ×3 (lines 283, 297, 904): the_ragnarok/ummade_army#w10310, the_ragnarok/ummade_army#w10310occ2, the_ragnarok/ummade_army#w10310occ3
+- **Gone** ×4 (lines 283, 297, 636, 1140): the_ragnarok/ummade_army#w5639, the_ragnarok/ummade_army#w5639occ2, the_ragnarok/ummade_army#w5639occ3, the_ragnarok/ummade_army#w5639occ4
+- **dead** ×1 (lines 283): the_ragnarok/ummade_army#w3669
+- **Unmade** ×3 (lines 283, 297, 327): the_ragnarok/ummade_army#w10311, the_ragnarok/ummade_army#w10311occ2, the_ragnarok/ummade_army#w10311occ3
+- **god-consciousness** ×1 (lines 285): the_ragnarok/ummade_army#w8628
+- **creative act** ×1 (lines 287): the_ragnarok/ummade_army#w5925occ9
+- **The Five's hands** ×1 (lines 289): the_ragnarok/ummade_army#w10occ28
+- **Always** ×6 (lines 291, 293, 315, 500, 620, 1124): the_ragnarok/ummade_army#w5844, the_ragnarok/ummade_army#w5844occ2, the_ragnarok/ummade_army#w5844occ3, the_ragnarok/ummade_army#w5844occ4, the_ragnarok/ummade_army#w5844occ5, the_ragnarok/ummade_army#w5844occ6
+- **six beings** ×4 (lines 295, 331, 492, 854): the_ragnarok/ummade_army#w44, the_ragnarok/ummade_army#w44occ2, the_ragnarok/ummade_army#w44occ5, the_ragnarok/ummade_army#w44occ8
+- **The third campaign** ×1 (lines 305): the_ragnarok/ummade_army#w10occ29
+- **tactics** ×3 (lines 307, 890, 962): the_ragnarok/ummade_army#w3650, the_ragnarok/ummade_army#w3650occ2, the_ragnarok/ummade_army#w3650occ3
+- **courage** ×2 (lines 307, 530): the_ragnarok/ummade_army#w1085, the_ragnarok/ummade_army#w1085occ2
+- **conflict** ×2 (lines 307, 604): the_ragnarok/ummade_army#w1563, the_ragnarok/ummade_army#w1563occ2
+- **movement** ×10 (lines 313, 556, 580, 660, 704, 892, 1080, 1096, 1100, 1196): the_ragnarok/ummade_army#w1276, the_ragnarok/ummade_army#w1276occ2, the_ragnarok/ummade_army#w1276occ3, the_ragnarok/ummade_army#w1276occ4, the_ragnarok/ummade_army#w1276occ5, the_ragnarok/ummade_army#w1276occ6 …
+- **war** ×7 (lines 313, 333, 343, 602, 646, 1158, 1192): the_ragnarok/ummade_army#w4695, the_ragnarok/ummade_army#w4695occ2, the_ragnarok/ummade_army#w4695occ3, the_ragnarok/ummade_army#w4695occ4, the_ragnarok/ummade_army#w4695occ5, the_ragnarok/ummade_army#w4695occ6 …
+- **loyalty** ×5 (lines 321, 484, 658, 812, 862): the_ragnarok/ummade_army#w7673, the_ragnarok/ummade_army#w7673occ2, the_ragnarok/ummade_army#w7673occ3, the_ragnarok/ummade_army#w7673occ4, the_ragnarok/ummade_army#w7673occ5
+- **costs** ×6 (lines 323, 526, 626, 1034, 1130, 1150): the_ragnarok/ummade_army#w3891, the_ragnarok/ummade_army#w3891occ2, the_ragnarok/ummade_army#w3891occ3, the_ragnarok/ummade_army#w3891occ4, the_ragnarok/ummade_army#w3891occ5, the_ragnarok/ummade_army#w3891occ6
+- **fires** ×5 (lines 341, 654, 724, 1140, 1180): the_ragnarok/ummade_army#w10319, the_ragnarok/ummade_army#w10319occ2, the_ragnarok/ummade_army#w10319occ3, the_ragnarok/ummade_army#w10319occ4, the_ragnarok/ummade_army#w10319occ5
+- **battles** ×2 (lines 345, 1194): the_ragnarok/ummade_army#w9733, the_ragnarok/ummade_army#w9733occ2
+- **defeats** ×3 (lines 347, 1194): the_ragnarok/ummade_army#w9735, the_ragnarok/ummade_army#w9735occ2, the_ragnarok/ummade_army#w9735occ3
+- **progress** ×4 (lines 347, 890, 964, 1106) [variant of Progress]: the_ragnarok/ummade_army#w2433, the_ragnarok/ummade_army#w2433occ2, the_ragnarok/ummade_army#w2433occ3, the_ragnarok/ummade_army#w2433occ4
+- **empire** ×1 (lines 349): the_ragnarok/ummade_army#w9064
+- **flying** ×1 (lines 351): the_ragnarok/ummade_army#w7261
+- **sun** ×2 (lines 351, 1098): the_ragnarok/ummade_army#w797, the_ragnarok/ummade_army#w797occ2
+- **transformed** ×2 (lines 351, 756): the_ragnarok/ummade_army#w483, the_ragnarok/ummade_army#w483occ2
+- **cyborg weapon** ×1 (lines 351): the_ragnarok/ummade_army#w10320
+- **witnesses** ×5 (lines 355, 366, 764, 846, 1156): the_ragnarok/ummade_army#w7042, the_ragnarok/ummade_army#w7042occ2, the_ragnarok/ummade_army#w7042occ3, the_ragnarok/ummade_army#w7042occ4, the_ragnarok/ummade_army#w7042occ5
+- **The Return** ×1 (lines 362) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ32
+- **journey** ×1 (lines 364): the_ragnarok/ummade_army#w2275
+- **walked** ×7 (lines 366, 480, 492, 660, 1142, 1208, 1222): the_ragnarok/ummade_army#w886, the_ragnarok/ummade_army#w886occ2, the_ragnarok/ummade_army#w886occ3, the_ragnarok/ummade_army#w886occ4, the_ragnarok/ummade_army#w886occ5, the_ragnarok/ummade_army#w886occ6 …
+- **horizon** ×6 (lines 368, 482, 544, 614, 1104, 1118): the_ragnarok/ummade_army#w1613, the_ragnarok/ummade_army#w1613occ2, the_ragnarok/ummade_army#w1613occ3, the_ragnarok/ummade_army#w1613occ4, the_ragnarok/ummade_army#w1613occ5, the_ragnarok/ummade_army#w1613occ6
+- **safety** ×1 (lines 368): the_ragnarok/ummade_army#w1065
+- **community** ×4 (lines 368, 458, 472, 1160): the_ragnarok/ummade_army#w1967, the_ragnarok/ummade_army#w1967occ2, the_ragnarok/ummade_army#w1967occ3, the_ragnarok/ummade_army#w1967occ4
+- **Home** ×1 (lines 368): the_ragnarok/ummade_army#w2751
+- **designation** ×9 (lines 368, 574, 612, 726, 780, 930, 1022, 1094, 1174): the_ragnarok/ummade_army#w3000, the_ragnarok/ummade_army#w3000occ2, the_ragnarok/ummade_army#w3000occ3, the_ragnarok/ummade_army#w3000occ4, the_ragnarok/ummade_army#w3000occ5, the_ragnarok/ummade_army#w3000occ6 …
+- **guards** ×2 (lines 372, 374): the_ragnarok/ummade_army#w3476, the_ragnarok/ummade_army#w3476occ2
+- **alerts** ×4 (lines 372, 878, 976, 1008): the_ragnarok/ummade_army#w10322, the_ragnarok/ummade_army#w10322occ2, the_ragnarok/ummade_army#w10322occ3, the_ragnarok/ummade_army#w10322occ4
+- **training schedules** ×1 (lines 378) [variant of Training schedules]: the_ragnarok/ummade_army#w3387occ4
+- **meal distributions** ×1 (lines 378): the_ragnarok/ummade_army#w10324
+- **equipment assignments** ×1 (lines 378): the_ragnarok/ummade_army#w7783
+- **logistical details** ×1 (lines 378): the_ragnarok/ummade_army#w10326
+- **staffed** ×1 (lines 380): the_ragnarok/ummade_army#w10328
+- **command center** ×8 (lines 382, 696, 920, 930, 938, 946, 1008, 1068) [also a Codex name: location command center]: the_ragnarok/ummade_army#w892occ4, the_ragnarok/ummade_army#w892occ6, the_ragnarok/ummade_army#w892occ16, the_ragnarok/ummade_army#w892occ17, the_ragnarok/ummade_army#w892occ19, the_ragnarok/ummade_army#w892occ20 …
+- **assault team** ×1 (lines 384): the_ragnarok/ummade_army#w1268occ7
+- **physical blow** ×1 (lines 386): the_ragnarok/ummade_army#w192occ10
+- **deployment** ×7 (lines 388, 422, 428, 440, 450, 814, 836): the_ragnarok/ummade_army#w3080, the_ragnarok/ummade_army#w3080occ2, the_ragnarok/ummade_army#w3080occ3, the_ragnarok/ummade_army#w3080occ4, the_ragnarok/ummade_army#w3080occ5, the_ragnarok/ummade_army#w3080occ6 …
+- **personnel** ×3 (lines 388, 816, 836): the_ragnarok/ummade_army#w4274, the_ragnarok/ummade_army#w4274occ2, the_ragnarok/ummade_army#w4274occ3
+- **survived** ×5 (lines 390, 530, 1024, 1076, 1078): the_ragnarok/ummade_army#w485, the_ragnarok/ummade_army#w485occ2, the_ragnarok/ummade_army#w485occ3, the_ragnarok/ummade_army#w485occ4, the_ragnarok/ummade_army#w485occ5
+- **world** ×4 (lines 396, 444, 824, 1056): the_ragnarok/ummade_army#w510, the_ragnarok/ummade_army#w510occ2, the_ragnarok/ummade_army#w510occ3, the_ragnarok/ummade_army#w510occ4
+- **equipment** ×6 (lines 400, 440, 722, 786, 788, 842): the_ragnarok/ummade_army#w7783occ2, the_ragnarok/ummade_army#w7783occ4, the_ragnarok/ummade_army#w7783occ5, the_ragnarok/ummade_army#w7783occ6, the_ragnarok/ummade_army#w7783occ7, the_ragnarok/ummade_army#w7783occ8
+- **scarred face** ×1 (lines 412): the_ragnarok/ummade_army#w4618occ3
+- **strength** ×3 (lines 414, 518, 1100): the_ragnarok/ummade_army#w167, the_ragnarok/ummade_army#w167occ2, the_ragnarok/ummade_army#w167occ3
+- **equipment racks** ×1 (lines 416): the_ragnarok/ummade_army#w7783occ3
+- **training grounds** ×1 (lines 418) [also a Codex name: location training grounds]: the_ragnarok/ummade_army#w3387occ5
+- **rosters** ×2 (lines 420, 440): the_ragnarok/ummade_army#w10334, the_ragnarok/ummade_army#w10334occ2
+- **logistical documentation** ×1 (lines 420): the_ragnarok/ummade_army#w10326occ2
+- **Universe** ×1 (lines 428) [variant of universe]: the_ragnarok/ummade_army#w10340
+- **Camp** ×1 (lines 434): the_ragnarok/ummade_army#w10342
+- **Darkness** ×2 (lines 434, 436) [variant of darkness]: the_ragnarok/ummade_army#w2920, the_ragnarok/ummade_army#w2920occ2
+- **Truth** ×1 (lines 434) [variant of truth]: the_ragnarok/ummade_army#w3888
+- **massive reptilian presence** ×1 (lines 448): the_ragnarok/ummade_army#w420
+- **authority** ×7 (lines 448, 558, 792, 850, 920, 992, 996): the_ragnarok/ummade_army#w1523, the_ragnarok/ummade_army#w1523occ2, the_ragnarok/ummade_army#w1523occ3, the_ragnarok/ummade_army#w1523occ4, the_ragnarok/ummade_army#w1523occ5, the_ragnarok/ummade_army#w1523occ6 …
+- **military** ×5 (lines 448, 548, 852, 880, 952): the_ragnarok/ummade_army#w3049, the_ragnarok/ummade_army#w3049occ2, the_ragnarok/ummade_army#w3049occ3, the_ragnarok/ummade_army#w3049occ4, the_ragnarok/ummade_army#w3049occ6
+- **compound logs** ×1 (lines 450): the_ragnarok/ummade_army#w6541occ24
+- **Census data** ×1 (lines 450): the_ragnarok/ummade_army#w10347
+- **Training schedules** ×1 (lines 450) [variant of training schedules]: the_ragnarok/ummade_army#w8453
+- **Equipment inventories** ×1 (lines 450): the_ragnarok/ummade_army#w10237occ2
+- **Silence** ×4 (lines 458, 534, 678, 1058) [variant of silence]: the_ragnarok/ummade_army#w663, the_ragnarok/ummade_army#w663occ2, the_ragnarok/ummade_army#w663occ3, the_ragnarok/ummade_army#w663occ4
+- **loss** ×5 (lines 472, 628, 1112, 1160, 1168): the_ragnarok/ummade_army#w3516, the_ragnarok/ummade_army#w3516occ2, the_ragnarok/ummade_army#w3516occ3, the_ragnarok/ummade_army#w3516occ4, the_ragnarok/ummade_army#w3516occ5
+- **Rest** ×1 (lines 476): the_ragnarok/ummade_army#w1808
+- **recovery** ×8 (lines 476, 706, 710, 770, 970, 1016, 1048, 1082): the_ragnarok/ummade_army#w2669, the_ragnarok/ummade_army#w2669occ2, the_ragnarok/ummade_army#w2669occ3, the_ragnarok/ummade_army#w2669occ4, the_ragnarok/ummade_army#w2669occ5, the_ragnarok/ummade_army#w2669occ6 …
+- **answers** ×1 (lines 476): the_ragnarok/ummade_army#w6915
+- **destination** ×1 (lines 482): the_ragnarok/ummade_army#w5795
+- **desert** ×11 (lines 482, 516, 520, 614, 1014, 1082, 1104, 1108, 1118, 1156, 1206) [variant of Desert]: the_ragnarok/ummade_army#w1508occ2, the_ragnarok/ummade_army#w1508occ3, the_ragnarok/ummade_army#w1508occ4, the_ragnarok/ummade_army#w1508occ5, the_ragnarok/ummade_army#w1508occ6, the_ragnarok/ummade_army#w1508occ7 …
+- **isolation** ×4 (lines 482, 490, 512, 1160): the_ragnarok/ummade_army#w4161, the_ragnarok/ummade_army#w4161occ2, the_ragnarok/ummade_army#w4161occ3, the_ragnarok/ummade_army#w4161occ4
+- **He-needs-alone** ×1 (lines 488): the_ragnarok/ummade_army#w3138occ14
+- **We-witnessed** ×1 (lines 488): the_ragnarok/ummade_army#w354occ19
+- **We-remember** ×1 (lines 488): the_ragnarok/ummade_army#w354occ20
+- **That-is-enough** ×1 (lines 488): the_ragnarok/ummade_army#w721occ6
+- **Let-him-process** ×1 (lines 488): the_ragnarok/ummade_army#w4306
+- **The Vantage** ×1 (lines 510) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ46
+- **minutes** ×4 (lines 512, 846, 936, 1000): the_ragnarok/ummade_army#w1690, the_ragnarok/ummade_army#w1690occ2, the_ragnarok/ummade_army#w1690occ3, the_ragnarok/ummade_army#w1690occ4
+- **Time** ×2 (lines 512, 670) [variant of time]: the_ragnarok/ummade_army#w15, the_ragnarok/ummade_army#w15occ2
+- **feet** ×3 (lines 514, 520, 542): the_ragnarok/ummade_army#w342, the_ragnarok/ummade_army#w342occ2, the_ragnarok/ummade_army#w342occ3
+- **direction** ×2 (lines 514, 1098): the_ragnarok/ummade_army#w2921, the_ragnarok/ummade_army#w2921occ2
+- **perspective** ×2 (lines 514, 520): the_ragnarok/ummade_army#w2264, the_ragnarok/ummade_army#w2264occ2
+- **mound** ×1 (lines 516): the_ragnarok/ummade_army#w10359
+- **rocky prominence** ×3 (lines 516, 598, 648) [also a Codex name: location rocky prominence]: the_ragnarok/ummade_army#w10361, the_ragnarok/ummade_army#w10361occ2, the_ragnarok/ummade_army#w10361occ3
+- **ancient upheaval** ×1 (lines 516): the_ragnarok/ummade_army#w821
+- **height advantage** ×1 (lines 516): the_ragnarok/ummade_army#w2390
+- **human muscles** ×1 (lines 518): the_ragnarok/ummade_army#w5447occ3
+- **peak** ×1 (lines 520): the_ragnarok/ummade_army#w2025
+- **hundred feet** ×1 (lines 520): the_ragnarok/ummade_army#w297occ35
+- **fourth facility** ×1 (lines 524): the_ragnarok/ummade_army#w5794
+- **facility** ×5 (lines 524, 556, 572, 674, 834): the_ragnarok/ummade_army#w3446, the_ragnarok/ummade_army#w3446occ2, the_ragnarok/ummade_army#w3446occ3, the_ragnarok/ummade_army#w3446occ4, the_ragnarok/ummade_army#w3446occ5
+- **Population** ×3 (lines 524, 674, 758): the_ragnarok/ummade_army#w4554, the_ragnarok/ummade_army#w4554occ2, the_ragnarok/ummade_army#w4554occ3
+- **hundred fifty slaves** ×2 (lines 524, 674): the_ragnarok/ummade_army#w297occ36, the_ragnarok/ummade_army#w297occ42
+- **Guard force** ×1 (lines 524): the_ragnarok/ummade_army#w7194occ2
+- **intelligence** ×2 (lines 524, 674): the_ragnarok/ummade_army#w2173, the_ragnarok/ummade_army#w2173occ2
+- **stable** ×1 (lines 524): the_ragnarok/ummade_army#w159
+- **the sky** ×1 (lines 536): the_ragnarok/ummade_army#w20occ59
+- **The atmosphere** ×1 (lines 538): the_ragnarok/ummade_army#w10occ50
+- **atmosphere** ×3 (lines 538, 834, 958): the_ragnarok/ummade_army#w1244, the_ragnarok/ummade_army#w1244occ2, the_ragnarok/ummade_army#w1244occ3
+- **ships** ×1 (lines 540): the_ragnarok/ummade_army#w7730
+- **mobile cities** ×3 (lines 540, 580, 704): the_ragnarok/ummade_army#w8527occ2, the_ragnarok/ummade_army#w8527occ4, the_ragnarok/ummade_army#w8527occ6
+- **defiance** ×3 (lines 544, 578, 608): the_ragnarok/ummade_army#w5276, the_ragnarok/ummade_army#w5276occ2, the_ragnarok/ummade_army#w5276occ3
+- **The Anunnaki** ×4 (lines 546, 682, 702, 790) [also a Codex name: faction Anunnaki]: the_ragnarok/ummade_army#w10occ51, the_ragnarok/ummade_army#w10occ64, the_ragnarok/ummade_army#w10occ66, the_ragnarok/ummade_army#w10occ74
+- **enforcement teams** ×2 (lines 548, 758): the_ragnarok/ummade_army#w3595, the_ragnarok/ummade_army#w3595occ3
+- **garrison** ×3 (lines 548, 814, 848): the_ragnarok/ummade_army#w4187, the_ragnarok/ummade_army#w4187occ2, the_ragnarok/ummade_army#w4187occ3
+- **reclaim** ×10 (lines 548, 554, 572, 574, 706, 770, 938, 1000, 1012, 1028): the_ragnarok/ummade_army#w9010, the_ragnarok/ummade_army#w9010occ2, the_ragnarok/ummade_army#w9010occ3, the_ragnarok/ummade_army#w9010occ4, the_ragnarok/ummade_army#w9010occ5, the_ragnarok/ummade_army#w9010occ6 …
+- **Fleet** ×1 (lines 550): the_ragnarok/ummade_army#w7823
+- **scale** ×9 (lines 550, 562, 574, 600, 654, 702, 704, 834, 896): the_ragnarok/ummade_army#w2729, the_ragnarok/ummade_army#w2729occ2, the_ragnarok/ummade_army#w2729occ3, the_ragnarok/ummade_army#w2729occ4, the_ragnarok/ummade_army#w2729occ5, the_ragnarok/ummade_army#w2729occ6 …
+- **vessels** ×8 (lines 552, 556, 564, 568, 596, 614, 644, 702): the_ragnarok/ummade_army#w2948, the_ragnarok/ummade_army#w2948occ2, the_ragnarok/ummade_army#w2948occ3, the_ragnarok/ummade_army#w2948occ4, the_ragnarok/ummade_army#w2948occ5, the_ragnarok/ummade_army#w2948occ6 …
+- **warships** ×1 (lines 552): the_ragnarok/ummade_army#w10379
+- **resources** ×5 (lines 552, 554, 702, 1082, 1102): the_ragnarok/ummade_army#w3222, the_ragnarok/ummade_army#w3222occ2, the_ragnarok/ummade_army#w3222occ3, the_ragnarok/ummade_army#w3222occ4, the_ragnarok/ummade_army#w3222occ5
+- **cosmic order** ×12 (lines 554, 578, 610, 702, 798, 920, 1034, 1102, 1104, 1154, 1190, 1214): the_ragnarok/ummade_army#w58occ2, the_ragnarok/ummade_army#w58occ3, the_ragnarok/ummade_army#w58occ4, the_ragnarok/ummade_army#w58occ6, the_ragnarok/ummade_army#w58occ7, the_ragnarok/ummade_army#w58occ8 …
+- **massive vessels** ×3 (lines 556, 596, 614): the_ragnarok/ummade_army#w420occ2, the_ragnarok/ummade_army#w420occ3, the_ragnarok/ummade_army#w420occ4
+- **trajectory** ×4 (lines 556, 1014, 1032, 1050): the_ragnarok/ummade_army#w804, the_ragnarok/ummade_army#w804occ2, the_ragnarok/ummade_army#w804occ3, the_ragnarok/ummade_army#w804occ4
+- **twenty-five miles in diameter** ×7 (lines 556, 606, 680, 706, 772, 1024, 1086): the_ragnarok/ummade_army#w465, the_ragnarok/ummade_army#w465occ2, the_ragnarok/ummade_army#w465occ4, the_ragnarok/ummade_army#w465occ5, the_ragnarok/ummade_army#w465occ6, the_ragnarok/ummade_army#w465occ8 …
+- **fourth compound** ×4 (lines 556, 572, 674, 756) [also a Codex name: location compound_4]: the_ragnarok/ummade_army#w5794occ2, the_ragnarok/ummade_army#w5794occ3, the_ragnarok/ummade_army#w5794occ4, the_ragnarok/ummade_army#w5794occ5
+- **vessel** ×34 (lines 560, 572, 674, 680, 686, 704, 710, 756, 766, 800, 804, 814, 834, 852, 860, 876, 882, 906, 920, 976, 992, 994, 1006, 1008, 1010, 1012, 1028, 1030, 1038, 1048, 1054, 1068, 1082, 1140): the_ragnarok/ummade_army#w2960, the_ragnarok/ummade_army#w2960occ2, the_ragnarok/ummade_army#w2960occ3, the_ragnarok/ummade_army#w2960occ4, the_ragnarok/ummade_army#w2960occ5, the_ragnarok/ummade_army#w2960occ6 …
+- **liberated compounds** ×1 (lines 560): the_ragnarok/ummade_army#w9445occ2
+- **Tactical assessment** ×2 (lines 564, 688) [?]: the_ragnarok/ummade_army#w4460occ2, the_ragnarok/ummade_army#w4460occ3
+- **Security** ×6 (lines 572, 682, 846, 886, 962, 966) [variant of security]: the_ragnarok/ummade_army#w10396, the_ragnarok/ummade_army#w10396occ2, the_ragnarok/ummade_army#w10396occ4, the_ragnarok/ummade_army#w10396occ6, the_ragnarok/ummade_army#w10396occ7, the_ragnarok/ummade_army#w10396occ8
+- **steal** ×6 (lines 574, 592, 652, 694, 706, 854): the_ragnarok/ummade_army#w10399, the_ragnarok/ummade_army#w10399occ2, the_ragnarok/ummade_army#w10399occ3, the_ragnarok/ummade_army#w10399occ4, the_ragnarok/ummade_army#w10399occ5, the_ragnarok/ummade_army#w10399occ6
+- **ship** ×9 (lines 574, 592, 606, 652, 706, 732, 770, 772, 1086): the_ragnarok/ummade_army#w7448, the_ragnarok/ummade_army#w7448occ2, the_ragnarok/ummade_army#w7448occ3, the_ragnarok/ummade_army#w7448occ4, the_ragnarok/ummade_army#w7448occ5, the_ragnarok/ummade_army#w7448occ6 …
+- **theft** ×14 (lines 580, 640, 882, 884, 942, 1020, 1048, 1092, 1102, 1140, 1212, 1218): the_ragnarok/ummade_army#w10405, the_ragnarok/ummade_army#w10405occ2, the_ragnarok/ummade_army#w10405occ3, the_ragnarok/ummade_army#w10405occ4, the_ragnarok/ummade_army#w10405occ5, the_ragnarok/ummade_army#w10405occ6 …
+- **universe's memory** ×1 (lines 584): the_ragnarok/ummade_army#w3472occ17
+- **tactical calculation** ×3 (lines 606, 798, 926): the_ragnarok/ummade_army#w2992occ4, the_ragnarok/ummade_army#w2992occ8, the_ragnarok/ummade_army#w2992occ10
+- **creativity** ×2 (lines 610, 910): the_ragnarok/ummade_army#w5914, the_ragnarok/ummade_army#w5914occ2
+- **twin suns** ×2 (lines 614, 1118): the_ragnarok/ummade_army#w7719, the_ragnarok/ummade_army#w7719occ2
+- **promise** ×3 (lines 614, 616, 1178): the_ragnarok/ummade_army#w2467, the_ragnarok/ummade_army#w2467occ2, the_ragnarok/ummade_army#w2467occ3
+- **Again** ×2 (lines 618, 1122): the_ragnarok/ummade_army#w8117, the_ragnarok/ummade_army#w8117occ2
+- **sacrifices** ×2 (lines 628, 1132): the_ragnarok/ummade_army#w9989, the_ragnarok/ummade_army#w9989occ2
+- **meaningless** ×3 (lines 634, 888, 1138): the_ragnarok/ummade_army#w2374, the_ragnarok/ummade_army#w2374occ2, the_ragnarok/ummade_army#w2374occ3
+- **Tomorrow** ×3 (lines 650, 652, 654): the_ragnarok/ummade_army#w1781, the_ragnarok/ummade_army#w1781occ2, the_ragnarok/ummade_army#w1781occ3
+- **CHAPTER THIRTY-THREE: THE THEFT** ×1 (lines 666) [all caps]: the_ragnarok/ummade_army#w9935occ2
+- **The Impossible Plan** ×1 (lines 668) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ61
+- **Impossible** ×2 (lines 668, 858) [capitalised mid-sentence]: the_ragnarok/ummade_army#w6150, the_ragnarok/ummade_army#w6150occ2
+- **Dawn** ×1 (lines 670): the_ragnarok/ummade_army#w6949
+- **twenty-five squad leaders** ×1 (lines 672): the_ragnarok/ummade_army#w465occ3
+- **mobile city** ×9 (lines 674, 994, 1008, 1030, 1040, 1048, 1082, 1102, 1154) [variant of Mobile city]: the_ragnarok/ummade_army#w8527occ5, the_ragnarok/ummade_army#w8527occ7, the_ragnarok/ummade_army#w8527occ8, the_ragnarok/ummade_army#w8527occ10, the_ragnarok/ummade_army#w8527occ11, the_ragnarok/ummade_army#w8527occ13 …
+- **city** ×12 (lines 674, 834, 852, 920, 994, 1008, 1030, 1040, 1048, 1082, 1102, 1154): the_ragnarok/ummade_army#w2632, the_ragnarok/ummade_army#w2632occ2, the_ragnarok/ummade_army#w2632occ3, the_ragnarok/ummade_army#w2632occ4, the_ragnarok/ummade_army#w2632occ5, the_ragnarok/ummade_army#w2632occ6 …
+- **Weapons systems** ×1 (lines 680): the_ragnarok/ummade_army#w3589occ3
+- **Defensive capabilities** ×1 (lines 680): the_ragnarok/ummade_army#w9891
+- **Create distraction** ×2 (lines 692, 864): the_ragnarok/ummade_army#w8149, the_ragnarok/ummade_army#w8149occ2
+- **command systems** ×7 (lines 710, 770, 848, 856, 874, 900, 992) [variant of Command systems]: the_ragnarok/ummade_army#w892occ7, the_ragnarok/ummade_army#w892occ10, the_ragnarok/ummade_army#w892occ11, the_ragnarok/ummade_army#w892occ12, the_ragnarok/ummade_army#w892occ13, the_ragnarok/ummade_army#w892occ14 …
+- **pilot** ×2 (lines 710, 894): the_ragnarok/ummade_army#w10424, the_ragnarok/ummade_army#w10424occ2
+- **crew** ×13 (lines 710, 770, 858, 876, 890, 900, 920, 928, 938, 994, 1010, 1012, 1028): the_ragnarok/ummade_army#w3549, the_ragnarok/ummade_army#w3549occ2, the_ragnarok/ummade_army#w3549occ3, the_ragnarok/ummade_army#w3549occ4, the_ragnarok/ummade_army#w3549occ5, the_ragnarok/ummade_army#w3549occ6 …
+- **impact** ×10 (lines 710, 1002, 1026, 1034, 1040, 1054, 1064, 1068, 1090): the_ragnarok/ummade_army#w534, the_ragnarok/ummade_army#w534occ2, the_ragnarok/ummade_army#w534occ3, the_ragnarok/ummade_army#w534occ4, the_ragnarok/ummade_army#w534occ5, the_ragnarok/ummade_army#w534occ6 …
+- **failure** ×5 (lines 734, 942, 954, 1056, 1106): the_ragnarok/ummade_army#w1842, the_ragnarok/ummade_army#w1842occ2, the_ragnarok/ummade_army#w1842occ3, the_ragnarok/ummade_army#w1842occ4, the_ragnarok/ummade_army#w1842occ5
+- **The Shadow** ×1 (lines 754) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ69
+- **Anunnaki forces** ×2 (lines 758, 790): the_ragnarok/ummade_army#w2976occ15, the_ragnarok/ummade_army#w2976occ19
+- **massive structure** ×2 (lines 758, 1030): the_ragnarok/ummade_army#w420occ5, the_ragnarok/ummade_army#w420occ8
+- **interface** ×7 (lines 764, 800, 992, 1000, 1012, 1032, 1044): the_ragnarok/ummade_army#w3206, the_ragnarok/ummade_army#w3206occ2, the_ragnarok/ummade_army#w3206occ3, the_ragnarok/ummade_army#w3206occ4, the_ragnarok/ummade_army#w3206occ5, the_ragnarok/ummade_army#w3206occ6 …
+- **piloting** ×3 (lines 770, 1006, 1032): the_ragnarok/ummade_army#w10440, the_ragnarok/ummade_army#w10440occ3, the_ragnarok/ummade_army#w10440occ5
+- **helm** ×1 (lines 778): the_ragnarok/ummade_army#w8927
+- **draconic faceplate** ×1 (lines 778): the_ragnarok/ummade_army#w9285
+- **processing equipment** ×1 (lines 786): the_ragnarok/ummade_army#w2074occ9
+- **barriers** ×2 (lines 786, 956): the_ragnarok/ummade_army#w3608, the_ragnarok/ummade_army#w3608occ2
+- **Anunnaki infrastructure** ×1 (lines 786): the_ragnarok/ummade_army#w2976occ18
+- **Metal** ×1 (lines 788): the_ragnarok/ummade_army#w8573
+- **Systems** ×3 (lines 788, 976, 1070) [variant of systems]: the_ragnarok/ummade_army#w10449, the_ragnarok/ummade_army#w10449occ2, the_ragnarok/ummade_army#w10449occ3
+- **crude** ×5 (lines 794, 850, 894, 896, 994): the_ragnarok/ummade_army#w614, the_ragnarok/ummade_army#w614occ2, the_ragnarok/ummade_army#w614occ3, the_ragnarok/ummade_army#w614occ4, the_ragnarok/ummade_army#w614occ5
+- **Chaos** ×1 (lines 796): the_ragnarok/ummade_army#w10450
+- **Anunnaki soldier** ×1 (lines 800): the_ragnarok/ummade_army#w2976occ20
+- **barrier systems** ×1 (lines 800): the_ragnarok/ummade_army#w1240
+- **stunned** ×2 (lines 800, 884): the_ragnarok/ummade_army#w10454, the_ragnarok/ummade_army#w10454occ2
+- **alive** ×2 (lines 800, 884): the_ragnarok/ummade_army#w1304, the_ragnarok/ummade_army#w1304occ2
+- **access key** ×2 (lines 800, 816): the_ragnarok/ummade_army#w2032occ5, the_ragnarok/ummade_army#w2032occ8
+- **entry point** ×2 (lines 802, 842): the_ragnarok/ummade_army#w3118occ4, the_ragnarok/ummade_army#w3118occ5
+- **transport beams** ×1 (lines 804) [variant of Transport beams]: the_ragnarok/ummade_army#w3094occ2
+- **matter transfer systems** ×1 (lines 804): the_ragnarok/ummade_army#w1042occ8
+- **position** ×7 (lines 806, 810, 900, 942, 984, 1000, 1098): the_ragnarok/ummade_army#w274, the_ragnarok/ummade_army#w274occ2, the_ragnarok/ummade_army#w274occ3, the_ragnarok/ummade_army#w274occ4, the_ragnarok/ummade_army#w274occ5, the_ragnarok/ummade_army#w274occ6 …
+- **transit point** ×1 (lines 806): the_ragnarok/ummade_army#w5095
+- **Transport beams** ×2 (lines 808, 1030) [variant of transport beams]: the_ragnarok/ummade_army#w3115, the_ragnarok/ummade_army#w3115occ2
+- **identification protocols** ×1 (lines 808): the_ragnarok/ummade_army#w9525
+- **Security measures** ×1 (lines 808): the_ragnarok/ummade_army#w10396occ3
+- **access credentials** ×2 (lines 810, 836): the_ragnarok/ummade_army#w2032occ7, the_ragnarok/ummade_army#w2032occ11
+- **transport beam** ×2 (lines 814, 822): the_ragnarok/ummade_army#w3094occ3, the_ragnarok/ummade_army#w3094occ5
+- **stolen access key** ×1 (lines 816): the_ragnarok/ummade_army#w8140
+- **The Infiltration** ×1 (lines 828) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ79
+- **cargo bay** ×1 (lines 834) [also a Codex name: location cargo bay]: the_ragnarok/ummade_army#w3304occ2
+- **transport beam platform** ×1 (lines 834): the_ragnarok/ummade_army#w3094occ6
+- **Anunnaki soldiers** ×1 (lines 836): the_ragnarok/ummade_army#w2976occ23
+- **armored figure** ×2 (lines 836, 922): the_ragnarok/ummade_army#w9031occ4, the_ragnarok/ummade_army#w9031occ6
+- **alert** ×3 (lines 838, 842, 970): the_ragnarok/ummade_army#w10471, the_ragnarok/ummade_army#w10471occ2, the_ragnarok/ummade_army#w10471occ3
+- **Telekinetic force** ×2 (lines 842, 956) [variant of telekinetic force]: the_ragnarok/ummade_army#w7962, the_ragnarok/ummade_army#w7962occ2
+- **communications equipment** ×1 (lines 842): the_ragnarok/ummade_army#w6304occ2
+- **infiltration** ×6 (lines 842, 856, 876, 966, 974, 978): the_ragnarok/ummade_army#w9792, the_ragnarok/ummade_army#w9792occ2, the_ragnarok/ummade_army#w9792occ4, the_ragnarok/ummade_army#w9792occ5, the_ragnarok/ummade_army#w9792occ6, the_ragnarok/ummade_army#w9792occ7
+- **frontal assault** ×1 (lines 842): the_ragnarok/ummade_army#w10472
+- **advanced** ×2 (lines 842, 896): the_ragnarok/ummade_army#w3036, the_ragnarok/ummade_army#w3036occ2
+- **goal** ×4 (lines 844, 884, 928, 1016): the_ragnarok/ummade_army#w6259, the_ragnarok/ummade_army#w6259occ2, the_ragnarok/ummade_army#w6259occ3, the_ragnarok/ummade_army#w6259occ4
+- **immobilizing** ×1 (lines 844): the_ragnarok/ummade_army#w10473
+- **alerting** ×1 (lines 844): the_ragnarok/ummade_army#w10474
+- **Stealth phase** ×1 (lines 846): the_ragnarok/ummade_army#w10476
+- **duration** ×2 (lines 846, 998): the_ragnarok/ummade_army#w1687, the_ragnarok/ummade_army#w1687occ2
+- **mobilizes** ×1 (lines 848): the_ragnarok/ummade_army#w10477
+- **corridors** ×3 (lines 850, 856, 872): the_ragnarok/ummade_army#w2206, the_ragnarok/ummade_army#w2206occ2, the_ragnarok/ummade_army#w2206occ3
+- **architecture** ×2 (lines 850, 896) [variant of Architecture]: the_ragnarok/ummade_army#w1186, the_ragnarok/ummade_army#w1186occ2
+- **humans** ×1 (lines 850): the_ragnarok/ummade_army#w2618
+- **aesthetic** ×1 (lines 850): the_ragnarok/ummade_army#w1536
+- **divine authority** ×1 (lines 850): the_ragnarok/ummade_army#w3158occ3
+- **functionality** ×1 (lines 850): the_ragnarok/ummade_army#w1344
+- **golden surfaces** ×1 (lines 850): the_ragnarok/ummade_army#w3008
+- **sophisticated systems** ×1 (lines 850): the_ragnarok/ummade_army#w983
+- **Anunnaki ground facilities** ×1 (lines 850): the_ragnarok/ummade_army#w2976occ24
+- **fleet vessel** ×1 (lines 852): the_ragnarok/ummade_army#w4249occ2
+- **Mobile city** ×1 (lines 852) [variant of mobile city]: the_ragnarok/ummade_army#w10478
+- **planetary occupation** ×1 (lines 852): the_ragnarok/ummade_army#w103
+- **trivial exercise** ×1 (lines 852): the_ragnarok/ummade_army#w6194
+- **significant military operation** ×1 (lines 852): the_ragnarok/ummade_army#w876occ2
+- **schematics** ×1 (lines 856): the_ragnarok/ummade_army#w10481
+- **architectural cues** ×1 (lines 856): the_ragnarok/ummade_army#w9104occ2
+- **navigation** ×3 (lines 856, 874, 1010): the_ragnarok/ummade_army#w5680, the_ragnarok/ummade_army#w5680occ2, the_ragnarok/ummade_army#w5680occ3
+- **centralized** ×1 (lines 856): the_ragnarok/ummade_army#w5525
+- **Upper sections** ×1 (lines 856): the_ragnarok/ummade_army#w10485
+- **ascending** ×2 (lines 856, 896): the_ragnarok/ummade_army#w7600, the_ragnarok/ummade_army#w7600occ2
+- **fifteen miles** ×1 (lines 856) [variant of Fifteen miles]: the_ragnarok/ummade_army#w5328
+- **Fifteen miles** ×1 (lines 858) [variant of fifteen miles]: the_ragnarok/ummade_army#w6119
+- **optimistic timeline** ×1 (lines 858): the_ragnarok/ummade_army#w10486
+- **understated description** ×1 (lines 858): the_ragnarok/ummade_army#w10487
+- **tactical stealth** ×1 (lines 860): the_ragnarok/ummade_army#w2992occ9
+- **infiltration force** ×1 (lines 864): the_ragnarok/ummade_army#w9792occ3
+- **armored human** ×1 (lines 864): the_ragnarok/ummade_army#w9031occ5
+- **five traumatized warriors** ×1 (lines 864): the_ragnarok/ummade_army#w1670occ21
+- **Jin's hands** ×1 (lines 866): the_ragnarok/ummade_army#w8997occ11
+- **Witnessed-impossible** ×1 (lines 868): the_ragnarok/ummade_army#w8913occ2
+- **Will-create-impossible** ×1 (lines 868): the_ragnarok/ummade_army#w2409occ4
+- **witnessed impossible things** ×1 (lines 870): the_ragnarok/ummade_army#w1964occ11
+- **create impossible chaos** ×1 (lines 870): the_ragnarok/ummade_army#w708occ4
+- **Trust has been earned** ×1 (lines 870): the_ragnarok/ummade_army#w2038occ3
+- **synchronize** ×1 (lines 872): the_ragnarok/ummade_army#w10105
+- **false signatures** ×1 (lines 876): the_ragnarok/ummade_army#w8528occ2
+- **multiple vectors** ×1 (lines 876): the_ragnarok/ummade_army#w1860
+- **Anunnaki crew** ×2 (lines 876, 920): the_ragnarok/ummade_army#w2976occ25, the_ragnarok/ummade_army#w2976occ29
+- **real threat** ×1 (lines 876): the_ragnarok/ummade_army#w2053occ4
+- **Security forces** ×1 (lines 878) [variant of security forces]: the_ragnarok/ummade_army#w10396occ5
+- **mobilized** ×1 (lines 878): the_ragnarok/ummade_army#w9412
+- **organizational hierarchy** ×1 (lines 878): the_ragnarok/ummade_army#w6563
+- **trained response** ×1 (lines 878): the_ragnarok/ummade_army#w5935occ4
+- **patrol** ×2 (lines 880, 884): the_ragnarok/ummade_army#w3376, the_ragnarok/ummade_army#w3376occ2
+- **Anunnaki warriors** ×1 (lines 880): the_ragnarok/ummade_army#w2976occ26
+- **discipline** ×2 (lines 880, 952): the_ragnarok/ummade_army#w7224, the_ragnarok/ummade_army#w7224occ2
+- **enforcers** ×2 (lines 880, 952): the_ragnarok/ummade_army#w9572, the_ragnarok/ummade_army#w9572occ2
+- **casualty count** ×1 (lines 882): the_ragnarok/ummade_army#w10496
+- **immobilized** ×1 (lines 884): the_ragnarok/ummade_army#w10498
+- **permanently harmed** ×1 (lines 884): the_ragnarok/ummade_army#w5303
+- **testament** ×1 (lines 884): the_ragnarok/ummade_army#w4480
+- **genocide** ×1 (lines 884): the_ragnarok/ummade_army#w4000
+- **patrols** ×1 (lines 886): the_ragnarok/ummade_army#w4378
+- **escalating** ×1 (lines 886): the_ragnarok/ummade_army#w8435
+- **vessel's internal defenses** ×1 (lines 886): the_ragnarok/ummade_army#w2960occ18
+- **automated systems** ×1 (lines 886): the_ragnarok/ummade_army#w10500
+- **millennia** ×2 (lines 886, 1024): the_ragnarok/ummade_army#w491, the_ragnarok/ummade_army#w491occ2
+- **value** ×1 (lines 886): the_ragnarok/ummade_army#w3918
+- **grace** ×2 (lines 888, 1006): the_ragnarok/ummade_army#w778, the_ragnarok/ummade_army#w778occ2
+- **suppress resistance** ×1 (lines 888): the_ragnarok/ummade_army#w4216
+- **Twelve miles** ×1 (lines 890): the_ragnarok/ummade_army#w6415
+- **coordinating** ×4 (lines 890, 900, 952, 962): the_ragnarok/ummade_army#w3811, the_ragnarok/ummade_army#w3811occ2, the_ragnarok/ummade_army#w3811occ3, the_ragnarok/ummade_army#w3811occ4
+- **chokepoints** ×2 (lines 890, 894): the_ragnarok/ummade_army#w9812, the_ragnarok/ummade_army#w9812occ2
+- **ambush** ×1 (lines 890): the_ragnarok/ummade_army#w10501
+- **approach routes** ×1 (lines 890): the_ragnarok/ummade_army#w560occ6
+- **Adapting** ×1 (lines 890): the_ragnarok/ummade_army#w10502
+- **real-time** ×1 (lines 890): the_ragnarok/ummade_army#w2053occ5
+- **wings** ×2 (lines 892, 926): the_ragnarok/ummade_army#w4537, the_ragnarok/ummade_army#w4537occ2
+- **vertical spaces** ×1 (lines 892): the_ragnarok/ummade_army#w2486occ5
+- **ground-based infiltrators** ×1 (lines 892): the_ragnarok/ummade_army#w196occ9
+- **aerial combat** ×1 (lines 894): the_ragnarok/ummade_army#w4024
+- **projectile** ×2 (lines 894, 1008): the_ragnarok/ummade_army#w9907, the_ragnarok/ummade_army#w9907occ2
+- **unexpected vectors** ×1 (lines 894): the_ragnarok/ummade_army#w403occ3
+- **vessel's scale** ×1 (lines 896): the_ragnarok/ummade_army#w2960occ19
+- **cities stacked vertically** ×1 (lines 896): the_ragnarok/ummade_army#w718occ5
+- **ground-level facilities** ×1 (lines 896): the_ragnarok/ummade_army#w196occ10
+- **defense** ×4 (lines 900, 960, 964, 984): the_ragnarok/ummade_army#w2083, the_ragnarok/ummade_army#w2083occ2, the_ragnarok/ummade_army#w2083occ3, the_ragnarok/ummade_army#w2083occ4
+- **final approach** ×1 (lines 900): the_ragnarok/ummade_army#w1046occ4
+- **fortified position** ×1 (lines 900): the_ragnarok/ummade_army#w9772
+- **telekinesis** ×1 (lines 902): the_ragnarok/ummade_army#w7196
+- **automated defenses** ×1 (lines 902): the_ragnarok/ummade_army#w10500occ2
+- **mile** ×1 (lines 904): the_ragnarok/ummade_army#w10507
+- **Quarter** ×1 (lines 904): the_ragnarok/ummade_army#w10508
+- **command center's entrance** ×1 (lines 906): the_ragnarok/ummade_army#w892occ15
+- **entrance** ×3 (lines 906, 938, 942): the_ragnarok/ummade_army#w3573, the_ragnarok/ummade_army#w3573occ2, the_ragnarok/ummade_army#w3573occ3
+- **massive doorway** ×1 (lines 906): the_ragnarok/ummade_army#w420occ6
+- **boarding actions** ×1 (lines 906): the_ragnarok/ummade_army#w10398occ4
+- **peer-level threats** ×1 (lines 906): the_ragnarok/ummade_army#w7630
+- **military opposition** ×1 (lines 906): the_ragnarok/ummade_army#w3049occ5
+- **primitive worlds** ×1 (lines 906): the_ragnarok/ummade_army#w1973
+- **door** ×4 (lines 908, 910, 912, 916): the_ragnarok/ummade_army#w6984, the_ragnarok/ummade_army#w6984occ2, the_ragnarok/ummade_army#w6984occ3, the_ragnarok/ummade_army#w6984occ4
+- **fleet-level weapons** ×1 (lines 908): the_ragnarok/ummade_army#w4249occ3
+- **security systems** ×1 (lines 910): the_ragnarok/ummade_army#w1821occ7
+- **opening** ×2 (lines 910, 914): the_ragnarok/ummade_army#w2418, the_ragnarok/ummade_army#w2418occ2
+- **fundamental level** ×1 (lines 914): the_ragnarok/ummade_army#w755occ7
+- **barrier** ×1 (lines 914): the_ragnarok/ummade_army#w1240occ2
+- **creative assertion** ×1 (lines 914): the_ragnarok/ummade_army#w5925occ17
+- **mechanical function** ×1 (lines 914): the_ragnarok/ummade_army#w5604occ2
+- **small city** ×1 (lines 920): the_ragnarok/ummade_army#w1634
+- **unreachable** ×1 (lines 922): the_ragnarok/ummade_army#w10511
+- **scenario** ×1 (lines 922): the_ragnarok/ummade_army#w10512
+- **dramatic declaration** ×1 (lines 924): the_ragnarok/ummade_army#w6628occ4
+- **intimidation** ×1 (lines 926): the_ragnarok/ummade_army#w7629
+- **coherent system** ×1 (lines 928): the_ragnarok/ummade_army#w121
+- **cruelty** ×1 (lines 930): the_ragnarok/ummade_army#w2342
+- **Command systems** ×1 (lines 932) [variant of command systems]: the_ragnarok/ummade_army#w3205
+- **installations** ×1 (lines 932): the_ragnarok/ummade_army#w8265
+- **Override protocols** ×1 (lines 932): the_ragnarok/ummade_army#w9595occ3
+- **command center's main entrance** ×1 (lines 938): the_ragnarok/ummade_army#w892occ18
+- **external assault** ×1 (lines 938): the_ragnarok/ummade_army#w2117occ8
+- **security forces** ×4 (lines 938, 944, 978, 1010) [variant of Security forces]: the_ragnarok/ummade_army#w1821occ9, the_ragnarok/ummade_army#w1821occ10, the_ragnarok/ummade_army#w1821occ12, the_ragnarok/ummade_army#w1821occ13
+- **defensive stance** ×1 (lines 942): the_ragnarok/ummade_army#w2081occ5
+- **impossible success** ×1 (lines 942): the_ragnarok/ummade_army#w802occ22
+- **predictable defeat** ×1 (lines 942): the_ragnarok/ummade_army#w6320occ3
+- **battle** ×1 (lines 946): the_ragnarok/ummade_army#w5483
+- **The Override** ×1 (lines 950) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ93
+- **waves** ×1 (lines 952): the_ragnarok/ummade_army#w1350
+- **professional military forces** ×1 (lines 952): the_ragnarok/ummade_army#w4475occ4
+- **fleet combat** ×1 (lines 952): the_ragnarok/ummade_army#w4249occ4
+- **population suppression** ×1 (lines 952): the_ragnarok/ummade_army#w2713occ12
+- **technological superiority** ×1 (lines 952): the_ragnarok/ummade_army#w3007
+- **debris** ×2 (lines 956, 1068): the_ragnarok/ummade_army#w124, the_ragnarok/ummade_army#w124occ2
+- **synthetic consciousness** ×1 (lines 966): the_ragnarok/ummade_army#w9318
+- **forced override** ×1 (lines 970): the_ragnarok/ummade_army#w1027occ6
+- **DO IT!** ×1 (lines 972) [all caps, emphasis]: the_ragnarok/ummade_army#w10095
+- **Seventy percent. Eighty. Ninety.** ×1 (lines 982) [emphasis]: the_ragnarok/ummade_army#w5061
+- **energy beam** ×1 (lines 984): the_ragnarok/ummade_army#w375occ7
+- **NINETY-FIVE PERCENT!** ×1 (lines 986) [all caps, emphasis]: the_ragnarok/ummade_army#w10525
+- **THAT'S NOT HUNDRED!** ×1 (lines 988) [all caps, emphasis]: the_ragnarok/ummade_army#w10274occ2
+- **CLOSE ENOUGH!** ×1 (lines 990) [all caps, emphasis]: the_ragnarok/ummade_army#w10528
+- **massive vessel** ×1 (lines 994): the_ragnarok/ummade_army#w420occ7
+- **piloting interface** ×2 (lines 1000, 1012): the_ragnarok/ummade_army#w10440occ2, the_ragnarok/ummade_army#w10440occ4
+- **mountains** ×8 (lines 1000, 1016, 1024, 1030, 1034, 1048, 1088, 1154): the_ragnarok/ummade_army#w2184, the_ragnarok/ummade_army#w2184occ2, the_ragnarok/ummade_army#w2184occ3, the_ragnarok/ummade_army#w2184occ4, the_ragnarok/ummade_army#w2184occ5, the_ragnarok/ummade_army#w2184occ6 …
+- **MOVE US!** ×1 (lines 1004) [all caps]: the_ragnarok/ummade_army#w8632
+- **Alarms** ×1 (lines 1008): the_ragnarok/ummade_army#w10537
+- **command center's viewports** ×1 (lines 1014): the_ragnarok/ummade_army#w892occ26
+- **crescent mountains** ×1 (lines 1016) [also a Codex name: location Crescent Mountains]: the_ragnarok/ummade_army#w2593
+- **noise** ×2 (lines 1016, 1056): the_ragnarok/ummade_army#w1153, the_ragnarok/ummade_army#w1153occ2
+- **vessel twenty-five miles in diameter** ×1 (lines 1024): the_ragnarok/ummade_army#w2960occ29
+- **destruction** ×3 (lines 1040, 1042, 1082): the_ragnarok/ummade_army#w553, the_ragnarok/ummade_army#w553occ2, the_ragnarok/ummade_army#w553occ3
+- **mountain peaks** ×1 (lines 1040): the_ragnarok/ummade_army#w717
+- **geological features** ×1 (lines 1040): the_ragnarok/ummade_army#w475occ4
+- **Miles of destruction** ×1 (lines 1042): the_ragnarok/ummade_army#w10543
+- **Thousands of systems** ×1 (lines 1042): the_ragnarok/ummade_army#w7148
+- **Architecture** ×1 (lines 1042) [variant of architecture]: the_ragnarok/ummade_army#w2811
+- **physics** ×1 (lines 1042): the_ragnarok/ummade_army#w2997
+- **biological functions** ×2 (lines 1046, 1074): the_ragnarok/ummade_army#w1040, the_ragnarok/ummade_army#w1040occ2
+- **Desert** ×1 (lines 1052) [variant of desert]: the_ragnarok/ummade_army#w2441
+- **sand** ×3 (lines 1052, 1054, 1068): the_ragnarok/ummade_army#w1312, the_ragnarok/ummade_army#w1312occ2, the_ragnarok/ummade_army#w1312occ3
+- **The Aftermath** ×1 (lines 1062) [capitalised mid-sentence]: the_ragnarok/ummade_army#w10occ111
+- **sensory input** ×1 (lines 1066): the_ragnarok/ummade_army#w1038
+- **Scales** ×1 (lines 1070): the_ragnarok/ummade_army#w7257
+- **Wing-mounts** ×1 (lines 1070): the_ragnarok/ummade_army#w9288
+- **capacity** ×1 (lines 1074): the_ragnarok/ummade_army#w995
+- **repair** ×1 (lines 1076): the_ragnarok/ummade_army#w1816
+- **self-healing** ×1 (lines 1076): the_ragnarok/ummade_army#w994occ3
+- **adrenaline** ×1 (lines 1080): the_ragnarok/ummade_army#w2279
+- **wreckage** ×4 (lines 1082, 1118, 1154, 1210): the_ragnarok/ummade_army#w2529, the_ragnarok/ummade_army#w2529occ3, the_ragnarok/ummade_army#w2529occ4, the_ragnarok/ummade_army#w2529occ5
+- **body** ×3 (lines 1096, 1114, 1142): the_ragnarok/ummade_army#w565, the_ragnarok/ummade_army#w565occ2, the_ragnarok/ummade_army#w565occ3
+- **impossible achievement** ×1 (lines 1098): the_ragnarok/ummade_army#w802occ27
+- **wreckage of mobile city** ×1 (lines 1102): the_ragnarok/ummade_army#w2529occ2
+- **Forward** ×1 (lines 1146): the_ragnarok/ummade_army#w10565
+- **future** ×1 (lines 1152): the_ragnarok/ummade_army#w2638
+- **Continuation** ×1 (lines 1166): the_ragnarok/ummade_army#w10568
+- **Progress** ×1 (lines 1168) [variant of progress]: the_ragnarok/ummade_army#w8517
+- **Burning** ×1 (lines 1170): the_ragnarok/ummade_army#w10569
+- **threat classification** ×1 (lines 1176): the_ragnarok/ummade_army#w788occ6
+- **choices** ×1 (lines 1182): the_ragnarok/ummade_army#w1699
+- **infections** ×2 (lines 1198): the_ragnarok/ummade_army#w10168, the_ragnarok/ummade_army#w10168occ2
+- **remissions** ×1 (lines 1200): the_ragnarok/ummade_army#w10169
+
+## Not found in the cited line (kept for review)
+
+- L19: armor
+- L23: Applicator
+- L25: Five
+- L27: Five
+- L29: Five
+- L33: army
+- L35: army
+- L37: Five
+- L39: Five
+- L41: Five
+- L45: Five
+- L47: Five
+- L53: Five
+- L55: Five
+- L57: Five
+- L59: Five
+- L63: Five
+- L65: variables
+- L67: variables
+- L71: Anunn,aki
+- L73: 
+- L135: darkness
+- L139: 
+- L161: 
+- L171: armor
+- L173: consciousness
+- L177: maintaining
+- L177: unmaking
+- L191: army
+- L191: trained
+- L195: Geralt
+- L197: Geralt
+- L197: screamed
+- L197: vocally
+- L197: mentally
+- L197: simultaneously
+- L197: sound
+- L197: desperation
+- L197: fury
+- L197: refusal
+- L197: three consciousnesses
+- L197: amplified
+- L197: rejection
+- L197: simple denial
+- L201: speaking
+- L207: cannot
+- L207: They
+- L207: existed
+- L207: They
+- L207: chose
+- L207: They
+- L207: mattered
+- L209: Xal'Zirith
+- L211: predated
+- L211: creation
+- L215: Geralt
+- L217: Geralt
+- L217: telekinetic
+- L217: imposed
+- L217: form
+- L217: formless
+- L217: created
+- L217: structure
+- L217: structure
+- L217: shouldn't
+- L217: made
+- L217: void
+- L217: recognize
+- L217: itself
+- L217: natural
+- L217: state
+- L217: absence
+- L217: requiring
+- L217: filling
+- L227: presence
+- L229: existence
+- L229: creation
+- L229: proof
+- L237: scream
+- L239: existence
+- L239: trauma
+- L239: identity
+- L259: fire
+- L259: creation
+- L259: accident
+- L259: universe
+- L259: meaning
+- L261: existence
+- L261: meaning
+- L263: existence
+- L263: creation
+- L263: accident
+- L263: universe
+- L263: meaning
+- L265: Xal'Zirith
+- L265: timeline
+- L279: memory
+- L281: recognition
+- L285: choice
+- L287: forgetting
+- L291: The Five's hands
+- L293: The Five's hands
+- L315: war
+- L315: networks
+- L315: Anunnaki
+- L319: hands
+- L327: people
+- L329: people
+- L335: war
+- L337: fire
+- L341: fire
+- L353: sun
+- L370: compound
+- L376: number
+- L394: armor
+- L404: armor
+- L406: armor
+- L426: universe
+- L442: physical world
+- L452: constellation
+- L456: compound
+- L460: compound
+- L474: grief
+- L500: memory
+- L502: witnesses
+- L520: elevation
+- L520: distance
+- L542: structures
+- L544: vessels
+- L554: military garrison
+- L558: facility
+- L566: vessels
+- L572: vessels
+- L574: vessels
+- L582: armor
+- L586: memory
+- L594: universe
+- L618: promise
+- L620: promise
+- L624: price
+- L632: memory
+- L634: memory
+- L636: memory
+- L654: fire
+- L664: 
+- L672: maps
+- L676: compound
+- L678: vessel
+- L682: vessel
+- L694: proposal
+- L700: leadership
+- L714: Geralt
+- L716: Mika
+- L718: Geralt
+- L720: Geralt
+- L722: Mika
+- L724: Geralt
+- L730: Oreck
+- L732: Oreck
+- L738: Mika
+- L740: Mika
+- L742: Mika
+- L744: Mika
+- L746: Mika
+- L750: Geralt
+- L752: 
+- L772: Dragon Mail
+- L774: the Applicator
+- L776: the Applicator
+- L780: Dragon Mail
+- L782: the Five
+- L794: Anunnaki
+- L794: equipment
+- L806: transport beam
+- L818: transport beam
+- L822: Applicator
+- L826: 
+- L836: transport beam platform
+- L836: communications
+- L838: communications equipment
+- L844: consciousness
+- L844: interfere
+- L848: Applicator
+- L850: planetary occupation
+- L850: significant military operation
+- L858: hunt
+- L860: Applicator
+- L860: alarms
+- L864: Jin
+- L872: function
+- L876: corridors
+- L876: sabotage
+- L882: patrol
+- L882: Anunnaki warriors
+- L882: weapons
+- L882: genocide
+- L888: fight
+- L892: Applicator
+- L894: Geralt
+- L910: Applicator
+- L914: door
+- L918: door
+- L918: consciousness
+- L918: boundary
+- L918: removal
+- L924: explanation
+- L930: systems
+- L932: secure perimeter
+- L936: time
+- L938: explosion
+- L944: Geralt
+- L948: 
+- L954: telekinetic force
+- L954: barriers
+- L954: compressed air
+- L954: debris
+- L954: improvised defenses
+- L954: seconds
+- L954: permanent protection
+- L956: energy weapons
+- L956: particle beams
+- L956: projectiles
+- L956: exotic effects
+- L956: atmosphere
+- L956: environment
+- L956: single mistake
+- L956: fatal
+- L958: armor
+- L958: Zaron's consciousness
+- L958: Applicator
+- L958: power systems
+- L958: Geralt
+- L958: will
+- L958: defense
+- L958: individual capability
+- L958: collaborative resistance
+- L958: overwhelming numerical advantage
+- L968: security protocols
+- L996: vessel
+- L1034: piloting interface
+- L1040: vessel
+- L1044: armor
+- L1044: Zaron
+- L1048: mountain range
+- L1056: systems
+- L1060: 
+- L1072: armor
+- L1080: consciousness
+- L1084: ship
+- L1084: twenty-five miles in diameter
+- L1088: vessel
+- L1090: death
+- L1092: Ragnarok
+- L1110: Applicator
+- L1112: Applicator
+- L1114: Applicator
+- L1116: Applicator
+- L1128: price
+- L1130: cost
+- L1132: sacrifice
+- L1136: memory
+- L1138: trauma
+- L1162: continuation
+- L1196: victories

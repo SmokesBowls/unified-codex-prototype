@@ -1,0 +1,287 @@
+---
+chapter_number: '073'
+chapter: lessons_of_inheritance/stone_and_root
+index_kind: objects
+source: book_14_lessons_of_inheritance/073_stone_and_root.md
+source_sha256: 33b7fc7bfa4131489344ab4e7acc4b7855a3d0af829f5110d3b96598f0b35473
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · lessons_of_inheritance/stone_and_root
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **crystalline corridor** ×1 (lines 4): lessons_of_inheritance/stone_and_root#w36
+- **Keen** ×36 (lines 4, 8, 14, 20, 22, 26, 32, 34, 36, 38, 42, 46, 48, 54, 58, 62, 64, 66, 70, 76, 80, 88, 96, 110, 114, 118, 120, 126, 136, 138, 142, 146, 148, 150, 156, 168) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w6613, lessons_of_inheritance/stone_and_root#w6613occ2, lessons_of_inheritance/stone_and_root#w6613occ3, lessons_of_inheritance/stone_and_root#w6613occ4, lessons_of_inheritance/stone_and_root#w6613occ5, lessons_of_inheritance/stone_and_root#w6613occ6 …
+- **Green Mika** ×26 (lines 4, 10, 12, 18, 20, 24, 30, 36, 40, 44, 52, 56, 62, 68, 78, 86, 92, 100, 108, 116, 130, 134, 140, 146, 152, 162) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w2149, lessons_of_inheritance/stone_and_root#w2149occ2, lessons_of_inheritance/stone_and_root#w2149occ3, lessons_of_inheritance/stone_and_root#w2149occ4, lessons_of_inheritance/stone_and_root#w2149occ5, lessons_of_inheritance/stone_and_root#w2149occ6 …
+- **presence** ×6 (lines 4, 26, 56, 62, 114, 144): lessons_of_inheritance/stone_and_root#w863, lessons_of_inheritance/stone_and_root#w863occ2, lessons_of_inheritance/stone_and_root#w863occ3, lessons_of_inheritance/stone_and_root#w863occ4, lessons_of_inheritance/stone_and_root#w863occ5, lessons_of_inheritance/stone_and_root#w863occ6
+- **consciousness** ×47 (lines 4, 8, 14, 20, 28, 34, 36, 40, 44, 46, 50, 54, 62, 72, 74, 80, 82, 88, 98, 100, 102, 106, 108, 110, 116, 118, 120, 122, 128, 130, 132, 136, 138, 144, 150, 152, 156, 162, 164, 166, 168, 170) [variant of Consciousness]: lessons_of_inheritance/stone_and_root#w30, lessons_of_inheritance/stone_and_root#w30occ2, lessons_of_inheritance/stone_and_root#w30occ3, lessons_of_inheritance/stone_and_root#w30occ4, lessons_of_inheritance/stone_and_root#w30occ5, lessons_of_inheritance/stone_and_root#w30occ6 …
+- **stone** ×20 (lines 4, 6, 10, 12, 14, 16, 24, 26, 28, 30, 38, 44, 52, 152, 156, 168, 174): lessons_of_inheritance/stone_and_root#w340occ2, lessons_of_inheritance/stone_and_root#w340occ3, lessons_of_inheritance/stone_and_root#w340occ4, lessons_of_inheritance/stone_and_root#w340occ5, lessons_of_inheritance/stone_and_root#w340occ6, lessons_of_inheritance/stone_and_root#w340occ7 …
+- **memory** ×5 (lines 4, 14, 16, 44, 168): lessons_of_inheritance/stone_and_root#w768, lessons_of_inheritance/stone_and_root#w768occ2, lessons_of_inheritance/stone_and_root#w768occ3, lessons_of_inheritance/stone_and_root#w768occ4, lessons_of_inheritance/stone_and_root#w768occ5
+- **earth** ×14 (lines 4, 10, 18, 20, 26, 30, 42, 84, 98, 102, 140, 150, 168) [also a Codex name: location Earth]: lessons_of_inheritance/stone_and_root#w1717, lessons_of_inheritance/stone_and_root#w1717occ2, lessons_of_inheritance/stone_and_root#w1717occ3, lessons_of_inheritance/stone_and_root#w1717occ5, lessons_of_inheritance/stone_and_root#w1717occ6, lessons_of_inheritance/stone_and_root#w1717occ7 …
+- **vast** ×9 (lines 6, 38, 46, 56, 88, 110, 118, 152, 162): lessons_of_inheritance/stone_and_root#w2181, lessons_of_inheritance/stone_and_root#w2181occ2, lessons_of_inheritance/stone_and_root#w2181occ5, lessons_of_inheritance/stone_and_root#w2181occ7, lessons_of_inheritance/stone_and_root#w2181occ8, lessons_of_inheritance/stone_and_root#w2181occ9 …
+- **cavern** ×9 (lines 6, 8, 10, 12, 16, 18, 24, 38, 56): lessons_of_inheritance/stone_and_root#w7142, lessons_of_inheritance/stone_and_root#w7142occ2, lessons_of_inheritance/stone_and_root#w7142occ3, lessons_of_inheritance/stone_and_root#w7142occ4, lessons_of_inheritance/stone_and_root#w7142occ5, lessons_of_inheritance/stone_and_root#w7142occ6 …
+- **living stone** ×5 (lines 6, 28, 38, 156, 168): lessons_of_inheritance/stone_and_root#w470, lessons_of_inheritance/stone_and_root#w470occ4, lessons_of_inheritance/stone_and_root#w470occ5, lessons_of_inheritance/stone_and_root#w470occ11, lessons_of_inheritance/stone_and_root#w470occ12
+- **geological time** ×3 (lines 6, 26, 38): lessons_of_inheritance/stone_and_root#w475, lessons_of_inheritance/stone_and_root#w475occ4, lessons_of_inheritance/stone_and_root#w475occ6
+- **time** ×8 (lines 6, 14, 26, 30, 38, 78, 144): lessons_of_inheritance/stone_and_root#w328, lessons_of_inheritance/stone_and_root#w328occ2, lessons_of_inheritance/stone_and_root#w328occ3, lessons_of_inheritance/stone_and_root#w328occ4, lessons_of_inheritance/stone_and_root#w328occ5, lessons_of_inheritance/stone_and_root#w328occ6 …
+- **water** ×3 (lines 6, 16, 114): lessons_of_inheritance/stone_and_root#w571, lessons_of_inheritance/stone_and_root#w571occ2, lessons_of_inheritance/stone_and_root#w571occ3
+- **star** ×1 (lines 6): lessons_of_inheritance/stone_and_root#w3013
+- **continents** ×5 (lines 6, 16, 42, 98, 154): lessons_of_inheritance/stone_and_root#w568, lessons_of_inheritance/stone_and_root#w568occ2, lessons_of_inheritance/stone_and_root#w568occ3, lessons_of_inheritance/stone_and_root#w568occ4, lessons_of_inheritance/stone_and_root#w568occ5
+- **galaxy** ×3 (lines 6, 156, 172): lessons_of_inheritance/stone_and_root#w5508, lessons_of_inheritance/stone_and_root#w5508occ2, lessons_of_inheritance/stone_and_root#w5508occ3
+- **chamber** ×6 (lines 8, 28, 36, 86, 140, 168): lessons_of_inheritance/stone_and_root#w2662, lessons_of_inheritance/stone_and_root#w2662occ2, lessons_of_inheritance/stone_and_root#w2662occ3, lessons_of_inheritance/stone_and_root#w2662occ4, lessons_of_inheritance/stone_and_root#w2662occ5, lessons_of_inheritance/stone_and_root#w2662occ6
+- **stalactites** ×1 (lines 8): lessons_of_inheritance/stone_and_root#w12914
+- **mineral formations** ×5 (lines 8, 38, 42, 106, 140): lessons_of_inheritance/stone_and_root#w436, lessons_of_inheritance/stone_and_root#w436occ4, lessons_of_inheritance/stone_and_root#w436occ5, lessons_of_inheritance/stone_and_root#w436occ7, lessons_of_inheritance/stone_and_root#w436occ8
+- **patterns** ×3 (lines 8, 16, 94): lessons_of_inheritance/stone_and_root#w97, lessons_of_inheritance/stone_and_root#w97occ2, lessons_of_inheritance/stone_and_root#w97occ3
+- **understood** ×6 (lines 8, 50, 66, 88, 116, 150): lessons_of_inheritance/stone_and_root#w1102, lessons_of_inheritance/stone_and_root#w1102occ2, lessons_of_inheritance/stone_and_root#w1102occ3, lessons_of_inheritance/stone_and_root#w1102occ4, lessons_of_inheritance/stone_and_root#w1102occ5, lessons_of_inheritance/stone_and_root#w1102occ6
+- **Foundation Chamber** ×4 (lines 10, 150, 156, 166) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w2805, lessons_of_inheritance/stone_and_root#w2805occ3, lessons_of_inheritance/stone_and_root#w2805occ4, lessons_of_inheritance/stone_and_root#w2805occ5
+- **bridge** ×18 (lines 10, 44, 46, 54, 86, 98, 108, 118, 128, 132, 138, 150, 154, 160, 166, 168, 170, 172): lessons_of_inheritance/stone_and_root#w283, lessons_of_inheritance/stone_and_root#w283occ2, lessons_of_inheritance/stone_and_root#w283occ3, lessons_of_inheritance/stone_and_root#w283occ5, lessons_of_inheritance/stone_and_root#w283occ6, lessons_of_inheritance/stone_and_root#w283occ7 …
+- **rock** ×5 (lines 10, 12, 16, 26, 40): lessons_of_inheritance/stone_and_root#w632, lessons_of_inheritance/stone_and_root#w632occ2, lessons_of_inheritance/stone_and_root#w632occ3, lessons_of_inheritance/stone_and_root#w632occ4, lessons_of_inheritance/stone_and_root#w632occ5
+- **response** ×3 (lines 10, 72, 94): lessons_of_inheritance/stone_and_root#w581, lessons_of_inheritance/stone_and_root#w581occ2, lessons_of_inheritance/stone_and_root#w581occ3
+- **planet** ×13 (lines 10, 44, 52, 54, 86, 96, 98, 122, 128, 152, 160, 162): lessons_of_inheritance/stone_and_root#w268, lessons_of_inheritance/stone_and_root#w268occ2, lessons_of_inheritance/stone_and_root#w268occ3, lessons_of_inheritance/stone_and_root#w268occ4, lessons_of_inheritance/stone_and_root#w268occ5, lessons_of_inheritance/stone_and_root#w268occ6 …
+- **formation** ×6 (lines 10, 14, 34, 44, 104, 120): lessons_of_inheritance/stone_and_root#w152, lessons_of_inheritance/stone_and_root#w152occ2, lessons_of_inheritance/stone_and_root#w152occ3, lessons_of_inheritance/stone_and_root#w152occ4, lessons_of_inheritance/stone_and_root#w152occ5, lessons_of_inheritance/stone_and_root#w152occ6
+- **magic** ×18 (lines 10, 18, 20, 30, 40, 60, 70, 84, 96, 98, 126, 140, 146, 150, 168): lessons_of_inheritance/stone_and_root#w288, lessons_of_inheritance/stone_and_root#w288occ2, lessons_of_inheritance/stone_and_root#w288occ3, lessons_of_inheritance/stone_and_root#w288occ4, lessons_of_inheritance/stone_and_root#w288occ5, lessons_of_inheritance/stone_and_root#w288occ6 …
+- **power** ×11 (lines 10, 22, 46, 60, 70, 88, 96, 112, 140, 148): lessons_of_inheritance/stone_and_root#w2566, lessons_of_inheritance/stone_and_root#w2566occ2, lessons_of_inheritance/stone_and_root#w2566occ3, lessons_of_inheritance/stone_and_root#w2566occ4, lessons_of_inheritance/stone_and_root#w2566occ5, lessons_of_inheritance/stone_and_root#w2566occ6 …
+- **form** ×7 (lines 12, 24, 40, 52, 100, 132, 152): lessons_of_inheritance/stone_and_root#w25, lessons_of_inheritance/stone_and_root#w25occ2, lessons_of_inheritance/stone_and_root#w25occ3, lessons_of_inheritance/stone_and_root#w25occ4, lessons_of_inheritance/stone_and_root#w25occ5, lessons_of_inheritance/stone_and_root#w25occ6 …
+- **geological ages** ×3 (lines 12, 46, 124): lessons_of_inheritance/stone_and_root#w475occ3, lessons_of_inheritance/stone_and_root#w475occ7, lessons_of_inheritance/stone_and_root#w475occ9
+- **dimensions** ×2 (lines 12, 122): lessons_of_inheritance/stone_and_root#w250, lessons_of_inheritance/stone_and_root#w250occ2
+- **palm** ×1 (lines 14): lessons_of_inheritance/stone_and_root#w2253
+- **wall** ×2 (lines 14, 62): lessons_of_inheritance/stone_and_root#w1709, lessons_of_inheritance/stone_and_root#w1709occ2
+- **information** ×8 (lines 14, 42, 44, 58, 102, 106, 108, 136) [variant of Information]: lessons_of_inheritance/stone_and_root#w1799, lessons_of_inheritance/stone_and_root#w1799occ2, lessons_of_inheritance/stone_and_root#w1799occ3, lessons_of_inheritance/stone_and_root#w1799occ4, lessons_of_inheritance/stone_and_root#w1799occ5, lessons_of_inheritance/stone_and_root#w1799occ6 …
+- **crystal** ×6 (lines 14, 128, 130, 132, 152, 166): lessons_of_inheritance/stone_and_root#w1113, lessons_of_inheritance/stone_and_root#w1113occ3, lessons_of_inheritance/stone_and_root#w1113occ4, lessons_of_inheritance/stone_and_root#w1113occ5, lessons_of_inheritance/stone_and_root#w1113occ6, lessons_of_inheritance/stone_and_root#w1113occ7
+- **ocean floor** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w1255
+- **creatures** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w1436
+- **seas** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w14389
+- **tectonic plates** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w431
+- **chemistry** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w18390
+- **minerals** ×1 (lines 16): lessons_of_inheritance/stone_and_root#w472
+- **worlds** ×9 (lines 18, 44, 86, 142, 148, 150, 154, 164, 170): lessons_of_inheritance/stone_and_root#w3155, lessons_of_inheritance/stone_and_root#w3155occ2, lessons_of_inheritance/stone_and_root#w3155occ3, lessons_of_inheritance/stone_and_root#w3155occ4, lessons_of_inheritance/stone_and_root#w3155occ5, lessons_of_inheritance/stone_and_root#w3155occ6 …
+- **flowstone formations** ×2 (lines 18, 86): lessons_of_inheritance/stone_and_root#w18391, lessons_of_inheritance/stone_and_root#w18391occ2
+- **revelation** ×3 (lines 20, 42, 46): lessons_of_inheritance/stone_and_root#w1250, lessons_of_inheritance/stone_and_root#w1250occ2, lessons_of_inheritance/stone_and_root#w1250occ3
+- **training** ×9 (lines 20, 22, 32, 112, 116, 144, 150, 158, 166): lessons_of_inheritance/stone_and_root#w3387, lessons_of_inheritance/stone_and_root#w3387occ2, lessons_of_inheritance/stone_and_root#w3387occ3, lessons_of_inheritance/stone_and_root#w3387occ4, lessons_of_inheritance/stone_and_root#w3387occ5, lessons_of_inheritance/stone_and_root#w3387occ6 …
+- **earth magic** ×5 (lines 20, 60, 96, 126, 146): lessons_of_inheritance/stone_and_root#w1717occ4, lessons_of_inheritance/stone_and_root#w1717occ10, lessons_of_inheritance/stone_and_root#w1717occ13, lessons_of_inheritance/stone_and_root#w1717occ16, lessons_of_inheritance/stone_and_root#w1717occ18
+- **directed** ×4 (lines 20, 60, 74, 94): lessons_of_inheritance/stone_and_root#w2736, lessons_of_inheritance/stone_and_root#w2736occ2, lessons_of_inheritance/stone_and_root#w2736occ3, lessons_of_inheritance/stone_and_root#w2736occ4
+- **Five Mikas** ×1 (lines 22) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w2023
+- **cosmic teacher** ×1 (lines 22): lessons_of_inheritance/stone_and_root#w58
+- **control** ×2 (lines 22, 112): lessons_of_inheritance/stone_and_root#w687, lessons_of_inheritance/stone_and_root#w687occ2
+- **meditative posture** ×1 (lines 24): lessons_of_inheritance/stone_and_root#w18379
+- **network** ×41 (lines 24, 42, 44, 52, 56, 58, 62, 64, 66, 68, 72, 74, 76, 88, 90, 94, 96, 98, 100, 102, 110, 116, 118, 124, 128, 130, 132, 136, 142, 144, 148, 152, 154, 160, 162, 166, 170): lessons_of_inheritance/stone_and_root#w2800, lessons_of_inheritance/stone_and_root#w2800occ2, lessons_of_inheritance/stone_and_root#w2800occ3, lessons_of_inheritance/stone_and_root#w2800occ5, lessons_of_inheritance/stone_and_root#w2800occ6, lessons_of_inheritance/stone_and_root#w2800occ7 …
+- **cavern floor** ×1 (lines 26): lessons_of_inheritance/stone_and_root#w7142occ8
+- **Her heartbeat** ×2 (lines 28, 34): lessons_of_inheritance/stone_and_root#w74, lessons_of_inheritance/stone_and_root#w74occ4
+- **heartbeat** ×3 (lines 28, 34, 152): lessons_of_inheritance/stone_and_root#w1450, lessons_of_inheritance/stone_and_root#w1450occ2, lessons_of_inheritance/stone_and_root#w1450occ3
+- **thoughts** ×2 (lines 28, 34): lessons_of_inheritance/stone_and_root#w110, lessons_of_inheritance/stone_and_root#w110occ2
+- **idea** ×2 (lines 28, 34): lessons_of_inheritance/stone_and_root#w10391, lessons_of_inheritance/stone_and_root#w10391occ2
+- **magical training** ×2 (lines 32, 112): lessons_of_inheritance/stone_and_root#w374, lessons_of_inheritance/stone_and_root#w374occ3
+- **Viên** ×5 (lines 32, 144, 146, 148, 170) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w5454, lessons_of_inheritance/stone_and_root#w5454occ2, lessons_of_inheritance/stone_and_root#w5454occ3, lessons_of_inheritance/stone_and_root#w5454occ4, lessons_of_inheritance/stone_and_root#w5454occ5
+- **flow** ×4 (lines 32, 92, 108, 144): lessons_of_inheritance/stone_and_root#w287, lessons_of_inheritance/stone_and_root#w287occ2, lessons_of_inheritance/stone_and_root#w287occ3, lessons_of_inheritance/stone_and_root#w287occ4
+- **temporal currents** ×1 (lines 32): lessons_of_inheritance/stone_and_root#w133
+- **Her breathing** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w74occ3
+- **each inhalation** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w198occ2
+- **each exhalation** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w198occ3
+- **magma** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w4489
+- **earth's crust** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w1717occ8
+- **crystal formation** ×1 (lines 34): lessons_of_inheritance/stone_and_root#w1113occ2
+- **geological patience** ×2 (lines 34, 156): lessons_of_inheritance/stone_and_root#w475occ5, lessons_of_inheritance/stone_and_root#w475occ10
+- **deep rhythms** ×1 (lines 36): lessons_of_inheritance/stone_and_root#w494occ5
+- **immediate cavern** ×1 (lines 38): lessons_of_inheritance/stone_and_root#w888
+- **slow breath of living stone** ×1 (lines 38): lessons_of_inheritance/stone_and_root#w473occ5
+- **patient growth of mineral formations** ×1 (lines 38): lessons_of_inheritance/stone_and_root#w145occ4
+- **growth** ×3 (lines 38, 68, 74): lessons_of_inheritance/stone_and_root#w1997, lessons_of_inheritance/stone_and_root#w1997occ2, lessons_of_inheritance/stone_and_root#w1997occ3
+- **ancient intelligence** ×1 (lines 38): lessons_of_inheritance/stone_and_root#w821
+- **surface** ×8 (lines 38, 42, 44, 46, 86, 120, 160, 166): lessons_of_inheritance/stone_and_root#w398, lessons_of_inheritance/stone_and_root#w398occ3, lessons_of_inheritance/stone_and_root#w398occ4, lessons_of_inheritance/stone_and_root#w398occ5, lessons_of_inheritance/stone_and_root#w398occ7, lessons_of_inheritance/stone_and_root#w398occ8 …
+- **awareness** ×30 (lines 38, 42, 46, 48, 54, 58, 72, 76, 84, 98, 100, 104, 106, 108, 110, 114, 116, 120, 126, 128, 132, 136, 138, 142, 150, 152, 162, 166, 170): lessons_of_inheritance/stone_and_root#w83, lessons_of_inheritance/stone_and_root#w83occ2, lessons_of_inheritance/stone_and_root#w83occ3, lessons_of_inheritance/stone_and_root#w83occ4, lessons_of_inheritance/stone_and_root#w83occ5, lessons_of_inheritance/stone_and_root#w83occ6 …
+- **interconnected** ×1 (lines 38): lessons_of_inheritance/stone_and_root#w2799
+- **Planetary Network** ×1 (lines 40) [capitalised mid-sentence, variant of planetary network]: lessons_of_inheritance/stone_and_root#w3001
+- **surface magic** ×1 (lines 40): lessons_of_inheritance/stone_and_root#w398occ2
+- **soil** ×2 (lines 40, 44): lessons_of_inheritance/stone_and_root#w1254, lessons_of_inheritance/stone_and_root#w1254occ2
+- **shaping rock** ×1 (lines 40): lessons_of_inheritance/stone_and_root#w2002
+- **living consciousness** ×1 (lines 40): lessons_of_inheritance/stone_and_root#w470occ6
+- **flower** ×1 (lines 42): lessons_of_inheritance/stone_and_root#w8254
+- **root systems** ×3 (lines 42, 58, 72): lessons_of_inheritance/stone_and_root#w2648occ3, lessons_of_inheritance/stone_and_root#w2648occ6, lessons_of_inheritance/stone_and_root#w2648occ7
+- **systems** ×7 (lines 42, 50, 54, 58, 72, 74, 142): lessons_of_inheritance/stone_and_root#w2649, lessons_of_inheritance/stone_and_root#w2649occ2, lessons_of_inheritance/stone_and_root#w2649occ3, lessons_of_inheritance/stone_and_root#w2649occ4, lessons_of_inheritance/stone_and_root#w2649occ5, lessons_of_inheritance/stone_and_root#w2649occ6 …
+- **oceans** ×2 (lines 42, 120): lessons_of_inheritance/stone_and_root#w423, lessons_of_inheritance/stone_and_root#w423occ2
+- **mycorrhizal connections** ×1 (lines 42): lessons_of_inheritance/stone_and_root#w18394
+- **connections** ×13 (lines 42, 48, 58, 64, 78, 94, 126, 132, 142, 148, 156, 164): lessons_of_inheritance/stone_and_root#w7968, lessons_of_inheritance/stone_and_root#w7968occ2, lessons_of_inheritance/stone_and_root#w7968occ3, lessons_of_inheritance/stone_and_root#w7968occ4, lessons_of_inheritance/stone_and_root#w7968occ5, lessons_of_inheritance/stone_and_root#w7968occ6 …
+- **forests** ×3 (lines 42, 54, 136): lessons_of_inheritance/stone_and_root#w2401, lessons_of_inheritance/stone_and_root#w2401occ2, lessons_of_inheritance/stone_and_root#w2401occ3
+- **mountain ranges** ×2 (lines 42, 156): lessons_of_inheritance/stone_and_root#w717, lessons_of_inheritance/stone_and_root#w717occ2
+- **crystalline structures** ×1 (lines 42): lessons_of_inheritance/stone_and_root#w36occ2
+- **vast distances** ×2 (lines 42, 44): lessons_of_inheritance/stone_and_root#w2181occ3, lessons_of_inheritance/stone_and_root#w2181occ4
+- **distances** ×5 (lines 42, 44, 88, 102, 126): lessons_of_inheritance/stone_and_root#w1965, lessons_of_inheritance/stone_and_root#w1965occ2, lessons_of_inheritance/stone_and_root#w1965occ3, lessons_of_inheritance/stone_and_root#w1965occ4, lessons_of_inheritance/stone_and_root#w1965occ5
+- **growing thing** ×3 (lines 42, 104): lessons_of_inheritance/stone_and_root#w1032occ3, lessons_of_inheritance/stone_and_root#w1032occ4, lessons_of_inheritance/stone_and_root#w1032occ6
+- **other growing thing** ×1 (lines 42): lessons_of_inheritance/stone_and_root#w199occ2
+- **pathways** ×5 (lines 42, 52, 74, 100, 132): lessons_of_inheritance/stone_and_root#w122, lessons_of_inheritance/stone_and_root#w122occ2, lessons_of_inheritance/stone_and_root#w122occ3, lessons_of_inheritance/stone_and_root#w122occ4, lessons_of_inheritance/stone_and_root#w122occ5
+- **technological networks** ×1 (lines 42): lessons_of_inheritance/stone_and_root#w3007
+- **grain of soil** ×1 (lines 44): lessons_of_inheritance/stone_and_root#w1337occ2
+- **planetary network** ×13 (lines 44, 56, 98, 116, 128, 130, 132, 142, 144, 148, 152, 160, 166) [variant of Planetary Network]: lessons_of_inheritance/stone_and_root#w103, lessons_of_inheritance/stone_and_root#w103occ5, lessons_of_inheritance/stone_and_root#w103occ9, lessons_of_inheritance/stone_and_root#w103occ14, lessons_of_inheritance/stone_and_root#w103occ15, lessons_of_inheritance/stone_and_root#w103occ16 …
+- **root system** ×2 (lines 44, 90): lessons_of_inheritance/stone_and_root#w2648occ4, lessons_of_inheritance/stone_and_root#w2648occ8
+- **weight** ×7 (lines 46, 54, 78, 82, 124, 138, 156): lessons_of_inheritance/stone_and_root#w343, lessons_of_inheritance/stone_and_root#w343occ2, lessons_of_inheritance/stone_and_root#w343occ3, lessons_of_inheritance/stone_and_root#w343occ4, lessons_of_inheritance/stone_and_root#w343occ5, lessons_of_inheritance/stone_and_root#w343occ6 …
+- **sediment** ×1 (lines 46): lessons_of_inheritance/stone_and_root#w2091
+- **magical power** ×1 (lines 46): lessons_of_inheritance/stone_and_root#w374occ2
+- **cosmic order** ×3 (lines 46, 50, 162): lessons_of_inheritance/stone_and_root#w58occ2, lessons_of_inheritance/stone_and_root#w58occ3, lessons_of_inheritance/stone_and_root#w58occ15
+- **translator** ×5 (lines 46, 52, 70, 138, 156): lessons_of_inheritance/stone_and_root#w1460, lessons_of_inheritance/stone_and_root#w1460occ2, lessons_of_inheritance/stone_and_root#w1460occ3, lessons_of_inheritance/stone_and_root#w1460occ4, lessons_of_inheritance/stone_and_root#w1460occ5
+- **planetary consciousness** ×12 (lines 46, 50, 54, 74, 80, 82, 100, 106, 132, 138, 150, 170): lessons_of_inheritance/stone_and_root#w103occ2, lessons_of_inheritance/stone_and_root#w103occ3, lessons_of_inheritance/stone_and_root#w103occ4, lessons_of_inheritance/stone_and_root#w103occ6, lessons_of_inheritance/stone_and_root#w103occ7, lessons_of_inheritance/stone_and_root#w103occ8 …
+- **individual awareness** ×13 (lines 46, 98, 100, 106, 110, 116, 128, 132, 138, 150, 152, 166, 170): lessons_of_inheritance/stone_and_root#w1336occ2, lessons_of_inheritance/stone_and_root#w1336occ5, lessons_of_inheritance/stone_and_root#w1336occ6, lessons_of_inheritance/stone_and_root#w1336occ7, lessons_of_inheritance/stone_and_root#w1336occ9, lessons_of_inheritance/stone_and_root#w1336occ11 …
+- **Consciousness** ×1 (lines 48) [variant of consciousness]: lessons_of_inheritance/stone_and_root#w596
+- **network connections** ×1 (lines 48): lessons_of_inheritance/stone_and_root#w2800occ4
+- **single mind** ×1 (lines 50): lessons_of_inheritance/stone_and_root#w1201
+- **vast collective intelligence** ×1 (lines 50): lessons_of_inheritance/stone_and_root#w2181occ6
+- **interaction** ×2 (lines 50, 120): lessons_of_inheritance/stone_and_root#w1048, lessons_of_inheritance/stone_and_root#w1048occ2
+- **countless smaller systems** ×1 (lines 50): lessons_of_inheritance/stone_and_root#w852
+- **forest** ×2 (lines 50, 78): lessons_of_inheritance/stone_and_root#w1413, lessons_of_inheritance/stone_and_root#w1413occ2
+- **root networks** ×4 (lines 50, 98, 126, 162): lessons_of_inheritance/stone_and_root#w2648occ5, lessons_of_inheritance/stone_and_root#w2648occ9, lessons_of_inheritance/stone_and_root#w2648occ10, lessons_of_inheritance/stone_and_root#w2648occ12
+- **chemical signals** ×3 (lines 50, 88, 106) [variant of Chemical signals]: lessons_of_inheritance/stone_and_root#w1925, lessons_of_inheritance/stone_and_root#w1925occ2, lessons_of_inheritance/stone_and_root#w1925occ3
+- **ecosystem** ×3 (lines 50, 100, 132): lessons_of_inheritance/stone_and_root#w5668, lessons_of_inheritance/stone_and_root#w5668occ2, lessons_of_inheritance/stone_and_root#w5668occ3
+- **nutrients** ×1 (lines 50): lessons_of_inheritance/stone_and_root#w18397
+- **energy** ×2 (lines 50, 60): lessons_of_inheritance/stone_and_root#w375, lessons_of_inheritance/stone_and_root#w375occ2
+- **continent** ×1 (lines 50): lessons_of_inheritance/stone_and_root#w3498
+- **tectonic forces** ×2 (lines 50, 156): lessons_of_inheritance/stone_and_root#w431occ2, lessons_of_inheritance/stone_and_root#w431occ3
+- **three thousand years** ×1 (lines 52): lessons_of_inheritance/stone_and_root#w696
+- **bridge-builder** ×1 (lines 52): lessons_of_inheritance/stone_and_root#w283occ4
+- **Anunnaki corruption** ×1 (lines 52): lessons_of_inheritance/stone_and_root#w2976
+- **corruption** ×8 (lines 52, 56, 58, 60, 72, 78, 88, 94): lessons_of_inheritance/stone_and_root#w5265, lessons_of_inheritance/stone_and_root#w5265occ2, lessons_of_inheritance/stone_and_root#w5265occ3, lessons_of_inheritance/stone_and_root#w5265occ4, lessons_of_inheritance/stone_and_root#w5265occ5, lessons_of_inheritance/stone_and_root#w5265occ6 …
+- **surface dwellers** ×1 (lines 52): lessons_of_inheritance/stone_and_root#w398occ6
+- **health** ×3 (lines 52, 60, 82): lessons_of_inheritance/stone_and_root#w17203, lessons_of_inheritance/stone_and_root#w17203occ2, lessons_of_inheritance/stone_and_root#w17203occ3
+- **isolation** ×5 (lines 54, 140, 148, 164, 170): lessons_of_inheritance/stone_and_root#w4161, lessons_of_inheritance/stone_and_root#w4161occ2, lessons_of_inheritance/stone_and_root#w4161occ3, lessons_of_inheritance/stone_and_root#w4161occ4, lessons_of_inheritance/stone_and_root#w4161occ5
+- **industrial civilization** ×1 (lines 54): lessons_of_inheritance/stone_and_root#w15678
+- **waters** ×1 (lines 54): lessons_of_inheritance/stone_and_root#w2741
+- **human understanding** ×3 (lines 54, 114, 122): lessons_of_inheritance/stone_and_root#w5447occ6, lessons_of_inheritance/stone_and_root#w5447occ8, lessons_of_inheritance/stone_and_root#w5447occ9
+- **understanding** ×7 (lines 54, 86, 98, 112, 114, 122, 168): lessons_of_inheritance/stone_and_root#w638, lessons_of_inheritance/stone_and_root#w638occ2, lessons_of_inheritance/stone_and_root#w638occ3, lessons_of_inheritance/stone_and_root#w638occ4, lessons_of_inheritance/stone_and_root#w638occ5, lessons_of_inheritance/stone_and_root#w638occ6 …
+- **warnings** ×1 (lines 54): lessons_of_inheritance/stone_and_root#w7716
+- **first test** ×1 (lines 56): lessons_of_inheritance/stone_and_root#w70occ5
+- **single source** ×1 (lines 56): lessons_of_inheritance/stone_and_root#w1201occ2
+- **interconnected lives** ×1 (lines 56): lessons_of_inheritance/stone_and_root#w2799occ2
+- **region of blight** ×1 (lines 58): lessons_of_inheritance/stone_and_root#w3072
+- **blight** ×3 (lines 58, 60, 74): lessons_of_inheritance/stone_and_root#w14101, lessons_of_inheritance/stone_and_root#w14101occ2, lessons_of_inheritance/stone_and_root#w14101occ3
+- **cancer** ×1 (lines 58): lessons_of_inheritance/stone_and_root#w15410
+- **healthy tissue** ×1 (lines 58): lessons_of_inheritance/stone_and_root#w3416
+- **trees** ×6 (lines 58, 64, 78, 80, 106, 122) [variant of Trees]: lessons_of_inheritance/stone_and_root#w1714, lessons_of_inheritance/stone_and_root#w1714occ2, lessons_of_inheritance/stone_and_root#w1714occ3, lessons_of_inheritance/stone_and_root#w1714occ4, lessons_of_inheritance/stone_and_root#w1714occ5, lessons_of_inheritance/stone_and_root#w1714occ6
+- **resources** ×1 (lines 58): lessons_of_inheritance/stone_and_root#w3222
+- **instinct** ×2 (lines 60, 80): lessons_of_inheritance/stone_and_root#w636, lessons_of_inheritance/stone_and_root#w636occ2
+- **destroy** ×1 (lines 60): lessons_of_inheritance/stone_and_root#w2835
+- **source of corruption** ×1 (lines 60): lessons_of_inheritance/stone_and_root#w1477occ2
+- **surgical strike** ×1 (lines 60): lessons_of_inheritance/stone_and_root#w4032
+- **threat** ×3 (lines 60, 90, 170): lessons_of_inheritance/stone_and_root#w788, lessons_of_inheritance/stone_and_root#w788occ2, lessons_of_inheritance/stone_and_root#w788occ3
+- **network's health** ×1 (lines 60): lessons_of_inheritance/stone_and_root#w2800occ9
+- **Partnership** ×2 (lines 62, 84): lessons_of_inheritance/stone_and_root#w1483, lessons_of_inheritance/stone_and_root#w1483occ2
+- **intervention** ×3 (lines 64, 90, 96): lessons_of_inheritance/stone_and_root#w944, lessons_of_inheritance/stone_and_root#w944occ2, lessons_of_inheritance/stone_and_root#w944occ3
+- **tools** ×1 (lines 66): lessons_of_inheritance/stone_and_root#w2862
+- **communication** ×6 (lines 70, 72, 88, 102, 110, 118): lessons_of_inheritance/stone_and_root#w996, lessons_of_inheritance/stone_and_root#w996occ2, lessons_of_inheritance/stone_and_root#w996occ3, lessons_of_inheritance/stone_and_root#w996occ4, lessons_of_inheritance/stone_and_root#w996occ5, lessons_of_inheritance/stone_and_root#w996occ6
+- **Chemical signals** ×2 (lines 74, 94) [variant of chemical signals]: lessons_of_inheritance/stone_and_root#w18403, lessons_of_inheritance/stone_and_root#w18403occ2
+- **regions** ×3 (lines 74, 90, 92): lessons_of_inheritance/stone_and_root#w459, lessons_of_inheritance/stone_and_root#w459occ2, lessons_of_inheritance/stone_and_root#w459occ3
+- **bacteria** ×1 (lines 74): lessons_of_inheritance/stone_and_root#w18405
+- **fungi** ×1 (lines 74): lessons_of_inheritance/stone_and_root#w7376
+- **healing** ×5 (lines 76, 88, 92, 172): lessons_of_inheritance/stone_and_root#w417, lessons_of_inheritance/stone_and_root#w417occ2, lessons_of_inheritance/stone_and_root#w417occ3, lessons_of_inheritance/stone_and_root#w417occ4, lessons_of_inheritance/stone_and_root#w417occ5
+- **Trees** ×1 (lines 76) [variant of trees]: lessons_of_inheritance/stone_and_root#w1858
+- **life** ×4 (lines 78, 120, 122): lessons_of_inheritance/stone_and_root#w452, lessons_of_inheritance/stone_and_root#w452occ2, lessons_of_inheritance/stone_and_root#w452occ3, lessons_of_inheritance/stone_and_root#w452occ4
+- **damaged ones** ×1 (lines 78): lessons_of_inheritance/stone_and_root#w4366
+- **connection** ×11 (lines 80, 98, 102, 128, 130, 140, 148, 152, 160, 166, 170): lessons_of_inheritance/stone_and_root#w302, lessons_of_inheritance/stone_and_root#w302occ2, lessons_of_inheritance/stone_and_root#w302occ3, lessons_of_inheritance/stone_and_root#w302occ4, lessons_of_inheritance/stone_and_root#w302occ5, lessons_of_inheritance/stone_and_root#w302occ6 …
+- **individual trees** ×1 (lines 80): lessons_of_inheritance/stone_and_root#w1336occ3
+- **cells** ×1 (lines 80): lessons_of_inheritance/stone_and_root#w4572
+- **organism** ×1 (lines 80): lessons_of_inheritance/stone_and_root#w5908
+- **choice** ×2 (lines 82, 124): lessons_of_inheritance/stone_and_root#w294, lessons_of_inheritance/stone_and_root#w294occ2
+- **conduit** ×2 (lines 88, 110): lessons_of_inheritance/stone_and_root#w1458, lessons_of_inheritance/stone_and_root#w1458occ2
+- **parts of the system** ×1 (lines 88): lessons_of_inheritance/stone_and_root#w5918
+- **responses** ×4 (lines 88, 102, 110, 160): lessons_of_inheritance/stone_and_root#w4153, lessons_of_inheritance/stone_and_root#w4153occ2, lessons_of_inheritance/stone_and_root#w4153occ3, lessons_of_inheritance/stone_and_root#w4153occ4
+- **forms** ×4 (lines 88, 138, 156, 168): lessons_of_inheritance/stone_and_root#w456, lessons_of_inheritance/stone_and_root#w456occ2, lessons_of_inheritance/stone_and_root#w456occ3, lessons_of_inheritance/stone_and_root#w456occ4
+- **acted upon** ×1 (lines 88): lessons_of_inheritance/stone_and_root#w12269
+- **bacterial community** ×1 (lines 90): lessons_of_inheritance/stone_and_root#w18407
+- **balance** ×2 (lines 90, 108): lessons_of_inheritance/stone_and_root#w178, lessons_of_inheritance/stone_and_root#w178occ2
+- **everything** ×3 (lines 90, 104, 108): lessons_of_inheritance/stone_and_root#w649, lessons_of_inheritance/stone_and_root#w649occ2, lessons_of_inheritance/stone_and_root#w649occ3
+- **organisms** ×2 (lines 94, 120): lessons_of_inheritance/stone_and_root#w13445, lessons_of_inheritance/stone_and_root#w13445occ2
+- **growth patterns** ×1 (lines 94): lessons_of_inheritance/stone_and_root#w1997occ4
+- **translation** ×1 (lines 96): lessons_of_inheritance/stone_and_root#w2301
+- **coordination** ×1 (lines 96): lessons_of_inheritance/stone_and_root#w1551
+- **living bridge** ×3 (lines 98, 138, 168) [variant of Living Bridge]: lessons_of_inheritance/stone_and_root#w470occ7, lessons_of_inheritance/stone_and_root#w470occ10, lessons_of_inheritance/stone_and_root#w470occ13
+- **planetary intelligence** ×2 (lines 98, 102): lessons_of_inheritance/stone_and_root#w103occ10, lessons_of_inheritance/stone_and_root#w103occ12
+- **ancient texts** ×1 (lines 100): lessons_of_inheritance/stone_and_root#w821occ2
+- **Living Bridge** ×2 (lines 100, 156) [capitalised mid-sentence, variant of living bridge]: lessons_of_inheritance/stone_and_root#w2849, lessons_of_inheritance/stone_and_root#w2849occ2
+- **visitor** ×1 (lines 102): lessons_of_inheritance/stone_and_root#w6690
+- **structure** ×4 (lines 102, 128, 130, 132): lessons_of_inheritance/stone_and_root#w1594, lessons_of_inheritance/stone_and_root#w1594occ2, lessons_of_inheritance/stone_and_root#w1594occ3, lessons_of_inheritance/stone_and_root#w1594occ4
+- **globe** ×2 (lines 102, 136): lessons_of_inheritance/stone_and_root#w17437, lessons_of_inheritance/stone_and_root#w17437occ2
+- **bacterial communities** ×1 (lines 106): lessons_of_inheritance/stone_and_root#w18407occ2
+- **genetic material** ×1 (lines 106): lessons_of_inheritance/stone_and_root#w3014
+- **pressure gradients** ×1 (lines 106): lessons_of_inheritance/stone_and_root#w527occ2
+- **individual identity** ×1 (lines 108): lessons_of_inheritance/stone_and_root#w1336occ8
+- **collective awareness** ×1 (lines 108): lessons_of_inheritance/stone_and_root#w405occ2
+- **Information** ×1 (lines 110) [variant of information]: lessons_of_inheritance/stone_and_root#w8276
+- **learning process** ×1 (lines 112): lessons_of_inheritance/stone_and_root#w1581
+- **conscious individual** ×1 (lines 112): lessons_of_inheritance/stone_and_root#w2317occ2
+- **First Tree** ×7 (lines 116, 118, 120, 122, 124, 162) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w1678, lessons_of_inheritance/stone_and_root#w1678occ2, lessons_of_inheritance/stone_and_root#w1678occ3, lessons_of_inheritance/stone_and_root#w1678occ4, lessons_of_inheritance/stone_and_root#w1678occ5, lessons_of_inheritance/stone_and_root#w1678occ6 …
+- **foundation** ×6 (lines 116, 140, 144, 154, 168, 172): lessons_of_inheritance/stone_and_root#w1992, lessons_of_inheritance/stone_and_root#w1992occ2, lessons_of_inheritance/stone_and_root#w1992occ3, lessons_of_inheritance/stone_and_root#w1992occ4, lessons_of_inheritance/stone_and_root#w1992occ5, lessons_of_inheritance/stone_and_root#w1992occ6
+- **planet's biography** ×1 (lines 120): lessons_of_inheritance/stone_and_root#w268occ9
+- **roots** ×1 (lines 122): lessons_of_inheritance/stone_and_root#w7780
+- **fundamental structures** ×1 (lines 122): lessons_of_inheritance/stone_and_root#w755occ6
+- **Honor** ×1 (lines 124): lessons_of_inheritance/stone_and_root#w5556
+- **service** ×3 (lines 124, 168, 170): lessons_of_inheritance/stone_and_root#w6445, lessons_of_inheritance/stone_and_root#w6445occ2, lessons_of_inheritance/stone_and_root#w6445occ3
+- **ancient wisdom** ×2 (lines 124, 168): lessons_of_inheritance/stone_and_root#w821occ4, lessons_of_inheritance/stone_and_root#w821occ5
+- **focusing crystal** ×3 (lines 128, 130, 152): lessons_of_inheritance/stone_and_root#w5123, lessons_of_inheritance/stone_and_root#w5123occ2, lessons_of_inheritance/stone_and_root#w5123occ3
+- **faceted surfaces** ×1 (lines 132): lessons_of_inheritance/stone_and_root#w15510
+- **cosmic conflict** ×3 (lines 138, 160, 164): lessons_of_inheritance/stone_and_root#w58occ5, lessons_of_inheritance/stone_and_root#w58occ14, lessons_of_inheritance/stone_and_root#w58occ16
+- **challenges** ×6 (lines 140, 142, 154, 160, 162, 168): lessons_of_inheritance/stone_and_root#w6193, lessons_of_inheritance/stone_and_root#w6193occ2, lessons_of_inheritance/stone_and_root#w6193occ3, lessons_of_inheritance/stone_and_root#w6193occ4, lessons_of_inheritance/stone_and_root#w6193occ5, lessons_of_inheritance/stone_and_root#w6193occ6
+- **cosmic system** ×2 (lines 142, 150): lessons_of_inheritance/stone_and_root#w58occ7, lessons_of_inheritance/stone_and_root#w58occ11
+- **star systems** ×1 (lines 142): lessons_of_inheritance/stone_and_root#w3013occ2
+- **Anunnaki** ×2 (lines 142, 148) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: lessons_of_inheritance/stone_and_root#w2976occ2, lessons_of_inheritance/stone_and_root#w2976occ3
+- **planets** ×1 (lines 142): lessons_of_inheritance/stone_and_root#w7898
+- **cosmic community** ×4 (lines 142, 148, 150, 170): lessons_of_inheritance/stone_and_root#w58occ8, lessons_of_inheritance/stone_and_root#w58occ10, lessons_of_inheritance/stone_and_root#w58occ12, lessons_of_inheritance/stone_and_root#w58occ19
+- **temporal abilities** ×1 (lines 146): lessons_of_inheritance/stone_and_root#w133occ2
+- **queen** ×1 (lines 146): lessons_of_inheritance/stone_and_root#w16264
+- **guardian** ×2 (lines 146, 156): lessons_of_inheritance/stone_and_root#w9114, lessons_of_inheritance/stone_and_root#w9114occ2
+- **Moon Kingdom** ×2 (lines 150, 170) [capitalised mid-sentence]: lessons_of_inheritance/stone_and_root#w16116, lessons_of_inheritance/stone_and_root#w16116occ2
+- **isolated worlds** ×2 (lines 150, 170): lessons_of_inheritance/stone_and_root#w2157occ2, lessons_of_inheritance/stone_and_root#w2157occ3
+- **cosmic conflicts** ×1 (lines 154): lessons_of_inheritance/stone_and_root#w58occ13
+- **conflicts** ×2 (lines 154, 160): lessons_of_inheritance/stone_and_root#w2637, lessons_of_inheritance/stone_and_root#w2637occ2
+- **bridge between worlds** ×1 (lines 164): lessons_of_inheritance/stone_and_root#w283occ16
+- **translator between consciousness and creation** ×1 (lines 164): lessons_of_inheritance/stone_and_root#w1460occ6
+- **guardian of connections** ×1 (lines 164): lessons_of_inheritance/stone_and_root#w9114occ3
+- **cosmic responsibilities** ×1 (lines 166): lessons_of_inheritance/stone_and_root#w58occ17
+- **individual magic user** ×1 (lines 168): lessons_of_inheritance/stone_and_root#w1336occ19
+- **complementary abilities** ×1 (lines 170): lessons_of_inheritance/stone_and_root#w2220occ2
+- **Anunnaki threat** ×1 (lines 170): lessons_of_inheritance/stone_and_root#w2976occ4
+- **cosmic network** ×1 (lines 170): lessons_of_inheritance/stone_and_root#w58occ20
+
+## Not found in the cited line (kept for review)
+
+- L38: expanded consciousness
+- L50: human understood consciousness
+- L54: surface dwellers
+- L62: restraint
+- L62: connections
+- L62: dying
+- L62: trees
+- L62: lifelines
+- L62: connections
+- L63: fibers
+- L63: being
+- L63: action
+- L63: decisive intervention
+- L63: suffering
+- L63: perceive
+- L63: clearly
+- L68: ledger | ?
+- L76: connections
+- L80: connections
+- L90: trees
+- L90: root systems
+- L110: processing
+- L110: translation
+- L110: coordination
+- L132: focusing crystal
+- L132: ecosystems
+- L136: Green Mika
+- L138: planetary network
+- L138: cosmic community
+- L146: planetary network
+- L146: cosmic truth
+- L148: cosmic conflicts
+- L150: planetary network
+- L154: planetary network
+- L156: planetary network
+- L156: First Tree
+- L156: Green Mika
+- L158: planetary network
+- L162: planetary network
+- L164: planetary network
+- L168: Foundation Chamber

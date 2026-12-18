@@ -1,0 +1,440 @@
+---
+chapter_number: '039'
+chapter: light_resonance_and_the_function/jungle_fever
+index_kind: objects
+source: book_07_light_resonance_and_the_function/039_jungle_fever.md
+source_sha256: 598c56d2222ca9e8f001b2bfacfd15f20db4162d561bc754c465f89426e1cd7a
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · light_resonance_and_the_function/jungle_fever
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **---** ×7 (lines 4, 11, 34, 53, 62, 150, 219) [?]: light_resonance_and_the_function/jungle_fever#p189occ2, light_resonance_and_the_function/jungle_fever#p189occ8, light_resonance_and_the_function/jungle_fever#p189occ22, light_resonance_and_the_function/jungle_fever#p189occ34, light_resonance_and_the_function/jungle_fever#p189occ38, light_resonance_and_the_function/jungle_fever#p189occ59 …
+- **at** ×20 (lines 4, 5, 7, 28, 37, 45, 54, 65, 71, 83, 87, 101, 191, 223, 231, 249): light_resonance_and_the_function/jungle_fever#w220, light_resonance_and_the_function/jungle_fever#w220occ2, light_resonance_and_the_function/jungle_fever#w220occ3, light_resonance_and_the_function/jungle_fever#w220occ4, light_resonance_and_the_function/jungle_fever#w220occ5, light_resonance_and_the_function/jungle_fever#w220occ6 …
+- **Geralt** ×62 (lines 5, 7, 9, 12, 14, 16, 20, 24, 28, 30, 32, 35, 39, 47, 51, 54, 58, 63, 69, 71, 73, 77, 81, 95, 101, 107, 111, 113, 116, 147, 152, 161, 169, 181, 187, 191, 193, 197, 221, 225, 229, 231, 233, 239, 251, 263, 273, 279, 299) [capitalised mid-sentence, also a Codex name: character Geralt]: light_resonance_and_the_function/jungle_fever#w6822, light_resonance_and_the_function/jungle_fever#w6822occ2, light_resonance_and_the_function/jungle_fever#w6822occ3, light_resonance_and_the_function/jungle_fever#w6822occ4, light_resonance_and_the_function/jungle_fever#w6822occ5, light_resonance_and_the_function/jungle_fever#w6822occ7 …
+- **Oreck** ×41 (lines 5, 9, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 49, 56, 65, 73, 77, 87, 97, 107, 113, 159, 189, 191, 193, 213, 225, 227, 231, 237, 281) [capitalised mid-sentence, also a Codex name: character Oreck]: light_resonance_and_the_function/jungle_fever#w8879, light_resonance_and_the_function/jungle_fever#w8879occ3, light_resonance_and_the_function/jungle_fever#w8879occ4, light_resonance_and_the_function/jungle_fever#w8879occ5, light_resonance_and_the_function/jungle_fever#w8879occ6, light_resonance_and_the_function/jungle_fever#w8879occ7 …
+- **arrows** ×2 (lines 5, 7): light_resonance_and_the_function/jungle_fever#w12134, light_resonance_and_the_function/jungle_fever#w12134occ2
+- **green chroniton trails** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w1119
+- **Needles** ×2 (lines 5) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w4176, light_resonance_and_the_function/jungle_fever#w4176occ2
+- **Crystal** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w6504
+- **Violet light** ×3 (lines 5, 18, 65): light_resonance_and_the_function/jungle_fever#w7220, light_resonance_and_the_function/jungle_fever#w7220occ2, light_resonance_and_the_function/jungle_fever#w7220occ3
+- **stuttered** ×4 (lines 5, 89, 125, 261): light_resonance_and_the_function/jungle_fever#w10141, light_resonance_and_the_function/jungle_fever#w10141occ2, light_resonance_and_the_function/jungle_fever#w10141occ3, light_resonance_and_the_function/jungle_fever#w10141occ4
+- **Halvar** ×28 (lines 5, 9, 16, 20, 24, 28, 30, 32, 37, 45, 51, 54, 58, 69, 79, 99, 109, 152, 189, 209, 223, 227, 249, 281, 287) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w12427, light_resonance_and_the_function/jungle_fever#w12427occ2, light_resonance_and_the_function/jungle_fever#w12427occ3, light_resonance_and_the_function/jungle_fever#w12427occ4, light_resonance_and_the_function/jungle_fever#w12427occ5, light_resonance_and_the_function/jungle_fever#w12427occ6 …
+- **blade** ×9 (lines 5, 16, 37, 45, 54, 63, 69, 71, 83): light_resonance_and_the_function/jungle_fever#w4553, light_resonance_and_the_function/jungle_fever#w4553occ2, light_resonance_and_the_function/jungle_fever#w4553occ3, light_resonance_and_the_function/jungle_fever#w4553occ4, light_resonance_and_the_function/jungle_fever#w4553occ5, light_resonance_and_the_function/jungle_fever#w4553occ6 …
+- **Reptilian spines** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w3095
+- **Shieldbearers** ×3 (lines 5, 47, 109): light_resonance_and_the_function/jungle_fever#w12986, light_resonance_and_the_function/jungle_fever#w12986occ2, light_resonance_and_the_function/jungle_fever#w12986occ3
+- **barriers** ×2 (lines 5, 47): light_resonance_and_the_function/jungle_fever#w3608, light_resonance_and_the_function/jungle_fever#w3608occ2
+- **Igigi** ×4 (lines 5, 20, 47, 56) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w3093, light_resonance_and_the_function/jungle_fever#w3093occ5, light_resonance_and_the_function/jungle_fever#w3093occ6, light_resonance_and_the_function/jungle_fever#w3093occ7
+- **Mika’s lance** ×5 (lines 5, 47, 65, 109, 173): light_resonance_and_the_function/jungle_fever#w7362, light_resonance_and_the_function/jungle_fever#w7362occ10, light_resonance_and_the_function/jungle_fever#w7362occ12, light_resonance_and_the_function/jungle_fever#w7362occ15, light_resonance_and_the_function/jungle_fever#w7362occ18
+- **lance** ×12 (lines 5, 16, 20, 32, 47, 56, 65, 109, 115, 173, 227, 285): light_resonance_and_the_function/jungle_fever#w12600, light_resonance_and_the_function/jungle_fever#w12600occ2, light_resonance_and_the_function/jungle_fever#w12600occ3, light_resonance_and_the_function/jungle_fever#w12600occ4, light_resonance_and_the_function/jungle_fever#w12600occ5, light_resonance_and_the_function/jungle_fever#w12600occ6 …
+- **Legionnaires** ×11 (lines 5, 7, 20, 24, 28, 32, 54, 58, 63, 69, 221) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w12416, light_resonance_and_the_function/jungle_fever#w12416occ2, light_resonance_and_the_function/jungle_fever#w12416occ3, light_resonance_and_the_function/jungle_fever#w12416occ4, light_resonance_and_the_function/jungle_fever#w12416occ5, light_resonance_and_the_function/jungle_fever#w12416occ6 …
+- **Luminaire’s song** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w11797
+- **song** ×4 (lines 5, 12, 229, 261): light_resonance_and_the_function/jungle_fever#w2881, light_resonance_and_the_function/jungle_fever#w2881occ2, light_resonance_and_the_function/jungle_fever#w2881occ3, light_resonance_and_the_function/jungle_fever#w2881occ4
+- **gauntlet** ×5 (lines 5, 7, 30, 60): light_resonance_and_the_function/jungle_fever#w9843, light_resonance_and_the_function/jungle_fever#w9843occ2, light_resonance_and_the_function/jungle_fever#w9843occ3, light_resonance_and_the_function/jungle_fever#w9843occ4, light_resonance_and_the_function/jungle_fever#w9843occ5
+- **corrupted Nexus pool** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w4792
+- **Nexus** ×5 (lines 5, 7, 16, 20, 28) [capitalised mid-sentence, variant of nexus]: light_resonance_and_the_function/jungle_fever#w2766, light_resonance_and_the_function/jungle_fever#w2766occ2, light_resonance_and_the_function/jungle_fever#w2766occ3, light_resonance_and_the_function/jungle_fever#w2766occ4, light_resonance_and_the_function/jungle_fever#w2766occ5
+- **Cold fire** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w5153
+- **Anunnaki rot** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w2976
+- **Earth’s heartbeat** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w116
+- **heartbeat** ×6 (lines 5, 22, 125, 191, 229): light_resonance_and_the_function/jungle_fever#w1450, light_resonance_and_the_function/jungle_fever#w1450occ2, light_resonance_and_the_function/jungle_fever#w1450occ3, light_resonance_and_the_function/jungle_fever#w1450occ4, light_resonance_and_the_function/jungle_fever#w1450occ5, light_resonance_and_the_function/jungle_fever#w1450occ6
+- **Black tendrils** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w7524
+- **soul** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w4523
+- **Luminaire** ×3 (lines 5, 9): light_resonance_and_the_function/jungle_fever#w11797occ2, light_resonance_and_the_function/jungle_fever#w11797occ3, light_resonance_and_the_function/jungle_fever#w11797occ6
+- **Legion** ×11 (lines 5, 7, 9, 14, 30, 32, 37, 49, 107, 142) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: light_resonance_and_the_function/jungle_fever#w10923, light_resonance_and_the_function/jungle_fever#w10923occ2, light_resonance_and_the_function/jungle_fever#w10923occ3, light_resonance_and_the_function/jungle_fever#w10923occ4, light_resonance_and_the_function/jungle_fever#w10923occ5, light_resonance_and_the_function/jungle_fever#w10923occ6 …
+- **Garden** ×6 (lines 5, 7, 9, 30, 32, 51) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w1677, light_resonance_and_the_function/jungle_fever#w1677occ2, light_resonance_and_the_function/jungle_fever#w1677occ3, light_resonance_and_the_function/jungle_fever#w1677occ4, light_resonance_and_the_function/jungle_fever#w1677occ5, light_resonance_and_the_function/jungle_fever#w1677occ6
+- **reptilian horns** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w6990
+- **hunt** ×1 (lines 5): light_resonance_and_the_function/jungle_fever#w4970
+- **Lyra’s scanner** ×8 (lines 7, 9, 16, 20, 24, 30, 65, 111): light_resonance_and_the_function/jungle_fever#w10622, light_resonance_and_the_function/jungle_fever#w10622occ2, light_resonance_and_the_function/jungle_fever#w10622occ3, light_resonance_and_the_function/jungle_fever#w10622occ4, light_resonance_and_the_function/jungle_fever#w10622occ5, light_resonance_and_the_function/jungle_fever#w10622occ7 …
+- **scanner** ×9 (lines 7, 9, 16, 20, 24, 30, 65, 93, 111): light_resonance_and_the_function/jungle_fever#w12575, light_resonance_and_the_function/jungle_fever#w12575occ2, light_resonance_and_the_function/jungle_fever#w12575occ3, light_resonance_and_the_function/jungle_fever#w12575occ4, light_resonance_and_the_function/jungle_fever#w12575occ5, light_resonance_and_the_function/jungle_fever#w12575occ6 …
+- **Resonance** ×5 (lines 7, 18, 30, 73, 111): light_resonance_and_the_function/jungle_fever#w6556, light_resonance_and_the_function/jungle_fever#w6556occ2, light_resonance_and_the_function/jungle_fever#w6556occ3, light_resonance_and_the_function/jungle_fever#w6556occ4, light_resonance_and_the_function/jungle_fever#w6556occ5
+- **decay** ×3 (lines 7, 45, 56): light_resonance_and_the_function/jungle_fever#w11129, light_resonance_and_the_function/jungle_fever#w11129occ2, light_resonance_and_the_function/jungle_fever#w11129occ3
+- **Gate** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w10767
+- **Silver** ×1 (lines 7) [variant of silver]: light_resonance_and_the_function/jungle_fever#w13011
+- **transit energy** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w5095
+- **Rho formation** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w13013
+- **Homeward sigil** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w13140
+- **Oreck’s arrows** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w8879occ2
+- **dragonway glyph** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w13141
+- **emerald** ×6 (lines 7, 14, 113, 159, 189, 223): light_resonance_and_the_function/jungle_fever#w12340, light_resonance_and_the_function/jungle_fever#w12340occ2, light_resonance_and_the_function/jungle_fever#w12340occ5, light_resonance_and_the_function/jungle_fever#w12340occ6, light_resonance_and_the_function/jungle_fever#w12340occ7, light_resonance_and_the_function/jungle_fever#w12340occ8
+- **shields** ×2 (lines 7, 24): light_resonance_and_the_function/jungle_fever#w9578, light_resonance_and_the_function/jungle_fever#w9578occ2
+- **vrill-chant** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w92
+- **Luminaire’s light** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w11797occ4
+- **Mars** ×6 (lines 7, 37, 45, 51, 54, 263) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w13002, light_resonance_and_the_function/jungle_fever#w13002occ2, light_resonance_and_the_function/jungle_fever#w13002occ3, light_resonance_and_the_function/jungle_fever#w13002occ4, light_resonance_and_the_function/jungle_fever#w13002occ5, light_resonance_and_the_function/jungle_fever#w13002occ6
+- **Earth’s gravity** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w116occ2
+- **Mist** ×2 (lines 7, 32): light_resonance_and_the_function/jungle_fever#w12961, light_resonance_and_the_function/jungle_fever#w12961occ2
+- **reptilian screams** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w6990occ2
+- **silence** ×8 (lines 7, 26, 89, 109, 142, 152, 227, 263) [variant of Silence]: light_resonance_and_the_function/jungle_fever#w665, light_resonance_and_the_function/jungle_fever#w665occ2, light_resonance_and_the_function/jungle_fever#w665occ3, light_resonance_and_the_function/jungle_fever#w665occ4, light_resonance_and_the_function/jungle_fever#w665occ5, light_resonance_and_the_function/jungle_fever#w665occ6 …
+- **silver** ×7 (lines 7, 20, 56, 85, 173, 223, 285) [variant of Silver]: light_resonance_and_the_function/jungle_fever#w7438, light_resonance_and_the_function/jungle_fever#w7438occ2, light_resonance_and_the_function/jungle_fever#w7438occ3, light_resonance_and_the_function/jungle_fever#w7438occ5, light_resonance_and_the_function/jungle_fever#w7438occ7, light_resonance_and_the_function/jungle_fever#w7438occ8 …
+- **Igigi survivors** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w3093occ2
+- **ferns** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w13144
+- **eyes** ×11 (lines 7, 22, 24, 28, 37, 47, 54, 56, 60, 69, 169): light_resonance_and_the_function/jungle_fever#w1180, light_resonance_and_the_function/jungle_fever#w1180occ2, light_resonance_and_the_function/jungle_fever#w1180occ3, light_resonance_and_the_function/jungle_fever#w1180occ4, light_resonance_and_the_function/jungle_fever#w1180occ5, light_resonance_and_the_function/jungle_fever#w1180occ6 …
+- **cold** ×4 (lines 7, 26, 171, 265): light_resonance_and_the_function/jungle_fever#w2268, light_resonance_and_the_function/jungle_fever#w2268occ2, light_resonance_and_the_function/jungle_fever#w2268occ4, light_resonance_and_the_function/jungle_fever#w2268occ5
+- **Void** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w5570
+- **Weightlessness** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w13145
+- **Luminaire’s presence** ×1 (lines 7): light_resonance_and_the_function/jungle_fever#w11797occ5
+- **Silence** ×6 (lines 9, 32, 67, 229, 259) [variant of silence]: light_resonance_and_the_function/jungle_fever#w663, light_resonance_and_the_function/jungle_fever#w663occ2, light_resonance_and_the_function/jungle_fever#w663occ3, light_resonance_and_the_function/jungle_fever#w663occ4, light_resonance_and_the_function/jungle_fever#w663occ5, light_resonance_and_the_function/jungle_fever#w663occ6
+- **Geralt’s boots** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w6822occ6
+- **boots** ×4 (lines 9, 20, 30, 58): light_resonance_and_the_function/jungle_fever#w11037, light_resonance_and_the_function/jungle_fever#w11037occ2, light_resonance_and_the_function/jungle_fever#w11037occ3, light_resonance_and_the_function/jungle_fever#w11037occ4
+- **Martian sand** ×2 (lines 9, 71): light_resonance_and_the_function/jungle_fever#w13030, light_resonance_and_the_function/jungle_fever#w13030occ5
+- **sand** ×3 (lines 9, 51, 71): light_resonance_and_the_function/jungle_fever#w1312, light_resonance_and_the_function/jungle_fever#w1312occ2, light_resonance_and_the_function/jungle_fever#w1312occ3
+- **Dragon Nebula** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w4535
+- **Nebula** ×2 (lines 9) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w13003, light_resonance_and_the_function/jungle_fever#w13003occ2
+- **Luminara’s spire** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w12253
+- **obsidian** ×2 (lines 9, 26): light_resonance_and_the_function/jungle_fever#w4603, light_resonance_and_the_function/jungle_fever#w4603occ3
+- **alien stars** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w3010
+- **Duty** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w13146
+- **crimson** ×12 (lines 9, 12, 16, 22, 24, 30, 35, 39, 65, 95, 187, 229): light_resonance_and_the_function/jungle_fever#w7797, light_resonance_and_the_function/jungle_fever#w7797occ2, light_resonance_and_the_function/jungle_fever#w7797occ3, light_resonance_and_the_function/jungle_fever#w7797occ4, light_resonance_and_the_function/jungle_fever#w7797occ5, light_resonance_and_the_function/jungle_fever#w7797occ6 …
+- **Mika** ×14 (lines 9, 16, 20, 24, 28, 30, 32, 56, 85, 115, 209, 227, 285) [capitalised mid-sentence, also a Codex name: character Mika]: light_resonance_and_the_function/jungle_fever#w7362occ2, light_resonance_and_the_function/jungle_fever#w7362occ3, light_resonance_and_the_function/jungle_fever#w7362occ4, light_resonance_and_the_function/jungle_fever#w7362occ5, light_resonance_and_the_function/jungle_fever#w7362occ6, light_resonance_and_the_function/jungle_fever#w7362occ7 …
+- **bow** ×6 (lines 9, 22, 24, 32, 49, 231): light_resonance_and_the_function/jungle_fever#w10624, light_resonance_and_the_function/jungle_fever#w10624occ2, light_resonance_and_the_function/jungle_fever#w10624occ3, light_resonance_and_the_function/jungle_fever#w10624occ4, light_resonance_and_the_function/jungle_fever#w10624occ5, light_resonance_and_the_function/jungle_fever#w10624occ6
+- **Transit** ×1 (lines 9): light_resonance_and_the_function/jungle_fever#w13000
+- **Earth** ×8 (lines 9, 12, 14, 26, 28, 32, 95) [capitalised mid-sentence, also a Codex name: location Earth]: light_resonance_and_the_function/jungle_fever#w116occ3, light_resonance_and_the_function/jungle_fever#w116occ4, light_resonance_and_the_function/jungle_fever#w116occ5, light_resonance_and_the_function/jungle_fever#w116occ6, light_resonance_and_the_function/jungle_fever#w116occ7, light_resonance_and_the_function/jungle_fever#w116occ8 …
+- **Luminara** ×22 (lines 9, 12, 20, 24, 28, 30, 47, 58, 60, 69, 81, 95, 111, 120, 147, 161, 187, 221, 229, 277) [capitalised mid-sentence]: light_resonance_and_the_function/jungle_fever#w12253occ2, light_resonance_and_the_function/jungle_fever#w12253occ3, light_resonance_and_the_function/jungle_fever#w12253occ4, light_resonance_and_the_function/jungle_fever#w12253occ5, light_resonance_and_the_function/jungle_fever#w12253occ6, light_resonance_and_the_function/jungle_fever#w12253occ7 …
+- **ozone** ×5 (lines 9, 56, 69, 85, 165): light_resonance_and_the_function/jungle_fever#w9894, light_resonance_and_the_function/jungle_fever#w9894occ2, light_resonance_and_the_function/jungle_fever#w9894occ3, light_resonance_and_the_function/jungle_fever#w9894occ4, light_resonance_and_the_function/jungle_fever#w9894occ5
+- **The Garden** ×4 (lines 9, 30, 32, 51): light_resonance_and_the_function/jungle_fever#w10occ5, light_resonance_and_the_function/jungle_fever#w10occ22, light_resonance_and_the_function/jungle_fever#w10occ24, light_resonance_and_the_function/jungle_fever#w10occ34
+- **The jungle** ×14 (lines 12, 16, 20, 22, 28, 32, 35, 45, 54, 63, 71, 103, 123, 163): light_resonance_and_the_function/jungle_fever#w10occ6, light_resonance_and_the_function/jungle_fever#w10occ9, light_resonance_and_the_function/jungle_fever#w10occ14, light_resonance_and_the_function/jungle_fever#w10occ16, light_resonance_and_the_function/jungle_fever#w10occ20, light_resonance_and_the_function/jungle_fever#w10occ23 …
+- **jungle** ×25 (lines 12, 16, 20, 22, 28, 32, 35, 45, 49, 54, 56, 63, 67, 71, 103, 109, 111, 123, 163, 207, 227, 295, 303): light_resonance_and_the_function/jungle_fever#w13134occ2, light_resonance_and_the_function/jungle_fever#w13134occ3, light_resonance_and_the_function/jungle_fever#w13134occ4, light_resonance_and_the_function/jungle_fever#w13134occ5, light_resonance_and_the_function/jungle_fever#w13134occ6, light_resonance_and_the_function/jungle_fever#w13134occ7 …
+- **mist-laced calm** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w1363
+- **humid air** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w3964
+- **air** ×9 (lines 12, 16, 18, 45, 56, 89, 113, 165, 237): light_resonance_and_the_function/jungle_fever#w1245, light_resonance_and_the_function/jungle_fever#w1245occ2, light_resonance_and_the_function/jungle_fever#w1245occ3, light_resonance_and_the_function/jungle_fever#w1245occ4, light_resonance_and_the_function/jungle_fever#w1245occ5, light_resonance_and_the_function/jungle_fever#w1245occ6 …
+- **Canopy** ×1 (lines 12) [variant of canopy]: light_resonance_and_the_function/jungle_fever#w13150
+- **pyramids** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w2678
+- **vines** ×13 (lines 12, 24, 28, 30, 35, 51, 54, 58, 109, 111, 187, 221, 223) [variant of Vines]: light_resonance_and_the_function/jungle_fever#w11574, light_resonance_and_the_function/jungle_fever#w11574occ2, light_resonance_and_the_function/jungle_fever#w11574occ3, light_resonance_and_the_function/jungle_fever#w11574occ4, light_resonance_and_the_function/jungle_fever#w11574occ5, light_resonance_and_the_function/jungle_fever#w11574occ6 …
+- **moss** ×2 (lines 12, 49): light_resonance_and_the_function/jungle_fever#w2150, light_resonance_and_the_function/jungle_fever#w2150occ2
+- **infected arteries** ×2 (lines 12, 49): light_resonance_and_the_function/jungle_fever#w8091, light_resonance_and_the_function/jungle_fever#w8091occ2
+- **Reptilian shrieks** ×2 (lines 12, 18): light_resonance_and_the_function/jungle_fever#w3095occ2, light_resonance_and_the_function/jungle_fever#w3095occ4
+- **camouflaged emitters** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w13152
+- **emitters** ×9 (lines 12, 30, 132, 152, 187, 205, 229, 255, 261): light_resonance_and_the_function/jungle_fever#w13153, light_resonance_and_the_function/jungle_fever#w13153occ2, light_resonance_and_the_function/jungle_fever#w13153occ3, light_resonance_and_the_function/jungle_fever#w13153occ4, light_resonance_and_the_function/jungle_fever#w13153occ5, light_resonance_and_the_function/jungle_fever#w13153occ6 …
+- **strangler figs** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w13154
+- **Anunnaki tech** ×2 (lines 12, 65): light_resonance_and_the_function/jungle_fever#w2976occ2, light_resonance_and_the_function/jungle_fever#w2976occ5
+- **Vrill-energy** ×1 (lines 12): light_resonance_and_the_function/jungle_fever#w1072
+- **Roots** ×8 (lines 12, 20, 24, 26, 28, 30, 32, 49) [variant of roots]: light_resonance_and_the_function/jungle_fever#w13160, light_resonance_and_the_function/jungle_fever#w13160occ2, light_resonance_and_the_function/jungle_fever#w13160occ3, light_resonance_and_the_function/jungle_fever#w13160occ4, light_resonance_and_the_function/jungle_fever#w13160occ5, light_resonance_and_the_function/jungle_fever#w13160occ6 …
+- **salvaged armor** ×4 (lines 14, 49, 56, 77): light_resonance_and_the_function/jungle_fever#w9823, light_resonance_and_the_function/jungle_fever#w9823occ2, light_resonance_and_the_function/jungle_fever#w9823occ3, light_resonance_and_the_function/jungle_fever#w9823occ4
+- **armor** ×16 (lines 14, 22, 24, 26, 30, 32, 49, 56, 73, 77, 97, 113, 159, 193) [variant of Armor]: light_resonance_and_the_function/jungle_fever#w7457, light_resonance_and_the_function/jungle_fever#w7457occ2, light_resonance_and_the_function/jungle_fever#w7457occ3, light_resonance_and_the_function/jungle_fever#w7457occ4, light_resonance_and_the_function/jungle_fever#w7457occ5, light_resonance_and_the_function/jungle_fever#w7457occ6 …
+- **Heavens wreck** ×1 (lines 14): light_resonance_and_the_function/jungle_fever#w13163
+- **pyramid** ×3 (lines 14, 24): light_resonance_and_the_function/jungle_fever#w2465, light_resonance_and_the_function/jungle_fever#w2465occ2, light_resonance_and_the_function/jungle_fever#w2465occ3
+- **thermal scanners** ×1 (lines 14): light_resonance_and_the_function/jungle_fever#w229
+- **bowstring** ×2 (lines 14, 22): light_resonance_and_the_function/jungle_fever#w13167, light_resonance_and_the_function/jungle_fever#w13167occ2
+- **stolen energy** ×1 (lines 14): light_resonance_and_the_function/jungle_fever#w8140
+- **nexus** ×4 (lines 14, 18, 22, 32) [variant of Nexus]: light_resonance_and_the_function/jungle_fever#w3496, light_resonance_and_the_function/jungle_fever#w3496occ2, light_resonance_and_the_function/jungle_fever#w3496occ3, light_resonance_and_the_function/jungle_fever#w3496occ5
+- **altar** ×6 (lines 14, 18, 22, 26, 32): light_resonance_and_the_function/jungle_fever#w13169, light_resonance_and_the_function/jungle_fever#w13169occ3, light_resonance_and_the_function/jungle_fever#w13169occ4, light_resonance_and_the_function/jungle_fever#w13169occ5, light_resonance_and_the_function/jungle_fever#w13169occ6, light_resonance_and_the_function/jungle_fever#w13169occ7
+- **Anunnaki** ×2 (lines 14, 30) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: light_resonance_and_the_function/jungle_fever#w2976occ3, light_resonance_and_the_function/jungle_fever#w2976occ4
+- **petrified log** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w11746
+- **nostrils** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w7021
+- **Igigi sweat** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w3093occ3
+- **Fear-scent** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w1676
+- **basalt** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w4604
+- **Igigi prisoners** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w3093occ4
+- **vrill-dampening collars** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w92occ2
+- **Reptilian guards** ×2 (lines 16, 20): light_resonance_and_the_function/jungle_fever#w3095occ3, light_resonance_and_the_function/jungle_fever#w3095occ5
+- **claws** ×6 (lines 16, 26, 45, 60, 69, 227): light_resonance_and_the_function/jungle_fever#w3703, light_resonance_and_the_function/jungle_fever#w3703occ2, light_resonance_and_the_function/jungle_fever#w3703occ3, light_resonance_and_the_function/jungle_fever#w3703occ4, light_resonance_and_the_function/jungle_fever#w3703occ5, light_resonance_and_the_function/jungle_fever#w3703occ6
+- **stone** ×14 (lines 16, 18, 22, 26, 30, 32, 45, 49, 58, 65, 69, 107, 189) [variant of Stone]: light_resonance_and_the_function/jungle_fever#w340, light_resonance_and_the_function/jungle_fever#w340occ2, light_resonance_and_the_function/jungle_fever#w340occ3, light_resonance_and_the_function/jungle_fever#w340occ4, light_resonance_and_the_function/jungle_fever#w340occ5, light_resonance_and_the_function/jungle_fever#w340occ6 …
+- **crystalline cabling** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w36
+- **Reinforcements** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w13174
+- **command** ×3 (lines 16, 24, 203): light_resonance_and_the_function/jungle_fever#w892, light_resonance_and_the_function/jungle_fever#w892occ2, light_resonance_and_the_function/jungle_fever#w892occ3
+- **Vines** ×9 (lines 16, 20, 28, 69, 89, 107, 124, 165, 189) [variant of vines]: light_resonance_and_the_function/jungle_fever#w11292, light_resonance_and_the_function/jungle_fever#w11292occ2, light_resonance_and_the_function/jungle_fever#w11292occ3, light_resonance_and_the_function/jungle_fever#w11292occ4, light_resonance_and_the_function/jungle_fever#w11292occ5, light_resonance_and_the_function/jungle_fever#w11292occ6 …
+- **Sentinel trees** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w12612
+- **bark** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w1395
+- **gunmetal** ×1 (lines 16): light_resonance_and_the_function/jungle_fever#w13177
+- **vent shaft** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w13178
+- **Landing** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w7419
+- **altar chamber** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w13169occ2
+- **blackened stone slab** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w6858
+- **sphere** ×4 (lines 18, 22): light_resonance_and_the_function/jungle_fever#w8647, light_resonance_and_the_function/jungle_fever#w8647occ2, light_resonance_and_the_function/jungle_fever#w8647occ3, light_resonance_and_the_function/jungle_fever#w8647occ4
+- **corrupted gold light** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w4792occ2
+- **black veins** ×1 (lines 18) [variant of Black veins]: light_resonance_and_the_function/jungle_fever#w2923
+- **Armor** ×1 (lines 18) [variant of armor]: light_resonance_and_the_function/jungle_fever#w8921
+- **root** ×15 (lines 18, 37, 130, 152, 157, 169, 171, 185, 187, 191, 215, 223, 225, 231): light_resonance_and_the_function/jungle_fever#w2648, light_resonance_and_the_function/jungle_fever#w2648occ2, light_resonance_and_the_function/jungle_fever#w2648occ3, light_resonance_and_the_function/jungle_fever#w2648occ4, light_resonance_and_the_function/jungle_fever#w2648occ5, light_resonance_and_the_function/jungle_fever#w2648occ6 …
+- **arrow** ×13 (lines 18, 22, 26, 65, 87, 101, 107, 159, 179, 191, 213, 225, 237): light_resonance_and_the_function/jungle_fever#w12112, light_resonance_and_the_function/jungle_fever#w12112occ2, light_resonance_and_the_function/jungle_fever#w12112occ3, light_resonance_and_the_function/jungle_fever#w12112occ4, light_resonance_and_the_function/jungle_fever#w12112occ5, light_resonance_and_the_function/jungle_fever#w12112occ6 …
+- **chroniton energy** ×1 (lines 18) [variant of Chroniton energy]: light_resonance_and_the_function/jungle_fever#w10964occ2
+- **world** ×1 (lines 18): light_resonance_and_the_function/jungle_fever#w510
+- **twilight** ×3 (lines 20, 37, 54): light_resonance_and_the_function/jungle_fever#w7891, light_resonance_and_the_function/jungle_fever#w7891occ2, light_resonance_and_the_function/jungle_fever#w7891occ3
+- **shield** ×10 (lines 20, 28, 60, 63, 69, 85, 165, 187, 223, 227): light_resonance_and_the_function/jungle_fever#w3634, light_resonance_and_the_function/jungle_fever#w3634occ2, light_resonance_and_the_function/jungle_fever#w3634occ3, light_resonance_and_the_function/jungle_fever#w3634occ4, light_resonance_and_the_function/jungle_fever#w3634occ5, light_resonance_and_the_function/jungle_fever#w3634occ7 …
+- **singing** ×2 (lines 20, 125): light_resonance_and_the_function/jungle_fever#w2588, light_resonance_and_the_function/jungle_fever#w2588occ2
+- **violet** ×6 (lines 22, 30, 47, 54, 69, 255): light_resonance_and_the_function/jungle_fever#w7233, light_resonance_and_the_function/jungle_fever#w7233occ2, light_resonance_and_the_function/jungle_fever#w7233occ3, light_resonance_and_the_function/jungle_fever#w7233occ4, light_resonance_and_the_function/jungle_fever#w7233occ5, light_resonance_and_the_function/jungle_fever#w7233occ7
+- **obsidian scales** ×1 (lines 22): light_resonance_and_the_function/jungle_fever#w4603occ2
+- **Now** ×5 (lines 24, 148, 173, 187, 275): light_resonance_and_the_function/jungle_fever#w729, light_resonance_and_the_function/jungle_fever#w729occ2, light_resonance_and_the_function/jungle_fever#w729occ3, light_resonance_and_the_function/jungle_fever#w729occ4, light_resonance_and_the_function/jungle_fever#w729occ5
+- **Stone** ×4 (lines 24, 28, 129, 223) [variant of stone]: light_resonance_and_the_function/jungle_fever#w2395, light_resonance_and_the_function/jungle_fever#w2395occ2, light_resonance_and_the_function/jungle_fever#w2395occ3, light_resonance_and_the_function/jungle_fever#w2395occ4
+- **nexus fragments** ×1 (lines 26): light_resonance_and_the_function/jungle_fever#w3496occ4
+- **pain** ×7 (lines 26, 30, 51, 73, 146, 205, 239): light_resonance_and_the_function/jungle_fever#w1199, light_resonance_and_the_function/jungle_fever#w1199occ2, light_resonance_and_the_function/jungle_fever#w1199occ3, light_resonance_and_the_function/jungle_fever#w1199occ4, light_resonance_and_the_function/jungle_fever#w1199occ5, light_resonance_and_the_function/jungle_fever#w1199occ6 …
+- **ground** ×4 (lines 28, 97, 107, 128): light_resonance_and_the_function/jungle_fever#w196, light_resonance_and_the_function/jungle_fever#w196occ2, light_resonance_and_the_function/jungle_fever#w196occ3, light_resonance_and_the_function/jungle_fever#w196occ4
+- **Node Gamma** ×17 (lines 28, 30, 136, 159, 165, 177, 187, 191, 193, 205, 221, 229, 237, 247, 261, 281, 283) [capitalised mid-sentence, variant of NODE GAMMA]: light_resonance_and_the_function/jungle_fever#w13200, light_resonance_and_the_function/jungle_fever#w13200occ2, light_resonance_and_the_function/jungle_fever#w13200occ3, light_resonance_and_the_function/jungle_fever#w13200occ4, light_resonance_and_the_function/jungle_fever#w13200occ5, light_resonance_and_the_function/jungle_fever#w13200occ6 …
+- **Hungry** ×2 (lines 28, 139): light_resonance_and_the_function/jungle_fever#w13008, light_resonance_and_the_function/jungle_fever#w13008occ2
+- **Vrill-lines** ×1 (lines 30): light_resonance_and_the_function/jungle_fever#w1072occ2
+- **roots** ×9 (lines 30, 60, 73, 105, 113, 191, 195, 229) [variant of Roots]: light_resonance_and_the_function/jungle_fever#w7780, light_resonance_and_the_function/jungle_fever#w7780occ2, light_resonance_and_the_function/jungle_fever#w7780occ3, light_resonance_and_the_function/jungle_fever#w7780occ4, light_resonance_and_the_function/jungle_fever#w7780occ5, light_resonance_and_the_function/jungle_fever#w7780occ6 …
+- **vine** ×16 (lines 30, 37, 45, 47, 54, 63, 65, 83, 116, 157, 171, 177, 195, 249): light_resonance_and_the_function/jungle_fever#w11297, light_resonance_and_the_function/jungle_fever#w11297occ2, light_resonance_and_the_function/jungle_fever#w11297occ3, light_resonance_and_the_function/jungle_fever#w11297occ4, light_resonance_and_the_function/jungle_fever#w11297occ5, light_resonance_and_the_function/jungle_fever#w11297occ6 …
+- **Emerald light** ×4 (lines 30, 32, 77, 89) [variant of emerald light]: light_resonance_and_the_function/jungle_fever#w13182occ3, light_resonance_and_the_function/jungle_fever#w13182occ4, light_resonance_and_the_function/jungle_fever#w13182occ6, light_resonance_and_the_function/jungle_fever#w13182occ7
+- **Serpentor’s corpse** ×1 (lines 32): light_resonance_and_the_function/jungle_fever#w13188occ7
+- **corpse** ×4 (lines 32, 77, 89, 107): light_resonance_and_the_function/jungle_fever#w8659, light_resonance_and_the_function/jungle_fever#w8659occ2, light_resonance_and_the_function/jungle_fever#w8659occ3, light_resonance_and_the_function/jungle_fever#w8659occ4
+- **Obsidian armor** ×1 (lines 32): light_resonance_and_the_function/jungle_fever#w7036
+- **Gold-black nexus fragments** ×1 (lines 32): light_resonance_and_the_function/jungle_fever#w13138occ3
+- **Oreck’s bow** ×1 (lines 32): light_resonance_and_the_function/jungle_fever#w8879occ22
+- **lies** ×2 (lines 35, 297): light_resonance_and_the_function/jungle_fever#w3889, light_resonance_and_the_function/jungle_fever#w3889occ2
+- **neural link** ×3 (lines 35, 51, 113): light_resonance_and_the_function/jungle_fever#w1037, light_resonance_and_the_function/jungle_fever#w1037occ2, light_resonance_and_the_function/jungle_fever#w1037occ4
+- **Applicator** ×18 (lines 35, 39, 58, 73, 77, 95, 152, 181, 197, 203, 217, 233, 243, 255, 263, 275, 281, 299) [capitalised mid-sentence, variant of applicator]: light_resonance_and_the_function/jungle_fever#w7907, light_resonance_and_the_function/jungle_fever#w7907occ2, light_resonance_and_the_function/jungle_fever#w7907occ3, light_resonance_and_the_function/jungle_fever#w7907occ4, light_resonance_and_the_function/jungle_fever#w7907occ5, light_resonance_and_the_function/jungle_fever#w7907occ6 …
+- **corruption** ×7 (lines 35, 47, 56, 63, 73, 81, 93) [variant of Corruption]: light_resonance_and_the_function/jungle_fever#w5265, light_resonance_and_the_function/jungle_fever#w5265occ2, light_resonance_and_the_function/jungle_fever#w5265occ3, light_resonance_and_the_function/jungle_fever#w5265occ4, light_resonance_and_the_function/jungle_fever#w5265occ5, light_resonance_and_the_function/jungle_fever#w5265occ6 …
+- **Private Ren** ×3 (lines 37, 83, 109): light_resonance_and_the_function/jungle_fever#w12766, light_resonance_and_the_function/jungle_fever#w12766occ3, light_resonance_and_the_function/jungle_fever#w12766occ4
+- **fern** ×1 (lines 37): light_resonance_and_the_function/jungle_fever#w13214
+- **the grafted vrill** ×2 (lines 37, 45): light_resonance_and_the_function/jungle_fever#w20occ49, light_resonance_and_the_function/jungle_fever#w20occ54
+- **temple** ×6 (lines 39, 77, 203, 225, 233, 251): light_resonance_and_the_function/jungle_fever#w9070, light_resonance_and_the_function/jungle_fever#w9070occ2, light_resonance_and_the_function/jungle_fever#w9070occ3, light_resonance_and_the_function/jungle_fever#w9070occ4, light_resonance_and_the_function/jungle_fever#w9070occ5, light_resonance_and_the_function/jungle_fever#w9070occ6
+- **VRILL RESONANCE INVERSION DETECTED** ×1 (lines 40) [all caps]: light_resonance_and_the_function/jungle_fever#w13219
+- **COGNITIVE CORRUPTION PROTOCOL ENGAGED** ×1 (lines 41) [all caps]: light_resonance_and_the_function/jungle_fever#w13222
+- **TRUTH FRAME SHIFT: SUGGESTION → MEMORY** ×1 (lines 42) [all caps]: light_resonance_and_the_function/jungle_fever#w13226
+- **MALLEATION EVENT IMMINENT** ×1 (lines 43) [all caps, ?]: light_resonance_and_the_function/jungle_fever#w13232
+- **Private Ren’s blade** ×1 (lines 45): light_resonance_and_the_function/jungle_fever#w12766occ2
+- **a pulsing vine** ×1 (lines 45): light_resonance_and_the_function/jungle_fever#w27occ22
+- **The vine** ×6 (lines 45, 47, 54, 83, 145, 177): light_resonance_and_the_function/jungle_fever#w10occ28, light_resonance_and_the_function/jungle_fever#w10occ30, light_resonance_and_the_function/jungle_fever#w10occ37, light_resonance_and_the_function/jungle_fever#w10occ45, light_resonance_and_the_function/jungle_fever#w10occ57, light_resonance_and_the_function/jungle_fever#w10occ64
+- **An Igigi prisoner** ×1 (lines 47): light_resonance_and_the_function/jungle_fever#w1702
+- **crystalline bars** ×1 (lines 47): light_resonance_and_the_function/jungle_fever#w36occ2
+- **golden light** ×3 (lines 47, 69, 187): light_resonance_and_the_function/jungle_fever#w3008, light_resonance_and_the_function/jungle_fever#w3008occ2, light_resonance_and_the_function/jungle_fever#w3008occ3
+- **Oreck’s salvaged armor** ×1 (lines 49): light_resonance_and_the_function/jungle_fever#w8879occ23
+- **emerald light** ×2 (lines 49, 56) [variant of Emerald light]: light_resonance_and_the_function/jungle_fever#w12340occ3, light_resonance_and_the_function/jungle_fever#w12340occ4
+- **a moss-slick obelisk** ×1 (lines 49): light_resonance_and_the_function/jungle_fever#w27occ24
+- **obelisk** ×2 (lines 49, 65): light_resonance_and_the_function/jungle_fever#w2546, light_resonance_and_the_function/jungle_fever#w2546occ2
+- **Senareth’s voice** ×4 (lines 49, 65, 113, 229) [variant of Senareth's voice]: light_resonance_and_the_function/jungle_fever#w1097, light_resonance_and_the_function/jungle_fever#w1097occ3, light_resonance_and_the_function/jungle_fever#w1097occ5, light_resonance_and_the_function/jungle_fever#w1097occ6
+- **rock** ×1 (lines 49): light_resonance_and_the_function/jungle_fever#w632
+- **copper** ×3 (lines 51, 63, 107): light_resonance_and_the_function/jungle_fever#w1386, light_resonance_and_the_function/jungle_fever#w1386occ2, light_resonance_and_the_function/jungle_fever#w1386occ3
+- **Vril-light** ×1 (lines 51): light_resonance_and_the_function/jungle_fever#w13246
+- **axe** ×12 (lines 54, 58, 63, 69, 79, 109, 157, 189, 195, 223, 249, 287): light_resonance_and_the_function/jungle_fever#w13247, light_resonance_and_the_function/jungle_fever#w13247occ2, light_resonance_and_the_function/jungle_fever#w13247occ3, light_resonance_and_the_function/jungle_fever#w13247occ4, light_resonance_and_the_function/jungle_fever#w13247occ5, light_resonance_and_the_function/jungle_fever#w13247occ6 …
+- **Luminara’s flickering gold light** ×1 (lines 54): light_resonance_and_the_function/jungle_fever#w12253occ11
+- **The clearing** ×1 (lines 54): light_resonance_and_the_function/jungle_fever#w10occ36
+- **obelisks** ×1 (lines 54): light_resonance_and_the_function/jungle_fever#w2573
+- **petrified logs** ×1 (lines 54): light_resonance_and_the_function/jungle_fever#w11746occ2
+- **Martian warding sigils** ×1 (lines 56): light_resonance_and_the_function/jungle_fever#w13030occ3
+- **Shield energy** ×1 (lines 56): light_resonance_and_the_function/jungle_fever#w12370
+- **pine and ozone** ×1 (lines 56): light_resonance_and_the_function/jungle_fever#w11691
+- **skull** ×4 (lines 58, 111, 223, 237): light_resonance_and_the_function/jungle_fever#w3343, light_resonance_and_the_function/jungle_fever#w3343occ2, light_resonance_and_the_function/jungle_fever#w3343occ3, light_resonance_and_the_function/jungle_fever#w3343occ4
+- **thorns** ×3 (lines 58, 69, 152): light_resonance_and_the_function/jungle_fever#w11313, light_resonance_and_the_function/jungle_fever#w11313occ2, light_resonance_and_the_function/jungle_fever#w11313occ3
+- **weapons** ×3 (lines 58, 63, 227): light_resonance_and_the_function/jungle_fever#w3042, light_resonance_and_the_function/jungle_fever#w3042occ2, light_resonance_and_the_function/jungle_fever#w3042occ3
+- **names of home** ×1 (lines 58): light_resonance_and_the_function/jungle_fever#w3016
+- **rhythms of drills** ×1 (lines 58): light_resonance_and_the_function/jungle_fever#w2096
+- **equations of vrill-flow** ×1 (lines 58): light_resonance_and_the_function/jungle_fever#w3454
+- **obsidian eyes** ×1 (lines 60): light_resonance_and_the_function/jungle_fever#w4603occ4
+- **Three reptilian scouts** ×1 (lines 60): light_resonance_and_the_function/jungle_fever#w142
+- **scouts** ×6 (lines 60, 69, 73, 81, 227, 285): light_resonance_and_the_function/jungle_fever#w5631, light_resonance_and_the_function/jungle_fever#w5631occ2, light_resonance_and_the_function/jungle_fever#w5631occ3, light_resonance_and_the_function/jungle_fever#w5631occ4, light_resonance_and_the_function/jungle_fever#w5631occ5, light_resonance_and_the_function/jungle_fever#w5631occ6
+- **sanity** ×1 (lines 60): light_resonance_and_the_function/jungle_fever#w10411
+- **Geralt’s gauntlet** ×1 (lines 60): light_resonance_and_the_function/jungle_fever#w6822occ31
+- **Halvar’s axe** ×2 (lines 63, 157): light_resonance_and_the_function/jungle_fever#w12427occ17, light_resonance_and_the_function/jungle_fever#w12427occ24
+- **Ren’s eyelids** ×1 (lines 63): light_resonance_and_the_function/jungle_fever#w9001occ8
+- **the canopy** ×5 (lines 65, 107, 211, 227, 289): light_resonance_and_the_function/jungle_fever#w20occ82, light_resonance_and_the_function/jungle_fever#w20occ114, light_resonance_and_the_function/jungle_fever#w20occ156, light_resonance_and_the_function/jungle_fever#w20occ171, light_resonance_and_the_function/jungle_fever#w20occ199
+- **canopy** ×6 (lines 65, 81, 107, 211, 227, 289) [variant of Canopy]: light_resonance_and_the_function/jungle_fever#w12120, light_resonance_and_the_function/jungle_fever#w12120occ2, light_resonance_and_the_function/jungle_fever#w12120occ3, light_resonance_and_the_function/jungle_fever#w12120occ4, light_resonance_and_the_function/jungle_fever#w12120occ5, light_resonance_and_the_function/jungle_fever#w12120occ6
+- **leaves** ×1 (lines 65): light_resonance_and_the_function/jungle_fever#w5373
+- **silver light** ×1 (lines 65): light_resonance_and_the_function/jungle_fever#w7438occ4
+- **chroniton-charged arrow** ×1 (lines 65): light_resonance_and_the_function/jungle_fever#w10964occ4
+- **Reptilian shadows** ×1 (lines 69): light_resonance_and_the_function/jungle_fever#w3095occ9
+- **scaled flesh** ×2 (lines 69, 89): light_resonance_and_the_function/jungle_fever#w3786, light_resonance_and_the_function/jungle_fever#w3786occ3
+- **Mika’s shield-wall** ×2 (lines 69, 187): light_resonance_and_the_function/jungle_fever#w7362occ13, light_resonance_and_the_function/jungle_fever#w7362occ19
+- **burnt ozone** ×2 (lines 69, 85): light_resonance_and_the_function/jungle_fever#w1385, light_resonance_and_the_function/jungle_fever#w1385occ2
+- **three scouts** ×1 (lines 69): light_resonance_and_the_function/jungle_fever#w696occ2
+- **obsidian-scaled** ×1 (lines 69): light_resonance_and_the_function/jungle_fever#w4603occ5
+- **scout** ×3 (lines 71, 73, 113): light_resonance_and_the_function/jungle_fever#w4991, light_resonance_and_the_function/jungle_fever#w4991occ2, light_resonance_and_the_function/jungle_fever#w4991occ7
+- **retreating footsteps** ×1 (lines 71): light_resonance_and_the_function/jungle_fever#w2097occ2
+- **creature’s throat** ×1 (lines 71): light_resonance_and_the_function/jungle_fever#w563
+- **throat** ×4 (lines 71, 126, 177, 195): light_resonance_and_the_function/jungle_fever#w6875, light_resonance_and_the_function/jungle_fever#w6875occ2, light_resonance_and_the_function/jungle_fever#w6875occ3, light_resonance_and_the_function/jungle_fever#w6875occ4
+- **Black blood** ×1 (lines 71) [variant of black blood]: light_resonance_and_the_function/jungle_fever#w7524occ2
+- **map of pain etched in vrill** ×1 (lines 73): light_resonance_and_the_function/jungle_fever#w4589
+- **shield-dome** ×2 (lines 75, 285): light_resonance_and_the_function/jungle_fever#w3634occ6, light_resonance_and_the_function/jungle_fever#w3634occ12
+- **scout's corpse** ×1 (lines 77) [variant of scout’s corpse]: light_resonance_and_the_function/jungle_fever#w4991occ3
+- **cold scales** ×1 (lines 77): light_resonance_and_the_function/jungle_fever#w2268occ3
+- **neural lattice** ×1 (lines 77): light_resonance_and_the_function/jungle_fever#w1037occ3
+- **fractal map of agony etched in vrill** ×1 (lines 77): light_resonance_and_the_function/jungle_fever#w13006
+- **Parasite lines** ×1 (lines 77): light_resonance_and_the_function/jungle_fever#w13205occ2
+- **distant nodes** ×1 (lines 77): light_resonance_and_the_function/jungle_fever#w1707occ2
+- **COGNITIVE CORRUPTION VECTORS** ×1 (lines 77) [all caps]: light_resonance_and_the_function/jungle_fever#w13222occ2
+- **NEURAL-SYNTHETIC SYMBIOSIS** ×1 (lines 77) [all caps]: light_resonance_and_the_function/jungle_fever#w13270
+- **TERMINATE HOSTS** ×1 (lines 77) [all caps]: light_resonance_and_the_function/jungle_fever#w9723
+- **FEEDBACK LOOPS** ×1 (lines 77) [all caps]: light_resonance_and_the_function/jungle_fever#w13275
+- **black blood** ×1 (lines 79) [variant of Black blood]: light_resonance_and_the_function/jungle_fever#w2923occ4
+- **violet energy** ×1 (lines 81): light_resonance_and_the_function/jungle_fever#w7233occ6
+- **dying scouts** ×1 (lines 81): light_resonance_and_the_function/jungle_fever#w1620occ3
+- **bloodied blade** ×1 (lines 83): light_resonance_and_the_function/jungle_fever#w7319
+- **psychic shriek** ×1 (lines 85): light_resonance_and_the_function/jungle_fever#w4646occ2
+- **despair** ×3 (lines 85, 109, 195): light_resonance_and_the_function/jungle_fever#w3675, light_resonance_and_the_function/jungle_fever#w3675occ2, light_resonance_and_the_function/jungle_fever#w3675occ3
+- **Chroniton-tipped** ×1 (lines 87): light_resonance_and_the_function/jungle_fever#w11004
+- **scout's twitching spine** ×1 (lines 87): light_resonance_and_the_function/jungle_fever#w4991occ4
+- **winged thunder** ×1 (lines 91): light_resonance_and_the_function/jungle_fever#w13280
+- **WARNING** ×1 (lines 95) [all caps]: light_resonance_and_the_function/jungle_fever#w13283
+- **NODE GAMMA** ×3 (lines 95, 154, 270) [all caps, variant of Node Gamma]: light_resonance_and_the_function/jungle_fever#w13284, light_resonance_and_the_function/jungle_fever#w13284occ2, light_resonance_and_the_function/jungle_fever#w13284occ3
+- **REACTIVATING** ×1 (lines 95) [all caps]: light_resonance_and_the_function/jungle_fever#w13286
+- **PARASITE LOGIC** ×1 (lines 95) [all caps]: light_resonance_and_the_function/jungle_fever#w9305
+- **ADAPTING** ×1 (lines 95) [all caps]: light_resonance_and_the_function/jungle_fever#w13288
+- **Senareth's voice** ×1 (lines 97) [variant of Senareth’s voice]: light_resonance_and_the_function/jungle_fever#w1097occ4
+- **scout's ashen scales** ×1 (lines 101): light_resonance_and_the_function/jungle_fever#w4991occ5
+- **Black veins** ×1 (lines 101) [variant of black veins]: light_resonance_and_the_function/jungle_fever#w7524occ3
+- **Oreck's arrow** ×1 (lines 101) [variant of Oreck’s arrow]: light_resonance_and_the_function/jungle_fever#w8879occ32
+- **chroniton arrow** ×2 (lines 107, 159): light_resonance_and_the_function/jungle_fever#w10964occ5, light_resonance_and_the_function/jungle_fever#w10964occ7
+- **scout’s corpse** ×1 (lines 107) [variant of scout's corpse]: light_resonance_and_the_function/jungle_fever#w4991occ6
+- **gold-green veins** ×3 (lines 107, 221, 283): light_resonance_and_the_function/jungle_fever#w7454occ7, light_resonance_and_the_function/jungle_fever#w7454occ13, light_resonance_and_the_function/jungle_fever#w7454occ15
+- **petrified wood** ×1 (lines 107): light_resonance_and_the_function/jungle_fever#w11746occ3
+- **moss-slick stone** ×1 (lines 107): light_resonance_and_the_function/jungle_fever#w2150occ3
+- **hands** ×1 (lines 109): light_resonance_and_the_function/jungle_fever#w570
+- **ears** ×1 (lines 109): light_resonance_and_the_function/jungle_fever#w2271
+- **silver dome** ×1 (lines 109): light_resonance_and_the_function/jungle_fever#w7438occ6
+- **Corruption** ×1 (lines 111) [variant of corruption]: light_resonance_and_the_function/jungle_fever#w13032
+- **chroniton frequency** ×1 (lines 111): light_resonance_and_the_function/jungle_fever#w10964occ6
+- **applicator** ×1 (lines 111) [variant of Applicator]: light_resonance_and_the_function/jungle_fever#w10896
+- **PARASITE** ×1 (lines 111) [all caps]: light_resonance_and_the_function/jungle_fever#w9305occ2
+- **ISOLATING HOST NEURAL SIGNATURES** ×1 (lines 111) [all caps]: light_resonance_and_the_function/jungle_fever#w13299
+- **ESTABLISHING RESONANT FEEDBACK LOOP** ×1 (lines 111) [all caps]: light_resonance_and_the_function/jungle_fever#w13301
+- **green-gold veins** ×1 (lines 111): light_resonance_and_the_function/jungle_fever#w1119occ6
+- **Oreck’s attack** ×1 (lines 111): light_resonance_and_the_function/jungle_fever#w8879occ34
+- **learning** ×4 (lines 111, 215, 231, 247) [emphasis]: light_resonance_and_the_function/jungle_fever#w1581, light_resonance_and_the_function/jungle_fever#w1581occ2, light_resonance_and_the_function/jungle_fever#w1581occ3, light_resonance_and_the_function/jungle_fever#w1581occ4
+- **Perfecting** ×1 (lines 111): light_resonance_and_the_function/jungle_fever#w13304
+- **corrupted scales** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w4792occ6
+- **fractal patterns** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w13006occ2
+- **poisoned flowers** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w4064occ2
+- **Garden’s requiem** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w1677occ7
+- **winged shadows** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w13280occ2
+- **flight paths** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w1577
+- **dissonant hymn** ×1 (lines 113): light_resonance_and_the_function/jungle_fever#w4596occ2
+- **Ren’s trembling shoulder** ×1 (lines 116): light_resonance_and_the_function/jungle_fever#w9001occ13
+- **Comfort** ×1 (lines 117): light_resonance_and_the_function/jungle_fever#w13309
+- **grave** ×1 (lines 117): light_resonance_and_the_function/jungle_fever#w8648
+- **note** ×2 (lines 121, 229): light_resonance_and_the_function/jungle_fever#w4597, light_resonance_and_the_function/jungle_fever#w4597occ2
+- **cacophony** ×1 (lines 121): light_resonance_and_the_function/jungle_fever#w4660
+- **question** ×1 (lines 122): light_resonance_and_the_function/jungle_fever#w1776
+- **sorrow** ×1 (lines 122): light_resonance_and_the_function/jungle_fever#w9236
+- **fissure** ×3 (lines 130, 165, 187): light_resonance_and_the_function/jungle_fever#w11114, light_resonance_and_the_function/jungle_fever#w11114occ2, light_resonance_and_the_function/jungle_fever#w11114occ3
+- **serpentine root** ×2 (lines 130, 231): light_resonance_and_the_function/jungle_fever#w5615, light_resonance_and_the_function/jungle_fever#w5615occ2
+- **warship’s hull** ×1 (lines 131): light_resonance_and_the_function/jungle_fever#w11745
+- **Anunnaki emitters** ×1 (lines 132): light_resonance_and_the_function/jungle_fever#w2976occ6
+- **Ren’s stolen terror** ×1 (lines 133): light_resonance_and_the_function/jungle_fever#w9001occ14
+- **Halvar’s guilt** ×1 (lines 134): light_resonance_and_the_function/jungle_fever#w12427occ22
+- **Oreck’s faith** ×1 (lines 135): light_resonance_and_the_function/jungle_fever#w8879occ37
+- **Awake** ×1 (lines 137): light_resonance_and_the_function/jungle_fever#w12598
+- **Alive** ×1 (lines 138): light_resonance_and_the_function/jungle_fever#w6912
+- **weapon** ×2 (lines 143, 191): light_resonance_and_the_function/jungle_fever#w3144, light_resonance_and_the_function/jungle_fever#w3144occ2
+- **bait** ×1 (lines 144): light_resonance_and_the_function/jungle_fever#w13313
+- **vine-monster** ×1 (lines 145): light_resonance_and_the_function/jungle_fever#w11297occ11
+- **bark-carved emitters** ×1 (lines 152): light_resonance_and_the_function/jungle_fever#w1395occ2
+- **Legion’s silence** ×1 (lines 152): light_resonance_and_the_function/jungle_fever#w10923occ12
+- **Luminara’s gold light** ×1 (lines 157): light_resonance_and_the_function/jungle_fever#w12253occ20
+- **dissonance** ×3 (lines 159, 193, 227): light_resonance_and_the_function/jungle_fever#w4834, light_resonance_and_the_function/jungle_fever#w4834occ2, light_resonance_and_the_function/jungle_fever#w4834occ3
+- **acidic sap** ×1 (lines 165) [variant of Acidic sap]: light_resonance_and_the_function/jungle_fever#w12866
+- **Mika’s flickering shield** ×1 (lines 165): light_resonance_and_the_function/jungle_fever#w7362occ17
+- **orchids** ×1 (lines 165): light_resonance_and_the_function/jungle_fever#w13325
+- **Halvar’s knuckles** ×1 (lines 167): light_resonance_and_the_function/jungle_fever#w12427occ25
+- **core** ×7 (lines 169, 187, 191, 221, 237, 255, 287): light_resonance_and_the_function/jungle_fever#w104, light_resonance_and_the_function/jungle_fever#w104occ2, light_resonance_and_the_function/jungle_fever#w104occ3, light_resonance_and_the_function/jungle_fever#w104occ4, light_resonance_and_the_function/jungle_fever#w104occ5, light_resonance_and_the_function/jungle_fever#w104occ6 …
+- **Geralt’s voice** ×1 (lines 175): light_resonance_and_the_function/jungle_fever#w6822occ48
+- **Emerald veins** ×1 (lines 177): light_resonance_and_the_function/jungle_fever#w13182occ8
+- **Oreck’s arrow** ×1 (lines 179) [variant of Oreck's arrow]: light_resonance_and_the_function/jungle_fever#w8879occ39
+- **Halvar’s breath** ×1 (lines 179): light_resonance_and_the_function/jungle_fever#w12427occ26
+- **PARASITE ATTENTION THRESHOLD** ×1 (lines 182) [all caps]: light_resonance_and_the_function/jungle_fever#w9305occ3
+- **READY—** ×1 (lines 183) [all caps]: light_resonance_and_the_function/jungle_fever#w13333
+- **Ren’s choked gasp** ×1 (lines 187): light_resonance_and_the_function/jungle_fever#w9001occ20
+- **Acidic sap** ×2 (lines 187, 221) [variant of acidic sap]: light_resonance_and_the_function/jungle_fever#w13334, light_resonance_and_the_function/jungle_fever#w13334occ2
+- **Martian ward-runes** ×1 (lines 189): light_resonance_and_the_function/jungle_fever#w13030occ6
+- **Chroniton energy** ×1 (lines 191) [variant of chroniton energy]: light_resonance_and_the_function/jungle_fever#w11004occ2
+- **temporal anchor** ×1 (lines 191): light_resonance_and_the_function/jungle_fever#w133
+- **Anunnaki drill** ×1 (lines 191): light_resonance_and_the_function/jungle_fever#w2976occ7
+- **Luminara’s light** ×1 (lines 193): light_resonance_and_the_function/jungle_fever#w12253occ23
+- **Mika’s throat** ×1 (lines 195): light_resonance_and_the_function/jungle_fever#w7362occ20
+- **Halvar’s axe-arm** ×1 (lines 195): light_resonance_and_the_function/jungle_fever#w12427occ28
+- **PARASITE ADAPTATION RATE** ×1 (lines 198) [all caps]: light_resonance_and_the_function/jungle_fever#w9305occ4
+- **Luminara’s haft** ×3 (lines 203, 225, 257): light_resonance_and_the_function/jungle_fever#w12253occ24, light_resonance_and_the_function/jungle_fever#w12253occ26, light_resonance_and_the_function/jungle_fever#w12253occ28
+- **relic** ×2 (lines 205, 225): light_resonance_and_the_function/jungle_fever#w4937, light_resonance_and_the_function/jungle_fever#w4937occ2
+- **wings** ×3 (lines 211, 227, 285): light_resonance_and_the_function/jungle_fever#w4537, light_resonance_and_the_function/jungle_fever#w4537occ2, light_resonance_and_the_function/jungle_fever#w4537occ3
+- **duplicate** ×7 (lines 217, 243, 255, 257, 275, 281): light_resonance_and_the_function/jungle_fever#w13350, light_resonance_and_the_function/jungle_fever#w13350occ2, light_resonance_and_the_function/jungle_fever#w13350occ3, light_resonance_and_the_function/jungle_fever#w13350occ4, light_resonance_and_the_function/jungle_fever#w13350occ5, light_resonance_and_the_function/jungle_fever#w13350occ6 …
+- **vision** ×2 (lines 221, 265): light_resonance_and_the_function/jungle_fever#w2717, light_resonance_and_the_function/jungle_fever#w2717occ2
+- **Mika’s shield** ×1 (lines 223): light_resonance_and_the_function/jungle_fever#w7362occ22
+- **Martian glyphs** ×1 (lines 223): light_resonance_and_the_function/jungle_fever#w13030occ7
+- **chroniton tip** ×1 (lines 225): light_resonance_and_the_function/jungle_fever#w10964occ9
+- **fractured shield-dome** ×1 (lines 227): light_resonance_and_the_function/jungle_fever#w2541occ3
+- **root’s core** ×2 (lines 237, 287): light_resonance_and_the_function/jungle_fever#w2648occ16, light_resonance_and_the_function/jungle_fever#w2648occ17
+- **Emergency preservation tactics** ×1 (lines 241): light_resonance_and_the_function/jungle_fever#w7959
+- **tactical readout** ×1 (lines 247): light_resonance_and_the_function/jungle_fever#w2992
+- **resonance scan** ×1 (lines 247): light_resonance_and_the_function/jungle_fever#w496occ13
+- **Legionnaire fear** ×1 (lines 247): light_resonance_and_the_function/jungle_fever#w12745occ4
+- **bio-filaments** ×1 (lines 255): light_resonance_and_the_function/jungle_fever#w3034
+- **neural ports** ×1 (lines 255): light_resonance_and_the_function/jungle_fever#w1037occ5
+- **hive-alert** ×1 (lines 255): light_resonance_and_the_function/jungle_fever#w7857occ3
+- **casing** ×1 (lines 255): light_resonance_and_the_function/jungle_fever#w11769
+- **jungle’s emitters** ×1 (lines 255): light_resonance_and_the_function/jungle_fever#w13134occ25
+- **frequencies** ×1 (lines 261): light_resonance_and_the_function/jungle_fever#w113
+- **occipital nerve cluster** ×1 (lines 263): light_resonance_and_the_function/jungle_fever#w13366
+- **PRIMARY APPLICATOR ONLINE** ×1 (lines 267) [all caps]: light_resonance_and_the_function/jungle_fever#w13368
+- **DUPLICATE LOG TERMINATED** ×1 (lines 268) [all caps]: light_resonance_and_the_function/jungle_fever#w13370
+- **HIVE FEEDBACK LOOP SEVERED** ×1 (lines 269) [all caps]: light_resonance_and_the_function/jungle_fever#w13373
+- **ANALYSIS: NODE GAMMA RESONANCE PATTERN LOCKED TO DUPLICATE PROTOCOLS** ×1 (lines 270) [all caps]: light_resonance_and_the_function/jungle_fever#w13375
+- **PROTOCOL DELTA ENGAGED: COUNTER-RESONANCE MIRRORING READY** ×1 (lines 271) [all caps]: light_resonance_and_the_function/jungle_fever#w13224occ2
+- **Dawn’s first light** ×1 (lines 289): light_resonance_and_the_function/jungle_fever#w6949occ2
+
+## Not found in the cited line (kept for review)
+
+- L5: spires
+- L7: Geralt’s gauntlet
+- L12: spire
+- L14: bow
+- L22: crimson eyes
+- L24: shield-wall
+- L26: bow
+- L34: Applicator
+- L49: Oreck’s bow
+- L51: Halvar’s ax
+- L51: Luminara
+- L53: 
+- L54: Halvar’s axe handle
+- L54: Ren’s blade
+- L56: Oreck’s salvaged armor
+- L56: Mika’s lance
+- L58: Halvar’s axe
+- L58: Geralt’s Applicator
+- L62: 
+- L63: Luminara
+- L63: Ren’s daughter’s name
+- L65: glyphs
+- L69: Halvar’s axe
+- L69: blades
+- L99: shield
+- L101: gold-green
+- L109: bloodied blade
+- L118: Geralt
+- L118: order
+- L119: Luminara
+- L121: Luminara
+- L141: Legion
+- L157: vines
+- L157: Ren’s daughter’s stolen lilt
+- L169: Mika’s lance
+- L171: Ren’s cheek
+- L189: Halvar’s axe
+- L191: Oreck’s arrow
+- L193: emitters
+- L195: Ren’s mind
+- L198: COUNTERMEASURE: RESONANT SACRIFICE? Y/
+- L201: Applicator
+- L205: Luminara
+- L213: Oreck’s arrow
+- L219: 
+- L223: Ren’s temples
+- L225: Oreck’s arrow
+- L229: Saltwick ledger | ?
+- L235: Applicator
+- L237: Applicator
+- L239: Applicator
+- L245: Applicator
+- L245: hive
+- L247: hive
+- L253: Applicator
+- L253: neural ports
+- L257: Applicator
+- L259: Node Gamma
+- L259: song
+- L259: emitters
+- L259: frequencies
+- L265: Applicator
+- L273: Applicator
+- L277: Applicator
+- L277: hive
+- L279: Luminara
+- L281: hive
+- L283: song
+- L291: canopy
+- L293: war
+- L301: hive
+- L303: traitor

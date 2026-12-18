@@ -1,0 +1,43 @@
+{
+  "name": "jorik ch036 profile",
+  "createdAt": "2026-12-16T00:00:00.000Z",
+  "description": "Ob-Scene Profile extraction (2026-12-16): fill, verify, complete. Fills only Identity, Equipment, Appearance and Backstory; every mechanical section stays empty for the designer. Writes 'Jorik P (...)' notes in Test runs; run tools/sheet-check on '(3 final)', then merge_profile. Earlier presets are unchanged.",
+  "blocks": [
+    {
+      "id": "pass1",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/Jorik (ch036).md",
+      "promptFile": "tools/obscene-profile-fill.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik P (1 fill).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass2",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/Jorik (ch036).md",
+      "promptFile": "tools/goblin-profile-verify.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik P (2 verify).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass3",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Test runs/Jorik P (1 fill).md",
+      "promptFile": "tools/goblin-profile-complete.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/Jorik P (3 final).md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+---
+chapter_number: '052'
+chapter: bureaucratic_debt/entry_without_standing
+index_kind: names
+source: book_09_bureaucratic_debt/052_entry_without_standing.md
+source_sha256: deb425ce913b5fe6c5d9962d2aa34e684cdb0f6adeb0672495065264468734f1
+index_basis: mention
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Index · bureaucratic_debt/entry_without_standing
+
+Names only: an occurrence is where a name stands in the text, not proof the character is present.
+
+## Characters
+
+- [[Characters/Geralt|Geralt]]: 39 mentions on 39 lines (as Geralt ×39)
+  - L14: w6822; L16: w6822occ2; L26: w6822occ3; L34: w6822occ4; L44: w6822occ5; L54: w6822occ6; L62: w6822occ7; L72: w6822occ8; L88: w6822occ9; L98: w6822occ10; L110: w6822occ11; L134: w6822occ12; L138: w6822occ13; L140: w6822occ14; L160: w6822occ15; L168: w6822occ16; L174: w6822occ17; L186: w6822occ18; L190: w6822occ19; L202: w6822occ20; L214: w6822occ21; L218: w6822occ22; L260: w6822occ23; L268: w6822occ24; L274: w6822occ25; L278: w6822occ26; L286: w6822occ27; L292: w6822occ28; L296: w6822occ29; L304: w6822occ30; L312: w6822occ31; L316: w6822occ32; L330: w6822occ33; L336: w6822occ34; L370: w6822occ35; L380: w6822occ36; L402: w6822occ37; L416: w6822occ38; L418: w6822occ39
+- [[Characters/Oreck|Oreck]]: 30 mentions on 30 lines (as Oreck ×30)
+  - L12: w8879; L34: w8879occ2; L74: w8879occ3; L80: w8879occ4; L86: w8879occ5; L94: w8879occ6; L96: w8879occ7; L98: w8879occ8; L100: w8879occ9; L104: w8879occ10; L152: w8879occ11; L178: w8879occ12; L182: w8879occ13; L190: w8879occ14; L202: w8879occ15; L208: w8879occ16; L242: w8879occ17; L258: w8879occ18; L278: w8879occ19; L284: w8879occ20; L286: w8879occ21; L288: w8879occ22; L304: w8879occ23; L310: w8879occ24; L320: w8879occ25; L368: w8879occ26; L384: w8879occ27; L400: w8879occ28; L402: w8879occ29; L414: w8879occ30
+
+## Factions
+
+- [[Factions/Anunnaki|Anunnaki]]: 2 mentions on 2 lines (as Anunnaki ×2)
+  - L134: w2976; L174: w2976occ2
+
+## Names not in the Codex
+
+Capitalised and never written lowercase in the manuscript. Not classified.
+
+- Kyh: 26 mentions
+  - L20: w15603; L24: w15603occ2; L28: w15603occ3; L30: w15603occ4; L70: w15603occ5; L76: w15603occ6; L82: w15603occ7; L84: w15603occ8; L86: w15603occ9; L102: w15603occ10; L106: w15603occ11; L110: w15603occ12; L192: w15603occ13; L196: w15603occ14; L204: w15603occ15; L304: w15603occ16; L314: w15603occ17; L314: w15603occ18; L316: w15603occ19; L318: w15603occ20; L322: w15603occ21; L366: w15603occ22; L382: w15603occ23; L384: w15603occ24; L386: w15603occ25; L402: w15603occ26
+- Zar: 8 mentions
+  - L14: w15257; L40: w15257occ2; L164: w15257occ3; L366: w15257occ4; L378: w15257occ5; L394: w15257occ6; L396: w15257occ7; L414: w15257occ8
+- AUTHORITY: 5 mentions
+  - L10: w15711; L52: w15711occ2; L62: w15711occ3; L340: w15711occ4; L406: w15711occ5
+- Adjudication: 5 mentions
+  - L116: w15784; L132: w15784occ2; L132: w15784occ3; L254: w15784occ4; L348: w15784occ5
+- SPIRE: 4 mentions
+  - L10: w15131; L158: w15131occ2; L376: w15131occ3; L406: w15131occ4
+- JURISDICTIONAL: 4 mentions
+  - L52: w15729; L302: w15729occ2; L376: w15729occ3; L406: w15729occ4
+- JURISDICTION: 3 mentions
+  - L10: w15710; L78: w15710occ2; L94: w15710occ3
+- APPEAL: 3 mentions
+  - L65: w15736; L120: w15736occ2; L250: w15736occ3
+- UNREGISTERED: 3 mentions
+  - L108: w15779; L314: w15779occ2; L324: w15779occ3
+- ACTOR: 3 mentions
+  - L108: w15780; L314: w15780occ2; L324: w15780occ3
+- NETWORK: 3 mentions
+  - L120: w6293; L158: w6293occ2; L376: w6293occ3
+- Conclave: 3 mentions
+  - L204: w15872; L206: w15872occ2; L212: w15872occ3
+- STATE: 2 mentions
+  - L10: w15185; L52: w15185occ2
+- FOR: 2 mentions
+  - L10: w13512; L120: w13512occ2
+- YOUR: 2 mentions
+  - L52: w15039; L120: w15039occ2
+- CASE: 2 mentions
+  - L65: w15737; L120: w15737occ2
+- COMBAT: 2 mentions
+  - L94: w13596; L100: w13596occ2
+- THE: 2 mentions
+  - L94: w5472; L128: w5472occ2
+- WITHOUT: 2 mentions
+  - L128: w15794; L250: w15794occ2
+- Pyroclast: 2 mentions
+  - L154: w15266; L156: w15266occ2
+- CORE: 2 mentions
+  - L158: w13924; L376: w13924occ2
+- INTEGRITY: 2 mentions
+  - L158: w15831; L376: w15831occ2
+- DIRECTIVE: 2 mentions
+  - L302: w15907; L376: w15907occ2
+- PROTOCOL: 2 mentions
+  - L302: w13224; L376: w13224occ2
+- INITIATING: 2 mentions
+  - L324: w15931; L376: w15931occ2
+- QUERY: 1 mentions
+  - L10: w15003
+- ARRIVAL: 1 mentions
+  - L10: w14809
+- ZAR: 1 mentions
+  - L10: w15712
+- Ingress: 1 mentions
+  - L22: w15718
+- OCCUPY: 1 mentions
+  - L52: w15728
+- THIS: 1 mentions
+  - L52: w14373
+- LAYER: 1 mentions
+  - L52: w15730
+- PENDING: 1 mentions
+  - L62: w15733
+- REVIEW: 1 mentions
+  - L62: w15734
+- HOLDING: 1 mentions
+  - L66: w15741
+- ADJUDICATION: 1 mentions
+  - L66: w15743
+- VECTOR: 1 mentions
+  - L78: w15748
+- REQUIRES: 1 mentions
+  - L78: w15751
+- DECLARATION: 1 mentions
+  - L78: w15752
+- CERTAINTY: 1 mentions
+  - L78: w15753
+- AVAILABLE: 1 mentions
+  - L94: w15760
+- TRIAL: 1 mentions
+  - L94: w13601
+- CODE: 1 mentions
+  - L94: w15764
+- YOU: 1 mentions
+  - L94: w5240
+- ACCEPT: 1 mentions
+  - L94: w15766
+- BLADE: 1 mentions
+  - L94: w15767
+- CONTRACT: 1 mentions
+  - L100: w14984
+- FORMED: 1 mentions
+  - L100: w15773
+- PARAMETERS: 1 mentions
+  - L100: w15221
+- SET: 1 mentions
+  - L100: w15774
+- APPLIED: 1 mentions
+  - L108: w15778
+- ACTIVE: 1 mentions
+  - L108: w9721
+- RECOGNIZED: 1 mentions
+  - L120: w15789
+- ARGUMENT: 1 mentions
+  - L120: w15791
+- INTERVENTION: 1 mentions
+  - L120: w15531
+- COURT: 1 mentions
+  - L128: w15793
+- GOD: 1 mentions
+  - L128: w15795
+- Nephoretti: 1 mentions
+  - L134: w688
+- RESOURCE: 1 mentions
+  - L156: w15822
+- RISK: 1 mentions
+  - L156: w15823
+- CONTROLLED: 1 mentions
+  - L158: w15826
+- VENTING: 1 mentions
+  - L158: w15827
+- SACRIFICE: 1 mentions
+  - L158: w6658
+- PLANETARY: 1 mentions
+  - L158: w15828
+- BIOMASS: 1 mentions
+  - L158: w15829
+- STABILITY: 1 mentions
+  - L158: w15832
+- ASSURED: 1 mentions
+  - L158: w15833
+- ACTION: 1 mentions
+  - L176: w15847
+- WAS: 1 mentions
+  - L176: w15535
+- EMOTIONALLY: 1 mentions
+  - L176: w15848
+- MOTIVATED: 1 mentions
+  - L176: w15849
+- COMRADESHIP: 1 mentions
+  - L176: w15851
+- INEFFICIENT: 1 mentions
+  - L176: w8600
+- FATALITY: 1 mentions
+  - L176: w15854
+- RATE: 1 mentions
+  - L176: w13342
+- TIME: 1 mentions
+  - L184: w9371
+- BOUGHT: 1 mentions
+  - L184: w15855
+- SECONDS: 1 mentions
+  - L184: w15856
+- VALUE: 1 mentions
+  - L184: w15858
+- COST: 1 mentions
+  - L184: w15441
+- UNITS: 1 mentions
+  - L184: w14242
+- UPDATED: 1 mentions
+  - L302: w15908
+- CORRUPTING: 1 mentions
+  - L302: w15910
+- VARIABLES: 1 mentions
+  - L302: w15911
+- ENFORCEMENT: 1 mentions
+  - L302: w15912
+- Usurpation: 1 mentions
+  - L312: w15923
+- DIRECT: 1 mentions
+  - L324: w15932
+- FEEDBACK: 1 mentions
+  - L324: w13275
+- LOOP: 1 mentions
+  - L324: w13303
+- CONFIRMED: 1 mentions
+  - L340: w15937
+- CLAUSE: 1 mentions
+  - L340: w15939
+- ENACTED: 1 mentions
+  - L340: w15940
+- ALL: 1 mentions
+  - L340: w5238
+- EXECUTIVE: 1 mentions
+  - L340: w15941
+- STRIPPED: 1 mentions
+  - L340: w15942
+- OBSERVER: 1 mentions
+  - L340: w15944
+- ONLY: 1 mentions
+  - L340: w15945
+- MODE: 1 mentions
+  - L340: w15946
+- NULL: 1 mentions
+  - L376: w15184
+- DECOUPLING: 1 mentions
+  - L376: w15964
+- Enheduanna: 1 mentions
+  - L406: w15973
+- REVOKED: 1 mentions
+  - L406: w15974
+- VIA: 1 mentions
+  - L406: w15975
+- FOUNDATIONAL: 1 mentions
+  - L406: w15976
+- SIGNATURE: 1 mentions
+  - L406: w10836

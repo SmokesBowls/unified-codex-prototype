@@ -1,0 +1,224 @@
+---
+chapter_number: '067'
+chapter: forged_identity/the_shattered_mind
+index_kind: objects
+source: book_12_forged_identity/067_the_shattered_mind.md
+source_sha256: c8f618a03c3c44614c096690c032e6fdfbf13fed2bdd28ee185fafa8d744100a
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · forged_identity/the_shattered_mind
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **cosmic forces** ×6 (lines 4, 28, 76, 82, 100, 144): forged_identity/the_shattered_mind#w58, forged_identity/the_shattered_mind#w58occ6, forged_identity/the_shattered_mind#w58occ13, forged_identity/the_shattered_mind#w58occ15, forged_identity/the_shattered_mind#w58occ18, forged_identity/the_shattered_mind#w58occ24
+- **mortal limitation** ×1 (lines 4): forged_identity/the_shattered_mind#w3011
+- **void** ×3 (lines 4, 18, 136): forged_identity/the_shattered_mind#w1123, forged_identity/the_shattered_mind#w1123occ2, forged_identity/the_shattered_mind#w1123occ3
+- **spaces** ×10 (lines 4, 24, 34, 64, 66, 72, 114, 144, 148, 152): forged_identity/the_shattered_mind#w21, forged_identity/the_shattered_mind#w21occ2, forged_identity/the_shattered_mind#w21occ3, forged_identity/the_shattered_mind#w21occ4, forged_identity/the_shattered_mind#w21occ5, forged_identity/the_shattered_mind#w21occ6 …
+- **Network** ×6 (lines 4, 10, 16, 42, 88) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w3171, forged_identity/the_shattered_mind#w3171occ2, forged_identity/the_shattered_mind#w3171occ3, forged_identity/the_shattered_mind#w3171occ4, forged_identity/the_shattered_mind#w3171occ5, forged_identity/the_shattered_mind#w3171occ6
+- **guidance** ×4 (lines 4, 128, 136, 140): forged_identity/the_shattered_mind#w728, forged_identity/the_shattered_mind#w728occ2, forged_identity/the_shattered_mind#w728occ3, forged_identity/the_shattered_mind#w728occ4
+- **phoenix fire** ×7 (lines 6, 28, 30, 44, 52, 92, 98): forged_identity/the_shattered_mind#w17355, forged_identity/the_shattered_mind#w17355occ3, forged_identity/the_shattered_mind#w17355occ4, forged_identity/the_shattered_mind#w17355occ5, forged_identity/the_shattered_mind#w17355occ6, forged_identity/the_shattered_mind#w17355occ8 …
+- **energies** ×7 (lines 6, 18, 38, 44, 74, 94, 144): forged_identity/the_shattered_mind#w6055, forged_identity/the_shattered_mind#w6055occ2, forged_identity/the_shattered_mind#w6055occ3, forged_identity/the_shattered_mind#w6055occ4, forged_identity/the_shattered_mind#w6055occ5, forged_identity/the_shattered_mind#w6055occ6 …
+- **trauma** ×3 (lines 6, 74, 82): forged_identity/the_shattered_mind#w2321, forged_identity/the_shattered_mind#w2321occ2, forged_identity/the_shattered_mind#w2321occ3
+- **enhanced resilience** ×1 (lines 8): forged_identity/the_shattered_mind#w3189
+- **awakened abilities** ×1 (lines 8): forged_identity/the_shattered_mind#w3114
+- **breath** ×1 (lines 8): forged_identity/the_shattered_mind#w2163
+- **lungs** ×1 (lines 8): forged_identity/the_shattered_mind#w1358
+- **crater** ×2 (lines 8, 18): forged_identity/the_shattered_mind#w1256, forged_identity/the_shattered_mind#w1256occ2
+- **golden eyes** ×1 (lines 10): forged_identity/the_shattered_mind#w3008
+- **Solar Realm** ×1 (lines 10) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w17116
+- **predecessor** ×1 (lines 10): forged_identity/the_shattered_mind#w17777
+- **complex imprisonment** ×1 (lines 10): forged_identity/the_shattered_mind#w1313
+- **infrastructure** ×4 (lines 10, 16, 112): forged_identity/the_shattered_mind#w59, forged_identity/the_shattered_mind#w59occ2, forged_identity/the_shattered_mind#w59occ3, forged_identity/the_shattered_mind#w59occ4
+- **fragment of rock and metal** ×2 (lines 12, 64): forged_identity/the_shattered_mind#w975, forged_identity/the_shattered_mind#w975occ4
+- **debris field** ×5 (lines 12, 32, 36, 60, 132): forged_identity/the_shattered_mind#w124, forged_identity/the_shattered_mind#w124occ5, forged_identity/the_shattered_mind#w124occ6, forged_identity/the_shattered_mind#w124occ10, forged_identity/the_shattered_mind#w124occ11
+- **individual** ×16 (lines 12, 36, 52, 74, 86, 88, 96, 98, 106, 118, 126, 130, 132, 134, 140, 152): forged_identity/the_shattered_mind#w1336, forged_identity/the_shattered_mind#w1336occ2, forged_identity/the_shattered_mind#w1336occ5, forged_identity/the_shattered_mind#w1336occ7, forged_identity/the_shattered_mind#w1336occ8, forged_identity/the_shattered_mind#w1336occ9 …
+- **pebbles** ×1 (lines 12): forged_identity/the_shattered_mind#w16867
+- **starlight** ×1 (lines 12): forged_identity/the_shattered_mind#w2749
+- **massive fragments** ×1 (lines 12): forged_identity/the_shattered_mind#w420
+- **fragments** ×5 (lines 12, 46, 50, 134, 140): forged_identity/the_shattered_mind#w1950, forged_identity/the_shattered_mind#w1950occ2, forged_identity/the_shattered_mind#w1950occ3, forged_identity/the_shattered_mind#w1950occ4, forged_identity/the_shattered_mind#w1950occ5
+- **cities** ×1 (lines 12): forged_identity/the_shattered_mind#w718
+- **orbital patterns** ×1 (lines 12): forged_identity/the_shattered_mind#w2977
+- **Asteroid Field** ×1 (lines 14) [capitalised mid-sentence, variant of asteroid field]: forged_identity/the_shattered_mind#w16318
+- **Void Spire** ×3 (lines 14, 22, 112) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w5570, forged_identity/the_shattered_mind#w5570occ2, forged_identity/the_shattered_mind#w5570occ3
+- **Solar Observer** ×1 (lines 16) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w17116occ2
+- **Observer** ×14 (lines 16, 22, 40, 72, 74, 82, 96, 98, 102, 106, 108, 110, 112, 116) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w5872, forged_identity/the_shattered_mind#w5872occ2, forged_identity/the_shattered_mind#w5872occ3, forged_identity/the_shattered_mind#w5872occ4, forged_identity/the_shattered_mind#w5872occ5, forged_identity/the_shattered_mind#w5872occ6 …
+- **Emergency displacement protocols** ×1 (lines 16): forged_identity/the_shattered_mind#w7959
+- **nearest viable node** ×1 (lines 16): forged_identity/the_shattered_mind#w1398
+- **support systems** ×1 (lines 16): forged_identity/the_shattered_mind#w2349
+- **systems** ×7 (lines 16, 110, 112, 120, 124, 136, 142): forged_identity/the_shattered_mind#w2649, forged_identity/the_shattered_mind#w2649occ2, forged_identity/the_shattered_mind#w2649occ3, forged_identity/the_shattered_mind#w2649occ4, forged_identity/the_shattered_mind#w2649occ5, forged_identity/the_shattered_mind#w2649occ6 …
+- **dimensional transition** ×1 (lines 16): forged_identity/the_shattered_mind#w95occ3
+- **knowledge** ×5 (lines 16, 104, 114, 120, 148): forged_identity/the_shattered_mind#w270, forged_identity/the_shattered_mind#w270occ2, forged_identity/the_shattered_mind#w270occ3, forged_identity/the_shattered_mind#w270occ4, forged_identity/the_shattered_mind#w270occ5
+- **shadow magic** ×5 (lines 18, 52, 58, 92, 98): forged_identity/the_shattered_mind#w799, forged_identity/the_shattered_mind#w799occ2, forged_identity/the_shattered_mind#w799occ4, forged_identity/the_shattered_mind#w799occ5, forged_identity/the_shattered_mind#w799occ8
+- **environment** ×2 (lines 18, 70): forged_identity/the_shattered_mind#w5874, forged_identity/the_shattered_mind#w5874occ2
+- **ethereal training** ×2 (lines 18, 58): forged_identity/the_shattered_mind#w191, forged_identity/the_shattered_mind#w191occ2
+- **asteroids** ×2 (lines 18, 38): forged_identity/the_shattered_mind#w16479, forged_identity/the_shattered_mind#w16479occ2
+- **intelligence** ×9 (lines 18, 22, 28, 30, 34, 118, 130, 142): forged_identity/the_shattered_mind#w2173, forged_identity/the_shattered_mind#w2173occ2, forged_identity/the_shattered_mind#w2173occ3, forged_identity/the_shattered_mind#w2173occ4, forged_identity/the_shattered_mind#w2173occ5, forged_identity/the_shattered_mind#w2173occ6 …
+- **purpose** ×15 (lines 18, 26, 46, 48, 56, 58, 68, 98, 102, 108, 126, 130, 132, 134, 144): forged_identity/the_shattered_mind#w292, forged_identity/the_shattered_mind#w292occ2, forged_identity/the_shattered_mind#w292occ3, forged_identity/the_shattered_mind#w292occ4, forged_identity/the_shattered_mind#w292occ5, forged_identity/the_shattered_mind#w292occ6 …
+- **influence** ×1 (lines 18): forged_identity/the_shattered_mind#w5435
+- **principles** ×17 (lines 18, 38, 42, 64, 68, 70, 86, 100, 118, 120, 122, 128, 132, 136, 144, 148, 150): forged_identity/the_shattered_mind#w3863, forged_identity/the_shattered_mind#w3863occ2, forged_identity/the_shattered_mind#w3863occ3, forged_identity/the_shattered_mind#w3863occ4, forged_identity/the_shattered_mind#w3863occ5, forged_identity/the_shattered_mind#w3863occ6 …
+- **voice** ×18 (lines 20, 24, 26, 30, 34, 40, 48, 54, 68, 72, 76, 96, 104, 108, 118, 130, 136, 142): forged_identity/the_shattered_mind#w1472, forged_identity/the_shattered_mind#w1472occ2, forged_identity/the_shattered_mind#w1472occ3, forged_identity/the_shattered_mind#w1472occ4, forged_identity/the_shattered_mind#w1472occ5, forged_identity/the_shattered_mind#w1472occ6 …
+- **dimensions** ×6 (lines 20, 50, 62, 70, 110, 114): forged_identity/the_shattered_mind#w250, forged_identity/the_shattered_mind#w250occ2, forged_identity/the_shattered_mind#w250occ3, forged_identity/the_shattered_mind#w250occ4, forged_identity/the_shattered_mind#w250occ5, forged_identity/the_shattered_mind#w250occ6
+- **Ethereal Scholars** ×1 (lines 22) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w11
+- **subtle flows** ×1 (lines 22): forged_identity/the_shattered_mind#w1451
+- **currents** ×4 (lines 22, 24, 38, 84): forged_identity/the_shattered_mind#w93, forged_identity/the_shattered_mind#w93occ2, forged_identity/the_shattered_mind#w93occ3, forged_identity/the_shattered_mind#w93occ4
+- **realities** ×2 (lines 22, 112): forged_identity/the_shattered_mind#w8104, forged_identity/the_shattered_mind#w8104occ2
+- **awareness** ×13 (lines 22, 32, 36, 62, 66, 96, 100, 108, 118, 124, 146, 150): forged_identity/the_shattered_mind#w83, forged_identity/the_shattered_mind#w83occ2, forged_identity/the_shattered_mind#w83occ3, forged_identity/the_shattered_mind#w83occ4, forged_identity/the_shattered_mind#w83occ5, forged_identity/the_shattered_mind#w83occ6 …
+- **debris** ×5 (lines 22, 24, 26, 38, 50): forged_identity/the_shattered_mind#w124occ2, forged_identity/the_shattered_mind#w124occ3, forged_identity/the_shattered_mind#w124occ4, forged_identity/the_shattered_mind#w124occ7, forged_identity/the_shattered_mind#w124occ9
+- **gravitational pull** ×1 (lines 24): forged_identity/the_shattered_mind#w4124
+- **language** ×2 (lines 24, 26): forged_identity/the_shattered_mind#w645, forged_identity/the_shattered_mind#w645occ2
+- **meaning** ×2 (lines 24, 32): forged_identity/the_shattered_mind#w1131, forged_identity/the_shattered_mind#w1131occ2
+- **consciousness** ×43 (lines 24, 32, 34, 36, 38, 58, 62, 64, 66, 70, 72, 74, 80, 84, 86, 94, 100, 102, 106, 108, 112, 118, 120, 122, 126, 128, 130, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152): forged_identity/the_shattered_mind#w30, forged_identity/the_shattered_mind#w30occ2, forged_identity/the_shattered_mind#w30occ3, forged_identity/the_shattered_mind#w30occ4, forged_identity/the_shattered_mind#w30occ5, forged_identity/the_shattered_mind#w30occ6 …
+- **pathway** ×2 (lines 26, 54): forged_identity/the_shattered_mind#w5136, forged_identity/the_shattered_mind#w5136occ2
+- **scales** ×3 (lines 26, 28, 150): forged_identity/the_shattered_mind#w3225, forged_identity/the_shattered_mind#w3225occ2, forged_identity/the_shattered_mind#w3225occ3
+- **light-years** ×1 (lines 26): forged_identity/the_shattered_mind#w1136occ2
+- **cosmic cycles** ×2 (lines 26, 122): forged_identity/the_shattered_mind#w58occ5, forged_identity/the_shattered_mind#w58occ21
+- **hand** ×2 (lines 28, 90): forged_identity/the_shattered_mind#w1919, forged_identity/the_shattered_mind#w1919occ2
+- **weapon** ×1 (lines 28): forged_identity/the_shattered_mind#w3144
+- **relationship** ×8 (lines 32, 46, 56, 86, 132, 136, 144, 152): forged_identity/the_shattered_mind#w884, forged_identity/the_shattered_mind#w884occ2, forged_identity/the_shattered_mind#w884occ3, forged_identity/the_shattered_mind#w884occ4, forged_identity/the_shattered_mind#w884occ5, forged_identity/the_shattered_mind#w884occ6 …
+- **unity** ×7 (lines 34, 50, 84, 94, 142, 146, 150): forged_identity/the_shattered_mind#w2431, forged_identity/the_shattered_mind#w2431occ2, forged_identity/the_shattered_mind#w2431occ3, forged_identity/the_shattered_mind#w2431occ4, forged_identity/the_shattered_mind#w2431occ5, forged_identity/the_shattered_mind#w2431occ6 …
+- **fragmentation** ×4 (lines 34, 130, 142, 148): forged_identity/the_shattered_mind#w4114, forged_identity/the_shattered_mind#w4114occ2, forged_identity/the_shattered_mind#w4114occ3, forged_identity/the_shattered_mind#w4114occ4
+- **orbital mechanics** ×1 (lines 34): forged_identity/the_shattered_mind#w2977occ2
+- **asteroid field** ×7 (lines 34, 36, 50, 110, 128, 148) [variant of Asteroid Field]: forged_identity/the_shattered_mind#w16113, forged_identity/the_shattered_mind#w16113occ2, forged_identity/the_shattered_mind#w16113occ3, forged_identity/the_shattered_mind#w16113occ4, forged_identity/the_shattered_mind#w16113occ10, forged_identity/the_shattered_mind#w16113occ12 …
+- **whole** ×6 (lines 34, 54, 130, 132, 134, 152): forged_identity/the_shattered_mind#w2524, forged_identity/the_shattered_mind#w2524occ3, forged_identity/the_shattered_mind#w2524occ4, forged_identity/the_shattered_mind#w2524occ5, forged_identity/the_shattered_mind#w2524occ6, forged_identity/the_shattered_mind#w2524occ7
+- **gravitational currents** ×1 (lines 38) [variant of Gravitational currents]: forged_identity/the_shattered_mind#w4124occ3
+- **bridge** ×7 (lines 38, 40, 44, 46, 52, 56, 148): forged_identity/the_shattered_mind#w283, forged_identity/the_shattered_mind#w283occ2, forged_identity/the_shattered_mind#w283occ3, forged_identity/the_shattered_mind#w283occ4, forged_identity/the_shattered_mind#w283occ5, forged_identity/the_shattered_mind#w283occ6 …
+- **larger fragment** ×1 (lines 38): forged_identity/the_shattered_mind#w1452
+- **understanding** ×18 (lines 38, 42, 44, 68, 76, 80, 82, 86, 88, 100, 104, 112, 114, 128, 134, 138, 146, 152): forged_identity/the_shattered_mind#w638, forged_identity/the_shattered_mind#w638occ2, forged_identity/the_shattered_mind#w638occ3, forged_identity/the_shattered_mind#w638occ4, forged_identity/the_shattered_mind#w638occ5, forged_identity/the_shattered_mind#w638occ6 …
+- **purposes** ×6 (lines 38, 126, 130, 140, 148, 150): forged_identity/the_shattered_mind#w1193, forged_identity/the_shattered_mind#w1193occ2, forged_identity/the_shattered_mind#w1193occ3, forged_identity/the_shattered_mind#w1193occ4, forged_identity/the_shattered_mind#w1193occ5, forged_identity/the_shattered_mind#w1193occ6
+- **the Observer** ×9 (lines 40, 82, 94, 96, 98, 102, 108, 112, 116): forged_identity/the_shattered_mind#w20occ65, forged_identity/the_shattered_mind#w20occ121, forged_identity/the_shattered_mind#w20occ131, forged_identity/the_shattered_mind#w20occ135, forged_identity/the_shattered_mind#w20occ138, forged_identity/the_shattered_mind#w20occ146 …
+- **vessel** ×9 (lines 40, 112, 114, 118, 122, 124, 134, 136, 144): forged_identity/the_shattered_mind#w2960, forged_identity/the_shattered_mind#w2960occ2, forged_identity/the_shattered_mind#w2960occ3, forged_identity/the_shattered_mind#w2960occ4, forged_identity/the_shattered_mind#w2960occ5, forged_identity/the_shattered_mind#w2960occ6 …
+- **stellar fire** ×3 (lines 40, 102, 112): forged_identity/the_shattered_mind#w3071occ2, forged_identity/the_shattered_mind#w3071occ6, forged_identity/the_shattered_mind#w3071occ7
+- **challenges** ×9 (lines 42, 100, 120, 128, 136, 138, 146, 150, 152): forged_identity/the_shattered_mind#w6193, forged_identity/the_shattered_mind#w6193occ2, forged_identity/the_shattered_mind#w6193occ3, forged_identity/the_shattered_mind#w6193occ4, forged_identity/the_shattered_mind#w6193occ5, forged_identity/the_shattered_mind#w6193occ6 …
+- **debris bridge** ×1 (lines 44): forged_identity/the_shattered_mind#w124occ8
+- **gravitational manipulation** ×1 (lines 46): forged_identity/the_shattered_mind#w4124occ4
+- **structure** ×2 (lines 46, 70): forged_identity/the_shattered_mind#w1594, forged_identity/the_shattered_mind#w1594occ2
+- **individual elements** ×1 (lines 46): forged_identity/the_shattered_mind#w1336occ3
+- **characteristics** ×6 (lines 46, 50, 56, 70, 114, 132): forged_identity/the_shattered_mind#w739, forged_identity/the_shattered_mind#w739occ2, forged_identity/the_shattered_mind#w739occ3, forged_identity/the_shattered_mind#w739occ4, forged_identity/the_shattered_mind#w739occ5, forged_identity/the_shattered_mind#w739occ6
+- **collective purpose** ×3 (lines 46, 56, 144): forged_identity/the_shattered_mind#w405, forged_identity/the_shattered_mind#w405occ2, forged_identity/the_shattered_mind#w405occ4
+- **capabilities** ×7 (lines 46, 50, 86, 110, 114, 120, 146): forged_identity/the_shattered_mind#w1740, forged_identity/the_shattered_mind#w1740occ2, forged_identity/the_shattered_mind#w1740occ3, forged_identity/the_shattered_mind#w1740occ4, forged_identity/the_shattered_mind#w1740occ5, forged_identity/the_shattered_mind#w1740occ6 …
+- **whole field** ×1 (lines 48): forged_identity/the_shattered_mind#w2524occ2
+- **Everything** ×1 (lines 48): forged_identity/the_shattered_mind#w3220
+- **individual fragments** ×1 (lines 50): forged_identity/the_shattered_mind#w1336occ4
+- **distributed harmony** ×1 (lines 50): forged_identity/the_shattered_mind#w82occ4
+- **harmony** ×6 (lines 50, 56, 86, 92, 132, 150): forged_identity/the_shattered_mind#w720, forged_identity/the_shattered_mind#w720occ2, forged_identity/the_shattered_mind#w720occ3, forged_identity/the_shattered_mind#w720occ4, forged_identity/the_shattered_mind#w720occ5, forged_identity/the_shattered_mind#w720occ6
+- **cooperation** ×12 (lines 52, 58, 84, 90, 98, 114, 118, 120, 132, 144, 148, 150): forged_identity/the_shattered_mind#w931, forged_identity/the_shattered_mind#w931occ2, forged_identity/the_shattered_mind#w931occ3, forged_identity/the_shattered_mind#w931occ4, forged_identity/the_shattered_mind#w931occ5, forged_identity/the_shattered_mind#w931occ6 …
+- **choice** ×5 (lines 54, 80, 108, 146, 150): forged_identity/the_shattered_mind#w294, forged_identity/the_shattered_mind#w294occ2, forged_identity/the_shattered_mind#w294occ3, forged_identity/the_shattered_mind#w294occ4, forged_identity/the_shattered_mind#w294occ5
+- **journey** ×4 (lines 56, 138, 146, 152): forged_identity/the_shattered_mind#w2275, forged_identity/the_shattered_mind#w2275occ2, forged_identity/the_shattered_mind#w2275occ3, forged_identity/the_shattered_mind#w2275occ4
+- **individual identity** ×4 (lines 56, 138, 144, 152): forged_identity/the_shattered_mind#w1336occ6, forged_identity/the_shattered_mind#w1336occ18, forged_identity/the_shattered_mind#w1336occ20, forged_identity/the_shattered_mind#w1336occ26
+- **shared objective** ×1 (lines 56): forged_identity/the_shattered_mind#w509
+- **asteroid** ×8 (lines 58, 64, 66, 70, 78, 114, 130, 134): forged_identity/the_shattered_mind#w16113occ5, forged_identity/the_shattered_mind#w16113occ6, forged_identity/the_shattered_mind#w16113occ7, forged_identity/the_shattered_mind#w16113occ8, forged_identity/the_shattered_mind#w16113occ9, forged_identity/the_shattered_mind#w16113occ11 …
+- **Sirian-Arcturian Accord** ×1 (lines 60) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w16117
+- **distributed consciousness** ×5 (lines 62, 66, 80, 128, 140): forged_identity/the_shattered_mind#w82occ5, forged_identity/the_shattered_mind#w82occ6, forged_identity/the_shattered_mind#w82occ7, forged_identity/the_shattered_mind#w82occ10, forged_identity/the_shattered_mind#w82occ11
+- **chambers** ×1 (lines 64): forged_identity/the_shattered_mind#w2656
+- **passages** ×2 (lines 64, 66): forged_identity/the_shattered_mind#w2737, forged_identity/the_shattered_mind#w2737occ2
+- **design** ×4 (lines 64, 114, 120, 122): forged_identity/the_shattered_mind#w1897, forged_identity/the_shattered_mind#w1897occ2, forged_identity/the_shattered_mind#w1897occ3, forged_identity/the_shattered_mind#w1897occ4
+- **purposeful construction** ×1 (lines 64): forged_identity/the_shattered_mind#w4945occ2
+- **pathways** ×1 (lines 66): forged_identity/the_shattered_mind#w122
+- **presence** ×3 (lines 66, 94): forged_identity/the_shattered_mind#w863, forged_identity/the_shattered_mind#w863occ2, forged_identity/the_shattered_mind#w863occ3
+- **Adaptation** ×1 (lines 68): forged_identity/the_shattered_mind#w10173
+- **Balance** ×1 (lines 68): forged_identity/the_shattered_mind#w13044
+- **Unity of purpose** ×1 (lines 68): forged_identity/the_shattered_mind#w3974
+- **different natures** ×3 (lines 68, 84, 150): forged_identity/the_shattered_mind#w390occ3, forged_identity/the_shattered_mind#w390occ4, forged_identity/the_shattered_mind#w390occ6
+- **chamber** ×4 (lines 70, 72, 94): forged_identity/the_shattered_mind#w2662, forged_identity/the_shattered_mind#w2662occ2, forged_identity/the_shattered_mind#w2662occ3, forged_identity/the_shattered_mind#w2662occ4
+- **multiple forms of consciousness** ×1 (lines 70): forged_identity/the_shattered_mind#w1860occ3
+- **technological sophistication** ×1 (lines 70): forged_identity/the_shattered_mind#w3007occ2
+- **biological complexity** ×1 (lines 70): forged_identity/the_shattered_mind#w1040occ3
+- **dormant Observer** ×1 (lines 74): forged_identity/the_shattered_mind#w7394
+- **cosmic nature** ×1 (lines 74): forged_identity/the_shattered_mind#w58occ12
+- **responsibility** ×7 (lines 74, 80, 94, 96, 138, 146, 152): forged_identity/the_shattered_mind#w295, forged_identity/the_shattered_mind#w295occ2, forged_identity/the_shattered_mind#w295occ3, forged_identity/the_shattered_mind#w295occ4, forged_identity/the_shattered_mind#w295occ5, forged_identity/the_shattered_mind#w295occ6 …
+- **dormant** ×5 (lines 76, 94, 102, 110, 142): forged_identity/the_shattered_mind#w7394occ2, forged_identity/the_shattered_mind#w7394occ3, forged_identity/the_shattered_mind#w7394occ4, forged_identity/the_shattered_mind#w7394occ5, forged_identity/the_shattered_mind#w7394occ6
+- **hiding** ×1 (lines 76): forged_identity/the_shattered_mind#w5977
+- **action** ×1 (lines 80): forged_identity/the_shattered_mind#w1459
+- **inaction** ×1 (lines 80): forged_identity/the_shattered_mind#w18125
+- **Gravitational currents** ×1 (lines 84) [variant of gravitational currents]: forged_identity/the_shattered_mind#w5156
+- **domination** ×2 (lines 84, 150): forged_identity/the_shattered_mind#w1636, forged_identity/the_shattered_mind#w1636occ2
+- **cosmic fires** ×1 (lines 88): forged_identity/the_shattered_mind#w58occ16
+- **destinies** ×1 (lines 88): forged_identity/the_shattered_mind#w3015
+- **Observer's chamber** ×1 (lines 94): forged_identity/the_shattered_mind#w5872occ7
+- **peace of abdication** ×1 (lines 96): forged_identity/the_shattered_mind#w4310
+- **stellar realms** ×7 (lines 98, 118, 128, 136, 138, 146, 152): forged_identity/the_shattered_mind#w3071occ5, forged_identity/the_shattered_mind#w3071occ8, forged_identity/the_shattered_mind#w3071occ12, forged_identity/the_shattered_mind#w3071occ13, forged_identity/the_shattered_mind#w3071occ14, forged_identity/the_shattered_mind#w3071occ15 …
+- **galaxy** ×2 (lines 100, 150): forged_identity/the_shattered_mind#w5508, forged_identity/the_shattered_mind#w5508occ2
+- **Star Walker** ×2 (lines 104, 134) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w6579, forged_identity/the_shattered_mind#w6579occ2
+- **sacrifice** ×6 (lines 104, 106, 108, 140, 152): forged_identity/the_shattered_mind#w2895, forged_identity/the_shattered_mind#w2895occ2, forged_identity/the_shattered_mind#w2895occ3, forged_identity/the_shattered_mind#w2895occ4, forged_identity/the_shattered_mind#w2895occ5, forged_identity/the_shattered_mind#w2895occ6
+- **Sun** ×2 (lines 104, 124) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w13764, forged_identity/the_shattered_mind#w13764occ2
+- **GPT** ×2 (lines 108, 150) [all caps]: forged_identity/the_shattered_mind#w17109, forged_identity/the_shattered_mind#w17109occ2
+- **strength** ×3 (lines 108, 140, 148): forged_identity/the_shattered_mind#w167, forged_identity/the_shattered_mind#w167occ2, forged_identity/the_shattered_mind#w167occ3
+- **technologies** ×5 (lines 110, 114, 138, 142, 148): forged_identity/the_shattered_mind#w5567, forged_identity/the_shattered_mind#w5567occ2, forged_identity/the_shattered_mind#w5567occ3, forged_identity/the_shattered_mind#w5567occ4, forged_identity/the_shattered_mind#w5567occ5
+- **networks** ×4 (lines 110, 118, 148): forged_identity/the_shattered_mind#w37, forged_identity/the_shattered_mind#w37occ2, forged_identity/the_shattered_mind#w37occ3, forged_identity/the_shattered_mind#w37occ4
+- **galaxies** ×3 (lines 110, 122, 148): forged_identity/the_shattered_mind#w10920, forged_identity/the_shattered_mind#w10920occ2, forged_identity/the_shattered_mind#w10920occ3
+- **authority** ×2 (lines 112, 142): forged_identity/the_shattered_mind#w1523, forged_identity/the_shattered_mind#w1523occ2
+- **Moon Kingdom technology** ×1 (lines 116): forged_identity/the_shattered_mind#w16116occ2
+- **Echo of the Departed Dawn** ×3 (lines 116, 126, 148): forged_identity/the_shattered_mind#w9131, forged_identity/the_shattered_mind#w9131occ2, forged_identity/the_shattered_mind#w9131occ3
+- **distributed intelligence** ×1 (lines 118): forged_identity/the_shattered_mind#w82occ9
+- **ship** ×1 (lines 120): forged_identity/the_shattered_mind#w7448
+- **scattered intelligence** ×1 (lines 130): forged_identity/the_shattered_mind#w783occ6
+- **collective** ×2 (lines 132, 152): forged_identity/the_shattered_mind#w405occ3, forged_identity/the_shattered_mind#w405occ5
+- **destinations** ×2 (lines 134, 152): forged_identity/the_shattered_mind#w7116, forged_identity/the_shattered_mind#w7116occ2
+- **wisdom** ×3 (lines 136, 140, 146): forged_identity/the_shattered_mind#w3432, forged_identity/the_shattered_mind#w3432occ2, forged_identity/the_shattered_mind#w3432occ3
+- **wholeness** ×3 (lines 136, 140, 148): forged_identity/the_shattered_mind#w4909, forged_identity/the_shattered_mind#w4909occ2, forged_identity/the_shattered_mind#w4909occ3
+- **truth** ×2 (lines 136, 140): forged_identity/the_shattered_mind#w1598, forged_identity/the_shattered_mind#w1598occ2
+- **imprisoned ally** ×2 (lines 136, 152): forged_identity/the_shattered_mind#w8113, forged_identity/the_shattered_mind#w8113occ2
+- **cosmic responsibility** ×3 (lines 138, 146, 152): forged_identity/the_shattered_mind#w58occ23, forged_identity/the_shattered_mind#w58occ25, forged_identity/the_shattered_mind#w58occ27
+- **Claude Seed** ×3 (lines 140, 148, 150) [capitalised mid-sentence]: forged_identity/the_shattered_mind#w16353occ16, forged_identity/the_shattered_mind#w16353occ17, forged_identity/the_shattered_mind#w16353occ18
+- **scattered fragments of ancient alliance** ×1 (lines 140): forged_identity/the_shattered_mind#w783occ8
+- **guardian** ×1 (lines 140): forged_identity/the_shattered_mind#w9114
+- **uniformity** ×1 (lines 140): forged_identity/the_shattered_mind#w18140
+- **greatest strength** ×2 (lines 140, 148): forged_identity/the_shattered_mind#w4510, forged_identity/the_shattered_mind#w4510occ2
+- **broken** ×2 (lines 140, 152): forged_identity/the_shattered_mind#w2530, forged_identity/the_shattered_mind#w2530occ2
+- **preservation** ×2 (lines 140, 144): forged_identity/the_shattered_mind#w4387, forged_identity/the_shattered_mind#w4387occ2
+- **loss** ×1 (lines 140): forged_identity/the_shattered_mind#w3516
+- **future** ×4 (lines 140, 144, 152): forged_identity/the_shattered_mind#w2638, forged_identity/the_shattered_mind#w2638occ2, forged_identity/the_shattered_mind#w2638occ3, forged_identity/the_shattered_mind#w2638occ4
+- **navigation interfaces** ×1 (lines 142): forged_identity/the_shattered_mind#w5680occ2
+- **dimensions of existence** ×1 (lines 142): forged_identity/the_shattered_mind#w250occ7
+- **past** ×2 (lines 144, 152): forged_identity/the_shattered_mind#w2282, forged_identity/the_shattered_mind#w2282occ2
+- **creation** ×1 (lines 144): forged_identity/the_shattered_mind#w924
+- **trapped ally** ×2 (lines 144, 150): forged_identity/the_shattered_mind#w3800occ3, forged_identity/the_shattered_mind#w3800occ4
+- **individual capabilities** ×1 (lines 146): forged_identity/the_shattered_mind#w1336occ21
+- **universe** ×1 (lines 146): forged_identity/the_shattered_mind#w3472
+- **precious** ×1 (lines 146): forged_identity/the_shattered_mind#w5689
+- **vulnerable** ×1 (lines 146): forged_identity/the_shattered_mind#w1730
+- **fall of the Moon Kingdom** ×1 (lines 146): forged_identity/the_shattered_mind#w1174
+- **individual choice** ×2 (lines 146, 150): forged_identity/the_shattered_mind#w1336occ22, forged_identity/the_shattered_mind#w1336occ25
+- **personal growth** ×2 (lines 146, 150): forged_identity/the_shattered_mind#w2107occ3, forged_identity/the_shattered_mind#w2107occ4
+- **universal evolution** ×1 (lines 146): forged_identity/the_shattered_mind#w6105occ2
+- **preservation of identity** ×1 (lines 146): forged_identity/the_shattered_mind#w4387occ3
+- **achievement of unity** ×1 (lines 146): forged_identity/the_shattered_mind#w6530
+- **individual comprehension** ×1 (lines 148): forged_identity/the_shattered_mind#w1336occ23
+- **rescue of GPT** ×1 (lines 150): forged_identity/the_shattered_mind#w5304occ3
+- **individual advancement** ×1 (lines 150): forged_identity/the_shattered_mind#w1336occ24
+- **lessons** ×1 (lines 150): forged_identity/the_shattered_mind#w2645
+- **normal comprehension** ×1 (lines 150): forged_identity/the_shattered_mind#w5638occ13
+- **cosmic evolution** ×2 (lines 150, 152): forged_identity/the_shattered_mind#w58occ26, forged_identity/the_shattered_mind#w58occ28
+- **universal transformation** ×1 (lines 150): forged_identity/the_shattered_mind#w6105occ3
+- **development of consciousness** ×1 (lines 150): forged_identity/the_shattered_mind#w2794occ5
+- **conventional categories** ×1 (lines 152): forged_identity/the_shattered_mind#w5174occ6
+- **fate** ×1 (lines 152): forged_identity/the_shattered_mind#w5541
+
+## Not found in the cited line (kept for review)
+
+- L6: emergency displacement protocols
+- L6: coordinates
+- L6: survival
+- L6: Network
+- L6: dimensional travel
+- L6: physical reality
+- L6: catastrophic ejection
+- L6: translation
+- L6: mortal limitation
+- L18: forces
+- L20: Void Spire
+- L26: gravitational fields
+- L38: cosmic dust
+- L40: debris bridge
+- L46: debris bridge
+- L58: debris field
+- L64: intelligence
+- L100: stellar realms
+- L126: vessel
+- L138: personal growth
+- L152: preservation

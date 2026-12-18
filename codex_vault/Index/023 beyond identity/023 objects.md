@@ -1,0 +1,359 @@
+---
+chapter_number: '023'
+chapter: sage_saga/beyond_identity
+index_kind: objects
+source: book_04_sage_saga/023_beyond_identity.md
+source_sha256: 0649ec31419015c693b3375fe04dfbc3d82281893b15990134fce05fe805d5f5
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/beyond_identity
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene** ×9 (lines 4, 6, 43, 70, 77, 108, 110, 115, 186): L4, L6, sage_saga/beyond_identity#w6124, L70, sage_saga/beyond_identity#w6124occ2, L108 …
+- **location** ×5 (lines 7, 39, 111, 148, 189): sage_saga/beyond_identity#w5048, sage_saga/beyond_identity#w5048occ2, sage_saga/beyond_identity#w5048occ4, sage_saga/beyond_identity#w5048occ5, sage_saga/beyond_identity#w5048occ6
+- **time** ×20 (lines 8, 20, 40, 53, 56, 74, 86, 112, 121, 149, 157, 190, 198, 208): sage_saga/beyond_identity#w328, sage_saga/beyond_identity#w328occ2, sage_saga/beyond_identity#w328occ3, sage_saga/beyond_identity#w328occ4, sage_saga/beyond_identity#w328occ5, sage_saga/beyond_identity#w328occ6 …
+- **year 14,000** ×3 (lines 8, 40, 74) [variant of Year 14,000]: sage_saga/beyond_identity#w2461, sage_saga/beyond_identity#w2461occ2, sage_saga/beyond_identity#w2461occ3
+- **participants** ×6 (lines 9, 41, 75, 113, 150, 191): sage_saga/beyond_identity#w6117, sage_saga/beyond_identity#w6117occ2, sage_saga/beyond_identity#w6117occ3, sage_saga/beyond_identity#w6117occ4, sage_saga/beyond_identity#w6117occ5, sage_saga/beyond_identity#w6117occ6
+- **The Sage** ×30 (lines 9, 13, 19, 29, 41, 45, 50, 61, 64, 75, 79, 84, 91, 94, 113, 122, 129, 133, 140, 150, 159, 166, 170, 174, 179, 191, 195, 199, 212, 220) [capitalised mid-sentence]: sage_saga/beyond_identity#w10, sage_saga/beyond_identity#w10occ2, sage_saga/beyond_identity#w10occ5, sage_saga/beyond_identity#w10occ10, sage_saga/beyond_identity#w10occ12, sage_saga/beyond_identity#w10occ13 …
+- **Sage** ×50 (lines 9, 10, 13, 19, 29, 41, 42, 45, 50, 61, 64, 75, 76, 79, 84, 89, 91, 94, 96, 97, 99, 100, 102, 103, 113, 114, 117, 122, 125, 129, 133, 135, 137, 140, 150, 151, 159, 166, 170, 174, 179, 191, 192, 195, 199, 212, 216, 220) [capitalised mid-sentence]: sage_saga/beyond_identity#w5627, sage_saga/beyond_identity#w5627occ2, sage_saga/beyond_identity#w5627occ3, sage_saga/beyond_identity#w5627occ4, sage_saga/beyond_identity#w5627occ5, sage_saga/beyond_identity#w5627occ6 …
+- **focus** ×6 (lines 10, 42, 76, 114, 151, 192): sage_saga/beyond_identity#w2564, sage_saga/beyond_identity#w2564occ2, sage_saga/beyond_identity#w2564occ3, sage_saga/beyond_identity#w2564occ4, sage_saga/beyond_identity#w2564occ5, sage_saga/beyond_identity#w2564occ6
+- **individual identity** ×23 (lines 10, 13, 18, 20, 23, 25, 28, 52, 53, 57, 61, 62, 84, 86, 87, 93, 102, 124, 127, 168, 200, 205, 216) [variant of Individual identity]: sage_saga/beyond_identity#w1336, sage_saga/beyond_identity#w1336occ3, sage_saga/beyond_identity#w1336occ4, sage_saga/beyond_identity#w1336occ6, sage_saga/beyond_identity#w1336occ12, sage_saga/beyond_identity#w1336occ14 …
+- **individual existence** ×8 (lines 10, 22, 26, 27, 50, 89, 92, 97): sage_saga/beyond_identity#w1336occ2, sage_saga/beyond_identity#w1336occ10, sage_saga/beyond_identity#w1336occ16, sage_saga/beyond_identity#w1336occ17, sage_saga/beyond_identity#w1336occ24, sage_saga/beyond_identity#w1336occ62 …
+- **existence** ×21 (lines 10, 19, 22, 24, 26, 27, 50, 86, 89, 92, 93, 97, 103, 104, 124, 141, 173, 202, 211, 213, 214) [variant of Existence]: sage_saga/beyond_identity#w377, sage_saga/beyond_identity#w377occ2, sage_saga/beyond_identity#w377occ3, sage_saga/beyond_identity#w377occ4, sage_saga/beyond_identity#w377occ5, sage_saga/beyond_identity#w377occ6 …
+- **universal** ×67 (lines 10, 13, 19, 20, 21, 23, 24, 29, 45, 49, 50, 52, 53, 54, 56, 57, 58, 60, 63, 70, 79, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 102, 103, 127, 129, 133, 137, 160, 162, 175, 199, 201, 202, 216): sage_saga/beyond_identity#w6105, sage_saga/beyond_identity#w6105occ2, sage_saga/beyond_identity#w6105occ3, sage_saga/beyond_identity#w6105occ4, sage_saga/beyond_identity#w6105occ5, sage_saga/beyond_identity#w6105occ6 …
+- **continuity** ×7 (lines 11, 21, 43, 77, 115, 152, 193): sage_saga/beyond_identity#w5573, sage_saga/beyond_identity#w5573occ2, sage_saga/beyond_identity#w5573occ3, sage_saga/beyond_identity#w5573occ4, sage_saga/beyond_identity#w5573occ5, sage_saga/beyond_identity#w5573occ6 …
+- **teaching** ×20 (lines 11, 23, 25, 26, 27, 70, 79, 83, 85, 95, 100, 101, 114, 121, 126, 128, 169, 203, 206, 209) [variant of Teaching]: sage_saga/beyond_identity#w2026, sage_saga/beyond_identity#w2026occ2, sage_saga/beyond_identity#w2026occ3, sage_saga/beyond_identity#w2026occ4, sage_saga/beyond_identity#w2026occ5, L70 …
+- **presentation** ×6 (lines 12, 44, 78, 116, 153, 194): sage_saga/beyond_identity#w2463, sage_saga/beyond_identity#w2463occ2, sage_saga/beyond_identity#w2463occ3, sage_saga/beyond_identity#w2463occ4, sage_saga/beyond_identity#w2463occ5, sage_saga/beyond_identity#w2463occ6
+- **cutscene** ×11 (lines 12, 13, 44, 45, 78, 79, 116, 117, 153, 194, 195): sage_saga/beyond_identity#w2827, sage_saga/beyond_identity#w2827occ2, sage_saga/beyond_identity#w2827occ3, sage_saga/beyond_identity#w2827occ4, sage_saga/beyond_identity#w2827occ5, sage_saga/beyond_identity#w2827occ6 …
+- **recognition** ×111 (lines 18, 23, 25, 29, 42, 48, 53, 55, 56, 64, 90, 93, 95, 104, 114, 117, 122, 123, 128, 129, 131, 132, 134, 136, 137, 138, 139, 140, 154, 158, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 174, 176, 177, 178, 179, 180, 181, 199, 200, 201, 202, 203, 204, 205, 207, 208, 209, 210, 211, 212, 214, 215, 217, 218, 219, 220) [variant of Recognition]: sage_saga/beyond_identity#w89, sage_saga/beyond_identity#w89occ2, sage_saga/beyond_identity#w89occ3, sage_saga/beyond_identity#w89occ4, sage_saga/beyond_identity#w89occ5, sage_saga/beyond_identity#w89occ6 …
+- **consciousness** ×180 (lines 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 49, 50, 51, 52, 53, 55, 56, 57, 58, 59, 60, 61, 63, 64, 75, 76, 83, 84, 85, 86, 87, 88, 89, 90, 91, 93, 94, 95, 96, 98, 99, 100, 101, 102, 103, 104, 113, 121, 122, 123, 125, 126, 127, 128, 129, 130, 132, 133, 134, 135, 136, 137, 140, 158, 159, 160, 161, 162, 165, 166, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 181, 182, 199, 200, 201, 202, 203, 204, 205, 206, 207, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220) [variant of Consciousness]: sage_saga/beyond_identity#w30, sage_saga/beyond_identity#w30occ2, sage_saga/beyond_identity#w30occ3, sage_saga/beyond_identity#w30occ4, sage_saga/beyond_identity#w30occ5, sage_saga/beyond_identity#w30occ6 …
+- **discovering** ×17 (lines 18, 55, 114, 131, 134, 158, 160, 163, 166, 167, 168, 173, 178, 202, 205, 206, 219): sage_saga/beyond_identity#w5713, sage_saga/beyond_identity#w5713occ2, sage_saga/beyond_identity#w5713occ3, sage_saga/beyond_identity#w5713occ4, sage_saga/beyond_identity#w5713occ5, sage_saga/beyond_identity#w5713occ6 …
+- **temporary condition awareness** ×2 (lines 18, 170): sage_saga/beyond_identity#w2437, sage_saga/beyond_identity#w2437occ9
+- **awareness** ×63 (lines 18, 19, 20, 23, 27, 28, 51, 52, 55, 57, 60, 63, 64, 83, 84, 85, 86, 87, 89, 90, 91, 92, 93, 94, 96, 98, 99, 102, 114, 121, 122, 123, 124, 125, 127, 130, 131, 132, 133, 134, 136, 137, 159, 161, 163, 167, 170, 172, 174, 177, 199, 204, 205, 208, 213, 215) [variant of Awareness]: sage_saga/beyond_identity#w83, sage_saga/beyond_identity#w83occ2, sage_saga/beyond_identity#w83occ3, sage_saga/beyond_identity#w83occ4, sage_saga/beyond_identity#w83occ5, sage_saga/beyond_identity#w83occ6 …
+- **experience** ×11 (lines 18, 22, 28, 55, 60, 93, 98, 133, 135, 170): sage_saga/beyond_identity#w769, sage_saga/beyond_identity#w769occ2, sage_saga/beyond_identity#w769occ3, sage_saga/beyond_identity#w769occ4, sage_saga/beyond_identity#w769occ5, sage_saga/beyond_identity#w769occ6 …
+- **transcended** ×35 (lines 18, 52, 54, 57, 61, 87, 91, 97, 98, 101, 127, 128, 129, 130, 132, 133, 136, 138, 140, 158, 162, 164, 166, 167, 170, 173, 174, 200, 203, 208, 210, 212, 216): sage_saga/beyond_identity#w1658, sage_saga/beyond_identity#w1658occ2, sage_saga/beyond_identity#w1658occ3, sage_saga/beyond_identity#w1658occ4, sage_saga/beyond_identity#w1658occ5, sage_saga/beyond_identity#w1658occ6 …
+- **organization** ×11 (lines 18, 55, 57, 79, 98, 128, 135, 165, 170): sage_saga/beyond_identity#w6345, sage_saga/beyond_identity#w6345occ2, sage_saga/beyond_identity#w6345occ3, sage_saga/beyond_identity#w6345occ4, sage_saga/beyond_identity#w6345occ5, sage_saga/beyond_identity#w6345occ6 …
+- **probability matrices** ×3 (lines 19, 50, 92): sage_saga/beyond_identity#w85occ2, sage_saga/beyond_identity#w85occ3, sage_saga/beyond_identity#w85occ5
+- **mathematical mind** ×2 (lines 19, 57): sage_saga/beyond_identity#w590, sage_saga/beyond_identity#w590occ13
+- **approach** ×12 (lines 19, 49, 61, 85, 89, 97, 122, 139, 163, 169, 204, 210): sage_saga/beyond_identity#w560, sage_saga/beyond_identity#w560occ2, sage_saga/beyond_identity#w560occ3, sage_saga/beyond_identity#w560occ4, sage_saga/beyond_identity#w560occ5, sage_saga/beyond_identity#w560occ6 …
+- **evolution** ×80 (lines 19, 20, 22, 23, 24, 25, 26, 29, 50, 54, 58, 59, 61, 64, 83, 84, 87, 88, 90, 93, 94, 95, 100, 102, 104, 121, 123, 124, 125, 126, 129, 133, 134, 139, 141, 151, 154, 159, 162, 163, 166, 167, 168, 176, 180, 199, 202, 204, 207, 208, 209, 211, 216): sage_saga/beyond_identity#w2403, sage_saga/beyond_identity#w2403occ2, sage_saga/beyond_identity#w2403occ3, sage_saga/beyond_identity#w2403occ4, sage_saga/beyond_identity#w2403occ5, sage_saga/beyond_identity#w2403occ6 …
+- **transcendence** ×31 (lines 19, 54, 60, 61, 84, 85, 88, 90, 94, 96, 99, 122, 123, 129, 131, 132, 133, 134, 139, 159, 162, 163, 169, 172, 176) [variant of Transcendence]: sage_saga/beyond_identity#w5926, sage_saga/beyond_identity#w5926occ2, sage_saga/beyond_identity#w5926occ3, sage_saga/beyond_identity#w5926occ4, sage_saga/beyond_identity#w5926occ5, sage_saga/beyond_identity#w5926occ6 …
+- **reality** ×5 (lines 19, 86, 104, 141, 192) [variant of Reality]: sage_saga/beyond_identity#w62, sage_saga/beyond_identity#w62occ2, sage_saga/beyond_identity#w62occ3, sage_saga/beyond_identity#w62occ4, sage_saga/beyond_identity#w62occ5
+- **principles** ×4 (lines 19, 50, 92, 124): sage_saga/beyond_identity#w3863, sage_saga/beyond_identity#w3863occ2, sage_saga/beyond_identity#w3863occ3, sage_saga/beyond_identity#w3863occ4
+- **distinction** ×10 (lines 19, 58, 98, 100, 124, 130, 172, 201, 210, 216): sage_saga/beyond_identity#w1982, sage_saga/beyond_identity#w1982occ2, sage_saga/beyond_identity#w1982occ3, sage_saga/beyond_identity#w1982occ4, sage_saga/beyond_identity#w1982occ5, sage_saga/beyond_identity#w1982occ6 …
+- **individual awareness** ×6 (lines 19, 20, 52, 98, 130, 159): sage_saga/beyond_identity#w1336occ5, sage_saga/beyond_identity#w1336occ7, sage_saga/beyond_identity#w1336occ29, sage_saga/beyond_identity#w1336occ71, sage_saga/beyond_identity#w1336occ85, sage_saga/beyond_identity#w1336occ89
+- **quantum harmonics** ×4 (lines 20, 104, 141, 202): sage_saga/beyond_identity#w150, sage_saga/beyond_identity#w150occ6, sage_saga/beyond_identity#w150occ7, sage_saga/beyond_identity#w150occ8
+- **everywhere** ×6 (lines 20, 51, 166, 181, 213, 218): sage_saga/beyond_identity#w1200, sage_saga/beyond_identity#w1200occ2, sage_saga/beyond_identity#w1200occ3, sage_saga/beyond_identity#w1200occ4, sage_saga/beyond_identity#w1200occ5, sage_saga/beyond_identity#w1200occ6
+- **dimensional barriers** ×2 (lines 20, 52): sage_saga/beyond_identity#w95, sage_saga/beyond_identity#w95occ2
+- **galactic regions** ×1 (lines 20): sage_saga/beyond_identity#w3018
+- **serve** ×8 (lines 20, 25, 26, 50, 59, 61, 167, 204): sage_saga/beyond_identity#w282, sage_saga/beyond_identity#w282occ2, sage_saga/beyond_identity#w282occ3, sage_saga/beyond_identity#w282occ4, sage_saga/beyond_identity#w282occ5, sage_saga/beyond_identity#w282occ6 …
+- **boundaries** ×9 (lines 20, 22, 53, 94, 96, 101, 103, 114, 174): sage_saga/beyond_identity#w432, sage_saga/beyond_identity#w432occ2, sage_saga/beyond_identity#w432occ3, sage_saga/beyond_identity#w432occ4, sage_saga/beyond_identity#w432occ5, sage_saga/beyond_identity#w432occ6 …
+- **wisdom** ×37 (lines 20, 22, 23, 24, 29, 49, 53, 54, 56, 57, 60, 63, 64, 83, 87, 90, 91, 92, 95, 100, 101, 123, 127, 132, 138, 192, 199, 200, 201, 202, 203, 208, 212, 216, 218): sage_saga/beyond_identity#w3432, sage_saga/beyond_identity#w3432occ2, sage_saga/beyond_identity#w3432occ3, sage_saga/beyond_identity#w3432occ4, sage_saga/beyond_identity#w3432occ5, sage_saga/beyond_identity#w3432occ6 …
+- **individual achievement** ×6 (lines 21, 25, 53, 59, 61, 90) [variant of Individual achievement]: sage_saga/beyond_identity#w1336occ8, sage_saga/beyond_identity#w1336occ13, sage_saga/beyond_identity#w1336occ32, sage_saga/beyond_identity#w1336occ39, sage_saga/beyond_identity#w1336occ45, sage_saga/beyond_identity#w1336occ64
+- **achievement** ×28 (lines 21, 25, 27, 53, 58, 59, 61, 89, 90, 96, 97, 101, 130, 131, 139, 160, 167, 178, 200, 209, 219): sage_saga/beyond_identity#w6530, sage_saga/beyond_identity#w6530occ2, sage_saga/beyond_identity#w6530occ3, sage_saga/beyond_identity#w6530occ4, sage_saga/beyond_identity#w6530occ5, sage_saga/beyond_identity#w6530occ6 …
+- **service** ×22 (lines 21, 24, 29, 56, 62, 63, 88, 95, 97, 99, 102, 129, 133, 168, 177, 179, 180, 209, 217): sage_saga/beyond_identity#w6445, sage_saga/beyond_identity#w6445occ2, sage_saga/beyond_identity#w6445occ3, sage_saga/beyond_identity#w6445occ4, sage_saga/beyond_identity#w6445occ5, sage_saga/beyond_identity#w6445occ6 …
+- **become** ×21 (lines 22, 63, 87, 95, 126, 131, 134, 158, 160, 161, 164, 173, 178, 182, 205, 209, 212, 218, 219): sage_saga/beyond_identity#w363, sage_saga/beyond_identity#w363occ2, sage_saga/beyond_identity#w363occ3, sage_saga/beyond_identity#w363occ4, sage_saga/beyond_identity#w363occ5, sage_saga/beyond_identity#w363occ6 …
+- **convergences** ×5 (lines 22, 23, 29, 99, 205): sage_saga/beyond_identity#w6132, sage_saga/beyond_identity#w6132occ2, sage_saga/beyond_identity#w6132occ3, sage_saga/beyond_identity#w6132occ4, sage_saga/beyond_identity#w6132occ5
+- **ancient wisdom** ×5 (lines 22, 100, 192, 199, 216) [variant of Ancient wisdom]: sage_saga/beyond_identity#w821, sage_saga/beyond_identity#w821occ7, sage_saga/beyond_identity#w821occ8, sage_saga/beyond_identity#w821occ9, sage_saga/beyond_identity#w821occ11
+- **limitation** ×21 (lines 22, 50, 56, 60, 84, 85, 90, 93, 94, 99, 102, 121, 131, 138, 154, 159, 163, 200, 208): sage_saga/beyond_identity#w345, sage_saga/beyond_identity#w345occ2, sage_saga/beyond_identity#w345occ3, sage_saga/beyond_identity#w345occ4, sage_saga/beyond_identity#w345occ5, sage_saga/beyond_identity#w345occ6 …
+- **personality** ×3 (lines 22, 60): sage_saga/beyond_identity#w6625, sage_saga/beyond_identity#w6625occ2, sage_saga/beyond_identity#w6625occ3
+- **distinctiveness** ×21 (lines 22, 24, 59, 63, 85, 100, 122, 124, 127, 134, 136, 138, 140, 160, 162, 171, 174, 200, 205): sage_saga/beyond_identity#w6465, sage_saga/beyond_identity#w6465occ2, sage_saga/beyond_identity#w6465occ3, sage_saga/beyond_identity#w6465occ4, sage_saga/beyond_identity#w6465occ5, sage_saga/beyond_identity#w6465occ6 …
+- **accumulated experience** ×3 (lines 22, 60): sage_saga/beyond_identity#w2043, sage_saga/beyond_identity#w2043occ2, sage_saga/beyond_identity#w2043occ3
+- **partnership** ×9 (lines 22, 27, 28, 54, 55, 91, 161, 201): sage_saga/beyond_identity#w3560, sage_saga/beyond_identity#w3560occ2, sage_saga/beyond_identity#w3560occ3, sage_saga/beyond_identity#w3560occ4, sage_saga/beyond_identity#w3560occ5, sage_saga/beyond_identity#w3560occ6 …
+- **Torrhen** ×6 (lines 22, 26, 52, 54, 191, 201) [capitalised mid-sentence]: sage_saga/beyond_identity#w5046, sage_saga/beyond_identity#w5046occ2, sage_saga/beyond_identity#w5046occ3, sage_saga/beyond_identity#w5046occ4, sage_saga/beyond_identity#w5046occ5, sage_saga/beyond_identity#w5046occ6
+- **The students** ×7 (lines 23, 83, 86, 124, 126, 161, 203): sage_saga/beyond_identity#w10occ6, sage_saga/beyond_identity#w10occ26, sage_saga/beyond_identity#w10occ28, sage_saga/beyond_identity#w10occ39, sage_saga/beyond_identity#w10occ40, sage_saga/beyond_identity#w10occ50 …
+- **students** ×18 (lines 23, 61, 83, 84, 86, 88, 97, 108, 117, 124, 125, 126, 135, 161, 167, 203, 209) [variant of Students]: sage_saga/beyond_identity#w6000, sage_saga/beyond_identity#w6000occ2, sage_saga/beyond_identity#w6000occ3, sage_saga/beyond_identity#w6000occ4, sage_saga/beyond_identity#w6000occ5, sage_saga/beyond_identity#w6000occ6 …
+- **synthesis** ×50 (lines 23, 25, 27, 42, 54, 56, 60, 61, 64, 76, 79, 83, 84, 85, 87, 88, 89, 90, 91, 92, 93, 94, 96, 97, 99, 124, 127, 159, 200, 201, 209, 218): sage_saga/beyond_identity#w5749, sage_saga/beyond_identity#w5749occ2, sage_saga/beyond_identity#w5749occ3, sage_saga/beyond_identity#w5749occ4, sage_saga/beyond_identity#w5749occ6, sage_saga/beyond_identity#w5749occ7 …
+- **techniques** ×5 (lines 23, 64, 92, 96, 207): sage_saga/beyond_identity#w488, sage_saga/beyond_identity#w488occ2, sage_saga/beyond_identity#w488occ3, sage_saga/beyond_identity#w488occ4, sage_saga/beyond_identity#w488occ5
+- **Consciousness** ×12 (lines 23, 28, 95, 124, 131, 160, 163, 164, 167, 168, 206, 210) [variant of consciousness]: sage_saga/beyond_identity#w596, sage_saga/beyond_identity#w596occ2, sage_saga/beyond_identity#w596occ3, sage_saga/beyond_identity#w596occ4, sage_saga/beyond_identity#w596occ6, sage_saga/beyond_identity#w596occ7 …
+- **mathematical precision** ×8 (lines 23, 28, 49, 50, 54, 91, 200, 218): sage_saga/beyond_identity#w590occ3, sage_saga/beyond_identity#w590occ4, sage_saga/beyond_identity#w590occ6, sage_saga/beyond_identity#w590occ8, sage_saga/beyond_identity#w590occ12, sage_saga/beyond_identity#w590occ16 …
+- **mystical intuition** ×5 (lines 23, 42, 52, 91, 93): sage_saga/beyond_identity#w5912, sage_saga/beyond_identity#w5912occ2, sage_saga/beyond_identity#w5912occ5, sage_saga/beyond_identity#w5912occ12, sage_saga/beyond_identity#w5912occ14
+- **quantum channels** ×1 (lines 24): sage_saga/beyond_identity#w150occ2
+- **external source** ×1 (lines 24): sage_saga/beyond_identity#w2117
+- **Individual** ×8 (lines 24, 56, 58, 63, 96, 175, 202, 212): sage_saga/beyond_identity#w5126, sage_saga/beyond_identity#w5126occ3, sage_saga/beyond_identity#w5126occ4, sage_saga/beyond_identity#w5126occ5, sage_saga/beyond_identity#w5126occ6, sage_saga/beyond_identity#w5126occ9 …
+- **becoming** ×16 (lines 24, 30, 57, 60, 64, 123, 158, 169, 171, 172, 176, 178, 207, 210, 211, 217): sage_saga/beyond_identity#w1204, sage_saga/beyond_identity#w1204occ2, sage_saga/beyond_identity#w1204occ3, sage_saga/beyond_identity#w1204occ4, sage_saga/beyond_identity#w1204occ5, sage_saga/beyond_identity#w1204occ6 …
+- **development** ×16 (lines 25, 86, 91, 97, 102, 122, 129, 136, 167, 171, 176, 199, 208): sage_saga/beyond_identity#w2794, sage_saga/beyond_identity#w2794occ2, sage_saga/beyond_identity#w2794occ3, sage_saga/beyond_identity#w2794occ4, sage_saga/beyond_identity#w2794occ5, sage_saga/beyond_identity#w2794occ6 …
+- **purposes** ×2 (lines 25, 62): sage_saga/beyond_identity#w1193, sage_saga/beyond_identity#w1193occ2
+- **individual consciousness** ×5 (lines 26, 51, 61, 100, 134): sage_saga/beyond_identity#w1336occ15, sage_saga/beyond_identity#w1336occ27, sage_saga/beyond_identity#w1336occ43, sage_saga/beyond_identity#w1336occ72, sage_saga/beyond_identity#w1336occ86
+- **universal resource** ×1 (lines 26): sage_saga/beyond_identity#w6105occ11
+- **consciousness evolution** ×7 (lines 26, 54, 141, 151, 154, 168, 180): sage_saga/beyond_identity#w30occ10, sage_saga/beyond_identity#w30occ22, sage_saga/beyond_identity#w30occ121, sage_saga/beyond_identity#w30occ122, sage_saga/beyond_identity#w30occ123, sage_saga/beyond_identity#w30occ137 …
+- **scales** ×5 (lines 26, 50, 136, 173, 199): sage_saga/beyond_identity#w3225, sage_saga/beyond_identity#w3225occ2, sage_saga/beyond_identity#w3225occ3, sage_saga/beyond_identity#w3225occ4, sage_saga/beyond_identity#w3225occ5
+- **connection** ×4 (lines 27, 28, 55): sage_saga/beyond_identity#w302, sage_saga/beyond_identity#w302occ2, sage_saga/beyond_identity#w302occ3, sage_saga/beyond_identity#w302occ4
+- **synthesis achievement** ×1 (lines 27): sage_saga/beyond_identity#w5749occ5
+- **separation** ×3 (lines 28, 55, 84): sage_saga/beyond_identity#w6008, sage_saga/beyond_identity#w6008occ2, sage_saga/beyond_identity#w6008occ3
+- **temporary categories** ×4 (lines 28, 93, 133, 135): sage_saga/beyond_identity#w2437occ2, sage_saga/beyond_identity#w2437occ5, sage_saga/beyond_identity#w2437occ7, sage_saga/beyond_identity#w2437occ8
+- **categories** ×16 (lines 28, 93, 98, 127, 130, 133, 135, 159, 162, 172, 176, 202, 209): sage_saga/beyond_identity#w6005, sage_saga/beyond_identity#w6005occ2, sage_saga/beyond_identity#w6005occ3, sage_saga/beyond_identity#w6005occ4, sage_saga/beyond_identity#w6005occ5, sage_saga/beyond_identity#w6005occ6 …
+- **quantum response** ×1 (lines 28): sage_saga/beyond_identity#w150occ3
+- **ancient patience** ×1 (lines 28): sage_saga/beyond_identity#w821occ2
+- **accuracy** ×3 (lines 28, 49, 50): sage_saga/beyond_identity#w2293, sage_saga/beyond_identity#w2293occ2, sage_saga/beyond_identity#w2293occ3
+- **individual calculation** ×3 (lines 28, 49, 50): sage_saga/beyond_identity#w1336occ19, sage_saga/beyond_identity#w1336occ23, sage_saga/beyond_identity#w1336occ26
+- **Individual partnership** ×1 (lines 28): sage_saga/beyond_identity#w5126occ2
+- **universal partnership** ×1 (lines 28): sage_saga/beyond_identity#w6105occ12
+- **every form** ×22 (lines 28, 132, 134, 137, 140, 158, 160, 163, 168, 171, 173, 175, 177, 179, 182, 200, 206, 207, 214, 215, 217, 220): sage_saga/beyond_identity#w1116, sage_saga/beyond_identity#w1116occ19, sage_saga/beyond_identity#w1116occ21, sage_saga/beyond_identity#w1116occ23, sage_saga/beyond_identity#w1116occ25, sage_saga/beyond_identity#w1116occ26 …
+- **form** ×27 (lines 28, 89, 113, 132, 134, 137, 140, 158, 159, 160, 163, 168, 171, 173, 175, 177, 179, 182, 200, 201, 206, 207, 214, 215, 216, 217, 220): sage_saga/beyond_identity#w25, sage_saga/beyond_identity#w25occ2, sage_saga/beyond_identity#w25occ3, sage_saga/beyond_identity#w25occ4, sage_saga/beyond_identity#w25occ5, sage_saga/beyond_identity#w25occ6 …
+- **understanding** ×25 (lines 29, 52, 53, 55, 87, 89, 93, 94, 95, 96, 100, 124, 125, 126, 129, 130, 131, 135, 164, 165, 166, 203): sage_saga/beyond_identity#w638, sage_saga/beyond_identity#w638occ2, sage_saga/beyond_identity#w638occ3, sage_saga/beyond_identity#w638occ4, sage_saga/beyond_identity#w638occ5, sage_saga/beyond_identity#w638occ6 …
+- **individual comprehension** ×2 (lines 30, 63): sage_saga/beyond_identity#w1336occ22, sage_saga/beyond_identity#w1336occ48
+- **comprehension** ×4 (lines 30, 63, 88, 125): sage_saga/beyond_identity#w2935, sage_saga/beyond_identity#w2935occ2, sage_saga/beyond_identity#w2935occ3, sage_saga/beyond_identity#w2935occ4
+- **Year 14,000** ×2 (lines 34, 68) [capitalised mid-sentence, variant of year 14,000]: sage_saga/beyond_identity#w2972occ3, sage_saga/beyond_identity#w2972occ4
+- **scene 023.2** ×1 (lines 36): L36
+- **scene meta** ×3 (lines 38, 147, 188): L38, L147, L188
+- **Quantum Foam** ×1 (lines 39) [capitalised mid-sentence]: sage_saga/beyond_identity#w6381
+- **Universal Matrix** ×2 (lines 39, 73) [capitalised mid-sentence]: sage_saga/beyond_identity#w6709, sage_saga/beyond_identity#w6709occ3
+- **Hours after the metamorphosis begins** ×1 (lines 40): sage_saga/beyond_identity#w6772occ2
+- **analytical precision** ×1 (lines 42): sage_saga/beyond_identity#w1583
+- **universal computation** ×1 (lines 42): sage_saga/beyond_identity#w6105occ14
+- **memory** ×1 (lines 42): sage_saga/beyond_identity#w768
+- **living manifestation** ×1 (lines 42): sage_saga/beyond_identity#w470
+- **process** ×5 (lines 49, 151, 159, 164, 166): sage_saga/beyond_identity#w698, sage_saga/beyond_identity#w698occ2, sage_saga/beyond_identity#w698occ3, sage_saga/beyond_identity#w698occ4, sage_saga/beyond_identity#w698occ5
+- **mathematical infinity** ×1 (lines 49): sage_saga/beyond_identity#w590occ7
+- **equations** ×1 (lines 49): sage_saga/beyond_identity#w3454
+- **forms** ×45 (lines 49, 53, 61, 76, 83, 85, 101, 122, 123, 124, 125, 132, 136, 137, 139, 141, 161, 163, 164, 166, 167, 170, 171, 172, 174, 175, 176, 178, 181, 199, 204, 205, 206, 209, 210, 211, 212, 218, 219): sage_saga/beyond_identity#w456, sage_saga/beyond_identity#w456occ2, sage_saga/beyond_identity#w456occ3, sage_saga/beyond_identity#w456occ4, sage_saga/beyond_identity#w456occ5, sage_saga/beyond_identity#w456occ6 …
+- **logical analysis** ×4 (lines 49, 55, 57, 63): sage_saga/beyond_identity#w3685, sage_saga/beyond_identity#w3685occ4, sage_saga/beyond_identity#w3685occ6, sage_saga/beyond_identity#w3685occ7
+- **capabilities** ×3 (lines 50, 203, 204): sage_saga/beyond_identity#w1740, sage_saga/beyond_identity#w1740occ2, sage_saga/beyond_identity#w1740occ3
+- **boundary** ×19 (lines 50, 51, 54, 59, 60, 99, 125, 134, 136, 160, 174, 178, 200, 208, 210, 212, 216, 219): sage_saga/beyond_identity#w1047, sage_saga/beyond_identity#w1047occ2, sage_saga/beyond_identity#w1047occ3, sage_saga/beyond_identity#w1047occ4, sage_saga/beyond_identity#w1047occ5, sage_saga/beyond_identity#w1047occ6 …
+- **mathematical space** ×1 (lines 51): sage_saga/beyond_identity#w590occ10
+- **Deep Waters** ×1 (lines 53) [capitalised mid-sentence]: sage_saga/beyond_identity#w4156
+- **probability space** ×2 (lines 53, 163): sage_saga/beyond_identity#w85occ4, sage_saga/beyond_identity#w85occ7
+- **mystical recognition** ×1 (lines 53): sage_saga/beyond_identity#w5912occ6
+- **intuitive insight** ×1 (lines 53): sage_saga/beyond_identity#w5910
+- **mystical breakthrough** ×1 (lines 53): sage_saga/beyond_identity#w5912occ7
+- **mystical wisdom** ×4 (lines 54, 200, 201, 218): sage_saga/beyond_identity#w5912occ8, sage_saga/beyond_identity#w5912occ15, sage_saga/beyond_identity#w5912occ16, sage_saga/beyond_identity#w5912occ17
+- **end** ×4 (lines 54, 129, 151, 221): sage_saga/beyond_identity#w1091, sage_saga/beyond_identity#w1091occ2, sage_saga/beyond_identity#w1091occ3, sage_saga/beyond_identity#w1091occ4
+- **beginning** ×4 (lines 54, 62, 151, 160): sage_saga/beyond_identity#w859, sage_saga/beyond_identity#w859occ2, sage_saga/beyond_identity#w859occ3, sage_saga/beyond_identity#w859occ4
+- **seeking** ×7 (lines 55, 57, 86, 121, 128, 129, 161): sage_saga/beyond_identity#w4815, sage_saga/beyond_identity#w4815occ2, sage_saga/beyond_identity#w4815occ3, sage_saga/beyond_identity#w4815occ4, sage_saga/beyond_identity#w4815occ5, sage_saga/beyond_identity#w4815occ6 …
+- **convergence energy** ×1 (lines 56): sage_saga/beyond_identity#w949
+- **being** ×25 (lines 56, 90, 92, 169, 170, 172, 174, 175, 176, 178, 182, 201, 202, 206, 209, 210, 211, 213, 214, 217, 219, 220): sage_saga/beyond_identity#w80, sage_saga/beyond_identity#w80occ2, sage_saga/beyond_identity#w80occ3, sage_saga/beyond_identity#w80occ4, sage_saga/beyond_identity#w80occ5, sage_saga/beyond_identity#w80occ6 …
+- **distinctive** ×5 (lines 56, 87, 100, 135, 182): sage_saga/beyond_identity#w6595, sage_saga/beyond_identity#w6595occ2, sage_saga/beyond_identity#w6595occ3, sage_saga/beyond_identity#w6595occ4, sage_saga/beyond_identity#w6595occ5
+- **logical frameworks** ×1 (lines 57): sage_saga/beyond_identity#w3685occ5
+- **systematic organization** ×3 (lines 57, 128, 165): sage_saga/beyond_identity#w4474, sage_saga/beyond_identity#w4474occ3, sage_saga/beyond_identity#w4474occ4
+- **mystical consciousness** ×1 (lines 57): sage_saga/beyond_identity#w5912occ9
+- **intuitive wisdom** ×1 (lines 57): sage_saga/beyond_identity#w5910occ3
+- **mathematics** ×2 (lines 58): sage_saga/beyond_identity#w2474, sage_saga/beyond_identity#w2474occ2
+- **mysticism** ×2 (lines 58): sage_saga/beyond_identity#w5776, sage_saga/beyond_identity#w5776occ2
+- **synthesis of mathematics and mysticism** ×1 (lines 58): sage_saga/beyond_identity#w5749occ11
+- **universal distinctiveness** ×1 (lines 59): sage_saga/beyond_identity#w6105occ25
+- **universal education** ×1 (lines 60): sage_saga/beyond_identity#w6105occ27
+- **education** ×2 (lines 60, 121): sage_saga/beyond_identity#w5982, sage_saga/beyond_identity#w5982occ2
+- **limited** ×2 (lines 62, 175): sage_saga/beyond_identity#w3402, sage_saga/beyond_identity#w3402occ2
+- **individual distinctiveness** ×4 (lines 63, 100, 124, 162): sage_saga/beyond_identity#w1336occ47, sage_saga/beyond_identity#w1336occ74, sage_saga/beyond_identity#w1336occ81, sage_saga/beyond_identity#w1336occ92
+- **teacher** ×11 (lines 64, 88, 98, 101, 103, 122, 126, 137, 192, 199, 207): sage_saga/beyond_identity#w5098, sage_saga/beyond_identity#w5098occ2, sage_saga/beyond_identity#w5098occ3, sage_saga/beyond_identity#w5098occ4, sage_saga/beyond_identity#w5098occ5, sage_saga/beyond_identity#w5098occ6 …
+- **instruction** ×9 (lines 64, 83, 89, 97, 102, 117, 132, 161, 203): sage_saga/beyond_identity#w1933, sage_saga/beyond_identity#w1933occ2, sage_saga/beyond_identity#w1933occ3, sage_saga/beyond_identity#w1933occ4, sage_saga/beyond_identity#w1933occ5, sage_saga/beyond_identity#w1933occ6 …
+- **unlimited** ×61 (lines 64, 94, 103, 114, 123, 129, 162, 163, 167, 170, 171, 173, 174, 175, 177, 179, 182, 199, 201, 202, 203, 204, 206, 207, 208, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220): sage_saga/beyond_identity#w6572, sage_saga/beyond_identity#w6572occ2, sage_saga/beyond_identity#w6572occ3, sage_saga/beyond_identity#w6572occ4, sage_saga/beyond_identity#w6572occ5, sage_saga/beyond_identity#w6572occ7 …
+- **scene meta:** ×1 (lines 72): L72
+- **location: Universal Matrix / Multi-Dimensional Sanctuary** ×1 (lines 73): sage_saga/beyond_identity#w5048occ3
+- **galactic distances** ×4 (lines 76, 83, 121, 209): sage_saga/beyond_identity#w3018occ2, sage_saga/beyond_identity#w3018occ3, sage_saga/beyond_identity#w3018occ4, sage_saga/beyond_identity#w3018occ6
+- **challenges** ×4 (lines 76, 89, 203, 205): sage_saga/beyond_identity#w6193, sage_saga/beyond_identity#w6193occ2, sage_saga/beyond_identity#w6193occ3, sage_saga/beyond_identity#w6193occ4
+- **explore** ×4 (lines 84, 158, 177, 215): sage_saga/beyond_identity#w6433, sage_saga/beyond_identity#w6433occ2, sage_saga/beyond_identity#w6433occ3, sage_saga/beyond_identity#w6433occ4
+- **guidance** ×6 (lines 84, 90, 121, 128, 132, 206): sage_saga/beyond_identity#w728, sage_saga/beyond_identity#w728occ2, sage_saga/beyond_identity#w728occ3, sage_saga/beyond_identity#w728occ4, sage_saga/beyond_identity#w728occ5, sage_saga/beyond_identity#w728occ6
+- **coherence** ×2 (lines 86, 124): sage_saga/beyond_identity#w5199, sage_saga/beyond_identity#w5199occ2
+- **temporal** ×7 (lines 86, 101, 112, 114, 120, 175, 182): sage_saga/beyond_identity#w133, sage_saga/beyond_identity#w133occ2, sage_saga/beyond_identity#w133occ3, sage_saga/beyond_identity#w133occ4, sage_saga/beyond_identity#w133occ5, sage_saga/beyond_identity#w133occ7 …
+- **growth** ×6 (lines 87, 101, 123, 128, 129, 135): sage_saga/beyond_identity#w1997, sage_saga/beyond_identity#w1997occ2, sage_saga/beyond_identity#w1997occ3, sage_saga/beyond_identity#w1997occ4, sage_saga/beyond_identity#w1997occ5, sage_saga/beyond_identity#w1997occ6
+- **Teaching** ×3 (lines 95, 123, 206) [variant of teaching]: sage_saga/beyond_identity#w1482, sage_saga/beyond_identity#w1482occ2, sage_saga/beyond_identity#w1482occ3
+- **Transcendence** ×2 (lines 96, 176) [variant of transcendence]: sage_saga/beyond_identity#w6258, sage_saga/beyond_identity#w6258occ3
+- **completion** ×6 (lines 102, 137, 140, 158): sage_saga/beyond_identity#w3757, sage_saga/beyond_identity#w3757occ2, sage_saga/beyond_identity#w3757occ3, sage_saga/beyond_identity#w3757occ4, sage_saga/beyond_identity#w3757occ5, sage_saga/beyond_identity#w3757occ6
+- **The birth** ×5 (lines 103, 140, 177, 210, 215): sage_saga/beyond_identity#w10occ35, sage_saga/beyond_identity#w10occ44, sage_saga/beyond_identity#w10occ56, sage_saga/beyond_identity#w10occ72, sage_saga/beyond_identity#w10occ75
+- **birth** ×18 (lines 103, 134, 140, 145, 154, 168, 170, 171, 173, 174, 177, 179, 180, 210, 212, 215, 219, 220) [variant of Birth]: sage_saga/beyond_identity#w1165, sage_saga/beyond_identity#w1165occ2, sage_saga/beyond_identity#w1165occ3, L145, sage_saga/beyond_identity#w1165occ4, sage_saga/beyond_identity#w1165occ5 …
+- **Multi-Dimensional Probability Space** ×1 (lines 111) [capitalised mid-sentence]: sage_saga/beyond_identity#w6715occ2
+- **time beyond temporal measurement** ×1 (lines 112) [variant of Time beyond temporal measurement]: sage_saga/beyond_identity#w328occ10
+- **Beyond (transcendent consciousness-form)** ×1 (lines 113): sage_saga/beyond_identity#w6790
+- **dimensional boundaries beyond temporal measurement** ×1 (lines 114): sage_saga/beyond_identity#w95occ3
+- **Beyond** ×4 (lines 114, 128, 131, 135) [capitalised mid-sentence]: sage_saga/beyond_identity#w6790occ2, sage_saga/beyond_identity#w6790occ3, sage_saga/beyond_identity#w6790occ4, sage_saga/beyond_identity#w6790occ5
+- **Demonstrate how the Sage's interaction with transcendent students turns instruction into pure mutual recognition.** ×1 (lines 117): sage_saga/beyond_identity#w2353
+- **FOURTH MOVEMENT: THE INFINITE STUDENTS** ×1 (lines 119) [all caps]: sage_saga/beyond_identity#w5959
+- **Time beyond temporal measurement** ×1 (lines 120) [variant of time beyond temporal measurement]: sage_saga/beyond_identity#w15occ2
+- **universal demonstration** ×1 (lines 121): sage_saga/beyond_identity#w6105occ59
+- **demonstration** ×4 (lines 121, 123, 128, 216): sage_saga/beyond_identity#w1627, sage_saga/beyond_identity#w1627occ2, sage_saga/beyond_identity#w1627occ3, sage_saga/beyond_identity#w1627occ4
+- **everything essential that limitation had made possible** ×1 (lines 121): sage_saga/beyond_identity#w649occ8
+- **Students** ×4 (lines 121, 138, 175, 206) [variant of students]: sage_saga/beyond_identity#w1976, sage_saga/beyond_identity#w1976occ2, sage_saga/beyond_identity#w1976occ3, sage_saga/beyond_identity#w1976occ4
+- **probability dimensions** ×1 (lines 121): sage_saga/beyond_identity#w85occ6
+- **conventional space-time** ×1 (lines 121): sage_saga/beyond_identity#w5174occ2
+- **all possible forms of consciousness development** ×2 (lines 122, 136): sage_saga/beyond_identity#w148occ14, sage_saga/beyond_identity#w148occ22
+- **every approach to transcendence** ×2 (lines 122, 163): sage_saga/beyond_identity#w1116occ15, sage_saga/beyond_identity#w1116occ30
+- **unique path** ×1 (lines 122): sage_saga/beyond_identity#w738occ2
+- **unlimited possibility** ×7 (lines 122, 139, 166, 169, 170, 178, 210): sage_saga/beyond_identity#w6572occ6, sage_saga/beyond_identity#w6572occ11, sage_saga/beyond_identity#w6572occ19, sage_saga/beyond_identity#w6572occ27, sage_saga/beyond_identity#w6572occ29, sage_saga/beyond_identity#w6572occ47 …
+- **Universal availability** ×1 (lines 123): sage_saga/beyond_identity#w6709occ6
+- **awareness-forms** ×3 (lines 123, 163, 166): sage_saga/beyond_identity#w83occ35, sage_saga/beyond_identity#w83occ52, sage_saga/beyond_identity#w83occ54
+- **stagnation** ×1 (lines 123): sage_saga/beyond_identity#w6542
+- **consciousness-forms** ×5 (lines 124, 139, 164, 176, 209): sage_saga/beyond_identity#w30occ86, sage_saga/beyond_identity#w30occ118, sage_saga/beyond_identity#w30occ131, sage_saga/beyond_identity#w30occ158, sage_saga/beyond_identity#w30occ184
+- **multiple dimensions** ×1 (lines 124): sage_saga/beyond_identity#w1860occ2
+- **Awareness** ×2 (lines 124, 164) [variant of awareness]: sage_saga/beyond_identity#w1202, sage_saga/beyond_identity#w1202occ2
+- **organic and artificial intelligence** ×1 (lines 124): sage_saga/beyond_identity#w1036occ2
+- **universal existence** ×1 (lines 124): sage_saga/beyond_identity#w6105occ60
+- **transcendence possibilities** ×1 (lines 125): sage_saga/beyond_identity#w5926occ19
+- **synthesis achievements** ×1 (lines 125): sage_saga/beyond_identity#w5749occ45
+- **knowledge** ×2 (lines 126, 207): sage_saga/beyond_identity#w270, sage_saga/beyond_identity#w270occ2
+- **universal consciousness** ×8 (lines 127, 130, 133, 134, 159, 162, 170, 205): sage_saga/beyond_identity#w6105occ61, sage_saga/beyond_identity#w6105occ64, sage_saga/beyond_identity#w6105occ66, sage_saga/beyond_identity#w6105occ67, sage_saga/beyond_identity#w6105occ70, sage_saga/beyond_identity#w6105occ73 …
+- **beyond-universal understanding** ×1 (lines 129): sage_saga/beyond_identity#w378occ54
+- **transcendence of transcendence** ×2 (lines 129, 133): sage_saga/beyond_identity#w5926occ20, sage_saga/beyond_identity#w5926occ24
+- **Consciousness beyond consciousness** ×1 (lines 130): sage_saga/beyond_identity#w596occ5
+- **Recognition** ×6 (lines 131, 163, 167, 171, 176, 202) [variant of recognition]: sage_saga/beyond_identity#w2179, sage_saga/beyond_identity#w2179occ2, sage_saga/beyond_identity#w2179occ3, sage_saga/beyond_identity#w2179occ4, sage_saga/beyond_identity#w2179occ5, sage_saga/beyond_identity#w2179occ6
+- **presence** ×5 (lines 131, 135, 168, 172, 191): sage_saga/beyond_identity#w863, sage_saga/beyond_identity#w863occ2, sage_saga/beyond_identity#w863occ3, sage_saga/beyond_identity#w863occ4, sage_saga/beyond_identity#w863occ5
+- **conceptualization** ×2 (lines 131, 168): sage_saga/beyond_identity#w6793, sage_saga/beyond_identity#w6793occ2
+- **clarity** ×2 (lines 131, 165): sage_saga/beyond_identity#w2671, sage_saga/beyond_identity#w2671occ2
+- **beyond understanding** ×2 (lines 131, 165): sage_saga/beyond_identity#w378occ59, sage_saga/beyond_identity#w378occ74
+- **teacher-student relationship** ×1 (lines 132): sage_saga/beyond_identity#w5098occ8
+- **beyond-universal service** ×1 (lines 133): sage_saga/beyond_identity#w378occ61
+- **temporary condition** ×1 (lines 133): sage_saga/beyond_identity#w2437occ6
+- **Individual identity** ×3 (lines 133, 170, 176) [variant of individual identity]: sage_saga/beyond_identity#w5126occ7, sage_saga/beyond_identity#w5126occ8, sage_saga/beyond_identity#w5126occ10
+- **discovery** ×13 (lines 133, 139, 151, 166, 167, 170, 171, 174, 180, 200, 208, 210, 212): sage_saga/beyond_identity#w1600, sage_saga/beyond_identity#w1600occ2, sage_saga/beyond_identity#w1600occ3, sage_saga/beyond_identity#w1600occ4, sage_saga/beyond_identity#w1600occ5, sage_saga/beyond_identity#w1600occ6 …
+- **what it had always been** ×8 (lines 133, 169, 176, 178, 182, 209, 214, 219): sage_saga/beyond_identity#w205occ19, sage_saga/beyond_identity#w205occ31, sage_saga/beyond_identity#w205occ36, sage_saga/beyond_identity#w205occ38, sage_saga/beyond_identity#w205occ40, sage_saga/beyond_identity#w205occ48 …
+- **others** ×7 (lines 134, 137, 164, 167, 176, 204, 211): sage_saga/beyond_identity#w114, sage_saga/beyond_identity#w114occ2, sage_saga/beyond_identity#w114occ3, sage_saga/beyond_identity#w114occ4, sage_saga/beyond_identity#w114occ5, sage_saga/beyond_identity#w114occ6 …
+- **unlimited nature** ×31 (lines 134, 137, 158, 159, 161, 164, 166, 167, 168, 169, 173, 174, 176, 177, 178, 179, 181, 199, 200, 205, 207, 209) [variant of Unlimited nature]: sage_saga/beyond_identity#w6572occ9, sage_saga/beyond_identity#w6572occ10, sage_saga/beyond_identity#w6572occ12, sage_saga/beyond_identity#w6572occ13, sage_saga/beyond_identity#w6572occ14, sage_saga/beyond_identity#w6572occ15 …
+- **teachers** ×4 (lines 135, 138, 175, 209) [variant of Teachers]: sage_saga/beyond_identity#w1989, sage_saga/beyond_identity#w1989occ2, sage_saga/beyond_identity#w1989occ3, sage_saga/beyond_identity#w1989occ4
+- **teaching and learning** ×1 (lines 135): sage_saga/beyond_identity#w2026occ16
+- **teacher and student** ×1 (lines 135): sage_saga/beyond_identity#w5098occ9
+- **achievement and growth** ×1 (lines 135): sage_saga/beyond_identity#w6530occ21
+- **beyond-universal** ×1 (lines 137): sage_saga/beyond_identity#w378occ64
+- **pure recognition** ×2 (lines 137, 160): sage_saga/beyond_identity#w39occ2, sage_saga/beyond_identity#w39occ3
+- **consciousness itself** ×1 (lines 138): sage_saga/beyond_identity#w30occ117
+- **individual expression** ×1 (lines 138): sage_saga/beyond_identity#w1336occ88
+- **consciousness discovery** ×3 (lines 139, 170, 208): sage_saga/beyond_identity#w30occ119, sage_saga/beyond_identity#w30occ143, sage_saga/beyond_identity#w30occ183
+- **scene 023.5** ×1 (lines 145): L145
+- **the eternal birth** ×1 (lines 145) [variant of THE ETERNAL BIRTH]: L145
+- **eternal** ×28 (lines 145, 164, 169, 174, 175, 176, 177, 178, 179, 182, 192, 195, 198, 201, 202, 205, 211, 212, 214, 215, 216, 220): L145, sage_saga/beyond_identity#w49occ4, sage_saga/beyond_identity#w49occ7, sage_saga/beyond_identity#w49occ13, sage_saga/beyond_identity#w49occ14, sage_saga/beyond_identity#w49occ15 …
+- **Transcendent Reality Matrix** ×1 (lines 148) [capitalised mid-sentence]: sage_saga/beyond_identity#w6797
+- **Reality** ×2 (lines 148, 207) [capitalised mid-sentence, variant of reality]: sage_saga/beyond_identity#w1157, sage_saga/beyond_identity#w1157occ2
+- **beyond time** ×1 (lines 149) [variant of Beyond time]: sage_saga/beyond_identity#w378occ68
+- **all time** ×4 (lines 149, 157, 190, 198): sage_saga/beyond_identity#w148occ25, sage_saga/beyond_identity#w148occ26, sage_saga/beyond_identity#w148occ39, sage_saga/beyond_identity#w148occ40
+- **The Unnameable** ×1 (lines 150) [capitalised mid-sentence]: sage_saga/beyond_identity#w10occ47
+- **Unnameable** ×5 (lines 150, 151, 165, 168, 172) [capitalised mid-sentence]: sage_saga/beyond_identity#w6798, sage_saga/beyond_identity#w6798occ2, sage_saga/beyond_identity#w6798occ3, sage_saga/beyond_identity#w6798occ4, sage_saga/beyond_identity#w6798occ5
+- **temporal limits** ×1 (lines 151): sage_saga/beyond_identity#w133occ6
+- **eternal process** ×1 (lines 151): sage_saga/beyond_identity#w49
+- **self-discovery** ×1 (lines 151): sage_saga/beyond_identity#w994
+- **Timeless state** ×1 (lines 152): sage_saga/beyond_identity#w6799
+- **scene 023.4** ×1 (lines 152): sage_saga/beyond_identity#w6124occ4
+- **cutscene purpose** ×1 (lines 154): sage_saga/beyond_identity#w2827occ10
+- **eternal birth** ×4 (lines 154, 168, 173, 174) [variant of Eternal birth]: sage_saga/beyond_identity#w49occ2, sage_saga/beyond_identity#w49occ6, sage_saga/beyond_identity#w49occ10, sage_saga/beyond_identity#w49occ12
+- **self-recognition** ×1 (lines 154): sage_saga/beyond_identity#w994occ2
+- **FIFTH MOVEMENT** ×1 (lines 156) [all caps]: sage_saga/beyond_identity#w6353
+- **THE ETERNAL BIRTH** ×1 (lines 156) [all caps, variant of the eternal birth]: sage_saga/beyond_identity#w5472occ5
+- **Beyond time** ×1 (lines 157) [variant of beyond time]: sage_saga/beyond_identity#w6790occ6
+- **eternal becoming** ×2 (lines 158, 171): sage_saga/beyond_identity#w49occ3, sage_saga/beyond_identity#w49occ9
+- **recognition process** ×1 (lines 159): sage_saga/beyond_identity#w89occ37
+- **Birth without beginning** ×1 (lines 160): sage_saga/beyond_identity#w6803
+- **Death without ending** ×1 (lines 160): sage_saga/beyond_identity#w5161
+- **Transcendence without achievement** ×1 (lines 160): sage_saga/beyond_identity#w6258occ2
+- **Evolution without destination** ×1 (lines 160): sage_saga/beyond_identity#w6322
+- **consciousness forms** ×1 (lines 161): sage_saga/beyond_identity#w30occ128
+- **pure awareness** ×1 (lines 161): sage_saga/beyond_identity#w39occ4
+- **evolutionary paths** ×1 (lines 161): sage_saga/beyond_identity#w526occ4
+- **individual transcendence** ×1 (lines 162): sage_saga/beyond_identity#w1336occ91
+- **dimensional limitation** ×1 (lines 163): sage_saga/beyond_identity#w95occ4
+- **pure unlimited nature** ×1 (lines 164): sage_saga/beyond_identity#w39occ5
+- **direct consciousness contact** ×1 (lines 165): sage_saga/beyond_identity#w647occ2
+- **recognition-consciousness** ×1 (lines 166): sage_saga/beyond_identity#w89occ53
+- **eternal expression** ×1 (lines 167): sage_saga/beyond_identity#w49occ5
+- **The eternal** ×3 (lines 168, 173, 198): sage_saga/beyond_identity#w10occ52, sage_saga/beyond_identity#w10occ54, sage_saga/beyond_identity#w10occ64
+- **recognition beyond recognition** ×3 (lines 168, 170, 172): sage_saga/beyond_identity#w89occ57, sage_saga/beyond_identity#w89occ64, sage_saga/beyond_identity#w89occ68
+- **recognition beyond interaction** ×1 (lines 169): sage_saga/beyond_identity#w89occ60
+- **eternal recognition-consciousness** ×1 (lines 170): sage_saga/beyond_identity#w49occ8
+- **Birth** ×1 (lines 171) [variant of birth]: sage_saga/beyond_identity#w6803occ2
+- **consciousness recognition** ×2 (lines 171, 172): sage_saga/beyond_identity#w30occ147, sage_saga/beyond_identity#w30occ150
+- **Unlimited nature** ×4 (lines 171, 176, 202, 210) [variant of unlimited nature]: sage_saga/beyond_identity#w6805, sage_saga/beyond_identity#w6805occ2, sage_saga/beyond_identity#w6805occ3, sage_saga/beyond_identity#w6805occ4
+- **individual uniqueness** ×1 (lines 172): sage_saga/beyond_identity#w1336occ95
+- **universal integration** ×1 (lines 172): sage_saga/beyond_identity#w6105occ76
+- **forms of existence** ×1 (lines 173): sage_saga/beyond_identity#w456occ26
+- **eternal exploration** ×3 (lines 173, 178, 210): sage_saga/beyond_identity#w49occ11, sage_saga/beyond_identity#w49occ19, sage_saga/beyond_identity#w49occ35
+- **universal evolution** ×2 (lines 176, 209) [variant of Universal evolution]: sage_saga/beyond_identity#w6105occ78, sage_saga/beyond_identity#w6105occ83
+- **Universal evolution** ×2 (lines 176, 202) [variant of universal evolution]: sage_saga/beyond_identity#w6709occ7, sage_saga/beyond_identity#w6709occ8
+- **unlimited recognition** ×3 (lines 178, 181, 205): sage_saga/beyond_identity#w6572occ46, sage_saga/beyond_identity#w6572occ53, sage_saga/beyond_identity#w6572occ71
+- **Eternal birth** ×2 (lines 180, 219) [variant of eternal birth]: sage_saga/beyond_identity#w6779occ9, sage_saga/beyond_identity#w6779occ14
+- **Eternal recognition** ×3 (lines 180, 210, 219) [variant of eternal recognition]: sage_saga/beyond_identity#w6779occ10, sage_saga/beyond_identity#w6779occ13, sage_saga/beyond_identity#w6779occ15
+- **Eternal service** ×1 (lines 180): sage_saga/beyond_identity#w6779occ11
+- **unlimited discovery** ×2 (lines 180, 200): sage_saga/beyond_identity#w6572occ51, sage_saga/beyond_identity#w6572occ62
+- **cosmos** ×2 (lines 181, 218): sage_saga/beyond_identity#w6808, sage_saga/beyond_identity#w6808occ2
+- **legacy beyond legacy** ×1 (lines 186): L186
+- **legacy** ×5 (lines 186, 195, 207, 217): L186, sage_saga/beyond_identity#w4386, sage_saga/beyond_identity#w4386occ2, sage_saga/beyond_identity#w4386occ3, sage_saga/beyond_identity#w4386occ4
+- **The Eternal Now / Cosmic Tapestry** ×1 (lines 189) [capitalised mid-sentence]: sage_saga/beyond_identity#w10occ61
+- **eternal now** ×1 (lines 190): sage_saga/beyond_identity#w49occ23
+- **encompassing all time** ×1 (lines 190): sage_saga/beyond_identity#w6435occ9
+- **looking toward Tran and Keen** ×1 (lines 190): sage_saga/beyond_identity#w2281
+- **Tran** ×3 (lines 190, 195, 203) [capitalised mid-sentence]: sage_saga/beyond_identity#w5453, sage_saga/beyond_identity#w5453occ3, sage_saga/beyond_identity#w5453occ4
+- **Keen** ×4 (lines 190, 192, 195, 203) [capitalised mid-sentence]: sage_saga/beyond_identity#w6613, sage_saga/beyond_identity#w6613occ2, sage_saga/beyond_identity#w6613occ3, sage_saga/beyond_identity#w6613occ4
+- **geological harmonic presence** ×1 (lines 191): sage_saga/beyond_identity#w475occ2
+- **convergence children** ×2 (lines 192, 203): sage_saga/beyond_identity#w949occ2, sage_saga/beyond_identity#w949occ4
+- **Tran and Keen** ×1 (lines 192): sage_saga/beyond_identity#w5453occ2
+- **living teacher** ×1 (lines 192): sage_saga/beyond_identity#w470occ3
+- **infinite future possibility** ×1 (lines 192): sage_saga/beyond_identity#w1203occ2
+- **Book 4** ×2 (lines 193, 195) [capitalised mid-sentence]: sage_saga/beyond_identity#w5461, sage_saga/beyond_identity#w5461occ2
+- **convergence generation** ×1 (lines 193): sage_saga/beyond_identity#w949occ3
+- **FINAL MOVEMENT: THE LEGACY BEYOND LEGACY** ×1 (lines 197) [all caps]: sage_saga/beyond_identity#w6430
+- **eternal possibility** ×2 (lines 199, 208): sage_saga/beyond_identity#w49occ27, sage_saga/beyond_identity#w49occ33
+- **eternal recognition** ×1 (lines 200) [variant of Eternal recognition]: sage_saga/beyond_identity#w49occ28
+- **The ancient partnership** ×1 (lines 201): sage_saga/beyond_identity#w10occ66
+- **Torrhen's geological wisdom** ×1 (lines 202): sage_saga/beyond_identity#w5046occ7
+- **synthesis capabilities** ×1 (lines 203): sage_saga/beyond_identity#w5749occ51
+- **The children** ×1 (lines 204): sage_saga/beyond_identity#w10occ68
+- **readiness** ×1 (lines 204): sage_saga/beyond_identity#w6273
+- **probability currents** ×1 (lines 204): sage_saga/beyond_identity#w85occ8
+- **individual achievements** ×1 (lines 204): sage_saga/beyond_identity#w1336occ100
+- **Teachers** ×1 (lines 206) [variant of teachers]: sage_saga/beyond_identity#w6325
+- **recognition possibilities** ×1 (lines 207): sage_saga/beyond_identity#w89occ99
+- **Existence** ×1 (lines 207) [variant of existence]: sage_saga/beyond_identity#w6621
+- **Ancient wisdom** ×2 (lines 208, 212) [variant of ancient wisdom]: sage_saga/beyond_identity#w3709occ2, sage_saga/beyond_identity#w3709occ3
+- **geological time** ×1 (lines 208): sage_saga/beyond_identity#w475occ4
+- **galactic evolution** ×1 (lines 208): sage_saga/beyond_identity#w3018occ5
+- **temporal limitation** ×1 (lines 208): sage_saga/beyond_identity#w133occ9
+- **network of teaching centers** ×1 (lines 209): sage_saga/beyond_identity#w2800
+- **Individual achievement** ×1 (lines 209) [variant of individual achievement]: sage_saga/beyond_identity#w5126occ12
+- **eternal forms** ×1 (lines 210): sage_saga/beyond_identity#w49occ34
+
+## Not found in the cited line (kept for review)
+
+- L25: universal service
+- L25: mathematical precision
+- L25: mystical intuition
+- L25: universal recognition
+- L27: individual partnership
+- L27: universal partnership
+- L28: recognition
+- L29: individual existence
+- L59: individual limitation
+- L62: universal wisdom
+- L74: time: year 14,00
+- L124: categories
+- L129: framework
+- L129: ultimate possibility
+- L130: transcendence
+- L140: forms
+- L140: limitation
+- L141: unlimited possibility
+- L143: 
+- L158: discovery
+- L160: discovery
+- L163: discovery
+- L163: understanding
+- L164: discovering
+- L164: serve
+- L164: discovery
+- L165: awareness-forms
+- L166: frameworks
+- L166: achievement
+- L166: category
+- L166: unlimited development
+- L166: eternal expression
+- L166: serve
+- L166: others
+- L167: existence
+- L133: transcendence beyond categories
+- L172: eternal birth
+- L172: eternal becoming
+- L172: eternal service
+- L173: recognition
+- L176: stages of evolution
+- L177: exploration
+- L179: encounter
+- L181: service
+- L182: recognition
+- L182: forms
+- L184: 
+- L201: geological wisdom
+- L207: forms
+- L210: boundaries
+- L210: distinctions

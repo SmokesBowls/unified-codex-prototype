@@ -1,0 +1,443 @@
+---
+chapter_number: '049'
+chapter: bureaucratic_debt/the_eastern_claim
+index_kind: names
+source: book_09_bureaucratic_debt/049_the_eastern_claim.md
+source_sha256: e7fe220c4923a4a409586654ac306fd957782043ce6c0f66ec8478ab3408ac8b
+index_basis: mention
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Index · bureaucratic_debt/the_eastern_claim
+
+Names only: an occurrence is where a name stands in the text, not proof the character is present.
+
+## Characters
+
+- [[Characters/Geralt|Geralt]]: 88 mentions on 81 lines (as Geralt ×88)
+  - L6: w6822, w6822occ2; L11: w6822occ3; L16: w6822occ4; L23: w6822occ5, w6822occ6; L26: w6822occ7; L35: w6822occ8; L39: w6822occ9; L46: w6822occ10; L61: w6822occ11; L65: w6822occ12, w6822occ13; L67: w6822occ14; L71: w6822occ15; L72: w6822occ16; L79: w6822occ17; L81: w6822occ18; L86: w6822occ19, w6822occ20; L95: w6822occ21; L109: w6822occ22; L110: w6822occ23; L112: w6822occ24; L115: w6822occ25; L117: w6822occ26; L119: w6822occ27; L138: w6822occ28; L150: w6822occ29; L152: w6822occ30; L161: w6822occ31; L177: w6822occ32; L181: w6822occ33; L187: w6822occ34; L193: w6822occ35; L211: w6822occ36; L217: w6822occ37; L226: w6822occ38; L242: w6822occ39; L250: w6822occ40; L260: w6822occ41; L264: w6822occ42; L273: w6822occ43; L279: w6822occ44; L285: w6822occ45; L290: w6822occ46; L305: w6822occ47; L308: w6822occ48; L311: w6822occ49; L317: w6822occ50; L319: w6822occ51; L326: w6822occ52; L328: w6822occ53; L340: w6822occ54; L344: w6822occ55, w6822occ56; L350: w6822occ57; L368: w6822occ58; L374: w6822occ59; L378: w6822occ60; L394: w6822occ61; L404: w6822occ62; L406: w6822occ63; L456: w6822occ64; L463: w6822occ65; L465: w6822occ66; L481: w6822occ67, w6822occ68; L490: w6822occ69; L494: w6822occ70; L513: w6822occ71; L516: w6822occ72; L530: w6822occ73, w6822occ74; L538: w6822occ75; L546: w6822occ76; L562: w6822occ77; L579: w6822occ78; L598: w6822occ79; L606: w6822occ80; L618: w6822occ81; L630: w6822occ82; L633: w6822occ83; L638: w6822occ84; L640: w6822occ85; L646: w6822occ86; L653: w6822occ87; L665: w6822occ88
+- [[Characters/Oreck|Oreck]]: 56 mentions on 56 lines (as Oreck ×56)
+  - L14: w8879; L21: w8879occ2; L58: w8879occ3; L59: w8879occ4; L65: w8879occ5; L66: w8879occ6; L69: w8879occ7; L73: w8879occ8; L79: w8879occ9; L83: w8879occ10; L86: w8879occ11; L89: w8879occ12; L95: w8879occ13; L100: w8879occ14; L109: w8879occ15; L110: w8879occ16; L114: w8879occ17; L127: w8879occ18; L139: w8879occ19; L149: w8879occ20; L152: w8879occ21; L177: w8879occ22; L179: w8879occ23; L189: w8879occ24; L201: w8879occ25; L223: w8879occ26; L225: w8879occ27; L234: w8879occ28; L248: w8879occ29; L273: w8879occ30; L275: w8879occ31; L281: w8879occ32; L292: w8879occ33; L293: w8879occ34; L310: w8879occ35; L328: w8879occ36; L344: w8879occ37; L358: w8879occ38; L370: w8879occ39; L378: w8879occ40; L404: w8879occ41; L424: w8879occ42; L494: w8879occ43; L516: w8879occ44; L530: w8879occ45; L562: w8879occ46; L583: w8879occ47; L591: w8879occ48; L598: w8879occ49; L630: w8879occ50; L635: w8879occ51; L638: w8879occ52; L640: w8879occ53; L650: w8879occ54; L655: w8879occ55; L665: w8879occ56
+- [[Characters/The Five|The Five]]: 8 mentions on 8 lines (as The Five ×8)
+  - L10: w10occ6; L81: w10occ27; L93: w10occ34; L295: w10occ78; L398: w10occ110; L404: w10occ111; L434: w10occ117; L509: w10occ138
+- [[Characters/Mika|Mika]]: 3 mentions on 3 lines (as Mika ×3)
+  - L71: w7362; L465: w7362occ2; L494: w7362occ3
+
+## Locations
+
+- [[Locations/Earth|Earth]]: 3 mentions on 3 lines (as Earth ×3)
+  - L33: w116; L285: w116occ2; L556: w116occ3
+
+## Factions
+
+- [[Factions/Federation|Federation]]: 10 mentions on 9 lines (as Federation ×10)
+  - L177: w7822; L234: w7822occ2; L258: w7822occ3; L275: w7822occ4; L313: w7822occ5; L315: w7822occ6; L570: w7822occ7, w7822occ8; L598: w7822occ9; L631: w7822occ10
+- [[Factions/Liberation movement (Geralt's)|Liberation movement (Geralt's)]]: 4 mentions on 4 lines (as the Legion ×2, Legion ×2)
+  - L494: w20occ242; L570: w10923occ2; L620: w10923occ3; L646: w20occ311
+- [[Factions/Anunnaki|Anunnaki]]: 3 mentions on 3 lines (as Anunnaki ×3)
+  - L8: w2976; L577: w2976occ2; L579: w2976occ3
+
+## Names not in the Codex
+
+Capitalised and never written lowercase in the manuscript. Not classified.
+
+- THE: 41 mentions
+  - L4: w5472; L4: w5472occ2; L30: w5472occ3; L54: w5472occ4; L77: w5472occ5; L77: w5472occ6; L89: w5472occ7; L107: w5472occ8; L123: w5472occ9; L145: w5472occ10; L167: w5472occ11; L167: w5472occ12; L175: w5472occ13; L175: w5472occ14; L185: w5472occ15; L197: w5472occ16; L215: w5472occ17; L240: w5472occ18; L271: w5472occ19; L299: w5472occ20; L299: w5472occ21; L336: w5472occ22; L338: w5472occ23; L356: w5472occ24; L382: w5472occ25; L402: w5472occ26; L445: w5472occ27; L488: w5472occ28; L501: w5472occ29; L501: w5472occ30; L505: w5472occ31; L505: w5472occ32; L524: w5472occ33; L526: w5472occ34; L544: w5472occ35; L568: w5472occ36; L568: w5472occ37; L589: w5472occ38; L604: w5472occ39; L624: w5472occ40; L644: w5472occ41
+- ACT: 24 mentions
+  - L4: w13674; L30: w13674occ2; L54: w13674occ3; L77: w13674occ4; L107: w13674occ5; L123: w13674occ6; L145: w13674occ7; L215: w13674occ8; L240: w13674occ9; L271: w13674occ10; L299: w13674occ11; L338: w13674occ12; L356: w13674occ13; L382: w13674occ14; L402: w13674occ15; L460: w13674occ16; L488: w13674occ17; L526: w13674occ18; L544: w13674occ19; L568: w13674occ20; L589: w13674occ21; L604: w13674occ22; L624: w13674occ23; L644: w13674occ24
+- Mikas: 9 mentions
+  - L10: w14874; L81: w14874occ2; L93: w14874occ3; L155: w14874occ4; L295: w14874occ5; L388: w14874occ6; L434: w14874occ7; L509: w14874occ8; L638: w14874occ9
+- Sythara: 8 mentions
+  - L20: w14907; L48: w14907occ2; L71: w14907occ3; L100: w14907occ4; L101: w14907occ5; L114: w14907occ6; L136: w14907occ7; L141: w14907occ8
+- Zephyr: 6 mentions
+  - L6: w5480; L79: w5480occ2; L626: w5480occ3; L631: w5480occ4; L636: w5480occ5; L665: w5480occ6
+- Kree: 6 mentions
+  - L43: w14944; L48: w14944occ2; L49: w14944occ3; L69: w14944occ4; L69: w14944occ5; L134: w14944occ6
+- ARE: 5 mentions
+  - L185: w9304; L432: w9304occ2; L501: w9304occ3; L501: w9304occ4; L505: w9304occ5
+- Zar: 5 mentions
+  - L551: w15257; L570: w15257occ2; L573: w15257occ3; L614: w15257occ4; L653: w15257occ5
+- CONTRACT: 4 mentions
+  - L107: w14984; L449: w14984occ2; L488: w14984occ3; L505: w14984occ4
+- AND: 4 mentions
+  - L107: w8996; L167: w8996occ2; L185: w8996occ3; L505: w8996occ4
+- FOR: 4 mentions
+  - L185: w13512; L185: w13512occ2; L432: w13512occ3; L505: w13512occ4
+- ARTICLE: 4 mentions
+  - L437: w15190; L441: w15190occ2; L445: w15190occ3; L449: w15190occ4
+- Pyroclast: 4 mentions
+  - L553: w15266; L570: w15266occ2; L612: w15266occ3; L653: w15266occ4
+- Vorrik: 3 mentions
+  - L37: w14937; L50: w14937occ2; L128: w14937occ3
+- Karvex: 3 mentions
+  - L81: w14812; L252: w14812occ2; L324: w14812occ3
+- THIS: 3 mentions
+  - L175: w14373; L185: w14373occ2; L449: w14373occ3
+- YOU: 3 mentions
+  - L185: w5240; L197: w5240occ2; L197: w5240occ3
+- FEDERATION: 3 mentions
+  - L197: w15059; L197: w15059occ2; L624: w15059occ3
+- ANCHOR: 3 mentions
+  - L215: w12970; L432: w12970occ2; L479: w12970occ3
+- SPIRE: 3 mentions
+  - L336: w15131; L432: w15131occ2; L505: w15131occ3
+- ONE: 3 mentions
+  - L432: w6834; L432: w6834occ2; L432: w6834occ3
+- STATUS: 3 mentions
+  - L484: w9720; L505: w9720occ2; L558: w9720occ3
+- ACTIVE: 3 mentions
+  - L550: w9721; L551: w9721occ2; L552: w9721occ3
+- Umbra: 3 mentions
+  - L552: w15262; L610: w15262occ2; L653: w15262occ3
+- SETTLEMENT: 2 mentions
+  - L4: w14888; L185: w14888occ2
+- NETWORK: 2 mentions
+  - L4: w6293; L524: w6293occ2
+- CALCULATION: 2 mentions
+  - L30: w14921; L271: w14921occ2
+- ORECK: 2 mentions
+  - L54: w9557; L589: w9557occ2
+- LEDGER: 2 mentions
+  - L89: w14796; L484: w14796occ2
+- DATA: 2 mentions
+  - L107: w14367; L123: w14367occ2
+- ROAD: 2 mentions
+  - L145: w15001; L299: w15001occ2
+- NEW: 2 mentions
+  - L145: w13834; L488: w13834occ2
+- SUMMONS: 2 mentions
+  - L167: w15008; L185: w15008occ2
+- PEACE: 2 mentions
+  - L169: w14798; L197: w14798occ2
+- PRIORITY: 2 mentions
+  - L175: w15013; L604: w15013occ2
+- FROM: 2 mentions
+  - L175: w14343; L505: w14343occ2
+- YOUR: 2 mentions
+  - L185: w15039; L197: w15039occ2
+- COOPERATION: 2 mentions
+  - L185: w15040; L197: w15040occ2
+- ITS: 2 mentions
+  - L197: w15064; L505: w15064occ2
+- FIRST: 2 mentions
+  - L240: w6087; L526: w6087occ2
+- FORGOTTEN: 2 mentions
+  - L299: w15118; L356: w15118occ2
+- VALLEY: 2 mentions
+  - L299: w15119; L356: w15119occ2
+- BOOK: 2 mentions
+  - L336: w15129; L524: w15129occ2
+- NULL: 2 mentions
+  - L432: w15184; L441: w15184occ2
+- ALL: 2 mentions
+  - L432: w5238; L445: w5238occ2
+- HEREBY: 2 mentions
+  - L432: w15186; L505: w15186occ2
+- COSMIC: 2 mentions
+  - L437: w5245; L505: w5245occ2
+- SUBJECT: 2 mentions
+  - L445: w9712; L484: w9712occ2
+- ERROR: 2 mentions
+  - L484: w9918; L501: w9918occ2
+- DETECTED: 2 mentions
+  - L484: w10837; L552: w10837occ2
+- DEBT: 2 mentions
+  - L484: w15220; L501: w15220occ2
+- CORRUPTED: 2 mentions
+  - L484: w13812; L550: w13812occ2
+- Planes: 2 mentions
+  - L552: w15263; L610: w15263occ2
+- Xytheria: 2 mentions
+  - L553: w15268; L570: w15268occ2
+- Ceres: 2 mentions
+  - L555: w15275; L620: w15275occ2
+- Kaelen: 2 mentions
+  - L650: w10929; L653: w10929occ2
+- Fume: 2 mentions
+  - L651: w15340; L671: w15340occ2
+- BADLANDS: 1 mentions
+  - L4: w14887
+- STATIC: 1 mentions
+  - L4: w14889
+- Temp: 1 mentions
+  - L7: w14890
+- NNE: 1 mentions
+  - L7: w14895
+- FAMILY: 1 mentions
+  - L30: w14920
+- VULNERABILITIES: 1 mentions
+  - L30: w14922
+- Breaker: 1 mentions
+  - L38: w14943
+- EMERGES: 1 mentions
+  - L54: w14956
+- UNCHANGED: 1 mentions
+  - L54: w14957
+- VARIABLE: 1 mentions
+  - L54: w14346
+- CONVERSATION: 1 mentions
+  - L77: w6179
+- MORAL: 1 mentions
+  - L77: w14970
+- ALGORITHM: 1 mentions
+  - L77: w14971
+- DECISION: 1 mentions
+  - L107: w14983
+- BLOOD: 1 mentions
+  - L107: w14985
+- FAREWELL: 1 mentions
+  - L123: w14995
+- LOSS: 1 mentions
+  - L123: w14996
+- Kessa: 1 mentions
+  - L130: w13859
+- Varn: 1 mentions
+  - L130: w14997
+- AHEAD: 1 mentions
+  - L145: w15002
+- QUERY: 1 mentions
+  - L145: w15003
+- SEED: 1 mentions
+  - L167: w15009
+- MESSENGER: 1 mentions
+  - L169: w15011
+- COMMUNIQUÉ: 1 mentions
+  - L175: w15014
+- FEDERATED: 1 mentions
+  - L175: w15015
+- REMNANT: 1 mentions
+  - L175: w15016
+- COUNCIL: 1 mentions
+  - L175: w13723
+- GERALT: 1 mentions
+  - L175: w12300
+- DRAGON: 1 mentions
+  - L175: w13722
+- CONSTITUTES: 1 mentions
+  - L185: w15027
+- VIOLATION: 1 mentions
+  - L185: w15028
+- POST: 1 mentions
+  - L185: w15029
+- CONFLICT: 1 mentions
+  - L185: w15030
+- ACCORDS: 1 mentions
+  - L185: w15031
+- DIRECTED: 1 mentions
+  - L185: w15032
+- PROCEED: 1 mentions
+  - L185: w15033
+- NEAREST: 1 mentions
+  - L185: w15034
+- FRIENDLY: 1 mentions
+  - L185: w15035
+- DEBRIEF: 1 mentions
+  - L185: w15036
+- REINTEGRATION: 1 mentions
+  - L185: w15037
+- ASSESSMENT: 1 mentions
+  - L185: w15038
+- MANDATORY: 1 mentions
+  - L185: w15041
+- CONTINUED: 1 mentions
+  - L185: w15042
+- AUTONOMY: 1 mentions
+  - L185: w15043
+- DESIGNATED: 1 mentions
+  - L185: w15044
+- SETTLEMENTS: 1 mentions
+  - L185: w15045
+- SUNDRIFT: 1 mentions
+  - L185: w15047
+- FALCON: 1 mentions
+  - L185: w14706
+- RIDGE: 1 mentions
+  - L185: w14707
+- ENCLAVE: 1 mentions
+  - L185: w15048
+- REMINDS: 1 mentions
+  - L197: w15060
+- THAT: 1 mentions
+  - L197: w10274
+- FRAGILE: 1 mentions
+  - L197: w15061
+- CONSTRUCT: 1 mentions
+  - L197: w15062
+- ENSURES: 1 mentions
+  - L197: w15063
+- PRESERVATION: 1 mentions
+  - L197: w15065
+- HAVE: 1 mentions
+  - L197: w15066
+- HOURS: 1 mentions
+  - L197: w15068
+- COMPLY: 1 mentions
+  - L197: w15069
+- OUT: 1 mentions
+  - L197: w10241
+- STIRS: 1 mentions
+  - L215: w15077
+- WHISPER: 1 mentions
+  - L240: w15090
+- WAR: 1 mentions
+  - L271: w14455
+- Please: 1 mentions
+  - L317: w8236
+- GHOST: 1 mentions
+  - L336: w15130
+- RIVER: 1 mentions
+  - L338: w15132
+- DELIVERANCE: 1 mentions
+  - L338: w15133
+- ETA: 1 mentions
+  - L346: w15140
+- FIVE: 1 mentions
+  - L382: w10526
+- MIKAS: 1 mentions
+  - L382: w15158
+- INTERVENE: 1 mentions
+  - L382: w15159
+- THRESHOLD: 1 mentions
+  - L402: w13331
+- Cortical: 1 mentions
+  - L418: w15174
+- PROCEEDINGS: 1 mentions
+  - L432: w15181
+- INITIATED: 1 mentions
+  - L432: w13536
+- PARTITIONED: 1 mentions
+  - L432: w15183
+- FUNCTION: 1 mentions
+  - L432: w13387
+- STATE: 1 mentions
+  - L432: w15185
+- CLAIMED: 1 mentions
+  - L432: w15187
+- LIQUIDATION: 1 mentions
+  - L432: w15188
+- SUB: 1 mentions
+  - L437: w15191
+- SECTION: 1 mentions
+  - L437: w15192
+- INTERFERENCE: 1 mentions
+  - L437: w15194
+- REPOSSESSION: 1 mentions
+  - L437: w15195
+- VOID: 1 mentions
+  - L437: w15196
+- OBSTRUCTION: 1 mentions
+  - L441: w15199
+- DULY: 1 mentions
+  - L441: w15200
+- APPOINTED: 1 mentions
+  - L441: w15201
+- AUDITOR: 1 mentions
+  - L441: w15202
+- ENERGY: 1 mentions
+  - L445: w15203
+- WITHIN: 1 mentions
+  - L445: w8007
+- DISPUTED: 1 mentions
+  - L445: w15204
+- REALM: 1 mentions
+  - L445: w15205
+- AUDIT: 1 mentions
+  - L445: w15206
+- ITSELF: 1 mentions
+  - L449: w15207
+- SIGNATORY: 1 mentions
+  - L449: w15208
+- SHIFT: 1 mentions
+  - L484: w13228
+- PARAMETERS: 1 mentions
+  - L484: w15221
+- CONTEXT: 1 mentions
+  - L484: w15223
+- NOT: 1 mentions
+  - L501: w8313
+- DEBTORS: 1 mentions
+  - L501: w15231
+- THEY: 1 mentions
+  - L501: w10284
+- UNIVERSAL: 1 mentions
+  - L501: w6781
+- BALANCE: 1 mentions
+  - L501: w15233
+- SHEET: 1 mentions
+  - L501: w15234
+- THEIR: 1 mentions
+  - L501: w15235
+- FAVOR: 1 mentions
+  - L501: w15236
+- UNIVERSE: 1 mentions
+  - L501: w15237
+- OWES: 1 mentions
+  - L501: w15238
+- THEM: 1 mentions
+  - L501: w14241
+- VOIDED: 1 mentions
+  - L505: w15239
+- NULLIFIED: 1 mentions
+  - L505: w15240
+- ARCHITECT: 1 mentions
+  - L505: w15241
+- GRANTED: 1 mentions
+  - L505: w15242
+- SOVEREIGN: 1 mentions
+  - L505: w15243
+- EXEMPT: 1 mentions
+  - L505: w15244
+- ACCOUNTING: 1 mentions
+  - L505: w15245
+- APOLOGIZE: 1 mentions
+  - L505: w15246
+- INCONVENIENCE: 1 mentions
+  - L505: w15247
+- SPEAKS: 1 mentions
+  - L524: w15251
+- BREATH: 1 mentions
+  - L526: w15252
+- CORRUPTION: 1 mentions
+  - L544: w13223
+- MAP: 1 mentions
+  - L544: w15255
+- BLEED: 1 mentions
+  - L552: w15265
+- ORPHANED: 1 mentions
+  - L554: w15272
+- LOST: 1 mentions
+  - L554: w15274
+- LOCKED: 1 mentions
+  - L555: w13377
+- MONITORED: 1 mentions
+  - L555: w15277
+- UNKNOWN: 1 mentions
+  - L558: w15284
+- UNREADABLE: 1 mentions
+  - L558: w15285
+- UNAUTHORIZED: 1 mentions
+  - L568: w10834
+- CONVERGENCE: 1 mentions
+  - L568: w6528
+- WATCHERS: 1 mentions
+  - L568: w15288
+- CALCULUS: 1 mentions
+  - L589: w15305
+- TARGETS: 1 mentions
+  - L604: w15311
+- Aetheric: 1 mentions
+  - L612: w15314
+- Lentharis: 1 mentions
+  - L616: w15318
+- PROBLEM: 1 mentions
+  - L624: w15323
+- CALL: 1 mentions
+  - L644: w15337
+- ARMS: 1 mentions
+  - L644: w15338
+- Xal: 1 mentions
+  - L648: w10250
+- Assyria: 1 mentions
+  - L661: w15345

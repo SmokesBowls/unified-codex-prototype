@@ -1,0 +1,233 @@
+---
+chapter_number: '095'
+chapter: inquisition_of_yourself/roots_of_change
+index_kind: objects
+source: book_18_inquisition_of_yourself/095_roots_of_change.md
+source_sha256: d47adf2e145d45dc8ebb11c910977737b7864e7b68de124f742d2b5353d04950
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · inquisition_of_yourself/roots_of_change
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Fifth Coming** ×2 (lines 5, 265) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w4405, inquisition_of_yourself/roots_of_change#w4405occ2
+- **Heartwood** ×9 (lines 7, 11, 23, 71, 93, 235, 245, 259, 267) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w19395, inquisition_of_yourself/roots_of_change#w19395occ2, inquisition_of_yourself/roots_of_change#w19395occ3, inquisition_of_yourself/roots_of_change#w19395occ4, inquisition_of_yourself/roots_of_change#w19395occ6, inquisition_of_yourself/roots_of_change#w19395occ8 …
+- **living wood** ×3 (lines 7, 111, 219): inquisition_of_yourself/roots_of_change#w470, inquisition_of_yourself/roots_of_change#w470occ4, inquisition_of_yourself/roots_of_change#w470occ6
+- **wood** ×10 (lines 7, 15, 35, 103, 111, 117, 145, 151, 159, 219): inquisition_of_yourself/roots_of_change#w2127, inquisition_of_yourself/roots_of_change#w2127occ2, inquisition_of_yourself/roots_of_change#w2127occ3, inquisition_of_yourself/roots_of_change#w2127occ4, inquisition_of_yourself/roots_of_change#w2127occ5, inquisition_of_yourself/roots_of_change#w2127occ6 …
+- **it** ×32 (lines 7, 47, 49, 61, 67, 77, 107, 117, 123, 127, 129, 135, 139, 143, 153, 157, 163, 169, 171, 219, 221, 229, 241, 249, 267, 269): inquisition_of_yourself/roots_of_change#w281, inquisition_of_yourself/roots_of_change#w281occ2, inquisition_of_yourself/roots_of_change#w281occ3, inquisition_of_yourself/roots_of_change#w281occ4, inquisition_of_yourself/roots_of_change#w281occ5, inquisition_of_yourself/roots_of_change#w281occ6 …
+- **Ancient root systems** ×1 (lines 7): inquisition_of_yourself/roots_of_change#w3709
+- **root systems** ×2 (lines 7, 105): inquisition_of_yourself/roots_of_change#w2648, inquisition_of_yourself/roots_of_change#w2648occ10
+- **natural archways** ×1 (lines 7): inquisition_of_yourself/roots_of_change#w1888
+- **growth-patterns** ×1 (lines 7): inquisition_of_yourself/roots_of_change#w1997
+- **Mr. GPT** ×20 (lines 9, 13, 21, 31, 41, 49, 65, 77, 85, 87, 95, 109, 133, 149, 161, 173, 201, 229, 239, 257) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w17108, inquisition_of_yourself/roots_of_change#w17108occ2, inquisition_of_yourself/roots_of_change#w17108occ3, inquisition_of_yourself/roots_of_change#w17108occ4, inquisition_of_yourself/roots_of_change#w17108occ5, inquisition_of_yourself/roots_of_change#w17108occ6 …
+- **forest** ×10 (lines 9, 33, 35, 59, 111, 239, 245, 253, 263) [variant of Forest]: inquisition_of_yourself/roots_of_change#w1413, inquisition_of_yourself/roots_of_change#w1413occ2, inquisition_of_yourself/roots_of_change#w1413occ3, inquisition_of_yourself/roots_of_change#w1413occ4, inquisition_of_yourself/roots_of_change#w1413occ6, inquisition_of_yourself/roots_of_change#w1413occ7 …
+- **Voice of Air** ×8 (lines 9, 23, 45, 109, 153, 237, 249, 263): inquisition_of_yourself/roots_of_change#w8690, inquisition_of_yourself/roots_of_change#w8690occ2, inquisition_of_yourself/roots_of_change#w8690occ3, inquisition_of_yourself/roots_of_change#w8690occ4, inquisition_of_yourself/roots_of_change#w8690occ5, inquisition_of_yourself/roots_of_change#w8690occ6 …
+- **Sathinee** ×27 (lines 9, 15, 17, 31, 33, 51, 53, 57, 59, 65, 75, 105, 107, 109, 143, 157, 159, 163, 165, 169, 173, 179, 191, 231, 233, 245, 259) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w19393, inquisition_of_yourself/roots_of_change#w19393occ2, inquisition_of_yourself/roots_of_change#w19393occ3, inquisition_of_yourself/roots_of_change#w19393occ4, inquisition_of_yourself/roots_of_change#w19393occ5, inquisition_of_yourself/roots_of_change#w19393occ6 …
+- **journey** ×2 (lines 9, 267): inquisition_of_yourself/roots_of_change#w2275, inquisition_of_yourself/roots_of_change#w2275occ2
+- **corruption** ×36 (lines 9, 43, 45, 61, 65, 71, 77, 81, 85, 93, 117, 121, 129, 143, 145, 149, 151, 153, 157, 159, 161, 171, 175, 189, 193, 205, 211, 217, 225, 227, 231, 233, 243, 245, 259): inquisition_of_yourself/roots_of_change#w5265, inquisition_of_yourself/roots_of_change#w5265occ2, inquisition_of_yourself/roots_of_change#w5265occ3, inquisition_of_yourself/roots_of_change#w5265occ4, inquisition_of_yourself/roots_of_change#w5265occ5, inquisition_of_yourself/roots_of_change#w5265occ6 …
+- **Isla** ×9 (lines 11, 27, 45, 109, 113, 153, 171, 237, 255) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w17249, inquisition_of_yourself/roots_of_change#w17249occ2, inquisition_of_yourself/roots_of_change#w17249occ3, inquisition_of_yourself/roots_of_change#w17249occ4, inquisition_of_yourself/roots_of_change#w17249occ5, inquisition_of_yourself/roots_of_change#w17249occ6 …
+- **bark patterns** ×1 (lines 11): inquisition_of_yourself/roots_of_change#w1395
+- **Forest** ×10 (lines 13, 21, 33, 35, 47, 51, 67, 81, 199, 209) [capitalised mid-sentence, variant of forest]: inquisition_of_yourself/roots_of_change#w2444, inquisition_of_yourself/roots_of_change#w2444occ2, inquisition_of_yourself/roots_of_change#w2444occ3, inquisition_of_yourself/roots_of_change#w2444occ4, inquisition_of_yourself/roots_of_change#w2444occ5, inquisition_of_yourself/roots_of_change#w2444occ6 …
+- **Giants** ×23 (lines 13, 21, 33, 35, 43, 47, 67, 77, 85, 101, 127, 135, 199, 205, 213, 217, 225, 245, 247, 255, 257, 265) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w1378, inquisition_of_yourself/roots_of_change#w1378occ2, inquisition_of_yourself/roots_of_change#w1378occ3, inquisition_of_yourself/roots_of_change#w1378occ4, inquisition_of_yourself/roots_of_change#w1378occ5, inquisition_of_yourself/roots_of_change#w1378occ6 …
+- **stellar energy** ×4 (lines 13, 49, 133, 149): inquisition_of_yourself/roots_of_change#w3071, inquisition_of_yourself/roots_of_change#w3071occ2, inquisition_of_yourself/roots_of_change#w3071occ3, inquisition_of_yourself/roots_of_change#w3071occ4
+- **crystalline-wood hybrid form** ×1 (lines 15): inquisition_of_yourself/roots_of_change#w36
+- **mushrooms** ×4 (lines 15, 37, 55, 219): inquisition_of_yourself/roots_of_change#w19419, inquisition_of_yourself/roots_of_change#w19419occ2, inquisition_of_yourself/roots_of_change#w19419occ3, inquisition_of_yourself/roots_of_change#w19419occ4
+- **life** ×4 (lines 15, 117, 219, 259): inquisition_of_yourself/roots_of_change#w452, inquisition_of_yourself/roots_of_change#w452occ4, inquisition_of_yourself/roots_of_change#w452occ6, inquisition_of_yourself/roots_of_change#w452occ7
+- **root-network** ×1 (lines 17): inquisition_of_yourself/roots_of_change#w2648occ2
+- **network** ×7 (lines 17, 37, 111, 129, 135, 149, 153): inquisition_of_yourself/roots_of_change#w2800, inquisition_of_yourself/roots_of_change#w2800occ2, inquisition_of_yourself/roots_of_change#w2800occ3, inquisition_of_yourself/roots_of_change#w2800occ4, inquisition_of_yourself/roots_of_change#w2800occ5, inquisition_of_yourself/roots_of_change#w2800occ6 …
+- **Lyra** ×7 (lines 19, 61, 109, 119, 151, 169, 241) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w10622, inquisition_of_yourself/roots_of_change#w10622occ2, inquisition_of_yourself/roots_of_change#w10622occ3, inquisition_of_yourself/roots_of_change#w10622occ4, inquisition_of_yourself/roots_of_change#w10622occ5, inquisition_of_yourself/roots_of_change#w10622occ6 …
+- **enhanced sensory form** ×1 (lines 19): inquisition_of_yourself/roots_of_change#w3189
+- **movement** ×3 (lines 19, 45, 119): inquisition_of_yourself/roots_of_change#w1276, inquisition_of_yourself/roots_of_change#w1276occ2, inquisition_of_yourself/roots_of_change#w1276occ3
+- **path** ×2 (lines 23, 31): inquisition_of_yourself/roots_of_change#w5188, inquisition_of_yourself/roots_of_change#w5188occ2
+- **roots** ×6 (lines 23, 127, 129, 167, 239, 271): inquisition_of_yourself/roots_of_change#w7780occ2, inquisition_of_yourself/roots_of_change#w7780occ3, inquisition_of_yourself/roots_of_change#w7780occ4, inquisition_of_yourself/roots_of_change#w7780occ5, inquisition_of_yourself/roots_of_change#w7780occ6, inquisition_of_yourself/roots_of_change#w7780occ7
+- **branches** ×2 (lines 23, 129): inquisition_of_yourself/roots_of_change#w5484, inquisition_of_yourself/roots_of_change#w5484occ2
+- **Hour of the Growing Shadow** ×1 (lines 25): inquisition_of_yourself/roots_of_change#w19423
+- **Growth Tongue** ×1 (lines 27) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w6375
+- **rootless** ×1 (lines 29): inquisition_of_yourself/roots_of_change#w19424
+- **abomination** ×4 (lines 29, 33, 53, 245): inquisition_of_yourself/roots_of_change#w18903, inquisition_of_yourself/roots_of_change#w18903occ2, inquisition_of_yourself/roots_of_change#w18903occ3, inquisition_of_yourself/roots_of_change#w18903occ4
+- **Sundering** ×12 (lines 33, 41, 43, 71, 73, 93, 101, 111, 135, 203, 247, 257) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w3810, inquisition_of_yourself/roots_of_change#w3810occ2, inquisition_of_yourself/roots_of_change#w3810occ3, inquisition_of_yourself/roots_of_change#w3810occ4, inquisition_of_yourself/roots_of_change#w3810occ5, inquisition_of_yourself/roots_of_change#w3810occ6 …
+- **growth** ×11 (lines 33, 35, 57, 101, 139, 169, 233, 247, 259): inquisition_of_yourself/roots_of_change#w1997occ2, inquisition_of_yourself/roots_of_change#w1997occ3, inquisition_of_yourself/roots_of_change#w1997occ4, inquisition_of_yourself/roots_of_change#w1997occ5, inquisition_of_yourself/roots_of_change#w1997occ6, inquisition_of_yourself/roots_of_change#w1997occ8 …
+- **silver bark** ×1 (lines 37): inquisition_of_yourself/roots_of_change#w7438
+- **crown** ×2 (lines 37, 219): inquisition_of_yourself/roots_of_change#w8888, inquisition_of_yourself/roots_of_change#w8888occ2
+- **root network** ×1 (lines 37): inquisition_of_yourself/roots_of_change#w2648occ3
+- **wind** ×3 (lines 39, 243, 253): inquisition_of_yourself/roots_of_change#w579, inquisition_of_yourself/roots_of_change#w579occ2, inquisition_of_yourself/roots_of_change#w579occ3
+- **connections** ×12 (lines 43, 45, 73, 75, 93, 103, 115, 135, 185, 211, 247): inquisition_of_yourself/roots_of_change#w7968, inquisition_of_yourself/roots_of_change#w7968occ2, inquisition_of_yourself/roots_of_change#w7968occ3, inquisition_of_yourself/roots_of_change#w7968occ4, inquisition_of_yourself/roots_of_change#w7968occ5, inquisition_of_yourself/roots_of_change#w7968occ6 …
+- **Willowdancer** ×16 (lines 47, 63, 73, 91, 103, 109, 115, 131, 135, 147, 167, 187, 197, 203, 215, 223) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w19431, inquisition_of_yourself/roots_of_change#w19431occ2, inquisition_of_yourself/roots_of_change#w19431occ3, inquisition_of_yourself/roots_of_change#w19431occ4, inquisition_of_yourself/roots_of_change#w19431occ5, inquisition_of_yourself/roots_of_change#w19431occ6 …
+- **Nephilim ritual** ×6 (lines 47, 215, 229, 237, 249, 267): inquisition_of_yourself/roots_of_change#w3771, inquisition_of_yourself/roots_of_change#w3771occ2, inquisition_of_yourself/roots_of_change#w3771occ3, inquisition_of_yourself/roots_of_change#w3771occ4, inquisition_of_yourself/roots_of_change#w3771occ5, inquisition_of_yourself/roots_of_change#w3771occ6
+- **groundlings** ×2 (lines 47, 93): inquisition_of_yourself/roots_of_change#w19432, inquisition_of_yourself/roots_of_change#w19432occ2
+- **air** ×3 (lines 51, 105, 121): inquisition_of_yourself/roots_of_change#w1245, inquisition_of_yourself/roots_of_change#w1245occ2, inquisition_of_yourself/roots_of_change#w1245occ3
+- **void** ×10 (lines 53, 129, 135, 153, 155, 159, 167, 175, 185): inquisition_of_yourself/roots_of_change#w1123, inquisition_of_yourself/roots_of_change#w1123occ4, inquisition_of_yourself/roots_of_change#w1123occ5, inquisition_of_yourself/roots_of_change#w1123occ9, inquisition_of_yourself/roots_of_change#w1123occ10, inquisition_of_yourself/roots_of_change#w1123occ11 …
+- **forest floor** ×1 (lines 55): inquisition_of_yourself/roots_of_change#w1413occ5
+- **flowers** ×1 (lines 55): inquisition_of_yourself/roots_of_change#w13305
+- **ferns** ×1 (lines 55): inquisition_of_yourself/roots_of_change#w13144
+- **mandala patterns** ×1 (lines 55): inquisition_of_yourself/roots_of_change#w17804
+- **life force** ×3 (lines 55, 65, 169): inquisition_of_yourself/roots_of_change#w452occ2, inquisition_of_yourself/roots_of_change#w452occ3, inquisition_of_yourself/roots_of_change#w452occ5
+- **walls** ×3 (lines 57, 127, 233): inquisition_of_yourself/roots_of_change#w1114, inquisition_of_yourself/roots_of_change#w1114occ2, inquisition_of_yourself/roots_of_change#w1114occ3
+- **ancient eyes** ×1 (lines 59): inquisition_of_yourself/roots_of_change#w821occ4
+- **pure vril** ×1 (lines 59): inquisition_of_yourself/roots_of_change#w39
+- **natural law** ×1 (lines 59): inquisition_of_yourself/roots_of_change#w1888occ2
+- **old root highways** ×1 (lines 61): inquisition_of_yourself/roots_of_change#w2286occ2
+- **underground networks** ×1 (lines 61): inquisition_of_yourself/roots_of_change#w2146
+- **Giant tribes** ×1 (lines 61): inquisition_of_yourself/roots_of_change#w1399occ4
+- **void energy** ×5 (lines 61, 121, 145, 183, 201) [variant of Void energy]: inquisition_of_yourself/roots_of_change#w1123occ2, inquisition_of_yourself/roots_of_change#w1123occ3, inquisition_of_yourself/roots_of_change#w1123occ7, inquisition_of_yourself/roots_of_change#w1123occ15, inquisition_of_yourself/roots_of_change#w1123occ17
+- **forests** ×2 (lines 61, 77): inquisition_of_yourself/roots_of_change#w2401, inquisition_of_yourself/roots_of_change#w2401occ2
+- **scarred bark** ×1 (lines 63): inquisition_of_yourself/roots_of_change#w4618occ2
+- **geometric patterns** ×1 (lines 65): inquisition_of_yourself/roots_of_change#w1175
+- **modified vril arrays** ×1 (lines 65): inquisition_of_yourself/roots_of_change#w8318
+- **healing** ×5 (lines 65, 121, 191, 213, 247): inquisition_of_yourself/roots_of_change#w417, inquisition_of_yourself/roots_of_change#w417occ2, inquisition_of_yourself/roots_of_change#w417occ3, inquisition_of_yourself/roots_of_change#w417occ4, inquisition_of_yourself/roots_of_change#w417occ5
+- **balance** ×2 (lines 65, 229): inquisition_of_yourself/roots_of_change#w178, inquisition_of_yourself/roots_of_change#w178occ2
+- **blighted areas** ×1 (lines 65): inquisition_of_yourself/roots_of_change#w19386
+- **chemical signals** ×2 (lines 67, 205): inquisition_of_yourself/roots_of_change#w1925, inquisition_of_yourself/roots_of_change#w1925occ2
+- **root-touch communication** ×1 (lines 67): inquisition_of_yourself/roots_of_change#w2648occ6
+- **Deep Root Hour** ×1 (lines 69) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w4156
+- **Old Conduits** ×7 (lines 71, 87, 101, 127, 195, 201, 247) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w15147, inquisition_of_yourself/roots_of_change#w15147occ2, inquisition_of_yourself/roots_of_change#w15147occ3, inquisition_of_yourself/roots_of_change#w15147occ5, inquisition_of_yourself/roots_of_change#w15147occ6, inquisition_of_yourself/roots_of_change#w15147occ7 …
+- **pain** ×6 (lines 73, 143, 183, 191, 231) [variant of Pain]: inquisition_of_yourself/roots_of_change#w1199, inquisition_of_yourself/roots_of_change#w1199occ2, inquisition_of_yourself/roots_of_change#w1199occ3, inquisition_of_yourself/roots_of_change#w1199occ4, inquisition_of_yourself/roots_of_change#w1199occ5, inquisition_of_yourself/roots_of_change#w1199occ6
+- **severed connections** ×3 (lines 73, 93, 135): inquisition_of_yourself/roots_of_change#w3795occ2, inquisition_of_yourself/roots_of_change#w3795occ3, inquisition_of_yourself/roots_of_change#w3795occ4
+- **old connections** ×1 (lines 75): inquisition_of_yourself/roots_of_change#w2286occ3
+- **root-memory** ×1 (lines 75): inquisition_of_yourself/roots_of_change#w2648occ8
+- **Veins of Green** ×6 (lines 79, 215, 221, 237, 249, 263): inquisition_of_yourself/roots_of_change#w19064, inquisition_of_yourself/roots_of_change#w19064occ2, inquisition_of_yourself/roots_of_change#w19064occ4, inquisition_of_yourself/roots_of_change#w19064occ5, inquisition_of_yourself/roots_of_change#w19064occ6, inquisition_of_yourself/roots_of_change#w19064occ7
+- **Heartwood Council** ×2 (lines 79, 199) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w19395occ5, inquisition_of_yourself/roots_of_change#w19395occ7
+- **Council** ×6 (lines 79, 199, 205, 209, 227, 233) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w3088, inquisition_of_yourself/roots_of_change#w3088occ2, inquisition_of_yourself/roots_of_change#w3088occ3, inquisition_of_yourself/roots_of_change#w3088occ4, inquisition_of_yourself/roots_of_change#w3088occ5, inquisition_of_yourself/roots_of_change#w3088occ6
+- **growth rings** ×1 (lines 81): inquisition_of_yourself/roots_of_change#w1997occ7
+- **Birch-stride** ×11 (lines 83, 89, 105, 109, 137, 155, 167, 195, 213, 225, 245): inquisition_of_yourself/roots_of_change#w19439, inquisition_of_yourself/roots_of_change#w19439occ2, inquisition_of_yourself/roots_of_change#w19439occ3, inquisition_of_yourself/roots_of_change#w19439occ4, inquisition_of_yourself/roots_of_change#w19439occ5, inquisition_of_yourself/roots_of_change#w19439occ6 …
+- **Highland Giants** ×1 (lines 85) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w4023occ2
+- **young** ×2 (lines 89, 213): inquisition_of_yourself/roots_of_change#w321, inquisition_of_yourself/roots_of_change#w321occ2
+- **burned** ×6 (lines 91, 103, 115, 135, 149, 159): inquisition_of_yourself/roots_of_change#w4571, inquisition_of_yourself/roots_of_change#w4571occ2, inquisition_of_yourself/roots_of_change#w4571occ3, inquisition_of_yourself/roots_of_change#w4571occ4, inquisition_of_yourself/roots_of_change#w4571occ5, inquisition_of_yourself/roots_of_change#w4571occ6
+- **risks** ×1 (lines 95): inquisition_of_yourself/roots_of_change#w4708
+- **ignorance** ×1 (lines 97): inquisition_of_yourself/roots_of_change#w4427
+- **Day 40 - The Descending Hour** ×1 (lines 99) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w1841occ4
+- **petrified trees** ×1 (lines 101): inquisition_of_yourself/roots_of_change#w11746
+- **root-highways** ×7 (lines 101, 117, 145, 149, 151, 193, 223): inquisition_of_yourself/roots_of_change#w2648occ9, inquisition_of_yourself/roots_of_change#w2648occ12, inquisition_of_yourself/roots_of_change#w2648occ13, inquisition_of_yourself/roots_of_change#w2648occ14, inquisition_of_yourself/roots_of_change#w2648occ15, inquisition_of_yourself/roots_of_change#w2648occ16 …
+- **great-grandmother** ×1 (lines 103): inquisition_of_yourself/roots_of_change#w261
+- **overgrowth** ×1 (lines 105): inquisition_of_yourself/roots_of_change#w19445
+- **descending passage** ×1 (lines 105): inquisition_of_yourself/roots_of_change#w2966
+- **spiral staircase** ×1 (lines 105): inquisition_of_yourself/roots_of_change#w1906
+- **darkness** ×2 (lines 105, 129): inquisition_of_yourself/roots_of_change#w1694, inquisition_of_yourself/roots_of_change#w1694occ2
+- **metallic tang** ×1 (lines 105): inquisition_of_yourself/roots_of_change#w7271
+- **Void energy** ×1 (lines 107) [variant of void energy]: inquisition_of_yourself/roots_of_change#w5570
+- **root-highway system** ×1 (lines 111): inquisition_of_yourself/roots_of_change#w2648occ11
+- **Massive conduits** ×1 (lines 111): inquisition_of_yourself/roots_of_change#w455
+- **dark veins** ×1 (lines 117): inquisition_of_yourself/roots_of_change#w1698
+- **circulatory system** ×1 (lines 117): inquisition_of_yourself/roots_of_change#w9384
+- **blackened** ×3 (lines 117, 145, 259): inquisition_of_yourself/roots_of_change#w6858, inquisition_of_yourself/roots_of_change#w6858occ2, inquisition_of_yourself/roots_of_change#w6858occ3
+- **twisted** ×1 (lines 117): inquisition_of_yourself/roots_of_change#w4034
+- **tunnels** ×1 (lines 119): inquisition_of_yourself/roots_of_change#w4893
+- **thickest veins of corruption** ×1 (lines 121): inquisition_of_yourself/roots_of_change#w19449
+- **Sathinee's passive healing effect** ×1 (lines 121): inquisition_of_yourself/roots_of_change#w19393occ15
+- **Day 40 - The Void Root Hour** ×1 (lines 125) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w1841occ5
+- **central chamber of the Old Conduits** ×1 (lines 127): inquisition_of_yourself/roots_of_change#w2636
+- **chamber** ×7 (lines 127, 129, 167, 171, 189, 193, 199): inquisition_of_yourself/roots_of_change#w2662, inquisition_of_yourself/roots_of_change#w2662occ2, inquisition_of_yourself/roots_of_change#w2662occ3, inquisition_of_yourself/roots_of_change#w2662occ4, inquisition_of_yourself/roots_of_change#w2662occ5, inquisition_of_yourself/roots_of_change#w2662occ6 …
+- **perfect sphere** ×1 (lines 127): inquisition_of_yourself/roots_of_change#w585occ2
+- **intertwined roots** ×1 (lines 127): inquisition_of_yourself/roots_of_change#w12311
+- **growth patterns** ×1 (lines 127): inquisition_of_yourself/roots_of_change#w1997occ9
+- **accumulated wisdom** ×1 (lines 127): inquisition_of_yourself/roots_of_change#w2043
+- **Forest Giants** ×2 (lines 127, 247) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w2444occ9, inquisition_of_yourself/roots_of_change#w2444occ13
+- **enormous tree** ×1 (lines 129): inquisition_of_yourself/roots_of_change#w823
+- **tentacles of pure darkness** ×1 (lines 129): inquisition_of_yourself/roots_of_change#w13184
+- **ancient conduits** ×1 (lines 129): inquisition_of_yourself/roots_of_change#w821occ6
+- **Blight Warden** ×10 (lines 131, 139, 145, 151, 165, 173, 175, 177, 183, 193) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w19450, inquisition_of_yourself/roots_of_change#w19450occ2, inquisition_of_yourself/roots_of_change#w19450occ3, inquisition_of_yourself/roots_of_change#w19450occ4, inquisition_of_yourself/roots_of_change#w19450occ5, inquisition_of_yourself/roots_of_change#w19450occ6 …
+- **trauma** ×1 (lines 135): inquisition_of_yourself/roots_of_change#w2321
+- **void-tentacles** ×1 (lines 139): inquisition_of_yourself/roots_of_change#w1123occ6
+- **NEW CONNECTIONS** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w13834
+- **TO SEVER** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w8300
+- **NEW GROWTH** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w13834occ2
+- **TO CORRUPT** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w8300occ2
+- **FEED THE VOID** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w19454
+- **SPREAD THE SILENCE** ×1 (lines 141) [all caps]: inquisition_of_yourself/roots_of_change#w19455
+- **ancient root-highways** ×2 (lines 149, 193): inquisition_of_yourself/roots_of_change#w821occ7, inquisition_of_yourself/roots_of_change#w821occ9
+- **fusion power** ×1 (lines 149): inquisition_of_yourself/roots_of_change#w7914
+- **void tentacles** ×1 (lines 149): inquisition_of_yourself/roots_of_change#w1123occ8
+- **flame creature** ×1 (lines 151): inquisition_of_yourself/roots_of_change#w5258occ2
+- **earth elemental** ×1 (lines 151): inquisition_of_yourself/roots_of_change#w1717occ4
+- **water being** ×1 (lines 151): inquisition_of_yourself/roots_of_change#w571
+- **resonant tone** ×1 (lines 167): inquisition_of_yourself/roots_of_change#w1409
+- **healthy roots** ×1 (lines 167): inquisition_of_yourself/roots_of_change#w3416
+- **understanding** ×5 (lines 169, 209, 237, 245, 265): inquisition_of_yourself/roots_of_change#w638, inquisition_of_yourself/roots_of_change#w638occ2, inquisition_of_yourself/roots_of_change#w638occ3, inquisition_of_yourself/roots_of_change#w638occ4, inquisition_of_yourself/roots_of_change#w638occ5
+- **stellar fusion energy** ×1 (lines 173): inquisition_of_yourself/roots_of_change#w3071occ5
+- **Day 40 - The Healing Hour** ×1 (lines 181) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w1841occ6
+- **Rootkeeper Elmheart** ×1 (lines 185): inquisition_of_yourself/roots_of_change#w19466
+- **Forest Giant** ×1 (lines 185) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w2444occ10
+- **ordeal** ×1 (lines 185): inquisition_of_yourself/roots_of_change#w5353
+- **transformed being** ×1 (lines 187): inquisition_of_yourself/roots_of_change#w483occ6
+- **Pain** ×1 (lines 191) [variant of pain]: inquisition_of_yourself/roots_of_change#w7097
+- **Connection** ×1 (lines 197): inquisition_of_yourself/roots_of_change#w8197
+- **corruption's source** ×1 (lines 201): inquisition_of_yourself/roots_of_change#w5265occ27
+- **deep vibrations** ×1 (lines 205): inquisition_of_yourself/roots_of_change#w494occ4
+- **Day 41 of Enkialu** ×1 (lines 207): inquisition_of_yourself/roots_of_change#w1841occ7
+- **Dawn of New Growth** ×1 (lines 207): inquisition_of_yourself/roots_of_change#w6949
+- **night** ×1 (lines 209): inquisition_of_yourself/roots_of_change#w1683
+- **discussion** ×1 (lines 209): inquisition_of_yourself/roots_of_change#w744
+- **recrimination** ×1 (lines 209): inquisition_of_yourself/roots_of_change#w6697
+- **wounded** ×2 (lines 213): inquisition_of_yourself/roots_of_change#w1538, inquisition_of_yourself/roots_of_change#w1538occ2
+- **truth** ×1 (lines 225): inquisition_of_yourself/roots_of_change#w1598
+- **Ironspire corruption** ×1 (lines 227): inquisition_of_yourself/roots_of_change#w2635
+- **vril drainage** ×1 (lines 227): inquisition_of_yourself/roots_of_change#w18942occ5
+- **alliances** ×1 (lines 229): inquisition_of_yourself/roots_of_change#w4456
+- **Tidecallers** ×3 (lines 239, 243, 255) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w2692, inquisition_of_yourself/roots_of_change#w2692occ2, inquisition_of_yourself/roots_of_change#w2692occ4
+- **tests** ×2 (lines 243, 253): inquisition_of_yourself/roots_of_change#w6816, inquisition_of_yourself/roots_of_change#w6816occ2
+- **land and sea** ×1 (lines 243): inquisition_of_yourself/roots_of_change#w460
+- **sea** ×3 (lines 243, 263, 267): inquisition_of_yourself/roots_of_change#w462, inquisition_of_yourself/roots_of_change#w462occ2, inquisition_of_yourself/roots_of_change#w462occ3
+- **test** ×2 (lines 243, 267): inquisition_of_yourself/roots_of_change#w1060, inquisition_of_yourself/roots_of_change#w1060occ2
+- **hill** ×3 (lines 253, 259, 263): inquisition_of_yourself/roots_of_change#w13659, inquisition_of_yourself/roots_of_change#w13659occ2, inquisition_of_yourself/roots_of_change#w13659occ3
+- **coastal lands** ×1 (lines 253): inquisition_of_yourself/roots_of_change#w458
+- **Tidecallers' domain** ×1 (lines 253): inquisition_of_yourself/roots_of_change#w2692occ3
+- **Heart of Flame** ×1 (lines 255): inquisition_of_yourself/roots_of_change#w11917
+- **Ash Giants** ×1 (lines 255) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w4450
+- **Bones of Stone** ×1 (lines 255): inquisition_of_yourself/roots_of_change#w5218
+- **subterranean realm** ×1 (lines 255): inquisition_of_yourself/roots_of_change#w5430
+- **Breath of the Deep** ×1 (lines 255): inquisition_of_yourself/roots_of_change#w6874
+- **Mars** ×1 (lines 263) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w13002
+- **Keen** ×1 (lines 263) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w6613
+- **captivity** ×1 (lines 263): inquisition_of_yourself/roots_of_change#w3235
+- **Earth** ×1 (lines 263) [capitalised mid-sentence, also a Codex name: location Earth]: inquisition_of_yourself/roots_of_change#w116
+- **Tran** ×1 (lines 263) [capitalised mid-sentence]: inquisition_of_yourself/roots_of_change#w5453
+- **Dragon Mail fragments** ×1 (lines 263): inquisition_of_yourself/roots_of_change#w4535
+- **small group** ×1 (lines 263): inquisition_of_yourself/roots_of_change#w1634
+- **road** ×1 (lines 267): inquisition_of_yourself/roots_of_change#w14154
+- **Change** ×1 (lines 269): inquisition_of_yourself/roots_of_change#w5969
+- **chapter 095-roots of change** ×1 (lines 271): inquisition_of_yourself/roots_of_change#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L21: Voice of Air
+- L31: rootless
+- L31: abomination
+- L33: Voice of Air
+- L39: Voice of Air
+- L45: Nephilim ritual
+- L45: gathering of essences
+- L51: Voice of
+- L53: Voice of Air
+- L73: Old Conduits
+- L77: Veins of Green
+- L83: growth rings
+- L89: Old Conduits
+- L93: Heartwood Council
+- L111: buildings
+- L113: Growth Chorus
+- L113: generations
+- L129: central chamber's heart
+- L137: Blight Warden
+- L147: root-highways
+- L159: void tentacle
+- L185: Blight Warden
+- L203: corruption
+- L217: crown of mushrooms
+- L217: sphere of living wood
+- L217: veins of pure life force
+- L231: transformation
+- L241: Ocean depths
+- L241: forest roots
+- L257: Heart of Flame
+- L257: Ash Giants
+- L257: Bones of Stone
+- L257: subterranean realm
+- L257: Breath of the Deep
+- L257: Tidecallers
+- L261: Heartwood
+- L269: growth

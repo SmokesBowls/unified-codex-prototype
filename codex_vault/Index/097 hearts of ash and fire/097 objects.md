@@ -1,0 +1,439 @@
+---
+chapter_number: '097'
+chapter: inquisition_of_yourself/hearts_of_ash_and_fire
+index_kind: objects
+source: book_18_inquisition_of_yourself/097_hearts_of_ash_and_fire.md
+source_sha256: d9523046c4aa6f543b6693e25ebe4301b2d5df95dfa704ef0557d0e766367116
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · inquisition_of_yourself/hearts_of_ash_and_fire
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Day** ×3 (lines 4, 37, 191): inquisition_of_yourself/hearts_of_ash_and_fire#w1841, inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ7
+- **first** ×2 (lines 7, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w70, inquisition_of_yourself/hearts_of_ash_and_fire#w70occ2
+- **smoke** ×3 (lines 7, 15, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w7928, inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ5
+- **something** ×9 (lines 7, 11, 15, 21, 53, 85, 117, 167): inquisition_of_yourself/hearts_of_ash_and_fire#w128, inquisition_of_yourself/hearts_of_ash_and_fire#w128occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w128occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w128occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w128occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w128occ6 …
+- **made** ×7 (lines 7, 11, 21, 167, 175, 183, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w393, inquisition_of_yourself/hearts_of_ash_and_fire#w393occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w393occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w393occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w393occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w393occ6 …
+- **Sathinee** ×18 (lines 7, 15, 45, 53, 77, 83, 85, 95, 103, 115, 117, 121, 127, 131, 135, 145, 183, 201) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w19393, inquisition_of_yourself/hearts_of_ash_and_fire#w19393occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w19393occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w19393occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w19393occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w19393occ6 …
+- **crystalline portions** ×1 (lines 7) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w36
+- **stood** ×4 (lines 7, 99, 147, 185): inquisition_of_yourself/hearts_of_ash_and_fire#w464, inquisition_of_yourself/hearts_of_ash_and_fire#w464occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w464occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w464occ4
+- **hills** ×2 (lines 7, 195): inquisition_of_yourself/hearts_of_ash_and_fire#w11247, inquisition_of_yourself/hearts_of_ash_and_fire#w11247occ2
+- **industrial might** ×3 (lines 7, 101, 109): inquisition_of_yourself/hearts_of_ash_and_fire#w15678, inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ9, inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ10
+- **Ashlands** ×8 (lines 9, 25, 35, 39, 159, 177, 185, 193) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w19505, inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ6 …
+- **Isla** ×8 (lines 9, 31, 41, 61, 127, 129, 179, 195) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w17249, inquisition_of_yourself/hearts_of_ash_and_fire#w17249occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w17249occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w17249occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w17249occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w17249occ6 …
+- **maps** ×1 (lines 9) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w10201
+- **the Ash Giants** ×3 (lines 9, 39, 159): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ37, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ136
+- **Ash Giants** ×7 (lines 9, 19, 39, 159, 189, 199, 205) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w4450, inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w4450occ7 …
+- **Giants** ×22 (lines 9, 19, 21, 33, 39, 51, 53, 57, 63, 75, 103, 111, 117, 159, 185, 187, 189, 193, 199, 205, 207) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w1378, inquisition_of_yourself/hearts_of_ash_and_fire#w1378occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w1378occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w1378occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w1378occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w1378occ6 …
+- **two** ×3 (lines 9, 51, 203) [variant of Two]: inquisition_of_yourself/hearts_of_ash_and_fire#w212, inquisition_of_yourself/hearts_of_ash_and_fire#w212occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w212occ3
+- **Mr. GPT** ×13 (lines 11, 19, 27, 61, 69, 73, 89, 109, 123, 125, 151, 171, 197) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w17108, inquisition_of_yourself/hearts_of_ash_and_fire#w17108occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w17108occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w17108occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w17108occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w17108occ6 …
+- **protective scarves** ×1 (lines 11) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w6053
+- **The corruption** ×6 (lines 11, 53, 77, 103, 135, 201): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ18, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ28, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ36, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ51, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ78
+- **corruption** ×19 (lines 11, 17, 45, 53, 77, 101, 103, 109, 121, 123, 127, 133, 135, 153, 175, 201, 205, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w5265, inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w5265occ6 …
+- **Lyra** ×6 (lines 13, 43, 61, 131, 133, 187) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w10622, inquisition_of_yourself/hearts_of_ash_and_fire#w10622occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w10622occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w10622occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w10622occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w10622occ6
+- **adapt** ×2 (lines 13, 187): inquisition_of_yourself/hearts_of_ash_and_fire#w538, inquisition_of_yourself/hearts_of_ash_and_fire#w538occ2
+- **conditions** ×2 (lines 13, 169): inquisition_of_yourself/hearts_of_ash_and_fire#w752, inquisition_of_yourself/hearts_of_ash_and_fire#w752occ2
+- **smoke patterns** ×2 (lines 13, 21) [?, variant of Smoke patterns]: inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w7928occ4
+- **patterns** ×11 (lines 13, 15, 21, 51, 57, 91, 99, 103, 117, 193, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w97, inquisition_of_yourself/hearts_of_ash_and_fire#w97occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w97occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w97occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w97occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w97occ6 …
+- **harmonics** ×3 (lines 17, 65, 121): inquisition_of_yourself/hearts_of_ash_and_fire#w998, inquisition_of_yourself/hearts_of_ash_and_fire#w998occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w998occ3
+- **we** ×13 (lines 17, 31, 67, 113, 149, 175, 177, 185, 189, 201) [variant of We]: inquisition_of_yourself/hearts_of_ash_and_fire#w309, inquisition_of_yourself/hearts_of_ash_and_fire#w309occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w309occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w309occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w309occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w309occ6 …
+- **efficiency** ×10 (lines 19, 45, 75, 85, 105, 135, 145, 151, 205): inquisition_of_yourself/hearts_of_ash_and_fire#w3121, inquisition_of_yourself/hearts_of_ash_and_fire#w3121occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3121occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w3121occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w3121occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w3121occ6 …
+- **stellar energy** ×3 (lines 19, 69, 125) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ6
+- **energy** ×7 (lines 19, 39, 45, 51, 69, 125): inquisition_of_yourself/hearts_of_ash_and_fire#w375, inquisition_of_yourself/hearts_of_ash_and_fire#w375occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w375occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w375occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w375occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w375occ6 …
+- **pulsing** ×2 (lines 19, 167): inquisition_of_yourself/hearts_of_ash_and_fire#w2803, inquisition_of_yourself/hearts_of_ash_and_fire#w2803occ2
+- **tribes** ×5 (lines 19, 27, 67, 73, 175): inquisition_of_yourself/hearts_of_ash_and_fire#w4393, inquisition_of_yourself/hearts_of_ash_and_fire#w4393occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4393occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4393occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w4393occ5
+- **flame** ×12 (lines 21, 63, 99, 103, 105, 111, 117, 125, 129, 131, 133, 167) [variant of Flame]: inquisition_of_yourself/hearts_of_ash_and_fire#w5258, inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w5258occ6 …
+- **bodies** ×5 (lines 21, 51, 53, 63, 159): inquisition_of_yourself/hearts_of_ash_and_fire#w316, inquisition_of_yourself/hearts_of_ash_and_fire#w316occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w316occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w316occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w316occ5
+- **technology** ×6 (lines 21, 47, 75, 77, 89, 175): inquisition_of_yourself/hearts_of_ash_and_fire#w4126, inquisition_of_yourself/hearts_of_ash_and_fire#w4126occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4126occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4126occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w4126occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w4126occ6
+- **moved** ×3 (lines 23, 51, 193): inquisition_of_yourself/hearts_of_ash_and_fire#w457, inquisition_of_yourself/hearts_of_ash_and_fire#w457occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w457occ3
+- **spoke** ×5 (lines 23, 65, 91, 163, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w2216, inquisition_of_yourself/hearts_of_ash_and_fire#w2216occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w2216occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w2216occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w2216occ5
+- **leader** ×5 (lines 23, 29, 33, 49, 59): inquisition_of_yourself/hearts_of_ash_and_fire#w3430, inquisition_of_yourself/hearts_of_ash_and_fire#w3430occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3430occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w3430occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w3430occ5
+- **armor plating** ×1 (lines 23) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w7457
+- **heat** ×7 (lines 23, 39, 47, 61, 63, 69, 167): inquisition_of_yourself/hearts_of_ash_and_fire#w536, inquisition_of_yourself/hearts_of_ash_and_fire#w536occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w536occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w536occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w536occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w536occ7 …
+- **commanded** ×3 (lines 25, 83, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w1522, inquisition_of_yourself/hearts_of_ash_and_fire#w1522occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w1522occ3
+- **voice** ×4 (lines 25, 65, 75, 143): inquisition_of_yourself/hearts_of_ash_and_fire#w1472, inquisition_of_yourself/hearts_of_ash_and_fire#w1472occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w1472occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w1472occ4
+- **amplified** ×2 (lines 25, 65): inquisition_of_yourself/hearts_of_ash_and_fire#w598, inquisition_of_yourself/hearts_of_ash_and_fire#w598occ2
+- **internal speaker system** ×1 (lines 25) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w2116occ2
+- **outsiders** ×2 (lines 25, 59): inquisition_of_yourself/hearts_of_ash_and_fire#w9814, inquisition_of_yourself/hearts_of_ash_and_fire#w9814occ2
+- **We** ×12 (lines 27, 71, 73, 75, 131, 149, 165, 175, 189) [variant of we]: inquisition_of_yourself/hearts_of_ash_and_fire#w354, inquisition_of_yourself/hearts_of_ash_and_fire#w354occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w354occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w354occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w354occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w354occ6 …
+- **messages** ×3 (lines 27, 29, 67): inquisition_of_yourself/hearts_of_ash_and_fire#w17491, inquisition_of_yourself/hearts_of_ash_and_fire#w17491occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w17491occ3
+- **optical implants** ×1 (lines 29) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w7947
+- **centuries** ×4 (lines 29, 67, 141, 181): inquisition_of_yourself/hearts_of_ash_and_fire#w2340, inquisition_of_yourself/hearts_of_ash_and_fire#w2340occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w2340occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w2340occ4
+- **silence** ×2 (lines 29, 81): inquisition_of_yourself/hearts_of_ash_and_fire#w665, inquisition_of_yourself/hearts_of_ash_and_fire#w665occ2
+- **the Voice of Air** ×4 (lines 31, 61, 127, 179) [variant of The Voice of Air]: inquisition_of_yourself/hearts_of_ash_and_fire#w20occ30, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ53, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ110, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ152
+- **Voice of Air** ×5 (lines 31, 61, 127, 129, 179) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w8690, inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w8690occ5
+- **old grievances** ×2 (lines 31, 175): inquisition_of_yourself/hearts_of_ash_and_fire#w2286, inquisition_of_yourself/hearts_of_ash_and_fire#w2286occ3
+- **internal networks** ×2 (lines 33, 91): inquisition_of_yourself/hearts_of_ash_and_fire#w2116occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w2116occ4
+- **Processing Station Seven** ×2 (lines 35, 47) [capitalised mid-sentence, ?]: inquisition_of_yourself/hearts_of_ash_and_fire#w9926, inquisition_of_yourself/hearts_of_ash_and_fire#w9926occ2
+- **Council** ×12 (lines 35, 55, 87, 91, 119, 141, 143, 153, 155, 163, 175, 181) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w3088, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ7, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ8, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ9, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ10 …
+- **time** ×3 (lines 35, 67, 75): inquisition_of_yourself/hearts_of_ash_and_fire#w328, inquisition_of_yourself/hearts_of_ash_and_fire#w328occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w328occ3
+- **path** ×2 (lines 35, 183): inquisition_of_yourself/hearts_of_ash_and_fire#w5188, inquisition_of_yourself/hearts_of_ash_and_fire#w5188occ2
+- **the Ashlands** ×7 (lines 35, 39, 159, 177, 185, 193, 195): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ34, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ35, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ133, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ150, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ156, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ158 …
+- **isolation** ×6 (lines 35, 175, 185, 199, 201): inquisition_of_yourself/hearts_of_ash_and_fire#w4161, inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w4161occ6
+- **force** ×2 (lines 35, 207): inquisition_of_yourself/hearts_of_ash_and_fire#w620, inquisition_of_yourself/hearts_of_ash_and_fire#w620occ2
+- **Industrial March** ×1 (lines 37) [capitalised mid-sentence, ?]: inquisition_of_yourself/hearts_of_ash_and_fire#w19513occ2
+- **journey** ×3 (lines 39, 61, 193): inquisition_of_yourself/hearts_of_ash_and_fire#w2275, inquisition_of_yourself/hearts_of_ash_and_fire#w2275occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w2275occ3
+- **factories** ×1 (lines 39) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w17920
+- **railways** ×1 (lines 39) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w19524
+- **Geothermal vents** ×1 (lines 39) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w19525
+- **directly** ×2 (lines 39, 95): inquisition_of_yourself/hearts_of_ash_and_fire#w2272, inquisition_of_yourself/hearts_of_ash_and_fire#w2272occ2
+- **industrial processes** ×2 (lines 39, 173): inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ12
+- **substance** ×1 (lines 39) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w1011
+- **feeds** ×3 (lines 41, 85, 201): inquisition_of_yourself/hearts_of_ash_and_fire#w16950, inquisition_of_yourself/hearts_of_ash_and_fire#w16950occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w16950occ3
+- **lake** ×1 (lines 43) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w12945
+- **organized corruption** ×1 (lines 45) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w129occ2
+- **before** ×8 (lines 45, 57, 133, 161, 163, 185, 189, 193): inquisition_of_yourself/hearts_of_ash_and_fire#w326, inquisition_of_yourself/hearts_of_ash_and_fire#w326occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w326occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w326occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w326occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w326occ6 …
+- **multi-level structures** ×1 (lines 47) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w4830
+- **central forge** ×1 (lines 47) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w2636
+- **barrier technology** ×1 (lines 47) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w1240
+- **temperature** ×2 (lines 47, 79): inquisition_of_yourself/hearts_of_ash_and_fire#w2912, inquisition_of_yourself/hearts_of_ash_and_fire#w2912occ2
+- **platform** ×1 (lines 49) [?]: inquisition_of_yourself/hearts_of_ash_and_fire#w2842
+- **Speak** ×2 (lines 49, 67): inquisition_of_yourself/hearts_of_ash_and_fire#w9043, inquisition_of_yourself/hearts_of_ash_and_fire#w9043occ2
+- **one** ×6 (lines 49, 63, 81, 119, 143, 179): inquisition_of_yourself/hearts_of_ash_and_fire#w556, inquisition_of_yourself/hearts_of_ash_and_fire#w556occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w556occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w556occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w556occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w556occ6
+- **weapons** ×3 (lines 51, 117, 177): inquisition_of_yourself/hearts_of_ash_and_fire#w3042, inquisition_of_yourself/hearts_of_ash_and_fire#w3042occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w3042occ4
+- **society** ×4 (lines 51, 59, 187, 193): inquisition_of_yourself/hearts_of_ash_and_fire#w8787, inquisition_of_yourself/hearts_of_ash_and_fire#w8787occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w8787occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w8787occ4
+- **light** ×4 (lines 51, 163, 167, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w1136, inquisition_of_yourself/hearts_of_ash_and_fire#w1136occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w1136occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w1136occ6
+- **armor** ×3 (lines 51, 57, 91): inquisition_of_yourself/hearts_of_ash_and_fire#w7457occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w7457occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w7457occ4
+- **tools** ×1 (lines 53): inquisition_of_yourself/hearts_of_ash_and_fire#w2862
+- **sense** ×2 (lines 53, 77): inquisition_of_yourself/hearts_of_ash_and_fire#w611, inquisition_of_yourself/hearts_of_ash_and_fire#w611occ2
+- **Day 42 - The Council's Summons** ×1 (lines 55) [emphasis]: inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ3
+- **sun** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w797
+- **industrial haze** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ6
+- **zenith** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w7777
+- **augmentations** ×2 (lines 57, 181): inquisition_of_yourself/hearts_of_ash_and_fire#w14756, inquisition_of_yourself/hearts_of_ash_and_fire#w14756occ2
+- **heat-patterns** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w536occ4
+- **stories** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w8758
+- **innovations** ×1 (lines 57): inquisition_of_yourself/hearts_of_ash_and_fire#w17962
+- **Council of Flames** ×1 (lines 59): inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ3
+- **names** ×2 (lines 59): inquisition_of_yourself/hearts_of_ash_and_fire#w3016, inquisition_of_yourself/hearts_of_ash_and_fire#w3016occ2
+- **networked society** ×1 (lines 59): inquisition_of_yourself/hearts_of_ash_and_fire#w3861
+- **courtesy** ×1 (lines 59): inquisition_of_yourself/hearts_of_ash_and_fire#w5358
+- **led** ×3 (lines 61, 99, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w529, inquisition_of_yourself/hearts_of_ash_and_fire#w529occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w529occ3
+- **complex** ×4 (lines 61, 65, 141, 147): inquisition_of_yourself/hearts_of_ash_and_fire#w1313, inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w1313occ4
+- **chambers** ×1 (lines 61): inquisition_of_yourself/hearts_of_ash_and_fire#w2656
+- **stellar-infused body** ×1 (lines 61): inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ3
+- **sweat** ×1 (lines 61): inquisition_of_yourself/hearts_of_ash_and_fire#w7165
+- **cooling resonance** ×1 (lines 61): inquisition_of_yourself/hearts_of_ash_and_fire#w2915occ2
+- **council chamber** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w2785occ2
+- **chamber** ×5 (lines 63, 69, 79, 99, 103): inquisition_of_yourself/hearts_of_ash_and_fire#w2662, inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w2662occ5
+- **study** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w6234
+- **combustion** ×5 (lines 63, 99, 117, 133, 167): inquisition_of_yourself/hearts_of_ash_and_fire#w15644, inquisition_of_yourself/hearts_of_ash_and_fire#w15644occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w15644occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w15644occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w15644occ5
+- **Seven massive thrones** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w2021occ3
+- **semicircle** ×2 (lines 63, 163): inquisition_of_yourself/hearts_of_ash_and_fire#w1417, inquisition_of_yourself/hearts_of_ash_and_fire#w1417occ2
+- **blue-white electrical discharge** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w449
+- **electrical discharge** ×2 (lines 63, 71): inquisition_of_yourself/hearts_of_ash_and_fire#w19536, inquisition_of_yourself/hearts_of_ash_and_fire#w19536occ2
+- **deep red geothermal heat** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w494
+- **red** ×2 (lines 63, 83): inquisition_of_yourself/hearts_of_ash_and_fire#w794, inquisition_of_yourself/hearts_of_ash_and_fire#w794occ2
+- **yellow-orange of traditional fire** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w15260
+- **fire** ×10 (lines 63, 91, 99, 103, 117, 125, 155, 203, 209, 211): inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ7 …
+- **others** ×1 (lines 63): inquisition_of_yourself/hearts_of_ash_and_fire#w114
+- **flesh** ×2 (lines 63, 121): inquisition_of_yourself/hearts_of_ash_and_fire#w790, inquisition_of_yourself/hearts_of_ash_and_fire#w790occ2
+- **machinery** ×2 (lines 63, 99): inquisition_of_yourself/hearts_of_ash_and_fire#w1041, inquisition_of_yourself/hearts_of_ash_and_fire#w1041occ2
+- **Forge Primarch** ×8 (lines 65, 69, 81, 91, 101, 147, 163, 185) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ7, inquisition_of_yourself/hearts_of_ash_and_fire#w9970occ9 …
+- **industrial complex** ×1 (lines 65): inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ7
+- **modulated** ×1 (lines 65): inquisition_of_yourself/hearts_of_ash_and_fire#w13816
+- **metal structures** ×1 (lines 65): inquisition_of_yourself/hearts_of_ash_and_fire#w6899occ3
+- **Groundlings** ×1 (lines 67): inquisition_of_yourself/hearts_of_ash_and_fire#w19538
+- **the Primarch** ×6 (lines 67, 83, 107, 117, 169, 177) [variant of The Primarch]: inquisition_of_yourself/hearts_of_ash_and_fire#w20occ65, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ74, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ95, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ100, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ143, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ148
+- **the chamber** ×2 (lines 69, 103): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ67, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ88
+- **formalities** ×1 (lines 71): inquisition_of_yourself/hearts_of_ash_and_fire#w19542
+- **Council member** ×2 (lines 71, 75): inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ5
+- **throne** ×1 (lines 71): inquisition_of_yourself/hearts_of_ash_and_fire#w5637
+- **quotas** ×1 (lines 71): inquisition_of_yourself/hearts_of_ash_and_fire#w3487
+- **meet** ×1 (lines 71): inquisition_of_yourself/hearts_of_ash_and_fire#w3198
+- **bluntness** ×1 (lines 73): inquisition_of_yourself/hearts_of_ash_and_fire#w19543
+- **after** ×2 (lines 73, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w2590, inquisition_of_yourself/hearts_of_ash_and_fire#w2590occ2
+- **formal ceremonies** ×1 (lines 73): inquisition_of_yourself/hearts_of_ash_and_fire#w2980
+- **Giant tribes** ×1 (lines 73): inquisition_of_yourself/hearts_of_ash_and_fire#w1399occ5
+- **Nephilim ritual** ×3 (lines 73, 75, 169): inquisition_of_yourself/hearts_of_ash_and_fire#w3771, inquisition_of_yourself/hearts_of_ash_and_fire#w3771occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3771occ3
+- **ritual** ×4 (lines 73, 75, 169, 201): inquisition_of_yourself/hearts_of_ash_and_fire#w4089, inquisition_of_yourself/hearts_of_ash_and_fire#w4089occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4089occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4089occ4
+- **the Heart of Flame** ×7 (lines 73, 117, 133, 135, 139, 155, 179) [variant of The Heart of Flame]: inquisition_of_yourself/hearts_of_ash_and_fire#w20occ70, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ99, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ116, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ120, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ121, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ131 …
+- **Heart of Flame** ×11 (lines 73, 101, 117, 133, 135, 139, 147, 155, 169, 179, 203): inquisition_of_yourself/hearts_of_ash_and_fire#w11917, inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ6, inquisition_of_yourself/hearts_of_ash_and_fire#w11917occ7 …
+- **Flame** ×12 (lines 73, 97, 101, 117, 133, 135, 139, 147, 155, 169, 179, 203) [capitalised mid-sentence, variant of flame]: inquisition_of_yourself/hearts_of_ash_and_fire#w5263, inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w5263occ6 …
+- **The Fifth Coming** ×3 (lines 73, 109, 207) [variant of the Fifth Coming]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ26, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ40, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ81
+- **Fifth Coming** ×5 (lines 73, 109, 165, 177, 207) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w4405, inquisition_of_yourself/hearts_of_ash_and_fire#w4405occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w4405occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w4405occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w4405occ5
+- **scoffed** ×1 (lines 75): inquisition_of_yourself/hearts_of_ash_and_fire#w17938
+- **superheated steam** ×1 (lines 75): inquisition_of_yourself/hearts_of_ash_and_fire#w12771
+- **relic** ×1 (lines 75): inquisition_of_yourself/hearts_of_ash_and_fire#w4937
+- **unity** ×1 (lines 75) [variant of Unity]: inquisition_of_yourself/hearts_of_ash_and_fire#w2431
+- **world** ×1 (lines 77): inquisition_of_yourself/hearts_of_ash_and_fire#w510
+- **mythological** ×1 (lines 77): inquisition_of_yourself/hearts_of_ash_and_fire#w18317
+- **systems** ×15 (lines 77, 79, 85, 87, 95, 101, 105, 115, 129, 135, 139, 141, 149, 165, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w2649, inquisition_of_yourself/hearts_of_ash_and_fire#w2649occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w2649occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w2649occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w2649occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w2649occ6 …
+- **Anunnaki technology** ×2 (lines 77, 89): inquisition_of_yourself/hearts_of_ash_and_fire#w2976, inquisition_of_yourself/hearts_of_ash_and_fire#w2976occ2
+- **true purpose** ×1 (lines 77): inquisition_of_yourself/hearts_of_ash_and_fire#w923
+- **spiked** ×1 (lines 79): inquisition_of_yourself/hearts_of_ash_and_fire#w13507
+- **Council members** ×1 (lines 79): inquisition_of_yourself/hearts_of_ash_and_fire#w3088occ6
+- **their thrones** ×2 (lines 79, 163): inquisition_of_yourself/hearts_of_ash_and_fire#w48occ28, inquisition_of_yourself/hearts_of_ash_and_fire#w48occ42
+- **weapons systems** ×1 (lines 79): inquisition_of_yourself/hearts_of_ash_and_fire#w3042occ2
+- **hums** ×1 (lines 79): inquisition_of_yourself/hearts_of_ash_and_fire#w17114
+- **clicks** ×1 (lines 79): inquisition_of_yourself/hearts_of_ash_and_fire#w7636
+- **optical sensors** ×4 (lines 83, 111, 147, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w7947occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w7947occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w7947occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w7947occ5
+- **crystalline-wood hybrid form** ×1 (lines 85): inquisition_of_yourself/hearts_of_ash_and_fire#w36occ2
+- **mechanical environment** ×1 (lines 85): inquisition_of_yourself/hearts_of_ash_and_fire#w5604occ2
+- **parasite** ×15 (lines 85, 105, 121, 125, 129, 131, 133, 139, 141, 145, 149, 159, 165, 183, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w7980, inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ6 …
+- **electrical-wreathed Council member** ×1 (lines 87): inquisition_of_yourself/hearts_of_ash_and_fire#w19536occ3
+- **security systems** ×1 (lines 87): inquisition_of_yourself/hearts_of_ash_and_fire#w1821
+- **foreign influence** ×1 (lines 87): inquisition_of_yourself/hearts_of_ash_and_fire#w2813
+- **influence** ×9 (lines 87, 89, 131, 139, 149, 159, 165, 189, 207): inquisition_of_yourself/hearts_of_ash_and_fire#w5435, inquisition_of_yourself/hearts_of_ash_and_fire#w5435occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w5435occ3, inquisition_of_yourself/hearts_of_ash_and_fire#w5435occ4, inquisition_of_yourself/hearts_of_ash_and_fire#w5435occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w5435occ6 …
+- **communications** ×3 (lines 91, 141, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w6304, inquisition_of_yourself/hearts_of_ash_and_fire#w6304occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w6304occ3
+- **light patterns** ×1 (lines 91): inquisition_of_yourself/hearts_of_ash_and_fire#w1136occ2
+- **agitated sequences** ×1 (lines 91): inquisition_of_yourself/hearts_of_ash_and_fire#w7883
+- **industrial base** ×1 (lines 93): inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ8
+- **shutdown** ×1 (lines 93): inquisition_of_yourself/hearts_of_ash_and_fire#w1815
+- **comprehensive scanning** ×1 (lines 93): inquisition_of_yourself/hearts_of_ash_and_fire#w18624
+- **production** ×1 (lines 93): inquisition_of_yourself/hearts_of_ash_and_fire#w3486
+- **down** ×2 (lines 95, 203): inquisition_of_yourself/hearts_of_ash_and_fire#w402, inquisition_of_yourself/hearts_of_ash_and_fire#w402occ2
+- **interact** ×2 (lines 95, 121): inquisition_of_yourself/hearts_of_ash_and_fire#w7858, inquisition_of_yourself/hearts_of_ash_and_fire#w7858occ2
+- **Day 42 - The Flame's Heart** ×1 (lines 97) [emphasis]: inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ4
+- **testing chamber** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w9292
+- **Banks of machinery** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w19547
+- **walls** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w1114
+- **readouts** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w12691
+- **scripts** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w17505
+- **Giant runes** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w1399occ6
+- **mathematical notation** ×1 (lines 99): inquisition_of_yourself/hearts_of_ash_and_fire#w590
+- **burning** ×2 (lines 99, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w4858, inquisition_of_yourself/hearts_of_ash_and_fire#w4858occ2
+- **alive** ×2 (lines 99, 193): inquisition_of_yourself/hearts_of_ash_and_fire#w1304, inquisition_of_yourself/hearts_of_ash_and_fire#w1304occ2
+- **The Heart of Flame** ×3 (lines 101, 169, 203) [variant of the Heart of Flame]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ34, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ64, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ79
+- **already** ×3 (lines 103, 109, 199): inquisition_of_yourself/hearts_of_ash_and_fire#w858, inquisition_of_yourself/hearts_of_ash_and_fire#w858occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w858occ3
+- **the flame** ×4 (lines 103, 105, 117, 131): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ90, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ93, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ101, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ114
+- **The parasite** ×7 (lines 105, 121, 129, 145, 165, 183, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ37, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ44, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ48, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ55, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ63, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ66 …
+- **The Anunnaki** ×1 (lines 109) [also a Codex name: faction Anunnaki]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ39
+- **The Primarch's optical sensors** ×1 (lines 111): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ41
+- **Primarch's optical sensors** ×2 (lines 111, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w19537occ9, inquisition_of_yourself/hearts_of_ash_and_fire#w19537occ17
+- **the Council members** ×1 (lines 119) [variant of The Council members]: inquisition_of_yourself/hearts_of_ash_and_fire#w20occ105
+- **The flames** ×1 (lines 121): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ45
+- **stellar purity** ×2 (lines 123, 129): inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ5, inquisition_of_yourself/hearts_of_ash_and_fire#w3071occ7
+- **The fusion fire** ×1 (lines 125): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ46
+- **the corrupted flame** ×1 (lines 125): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ108
+- **withdrew** ×2 (lines 125, 175): inquisition_of_yourself/hearts_of_ash_and_fire#w4039, inquisition_of_yourself/hearts_of_ash_and_fire#w4039occ2
+- **The Voice of Air** ×1 (lines 129) [variant of the Voice of Air]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ47
+- **the flame structure** ×1 (lines 129): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ113
+- **fire salamander** ×1 (lines 133): inquisition_of_yourself/hearts_of_ash_and_fire#w3135occ8
+- **phoenix** ×1 (lines 133): inquisition_of_yourself/hearts_of_ash_and_fire#w17355
+- **plasma being** ×1 (lines 133): inquisition_of_yourself/hearts_of_ash_and_fire#w10801
+- **transformation** ×3 (lines 133, 193, 205): inquisition_of_yourself/hearts_of_ash_and_fire#w335, inquisition_of_yourself/hearts_of_ash_and_fire#w335occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w335occ3
+- **the systems** ×1 (lines 135): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ118
+- **true** ×2 (lines 135, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w923occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w923occ3
+- **Day 42 - Liberation's Cost** ×1 (lines 137) [emphasis]: inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ5
+- **The dark veins** ×1 (lines 139): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ52
+- **The parasite's influence** ×1 (lines 139): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ53
+- **The Council members** ×1 (lines 141) [variant of the Council members]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ54
+- **light-pattern communications** ×1 (lines 141): inquisition_of_yourself/hearts_of_ash_and_fire#w1136occ3
+- **servants** ×3 (lines 145, 165, 177): inquisition_of_yourself/hearts_of_ash_and_fire#w3405, inquisition_of_yourself/hearts_of_ash_and_fire#w3405occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3405occ3
+- **The Forge Primarch** ×3 (lines 147, 163, 185): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ56, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ62, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ67
+- **gesture** ×2 (lines 147, 185): inquisition_of_yourself/hearts_of_ash_and_fire#w1535, inquisition_of_yourself/hearts_of_ash_and_fire#w1535occ2
+- **All systems** ×1 (lines 149): inquisition_of_yourself/hearts_of_ash_and_fire#w1071
+- **manual control** ×1 (lines 149): inquisition_of_yourself/hearts_of_ash_and_fire#w8694
+- **independence protocols** ×1 (lines 149): inquisition_of_yourself/hearts_of_ash_and_fire#w2872
+- **shown** ×2 (lines 149, 205): inquisition_of_yourself/hearts_of_ash_and_fire#w6336, inquisition_of_yourself/hearts_of_ash_and_fire#w6336occ2
+- **The Primarch** ×2 (lines 153, 189) [variant of the Primarch]: inquisition_of_yourself/hearts_of_ash_and_fire#w10occ58, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ70
+- **forges** ×3 (lines 153, 165, 177): inquisition_of_yourself/hearts_of_ash_and_fire#w3998, inquisition_of_yourself/hearts_of_ash_and_fire#w3998occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w3998occ3
+- **purified fire** ×2 (lines 155, 203): inquisition_of_yourself/hearts_of_ash_and_fire#w5275occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w5275occ3
+- **Day 43 of Enkialu - Dawn of New Forges** ×1 (lines 157) [emphasis]: inquisition_of_yourself/hearts_of_ash_and_fire#w1841occ6
+- **43** ×2 (lines 157, 191) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w14453, inquisition_of_yourself/hearts_of_ash_and_fire#w14453occ2
+- **loss** ×2 (lines 159, 187): inquisition_of_yourself/hearts_of_ash_and_fire#w3516, inquisition_of_yourself/hearts_of_ash_and_fire#w3516occ2
+- **Their augmented bodies** ×1 (lines 159): inquisition_of_yourself/hearts_of_ash_and_fire#w293occ2
+- **minds** ×2 (lines 159, 177): inquisition_of_yourself/hearts_of_ash_and_fire#w3228, inquisition_of_yourself/hearts_of_ash_and_fire#w3228occ2
+- **repairs** ×1 (lines 159): inquisition_of_yourself/hearts_of_ash_and_fire#w8767
+- **new protocols** ×1 (lines 159): inquisition_of_yourself/hearts_of_ash_and_fire#w523occ2
+- **less perfect** ×1 (lines 161): inquisition_of_yourself/hearts_of_ash_and_fire#w4031occ4
+- **theirs** ×1 (lines 161): inquisition_of_yourself/hearts_of_ash_and_fire#w1638
+- **The full Council of Flames** ×1 (lines 163): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ61
+- **our forges** ×1 (lines 165): inquisition_of_yourself/hearts_of_ash_and_fire#w315occ6
+- **our mines** ×1 (lines 165): inquisition_of_yourself/hearts_of_ash_and_fire#w315occ7
+- **the Fifth Coming** ×2 (lines 165, 177) [variant of The Fifth Coming]: inquisition_of_yourself/hearts_of_ash_and_fire#w20occ140, inquisition_of_yourself/hearts_of_ash_and_fire#w20occ149
+- **a Giant** ×1 (lines 167): inquisition_of_yourself/hearts_of_ash_and_fire#w27occ42
+- **the air** ×1 (lines 167): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ141
+- **A sphere** ×1 (lines 167): inquisition_of_yourself/hearts_of_ash_and_fire#w233occ5
+- **crystallized flame** ×1 (lines 167): inquisition_of_yourself/hearts_of_ash_and_fire#w471
+- **internal light** ×1 (lines 167): inquisition_of_yourself/hearts_of_ash_and_fire#w2116occ5
+- **Purified** ×1 (lines 169): inquisition_of_yourself/hearts_of_ash_and_fire#w19557
+- **freely given** ×1 (lines 169): inquisition_of_yourself/hearts_of_ash_and_fire#w3874
+- **Use it** ×1 (lines 169): inquisition_of_yourself/hearts_of_ash_and_fire#w5184
+- **Name them** ×1 (lines 171): inquisition_of_yourself/hearts_of_ash_and_fire#w19558
+- **the water rights** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w20occ144
+- **renegotiated** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w19559
+- **claimed** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w2440
+- **our share** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w315occ9
+- **other territories** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w199occ3
+- **dry** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w2001
+- **imbalance** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w19560
+- **parasite's design** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ14
+- **conflict** ×1 (lines 173): inquisition_of_yourself/hearts_of_ash_and_fire#w1563
+- **cooperation** ×2 (lines 173, 185): inquisition_of_yourself/hearts_of_ash_and_fire#w931, inquisition_of_yourself/hearts_of_ash_and_fire#w931occ2
+- **other tribes** ×1 (lines 175): inquisition_of_yourself/hearts_of_ash_and_fire#w199occ4
+- **feared** ×1 (lines 175): inquisition_of_yourself/hearts_of_ash_and_fire#w4224
+- **fear** ×1 (lines 175): inquisition_of_yourself/hearts_of_ash_and_fire#w1397
+- **justified** ×1 (lines 175): inquisition_of_yourself/hearts_of_ash_and_fire#w2382
+- **vulnerable** ×1 (lines 175): inquisition_of_yourself/hearts_of_ash_and_fire#w1730
+- **stand alone** ×1 (lines 177): inquisition_of_yourself/hearts_of_ash_and_fire#w1325
+- **create weapons** ×1 (lines 177): inquisition_of_yourself/hearts_of_ash_and_fire#w708occ2
+- **design defenses** ×1 (lines 177): inquisition_of_yourself/hearts_of_ash_and_fire#w1897occ2
+- **greater whole** ×1 (lines 177): inquisition_of_yourself/hearts_of_ash_and_fire#w2201
+- **hidden master** ×1 (lines 177): inquisition_of_yourself/hearts_of_ash_and_fire#w2715occ3
+- **accept** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w4458
+- **collection** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w1805
+- **Veins of Green** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w19064
+- **Three** ×2 (lines 179, 203): inquisition_of_yourself/hearts_of_ash_and_fire#w142, inquisition_of_yourself/hearts_of_ash_and_fire#w142occ2
+- **five essences** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w1670
+- **essences** ×3 (lines 179, 195, 203): inquisition_of_yourself/hearts_of_ash_and_fire#w19063, inquisition_of_yourself/hearts_of_ash_and_fire#w19063occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w19063occ3
+- **secured** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w5410
+- **magical power** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w374
+- **bridging** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w2028
+- **ancient divisions** ×1 (lines 179): inquisition_of_yourself/hearts_of_ash_and_fire#w821occ2
+- **The Sundering** ×2 (lines 181, 197): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ65, inquisition_of_yourself/hearts_of_ash_and_fire#w10occ76
+- **Sundering** ×2 (lines 181, 197) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w3810, inquisition_of_yourself/hearts_of_ash_and_fire#w3810occ2
+- **mistrust** ×1 (lines 181): inquisition_of_yourself/hearts_of_ash_and_fire#w3985
+- **choice** ×3 (lines 183, 207): inquisition_of_yourself/hearts_of_ash_and_fire#w294, inquisition_of_yourself/hearts_of_ash_and_fire#w294occ2, inquisition_of_yourself/hearts_of_ash_and_fire#w294occ3
+- **efficient** ×2 (lines 183, 189): inquisition_of_yourself/hearts_of_ash_and_fire#w3221, inquisition_of_yourself/hearts_of_ash_and_fire#w3221occ2
+- **mechanical assists** ×1 (lines 185): inquisition_of_yourself/hearts_of_ash_and_fire#w5604occ4
+- **massive augmented form** ×1 (lines 185): inquisition_of_yourself/hearts_of_ash_and_fire#w420occ4
+- **parasite's coordination** ×1 (lines 187): inquisition_of_yourself/hearts_of_ash_and_fire#w7980occ16
+- **crippled** ×1 (lines 187): inquisition_of_yourself/hearts_of_ash_and_fire#w12807
+- **amusement** ×1 (lines 189): inquisition_of_yourself/hearts_of_ash_and_fire#w5995
+- **build** ×1 (lines 189): inquisition_of_yourself/hearts_of_ash_and_fire#w706
+- **redundancies** ×2 (lines 189): inquisition_of_yourself/hearts_of_ash_and_fire#w19339, inquisition_of_yourself/hearts_of_ash_and_fire#w19339occ2
+- **engineers** ×2 (lines 189): inquisition_of_yourself/hearts_of_ash_and_fire#w12539, inquisition_of_yourself/hearts_of_ash_and_fire#w12539occ2
+- **will be** ×1 (lines 189): inquisition_of_yourself/hearts_of_ash_and_fire#w872occ9
+- **The Road to Stone** ×1 (lines 191): inquisition_of_yourself/hearts_of_ash_and_fire#w10occ72
+- **out of the Ashlands** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w725occ5
+- **Smoke patterns** ×1 (lines 193) [variant of smoke patterns]: inquisition_of_yourself/hearts_of_ash_and_fire#w11687
+- **rigidly coordinated** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w19562
+- **variation** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w18035
+- **personality** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w6625
+- **lockstep** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w19563
+- **individual quirks** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w1336
+- **preferences** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w7850
+- **messier** ×1 (lines 193): inquisition_of_yourself/hearts_of_ash_and_fire#w3761
+- **Two** ×1 (lines 195) [variant of two]: inquisition_of_yourself/hearts_of_ash_and_fire#w215
+- **calculated** ×1 (lines 195): inquisition_of_yourself/hearts_of_ash_and_fire#w748
+- **crested** ×1 (lines 195): inquisition_of_yourself/hearts_of_ash_and_fire#w4617
+- **Ashlands' border** ×1 (lines 195): inquisition_of_yourself/hearts_of_ash_and_fire#w19505occ9
+- **Bones of Stone** ×2 (lines 195, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w5218, inquisition_of_yourself/hearts_of_ash_and_fire#w5218occ2
+- **subterranean realms** ×1 (lines 195): inquisition_of_yourself/hearts_of_ash_and_fire#w5430
+- **Breath of the Deep** ×1 (lines 195): inquisition_of_yourself/hearts_of_ash_and_fire#w6874occ2
+- **Tidecallers** ×1 (lines 195) [capitalised mid-sentence]: inquisition_of_yourself/hearts_of_ash_and_fire#w2692
+- **deepest earth** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w301
+- **deepest water** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w301occ2
+- **effects** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w2663
+- **connections** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w7968
+- **surface** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w398
+- **tenuous** ×1 (lines 197): inquisition_of_yourself/hearts_of_ash_and_fire#w18229
+- **industrial landscape** ×1 (lines 199): inquisition_of_yourself/hearts_of_ash_and_fire#w15678occ13
+- **work** ×1 (lines 199): inquisition_of_yourself/hearts_of_ash_and_fire#w371
+- **chosen** ×2 (lines 199, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w918, inquisition_of_yourself/hearts_of_ash_and_fire#w918occ2
+- **dialogue** ×1 (lines 199): inquisition_of_yourself/hearts_of_ash_and_fire#w1768
+- **tentative** ×1 (lines 199): inquisition_of_yourself/hearts_of_ash_and_fire#w4370
+- **neighboring territories** ×1 (lines 199): inquisition_of_yourself/hearts_of_ash_and_fire#w9379
+- **Every essence** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w1797
+- **gather** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w5183
+- **seems** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w9700
+- **heal** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w3673
+- **fighting** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w1217
+- **division** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w3995
+- **Unity** ×1 (lines 201) [variant of unity]: inquisition_of_yourself/hearts_of_ash_and_fire#w3974
+- **weapon** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w3144
+- **antithesis** ×1 (lines 201): inquisition_of_yourself/hearts_of_ash_and_fire#w18428
+- **pulsed** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w2167
+- **warmly** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w19566
+- **containment** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w3056
+- **resonating** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w1442
+- **other essences** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w199occ5
+- **go** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w3850
+- **hardest** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w5578
+- **challenges** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w6193
+- **likely** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w5162
+- **ahead** ×2 (lines 203, 209): inquisition_of_yourself/hearts_of_ash_and_fire#w1807, inquisition_of_yourself/hearts_of_ash_and_fire#w1807occ2
+- **deep** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w494occ2
+- **places** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w951
+- **Sundering's wounds** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w3810occ3
+- **festered** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w12834
+- **longest** ×1 (lines 203): inquisition_of_yourself/hearts_of_ash_and_fire#w1684
+- **descended** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w2155
+- **lowlands** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w12086
+- **eventually** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w1351
+- **subterranean territories** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w5430occ2
+- **memory** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w768
+- **most systematic** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w183occ3
+- **overcome** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w1641
+- **sacrificing** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w9175
+- **autonomy** ×1 (lines 205): inquisition_of_yourself/hearts_of_ash_and_fire#w762
+- **drew closer** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w646
+- **passing day** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w5511
+- **possibility** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w2419
+- **facing** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w3897
+- **parasitic influence** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w8661occ2
+- **mutual understanding** ×1 (lines 207): inquisition_of_yourself/hearts_of_ash_and_fire#w4215
+- **road** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w14154
+- **downward** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w1004
+- **darkness** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w1694
+- **waited** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w1920
+- **traveled** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w9073
+- **extinguish** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w10679
+- **freely chosen alliance** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w3874occ2
+- **clean** ×1 (lines 209): inquisition_of_yourself/hearts_of_ash_and_fire#w4719
+- **end of chapter** ×1 (lines 211): inquisition_of_yourself/hearts_of_ash_and_fire#w1091
+- **097-hearts of ash and fire** ×1 (lines 211): inquisition_of_yourself/hearts_of_ash_and_fire#w19503occ2
+
+## Not found in the cited line (kept for review)
+
+- L15: smoke patterns | ?
+- L27: Voice of Air | ?
+- L41: cooling reservoir | ?
+- L53: materials
+- L53: temperatures
+- L53: armor
+- L53: light patterns
+- L53: conversation
+- L53: flashing sequences
+- L53: visual noise
+- L63: Forge Primarch
+- L63: flames
+- L63: industrial complex
+- L67: Forge Primarch
+- L67: formalities
+- L71: Nephilim ritual
+- L71: Heart of Flame
+- L71: Fifth Coming
+- L73: adapt
+- L75: throne
+- L75: electrical discharge
+- L83: Forge Primarch
+- L87: Forge Primarch
+- L93: Forge Primarch
+- L99: complex
+- L101: pillar
+- L101: combustion
+- L101: art form
+- L101: patterns
+- L101: alive
+- L109: the industrial might
+- L111: the augmented form
+- L113: the Primarch
+- L113: the Forge
+- L115: the flame
+- L117: the Giants
+- L119: the Voice of Air
+- L121: the fire
+- L121: the corrupted flame
+- L127: Isla's hands
+- L129: the resonance
+- L139: the systems
+- L143: the Council member
+- L147: the optical sensors
+- L147: the Heart of Flame
+- L149: the Council
+- L149: all forges
+- L149: all facilities
+- L155: the Council member
+- L155: the Council
+- L159: their networked minds
+- L165: our thoughts
+- L203: five

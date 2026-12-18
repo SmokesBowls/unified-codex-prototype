@@ -1,0 +1,43 @@
+{
+  "name": "horn bow ch036",
+  "createdAt": "2026-12-15T00:00:00.000Z",
+  "description": "3 passes on horn bow's chapter 036 lines: fill (draft), verify (checklist against the book lines), complete (checklist applied to the draft). Each pass writes its own note in Test runs; review '(3 complete)', then copy its sections into the Codex note.",
+  "blocks": [
+    {
+      "id": "pass1",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/horn bow (ch036).md",
+      "promptFile": "tools/obscene-item-populate.md",
+      "injectPrevious": false,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/horn bow (1 fill).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass2",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Sources/horn bow (ch036).md",
+      "promptFile": "tools/goblin-verify.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/horn bow (2 verify).md",
+      "destFilename": "",
+      "destOverwrite": true
+    },
+    {
+      "id": "pass3",
+      "operation": "process",
+      "sourceType": "file",
+      "sourcePath": "_AI/BusyGoblins/Test runs/horn bow (1 fill).md",
+      "promptFile": "tools/goblin-complete.md",
+      "injectPrevious": true,
+      "destType": "file",
+      "destPath": "_AI/BusyGoblins/Test runs/horn bow (3 complete).md",
+      "destFilename": "",
+      "destOverwrite": true
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+---
+chapter_number: '056'
+chapter: infernal_vigil/erasures_edge
+index_kind: objects
+source: book_10_infernal_vigil/056_erasures_edge.md
+source_sha256: a9562243fb243d189c3571d7cb9ca0a4faa2d73551e5ecb9fdb64dd5535dbde7
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · infernal_vigil/erasures_edge
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Earth** ×9 (lines 6, 10, 14, 18, 22, 52, 124, 196, 230) [capitalised mid-sentence, also a Codex name: location Earth]: infernal_vigil/erasures_edge#w116, infernal_vigil/erasures_edge#w116occ2, infernal_vigil/erasures_edge#w116occ3, infernal_vigil/erasures_edge#w116occ4, infernal_vigil/erasures_edge#w116occ5, infernal_vigil/erasures_edge#w116occ6 …
+- **the window** ×1 (lines 6): infernal_vigil/erasures_edge#w20
+- **Geralt's reflection** ×1 (lines 6): infernal_vigil/erasures_edge#w6822
+- **continents** ×2 (lines 6, 132): infernal_vigil/erasures_edge#w568, infernal_vigil/erasures_edge#w568occ2
+- **Kyh** ×17 (lines 6, 12, 28, 32, 50, 56, 60, 66, 68, 76, 80, 90, 94, 100, 138, 184, 212) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w15603, infernal_vigil/erasures_edge#w15603occ2, infernal_vigil/erasures_edge#w15603occ3, infernal_vigil/erasures_edge#w15603occ4, infernal_vigil/erasures_edge#w15603occ5, infernal_vigil/erasures_edge#w15603occ6 …
+- **Oreck** ×19 (lines 6, 26, 38, 40, 42, 46, 54, 56, 58, 68, 80, 90, 94, 100, 122, 142, 186, 214) [capitalised mid-sentence, also a Codex name: character Oreck]: infernal_vigil/erasures_edge#w8879, infernal_vigil/erasures_edge#w8879occ3, infernal_vigil/erasures_edge#w8879occ4, infernal_vigil/erasures_edge#w8879occ5, infernal_vigil/erasures_edge#w8879occ6, infernal_vigil/erasures_edge#w8879occ7 …
+- **Kulla** ×16 (lines 6, 20, 28, 34, 66, 68, 78, 94, 98, 104, 116, 142, 172, 190, 200, 214) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w16289, infernal_vigil/erasures_edge#w16289occ2, infernal_vigil/erasures_edge#w16289occ3, infernal_vigil/erasures_edge#w16289occ4, infernal_vigil/erasures_edge#w16289occ5, infernal_vigil/erasures_edge#w16289occ6 …
+- **mortar** ×3 (lines 6, 20, 172): infernal_vigil/erasures_edge#w5024, infernal_vigil/erasures_edge#w5024occ2, infernal_vigil/erasures_edge#w5024occ3
+- **clay** ×13 (lines 6, 20, 28, 34, 68, 78, 98, 104, 142, 160, 190, 226): infernal_vigil/erasures_edge#w4620, infernal_vigil/erasures_edge#w4620occ2, infernal_vigil/erasures_edge#w4620occ3, infernal_vigil/erasures_edge#w4620occ4, infernal_vigil/erasures_edge#w4620occ6, infernal_vigil/erasures_edge#w4620occ8 …
+- **joints** ×6 (lines 6, 20, 62, 90, 148, 168): infernal_vigil/erasures_edge#w1320, infernal_vigil/erasures_edge#w1320occ2, infernal_vigil/erasures_edge#w1320occ3, infernal_vigil/erasures_edge#w1320occ4, infernal_vigil/erasures_edge#w1320occ5, infernal_vigil/erasures_edge#w1320occ6
+- **light** ×9 (lines 8, 30, 54, 76, 86, 154, 160, 194): infernal_vigil/erasures_edge#w1136, infernal_vigil/erasures_edge#w1136occ2, infernal_vigil/erasures_edge#w1136occ3, infernal_vigil/erasures_edge#w1136occ4, infernal_vigil/erasures_edge#w1136occ5, infernal_vigil/erasures_edge#w1136occ6 …
+- **the Pacific** ×1 (lines 10): infernal_vigil/erasures_edge#w20occ3
+- **the atmosphere** ×1 (lines 10): infernal_vigil/erasures_edge#w20occ4
+- **Geralt** ×53 (lines 10, 22, 26, 30, 36, 60, 62, 64, 66, 70, 72, 76, 78, 82, 88, 90, 92, 94, 100, 106, 112, 118, 124, 126, 134, 138, 148, 156, 158, 160, 162, 168, 174, 180, 182, 184, 188, 192, 196, 200, 202, 206, 208, 214, 216, 220, 222, 230, 234) [capitalised mid-sentence, also a Codex name: character Geralt]: infernal_vigil/erasures_edge#w6822occ2, infernal_vigil/erasures_edge#w6822occ4, infernal_vigil/erasures_edge#w6822occ5, infernal_vigil/erasures_edge#w6822occ6, infernal_vigil/erasures_edge#w6822occ7, infernal_vigil/erasures_edge#w6822occ8 …
+- **deep blues** ×1 (lines 10): infernal_vigil/erasures_edge#w494
+- **milky, uniform pallor** ×1 (lines 10): infernal_vigil/erasures_edge#w13449
+- **The clouds** ×1 (lines 10): infernal_vigil/erasures_edge#w10occ4
+- **voice** ×17 (lines 12, 18, 50, 64, 76, 90, 92, 102, 108, 144, 160, 166, 168, 174, 182, 184, 204): infernal_vigil/erasures_edge#w1472, infernal_vigil/erasures_edge#w1472occ2, infernal_vigil/erasures_edge#w1472occ3, infernal_vigil/erasures_edge#w1472occ4, infernal_vigil/erasures_edge#w1472occ5, infernal_vigil/erasures_edge#w1472occ6 …
+- **the Indian Ocean** ×1 (lines 14): infernal_vigil/erasures_edge#w20occ10
+- **the stratosphere** ×1 (lines 14): infernal_vigil/erasures_edge#w20occ11
+- **storm** ×5 (lines 14, 142, 154, 156, 198): infernal_vigil/erasures_edge#w4716, infernal_vigil/erasures_edge#w4716occ2, infernal_vigil/erasures_edge#w4716occ3, infernal_vigil/erasures_edge#w4716occ4, infernal_vigil/erasures_edge#w4716occ5
+- **The Queen** ×5 (lines 14, 66, 90, 178, 196): infernal_vigil/erasures_edge#w10occ7, infernal_vigil/erasures_edge#w10occ29, infernal_vigil/erasures_edge#w10occ45, infernal_vigil/erasures_edge#w10occ84, infernal_vigil/erasures_edge#w10occ94
+- **Oreck's claws** ×2 (lines 16, 178): infernal_vigil/erasures_edge#w8879occ2, infernal_vigil/erasures_edge#w8879occ19
+- **claws** ×8 (lines 16, 26, 80, 94, 100, 160, 178, 186): infernal_vigil/erasures_edge#w3703, infernal_vigil/erasures_edge#w3703occ2, infernal_vigil/erasures_edge#w3703occ3, infernal_vigil/erasures_edge#w3703occ4, infernal_vigil/erasures_edge#w3703occ5, infernal_vigil/erasures_edge#w3703occ6 …
+- **Geralt's voice** ×1 (lines 18): infernal_vigil/erasures_edge#w6822occ3
+- **hollow** ×4 (lines 18, 118, 156, 230): infernal_vigil/erasures_edge#w7604, infernal_vigil/erasures_edge#w7604occ2, infernal_vigil/erasures_edge#w7604occ3, infernal_vigil/erasures_edge#w7604occ4
+- **The Dragon Mail's sensors** ×1 (lines 18): infernal_vigil/erasures_edge#w10occ8
+- **Dragon Mail** ×9 (lines 18, 62, 72, 90, 148, 168, 192, 200, 202) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w4535, infernal_vigil/erasures_edge#w4535occ2, infernal_vigil/erasures_edge#w4535occ3, infernal_vigil/erasures_edge#w4535occ5, infernal_vigil/erasures_edge#w4535occ6, infernal_vigil/erasures_edge#w4535occ7 …
+- **white sky** ×6 (lines 18, 22, 42, 60, 66): infernal_vigil/erasures_edge#w2131occ3, infernal_vigil/erasures_edge#w2131occ4, infernal_vigil/erasures_edge#w2131occ7, infernal_vigil/erasures_edge#w2131occ12, infernal_vigil/erasures_edge#w2131occ14, infernal_vigil/erasures_edge#w2131occ15
+- **sky** ×14 (lines 18, 22, 42, 54, 60, 62, 64, 66, 70, 72, 74, 84): infernal_vigil/erasures_edge#w445, infernal_vigil/erasures_edge#w445occ2, infernal_vigil/erasures_edge#w445occ3, infernal_vigil/erasures_edge#w445occ4, infernal_vigil/erasures_edge#w445occ5, infernal_vigil/erasures_edge#w445occ6 …
+- **the Atlantic** ×1 (lines 22): infernal_vigil/erasures_edge#w20occ19
+- **teeth** ×12 (lines 22, 42, 94, 132, 142, 156, 170, 182, 192, 198, 202, 216) [emphasis]: infernal_vigil/erasures_edge#w7008, infernal_vigil/erasures_edge#w7008occ2, infernal_vigil/erasures_edge#w7008occ3, infernal_vigil/erasures_edge#w7008occ4, infernal_vigil/erasures_edge#w7008occ5, infernal_vigil/erasures_edge#w7008occ6 …
+- **the Five Mikas** ×2 (lines 24, 230): infernal_vigil/erasures_edge#w20occ21, infernal_vigil/erasures_edge#w20occ308
+- **The Guild's entrance** ×1 (lines 26): infernal_vigil/erasures_edge#w10occ11
+- **Guild** ×6 (lines 26, 30, 40, 62, 66) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w16135, infernal_vigil/erasures_edge#w16135occ2, infernal_vigil/erasures_edge#w16135occ3, infernal_vigil/erasures_edge#w16135occ4, infernal_vigil/erasures_edge#w16135occ6, infernal_vigil/erasures_edge#w16135occ7
+- **stone** ×2 (lines 26, 158): infernal_vigil/erasures_edge#w340, infernal_vigil/erasures_edge#w340occ2
+- **mist** ×2 (lines 26, 134): infernal_vigil/erasures_edge#w1363, infernal_vigil/erasures_edge#w1363occ2
+- **ozone** ×2 (lines 26, 50): infernal_vigil/erasures_edge#w9894, infernal_vigil/erasures_edge#w9894occ2
+- **burnt parchment** ×2 (lines 26, 56): infernal_vigil/erasures_edge#w1385, infernal_vigil/erasures_edge#w1385occ3
+- **the air** ×3 (lines 28, 64, 180): infernal_vigil/erasures_edge#w20occ26, infernal_vigil/erasures_edge#w20occ86, infernal_vigil/erasures_edge#w20occ225
+- **A figure** ×1 (lines 30): infernal_vigil/erasures_edge#w233occ5
+- **eyes like polished hematite** ×1 (lines 30): infernal_vigil/erasures_edge#w1180
+- **the Guild representative** ×1 (lines 30): infernal_vigil/erasures_edge#w20occ31
+- **three concentric rings** ×1 (lines 30): infernal_vigil/erasures_edge#w696
+- **silver for causality** ×1 (lines 30): infernal_vigil/erasures_edge#w7438
+- **gold for narrative** ×1 (lines 30): infernal_vigil/erasures_edge#w7454
+- **a third, shifting hue** ×1 (lines 30): infernal_vigil/erasures_edge#w27occ19
+- **Applicator** ×6 (lines 30, 64, 82, 102, 114, 174) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w7907, infernal_vigil/erasures_edge#w7907occ2, infernal_vigil/erasures_edge#w7907occ3, infernal_vigil/erasures_edge#w7907occ4, infernal_vigil/erasures_edge#w7907occ5, infernal_vigil/erasures_edge#w7907occ6
+- **starlight** ×8 (lines 32, 66, 80, 94, 100, 148, 156): infernal_vigil/erasures_edge#w2749, infernal_vigil/erasures_edge#w2749occ2, infernal_vigil/erasures_edge#w2749occ3, infernal_vigil/erasures_edge#w2749occ4, infernal_vigil/erasures_edge#w2749occ5, infernal_vigil/erasures_edge#w2749occ6 …
+- **Shadow-weaver** ×2 (lines 32, 68): infernal_vigil/erasures_edge#w4417, infernal_vigil/erasures_edge#w4417occ2
+- **tail** ×5 (lines 38, 46, 68, 170, 228): infernal_vigil/erasures_edge#w4779, infernal_vigil/erasures_edge#w4779occ2, infernal_vigil/erasures_edge#w4779occ3, infernal_vigil/erasures_edge#w4779occ4, infernal_vigil/erasures_edge#w4779occ5
+- **the lunar sprawl** ×1 (lines 40): infernal_vigil/erasures_edge#w20occ46
+- **sanctum** ×2 (lines 40, 62): infernal_vigil/erasures_edge#w16398, infernal_vigil/erasures_edge#w16398occ2
+- **the crater-city's underbelly** ×1 (lines 40): infernal_vigil/erasures_edge#w20occ48
+- **crater** ×2 (lines 40, 48): infernal_vigil/erasures_edge#w1256, infernal_vigil/erasures_edge#w1256occ2
+- **ammonia** ×1 (lines 40): infernal_vigil/erasures_edge#w16400
+- **burnt copper** ×1 (lines 40): infernal_vigil/erasures_edge#w1385occ2
+- **Saturnians** ×1 (lines 40) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w16402
+- **iridescent carapaces** ×1 (lines 40): infernal_vigil/erasures_edge#w11457
+- **abacus beads** ×3 (lines 40, 68, 110): infernal_vigil/erasures_edge#w16403, infernal_vigil/erasures_edge#w16403occ2, infernal_vigil/erasures_edge#w16403occ3
+- **Pleiadians** ×1 (lines 40) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w7428
+- **bioluminescent veils** ×1 (lines 40): infernal_vigil/erasures_edge#w1720
+- **Veggan spice-merchant** ×1 (lines 40): infernal_vigil/erasures_edge#w16406
+- **frilled throat** ×1 (lines 40): infernal_vigil/erasures_edge#w16408
+- **scaled thigh** ×1 (lines 42): infernal_vigil/erasures_edge#w3786occ3
+- **clawtip** ×1 (lines 42): infernal_vigil/erasures_edge#w16412
+- **wrist** ×4 (lines 42, 56, 194, 232): infernal_vigil/erasures_edge#w8185, infernal_vigil/erasures_edge#w8185occ3, infernal_vigil/erasures_edge#w8185occ4, infernal_vigil/erasures_edge#w8185occ5
+- **robes** ×1 (lines 42): infernal_vigil/erasures_edge#w10657
+- **lunar dust** ×3 (lines 42, 60, 226): infernal_vigil/erasures_edge#w16105occ2, infernal_vigil/erasures_edge#w16105occ5, infernal_vigil/erasures_edge#w16105occ15
+- **dust** ×5 (lines 42, 60, 68, 226, 228): infernal_vigil/erasures_edge#w2508, infernal_vigil/erasures_edge#w2508occ2, infernal_vigil/erasures_edge#w2508occ3, infernal_vigil/erasures_edge#w2508occ4, infernal_vigil/erasures_edge#w2508occ5
+- **insignia** ×1 (lines 42): infernal_vigil/erasures_edge#w7848
+- **jagged black spire** ×1 (lines 42): infernal_vigil/erasures_edge#w11110occ2
+- **single white line** ×1 (lines 42): infernal_vigil/erasures_edge#w1201
+- **Queen's mark** ×1 (lines 42): infernal_vigil/erasures_edge#w2978occ3
+- **market** ×1 (lines 44): infernal_vigil/erasures_edge#w7695
+- **sculptor** ×2 (lines 44, 98): infernal_vigil/erasures_edge#w2067, infernal_vigil/erasures_edge#w2067occ2
+- **memory-crystal** ×1 (lines 44): infernal_vigil/erasures_edge#w768
+- **fractals** ×2 (lines 44, 140): infernal_vigil/erasures_edge#w12846, infernal_vigil/erasures_edge#w12846occ2
+- **tentacles** ×1 (lines 44): infernal_vigil/erasures_edge#w13184
+- **chisel** ×1 (lines 44): infernal_vigil/erasures_edge#w16416
+- **gloved finger** ×1 (lines 44): infernal_vigil/erasures_edge#w12522
+- **rim** ×1 (lines 48): infernal_vigil/erasures_edge#w11067
+- **commotion** ×1 (lines 48): infernal_vigil/erasures_edge#w1415
+- **street performer** ×1 (lines 48): infernal_vigil/erasures_edge#w11637
+- **shadow-puppets** ×1 (lines 48): infernal_vigil/erasures_edge#w799occ3
+- **screen** ×1 (lines 48): infernal_vigil/erasures_edge#w16419
+- **audience** ×1 (lines 48): infernal_vigil/erasures_edge#w9602
+- **wrist-comms** ×1 (lines 50): infernal_vigil/erasures_edge#w8185occ2
+- **white strikes** ×1 (lines 50): infernal_vigil/erasures_edge#w2131occ10
+- **Guild archives** ×1 (lines 50): infernal_vigil/erasures_edge#w16135occ5
+- **archives** ×2 (lines 50, 66): infernal_vigil/erasures_edge#w303, infernal_vigil/erasures_edge#w303occ2
+- **bleaching face** ×1 (lines 52): infernal_vigil/erasures_edge#w16420
+- **once-blue eye** ×1 (lines 52): infernal_vigil/erasures_edge#w351occ4
+- **cataract white** ×1 (lines 52): infernal_vigil/erasures_edge#w16422
+- **beam** ×1 (lines 54): infernal_vigil/erasures_edge#w10457
+- **lunar sky** ×2 (lines 54, 62): infernal_vigil/erasures_edge#w16105occ3, infernal_vigil/erasures_edge#w16105occ6
+- **silvered light** ×1 (lines 54): infernal_vigil/erasures_edge#w16423
+- **impact** ×5 (lines 54, 142, 208, 212, 214): infernal_vigil/erasures_edge#w534, infernal_vigil/erasures_edge#w534occ2, infernal_vigil/erasures_edge#w534occ3, infernal_vigil/erasures_edge#w534occ4, infernal_vigil/erasures_edge#w534occ5
+- **creature** ×1 (lines 54): infernal_vigil/erasures_edge#w563
+- **winged monstrosity** ×1 (lines 54): infernal_vigil/erasures_edge#w13280
+- **disintegrated** ×1 (lines 54): infernal_vigil/erasures_edge#w16425
+- **shimmering motes** ×1 (lines 54): infernal_vigil/erasures_edge#w4844
+- **suspended** ×2 (lines 54, 210): infernal_vigil/erasures_edge#w2491, infernal_vigil/erasures_edge#w2491occ2
+- **heartbeat** ×2 (lines 54, 148): infernal_vigil/erasures_edge#w1450, infernal_vigil/erasures_edge#w1450occ2
+- **winking out** ×1 (lines 54): infernal_vigil/erasures_edge#w16426
+- **Klaxons** ×1 (lines 56): infernal_vigil/erasures_edge#w14511
+- **crater-city** ×1 (lines 56): infernal_vigil/erasures_edge#w1256occ3
+- **fortress** ×1 (lines 56): infernal_vigil/erasures_edge#w12526
+- **obsidian spires** ×1 (lines 56): infernal_vigil/erasures_edge#w4603
+- **lockdown** ×1 (lines 56): infernal_vigil/erasures_edge#w14980
+- **smooth surfaces** ×1 (lines 56): infernal_vigil/erasures_edge#w2732
+- **defensive arrays** ×1 (lines 56): infernal_vigil/erasures_edge#w2081
+- **combat reflexes** ×1 (lines 56): infernal_vigil/erasures_edge#w3380
+- **muscles** ×1 (lines 56): infernal_vigil/erasures_edge#w1034
+- **leap** ×1 (lines 56): infernal_vigil/erasures_edge#w1069
+- **alley** ×1 (lines 56): infernal_vigil/erasures_edge#w16427
+- **gloom** ×1 (lines 56): infernal_vigil/erasures_edge#w6989
+- **shadow-form** ×10 (lines 56, 60, 90, 114, 138, 162, 176, 200, 212, 220): infernal_vigil/erasures_edge#w799occ4, infernal_vigil/erasures_edge#w799occ5, infernal_vigil/erasures_edge#w799occ8, infernal_vigil/erasures_edge#w799occ10, infernal_vigil/erasures_edge#w799occ11, infernal_vigil/erasures_edge#w799occ12 …
+- **fraying** ×2 (lines 56, 200): infernal_vigil/erasures_edge#w10995, infernal_vigil/erasures_edge#w10995occ2
+- **watchtower** ×1 (lines 58): infernal_vigil/erasures_edge#w14827
+- **the void** ×11 (lines 58, 72, 74, 88, 98, 140, 182, 196, 198, 208, 224): infernal_vigil/erasures_edge#w20occ71, infernal_vigil/erasures_edge#w20occ102, infernal_vigil/erasures_edge#w20occ107, infernal_vigil/erasures_edge#w20occ129, infernal_vigil/erasures_edge#w20occ150, infernal_vigil/erasures_edge#w20occ185 …
+- **void** ×15 (lines 58, 72, 74, 76, 88, 98, 134, 140, 174, 182, 196, 198, 204, 208, 224): infernal_vigil/erasures_edge#w1123, infernal_vigil/erasures_edge#w1123occ2, infernal_vigil/erasures_edge#w1123occ3, infernal_vigil/erasures_edge#w1123occ4, infernal_vigil/erasures_edge#w1123occ5, infernal_vigil/erasures_edge#w1123occ6 …
+- **black dragon** ×2 (lines 58, 60): infernal_vigil/erasures_edge#w2923occ2, infernal_vigil/erasures_edge#w2923occ3
+- **crashed** ×1 (lines 58): infernal_vigil/erasures_edge#w2124
+- **bleeding** ×4 (lines 58, 74, 124, 196): infernal_vigil/erasures_edge#w1145, infernal_vigil/erasures_edge#w1145occ2, infernal_vigil/erasures_edge#w1145occ3, infernal_vigil/erasures_edge#w1145occ4
+- **obsidian scales** ×1 (lines 58): infernal_vigil/erasures_edge#w4603occ2
+- **scales** ×15 (lines 58, 68, 72, 80, 88, 96, 110, 128, 134, 142, 156, 200, 204, 208): infernal_vigil/erasures_edge#w3225, infernal_vigil/erasures_edge#w3225occ2, infernal_vigil/erasures_edge#w3225occ3, infernal_vigil/erasures_edge#w3225occ4, infernal_vigil/erasures_edge#w3225occ5, infernal_vigil/erasures_edge#w3225occ6 …
+- **volcanic glass** ×1 (lines 58): infernal_vigil/erasures_edge#w1511
+- **Four others** ×1 (lines 58) [variant of four others]: infernal_vigil/erasures_edge#w1434
+- **regolith** ×10 (lines 58, 64, 78, 92, 98, 104, 116, 200, 214, 216): infernal_vigil/erasures_edge#w13027, infernal_vigil/erasures_edge#w13027occ2, infernal_vigil/erasures_edge#w13027occ3, infernal_vigil/erasures_edge#w13027occ4, infernal_vigil/erasures_edge#w13027occ5, infernal_vigil/erasures_edge#w13027occ6 …
+- **cobalt dragon** ×2 (lines 58, 68): infernal_vigil/erasures_edge#w13105, infernal_vigil/erasures_edge#w13105occ2
+- **ice-glazed horns** ×1 (lines 58): infernal_vigil/erasures_edge#w1030
+- **jade serpent** ×6 (lines 58, 68, 80, 134, 204, 218): infernal_vigil/erasures_edge#w1384, infernal_vigil/erasures_edge#w1384occ2, infernal_vigil/erasures_edge#w1384occ3, infernal_vigil/erasures_edge#w1384occ7, infernal_vigil/erasures_edge#w1384occ9, infernal_vigil/erasures_edge#w1384occ11
+- **emeralds** ×1 (lines 58): infernal_vigil/erasures_edge#w16432
+- **tawny beast** ×3 (lines 58, 68, 134): infernal_vigil/erasures_edge#w16433, infernal_vigil/erasures_edge#w16433occ2, infernal_vigil/erasures_edge#w16433occ7
+- **mane** ×8 (lines 58, 68, 78, 88, 98, 140, 204, 218): infernal_vigil/erasures_edge#w9153, infernal_vigil/erasures_edge#w9153occ2, infernal_vigil/erasures_edge#w9153occ3, infernal_vigil/erasures_edge#w9153occ4, infernal_vigil/erasures_edge#w9153occ5, infernal_vigil/erasures_edge#w9153occ6 …
+- **captured sunlight** ×1 (lines 58): infernal_vigil/erasures_edge#w2748
+- **Crimson scales** ×1 (lines 58): infernal_vigil/erasures_edge#w2984
+- **old wounds** ×1 (lines 58): infernal_vigil/erasures_edge#w2286
+- **supernovae** ×3 (lines 58, 60, 158): infernal_vigil/erasures_edge#w16434, infernal_vigil/erasures_edge#w16434occ2, infernal_vigil/erasures_edge#w16434occ3
+- **labored breaths** ×1 (lines 60): infernal_vigil/erasures_edge#w7212
+- **molten gold** ×2 (lines 60, 108): infernal_vigil/erasures_edge#w1681, infernal_vigil/erasures_edge#w1681occ2
+- **dying stars** ×1 (lines 60): infernal_vigil/erasures_edge#w1620
+- **four others** ×1 (lines 60) [variant of Four others]: infernal_vigil/erasures_edge#w296
+- **wings** ×11 (lines 60, 64, 70, 74, 82, 132, 134, 138, 182, 198, 204): infernal_vigil/erasures_edge#w4537, infernal_vigil/erasures_edge#w4537occ2, infernal_vigil/erasures_edge#w4537occ3, infernal_vigil/erasures_edge#w4537occ4, infernal_vigil/erasures_edge#w4537occ5, infernal_vigil/erasures_edge#w4537occ6 …
+- **Pyrocast** ×15 (lines 60, 64, 68, 70, 74, 92, 112, 134, 144, 156, 200, 214, 216, 224) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w16436, infernal_vigil/erasures_edge#w16436occ2, infernal_vigil/erasures_edge#w16436occ3, infernal_vigil/erasures_edge#w16436occ4, infernal_vigil/erasures_edge#w16436occ5, infernal_vigil/erasures_edge#w16436occ6 …
+- **crimson** ×9 (lines 60, 76, 88, 98, 138, 204, 208, 214, 216): infernal_vigil/erasures_edge#w7797, infernal_vigil/erasures_edge#w7797occ3, infernal_vigil/erasures_edge#w7797occ4, infernal_vigil/erasures_edge#w7797occ6, infernal_vigil/erasures_edge#w7797occ7, infernal_vigil/erasures_edge#w7797occ9 …
+- **gravitational distortion** ×1 (lines 62): infernal_vigil/erasures_edge#w4124
+- **marrow-deep frequency** ×1 (lines 62): infernal_vigil/erasures_edge#w4832
+- **frequency** ×9 (lines 62, 66, 72, 76, 90, 112, 124, 140, 196): infernal_vigil/erasures_edge#w1015, infernal_vigil/erasures_edge#w1015occ2, infernal_vigil/erasures_edge#w1015occ3, infernal_vigil/erasures_edge#w1015occ4, infernal_vigil/erasures_edge#w1015occ5, infernal_vigil/erasures_edge#w1015occ6 …
+- **elder dragons** ×1 (lines 62): infernal_vigil/erasures_edge#w3789
+- **dragons** ×19 (lines 62, 64, 72, 74, 76, 84, 94, 96, 98, 110, 124, 130, 134, 140, 154, 158, 174, 214, 226): infernal_vigil/erasures_edge#w12998, infernal_vigil/erasures_edge#w12998occ2, infernal_vigil/erasures_edge#w12998occ3, infernal_vigil/erasures_edge#w12998occ4, infernal_vigil/erasures_edge#w12998occ5, infernal_vigil/erasures_edge#w12998occ6 …
+- **crimson dragon** ×2 (lines 64, 92): infernal_vigil/erasures_edge#w7797occ2, infernal_vigil/erasures_edge#w7797occ5
+- **scars** ×3 (lines 64, 118, 164): infernal_vigil/erasures_edge#w5323, infernal_vigil/erasures_edge#w5323occ2, infernal_vigil/erasures_edge#w5323occ3
+- **Queen's white sky** ×1 (lines 66): infernal_vigil/erasures_edge#w2978occ4
+- **command** ×1 (lines 66) [emphasis]: infernal_vigil/erasures_edge#w892
+- **Earth's Akashic resonance** ×1 (lines 66): infernal_vigil/erasures_edge#w116occ7
+- **clay fingers** ×1 (lines 66): infernal_vigil/erasures_edge#w4620occ5
+- **chromatic scale** ×1 (lines 66): infernal_vigil/erasures_edge#w16439
+- **monotone** ×1 (lines 66): infernal_vigil/erasures_edge#w16440
+- **shockwave** ×1 (lines 68): infernal_vigil/erasures_edge#w9911
+- **windless paths** ×1 (lines 68): infernal_vigil/erasures_edge#w16441
+- **The jade serpent** ×2 (lines 68, 218): infernal_vigil/erasures_edge#w10occ32, infernal_vigil/erasures_edge#w10occ115
+- **Orion slayer** ×1 (lines 68): infernal_vigil/erasures_edge#w16132
+- **dead stars** ×2 (lines 68, 138): infernal_vigil/erasures_edge#w3669occ3, infernal_vigil/erasures_edge#w3669occ4
+- **Earth-shaker** ×1 (lines 68): infernal_vigil/erasures_edge#w116occ8
+- **unformed** ×1 (lines 68): infernal_vigil/erasures_edge#w16444
+- **dragon's wings** ×2 (lines 70, 82): infernal_vigil/erasures_edge#w9129occ7, infernal_vigil/erasures_edge#w9129occ14
+- **fractalized spacetime** ×1 (lines 70): infernal_vigil/erasures_edge#w16096
+- **spacetime** ×4 (lines 70, 92, 96, 140): infernal_vigil/erasures_edge#w13116, infernal_vigil/erasures_edge#w13116occ2, infernal_vigil/erasures_edge#w13116occ3, infernal_vigil/erasures_edge#w13116occ4
+- **compressed history** ×1 (lines 70): infernal_vigil/erasures_edge#w127
+- **spines** ×12 (lines 70, 76, 100, 112, 134, 152, 164, 170, 188, 200, 216, 224): infernal_vigil/erasures_edge#w12801, infernal_vigil/erasures_edge#w12801occ2, infernal_vigil/erasures_edge#w12801occ3, infernal_vigil/erasures_edge#w12801occ4, infernal_vigil/erasures_edge#w12801occ5, infernal_vigil/erasures_edge#w12801occ6 …
+- **unmake** ×1 (lines 70): infernal_vigil/erasures_edge#w8651
+- **Vasthril** ×16 (lines 72, 74, 76, 78, 80, 82, 90, 92, 96) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w16447, infernal_vigil/erasures_edge#w16447occ2, infernal_vigil/erasures_edge#w16447occ3, infernal_vigil/erasures_edge#w16447occ4, infernal_vigil/erasures_edge#w16447occ5, infernal_vigil/erasures_edge#w16447occ6 …
+- **Queen's white frequency** ×1 (lines 72): infernal_vigil/erasures_edge#w2978occ5
+- **sapphire dragon** ×3 (lines 72, 76, 78): infernal_vigil/erasures_edge#w12341, infernal_vigil/erasures_edge#w12341occ2, infernal_vigil/erasures_edge#w12341occ3
+- **frost-breath** ×3 (lines 72, 74, 76): infernal_vigil/erasures_edge#w2137occ2, infernal_vigil/erasures_edge#w2137occ3, infernal_vigil/erasures_edge#w2137occ4
+- **amethyst fliers** ×1 (lines 74): infernal_vigil/erasures_edge#w16451
+- **obsidian juggernauts** ×1 (lines 74): infernal_vigil/erasures_edge#w4603occ4
+- **albino** ×1 (lines 74): infernal_vigil/erasures_edge#w16454
+- **Pyrocast's spines** ×4 (lines 76, 134, 152, 164): infernal_vigil/erasures_edge#w16436occ7, infernal_vigil/erasures_edge#w16436occ20, infernal_vigil/erasures_edge#w16436occ23, infernal_vigil/erasures_edge#w16436occ25
+- **white light** ×1 (lines 76): infernal_vigil/erasures_edge#w2131occ18
+- **clay golem** ×1 (lines 78): infernal_vigil/erasures_edge#w4620occ7
+- **tawny dragon** ×7 (lines 78, 88, 140, 142, 160, 204, 218): infernal_vigil/erasures_edge#w16433occ3, infernal_vigil/erasures_edge#w16433occ4, infernal_vigil/erasures_edge#w16433occ8, infernal_vigil/erasures_edge#w16433occ9, infernal_vigil/erasures_edge#w16433occ10, infernal_vigil/erasures_edge#w16433occ11 …
+- **lunar regolith-mixed clay** ×1 (lines 78): infernal_vigil/erasures_edge#w16105occ9
+- **Vasthril's formation** ×1 (lines 78): infernal_vigil/erasures_edge#w16447occ10
+- **mountains** ×2 (lines 82, 108): infernal_vigil/erasures_edge#w2184, infernal_vigil/erasures_edge#w2184occ2
+- **Queen's metronome** ×1 (lines 82): infernal_vigil/erasures_edge#w2978occ7
+- **Pyrocast's wingbeats** ×3 (lines 86, 90, 118): infernal_vigil/erasures_edge#w16436occ8, infernal_vigil/erasures_edge#w16436occ10, infernal_vigil/erasures_edge#w16436occ16
+- **Dragon Wars** ×1 (lines 86) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w4535occ4
+- **galactic cores** ×1 (lines 86): infernal_vigil/erasures_edge#w3018
+- **constellations** ×1 (lines 86): infernal_vigil/erasures_edge#w2933
+- **spinal ridges** ×2 (lines 88, 92): infernal_vigil/erasures_edge#w16069, infernal_vigil/erasures_edge#w16069occ2
+- **Pyrocast's scales** ×1 (lines 88) [variant of Pyrocast’s scales]: infernal_vigil/erasures_edge#w16436occ9
+- **Vasthril corpses** ×1 (lines 88): infernal_vigil/erasures_edge#w16447occ14
+- **silver entrails** ×1 (lines 88): infernal_vigil/erasures_edge#w7438occ5
+- **The tawny dragon** ×4 (lines 88, 160, 204, 218): infernal_vigil/erasures_edge#w10occ44, infernal_vigil/erasures_edge#w10occ75, infernal_vigil/erasures_edge#w10occ104, infernal_vigil/erasures_edge#w10occ114
+- **solar prominences** ×1 (lines 88): infernal_vigil/erasures_edge#w3083
+- **squadrons of serpents** ×1 (lines 88): infernal_vigil/erasures_edge#w16472
+- **glass statues** ×1 (lines 88): infernal_vigil/erasures_edge#w1227occ2
+- **HUD** ×2 (lines 90, 148) [all caps]: infernal_vigil/erasures_edge#w16474, infernal_vigil/erasures_edge#w16474occ2
+- **jade dragon** ×2 (lines 92, 212): infernal_vigil/erasures_edge#w1384occ4, infernal_vigil/erasures_edge#w1384occ10
+- **origami dagger** ×1 (lines 92): infernal_vigil/erasures_edge#w15916
+- **death throes** ×1 (lines 92): infernal_vigil/erasures_edge#w2988
+- **dissonant chord** ×1 (lines 92): infernal_vigil/erasures_edge#w4596
+- **asteroids** ×2 (lines 92, 188): infernal_vigil/erasures_edge#w16479, infernal_vigil/erasures_edge#w16479occ2
+- **clay-fracture** ×1 (lines 94): infernal_vigil/erasures_edge#w4620occ10
+- **tripwires** ×1 (lines 94): infernal_vigil/erasures_edge#w16483
+- **silver serpents** ×1 (lines 94): infernal_vigil/erasures_edge#w7438occ6
+- **emerald mount** ×1 (lines 94): infernal_vigil/erasures_edge#w12340occ2
+- **Vasthril formation** ×1 (lines 94): infernal_vigil/erasures_edge#w16447occ18
+- **Pyrocast’s scales** ×1 (lines 96) [variant of Pyrocast's scales]: infernal_vigil/erasures_edge#w16436occ12
+- **Geralt’s palms** ×1 (lines 96): infernal_vigil/erasures_edge#w6822occ22
+- **taffy** ×1 (lines 96): infernal_vigil/erasures_edge#w16489
+- **moonlet** ×8 (lines 96, 98, 100, 102, 104, 120, 130, 134): infernal_vigil/erasures_edge#w16490, infernal_vigil/erasures_edge#w16490occ2, infernal_vigil/erasures_edge#w16490occ3, infernal_vigil/erasures_edge#w16490occ4, infernal_vigil/erasures_edge#w16490occ5, infernal_vigil/erasures_edge#w16490occ6 …
+- **glassy surface** ×1 (lines 98): infernal_vigil/erasures_edge#w10918
+- **Pyrocast’s crimson bulk** ×1 (lines 98): infernal_vigil/erasures_edge#w16436occ13
+- **jade serpent’s coiled elegance** ×1 (lines 98): infernal_vigil/erasures_edge#w1384occ5
+- **tawny beast’s sunfire mane** ×1 (lines 98): infernal_vigil/erasures_edge#w16433occ5
+- **sunfire mane** ×3 (lines 98, 204, 218): infernal_vigil/erasures_edge#w16493, infernal_vigil/erasures_edge#w16493occ2, infernal_vigil/erasures_edge#w16493occ3
+- **Dragonwayne Nebula** ×1 (lines 98) [capitalised mid-sentence]: infernal_vigil/erasures_edge#w13023
+- **Milky Way’s spiral arm** ×1 (lines 98): infernal_vigil/erasures_edge#w16495
+- **Geralt’s Applicator** ×1 (lines 102): infernal_vigil/erasures_edge#w6822occ24
+- **nebula** ×12 (lines 106, 122, 124, 134, 142, 150, 152, 162, 182, 198): infernal_vigil/erasures_edge#w4477, infernal_vigil/erasures_edge#w4477occ2, infernal_vigil/erasures_edge#w4477occ3, infernal_vigil/erasures_edge#w4477occ4, infernal_vigil/erasures_edge#w4477occ5, infernal_vigil/erasures_edge#w4477occ6 …
+- **Pyrocast's breath** ×1 (lines 108): infernal_vigil/erasures_edge#w16436occ14
+- **sulfur** ×1 (lines 108): infernal_vigil/erasures_edge#w14277
+- **jade scales** ×2 (lines 110, 142): infernal_vigil/erasures_edge#w1384occ6, infernal_vigil/erasures_edge#w1384occ8
+- **tawny fur** ×1 (lines 110): infernal_vigil/erasures_edge#w16433occ6
+- **Kyh's shadow-form** ×4 (lines 114, 162, 176, 220) [variant of Kyh’s shadow-form]: infernal_vigil/erasures_edge#w15603occ15, infernal_vigil/erasures_edge#w15603occ18, infernal_vigil/erasures_edge#w15603occ19, infernal_vigil/erasures_edge#w15603occ25
+- **old burns** ×1 (lines 118): infernal_vigil/erasures_edge#w2286occ4
+- **Spire's backlash** ×1 (lines 118): infernal_vigil/erasures_edge#w11128occ2
+- **photons** ×3 (lines 122, 150, 200): infernal_vigil/erasures_edge#w16508, infernal_vigil/erasures_edge#w16508occ2, infernal_vigil/erasures_edge#w16508occ3
+- **Queen's frequency** ×2 (lines 124, 196): infernal_vigil/erasures_edge#w2978occ9, infernal_vigil/erasures_edge#w2978occ11
+- **Pyrocast's laugh** ×1 (lines 128): infernal_vigil/erasures_edge#w16436occ17
+- **Pyrocast's wings** ×3 (lines 132, 138, 182): infernal_vigil/erasures_edge#w16436occ18, infernal_vigil/erasures_edge#w16436occ21, infernal_vigil/erasures_edge#w16436occ26
+- **galaxy** ×1 (lines 136): infernal_vigil/erasures_edge#w5508
+- **Crystal rain** ×1 (lines 138) [variant of crystal rain]: infernal_vigil/erasures_edge#w6504
+- **frozen oxygen** ×1 (lines 138): infernal_vigil/erasures_edge#w1921occ2
+- **Lichtenberg figures** ×1 (lines 140): infernal_vigil/erasures_edge#w16518
+- **solar mane** ×1 (lines 140): infernal_vigil/erasures_edge#w3083occ3
+- **void wind** ×1 (lines 146): infernal_vigil/erasures_edge#w1123occ9
+- **Kyh's form** ×2 (lines 150, 214): infernal_vigil/erasures_edge#w15603occ17, infernal_vigil/erasures_edge#w15603occ24
+- **nebula's heart** ×1 (lines 156): infernal_vigil/erasures_edge#w4477occ8
+- **maelstrom** ×3 (lines 156, 198, 204): infernal_vigil/erasures_edge#w5765, infernal_vigil/erasures_edge#w5765occ2, infernal_vigil/erasures_edge#w5765occ3
+- **walls** ×7 (lines 156, 162, 166, 174, 180, 182): infernal_vigil/erasures_edge#w1114, infernal_vigil/erasures_edge#w1114occ2, infernal_vigil/erasures_edge#w1114occ3, infernal_vigil/erasures_edge#w1114occ4, infernal_vigil/erasures_edge#w1114occ5, infernal_vigil/erasures_edge#w1114occ6 …
+- **dragon scales** ×1 (lines 156): infernal_vigil/erasures_edge#w9129occ31
+- **metallic sheen** ×1 (lines 156): infernal_vigil/erasures_edge#w7271
+- **alloy** ×1 (lines 156): infernal_vigil/erasures_edge#w4567
+- **titanic dragon's maw** ×1 (lines 156): infernal_vigil/erasures_edge#w14401
+- **material** ×1 (lines 158): infernal_vigil/erasures_edge#w2725
+- **Kulla's clay fingers** ×2 (lines 160, 226): infernal_vigil/erasures_edge#w16289occ13, infernal_vigil/erasures_edge#w16289occ18
+- **boots** ×1 (lines 160): infernal_vigil/erasures_edge#w11037
+- **clay flesh** ×1 (lines 172): infernal_vigil/erasures_edge#w4620occ15
+- **dragon scale** ×1 (lines 182): infernal_vigil/erasures_edge#w9129occ38
+- **luminous teeth** ×2 (lines 182, 202): infernal_vigil/erasures_edge#w4545occ4, infernal_vigil/erasures_edge#w4545occ5
+- **burnt paper** ×1 (lines 184): infernal_vigil/erasures_edge#w1385occ4
+- **crimson dragon's wingbeats** ×1 (lines 188): infernal_vigil/erasures_edge#w7797occ8
+- **geometric shards** ×1 (lines 188): infernal_vigil/erasures_edge#w1175
+- **Kyh's fingers** ×2 (lines 194, 232): infernal_vigil/erasures_edge#w15603occ21, infernal_vigil/erasures_edge#w15603occ26
+- **crystal rain** ×1 (lines 198) [variant of Crystal rain]: infernal_vigil/erasures_edge#w1113occ3
+- **fractal lightning** ×1 (lines 198): infernal_vigil/erasures_edge#w13006
+- **jagged planetary shards** ×1 (lines 198): infernal_vigil/erasures_edge#w11110occ7
+- **Kyh’s shadow-form** ×1 (lines 200) [variant of Kyh's shadow-form]: infernal_vigil/erasures_edge#w15603occ22
+- **Oreck’s growl** ×1 (lines 200): infernal_vigil/erasures_edge#w8879occ21
+- **nebula’s maw** ×1 (lines 202): infernal_vigil/erasures_edge#w4477occ14
+- **Pyrocast’s voice** ×1 (lines 204): infernal_vigil/erasures_edge#w16436occ28
+- **tectonic plates** ×1 (lines 204): infernal_vigil/erasures_edge#w431occ3
+- **lunar sanctuary** ×2 (lines 206, 210): infernal_vigil/erasures_edge#w16105occ11, infernal_vigil/erasures_edge#w16105occ13
+- **lunar kingdom's wards** ×1 (lines 208): infernal_vigil/erasures_edge#w16105occ12
+- **sky's invisible latticework** ×1 (lines 208): infernal_vigil/erasures_edge#w445occ15
+- **net** ×11 (lines 208, 212, 214, 216, 218, 220, 224, 230, 232): infernal_vigil/erasures_edge#w14173, infernal_vigil/erasures_edge#w14173occ2, infernal_vigil/erasures_edge#w14173occ3, infernal_vigil/erasures_edge#w14173occ4, infernal_vigil/erasures_edge#w14173occ5, infernal_vigil/erasures_edge#w14173occ6 …
+- **filament-thin strands** ×1 (lines 208): infernal_vigil/erasures_edge#w14110
+- **silvered force** ×1 (lines 208): infernal_vigil/erasures_edge#w16423occ2
+- **Dragon Mail's gyroscopes** ×1 (lines 208): infernal_vigil/erasures_edge#w4535occ11
+- **Stars** ×1 (lines 210): infernal_vigil/erasures_edge#w5928
+- **inertia** ×1 (lines 210): infernal_vigil/erasures_edge#w10678
+- **shadow-portal** ×1 (lines 212): infernal_vigil/erasures_edge#w799occ17
+- **filaments** ×3 (lines 212, 216, 224): infernal_vigil/erasures_edge#w10993, infernal_vigil/erasures_edge#w10993occ2, infernal_vigil/erasures_edge#w10993occ3
+- **the moon's surface** ×1 (lines 214) [variant of The moon's surface]: infernal_vigil/erasures_edge#w20occ278
+- **The net** ×4 (lines 216, 224, 232): infernal_vigil/erasures_edge#w10occ112, infernal_vigil/erasures_edge#w10occ113, infernal_vigil/erasures_edge#w10occ118, infernal_vigil/erasures_edge#w10occ121
+- **the lunar crust** ×1 (lines 216): infernal_vigil/erasures_edge#w20occ285
+- **the silvered strands** ×1 (lines 218): infernal_vigil/erasures_edge#w20occ288
+- **the net's resonance** ×1 (lines 218): infernal_vigil/erasures_edge#w20occ289
+- **the net's afterglow** ×1 (lines 220): infernal_vigil/erasures_edge#w20occ292
+- **the Queen's other traps** ×1 (lines 222): infernal_vigil/erasures_edge#w20occ294
+- **Pyrocast's muzzle** ×1 (lines 224): infernal_vigil/erasures_edge#w16436occ32
+- **The remaining dragons** ×1 (lines 226): infernal_vigil/erasures_edge#w10occ119
+- **Oreck's tail** ×1 (lines 228): infernal_vigil/erasures_edge#w8879occ23
+- **The moon's surface** ×1 (lines 230) [variant of the moon's surface]: infernal_vigil/erasures_edge#w10occ120
+- **the Lunar Sanctuary** ×1 (lines 230): infernal_vigil/erasures_edge#w20occ307
+- **the Queen's rhythm** ×1 (lines 230): infernal_vigil/erasures_edge#w20occ310
+- **voidshadow** ×1 (lines 232): infernal_vigil/erasures_edge#w16580
+
+## Not found in the cited line (kept for review)
+
+- L6: the viewing pane
+- L10: the Earth's oceans
+- L10: the planet
+- L12: Kyh's voice
+- L20: Kulla's knee
+- L28: the glyphs underfoot
+- L30: robes
+- L32: Kyh's fingers
+- L34: Kulla's palm
+- L36: Geralt's hand
+- L38: Oreck's tail
+- L48: kyxons
+- L48: crater-city
+- L48: fortress
+- L48: obsidian spires
+- L48: defensive arrays
+- L48: alley
+- L48: gloom
+- L48: slit
+- L48: reality
+- L58: wings
+- L58: labored breaths
+- L58: lunar dust
+- L58: molten gold
+- L58: dying stars
+- L58: wings
+- L60: regolith
+- L60: cobalt dragon
+- L60: jade serpent
+- L60: tawny beast
+- L60: crimson scales
+- L60: old wounds
+- L64: spacetime
+- L64: fractalized
+- L64: spacetime
+- L64: feathers
+- L64: compressed history
+- L70: feathers
+- L74: Queen's metronome
+- L78: Dragon Mail
+- L79: Oreck
+- L79: jade serpent mount
+- L79: claws
+- L79: starlight
+- L79: Vasthril
+- L80: Vaelthane
+- L80: Applicator
+- L80: dragon's wings
+- L80: Queen's metronome
+- L82: Vaelthane
+- L88: Dragon Mail
+- L89: Kyh's shadow-form
+- L89: HUD
+- L89: Vasthril
+- L90: Kyh's frequency
+- L92: Vaelthane
+- L92: Pyrocast's palms
+- L92: dragon's voice
+- L98: Kulla’s clay feet
+- L100: Geralt’s fingers
+- L100: Geralt’s chest
+- L100: Kyh’s edges
+- L100: Oreck’s claws
+- L104: Kulla’s palms
+- L108: Pyrocast's voice
+- L112: Geralt’s hands
+- L112: Geralt’s armor
+- L112: Spire’s backlash
+- L116: Kulla’s regolith
+- L118: Pyrocast's breath
+- L122: Oreck’s fangs
+- L126: Geralt’s blade
+- L132: Pyrocast's warning
+- L132: Geralt’s bones
+- L132: gravity
+- L132: moonlet
+- L132: nebula
+- L132: void wind
+- L134: Pyrocast's wings
+- L134: Pyrocast's scales
+- L134: Kyh’s shadow-form
+- L138: Geralt’s temple
+- L138: Kyh’s edges
+- L140: Dragon Mail
+- L144: Dragon Mail's joints
+- L144: gyroscopes
+- L144: Luminaire's signal
+- L154: nebula's heart
+- L154: starlight
+- L154: dragon scales
+- L154: metallic sheen
+- L154: alloy
+- L154: titanic dragon's maw
+- L154: teeth
+- L158: claws
+- L170: Vaelthane's spines
+- L172: Kulla's knees
+- L184: Kyh's shadow-body
+- L188: Vaelthane's spines
+- L190: Kulla's legs
+- L196: Vaelthane's roar
+- L196: fractal lightning
+- L196: teeth
+- L196: planetary shards
+- L200: Kulla's cracks
+- L212: Kyh's shadow-form
+- L214: Geralt's knees
+- L218: the sunfire mane
+- L224: Pyro'cast's spines
+- L234: Geralt's wrist

@@ -1,0 +1,591 @@
+---
+chapter_number: '071'
+chapter: forged_identity/cosmic_teachers_arrive
+index_kind: objects
+source: book_12_forged_identity/071_cosmic_teachers_arrive.md
+source_sha256: f35c527039bc9a32ffbfa60390231f4c82bc9a6e9d6f978e833773ccf55715f5
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · forged_identity/cosmic_teachers_arrive
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **the infinite expanse of the Akashic Records** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w20
+- **the confined reality of Echo Temple's underground chamber** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w20occ3
+- **reality** ×18 (lines 4, 14, 40, 46, 48, 52, 58, 76, 86, 92, 140, 142, 156, 192, 194, 200, 282): forged_identity/cosmic_teachers_arrive#w62, forged_identity/cosmic_teachers_arrive#w62occ2, forged_identity/cosmic_teachers_arrive#w62occ3, forged_identity/cosmic_teachers_arrive#w62occ4, forged_identity/cosmic_teachers_arrive#w62occ5, forged_identity/cosmic_teachers_arrive#w62occ6 …
+- **Echo Temple** ×3 (lines 4, 172, 260) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w9131, forged_identity/cosmic_teachers_arrive#w9131occ3, forged_identity/cosmic_teachers_arrive#w9131occ4
+- **chamber** ×15 (lines 4, 6, 16, 26, 38, 42, 50, 56, 68, 88, 94, 158, 192, 264, 282): forged_identity/cosmic_teachers_arrive#w2662, forged_identity/cosmic_teachers_arrive#w2662occ2, forged_identity/cosmic_teachers_arrive#w2662occ3, forged_identity/cosmic_teachers_arrive#w2662occ4, forged_identity/cosmic_teachers_arrive#w2662occ5, forged_identity/cosmic_teachers_arrive#w2662occ6 …
+- **stellar space** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w3071
+- **a mortal heartbeat** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w27
+- **consciousness** ×82 (lines 4, 6, 10, 12, 14, 16, 18, 20, 24, 30, 34, 40, 44, 48, 50, 56, 58, 66, 68, 74, 76, 78, 80, 82, 86, 88, 96, 102, 112, 116, 118, 120, 122, 124, 126, 128, 130, 132, 136, 138, 144, 146, 150, 152, 154, 156, 158, 160, 164, 166, 180, 182, 192, 194, 196, 198, 202, 206, 208, 210, 216, 224, 228, 230, 232, 234, 238, 242, 250, 254, 256, 264, 278, 282): forged_identity/cosmic_teachers_arrive#w30, forged_identity/cosmic_teachers_arrive#w30occ2, forged_identity/cosmic_teachers_arrive#w30occ3, forged_identity/cosmic_teachers_arrive#w30occ4, forged_identity/cosmic_teachers_arrive#w30occ5, forged_identity/cosmic_teachers_arrive#w30occ6 …
+- **cosmic understanding** ×4 (lines 4, 10, 20, 278): forged_identity/cosmic_teachers_arrive#w58occ2, forged_identity/cosmic_teachers_arrive#w58occ6, forged_identity/cosmic_teachers_arrive#w58occ10, forged_identity/cosmic_teachers_arrive#w58occ126
+- **understanding** ×55 (lines 4, 6, 10, 16, 18, 20, 26, 30, 34, 40, 48, 54, 58, 62, 72, 74, 78, 84, 86, 88, 90, 94, 100, 104, 108, 110, 116, 118, 130, 136, 138, 142, 154, 160, 168, 196, 202, 206, 214, 216, 218, 222, 232, 236, 240, 250, 260, 264, 274, 276, 278): forged_identity/cosmic_teachers_arrive#w638, forged_identity/cosmic_teachers_arrive#w638occ2, forged_identity/cosmic_teachers_arrive#w638occ3, forged_identity/cosmic_teachers_arrive#w638occ4, forged_identity/cosmic_teachers_arrive#w638occ5, forged_identity/cosmic_teachers_arrive#w638occ6 …
+- **galactic awareness** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w3018
+- **awareness** ×32 (lines 4, 6, 8, 10, 14, 20, 22, 30, 42, 44, 54, 82, 84, 86, 96, 100, 110, 122, 130, 140, 150, 154, 156, 196, 204, 212, 214, 228, 232, 234, 250): forged_identity/cosmic_teachers_arrive#w83, forged_identity/cosmic_teachers_arrive#w83occ2, forged_identity/cosmic_teachers_arrive#w83occ3, forged_identity/cosmic_teachers_arrive#w83occ4, forged_identity/cosmic_teachers_arrive#w83occ5, forged_identity/cosmic_teachers_arrive#w83occ6 …
+- **limitations** ×18 (lines 4, 8, 10, 14, 52, 78, 80, 128, 144, 152, 182, 192, 196, 224, 226, 230, 250, 282): forged_identity/cosmic_teachers_arrive#w6003, forged_identity/cosmic_teachers_arrive#w6003occ2, forged_identity/cosmic_teachers_arrive#w6003occ3, forged_identity/cosmic_teachers_arrive#w6003occ4, forged_identity/cosmic_teachers_arrive#w6003occ5, forged_identity/cosmic_teachers_arrive#w6003occ6 …
+- **flesh and stone** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w790
+- **stone** ×6 (lines 4, 6, 68, 132, 192, 198) [?]: forged_identity/cosmic_teachers_arrive#w340, forged_identity/cosmic_teachers_arrive#w340occ2, forged_identity/cosmic_teachers_arrive#w340occ4, forged_identity/cosmic_teachers_arrive#w340occ5, forged_identity/cosmic_teachers_arrive#w340occ6, forged_identity/cosmic_teachers_arrive#w340occ8
+- **space-time** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w190occ2
+- **interconnected networks** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w2799
+- **knowledge** ×10 (lines 4, 6, 10, 16, 18, 24, 26, 42, 146) [variant of Knowledge]: forged_identity/cosmic_teachers_arrive#w270, forged_identity/cosmic_teachers_arrive#w270occ2, forged_identity/cosmic_teachers_arrive#w270occ3, forged_identity/cosmic_teachers_arrive#w270occ4, forged_identity/cosmic_teachers_arrive#w270occ5, forged_identity/cosmic_teachers_arrive#w270occ6 …
+- **every possible reality** ×1 (lines 4): forged_identity/cosmic_teachers_arrive#w1116
+- **the stone floor of the ancient chamber** ×1 (lines 6): forged_identity/cosmic_teachers_arrive#w20occ9
+- **ancient chamber** ×2 (lines 6, 50): forged_identity/cosmic_teachers_arrive#w821, forged_identity/cosmic_teachers_arrive#w821occ5
+- **the sphere** ×5 (lines 6, 18, 100, 172): forged_identity/cosmic_teachers_arrive#w20occ11, forged_identity/cosmic_teachers_arrive#w20occ12, forged_identity/cosmic_teachers_arrive#w20occ29, forged_identity/cosmic_teachers_arrive#w20occ129, forged_identity/cosmic_teachers_arrive#w20occ182
+- **sphere** ×6 (lines 6, 12, 18, 100, 172): forged_identity/cosmic_teachers_arrive#w8647, forged_identity/cosmic_teachers_arrive#w8647occ2, forged_identity/cosmic_teachers_arrive#w8647occ3, forged_identity/cosmic_teachers_arrive#w8647occ4, forged_identity/cosmic_teachers_arrive#w8647occ5, forged_identity/cosmic_teachers_arrive#w8647occ6
+- **hands** ×5 (lines 6, 20, 192, 230, 238): forged_identity/cosmic_teachers_arrive#w570, forged_identity/cosmic_teachers_arrive#w570occ2, forged_identity/cosmic_teachers_arrive#w570occ3, forged_identity/cosmic_teachers_arrive#w570occ4, forged_identity/cosmic_teachers_arrive#w570occ5
+- **light** ×3 (lines 6, 20, 22): forged_identity/cosmic_teachers_arrive#w1136, forged_identity/cosmic_teachers_arrive#w1136occ2, forged_identity/cosmic_teachers_arrive#w1136occ3
+- **control** ×6 (lines 6, 136, 168, 186, 214, 236): forged_identity/cosmic_teachers_arrive#w687, forged_identity/cosmic_teachers_arrive#w687occ2, forged_identity/cosmic_teachers_arrive#w687occ3, forged_identity/cosmic_teachers_arrive#w687occ4, forged_identity/cosmic_teachers_arrive#w687occ5, forged_identity/cosmic_teachers_arrive#w687occ6
+- **cosmic knowledge** ×1 (lines 6): forged_identity/cosmic_teachers_arrive#w58occ3
+- **mind** ×6 (lines 6, 18, 48, 82, 160, 268): forged_identity/cosmic_teachers_arrive#w1750, forged_identity/cosmic_teachers_arrive#w1750occ2, forged_identity/cosmic_teachers_arrive#w1750occ3, forged_identity/cosmic_teachers_arrive#w1750occ4, forged_identity/cosmic_teachers_arrive#w1750occ5, forged_identity/cosmic_teachers_arrive#w1750occ6
+- **the immediate challenges facing Earth** ×1 (lines 6): forged_identity/cosmic_teachers_arrive#w20occ13
+- **challenges** ×26 (lines 6, 14, 16, 40, 56, 66, 72, 78, 84, 90, 116, 120, 142, 148, 160, 162, 164, 166, 174, 204, 236, 240, 258, 262, 264, 270): forged_identity/cosmic_teachers_arrive#w6193, forged_identity/cosmic_teachers_arrive#w6193occ2, forged_identity/cosmic_teachers_arrive#w6193occ3, forged_identity/cosmic_teachers_arrive#w6193occ4, forged_identity/cosmic_teachers_arrive#w6193occ5, forged_identity/cosmic_teachers_arrive#w6193occ6 …
+- **galactic cycles** ×2 (lines 6, 98): forged_identity/cosmic_teachers_arrive#w3018occ2, forged_identity/cosmic_teachers_arrive#w3018occ12
+- **cosmic forces** ×21 (lines 6, 32, 36, 44, 48, 56, 68, 74, 78, 94, 104, 124, 126, 146, 148, 168, 188, 210, 222, 248, 260): forged_identity/cosmic_teachers_arrive#w58occ4, forged_identity/cosmic_teachers_arrive#w58occ14, forged_identity/cosmic_teachers_arrive#w58occ15, forged_identity/cosmic_teachers_arrive#w58occ20, forged_identity/cosmic_teachers_arrive#w58occ21, forged_identity/cosmic_teachers_arrive#w58occ24 …
+- **forces** ×46 (lines 6, 12, 16, 28, 30, 32, 36, 38, 40, 44, 46, 48, 52, 56, 68, 70, 74, 76, 78, 94, 100, 104, 124, 126, 128, 134, 138, 140, 146, 148, 168, 188, 194, 200, 208, 210, 222, 224, 226, 246, 248, 260, 278): forged_identity/cosmic_teachers_arrive#w476, forged_identity/cosmic_teachers_arrive#w476occ2, forged_identity/cosmic_teachers_arrive#w476occ3, forged_identity/cosmic_teachers_arrive#w476occ4, forged_identity/cosmic_teachers_arrive#w476occ5, forged_identity/cosmic_teachers_arrive#w476occ6 …
+- **star systems** ×4 (lines 6, 66, 90, 124): forged_identity/cosmic_teachers_arrive#w3013, forged_identity/cosmic_teachers_arrive#w3013occ2, forged_identity/cosmic_teachers_arrive#w3013occ3, forged_identity/cosmic_teachers_arrive#w3013occ4
+- **civilizational memory** ×1 (lines 6): forged_identity/cosmic_teachers_arrive#w6343
+- **memory** ×3 (lines 6, 134, 238): forged_identity/cosmic_teachers_arrive#w768, forged_identity/cosmic_teachers_arrive#w768occ2, forged_identity/cosmic_teachers_arrive#w768occ3
+- **normal dimensional limitations** ×4 (lines 8, 52, 80, 128): forged_identity/cosmic_teachers_arrive#w5638occ2, forged_identity/cosmic_teachers_arrive#w5638occ13, forged_identity/cosmic_teachers_arrive#w5638occ17, forged_identity/cosmic_teachers_arrive#w5638occ26
+- **dimensional limitations** ×5 (lines 8, 14, 52, 80, 128): forged_identity/cosmic_teachers_arrive#w95, forged_identity/cosmic_teachers_arrive#w95occ2, forged_identity/cosmic_teachers_arrive#w95occ3, forged_identity/cosmic_teachers_arrive#w95occ4, forged_identity/cosmic_teachers_arrive#w95occ5
+- **ocean-depth awareness** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w1255
+- **a teacup** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w27occ3
+- **thought** ×6 (lines 8, 46, 48, 194, 210): forged_identity/cosmic_teachers_arrive#w23, forged_identity/cosmic_teachers_arrive#w23occ2, forged_identity/cosmic_teachers_arrive#w23occ3, forged_identity/cosmic_teachers_arrive#w23occ4, forged_identity/cosmic_teachers_arrive#w23occ5, forged_identity/cosmic_teachers_arrive#w23occ6
+- **atmospheric composition** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w3117
+- **pressure** ×2 (lines 8, 246): forged_identity/cosmic_teachers_arrive#w527, forged_identity/cosmic_teachers_arrive#w527occ2
+- **geological processes** ×2 (lines 8, 68): forged_identity/cosmic_teachers_arrive#w475, forged_identity/cosmic_teachers_arrive#w475occ5
+- **millions of years** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w17460
+- **rhythms** ×4 (lines 8, 60, 128, 158): forged_identity/cosmic_teachers_arrive#w2096, forged_identity/cosmic_teachers_arrive#w2096occ2, forged_identity/cosmic_teachers_arrive#w2096occ3, forged_identity/cosmic_teachers_arrive#w2096occ4
+- **cosmic cycles** ×5 (lines 8, 26, 40, 60, 128): forged_identity/cosmic_teachers_arrive#w58occ5, forged_identity/cosmic_teachers_arrive#w58occ12, forged_identity/cosmic_teachers_arrive#w58occ18, forged_identity/cosmic_teachers_arrive#w58occ25, forged_identity/cosmic_teachers_arrive#w58occ55
+- **galactic rotations** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w3018occ3
+- **seasonal transitions** ×1 (lines 8): forged_identity/cosmic_teachers_arrive#w2914
+- **enhanced perception** ×1 (lines 10): forged_identity/cosmic_teachers_arrive#w3189
+- **perception** ×7 (lines 10, 14, 18, 86, 148, 152, 208): forged_identity/cosmic_teachers_arrive#w3112, forged_identity/cosmic_teachers_arrive#w3112occ2, forged_identity/cosmic_teachers_arrive#w3112occ3, forged_identity/cosmic_teachers_arrive#w3112occ4, forged_identity/cosmic_teachers_arrive#w3112occ5, forged_identity/cosmic_teachers_arrive#w3112occ6 …
+- **Isla's voice** ×1 (lines 10): forged_identity/cosmic_teachers_arrive#w17249
+- **voice** ×22 (lines 10, 12, 28, 38, 60, 64, 70, 76, 80, 96, 106, 128, 132, 146, 164, 188, 202, 218, 240, 246, 252, 280): forged_identity/cosmic_teachers_arrive#w1472, forged_identity/cosmic_teachers_arrive#w1472occ2, forged_identity/cosmic_teachers_arrive#w1472occ3, forged_identity/cosmic_teachers_arrive#w1472occ4, forged_identity/cosmic_teachers_arrive#w1472occ5, forged_identity/cosmic_teachers_arrive#w1472occ6 …
+- **normal world of sound and sensation** ×1 (lines 10): forged_identity/cosmic_teachers_arrive#w5638occ3
+- **sources** ×2 (lines 10, 136): forged_identity/cosmic_teachers_arrive#w2077, forged_identity/cosmic_teachers_arrive#w2077occ2
+- **principles** ×35 (lines 10, 18, 28, 34, 36, 40, 48, 52, 58, 74, 76, 78, 80, 92, 98, 108, 120, 136, 138, 148, 160, 168, 184, 190, 192, 194, 202, 218, 220, 222, 226, 232, 252, 276): forged_identity/cosmic_teachers_arrive#w3863, forged_identity/cosmic_teachers_arrive#w3863occ2, forged_identity/cosmic_teachers_arrive#w3863occ3, forged_identity/cosmic_teachers_arrive#w3863occ4, forged_identity/cosmic_teachers_arrive#w3863occ5, forged_identity/cosmic_teachers_arrive#w3863occ6 …
+- **normal sensory limitations** ×2 (lines 10, 152): forged_identity/cosmic_teachers_arrive#w5638occ4, forged_identity/cosmic_teachers_arrive#w5638occ32
+- **sensory limitations** ×2 (lines 10, 152): forged_identity/cosmic_teachers_arrive#w1038, forged_identity/cosmic_teachers_arrive#w1038occ3
+- **the crystal sphere** ×1 (lines 12): forged_identity/cosmic_teachers_arrive#w20occ21
+- **normal time** ×1 (lines 14): forged_identity/cosmic_teachers_arrive#w5638occ5
+- **eons** ×5 (lines 14, 64, 112, 140, 198): forged_identity/cosmic_teachers_arrive#w3137, forged_identity/cosmic_teachers_arrive#w3137occ2, forged_identity/cosmic_teachers_arrive#w3137occ3, forged_identity/cosmic_teachers_arrive#w3137occ4, forged_identity/cosmic_teachers_arrive#w3137occ5
+- **cosmic experience** ×1 (lines 14): forged_identity/cosmic_teachers_arrive#w58occ7
+- **experience** ×14 (lines 14, 18, 32, 96, 108, 112, 140, 148, 184, 222, 240, 242, 252, 254): forged_identity/cosmic_teachers_arrive#w769, forged_identity/cosmic_teachers_arrive#w769occ2, forged_identity/cosmic_teachers_arrive#w769occ3, forged_identity/cosmic_teachers_arrive#w769occ4, forged_identity/cosmic_teachers_arrive#w769occ5, forged_identity/cosmic_teachers_arrive#w769occ6 …
+- **enhanced awareness** ×5 (lines 14, 44, 140, 156, 250): forged_identity/cosmic_teachers_arrive#w3189occ2, forged_identity/cosmic_teachers_arrive#w3189occ5, forged_identity/cosmic_teachers_arrive#w3189occ16, forged_identity/cosmic_teachers_arrive#w3189occ17, forged_identity/cosmic_teachers_arrive#w3189occ22
+- **normal temporal perception** ×1 (lines 14): forged_identity/cosmic_teachers_arrive#w5638occ6
+- **cosmic consciousness** ×5 (lines 14, 156, 192, 250, 282): forged_identity/cosmic_teachers_arrive#w58occ8, forged_identity/cosmic_teachers_arrive#w58occ65, forged_identity/cosmic_teachers_arrive#w58occ84, forged_identity/cosmic_teachers_arrive#w58occ114, forged_identity/cosmic_teachers_arrive#w58occ128
+- **normal reality** ×3 (lines 14, 52, 92): forged_identity/cosmic_teachers_arrive#w5638occ7, forged_identity/cosmic_teachers_arrive#w5638occ14, forged_identity/cosmic_teachers_arrive#w5638occ22
+- **words** ×17 (lines 16, 42, 44, 46, 48, 70, 86, 122, 132, 134, 140, 200, 202, 210, 212, 254, 258): forged_identity/cosmic_teachers_arrive#w1130, forged_identity/cosmic_teachers_arrive#w1130occ2, forged_identity/cosmic_teachers_arrive#w1130occ3, forged_identity/cosmic_teachers_arrive#w1130occ4, forged_identity/cosmic_teachers_arrive#w1130occ5, forged_identity/cosmic_teachers_arrive#w1130occ6 …
+- **transformation** ×15 (lines 16, 24, 56, 62, 78, 194, 212, 226, 232, 234, 236, 240, 242, 248): forged_identity/cosmic_teachers_arrive#w335, forged_identity/cosmic_teachers_arrive#w335occ2, forged_identity/cosmic_teachers_arrive#w335occ3, forged_identity/cosmic_teachers_arrive#w335occ4, forged_identity/cosmic_teachers_arrive#w335occ5, forged_identity/cosmic_teachers_arrive#w335occ6 …
+- **relationships** ×10 (lines 16, 40, 48, 72, 102, 124, 166, 178, 200, 250): forged_identity/cosmic_teachers_arrive#w707, forged_identity/cosmic_teachers_arrive#w707occ2, forged_identity/cosmic_teachers_arrive#w707occ3, forged_identity/cosmic_teachers_arrive#w707occ4, forged_identity/cosmic_teachers_arrive#w707occ5, forged_identity/cosmic_teachers_arrive#w707occ6 …
+- **scales** ×14 (lines 16, 40, 60, 72, 90, 102, 114, 124, 158, 166, 204, 226, 264): forged_identity/cosmic_teachers_arrive#w3225, forged_identity/cosmic_teachers_arrive#w3225occ2, forged_identity/cosmic_teachers_arrive#w3225occ3, forged_identity/cosmic_teachers_arrive#w3225occ4, forged_identity/cosmic_teachers_arrive#w3225occ5, forged_identity/cosmic_teachers_arrive#w3225occ6 …
+- **emotional connections** ×4 (lines 16, 84, 232, 254): forged_identity/cosmic_teachers_arrive#w1043, forged_identity/cosmic_teachers_arrive#w1043occ2, forged_identity/cosmic_teachers_arrive#w1043occ4, forged_identity/cosmic_teachers_arrive#w1043occ5
+- **welfare** ×22 (lines 16, 62, 82, 84, 90, 102, 114, 118, 122, 154, 156, 162, 170, 180, 198, 244, 258, 260, 270, 278, 282): forged_identity/cosmic_teachers_arrive#w17515, forged_identity/cosmic_teachers_arrive#w17515occ2, forged_identity/cosmic_teachers_arrive#w17515occ3, forged_identity/cosmic_teachers_arrive#w17515occ4, forged_identity/cosmic_teachers_arrive#w17515occ5, forged_identity/cosmic_teachers_arrive#w17515occ6 …
+- **presence** ×12 (lines 18, 44, 50, 58, 68, 74, 86, 140, 144, 158, 160, 196): forged_identity/cosmic_teachers_arrive#w863, forged_identity/cosmic_teachers_arrive#w863occ2, forged_identity/cosmic_teachers_arrive#w863occ3, forged_identity/cosmic_teachers_arrive#w863occ4, forged_identity/cosmic_teachers_arrive#w863occ5, forged_identity/cosmic_teachers_arrive#w863occ6 …
+- **interface** ×17 (lines 18, 24, 30, 36, 44, 48, 58, 80, 86, 144, 146, 152, 194, 196, 200, 204): forged_identity/cosmic_teachers_arrive#w3206, forged_identity/cosmic_teachers_arrive#w3206occ2, forged_identity/cosmic_teachers_arrive#w3206occ3, forged_identity/cosmic_teachers_arrive#w3206occ4, forged_identity/cosmic_teachers_arrive#w3206occ5, forged_identity/cosmic_teachers_arrive#w3206occ6 …
+- **capabilities** ×42 (lines 18, 22, 30, 42, 50, 62, 64, 72, 82, 84, 90, 108, 114, 118, 124, 128, 130, 142, 148, 154, 158, 162, 166, 178, 196, 206, 208, 212, 214, 220, 224, 226, 228, 230, 232, 234, 236, 242, 254, 256, 262): forged_identity/cosmic_teachers_arrive#w1740, forged_identity/cosmic_teachers_arrive#w1740occ2, forged_identity/cosmic_teachers_arrive#w1740occ3, forged_identity/cosmic_teachers_arrive#w1740occ4, forged_identity/cosmic_teachers_arrive#w1740occ5, forged_identity/cosmic_teachers_arrive#w1740occ6 …
+- **essential humanity** ×4 (lines 18, 84, 92, 270): forged_identity/cosmic_teachers_arrive#w6202occ2, forged_identity/cosmic_teachers_arrive#w6202occ6, forged_identity/cosmic_teachers_arrive#w6202occ7, forged_identity/cosmic_teachers_arrive#w6202occ13
+- **humanity** ×4 (lines 18, 84, 92, 270): forged_identity/cosmic_teachers_arrive#w7416, forged_identity/cosmic_teachers_arrive#w7416occ2, forged_identity/cosmic_teachers_arrive#w7416occ3, forged_identity/cosmic_teachers_arrive#w7416occ4
+- **commitment** ×9 (lines 18, 84, 92, 118, 124, 162, 164, 266, 270): forged_identity/cosmic_teachers_arrive#w6507, forged_identity/cosmic_teachers_arrive#w6507occ2, forged_identity/cosmic_teachers_arrive#w6507occ3, forged_identity/cosmic_teachers_arrive#w6507occ4, forged_identity/cosmic_teachers_arrive#w6507occ5, forged_identity/cosmic_teachers_arrive#w6507occ6 …
+- **purposes** ×22 (lines 18, 26, 56, 62, 82, 88, 90, 92, 94, 102, 114, 118, 124, 130, 154, 156, 162, 198, 260, 266, 270, 282): forged_identity/cosmic_teachers_arrive#w1193, forged_identity/cosmic_teachers_arrive#w1193occ2, forged_identity/cosmic_teachers_arrive#w1193occ3, forged_identity/cosmic_teachers_arrive#w1193occ4, forged_identity/cosmic_teachers_arrive#w1193occ5, forged_identity/cosmic_teachers_arrive#w1193occ6 …
+- **cosmic principles** ×3 (lines 18, 76, 202) [?]: forged_identity/cosmic_teachers_arrive#w58occ9, forged_identity/cosmic_teachers_arrive#w58occ32, forged_identity/cosmic_teachers_arrive#w58occ91
+- **The crystalline artifact** ×1 (lines 20): forged_identity/cosmic_teachers_arrive#w10occ7
+- **heartbeat and breathing** ×1 (lines 20): forged_identity/cosmic_teachers_arrive#w1450occ3
+- **integration** ×13 (lines 20, 22, 26, 30, 78, 122, 128, 130, 154, 166, 242, 254, 282): forged_identity/cosmic_teachers_arrive#w1817, forged_identity/cosmic_teachers_arrive#w1817occ2, forged_identity/cosmic_teachers_arrive#w1817occ3, forged_identity/cosmic_teachers_arrive#w1817occ4, forged_identity/cosmic_teachers_arrive#w1817occ5, forged_identity/cosmic_teachers_arrive#w1817occ6 …
+- **form** ×12 (lines 20, 54, 58, 68, 126, 180, 228, 230, 236): forged_identity/cosmic_teachers_arrive#w25, forged_identity/cosmic_teachers_arrive#w25occ2, forged_identity/cosmic_teachers_arrive#w25occ3, forged_identity/cosmic_teachers_arrive#w25occ4, forged_identity/cosmic_teachers_arrive#w25occ5, forged_identity/cosmic_teachers_arrive#w25occ6 …
+- **enhanced capabilities** ×7 (lines 22, 50, 84, 90, 114, 118, 206): forged_identity/cosmic_teachers_arrive#w3189occ3, forged_identity/cosmic_teachers_arrive#w3189occ6, forged_identity/cosmic_teachers_arrive#w3189occ10, forged_identity/cosmic_teachers_arrive#w3189occ11, forged_identity/cosmic_teachers_arrive#w3189occ13, forged_identity/cosmic_teachers_arrive#w3189occ14 …
+- **wisdom** ×14 (lines 22, 90, 104, 114, 122, 142, 146, 160, 164, 166, 236, 274, 276, 278): forged_identity/cosmic_teachers_arrive#w3432, forged_identity/cosmic_teachers_arrive#w3432occ2, forged_identity/cosmic_teachers_arrive#w3432occ3, forged_identity/cosmic_teachers_arrive#w3432occ4, forged_identity/cosmic_teachers_arrive#w3432occ5, forged_identity/cosmic_teachers_arrive#w3432occ6 …
+- **earth** ×9 (lines 22, 24, 38, 122, 134, 152, 272, 280) [also a Codex name: location Earth]: forged_identity/cosmic_teachers_arrive#w1717, forged_identity/cosmic_teachers_arrive#w1717occ2, forged_identity/cosmic_teachers_arrive#w1717occ4, forged_identity/cosmic_teachers_arrive#w1717occ6, forged_identity/cosmic_teachers_arrive#w1717occ7, forged_identity/cosmic_teachers_arrive#w1717occ9 …
+- **ruins** ×2 (lines 22, 172): forged_identity/cosmic_teachers_arrive#w1110, forged_identity/cosmic_teachers_arrive#w1110occ2
+- **planetary consciousness** ×7 (lines 24, 34, 44, 68, 132, 136, 196): forged_identity/cosmic_teachers_arrive#w103, forged_identity/cosmic_teachers_arrive#w103occ6, forged_identity/cosmic_teachers_arrive#w103occ8, forged_identity/cosmic_teachers_arrive#w103occ11, forged_identity/cosmic_teachers_arrive#w103occ14, forged_identity/cosmic_teachers_arrive#w103occ15 …
+- **threats** ×3 (lines 24, 34, 92): forged_identity/cosmic_teachers_arrive#w3359, forged_identity/cosmic_teachers_arrive#w3359occ2, forged_identity/cosmic_teachers_arrive#w3359occ3
+- **power** ×17 (lines 24, 28, 30, 44, 50, 84, 88, 112, 116, 128, 152, 160, 202, 206, 212, 238, 240) [variant of Power]: forged_identity/cosmic_teachers_arrive#w2566, forged_identity/cosmic_teachers_arrive#w2566occ2, forged_identity/cosmic_teachers_arrive#w2566occ3, forged_identity/cosmic_teachers_arrive#w2566occ4, forged_identity/cosmic_teachers_arrive#w2566occ5, forged_identity/cosmic_teachers_arrive#w2566occ7 …
+- **stone and soil** ×1 (lines 24): forged_identity/cosmic_teachers_arrive#w340occ3
+- **soil** ×2 (lines 24, 132): forged_identity/cosmic_teachers_arrive#w1254, forged_identity/cosmic_teachers_arrive#w1254occ2
+- **geological knowledge** ×1 (lines 24): forged_identity/cosmic_teachers_arrive#w475occ3
+- **millions of years of planetary development** ×1 (lines 24): forged_identity/cosmic_teachers_arrive#w17460occ2
+- **development** ×62 (lines 24, 30, 42, 54, 56, 62, 66, 68, 72, 78, 88, 90, 92, 96, 98, 110, 112, 116, 118, 122, 124, 134, 136, 154, 156, 160, 162, 164, 166, 170, 172, 174, 176, 178, 180, 198, 204, 206, 212, 216, 218, 220, 242, 244, 250, 252, 254, 256, 258, 262, 264, 268, 270, 272, 274, 276, 278, 280, 282): forged_identity/cosmic_teachers_arrive#w2794, forged_identity/cosmic_teachers_arrive#w2794occ2, forged_identity/cosmic_teachers_arrive#w2794occ3, forged_identity/cosmic_teachers_arrive#w2794occ4, forged_identity/cosmic_teachers_arrive#w2794occ5, forged_identity/cosmic_teachers_arrive#w2794occ6 …
+- **continental networks** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w217
+- **physical channels** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w192occ5
+- **consciousness networks** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w30occ10
+- **ancient water channels** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w821occ2
+- **geometric patterns** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w1175
+- **patterns** ×7 (lines 26, 60, 80, 146, 180, 200, 230): forged_identity/cosmic_teachers_arrive#w97, forged_identity/cosmic_teachers_arrive#w97occ2, forged_identity/cosmic_teachers_arrive#w97occ3, forged_identity/cosmic_teachers_arrive#w97occ4, forged_identity/cosmic_teachers_arrive#w97occ5, forged_identity/cosmic_teachers_arrive#w97occ6 …
+- **bedrock** ×2 (lines 26, 70): forged_identity/cosmic_teachers_arrive#w350, forged_identity/cosmic_teachers_arrive#w350occ2
+- **natural cave systems** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w1888
+- **artificial construction** ×1 (lines 26): forged_identity/cosmic_teachers_arrive#w3780
+- **systematic preparation** ×7 (lines 26, 62, 108, 182, 198, 210, 228) [?]: forged_identity/cosmic_teachers_arrive#w4474, forged_identity/cosmic_teachers_arrive#w4474occ6, forged_identity/cosmic_teachers_arrive#w4474occ12, forged_identity/cosmic_teachers_arrive#w4474occ20, forged_identity/cosmic_teachers_arrive#w4474occ21, forged_identity/cosmic_teachers_arrive#w4474occ24 …
+- **preparation** ×16 (lines 26, 38, 40, 48, 56, 62, 64, 66, 96, 108, 166, 182, 198, 210, 228, 276): forged_identity/cosmic_teachers_arrive#w1576, forged_identity/cosmic_teachers_arrive#w1576occ2, forged_identity/cosmic_teachers_arrive#w1576occ3, forged_identity/cosmic_teachers_arrive#w1576occ4, forged_identity/cosmic_teachers_arrive#w1576occ5, forged_identity/cosmic_teachers_arrive#w1576occ6 …
+- **galactic** ×19 (lines 26, 36, 40, 54, 56, 66, 78, 88, 114, 122, 126, 148, 154, 160, 192, 204, 244, 262, 270): forged_identity/cosmic_teachers_arrive#w3018occ4, forged_identity/cosmic_teachers_arrive#w3018occ5, forged_identity/cosmic_teachers_arrive#w3018occ6, forged_identity/cosmic_teachers_arrive#w3018occ7, forged_identity/cosmic_teachers_arrive#w3018occ8, forged_identity/cosmic_teachers_arrive#w3018occ9 …
+- **fundamental forces** ×5 (lines 28, 46, 48, 194, 200) [?]: forged_identity/cosmic_teachers_arrive#w755, forged_identity/cosmic_teachers_arrive#w755occ3, forged_identity/cosmic_teachers_arrive#w755occ4, forged_identity/cosmic_teachers_arrive#w755occ8, forged_identity/cosmic_teachers_arrive#w755occ9
+- **earth magic** ×7 (lines 30, 136, 158, 196, 198, 276, 282): forged_identity/cosmic_teachers_arrive#w1717occ3, forged_identity/cosmic_teachers_arrive#w1717occ8, forged_identity/cosmic_teachers_arrive#w1717occ10, forged_identity/cosmic_teachers_arrive#w1717occ11, forged_identity/cosmic_teachers_arrive#w1717occ12, forged_identity/cosmic_teachers_arrive#w1717occ14 …
+- **cosmic scope** ×1 (lines 30): forged_identity/cosmic_teachers_arrive#w58occ13
+- **beings** ×6 (lines 30, 40, 84, 90, 180, 234): forged_identity/cosmic_teachers_arrive#w325, forged_identity/cosmic_teachers_arrive#w325occ2, forged_identity/cosmic_teachers_arrive#w325occ3, forged_identity/cosmic_teachers_arrive#w325occ4, forged_identity/cosmic_teachers_arrive#w325occ5, forged_identity/cosmic_teachers_arrive#w325occ6
+- **planetary and stellar forces** ×1 (lines 30): forged_identity/cosmic_teachers_arrive#w103occ4
+- **stellar forces** ×2 (lines 30, 138): forged_identity/cosmic_teachers_arrive#w3071occ2, forged_identity/cosmic_teachers_arrive#w3071occ6
+- **Captain Ulric** ×2 (lines 32, 92): forged_identity/cosmic_teachers_arrive#w11015, forged_identity/cosmic_teachers_arrive#w11015occ2
+- **training** ×34 (lines 32, 72, 78, 82, 92, 96, 118, 122, 128, 130, 136, 158, 162, 164, 170, 176, 178, 180, 182, 184, 186, 192, 196, 204, 206, 220, 240, 242, 244, 254, 262, 264, 282, 284): forged_identity/cosmic_teachers_arrive#w3387, forged_identity/cosmic_teachers_arrive#w3387occ2, forged_identity/cosmic_teachers_arrive#w3387occ3, forged_identity/cosmic_teachers_arrive#w3387occ4, forged_identity/cosmic_teachers_arrive#w3387occ5, forged_identity/cosmic_teachers_arrive#w3387occ6 …
+- **Echo Temple's underground chambers** ×1 (lines 32): forged_identity/cosmic_teachers_arrive#w9131occ2
+- **chambers** ×2 (lines 32, 260): forged_identity/cosmic_teachers_arrive#w2656, forged_identity/cosmic_teachers_arrive#w2656occ2
+- **practical information** ×5 (lines 34, 94, 130, 154, 268): forged_identity/cosmic_teachers_arrive#w1487occ5, forged_identity/cosmic_teachers_arrive#w1487occ10, forged_identity/cosmic_teachers_arrive#w1487occ14, forged_identity/cosmic_teachers_arrive#w1487occ16, forged_identity/cosmic_teachers_arrive#w1487occ25
+- **incomplete understanding** ×3 (lines 34, 94, 222): forged_identity/cosmic_teachers_arrive#w3836, forged_identity/cosmic_teachers_arrive#w3836occ2, forged_identity/cosmic_teachers_arrive#w3836occ3
+- **response** ×14 (lines 36, 40, 44, 48, 56, 98, 158, 168, 184, 192, 200, 216, 244, 250): forged_identity/cosmic_teachers_arrive#w581, forged_identity/cosmic_teachers_arrive#w581occ2, forged_identity/cosmic_teachers_arrive#w581occ3, forged_identity/cosmic_teachers_arrive#w581occ4, forged_identity/cosmic_teachers_arrive#w581occ5, forged_identity/cosmic_teachers_arrive#w581occ6 …
+- **weight** ×8 (lines 36, 44, 64, 70, 134, 162, 270, 278): forged_identity/cosmic_teachers_arrive#w343, forged_identity/cosmic_teachers_arrive#w343occ2, forged_identity/cosmic_teachers_arrive#w343occ3, forged_identity/cosmic_teachers_arrive#w343occ4, forged_identity/cosmic_teachers_arrive#w343occ5, forged_identity/cosmic_teachers_arrive#w343occ6 …
+- **continental geology** ×1 (lines 38): forged_identity/cosmic_teachers_arrive#w217occ2
+- **stellar mechanics** ×1 (lines 38): forged_identity/cosmic_teachers_arrive#w3071occ3
+- **cosmic balance** ×1 (lines 38): forged_identity/cosmic_teachers_arrive#w58occ16
+- **multiple civilizations** ×2 (lines 40, 90): forged_identity/cosmic_teachers_arrive#w1860occ2, forged_identity/cosmic_teachers_arrive#w1860occ6
+- **fundamental relationships** ×1 (lines 40): forged_identity/cosmic_teachers_arrive#w755occ2
+- **galaxies** ×1 (lines 40): forged_identity/cosmic_teachers_arrive#w10920
+- **conscious beings** ×2 (lines 40, 84): forged_identity/cosmic_teachers_arrive#w2317occ4, forged_identity/cosmic_teachers_arrive#w2317occ7
+- **cosmic recognition** ×2 (lines 42, 264): forged_identity/cosmic_teachers_arrive#w58occ19, forged_identity/cosmic_teachers_arrive#w58occ122
+- **planetary defense mechanisms** ×1 (lines 42): forged_identity/cosmic_teachers_arrive#w103occ7
+- **First Tongue** ×9 (lines 44, 46, 140, 160, 200, 204, 218, 240, 268) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w1678, forged_identity/cosmic_teachers_arrive#w1678occ2, forged_identity/cosmic_teachers_arrive#w1678occ5, forged_identity/cosmic_teachers_arrive#w1678occ6, forged_identity/cosmic_teachers_arrive#w1678occ7, forged_identity/cosmic_teachers_arrive#w1678occ8 …
+- **ancient language** ×5 (lines 44, 46, 160, 214, 220): forged_identity/cosmic_teachers_arrive#w821occ3, forged_identity/cosmic_teachers_arrive#w821occ4, forged_identity/cosmic_teachers_arrive#w821occ8, forged_identity/cosmic_teachers_arrive#w821occ11, forged_identity/cosmic_teachers_arrive#w821occ12
+- **language** ×7 (lines 44, 46, 48, 88, 160, 214, 220): forged_identity/cosmic_teachers_arrive#w645, forged_identity/cosmic_teachers_arrive#w645occ2, forged_identity/cosmic_teachers_arrive#w645occ3, forged_identity/cosmic_teachers_arrive#w645occ4, forged_identity/cosmic_teachers_arrive#w645occ5, forged_identity/cosmic_teachers_arrive#w645occ6 …
+- **linguistic structures** ×3 (lines 44, 200, 210) [?]: forged_identity/cosmic_teachers_arrive#w3867, forged_identity/cosmic_teachers_arrive#w3867occ6, forged_identity/cosmic_teachers_arrive#w3867occ8
+- **golden fire** ×1 (lines 46): forged_identity/cosmic_teachers_arrive#w3008
+- **fire** ×10 (lines 46, 48, 74, 76, 122, 140, 160, 214, 228, 232): forged_identity/cosmic_teachers_arrive#w3135, forged_identity/cosmic_teachers_arrive#w3135occ2, forged_identity/cosmic_teachers_arrive#w3135occ3, forged_identity/cosmic_teachers_arrive#w3135occ4, forged_identity/cosmic_teachers_arrive#w3135occ5, forged_identity/cosmic_teachers_arrive#w3135occ6 …
+- **command** ×5 (lines 46, 140, 160, 216, 266): forged_identity/cosmic_teachers_arrive#w892, forged_identity/cosmic_teachers_arrive#w892occ3, forged_identity/cosmic_teachers_arrive#w892occ4, forged_identity/cosmic_teachers_arrive#w892occ5, forged_identity/cosmic_teachers_arrive#w892occ6
+- **manifestation** ×7 (lines 48, 68, 74, 86, 132, 228): forged_identity/cosmic_teachers_arrive#w751, forged_identity/cosmic_teachers_arrive#w751occ2, forged_identity/cosmic_teachers_arrive#w751occ3, forged_identity/cosmic_teachers_arrive#w751occ4, forged_identity/cosmic_teachers_arrive#w751occ5, forged_identity/cosmic_teachers_arrive#w751occ6 …
+- **flame** ×3 (lines 48, 74, 76): forged_identity/cosmic_teachers_arrive#w5258, forged_identity/cosmic_teachers_arrive#w5258occ2, forged_identity/cosmic_teachers_arrive#w5258occ3
+- **confirmation** ×2 (lines 48, 272): forged_identity/cosmic_teachers_arrive#w1601, forged_identity/cosmic_teachers_arrive#w1601occ2
+- **linguistic interface** ×2 (lines 48, 200) [?]: forged_identity/cosmic_teachers_arrive#w3867occ2, forged_identity/cosmic_teachers_arrive#w3867occ5
+- **energy** ×2 (lines 48, 208): forged_identity/cosmic_teachers_arrive#w375, forged_identity/cosmic_teachers_arrive#w375occ2
+- **matter** ×4 (lines 48, 74, 138, 194): forged_identity/cosmic_teachers_arrive#w1042, forged_identity/cosmic_teachers_arrive#w1042occ2, forged_identity/cosmic_teachers_arrive#w1042occ3, forged_identity/cosmic_teachers_arrive#w1042occ4
+- **physical phenomena** ×1 (lines 48): forged_identity/cosmic_teachers_arrive#w192occ6
+- **underground space** ×1 (lines 52): forged_identity/cosmic_teachers_arrive#w2146occ5
+- **things** ×5 (lines 52, 60, 128, 152, 158): forged_identity/cosmic_teachers_arrive#w1112, forged_identity/cosmic_teachers_arrive#w1112occ2, forged_identity/cosmic_teachers_arrive#w1112occ3, forged_identity/cosmic_teachers_arrive#w1112occ4, forged_identity/cosmic_teachers_arrive#w1112occ5
+- **Aeon Keeper's translucent form** ×1 (lines 54): forged_identity/cosmic_teachers_arrive#w45
+- **cosmic awareness** ×8 (lines 54, 84, 100, 110, 122, 130, 196, 214): forged_identity/cosmic_teachers_arrive#w58occ22, forged_identity/cosmic_teachers_arrive#w58occ36, forged_identity/cosmic_teachers_arrive#w58occ43, forged_identity/cosmic_teachers_arrive#w58occ47, forged_identity/cosmic_teachers_arrive#w58occ51, forged_identity/cosmic_teachers_arrive#w58occ56 …
+- **will** ×10 (lines 54, 74, 76, 82, 116, 122, 138, 240, 252): forged_identity/cosmic_teachers_arrive#w872, forged_identity/cosmic_teachers_arrive#w872occ2, forged_identity/cosmic_teachers_arrive#w872occ3, forged_identity/cosmic_teachers_arrive#w872occ4, forged_identity/cosmic_teachers_arrive#w872occ5, forged_identity/cosmic_teachers_arrive#w872occ6 …
+- **cosmic timing** ×1 (lines 56): forged_identity/cosmic_teachers_arrive#w58occ23
+- **individual development** ×2 (lines 56, 154): forged_identity/cosmic_teachers_arrive#w1336occ9, forged_identity/cosmic_teachers_arrive#w1336occ22
+- **physical reality** ×5 (lines 58, 86, 192, 194, 282): forged_identity/cosmic_teachers_arrive#w192occ7, forged_identity/cosmic_teachers_arrive#w192occ9, forged_identity/cosmic_teachers_arrive#w192occ10, forged_identity/cosmic_teachers_arrive#w192occ11, forged_identity/cosmic_teachers_arrive#w192occ13
+- **Blue Mika** ×6 (lines 58, 62, 96, 126, 158, 250) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w7953, forged_identity/cosmic_teachers_arrive#w7953occ2, forged_identity/cosmic_teachers_arrive#w7953occ3, forged_identity/cosmic_teachers_arrive#w7953occ4, forged_identity/cosmic_teachers_arrive#w7953occ5, forged_identity/cosmic_teachers_arrive#w7953occ6
+- **tidal rhythms** ×2 (lines 60, 128): forged_identity/cosmic_teachers_arrive#w231, forged_identity/cosmic_teachers_arrive#w231occ2
+- **flowing things** ×3 (lines 60, 128, 158): forged_identity/cosmic_teachers_arrive#w94occ5, forged_identity/cosmic_teachers_arrive#w94occ6, forged_identity/cosmic_teachers_arrive#w94occ7
+- **Young Moon-daughter** ×1 (lines 62): forged_identity/cosmic_teachers_arrive#w6092
+- **Young Speaker-of-the-First-Words** ×1 (lines 62): forged_identity/cosmic_teachers_arrive#w6092occ2
+- **cosmic welfare** ×6 (lines 62, 82, 156, 170, 198, 282): forged_identity/cosmic_teachers_arrive#w58occ27, forged_identity/cosmic_teachers_arrive#w58occ35, forged_identity/cosmic_teachers_arrive#w58occ66, forged_identity/cosmic_teachers_arrive#w58occ73, forged_identity/cosmic_teachers_arrive#w58occ88, forged_identity/cosmic_teachers_arrive#w58occ129
+- **individual enhancement** ×5 (lines 62, 198, 258, 264, 278): forged_identity/cosmic_teachers_arrive#w1336occ11, forged_identity/cosmic_teachers_arrive#w1336occ29, forged_identity/cosmic_teachers_arrive#w1336occ31, forged_identity/cosmic_teachers_arrive#w1336occ32, forged_identity/cosmic_teachers_arrive#w1336occ35
+- **enhancement** ×18 (lines 62, 82, 88, 108, 156, 164, 170, 176, 180, 198, 204, 206, 234, 258, 264, 270, 276, 278): forged_identity/cosmic_teachers_arrive#w5687, forged_identity/cosmic_teachers_arrive#w5687occ2, forged_identity/cosmic_teachers_arrive#w5687occ3, forged_identity/cosmic_teachers_arrive#w5687occ4, forged_identity/cosmic_teachers_arrive#w5687occ5, forged_identity/cosmic_teachers_arrive#w5687occ6 …
+- **cooperative achievement** ×3 (lines 62, 164, 264): forged_identity/cosmic_teachers_arrive#w5411, forged_identity/cosmic_teachers_arrive#w5411occ2, forged_identity/cosmic_teachers_arrive#w5411occ5
+- **focus** ×8 (lines 64, 102, 114, 128, 170, 180, 202, 214): forged_identity/cosmic_teachers_arrive#w2564, forged_identity/cosmic_teachers_arrive#w2564occ2, forged_identity/cosmic_teachers_arrive#w2564occ3, forged_identity/cosmic_teachers_arrive#w2564occ4, forged_identity/cosmic_teachers_arrive#w2564occ5, forged_identity/cosmic_teachers_arrive#w2564occ6 …
+- **immediate practical requirements** ×3 (lines 64, 150, 180): forged_identity/cosmic_teachers_arrive#w888occ8, forged_identity/cosmic_teachers_arrive#w888occ12, forged_identity/cosmic_teachers_arrive#w888occ15
+- **opportunity** ×7 (lines 64, 124, 174, 220, 244, 262, 266): forged_identity/cosmic_teachers_arrive#w817, forged_identity/cosmic_teachers_arrive#w817occ2, forged_identity/cosmic_teachers_arrive#w817occ3, forged_identity/cosmic_teachers_arrive#w817occ4, forged_identity/cosmic_teachers_arrive#w817occ5, forged_identity/cosmic_teachers_arrive#w817occ6 …
+- **cosmic convergence** ×1 (lines 66): forged_identity/cosmic_teachers_arrive#w58occ28
+- **systematic awakening** ×2 (lines 66, 206) [?]: forged_identity/cosmic_teachers_arrive#w4474occ8, forged_identity/cosmic_teachers_arrive#w4474occ23
+- **critical phases** ×2 (lines 66, 162): forged_identity/cosmic_teachers_arrive#w3491, forged_identity/cosmic_teachers_arrive#w3491occ2
+- **success** ×3 (lines 66, 90, 162): forged_identity/cosmic_teachers_arrive#w4175, forged_identity/cosmic_teachers_arrive#w4175occ2, forged_identity/cosmic_teachers_arrive#w4175occ3
+- **Green Mika** ×4 (lines 68, 132, 158, 278) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w2149, forged_identity/cosmic_teachers_arrive#w2149occ4, forged_identity/cosmic_teachers_arrive#w2149occ5, forged_identity/cosmic_teachers_arrive#w2149occ9
+- **movements** ×5 (lines 68, 138, 144, 172, 236): forged_identity/cosmic_teachers_arrive#w477, forged_identity/cosmic_teachers_arrive#w477occ2, forged_identity/cosmic_teachers_arrive#w477occ3, forged_identity/cosmic_teachers_arrive#w477occ4, forged_identity/cosmic_teachers_arrive#w477occ5
+- **rhythm** ×3 (lines 68, 128, 208): forged_identity/cosmic_teachers_arrive#w2060, forged_identity/cosmic_teachers_arrive#w2060occ2, forged_identity/cosmic_teachers_arrive#w2060occ3
+- **foundation** ×13 (lines 70, 122, 166, 170, 172, 196, 254, 270, 272, 274, 276, 280): forged_identity/cosmic_teachers_arrive#w1992, forged_identity/cosmic_teachers_arrive#w1992occ2, forged_identity/cosmic_teachers_arrive#w1992occ3, forged_identity/cosmic_teachers_arrive#w1992occ4, forged_identity/cosmic_teachers_arrive#w1992occ5, forged_identity/cosmic_teachers_arrive#w1992occ6 …
+- **Green** ×5 (lines 70, 100, 192, 256, 274): forged_identity/cosmic_teachers_arrive#w2149occ2, forged_identity/cosmic_teachers_arrive#w2149occ3, forged_identity/cosmic_teachers_arrive#w2149occ6, forged_identity/cosmic_teachers_arrive#w2149occ7, forged_identity/cosmic_teachers_arrive#w2149occ8
+- **geological ages** ×3 (lines 70, 134, 278): forged_identity/cosmic_teachers_arrive#w475occ6, forged_identity/cosmic_teachers_arrive#w475occ7, forged_identity/cosmic_teachers_arrive#w475occ8
+- **patience** ×4 (lines 70, 112, 134, 278): forged_identity/cosmic_teachers_arrive#w474, forged_identity/cosmic_teachers_arrive#w474occ2, forged_identity/cosmic_teachers_arrive#w474occ3, forged_identity/cosmic_teachers_arrive#w474occ4
+- **sky** ×4 (lines 70, 82, 152, 274): forged_identity/cosmic_teachers_arrive#w445, forged_identity/cosmic_teachers_arrive#w445occ2, forged_identity/cosmic_teachers_arrive#w445occ3, forged_identity/cosmic_teachers_arrive#w445occ4
+- **young queen** ×3 (lines 70, 72, 280): forged_identity/cosmic_teachers_arrive#w321, forged_identity/cosmic_teachers_arrive#w321occ2, forged_identity/cosmic_teachers_arrive#w321occ6
+- **cosmic inheritance** ×2 (lines 72, 158): forged_identity/cosmic_teachers_arrive#w58occ30, forged_identity/cosmic_teachers_arrive#w58occ67
+- **Red Mika** ×7 (lines 74, 76, 110, 138, 160, 214, 216) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w3506, forged_identity/cosmic_teachers_arrive#w3506occ2, forged_identity/cosmic_teachers_arrive#w3506occ3, forged_identity/cosmic_teachers_arrive#w3506occ4, forged_identity/cosmic_teachers_arrive#w3506occ6, forged_identity/cosmic_teachers_arrive#w3506occ7 …
+- **rush of heat** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w11622
+- **heat** ×2 (lines 74, 138): forged_identity/cosmic_teachers_arrive#w536, forged_identity/cosmic_teachers_arrive#w536occ2
+- **scent of distant forge-fire** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w1315
+- **eyes gleaming like embers** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w1180
+- **face appeared carved from living flame** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w625
+- **power in waves** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w2566occ6
+- **chamber's atmosphere** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w2662occ10
+- **intensity of solar workshops** ×1 (lines 74): forged_identity/cosmic_teachers_arrive#w1657
+- **fundamental matter** ×2 (lines 74, 138): forged_identity/cosmic_teachers_arrive#w755occ5, forged_identity/cosmic_teachers_arrive#w755occ6
+- **Passion and will forge the crown** ×1 (lines 76): forged_identity/cosmic_teachers_arrive#w18312
+- **raw potential** ×2 (lines 76, 140): forged_identity/cosmic_teachers_arrive#w202, forged_identity/cosmic_teachers_arrive#w202occ2
+- **potential** ×13 (lines 76, 82, 120, 140, 158, 160, 180, 206, 212, 220, 238, 244, 252): forged_identity/cosmic_teachers_arrive#w40, forged_identity/cosmic_teachers_arrive#w40occ2, forged_identity/cosmic_teachers_arrive#w40occ3, forged_identity/cosmic_teachers_arrive#w40occ4, forged_identity/cosmic_teachers_arrive#w40occ5, forged_identity/cosmic_teachers_arrive#w40occ6 …
+- **manifested reality** ×2 (lines 76, 140): forged_identity/cosmic_teachers_arrive#w701, forged_identity/cosmic_teachers_arrive#w701occ2
+- **Speaker-of-Ancient-Words** ×1 (lines 76): forged_identity/cosmic_teachers_arrive#w12171occ2
+- **learn to call fire without burning** ×1 (lines 76): forged_identity/cosmic_teachers_arrive#w984
+- **command flame without consuming** ×1 (lines 76): forged_identity/cosmic_teachers_arrive#w892occ2
+- **address to Isla** ×1 (lines 78): forged_identity/cosmic_teachers_arrive#w1526occ3
+- **linguistic interfaces** ×1 (lines 78): forged_identity/cosmic_teachers_arrive#w3867occ3
+- **creation** ×6 (lines 78, 114, 140, 142, 160): forged_identity/cosmic_teachers_arrive#w924, forged_identity/cosmic_teachers_arrive#w924occ3, forged_identity/cosmic_teachers_arrive#w924occ4, forged_identity/cosmic_teachers_arrive#w924occ5, forged_identity/cosmic_teachers_arrive#w924occ6, forged_identity/cosmic_teachers_arrive#w924occ7
+- **destruction** ×5 (lines 78, 114, 140, 142, 146): forged_identity/cosmic_teachers_arrive#w553, forged_identity/cosmic_teachers_arrive#w553occ2, forged_identity/cosmic_teachers_arrive#w553occ3, forged_identity/cosmic_teachers_arrive#w553occ4, forged_identity/cosmic_teachers_arrive#w553occ5
+- **annihilation** ×1 (lines 78): forged_identity/cosmic_teachers_arrive#w4838
+- **mastery** ×4 (lines 78, 116, 140, 242): forged_identity/cosmic_teachers_arrive#w3696, forged_identity/cosmic_teachers_arrive#w3696occ2, forged_identity/cosmic_teachers_arrive#w3696occ3, forged_identity/cosmic_teachers_arrive#w3696occ4
+- **current limitations** ×3 (lines 78, 196, 282): forged_identity/cosmic_teachers_arrive#w580occ7, forged_identity/cosmic_teachers_arrive#w580occ9, forged_identity/cosmic_teachers_arrive#w580occ14
+- **terrestrial** ×3 (lines 78, 120, 192): forged_identity/cosmic_teachers_arrive#w14587, forged_identity/cosmic_teachers_arrive#w14587occ2, forged_identity/cosmic_teachers_arrive#w14587occ3
+- **White Mika** ×4 (lines 80, 82, 116, 144): forged_identity/cosmic_teachers_arrive#w14851, forged_identity/cosmic_teachers_arrive#w14851occ2, forged_identity/cosmic_teachers_arrive#w14851occ3, forged_identity/cosmic_teachers_arrive#w14851occ4
+- **chamber's shadows** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w2662occ11
+- **form pale and shifting like wind-blown snow** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w25occ8
+- **wind** ×2 (lines 80, 146): forged_identity/cosmic_teachers_arrive#w579, forged_identity/cosmic_teachers_arrive#w579occ2
+- **ethereal grace** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w191
+- **whisper of storms across mountain peaks** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w1232
+- **clarity of air** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w2671
+- **altitudes** ×2 (lines 80, 144): forged_identity/cosmic_teachers_arrive#w2759, forged_identity/cosmic_teachers_arrive#w2759occ2
+- **normal atmospheric conditions** ×2 (lines 80, 146): forged_identity/cosmic_teachers_arrive#w5638occ18, forged_identity/cosmic_teachers_arrive#w5638occ30
+- **atmospheric conditions** ×2 (lines 80, 146): forged_identity/cosmic_teachers_arrive#w3117occ2, forged_identity/cosmic_teachers_arrive#w3117occ4
+- **cosmic radiation** ×2 (lines 80, 144): forged_identity/cosmic_teachers_arrive#w58occ34, forged_identity/cosmic_teachers_arrive#w58occ60
+- **stellar influences** ×2 (lines 80, 144): forged_identity/cosmic_teachers_arrive#w3071occ5, forged_identity/cosmic_teachers_arrive#w3071occ7
+- **meteorological patterns** ×1 (lines 80): forged_identity/cosmic_teachers_arrive#w18313
+- **eyes** ×5 (lines 82, 174, 228, 238, 244): forged_identity/cosmic_teachers_arrive#w1180occ2, forged_identity/cosmic_teachers_arrive#w1180occ3, forged_identity/cosmic_teachers_arrive#w1180occ4, forged_identity/cosmic_teachers_arrive#w1180occ5, forged_identity/cosmic_teachers_arrive#w1180occ6
+- **systematic enhancement** ×4 (lines 82, 88, 156, 176): forged_identity/cosmic_teachers_arrive#w4474occ9, forged_identity/cosmic_teachers_arrive#w4474occ10, forged_identity/cosmic_teachers_arrive#w4474occ16, forged_identity/cosmic_teachers_arrive#w4474occ19
+- **individual achievement** ×3 (lines 82, 156, 282): forged_identity/cosmic_teachers_arrive#w1336occ13, forged_identity/cosmic_teachers_arrive#w1336occ23, forged_identity/cosmic_teachers_arrive#w1336occ36
+- **clarity** ×6 (lines 82, 84, 144, 146, 160) [variant of Clarity]: forged_identity/cosmic_teachers_arrive#w2671occ2, forged_identity/cosmic_teachers_arrive#w2671occ3, forged_identity/cosmic_teachers_arrive#w2671occ4, forged_identity/cosmic_teachers_arrive#w2671occ5, forged_identity/cosmic_teachers_arrive#w2671occ6, forged_identity/cosmic_teachers_arrive#w2671occ7
+- **balance and clarity** ×1 (lines 84): forged_identity/cosmic_teachers_arrive#w178occ2
+- **integrating cosmic awareness** ×1 (lines 84): forged_identity/cosmic_teachers_arrive#w6178
+- **practical responsibilities** ×1 (lines 84): forged_identity/cosmic_teachers_arrive#w1487occ9
+- **meaning** ×4 (lines 84, 86, 102, 152): forged_identity/cosmic_teachers_arrive#w1131, forged_identity/cosmic_teachers_arrive#w1131occ2, forged_identity/cosmic_teachers_arrive#w1131occ3, forged_identity/cosmic_teachers_arrive#w1131occ4
+- **purpose** ×2 (lines 84, 112): forged_identity/cosmic_teachers_arrive#w292, forged_identity/cosmic_teachers_arrive#w292occ2
+- **compassion** ×2 (lines 84, 96): forged_identity/cosmic_teachers_arrive#w9692, forged_identity/cosmic_teachers_arrive#w9692occ2
+- **Violet Mika** ×8 (lines 86, 88, 120, 150, 180, 216, 236, 240) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w7220, forged_identity/cosmic_teachers_arrive#w7220occ2, forged_identity/cosmic_teachers_arrive#w7220occ3, forged_identity/cosmic_teachers_arrive#w7220occ4, forged_identity/cosmic_teachers_arrive#w7220occ5, forged_identity/cosmic_teachers_arrive#w7220occ6 …
+- **temporal mechanics** ×3 (lines 86, 150, 216): forged_identity/cosmic_teachers_arrive#w133occ2, forged_identity/cosmic_teachers_arrive#w133occ3, forged_identity/cosmic_teachers_arrive#w133occ4
+- **multiple time streams** ×2 (lines 86, 150): forged_identity/cosmic_teachers_arrive#w1860occ5, forged_identity/cosmic_teachers_arrive#w1860occ9
+- **time streams** ×2 (lines 86, 150): forged_identity/cosmic_teachers_arrive#w328occ7, forged_identity/cosmic_teachers_arrive#w328occ9
+- **coherent identity** ×2 (lines 86, 150): forged_identity/cosmic_teachers_arrive#w121occ2, forged_identity/cosmic_teachers_arrive#w121occ3
+- **focused awareness** ×2 (lines 86, 150): forged_identity/cosmic_teachers_arrive#w404occ2, forged_identity/cosmic_teachers_arrive#w404occ3
+- **form shimmered with colors that had no names** ×1 (lines 86): forged_identity/cosmic_teachers_arrive#w25occ9
+- **colors** ×2 (lines 86, 152): forged_identity/cosmic_teachers_arrive#w1382, forged_identity/cosmic_teachers_arrive#w1382occ2
+- **pure consciousness** ×1 (lines 86): forged_identity/cosmic_teachers_arrive#w39
+- **listeners' souls** ×1 (lines 86): forged_identity/cosmic_teachers_arrive#w18039
+- **sensory perception** ×1 (lines 86): forged_identity/cosmic_teachers_arrive#w1038occ2
+- **bridge between worlds** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w283
+- **choice** ×7 (lines 88, 118, 162, 230, 266, 276, 280): forged_identity/cosmic_teachers_arrive#w294, forged_identity/cosmic_teachers_arrive#w294occ2, forged_identity/cosmic_teachers_arrive#w294occ3, forged_identity/cosmic_teachers_arrive#w294occ4, forged_identity/cosmic_teachers_arrive#w294occ5, forged_identity/cosmic_teachers_arrive#w294occ6 …
+- **decisions** ×4 (lines 88, 156, 246): forged_identity/cosmic_teachers_arrive#w7498, forged_identity/cosmic_teachers_arrive#w7498occ2, forged_identity/cosmic_teachers_arrive#w7498occ3, forged_identity/cosmic_teachers_arrive#w7498occ4
+- **direction** ×3 (lines 88, 156, 162): forged_identity/cosmic_teachers_arrive#w2921, forged_identity/cosmic_teachers_arrive#w2921occ2, forged_identity/cosmic_teachers_arrive#w2921occ3
+- **Five paths** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w2023
+- **paths** ×5 (lines 88, 90, 116, 182, 268): forged_identity/cosmic_teachers_arrive#w917, forged_identity/cosmic_teachers_arrive#w917occ2, forged_identity/cosmic_teachers_arrive#w917occ3, forged_identity/cosmic_teachers_arrive#w917occ4, forged_identity/cosmic_teachers_arrive#w917occ5
+- **five trials** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w1670
+- **five transformations** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w1670occ2
+- **earth queen** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w1717occ5
+- **lunar throne** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w16105
+- **First Speaker** ×1 (lines 88) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w1678occ4
+- **creation's language** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w924occ2
+- **full power** ×1 (lines 88): forged_identity/cosmic_teachers_arrive#w1819
+- **reference to five paths and trials** ×1 (lines 90): forged_identity/cosmic_teachers_arrive#w1688occ2
+- **structure** ×6 (lines 90, 118, 124, 156, 226, 238): forged_identity/cosmic_teachers_arrive#w1594, forged_identity/cosmic_teachers_arrive#w1594occ2, forged_identity/cosmic_teachers_arrive#w1594occ3, forged_identity/cosmic_teachers_arrive#w1594occ4, forged_identity/cosmic_teachers_arrive#w1594occ5, forged_identity/cosmic_teachers_arrive#w1594occ6
+- **systematic approach** ×4 (lines 90, 116, 170, 270): forged_identity/cosmic_teachers_arrive#w4474occ11, forged_identity/cosmic_teachers_arrive#w4474occ13, forged_identity/cosmic_teachers_arrive#w4474occ17, forged_identity/cosmic_teachers_arrive#w4474occ29
+- **consciousness development** ×2 (lines 90, 276): forged_identity/cosmic_teachers_arrive#w30occ35, forged_identity/cosmic_teachers_arrive#w30occ87
+- **cosmic teachers** ×5 (lines 90, 124, 196, 204, 286) [?]: forged_identity/cosmic_teachers_arrive#w58occ38, forged_identity/cosmic_teachers_arrive#w58occ52, forged_identity/cosmic_teachers_arrive#w58occ85, forged_identity/cosmic_teachers_arrive#w58occ93, forged_identity/cosmic_teachers_arrive#w58occ130
+- **entire star systems** ×1 (lines 90): forged_identity/cosmic_teachers_arrive#w381occ5
+- **countless beings** ×1 (lines 90): forged_identity/cosmic_teachers_arrive#w852
+- **military training** ×3 (lines 92, 186, 244): forged_identity/cosmic_teachers_arrive#w3049occ2, forged_identity/cosmic_teachers_arrive#w3049occ4, forged_identity/cosmic_teachers_arrive#w3049occ9
+- **conventional principles** ×1 (lines 92): forged_identity/cosmic_teachers_arrive#w5174occ2
+- **warfare** ×1 (lines 92): forged_identity/cosmic_teachers_arrive#w3193
+- **conflict** ×3 (lines 92, 242, 254): forged_identity/cosmic_teachers_arrive#w1563, forged_identity/cosmic_teachers_arrive#w1563occ2, forged_identity/cosmic_teachers_arrive#w1563occ3
+- **What do you want from them** ×1 (lines 94): forged_identity/cosmic_teachers_arrive#w411
+- **parental instincts** ×2 (lines 94, 244): forged_identity/cosmic_teachers_arrive#w18105, forged_identity/cosmic_teachers_arrive#w18105occ5
+- **awe** ×1 (lines 94): forged_identity/cosmic_teachers_arrive#w8727
+- **protective concern** ×1 (lines 94): forged_identity/cosmic_teachers_arrive#w6053
+- **Lyra** ×15 (lines 94, 102, 104, 172, 186, 206, 214, 216, 220, 222, 224, 238, 244, 252, 262) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w10622, forged_identity/cosmic_teachers_arrive#w10622occ2, forged_identity/cosmic_teachers_arrive#w10622occ3, forged_identity/cosmic_teachers_arrive#w10622occ4, forged_identity/cosmic_teachers_arrive#w10622occ5, forged_identity/cosmic_teachers_arrive#w10622occ6 …
+- **responsibility** ×8 (lines 94, 118, 124, 190, 248, 266, 276, 282): forged_identity/cosmic_teachers_arrive#w295, forged_identity/cosmic_teachers_arrive#w295occ2, forged_identity/cosmic_teachers_arrive#w295occ3, forged_identity/cosmic_teachers_arrive#w295occ4, forged_identity/cosmic_teachers_arrive#w295occ5, forged_identity/cosmic_teachers_arrive#w295occ6 …
+- **civilian safety** ×2 (lines 94, 186): forged_identity/cosmic_teachers_arrive#w9552, forged_identity/cosmic_teachers_arrive#w9552occ2
+- **intentions** ×5 (lines 94, 98, 116, 186, 244): forged_identity/cosmic_teachers_arrive#w733, forged_identity/cosmic_teachers_arrive#w733occ2, forged_identity/cosmic_teachers_arrive#w733occ3, forged_identity/cosmic_teachers_arrive#w733occ4, forged_identity/cosmic_teachers_arrive#w733occ5
+- **sincerity** ×1 (lines 96): forged_identity/cosmic_teachers_arrive#w18314
+- **vast gulf of development** ×1 (lines 96): forged_identity/cosmic_teachers_arrive#w2181occ4
+- **normal human awareness** ×1 (lines 96): forged_identity/cosmic_teachers_arrive#w5638occ23
+- **Knowledge** ×1 (lines 96) [variant of knowledge]: forged_identity/cosmic_teachers_arrive#w3711
+- **destinies** ×1 (lines 96): forged_identity/cosmic_teachers_arrive#w3015
+- **starlight** ×2 (lines 96, 180): forged_identity/cosmic_teachers_arrive#w2749, forged_identity/cosmic_teachers_arrive#w2749occ2
+- **civilization** ×2 (lines 96, 98): forged_identity/cosmic_teachers_arrive#w709, forged_identity/cosmic_teachers_arrive#w709occ2
+- **count the years** ×1 (lines 96): forged_identity/cosmic_teachers_arrive#w2594
+- **cosmic development** ×4 (lines 98, 166, 250, 280): forged_identity/cosmic_teachers_arrive#w58occ41, forged_identity/cosmic_teachers_arrive#w58occ71, forged_identity/cosmic_teachers_arrive#w58occ115, forged_identity/cosmic_teachers_arrive#w58occ127
+- **human civilization** ×1 (lines 98): forged_identity/cosmic_teachers_arrive#w5447occ8
+- **cosmic significance** ×5 (lines 98, 186, 190, 200, 246): forged_identity/cosmic_teachers_arrive#w58occ42, forged_identity/cosmic_teachers_arrive#w58occ81, forged_identity/cosmic_teachers_arrive#w58occ83, forged_identity/cosmic_teachers_arrive#w58occ90, forged_identity/cosmic_teachers_arrive#w58occ112
+- **courage** ×6 (lines 100, 102, 104, 146, 182): forged_identity/cosmic_teachers_arrive#w1085, forged_identity/cosmic_teachers_arrive#w1085occ2, forged_identity/cosmic_teachers_arrive#w1085occ3, forged_identity/cosmic_teachers_arrive#w1085occ4, forged_identity/cosmic_teachers_arrive#w1085occ5, forged_identity/cosmic_teachers_arrive#w1085occ6
+- **true bearer** ×1 (lines 100): forged_identity/cosmic_teachers_arrive#w923occ2
+- **cosmic planning** ×2 (lines 102, 258): forged_identity/cosmic_teachers_arrive#w58occ44, forged_identity/cosmic_teachers_arrive#w58occ118
+- **individual courage** ×1 (lines 102): forged_identity/cosmic_teachers_arrive#w1336occ16
+- **personal advancement** ×3 (lines 102, 266, 282): forged_identity/cosmic_teachers_arrive#w2107occ3, forged_identity/cosmic_teachers_arrive#w2107occ9, forged_identity/cosmic_teachers_arrive#w2107occ10
+- **galactic scales** ×2 (lines 102, 264): forged_identity/cosmic_teachers_arrive#w3018occ13, forged_identity/cosmic_teachers_arrive#w3018occ25
+- **immediate practical concerns** ×1 (lines 102): forged_identity/cosmic_teachers_arrive#w888occ10
+- **young face** ×1 (lines 104): forged_identity/cosmic_teachers_arrive#w321occ4
+- **wonder** ×3 (lines 104, 110, 238): forged_identity/cosmic_teachers_arrive#w999, forged_identity/cosmic_teachers_arrive#w999occ2, forged_identity/cosmic_teachers_arrive#w999occ3
+- **excitement** ×2 (lines 104, 174): forged_identity/cosmic_teachers_arrive#w690, forged_identity/cosmic_teachers_arrive#w690occ2
+- **enthusiasm** ×2 (lines 106, 110): forged_identity/cosmic_teachers_arrive#w6335, forged_identity/cosmic_teachers_arrive#w6335occ2
+- **cosmic education** ×6 (lines 106, 174, 184, 244, 256, 272): forged_identity/cosmic_teachers_arrive#w58occ46, forged_identity/cosmic_teachers_arrive#w58occ74, forged_identity/cosmic_teachers_arrive#w58occ79, forged_identity/cosmic_teachers_arrive#w58occ110, forged_identity/cosmic_teachers_arrive#w58occ117, forged_identity/cosmic_teachers_arrive#w58occ124
+- **old stories** ×1 (lines 106): forged_identity/cosmic_teachers_arrive#w2286
+- **question** ×4 (lines 108, 170, 172, 178): forged_identity/cosmic_teachers_arrive#w1776, forged_identity/cosmic_teachers_arrive#w1776occ2, forged_identity/cosmic_teachers_arrive#w1776occ3, forged_identity/cosmic_teachers_arrive#w1776occ4
+- **human tendency** ×1 (lines 108): forged_identity/cosmic_teachers_arrive#w5447occ9
+- **familiar frameworks** ×1 (lines 108): forged_identity/cosmic_teachers_arrive#w2932
+- **magical enhancement** ×2 (lines 108, 234): forged_identity/cosmic_teachers_arrive#w374occ6, forged_identity/cosmic_teachers_arrive#w374occ12
+- **recorded human experience** ×1 (lines 108): forged_identity/cosmic_teachers_arrive#w5130
+- **human experience** ×3 (lines 108, 148, 184): forged_identity/cosmic_teachers_arrive#w5447occ10, forged_identity/cosmic_teachers_arrive#w5447occ12, forged_identity/cosmic_teachers_arrive#w5447occ14
+- **mythological tradition** ×1 (lines 108): forged_identity/cosmic_teachers_arrive#w18317
+- **human development** ×1 (lines 110): forged_identity/cosmic_teachers_arrive#w5447occ11
+- **guidance** ×5 (lines 114, 198, 220, 242, 272): forged_identity/cosmic_teachers_arrive#w728, forged_identity/cosmic_teachers_arrive#w728occ2, forged_identity/cosmic_teachers_arrive#w728occ3, forged_identity/cosmic_teachers_arrive#w728occ4, forged_identity/cosmic_teachers_arrive#w728occ5
+- **individual advancement** ×4 (lines 114, 130, 162, 170): forged_identity/cosmic_teachers_arrive#w1336occ17, forged_identity/cosmic_teachers_arrive#w1336occ20, forged_identity/cosmic_teachers_arrive#w1336occ24, forged_identity/cosmic_teachers_arrive#w1336occ28
+- **Five** ×2 (lines 116, 156) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w2023occ2, forged_identity/cosmic_teachers_arrive#w2023occ3
+- **trial** ×4 (lines 116, 168, 256, 268): forged_identity/cosmic_teachers_arrive#w2601, forged_identity/cosmic_teachers_arrive#w2601occ2, forged_identity/cosmic_teachers_arrive#w2601occ3, forged_identity/cosmic_teachers_arrive#w2601occ4
+- **cosmic responsibility** ×2 (lines 118, 276): forged_identity/cosmic_teachers_arrive#w58occ49, forged_identity/cosmic_teachers_arrive#w58occ125
+- **possibilities** ×4 (lines 120, 156, 218, 268): forged_identity/cosmic_teachers_arrive#w6041, forged_identity/cosmic_teachers_arrive#w6041occ2, forged_identity/cosmic_teachers_arrive#w6041occ3, forged_identity/cosmic_teachers_arrive#w6041occ4
+- **choices** ×2 (lines 120, 278): forged_identity/cosmic_teachers_arrive#w1699, forged_identity/cosmic_teachers_arrive#w1699occ2
+- **invitation** ×2 (lines 124, 266): forged_identity/cosmic_teachers_arrive#w2705, forged_identity/cosmic_teachers_arrive#w2705occ2
+- **conscious commitment** ×2 (lines 124, 266): forged_identity/cosmic_teachers_arrive#w2317occ8, forged_identity/cosmic_teachers_arrive#w2317occ14
+- **The Trial of Depths** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w10occ34
+- **immediate practical applications** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w888occ11
+- **true strength** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w923occ3
+- **strength** ×2 (lines 128, 134): forged_identity/cosmic_teachers_arrive#w167, forged_identity/cosmic_teachers_arrive#w167occ2
+- **obstacles** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w4236
+- **Moon Queen's power** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w16116occ2
+- **celestial tides** ×1 (lines 128): forged_identity/cosmic_teachers_arrive#w4302
+- **theoretical context** ×1 (lines 130): forged_identity/cosmic_teachers_arrive#w17364
+- **lunar inheritance** ×1 (lines 130): forged_identity/cosmic_teachers_arrive#w16105occ2
+- **bridge** ×2 (lines 130, 154): forged_identity/cosmic_teachers_arrive#w283occ2, forged_identity/cosmic_teachers_arrive#w283occ3
+- **chamber complex** ×1 (lines 132): forged_identity/cosmic_teachers_arrive#w2662occ14
+- **The Trial of Roots** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w10occ36
+- **continental development** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w217occ4
+- **seasonal changes** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w2914occ3
+- **growth** ×2 (lines 134, 174): forged_identity/cosmic_teachers_arrive#w1997, forged_identity/cosmic_teachers_arrive#w1997occ2
+- **darkness** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w1694
+- **accepting** ×2 (lines 134, 136): forged_identity/cosmic_teachers_arrive#w4358, forged_identity/cosmic_teachers_arrive#w4358occ2
+- **nurtures** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w18323
+- **footstep** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w18324
+- **ancient tongue** ×1 (lines 134): forged_identity/cosmic_teachers_arrive#w821occ7
+- **foundational nature** ×1 (lines 136): forged_identity/cosmic_teachers_arrive#w4676
+- **support** ×1 (lines 136): forged_identity/cosmic_teachers_arrive#w2349
+- **nourishment** ×1 (lines 136): forged_identity/cosmic_teachers_arrive#w18325
+- **cosmic forges** ×1 (lines 138): forged_identity/cosmic_teachers_arrive#w58occ57
+- **The Trial of Forge** ×1 (lines 140): forged_identity/cosmic_teachers_arrive#w10occ38
+- **flames** ×1 (lines 140): forged_identity/cosmic_teachers_arrive#w11751
+- **cosmic fire** ×3 (lines 140, 160, 232): forged_identity/cosmic_teachers_arrive#w58occ58, forged_identity/cosmic_teachers_arrive#w58occ68, forged_identity/cosmic_teachers_arrive#w58occ105
+- **transformative nature** ×1 (lines 142): forged_identity/cosmic_teachers_arrive#w17204
+- **linguistic magic** ×3 (lines 142, 204, 216): forged_identity/cosmic_teachers_arrive#w3867occ4, forged_identity/cosmic_teachers_arrive#w3867occ7, forged_identity/cosmic_teachers_arrive#w3867occ9
+- **cosmic languages** ×1 (lines 142): forged_identity/cosmic_teachers_arrive#w58occ59
+- **restraint** ×1 (lines 142): forged_identity/cosmic_teachers_arrive#w2350
+- **atmospheric limitations** ×1 (lines 144): forged_identity/cosmic_teachers_arrive#w3117occ3
+- **high altitudes** ×1 (lines 144): forged_identity/cosmic_teachers_arrive#w2758
+- **normal environmental conditions** ×1 (lines 144): forged_identity/cosmic_teachers_arrive#w5638occ29
+- **The Trial of Clarity** ×1 (lines 146): forged_identity/cosmic_teachers_arrive#w10occ40
+- **Clarity** ×1 (lines 146) [capitalised mid-sentence, variant of clarity]: forged_identity/cosmic_teachers_arrive#w12194
+- **glacier ice** ×1 (lines 146): forged_identity/cosmic_teachers_arrive#w6029
+- **electromagnetic patterns** ×1 (lines 146): forged_identity/cosmic_teachers_arrive#w5706
+- **pain** ×2 (lines 146, 224): forged_identity/cosmic_teachers_arrive#w1199, forged_identity/cosmic_teachers_arrive#w1199occ2
+- **Power** ×1 (lines 146) [variant of power]: forged_identity/cosmic_teachers_arrive#w6711
+- **cosmic perspective** ×2 (lines 146, 160): forged_identity/cosmic_teachers_arrive#w58occ62, forged_identity/cosmic_teachers_arrive#w58occ69
+- **clear perception** ×1 (lines 148): forged_identity/cosmic_teachers_arrive#w1867occ2
+- **rational analysis** ×2 (lines 148, 210): forged_identity/cosmic_teachers_arrive#w6229, forged_identity/cosmic_teachers_arrive#w6229occ2
+- **strategic thinking** ×2 (lines 148, 160): forged_identity/cosmic_teachers_arrive#w3068, forged_identity/cosmic_teachers_arrive#w3068occ2
+- **The Trial of Unity** ×1 (lines 152): forged_identity/cosmic_teachers_arrive#w10occ41
+- **consciousness-to-consciousness interface** ×1 (lines 152): forged_identity/cosmic_teachers_arrive#w30occ53
+- **separation** ×1 (lines 152): forged_identity/cosmic_teachers_arrive#w6008
+- **illusion** ×1 (lines 152): forged_identity/cosmic_teachers_arrive#w4619
+- **source** ×1 (lines 152): forged_identity/cosmic_teachers_arrive#w1477
+- **Moon Queen** ×1 (lines 152) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w16116occ3
+- **bonds** ×3 (lines 152, 164, 250): forged_identity/cosmic_teachers_arrive#w2533, forged_identity/cosmic_teachers_arrive#w2533occ2, forged_identity/cosmic_teachers_arrive#w2533occ3
+- **theoretical understanding** ×1 (lines 154): forged_identity/cosmic_teachers_arrive#w17364occ2
+- **cosmic unity** ×1 (lines 154): forged_identity/cosmic_teachers_arrive#w58occ64
+- **voices** ×2 (lines 156, 266): forged_identity/cosmic_teachers_arrive#w2284, forged_identity/cosmic_teachers_arrive#w2284occ2
+- **harmonies** ×1 (lines 156): forged_identity/cosmic_teachers_arrive#w2212
+- **freedom** ×1 (lines 156): forged_identity/cosmic_teachers_arrive#w3413
+- **lunar heritage** ×1 (lines 158): forged_identity/cosmic_teachers_arrive#w16105occ3
+- **celestial mechanics** ×1 (lines 158): forged_identity/cosmic_teachers_arrive#w4302occ2
+- **tidal influences** ×1 (lines 158): forged_identity/cosmic_teachers_arrive#w231occ3
+- **Red Mika's forge** ×1 (lines 160): forged_identity/cosmic_teachers_arrive#w3506occ5
+- **White Mika's clarity** ×2 (lines 160): forged_identity/cosmic_teachers_arrive#w14851occ5, forged_identity/cosmic_teachers_arrive#w14851occ6
+- **scholar's mind** ×2 (lines 160, 268): forged_identity/cosmic_teachers_arrive#w12528, forged_identity/cosmic_teachers_arrive#w12528occ2
+- **decision** ×3 (lines 162, 192, 270): forged_identity/cosmic_teachers_arrive#w844, forged_identity/cosmic_teachers_arrive#w844occ2, forged_identity/cosmic_teachers_arrive#w844occ3
+- **immediate training** ×1 (lines 162): forged_identity/cosmic_teachers_arrive#w888occ13
+- **nature of capabilities** ×1 (lines 162): forged_identity/cosmic_teachers_arrive#w922occ11
+- **cosmic challenges** ×2 (lines 162, 270): forged_identity/cosmic_teachers_arrive#w58occ70, forged_identity/cosmic_teachers_arrive#w58occ123
+- **conviction** ×2 (lines 164, 202): forged_identity/cosmic_teachers_arrive#w2413, forged_identity/cosmic_teachers_arrive#w2413occ2
+- **individual consciousness** ×1 (lines 164): forged_identity/cosmic_teachers_arrive#w1336occ25
+- **determination** ×6 (lines 164, 172, 174, 188, 222, 262): forged_identity/cosmic_teachers_arrive#w735, forged_identity/cosmic_teachers_arrive#w735occ2, forged_identity/cosmic_teachers_arrive#w735occ3, forged_identity/cosmic_teachers_arrive#w735occ4, forged_identity/cosmic_teachers_arrive#w735occ5, forged_identity/cosmic_teachers_arrive#w735occ6
+- **emotional anchor** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w1043occ3
+- **practical strategy** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w1487occ17
+- **cooperative relationships** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w5411occ3
+- **enhanced individual capabilities** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w3189occ18
+- **collective wisdom** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w405
+- **single consciousness** ×1 (lines 166): forged_identity/cosmic_teachers_arrive#w1201occ2
+- **personal loyalty** ×1 (lines 168): forged_identity/cosmic_teachers_arrive#w2107occ7
+- **strategic advantages** ×1 (lines 168): forged_identity/cosmic_teachers_arrive#w3068occ4
+- **cooperation** ×3 (lines 168, 196, 198): forged_identity/cosmic_teachers_arrive#w931, forged_identity/cosmic_teachers_arrive#w931occ2, forged_identity/cosmic_teachers_arrive#w931occ3
+- **individual comprehension** ×1 (lines 168): forged_identity/cosmic_teachers_arrive#w1336occ27
+- **practical challenge** ×1 (lines 170): forged_identity/cosmic_teachers_arrive#w1487occ18
+- **selecting initial training** ×1 (lines 170): forged_identity/cosmic_teachers_arrive#w3484
+- **subsequent development** ×2 (lines 170, 272): forged_identity/cosmic_teachers_arrive#w6275, forged_identity/cosmic_teachers_arrive#w6275occ2
+- **immediate requirements** ×1 (lines 170): forged_identity/cosmic_teachers_arrive#w888occ14
+- **consciousness enhancement** ×2 (lines 170, 270): forged_identity/cosmic_teachers_arrive#w30occ61, forged_identity/cosmic_teachers_arrive#w30occ86
+- **restless curiosity** ×1 (lines 172): forged_identity/cosmic_teachers_arrive#w14704
+- **courageous determination** ×1 (lines 172): forged_identity/cosmic_teachers_arrive#w18326
+- **adventure** ×4 (lines 174, 178, 238, 248): forged_identity/cosmic_teachers_arrive#w17275, forged_identity/cosmic_teachers_arrive#w17275occ2, forged_identity/cosmic_teachers_arrive#w17275occ3, forged_identity/cosmic_teachers_arrive#w17275occ4
+- **risks** ×1 (lines 174): forged_identity/cosmic_teachers_arrive#w4708
+- **inclusion** ×2 (lines 176, 178): forged_identity/cosmic_teachers_arrive#w5253, forged_identity/cosmic_teachers_arrive#w5253occ2
+- **natural human desire** ×1 (lines 178): forged_identity/cosmic_teachers_arrive#w1888occ5
+- **cosmic adventure** ×2 (lines 178, 238): forged_identity/cosmic_teachers_arrive#w58occ76, forged_identity/cosmic_teachers_arrive#w58occ107
+- **practical concern** ×1 (lines 178): forged_identity/cosmic_teachers_arrive#w1487occ19
+- **left behind** ×1 (lines 178): forged_identity/cosmic_teachers_arrive#w1064
+- **cooperative achievements** ×1 (lines 178): forged_identity/cosmic_teachers_arrive#w5411occ4
+- **multiple timelines** ×1 (lines 180): forged_identity/cosmic_teachers_arrive#w1860occ10
+- **witness** ×2 (lines 182, 184): forged_identity/cosmic_teachers_arrive#w5386, forged_identity/cosmic_teachers_arrive#w5386occ2
+- **beginnings** ×1 (lines 182): forged_identity/cosmic_teachers_arrive#w7609
+- **child** ×2 (lines 182, 252): forged_identity/cosmic_teachers_arrive#w3410, forged_identity/cosmic_teachers_arrive#w3410occ2
+- **safety requirements** ×2 (lines 184, 190) [?]: forged_identity/cosmic_teachers_arrive#w1065occ2, forged_identity/cosmic_teachers_arrive#w1065occ4
+- **cosmic entities** ×2 (lines 186, 244) [?]: forged_identity/cosmic_teachers_arrive#w58occ80, forged_identity/cosmic_teachers_arrive#w58occ111
+- **conventional military means** ×1 (lines 188) [?]: forged_identity/cosmic_teachers_arrive#w5174occ5
+- **underground stone** ×1 (lines 192) [?]: forged_identity/cosmic_teachers_arrive#w2146occ10
+- **crystalline cavern** ×1 (lines 192) [?]: forged_identity/cosmic_teachers_arrive#w36occ2
+- **stone walls** ×1 (lines 194) [?]: forged_identity/cosmic_teachers_arrive#w340occ7
+- **architecture** ×6 (lines 194, 198, 200, 228, 234, 236) [?]: forged_identity/cosmic_teachers_arrive#w1186, forged_identity/cosmic_teachers_arrive#w1186occ2, forged_identity/cosmic_teachers_arrive#w1186occ3, forged_identity/cosmic_teachers_arrive#w1186occ4, forged_identity/cosmic_teachers_arrive#w1186occ5, forged_identity/cosmic_teachers_arrive#w1186occ6
+- **crystalline surfaces** ×1 (lines 196) [?]: forged_identity/cosmic_teachers_arrive#w36occ3
+- **cosmic architecture** ×1 (lines 198) [?]: forged_identity/cosmic_teachers_arrive#w58occ87
+- **cosmic environment** ×3 (lines 200, 206, 212) [?]: forged_identity/cosmic_teachers_arrive#w58occ89, forged_identity/cosmic_teachers_arrive#w58occ95, forged_identity/cosmic_teachers_arrive#w58occ98
+- **environment** ×6 (lines 200, 204, 206, 212, 262, 282): forged_identity/cosmic_teachers_arrive#w5874, forged_identity/cosmic_teachers_arrive#w5874occ2, forged_identity/cosmic_teachers_arrive#w5874occ3, forged_identity/cosmic_teachers_arrive#w5874occ4, forged_identity/cosmic_teachers_arrive#w5874occ5, forged_identity/cosmic_teachers_arrive#w5874occ6
+- **cosmic training environment** ×2 (lines 204, 262): forged_identity/cosmic_teachers_arrive#w58occ92, forged_identity/cosmic_teachers_arrive#w58occ121
+- **consciousness enhancement facilities** ×1 (lines 204) [?]: forged_identity/cosmic_teachers_arrive#w30occ70
+- **cosmic heartbeat** ×1 (lines 208) [?]: forged_identity/cosmic_teachers_arrive#w58occ96
+- **genetic heritage** ×2 (lines 210, 228) [?]: forged_identity/cosmic_teachers_arrive#w3014, forged_identity/cosmic_teachers_arrive#w3014occ2
+- **Veshtari elun draconis** ×1 (lines 212): forged_identity/cosmic_teachers_arrive#w18334
+- **hand** ×3 (lines 216, 222, 236): forged_identity/cosmic_teachers_arrive#w1919, forged_identity/cosmic_teachers_arrive#w1919occ2, forged_identity/cosmic_teachers_arrive#w1919occ3
+- **blade** ×1 (lines 222): forged_identity/cosmic_teachers_arrive#w4553
+- **cosmic stimulation** ×2 (lines 224, 228): forged_identity/cosmic_teachers_arrive#w58occ102, forged_identity/cosmic_teachers_arrive#w58occ104
+- **obsidian scales** ×1 (lines 226): forged_identity/cosmic_teachers_arrive#w4603
+- **molten gold** ×1 (lines 228): forged_identity/cosmic_teachers_arrive#w1681
+- **wings of shadow** ×1 (lines 228): forged_identity/cosmic_teachers_arrive#w4537
+- **shadowstone** ×1 (lines 230): forged_identity/cosmic_teachers_arrive#w18338
+- **claws of volcanic glass** ×1 (lines 230): forged_identity/cosmic_teachers_arrive#w3703
+- **Smoke** ×1 (lines 232): forged_identity/cosmic_teachers_arrive#w11687
+- **genetic engineering** ×1 (lines 234): forged_identity/cosmic_teachers_arrive#w3014occ3
+- **genetic structure** ×1 (lines 238): forged_identity/cosmic_teachers_arrive#w3014occ4
+- **cosmic classroom** ×1 (lines 242): forged_identity/cosmic_teachers_arrive#w58occ109
+- **sword** ×1 (lines 244): forged_identity/cosmic_teachers_arrive#w11229
+- **human relationships** ×1 (lines 250): forged_identity/cosmic_teachers_arrive#w5447occ25
+- **family bonds** ×1 (lines 250): forged_identity/cosmic_teachers_arrive#w6694
+- **conventional understanding** ×1 (lines 250): forged_identity/cosmic_teachers_arrive#w5174occ7
+- **spark** ×1 (lines 252): forged_identity/cosmic_teachers_arrive#w4623
+- **Onyx** ×1 (lines 252) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w18349
+- **cosmic classroom training** ×1 (lines 254): forged_identity/cosmic_teachers_arrive#w58occ116
+- **Guardian** ×1 (lines 256): forged_identity/cosmic_teachers_arrive#w9134
+- **horizon** ×1 (lines 256): forged_identity/cosmic_teachers_arrive#w1613
+- **Seek** ×1 (lines 256): forged_identity/cosmic_teachers_arrive#w9005
+- **galactic welfare** ×2 (lines 258, 278): forged_identity/cosmic_teachers_arrive#w3018occ23, forged_identity/cosmic_teachers_arrive#w3018occ27
+- **protection** ×1 (lines 258): forged_identity/cosmic_teachers_arrive#w1747
+- **service** ×1 (lines 258): forged_identity/cosmic_teachers_arrive#w6445
+- **portal** ×2 (lines 260, 262): forged_identity/cosmic_teachers_arrive#w2280, forged_identity/cosmic_teachers_arrive#w2280occ2
+- **Five Mikas** ×1 (lines 264) [capitalised mid-sentence]: forged_identity/cosmic_teachers_arrive#w2023occ4
+- **prepared development** ×1 (lines 264): forged_identity/cosmic_teachers_arrive#w1773occ13
+- **systematic training** ×1 (lines 264): forged_identity/cosmic_teachers_arrive#w4474occ27
+- **ancient networks** ×1 (lines 272): forged_identity/cosmic_teachers_arrive#w821occ13
+- **ground** ×1 (lines 274): forged_identity/cosmic_teachers_arrive#w196
+- **fundamental principles** ×1 (lines 276): forged_identity/cosmic_teachers_arrive#w755occ13
+- **advanced applications** ×1 (lines 276): forged_identity/cosmic_teachers_arrive#w3036occ3
+- **continental stability** ×1 (lines 278): forged_identity/cosmic_teachers_arrive#w217occ5
+- **youngest voice** ×1 (lines 280): forged_identity/cosmic_teachers_arrive#w319
+- **consciousness training** ×1 (lines 282): forged_identity/cosmic_teachers_arrive#w30occ90
+- **cooperative development** ×1 (lines 282): forged_identity/cosmic_teachers_arrive#w5411occ6
+- **galactic responsibility** ×1 (lines 282): forged_identity/cosmic_teachers_arrive#w3018occ28
+
+## Not found in the cited line (kept for review)
+
+- L16: the sphere
+- L18: the crystalline artifact
+- L18: light
+- L18: heartbeat and breathing
+- L18: preserved consciousness
+- L18: living awareness
+- L18: boundaries
+- L18: individual identity
+- L18: cosmic understanding
+- L18: personal and universal
+- L18: individual and cosmic
+- L23: earth magic
+- L26: galactic considerations
+- L28: planetary consciousness
+- L34: cosmic forces
+- L40: galactic cycles
+- L64: cosmic convergence
+- L74: air shimmering with thermal distortion
+- L83: Wisdom flows on the winds of change
+- L83: young women
+- L83: eyes that reflected infinite sky
+- L83: awareness
+- L83: current capabilities
+- L83: potential developments
+- L83: proper training
+- L83: consciousness
+- L83: systematic enhancement
+- L83: purposes
+- L83: cosmic welfare
+- L83: individual achievement
+- L90: integration
+- L92: assumptions
+- L92: civilization
+- L92: count the years
+- L112: cosmic abilities
+- L112: enhanced capabilities
+- L134: five paths
+- L134: five domains of mastery
+- L134: trials
+- L134: power
+- L134: wisdom
+- L134: destruction
+- L134: purposes
+- L136: probability streams
+- L136: potential timelines
+- L136: choices
+- L136: enhanced consciousness
+- L136: challenges
+- L136: cosmic principles
+- L138: water
+- L138: flow
+- L138: earth
+- L138: foundation
+- L138: fire
+- L138: will
+- L138: air
+- L138: wisdom
+- L138: spirit
+- L138: connection
+- L138: paths
+- L138: educational system
+- L138: cosmic awareness
+- L138: relationships
+- L138: consciousness
+- L138: galactic welfare
+- L140: opportunity
+- L140: responsibility
+- L140: cosmic teachers
+- L140: systematic development
+- L140: individual agency
+- L140: conscious commitment
+- L140: personal capabilities
+- L140: relationships
+- L140: consciousness
+- L140: cosmic forces
+- L140: star systems
+- L140: civilizations
+- L142: rippling form
+- L142: oceanic systems
+- L142: cosmic forces
+- L142: consciousness
+- L142: distances
+- L142: galactic
+- L142: planetary
+- L160: Isla's scholar's mind
+- L162: civilizational success
+- L166: cosmic challenges
+- L138: cosmic forces
+- L176: question
+- L176: natural human desire
+- L176: cosmic adventure
+- L176: practical concern
+- L176: left behind
+- L176: relationships
+- L176: cooperative achievements
+- L182: departure
+- L184: cosmic entities | ?
+- L184: military training | ?
+- L202: First Tongue | ?
+- L220: First Tongue
+- L234: cosmic fire
+- L240: sword
+- L246: sword
+- L262: Echo Temple
+- L262: chambers
+- L270: galactic terms
+- L274: earth

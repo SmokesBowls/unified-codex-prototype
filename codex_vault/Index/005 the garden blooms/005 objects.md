@@ -1,0 +1,347 @@
+---
+chapter_number: '005'
+chapter: age_of_servitude/the_garden_blooms
+index_kind: objects
+source: book_02_age_of_servitude/005_the_garden_blooms.md
+source_sha256: 42b120bcb2d7e6883dc8a35e8b293f98fbd8c72d889dbdd262f50587793e0ebd
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · age_of_servitude/the_garden_blooms
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **pyramid** ×16 (lines 6, 9, 12, 16, 18, 28, 51, 54, 100, 103, 106, 110, 116, 122, 124, 139): L6, L9, L12, age_of_servitude/the_garden_blooms#w2465, age_of_servitude/the_garden_blooms#w2465occ2, age_of_servitude/the_garden_blooms#w2465occ3 …
+- **scene meta** ×8 (lines 8, 46, 72, 102, 134, 172, 208, 252): L8, L46, L72, L102, L134, L172 …
+- **location** ×7 (lines 9, 47, 73, 103, 135, 173, 209): L9, L47, L73, L103, L135, L173 …
+- **time** ×10 (lines 10, 48, 74, 92, 94, 104, 136, 174, 210, 240): L10, L48, L74, age_of_servitude/the_garden_blooms#w328, age_of_servitude/the_garden_blooms#w328occ2, L104 …
+- **participants** ×7 (lines 11, 49, 75, 105, 137, 175, 211): L11, L49, L75, L105, L137, L175 …
+- **Senareth** ×13 (lines 11, 30, 32, 75, 92, 137, 146, 150, 175, 194, 211, 222, 255) [capitalised mid-sentence]: L11, age_of_servitude/the_garden_blooms#w1097, age_of_servitude/the_garden_blooms#w1097occ2, L75, age_of_servitude/the_garden_blooms#w1097occ3, L137 …
+- **Elyraen** ×13 (lines 11, 36, 105, 118, 120, 137, 150, 175, 188, 211, 228, 232, 255) [capitalised mid-sentence]: L11, age_of_servitude/the_garden_blooms#w1352, L105, age_of_servitude/the_garden_blooms#w1352occ2, age_of_servitude/the_garden_blooms#w1352occ3, L137 …
+- **red** ×4 (lines 11, 34, 218, 265): L11, age_of_servitude/the_garden_blooms#w794, age_of_servitude/the_garden_blooms#w794occ2, age_of_servitude/the_garden_blooms#w794occ3
+- **Giants** ×57 (lines 11, 12, 18, 26, 28, 34, 36, 49, 50, 54, 56, 75, 82, 86, 88, 90, 92, 105, 112, 118, 120, 137, 144, 154, 156, 162, 176, 182, 186, 192, 196, 198, 212, 218, 226, 236, 238, 261, 273, 295) [capitalised mid-sentence]: L11, L12, age_of_servitude/the_garden_blooms#w1378, age_of_servitude/the_garden_blooms#w1378occ2, age_of_servitude/the_garden_blooms#w1378occ3, age_of_servitude/the_garden_blooms#w1378occ4 …
+- **focus** ×10 (lines 12, 50, 58, 76, 106, 120, 138, 176, 212, 256): L12, L50, age_of_servitude/the_garden_blooms#w2564, L76, L106, age_of_servitude/the_garden_blooms#w2564occ2 …
+- **Nephoretti** ×31 (lines 12, 26, 28, 49, 58, 62, 105, 114, 118, 120, 138, 142, 148, 150, 156, 162, 176, 184, 188, 198, 212, 220, 222, 226, 228, 236, 238, 255, 261, 287, 295) [capitalised mid-sentence]: L12, age_of_servitude/the_garden_blooms#w688, age_of_servitude/the_garden_blooms#w688occ2, L49, age_of_servitude/the_garden_blooms#w688occ3, age_of_servitude/the_garden_blooms#w688occ4 …
+- **continuity** ×8 (lines 13, 51, 77, 107, 139, 177, 213, 257): L13, L51, L77, L107, L139, L177 …
+- **presentation** ×8 (lines 14, 52, 78, 108, 140, 178, 214, 258): age_of_servitude/the_garden_blooms#w2463, age_of_servitude/the_garden_blooms#w2463occ2, age_of_servitude/the_garden_blooms#w2463occ3, age_of_servitude/the_garden_blooms#w2463occ4, age_of_servitude/the_garden_blooms#w2463occ5, age_of_servitude/the_garden_blooms#w2463occ6 …
+- **desert** ×8 (lines 18, 22, 28, 75, 105, 112, 122, 186): age_of_servitude/the_garden_blooms#w1508, age_of_servitude/the_garden_blooms#w1508occ2, age_of_servitude/the_garden_blooms#w1508occ3, L75, L105, age_of_servitude/the_garden_blooms#w1508occ4 …
+- **geometric** ×6 (lines 18, 50, 224, 256, 281, 293): age_of_servitude/the_garden_blooms#w1175, L50, age_of_servitude/the_garden_blooms#w1175occ2, L256, age_of_servitude/the_garden_blooms#w1175occ3, age_of_servitude/the_garden_blooms#w1175occ4
+- **consciousness** ×24 (lines 18, 32, 34, 50, 56, 58, 86, 116, 118, 156, 184, 196, 198, 200, 218, 220, 222, 224, 228, 230, 238, 269, 277, 289): age_of_servitude/the_garden_blooms#w30, age_of_servitude/the_garden_blooms#w30occ2, age_of_servitude/the_garden_blooms#w30occ3, L50, age_of_servitude/the_garden_blooms#w30occ4, age_of_servitude/the_garden_blooms#w30occ5 …
+- **heat** ×4 (lines 22, 32, 186, 218): age_of_servitude/the_garden_blooms#w536, age_of_servitude/the_garden_blooms#w536occ2, age_of_servitude/the_garden_blooms#w536occ3, age_of_servitude/the_garden_blooms#w536occ4
+- **stone** ×22 (lines 22, 26, 28, 30, 32, 54, 56, 62, 64, 82, 86, 112, 122, 124, 154, 162, 218, 224, 273): age_of_servitude/the_garden_blooms#w340, age_of_servitude/the_garden_blooms#w340occ2, age_of_servitude/the_garden_blooms#w340occ3, age_of_servitude/the_garden_blooms#w340occ4, age_of_servitude/the_garden_blooms#w340occ5, age_of_servitude/the_garden_blooms#w340occ6 …
+- **physical reality** ×2 (lines 22, 281): age_of_servitude/the_garden_blooms#w192, age_of_servitude/the_garden_blooms#w192occ3
+- **reality** ×3 (lines 22, 230, 281): age_of_servitude/the_garden_blooms#w62, age_of_servitude/the_garden_blooms#w62occ2, age_of_servitude/the_garden_blooms#w62occ3
+- **falling** ×4 (lines 26, 232, 242, 293): age_of_servitude/the_garden_blooms#w1134, age_of_servitude/the_garden_blooms#w1134occ2, age_of_servitude/the_garden_blooms#w1134occ3, age_of_servitude/the_garden_blooms#w1134occ4
+- **sun** ×5 (lines 26, 30, 122, 265, 271): age_of_servitude/the_garden_blooms#w797, age_of_servitude/the_garden_blooms#w797occ2, age_of_servitude/the_garden_blooms#w797occ3, age_of_servitude/the_garden_blooms#w797occ5, age_of_servitude/the_garden_blooms#w797occ6
+- **forms** ×4 (lines 26, 218, 281): age_of_servitude/the_garden_blooms#w456, age_of_servitude/the_garden_blooms#w456occ2, age_of_servitude/the_garden_blooms#w456occ3, age_of_servitude/the_garden_blooms#w456occ4
+- **structures** ×6 (lines 26, 54, 162, 188, 194, 228): age_of_servitude/the_garden_blooms#w779, age_of_servitude/the_garden_blooms#w779occ2, age_of_servitude/the_garden_blooms#w779occ3, age_of_servitude/the_garden_blooms#w779occ4, age_of_servitude/the_garden_blooms#w779occ5, age_of_servitude/the_garden_blooms#w779occ6
+- **hurt** ×2 (lines 28, 281): age_of_servitude/the_garden_blooms#w1247, age_of_servitude/the_garden_blooms#w1247occ2
+- **beings** ×6 (lines 28, 126, 184, 192, 273, 287): age_of_servitude/the_garden_blooms#w325, age_of_servitude/the_garden_blooms#w325occ2, age_of_servitude/the_garden_blooms#w325occ3, age_of_servitude/the_garden_blooms#w325occ4, age_of_servitude/the_garden_blooms#w325occ5, age_of_servitude/the_garden_blooms#w325occ6
+- **build** ×7 (lines 32, 88, 92, 126, 160, 240, 287): age_of_servitude/the_garden_blooms#w706, age_of_servitude/the_garden_blooms#w706occ2, age_of_servitude/the_garden_blooms#w706occ3, age_of_servitude/the_garden_blooms#w706occ4, age_of_servitude/the_garden_blooms#w706occ5, age_of_servitude/the_garden_blooms#w706occ6 …
+- **night** ×4 (lines 32, 271, 279, 293): age_of_servitude/the_garden_blooms#w1683, age_of_servitude/the_garden_blooms#w1683occ2, age_of_servitude/the_garden_blooms#w1683occ3, age_of_servitude/the_garden_blooms#w1683occ4
+- **harmonics** ×5 (lines 34, 156, 238, 261, 273) [variant of Harmonics]: age_of_servitude/the_garden_blooms#w998, age_of_servitude/the_garden_blooms#w998occ2, age_of_servitude/the_garden_blooms#w998occ3, age_of_servitude/the_garden_blooms#w998occ4, age_of_servitude/the_garden_blooms#w998occ5
+- **mountain** ×30 (lines 44, 47, 54, 56, 60, 64, 82, 88, 90, 105, 132, 135, 138, 142, 146, 148, 150, 154, 156, 158, 162, 177, 186, 218, 224, 238): L44, L47, age_of_servitude/the_garden_blooms#w717, age_of_servitude/the_garden_blooms#w717occ2, age_of_servitude/the_garden_blooms#w717occ3, age_of_servitude/the_garden_blooms#w717occ4 …
+- **obelisks** ×6 (lines 44, 62, 196, 238, 265, 293) [variant of Obelisks]: L44, age_of_servitude/the_garden_blooms#w2573, age_of_servitude/the_garden_blooms#w2573occ2, age_of_servitude/the_garden_blooms#w2573occ3, age_of_servitude/the_garden_blooms#w2573occ4, age_of_servitude/the_garden_blooms#w2573occ5
+- **peak** ×6 (lines 47, 124, 186, 209, 222, 240): L47, age_of_servitude/the_garden_blooms#w2025, age_of_servitude/the_garden_blooms#w2025occ2, L209, age_of_servitude/the_garden_blooms#w2025occ3, age_of_servitude/the_garden_blooms#w2025occ4
+- **Mountain Giants** ×7 (lines 49, 50, 75, 86, 112, 162, 218) [capitalised mid-sentence]: L49, L50, L75, age_of_servitude/the_garden_blooms#w2439, age_of_servitude/the_garden_blooms#w2439occ2, age_of_servitude/the_garden_blooms#w2439occ3 …
+- **Takes place** ×6 (lines 51, 77, 107, 139, 177, 213): L51, L77, L107, L139, L177, L213
+- **beauty** ×4 (lines 60, 154, 162, 265): age_of_servitude/the_garden_blooms#w2571, age_of_servitude/the_garden_blooms#w2571occ2, age_of_servitude/the_garden_blooms#w2571occ3, age_of_servitude/the_garden_blooms#w2571occ4
+- **underground water** ×3 (lines 62, 124, 186): age_of_servitude/the_garden_blooms#w2146, age_of_servitude/the_garden_blooms#w2146occ2, age_of_servitude/the_garden_blooms#w2146occ4
+- **water** ×4 (lines 62, 124, 186, 218): age_of_servitude/the_garden_blooms#w571, age_of_servitude/the_garden_blooms#w571occ2, age_of_servitude/the_garden_blooms#w571occ4, age_of_servitude/the_garden_blooms#w571occ5
+- **island** ×7 (lines 64, 126, 148, 158, 182, 293): age_of_servitude/the_garden_blooms#w2063, age_of_servitude/the_garden_blooms#w2063occ2, age_of_servitude/the_garden_blooms#w2063occ3, age_of_servitude/the_garden_blooms#w2063occ4, age_of_servitude/the_garden_blooms#w2063occ5, age_of_servitude/the_garden_blooms#w2063occ6 …
+- **sky** ×6 (lines 64, 228, 236, 256, 271, 279): age_of_servitude/the_garden_blooms#w445, age_of_servitude/the_garden_blooms#w445occ2, age_of_servitude/the_garden_blooms#w445occ3, L256, age_of_servitude/the_garden_blooms#w445occ4, age_of_servitude/the_garden_blooms#w445occ5
+- **cliff** ×8 (lines 70, 73, 76, 80, 88, 90, 92, 107): L70, L73, L76, age_of_servitude/the_garden_blooms#w624, age_of_servitude/the_garden_blooms#w624occ2, age_of_servitude/the_garden_blooms#w624occ3 …
+- **basin** ×4 (lines 70, 76, 88, 92): L70, L76, age_of_servitude/the_garden_blooms#w2623, age_of_servitude/the_garden_blooms#w2623occ2
+- **garden** ×3 (lines 76, 90, 301) [variant of Garden]: L76, age_of_servitude/the_garden_blooms#w2459occ2, age_of_servitude/the_garden_blooms#w2459occ3
+- **persistence** ×3 (lines 80, 94, 244): age_of_servitude/the_garden_blooms#w2030, age_of_servitude/the_garden_blooms#w2030occ2, age_of_servitude/the_garden_blooms#w2030occ3
+- **cooperation** ×7 (lines 86, 126, 162, 182, 212, 240, 295): age_of_servitude/the_garden_blooms#w931, age_of_servitude/the_garden_blooms#w931occ2, age_of_servitude/the_garden_blooms#w931occ3, age_of_servitude/the_garden_blooms#w931occ4, L212, age_of_servitude/the_garden_blooms#w931occ5 …
+- **Desert Giants** ×4 (lines 86, 112, 162, 218): age_of_servitude/the_garden_blooms#w2441occ2, age_of_servitude/the_garden_blooms#w2441occ3, age_of_servitude/the_garden_blooms#w2441occ4, age_of_servitude/the_garden_blooms#w2441occ5
+- **copper-grey Giants** ×2 (lines 86, 186): age_of_servitude/the_garden_blooms#w1386, age_of_servitude/the_garden_blooms#w1386occ2
+- **mainland** ×5 (lines 86, 126, 158, 173, 182): age_of_servitude/the_garden_blooms#w2609, age_of_servitude/the_garden_blooms#w2609occ2, age_of_servitude/the_garden_blooms#w2609occ3, L173, age_of_servitude/the_garden_blooms#w2609occ4
+- **Prime connection** ×4 (lines 92, 194, 263, 289): age_of_servitude/the_garden_blooms#w1439, age_of_servitude/the_garden_blooms#w1439occ2, age_of_servitude/the_garden_blooms#w1439occ3, age_of_servitude/the_garden_blooms#w1439occ4
+- **Aeon Keepers** ×9 (lines 92, 222, 230, 232, 242, 255, 263, 287, 289) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: age_of_servitude/the_garden_blooms#w45, age_of_servitude/the_garden_blooms#w45occ2, age_of_servitude/the_garden_blooms#w45occ3, age_of_servitude/the_garden_blooms#w45occ4, age_of_servitude/the_garden_blooms#w45occ5, L255 …
+- **fortifications** ×2 (lines 92, 162): age_of_servitude/the_garden_blooms#w2634, age_of_servitude/the_garden_blooms#w2634occ2
+- **chambers** ×8 (lines 106, 116, 122, 132, 138, 154, 156, 162) [variant of Chambers]: L106, age_of_servitude/the_garden_blooms#w2656, age_of_servitude/the_garden_blooms#w2656occ2, L132, L138, age_of_servitude/the_garden_blooms#w2656occ3 …
+- **valley** ×6 (lines 112, 226, 253, 261, 269, 295): age_of_servitude/the_garden_blooms#w2643, age_of_servitude/the_garden_blooms#w2643occ2, L253, age_of_servitude/the_garden_blooms#w2643occ3, age_of_servitude/the_garden_blooms#w2643occ4, age_of_servitude/the_garden_blooms#w2643occ5
+- **Giant factions** ×5 (lines 112, 162, 188, 211, 218): age_of_servitude/the_garden_blooms#w1399occ4, age_of_servitude/the_garden_blooms#w1399occ6, age_of_servitude/the_garden_blooms#w1399occ7, L211, age_of_servitude/the_garden_blooms#w1399occ8
+- **Forest Giants** ×3 (lines 112, 162, 218): age_of_servitude/the_garden_blooms#w2444, age_of_servitude/the_garden_blooms#w2444occ2, age_of_servitude/the_garden_blooms#w2444occ3
+- **vegetation** ×2 (lines 116, 224): age_of_servitude/the_garden_blooms#w433, age_of_servitude/the_garden_blooms#w433occ2
+- **acoustic properties** ×2 (lines 116, 156): age_of_servitude/the_garden_blooms#w2657, age_of_servitude/the_garden_blooms#w2657occ2
+- **chamber** ×2 (lines 118, 160): age_of_servitude/the_garden_blooms#w2662, age_of_servitude/the_garden_blooms#w2662occ2
+- **pyramids** ×5 (lines 122, 126, 196, 265, 293) [variant of Pyramids]: age_of_servitude/the_garden_blooms#w2678, age_of_servitude/the_garden_blooms#w2678occ2, age_of_servitude/the_garden_blooms#w2678occ3, age_of_servitude/the_garden_blooms#w2678occ4, age_of_servitude/the_garden_blooms#w2678occ5
+- **something** ×9 (lines 122, 126, 200, 232, 263, 271, 273, 287): age_of_servitude/the_garden_blooms#w128, age_of_servitude/the_garden_blooms#w128occ2, age_of_servitude/the_garden_blooms#w128occ3, age_of_servitude/the_garden_blooms#w128occ4, age_of_servitude/the_garden_blooms#w128occ5, age_of_servitude/the_garden_blooms#w128occ6 …
+- **monuments** ×4 (lines 126, 253, 261, 295): age_of_servitude/the_garden_blooms#w2299, L253, age_of_servitude/the_garden_blooms#w2299occ2, age_of_servitude/the_garden_blooms#w2299occ3
+- **species** ×5 (lines 126, 162, 218, 236, 240): age_of_servitude/the_garden_blooms#w1944, age_of_servitude/the_garden_blooms#w1944occ2, age_of_servitude/the_garden_blooms#w1944occ3, age_of_servitude/the_garden_blooms#w1944occ4, age_of_servitude/the_garden_blooms#w1944occ5
+- **Tidecaller mountain** ×6 (lines 135, 162, 177, 186, 224, 238): L135, age_of_servitude/the_garden_blooms#w2699occ3, L177, age_of_servitude/the_garden_blooms#w2699occ4, age_of_servitude/the_garden_blooms#w2699occ5, age_of_servitude/the_garden_blooms#w2699occ6
+- **Tidecaller Giants** ×1 (lines 137) [capitalised mid-sentence]: L137
+- **spiraling glass-smooth chambers** ×1 (lines 138): L138
+- **water-music channels** ×1 (lines 138): L138
+- **Tidecallers** ×6 (lines 142, 148, 150, 154, 158, 218) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w2692, age_of_servitude/the_garden_blooms#w2692occ2, age_of_servitude/the_garden_blooms#w2692occ3, age_of_servitude/the_garden_blooms#w2692occ4, age_of_servitude/the_garden_blooms#w2692occ5, age_of_servitude/the_garden_blooms#w2692occ6
+- **patience** ×2 (lines 144, 240): age_of_servitude/the_garden_blooms#w474, age_of_servitude/the_garden_blooms#w474occ2
+- **water's edge** ×1 (lines 146): age_of_servitude/the_garden_blooms#w571occ3
+- **precision** ×4 (lines 146, 150, 156, 220): age_of_servitude/the_garden_blooms#w153, age_of_servitude/the_garden_blooms#w153occ2, age_of_servitude/the_garden_blooms#w153occ3, age_of_servitude/the_garden_blooms#w153occ4
+- **fear** ×6 (lines 148, 150, 160, 236, 240, 293): age_of_servitude/the_garden_blooms#w1397, age_of_servitude/the_garden_blooms#w1397occ2, age_of_servitude/the_garden_blooms#w1397occ3, age_of_servitude/the_garden_blooms#w1397occ4, age_of_servitude/the_garden_blooms#w1397occ5, age_of_servitude/the_garden_blooms#w1397occ6
+- **meditation halls** ×1 (lines 154): age_of_servitude/the_garden_blooms#w2449
+- **gathering places** ×1 (lines 154): age_of_servitude/the_garden_blooms#w1084
+- **storage** ×1 (lines 154): age_of_servitude/the_garden_blooms#w2724
+- **coral forests** ×1 (lines 154): age_of_servitude/the_garden_blooms#w1390
+- **tidal rhythms** ×1 (lines 154): age_of_servitude/the_garden_blooms#w231
+- **walls** ×2 (lines 156, 160): age_of_servitude/the_garden_blooms#w1114, age_of_servitude/the_garden_blooms#w1114occ2
+- **whispered harmonics** ×1 (lines 156): age_of_servitude/the_garden_blooms#w1566
+- **cathedral clarity** ×1 (lines 156): age_of_servitude/the_garden_blooms#w2733
+- **Water channels** ×1 (lines 158): age_of_servitude/the_garden_blooms#w208
+- **underground streams** ×1 (lines 158): age_of_servitude/the_garden_blooms#w2146occ3
+- **carved passages** ×1 (lines 158): age_of_servitude/the_garden_blooms#w443occ4
+- **sing** ×2 (lines 158, 265): age_of_servitude/the_garden_blooms#w2738, age_of_servitude/the_garden_blooms#w2738occ2
+- **tidal causeway** ×1 (lines 158): age_of_servitude/the_garden_blooms#w231occ2
+- **Seraneth** ×7 (lines 160, 228, 230, 263, 269, 277, 289) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w2745, age_of_servitude/the_garden_blooms#w2745occ2, age_of_servitude/the_garden_blooms#w2745occ3, age_of_servitude/the_garden_blooms#w2745occ4, age_of_servitude/the_garden_blooms#w2745occ5, age_of_servitude/the_garden_blooms#w2745occ6 …
+- **bioluminescence** ×2 (lines 160, 228): age_of_servitude/the_garden_blooms#w1655, age_of_servitude/the_garden_blooms#w1655occ2
+- **starlight** ×1 (lines 160): age_of_servitude/the_garden_blooms#w2749
+- **meditation chambers** ×1 (lines 162): age_of_servitude/the_garden_blooms#w2449occ2
+- **Garden** ×10 (lines 164, 200, 222, 240, 253, 256, 257, 287, 293, 297) [capitalised mid-sentence, variant of garden]: age_of_servitude/the_garden_blooms#w1677, age_of_servitude/the_garden_blooms#w1677occ2, age_of_servitude/the_garden_blooms#w1677occ3, age_of_servitude/the_garden_blooms#w1677occ4, L253, L256 …
+- **year 312** ×2 (lines 168, 174): age_of_servitude/the_garden_blooms#w2461occ7, L174
+- **scene 005.6** ×2 (lines 170, 213): L170, L213
+- **mapping** ×3 (lines 170, 184, 213): L170, age_of_servitude/the_garden_blooms#w2773, L213
+- **sites** ×3 (lines 173, 184, 198): L173, age_of_servitude/the_garden_blooms#w1359, age_of_servitude/the_garden_blooms#w1359occ2
+- **Nexus Points** ×7 (lines 176, 180, 190, 192, 198, 213) [capitalised mid-sentence]: L176, age_of_servitude/the_garden_blooms#w2766, age_of_servitude/the_garden_blooms#w2766occ2, age_of_servitude/the_garden_blooms#w2766occ3, age_of_servitude/the_garden_blooms#w2766occ4, age_of_servitude/the_garden_blooms#w2766occ5 …
+- **collective recognition** ×2 (lines 180, 283): age_of_servitude/the_garden_blooms#w405, age_of_servitude/the_garden_blooms#w405occ2
+- **locations** ×1 (lines 182): age_of_servitude/the_garden_blooms#w2770
+- **Vrill-energy** ×2 (lines 182, 192): age_of_servitude/the_garden_blooms#w1072occ2, age_of_servitude/the_garden_blooms#w1072occ3
+- **consciousness-touch** ×3 (lines 182, 190, 261): age_of_servitude/the_garden_blooms#w30occ10, age_of_servitude/the_garden_blooms#w30occ13, age_of_servitude/the_garden_blooms#w30occ24
+- **elements** ×1 (lines 182) [variant of Elements]: age_of_servitude/the_garden_blooms#w1748
+- **planetary consciousness** ×2 (lines 184, 200): age_of_servitude/the_garden_blooms#w103, age_of_servitude/the_garden_blooms#w103occ5
+- **island's center** ×1 (lines 186): age_of_servitude/the_garden_blooms#w2063occ7
+- **volcanic heat** ×1 (lines 186): age_of_servitude/the_garden_blooms#w1511
+- **highest peak** ×1 (lines 186): age_of_servitude/the_garden_blooms#w2778
+- **crescent range** ×1 (lines 186): age_of_servitude/the_garden_blooms#w2593occ2
+- **obelisk cluster** ×1 (lines 186): age_of_servitude/the_garden_blooms#w2546occ4
+- **caves** ×1 (lines 186): age_of_servitude/the_garden_blooms#w548
+- **forest valleys** ×1 (lines 186): age_of_servitude/the_garden_blooms#w1413
+- **coastal promontories** ×1 (lines 186): age_of_servitude/the_garden_blooms#w458
+- **Natural architecture** ×1 (lines 188): age_of_servitude/the_garden_blooms#w2784
+- **planet** ×2 (lines 188, 198): age_of_servitude/the_garden_blooms#w268, age_of_servitude/the_garden_blooms#w268occ2
+- **planetary vrill-flow** ×1 (lines 190): age_of_servitude/the_garden_blooms#w103occ2
+- **consciousness development** ×1 (lines 190): age_of_servitude/the_garden_blooms#w30occ12
+- **Healing** ×1 (lines 190): age_of_servitude/the_garden_blooms#w2795
+- **Elements** ×1 (lines 190) [variant of elements]: age_of_servitude/the_garden_blooms#w2797
+- **spoken frequencies** ×1 (lines 190): age_of_servitude/the_garden_blooms#w2224occ2
+- **planetary-scale communication network** ×1 (lines 192): age_of_servitude/the_garden_blooms#w103occ3
+- **perceive** ×2 (lines 192, 281): age_of_servitude/the_garden_blooms#w115, age_of_servitude/the_garden_blooms#w115occ2
+- **dimensions** ×4 (lines 194, 222, 281, 289): age_of_servitude/the_garden_blooms#w250, age_of_servitude/the_garden_blooms#w250occ2, age_of_servitude/the_garden_blooms#w250occ3, age_of_servitude/the_garden_blooms#w250occ4
+- **Infrastructure** ×1 (lines 194): age_of_servitude/the_garden_blooms#w2804
+- **Foundation** ×1 (lines 194): age_of_servitude/the_garden_blooms#w2805
+- **Chambers** ×1 (lines 196) [variant of chambers]: age_of_servitude/the_garden_blooms#w2810
+- **Architecture** ×1 (lines 196): age_of_servitude/the_garden_blooms#w2811
+- **Earth** ×1 (lines 196) [capitalised mid-sentence, also a Codex name: location Earth]: age_of_servitude/the_garden_blooms#w116
+- **web of resonance** ×1 (lines 198): age_of_servitude/the_garden_blooms#w2815
+- **world** ×8 (lines 198, 224, 228, 242, 256, 265, 291, 295): age_of_servitude/the_garden_blooms#w510, age_of_servitude/the_garden_blooms#w510occ2, age_of_servitude/the_garden_blooms#w510occ3, age_of_servitude/the_garden_blooms#w510occ4, L256, age_of_servitude/the_garden_blooms#w510occ5 …
+- **biological life** ×1 (lines 200): age_of_servitude/the_garden_blooms#w1040
+- **geological awareness** ×1 (lines 200): age_of_servitude/the_garden_blooms#w475
+- **year 448** ×2 (lines 204, 210): age_of_servitude/the_garden_blooms#w2461occ9, L210
+- **scene 005.7** ×1 (lines 206): L206
+- **regional crystallization** ×1 (lines 206): L206
+- **festival** ×1 (lines 206): L206
+- **Island peak observation platform** ×1 (lines 209): L209
+- **observation platform** ×2 (lines 209, 222): L209, age_of_servitude/the_garden_blooms#w137
+- **regional territories** ×2 (lines 209, 212): L209, L212
+- **territories** ×4 (lines 209, 212, 216, 220): L209, L212, age_of_servitude/the_garden_blooms#w2438, age_of_servitude/the_garden_blooms#w2438occ2
+- **Nephoretti assembly** ×1 (lines 211): L211
+- **Four centuries** ×1 (lines 212): L212
+- **crystallized regional territories** ×1 (lines 212): L212
+- **Festival of First Contact** ×3 (lines 212, 236, 256): L212, age_of_servitude/the_garden_blooms#w2876, L256
+- **relationship** ×1 (lines 212): L212
+- **gameplay-to-cutscene** ×1 (lines 214): age_of_servitude/the_garden_blooms#w2826
+- **cutscene** ×3 (lines 214, 258, 259): age_of_servitude/the_garden_blooms#w2827, age_of_servitude/the_garden_blooms#w2827occ2, age_of_servitude/the_garden_blooms#w2827occ3
+- **crystallized** ×1 (lines 216): age_of_servitude/the_garden_blooms#w471
+- **Different Giant factions** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1764occ2
+- **environments** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2830
+- **coastal regions** ×1 (lines 218): age_of_servitude/the_garden_blooms#w458occ2
+- **island mountain** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2063occ8
+- **jade-green forms** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1384occ2
+- **high peaks** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2758occ2
+- **cliff faces** ×1 (lines 218): age_of_servitude/the_garden_blooms#w624occ5
+- **charcoal-grey bodies** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1387occ3
+- **thin air** ×1 (lines 218): age_of_servitude/the_garden_blooms#w955
+- **air** ×3 (lines 218, 234, 238): age_of_servitude/the_garden_blooms#w1245, age_of_servitude/the_garden_blooms#w1245occ2, age_of_servitude/the_garden_blooms#w1245occ3
+- **frozen temperatures** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1921
+- **sun-baked expanses** ×1 (lines 218): age_of_servitude/the_garden_blooms#w797occ4
+- **burnt-red stone-flesh** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1385occ2
+- **woodlands** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2836
+- **green-brown forms** ×1 (lines 218): age_of_servitude/the_garden_blooms#w1119occ3
+- **ancient trees** ×1 (lines 218): age_of_servitude/the_garden_blooms#w821
+- **Copper-grey underground Giants** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2145
+- **tunnel networks** ×1 (lines 218): age_of_servitude/the_garden_blooms#w2838
+- **darkness** ×4 (lines 218, 281, 287, 295) [variant of Darkness]: age_of_servitude/the_garden_blooms#w1694, age_of_servitude/the_garden_blooms#w1694occ2, age_of_servitude/the_garden_blooms#w1694occ3, age_of_servitude/the_garden_blooms#w1694occ4
+- **deep earth** ×1 (lines 218): age_of_servitude/the_garden_blooms#w494occ6
+- **bridges** ×1 (lines 220): age_of_servitude/the_garden_blooms#w1611
+- **refinement of consciousness-touch** ×1 (lines 220): age_of_servitude/the_garden_blooms#w2840
+- **construction projects** ×1 (lines 220): age_of_servitude/the_garden_blooms#w2668occ2
+- **island's highest point** ×1 (lines 222): age_of_servitude/the_garden_blooms#w2063occ9
+- **Pyramids** ×2 (lines 224, 238) [variant of pyramids]: age_of_servitude/the_garden_blooms#w2844, age_of_servitude/the_garden_blooms#w2844occ2
+- **Obelisks** ×1 (lines 224) [variant of obelisks]: age_of_servitude/the_garden_blooms#w2847
+- **internal waterworks** ×1 (lines 224): age_of_servitude/the_garden_blooms#w2116
+- **Living architecture** ×1 (lines 224): age_of_servitude/the_garden_blooms#w2849
+- **purposes** ×3 (lines 230, 287, 291): age_of_servitude/the_garden_blooms#w1193, age_of_servitude/the_garden_blooms#w1193occ2, age_of_servitude/the_garden_blooms#w1193occ3
+- **individual choice** ×1 (lines 230): age_of_servitude/the_garden_blooms#w1336
+- **thought-seeds** ×3 (lines 232, 242, 263): age_of_servitude/the_garden_blooms#w23occ2, age_of_servitude/the_garden_blooms#w23occ3, age_of_servitude/the_garden_blooms#w23occ4
+- **celebration** ×4 (lines 236, 261, 273, 283): age_of_servitude/the_garden_blooms#w2873, age_of_servitude/the_garden_blooms#w2873occ2, age_of_servitude/the_garden_blooms#w2873occ3, age_of_servitude/the_garden_blooms#w2873occ4
+- **beginning** ×2 (lines 236, 299): age_of_servitude/the_garden_blooms#w859, age_of_servitude/the_garden_blooms#w859occ2
+- **day** ×2 (lines 236, 271): age_of_servitude/the_garden_blooms#w792, age_of_servitude/the_garden_blooms#w792occ2
+- **Music** ×2 (lines 238, 283): age_of_servitude/the_garden_blooms#w2879, age_of_servitude/the_garden_blooms#w2879occ2
+- **ocean-song** ×1 (lines 238): age_of_servitude/the_garden_blooms#w1255occ4
+- **planetary network** ×1 (lines 238): age_of_servitude/the_garden_blooms#w103occ6
+- **trauma** ×1 (lines 240): age_of_servitude/the_garden_blooms#w2321
+- **separately** ×1 (lines 240): age_of_servitude/the_garden_blooms#w2882
+- **Veil** ×1 (lines 242) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w187
+- **five hundred years** ×3 (lines 244, 287, 297): age_of_servitude/the_garden_blooms#w1670occ2, age_of_servitude/the_garden_blooms#w1670occ4, age_of_servitude/the_garden_blooms#w1670occ5
+- **year 500** ×2 (lines 248, 254): age_of_servitude/the_garden_blooms#w2461occ10, L254
+- **scene 005.8** ×1 (lines 250): L250
+- **first coming arrival** ×1 (lines 250): L250
+- **location: Central valley / Garden monuments** ×1 (lines 253): L253
+- **time: year 500** ×1 (lines 254): L254
+- **participants: Senareth, Elyraen, Giant clans, Nephoretti assembly, arriving forces, Aeon Keepers (remote warning)** ×1 (lines 255): L255
+- **500-year Garden era** ×2 (lines 256, 257): L256, L257
+- **void-black** ×2 (lines 256, 279): L256, age_of_servitude/the_garden_blooms#w1123
+- **Anunnaki geometric vessels** ×1 (lines 256): L256
+- **vessels** ×2 (lines 256, 287): L256, age_of_servitude/the_garden_blooms#w2948
+- **harvest** ×3 (lines 256, 291, 299): L256, age_of_servitude/the_garden_blooms#w2952, age_of_servitude/the_garden_blooms#w2952occ2
+- **Anunnaki orbital entry** ×1 (lines 257): L257
+- **chapter 006** ×1 (lines 257): L257
+- **First Coming** ×2 (lines 259, 285) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w1678occ2, age_of_servitude/the_garden_blooms#w1678occ3
+- **evening** ×1 (lines 261): age_of_servitude/the_garden_blooms#w2889
+- **largest valley** ×1 (lines 261): age_of_servitude/the_garden_blooms#w1422occ2
+- **joy** ×1 (lines 261): age_of_servitude/the_garden_blooms#w2225
+- **existence** ×1 (lines 261): age_of_servitude/the_garden_blooms#w377
+- **community** ×1 (lines 261): age_of_servitude/the_garden_blooms#w1967
+- **Ethereal Realm** ×1 (lines 263) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w11
+- **colors** ×3 (lines 265, 267, 279): age_of_servitude/the_garden_blooms#w1382, age_of_servitude/the_garden_blooms#w1382occ2, age_of_servitude/the_garden_blooms#w1382occ3
+- **newly-formed eyes** ×1 (lines 265): age_of_servitude/the_garden_blooms#w1252
+- **Orange** ×1 (lines 265): age_of_servitude/the_garden_blooms#w2898
+- **purple** ×1 (lines 265): age_of_servitude/the_garden_blooms#w1617
+- **clouds** ×2 (lines 265, 279): age_of_servitude/the_garden_blooms#w1144, age_of_servitude/the_garden_blooms#w1144occ2
+- **mountain peaks** ×1 (lines 265): age_of_servitude/the_garden_blooms#w717occ23
+- **forest canopies** ×1 (lines 265): age_of_servitude/the_garden_blooms#w1413occ3
+- **dim** ×1 (lines 267): age_of_servitude/the_garden_blooms#w2901
+- **sunset** ×2 (lines 271, 279): age_of_servitude/the_garden_blooms#w1654, age_of_servitude/the_garden_blooms#w1654occ2
+- **fading** ×1 (lines 271): age_of_servitude/the_garden_blooms#w1650
+- **naturally** ×1 (lines 271): age_of_servitude/the_garden_blooms#w2906
+- **unnaturally** ×1 (lines 271): age_of_servitude/the_garden_blooms#w2908
+- **interposing** ×1 (lines 271): age_of_servitude/the_garden_blooms#w2909
+- **light** ×3 (lines 271, 279, 281): age_of_servitude/the_garden_blooms#w1136, age_of_servitude/the_garden_blooms#w1136occ2, age_of_servitude/the_garden_blooms#w1136occ3
+- **reaching** ×1 (lines 271): age_of_servitude/the_garden_blooms#w767
+- **confusion** ×1 (lines 273): age_of_servitude/the_garden_blooms#w1489
+- **alarm** ×1 (lines 273): age_of_servitude/the_garden_blooms#w2911
+- **Darkness** ×1 (lines 275) [variant of darkness]: age_of_servitude/the_garden_blooms#w2920
+- **speed** ×1 (lines 275): age_of_servitude/the_garden_blooms#w1794
+- **direction** ×1 (lines 275): age_of_servitude/the_garden_blooms#w2921
+- **going black** ×1 (lines 279): age_of_servitude/the_garden_blooms#w1993
+- **natural black** ×1 (lines 279): age_of_servitude/the_garden_blooms#w1888occ5
+- **stars** ×1 (lines 279): age_of_servitude/the_garden_blooms#w1133
+- **Absolute absence of light** ×1 (lines 279): age_of_servitude/the_garden_blooms#w2925
+- **infection** ×1 (lines 279): age_of_servitude/the_garden_blooms#w2927
+- **heavens** ×1 (lines 279): age_of_servitude/the_garden_blooms#w2928
+- **familiar constellations** ×1 (lines 279): age_of_servitude/the_garden_blooms#w2932
+- **shapes** ×1 (lines 281): age_of_servitude/the_garden_blooms#w2934
+- **Massive** ×1 (lines 281): age_of_servitude/the_garden_blooms#w455
+- **comprehension** ×1 (lines 281): age_of_servitude/the_garden_blooms#w2935
+- **surfaces** ×1 (lines 281): age_of_servitude/the_garden_blooms#w1380
+- **visible** ×1 (lines 281): age_of_servitude/the_garden_blooms#w1552
+- **void** ×1 (lines 281): age_of_servitude/the_garden_blooms#w1123occ2
+- **manifesting** ×1 (lines 281): age_of_servitude/the_garden_blooms#w111
+- **belong** ×1 (lines 281): age_of_servitude/the_garden_blooms#w2940
+- **Harmonics** ×1 (lines 283) [variant of harmonics]: age_of_servitude/the_garden_blooms#w2943
+- **consciousnesses** ×1 (lines 283): age_of_servitude/the_garden_blooms#w240
+- **manifested** ×1 (lines 287): age_of_servitude/the_garden_blooms#w701
+- **worth defending** ×1 (lines 287): age_of_servitude/the_garden_blooms#w2894occ2
+- **Pelagor's paradise** ×1 (lines 287): age_of_servitude/the_garden_blooms#w480
+- **Tiamat** ×1 (lines 287) [capitalised mid-sentence]: age_of_servitude/the_garden_blooms#w308
+- **grief** ×1 (lines 289): age_of_servitude/the_garden_blooms#w2333
+- **determination** ×1 (lines 289): age_of_servitude/the_garden_blooms#w735
+- **final briefing** ×1 (lines 289): age_of_servitude/the_garden_blooms#w1046occ2
+- **compressed understanding** ×1 (lines 289): age_of_servitude/the_garden_blooms#w127occ3
+- **receive** ×1 (lines 289): age_of_servitude/the_garden_blooms#w1663
+- **enslave** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2953
+- **reshape** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2954
+- **stop** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2955
+- **endure** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2956
+- **preserve** ×1 (lines 291): age_of_servitude/the_garden_blooms#w311
+- **matters** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2957
+- **rebuild** ×1 (lines 291): age_of_servitude/the_garden_blooms#w2959
+- **first vessel** ×1 (lines 293): age_of_servitude/the_garden_blooms#w70occ12
+- **touched down** ×1 (lines 293): age_of_servitude/the_garden_blooms#w201occ2
+- **far side** ×1 (lines 293): age_of_servitude/the_garden_blooms#w2165
+- **impact** ×1 (lines 293): age_of_servitude/the_garden_blooms#w534
+- **tremors** ×1 (lines 293): age_of_servitude/the_garden_blooms#w2386
+- **toppled** ×1 (lines 293): age_of_servitude/the_garden_blooms#w2962
+- **die** ×1 (lines 295): age_of_servitude/the_garden_blooms#w2965
+- **descending shadow** ×1 (lines 295): age_of_servitude/the_garden_blooms#w2966
+- **bloomed** ×1 (lines 297): age_of_servitude/the_garden_blooms#w2967
+- **end of chapter 005-the garden blooms** ×1 (lines 301): age_of_servitude/the_garden_blooms#w1091occ2
+
+## Not found in the cited line (kept for review)
+
+- L82: cliff
+- L112: pyramid
+- L126: pyramid
+- L144: mountain
+- L166: 
+- L170: scene 0.5.6
+- L188: planetary consciousness
+- L188: surface
+- L192: meditation
+- L192: dimensions
+- L198: collaboration
+- L202: 
+- L226: valleys
+- L226: beaches
+- L226: forests
+- L228: Festival of First Contact
+- L230: vrill-connection
+- L230: dimensions
+- L234: Aeon Keepers
+- L234: thought-seeds
+- L234: falling
+- L246: 
+- L258: Major era transition
+- L258: First Coming invasion
+- L265: sunset
+- L269: sunset
+- L269: colors
+- L269: dim
+- L269: naturally
+- L269: day
+- L269: night
+- L269: smoothly
+- L269: progression
+- L269: yielding
+- L269: abruptly
+- L269: temperature
+- L269: seasonal cooling
+- L269: stone-fleshed
+- L269: shiver
+- L277: sky
+- L277: going black
+- L277: natural black
+- L277: night
+- L277: stars
+- L277: void-black
+- L277: absolute absence of light
+- L277: infection
+- L277: heavens
+- L277: familiar constellations
+- L281: sky
+- L281: going black
+- L281: natural black
+- L281: night
+- L281: stars
+- L281: void-black
+- L281: absolute absence of light
+- L281: infection
+- L281: heavens
+- L281: familiar constellations
+- L283: First Coming
+- L287: knew

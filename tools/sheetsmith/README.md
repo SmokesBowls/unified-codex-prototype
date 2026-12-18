@@ -27,6 +27,7 @@ Run both from the repo root. Edit `build_layouts.py`, not the generated layout f
 | Ob-Scene Profile | One page per entity. Main page (player_visible): identity, the six pools, consciousness/exhaustion/pain-shock tracks, States with `threshold_warning`, Conditions, Derived (with `stale`), current-scene Environment. Tabs (detail_expanded): attributes and resource accounting, effects, physiology and traits, equipment, relationships, progression and initialization, forms, sources, narrative. |
 | Ob-Scene Environment | The scene's `env.*` block, environmental effects, provenance. |
 | Ob-Scene Item | `material.*`, `equip.*`, `struct.*`, granted effects, provenance. |
+| Ob-Scene Test Bench | Test-only gameplay values for playtesting (not production, not canon). Tabs per category (TP, Actions, Resources); each row binds one override with `parameter`, `scope` (global/encounter/side/character), `target`, `value`, plus a tool-written `original`. Notes live in `codex_vault/Test Bench/`; `integration/engain/testbench.py` checks, compiles, compares, fills `original`, resets and loads them; EngAIn's `tier1/engainos/aproom/gameplay_balance.py` owns validation. |
 | Ob-Scene Element | One registry element: id, type, subtype (v1.2 §1.1), deprecation, aliases. The Classification table has a `default` row plus §5.3 context-override rows, and includes the A.2.1 visibility column. Also: type-specific fields, the §1.7 extraction override, provenance. |
 
 ## Rules
@@ -87,6 +88,6 @@ Sheetsmith 0.12.0 record-sets refuse text fields, which is why forms and compani
 
 ## Open
 
-- Nothing reads these notes yet. `codex/sheet.py` maps only the `Ob-Scene Character` layout, which is unchanged; EngAIn has no profile reader.
+- **The compiler reads `Ob-Scene Profile` notes (2026-12-16).** `codex/sheet.py` compiles one structured `profile` property keyed by section label, row name and column, with nothing flattened, defaulted or derived. `Ob-Scene Character` is read for backward compatibility only. EngAIn has no profile reader yet.
 - `check_layouts.js` depends on minified Sheetsmith 0.12.0 internals (`dt`, `Le`, `Ty`, `Sf`). After a plugin update it may fail with an error, never a false pass.
 - Snapshot cadence for engine write-back is still undetermined (Task 4 A.1).

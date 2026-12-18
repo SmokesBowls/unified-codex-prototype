@@ -1,0 +1,255 @@
+---
+chapter_number: '085'
+chapter: fragmented_beginning/ancient_knowledge
+index_kind: objects
+source: book_16_fragmented_beginning/085_ancient_knowledge.md
+source_sha256: c95ecabdfa047d262e8676df4537b475e92be5105ae8f654fecee84678172b03
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · fragmented_beginning/ancient_knowledge
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **the forest floor** ×1 (lines 6): fragmented_beginning/ancient_knowledge#w20
+- **Rongtai** ×34 (lines 6, 8, 10, 14, 24, 34, 36, 38, 44, 50, 54, 58, 60, 64, 68, 72, 74, 82, 86, 90, 96, 100, 102, 106, 110, 112, 124, 134, 142, 154, 168, 176, 180, 197) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w17130, fragmented_beginning/ancient_knowledge#w17130occ2, fragmented_beginning/ancient_knowledge#w17130occ3, fragmented_beginning/ancient_knowledge#w17130occ4, fragmented_beginning/ancient_knowledge#w17130occ5, fragmented_beginning/ancient_knowledge#w17130occ6 …
+- **Isla** ×38 (lines 6, 12, 20, 24, 28, 32, 34, 36, 40, 42, 48, 50, 52, 56, 62, 70, 76, 78, 84, 88, 94, 98, 108, 112, 116, 120, 126, 130, 138, 148, 150, 160, 162, 164, 176, 178, 182) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w17249, fragmented_beginning/ancient_knowledge#w17249occ2, fragmented_beginning/ancient_knowledge#w17249occ3, fragmented_beginning/ancient_knowledge#w17249occ4, fragmented_beginning/ancient_knowledge#w17249occ5, fragmented_beginning/ancient_knowledge#w17249occ6 …
+- **eyes** ×11 (lines 6, 28, 108, 114, 122, 124, 144, 150, 194, 203, 206): fragmented_beginning/ancient_knowledge#w1180, fragmented_beginning/ancient_knowledge#w1180occ2, fragmented_beginning/ancient_knowledge#w1180occ3, fragmented_beginning/ancient_knowledge#w1180occ4, fragmented_beginning/ancient_knowledge#w1180occ5, fragmented_beginning/ancient_knowledge#w1180occ6 …
+- **details** ×2 (lines 6, 138): fragmented_beginning/ancient_knowledge#w2262, fragmented_beginning/ancient_knowledge#w2262occ2
+- **crystalline formations** ×1 (lines 8): fragmented_beginning/ancient_knowledge#w36
+- **dwellings** ×1 (lines 8): fragmented_beginning/ancient_knowledge#w2633
+- **patterns** ×8 (lines 8, 42, 56, 78, 80, 122, 132, 134): fragmented_beginning/ancient_knowledge#w97, fragmented_beginning/ancient_knowledge#w97occ2, fragmented_beginning/ancient_knowledge#w97occ3, fragmented_beginning/ancient_knowledge#w97occ4, fragmented_beginning/ancient_knowledge#w97occ5, fragmented_beginning/ancient_knowledge#w97occ6 …
+- **texts** ×18 (lines 8, 24, 26, 48, 50, 52, 54, 62, 82, 84, 86, 98, 116, 130, 138, 146, 164): fragmented_beginning/ancient_knowledge#w10252, fragmented_beginning/ancient_knowledge#w10252occ2, fragmented_beginning/ancient_knowledge#w10252occ3, fragmented_beginning/ancient_knowledge#w10252occ4, fragmented_beginning/ancient_knowledge#w10252occ5, fragmented_beginning/ancient_knowledge#w10252occ6 …
+- **Ironspire** ×14 (lines 8, 24, 56, 84, 108, 130, 132, 144, 162, 164, 182, 186, 213) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w2635, fragmented_beginning/ancient_knowledge#w2635occ2, fragmented_beginning/ancient_knowledge#w2635occ3, fragmented_beginning/ancient_knowledge#w2635occ5, fragmented_beginning/ancient_knowledge#w2635occ6, fragmented_beginning/ancient_knowledge#w2635occ7 …
+- **small pack of supplies** ×1 (lines 10): fragmented_beginning/ancient_knowledge#w1634
+- **shadow-light abilities** ×3 (lines 10, 38, 110): fragmented_beginning/ancient_knowledge#w799, fragmented_beginning/ancient_knowledge#w799occ3, fragmented_beginning/ancient_knowledge#w799occ6
+- **Mr. GPT** ×22 (lines 10, 30, 36, 60, 68, 100, 106, 120, 128, 132, 134, 136, 140, 144, 148, 152, 156, 162, 166, 170, 172, 184) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w17108, fragmented_beginning/ancient_knowledge#w17108occ2, fragmented_beginning/ancient_knowledge#w17108occ3, fragmented_beginning/ancient_knowledge#w17108occ4, fragmented_beginning/ancient_knowledge#w17108occ5, fragmented_beginning/ancient_knowledge#w17108occ6 …
+- **sanctuary** ×7 (lines 10, 14, 30, 62, 106, 174, 184): fragmented_beginning/ancient_knowledge#w4884, fragmented_beginning/ancient_knowledge#w4884occ2, fragmented_beginning/ancient_knowledge#w4884occ3, fragmented_beginning/ancient_knowledge#w4884occ4, fragmented_beginning/ancient_knowledge#w4884occ5, fragmented_beginning/ancient_knowledge#w4884occ6 …
+- **Kavurn's Echo** ×4 (lines 14, 18, 30, 102): fragmented_beginning/ancient_knowledge#w18767, fragmented_beginning/ancient_knowledge#w18767occ2, fragmented_beginning/ancient_knowledge#w18767occ3, fragmented_beginning/ancient_knowledge#w18767occ4
+- **a frozen soundwave** ×2 (lines 14, 102): fragmented_beginning/ancient_knowledge#w27occ3, fragmented_beginning/ancient_knowledge#w27occ25
+- **frozen soundwave** ×2 (lines 14, 102): fragmented_beginning/ancient_knowledge#w1921, fragmented_beginning/ancient_knowledge#w1921occ2
+- **moss-patterned skin** ×1 (lines 16): fragmented_beginning/ancient_knowledge#w2150
+- **small crystal formations** ×1 (lines 16) [variant of Small crystal formations]: fragmented_beginning/ancient_knowledge#w1634occ2
+- **pouch** ×3 (lines 18, 20, 28): fragmented_beginning/ancient_knowledge#w11865, fragmented_beginning/ancient_knowledge#w11865occ2, fragmented_beginning/ancient_knowledge#w11865occ3
+- **Earth Giant waymarkers** ×2 (lines 20, 58): fragmented_beginning/ancient_knowledge#w116occ4, fragmented_beginning/ancient_knowledge#w116occ7
+- **crystal fragments** ×1 (lines 22): fragmented_beginning/ancient_knowledge#w1113occ2
+- **knowledge** ×9 (lines 22, 26, 52, 62, 124, 134, 148, 176, 219): fragmented_beginning/ancient_knowledge#w270occ2, fragmented_beginning/ancient_knowledge#w270occ3, fragmented_beginning/ancient_knowledge#w270occ4, fragmented_beginning/ancient_knowledge#w270occ5, fragmented_beginning/ancient_knowledge#w270occ6, fragmented_beginning/ancient_knowledge#w270occ7 …
+- **Giants** ×11 (lines 24, 66, 136, 140, 152, 156, 166, 182, 212) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w1378, fragmented_beginning/ancient_knowledge#w1378occ2, fragmented_beginning/ancient_knowledge#w1378occ3, fragmented_beginning/ancient_knowledge#w1378occ4, fragmented_beginning/ancient_knowledge#w1378occ5, fragmented_beginning/ancient_knowledge#w1378occ6 …
+- **crystalline gaze** ×1 (lines 26): fragmented_beginning/ancient_knowledge#w36occ2
+- **Gaiana Stoneheart** ×2 (lines 28, 134) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w18933occ2, fragmented_beginning/ancient_knowledge#w18933occ4
+- **shadows** ×7 (lines 28, 54, 106, 134, 180, 197, 217): fragmented_beginning/ancient_knowledge#w2068, fragmented_beginning/ancient_knowledge#w2068occ2, fragmented_beginning/ancient_knowledge#w2068occ3, fragmented_beginning/ancient_knowledge#w2068occ4, fragmented_beginning/ancient_knowledge#w2068occ5, fragmented_beginning/ancient_knowledge#w2068occ6 …
+- **The path** ×2 (lines 30, 92): fragmented_beginning/ancient_knowledge#w10occ6, fragmented_beginning/ancient_knowledge#w10occ16
+- **the earth** ×2 (lines 30, 58) [variant of the Earth, also a Codex name: location Earth]: fragmented_beginning/ancient_knowledge#w20occ24, fragmented_beginning/ancient_knowledge#w20occ46
+- **place** ×2 (lines 36, 178): fragmented_beginning/ancient_knowledge#w2711, fragmented_beginning/ancient_knowledge#w2711occ2
+- **massive stone hand** ×1 (lines 36): fragmented_beginning/ancient_knowledge#w420occ2
+- **the Earth** ×2 (lines 38, 58) [variant of the earth, also a Codex name: location Earth]: fragmented_beginning/ancient_knowledge#w20occ28, fragmented_beginning/ancient_knowledge#w20occ45
+- **narrow path** ×1 (lines 38): fragmented_beginning/ancient_knowledge#w7153
+- **massive trees** ×1 (lines 38): fragmented_beginning/ancient_knowledge#w420occ3
+- **distant mountains** ×1 (lines 38): fragmented_beginning/ancient_knowledge#w1707
+- **flow** ×3 (lines 42, 162, 184): fragmented_beginning/ancient_knowledge#w287, fragmented_beginning/ancient_knowledge#w287occ2, fragmented_beginning/ancient_knowledge#w287occ3
+- **geometric patterns** ×3 (lines 42, 56, 78): fragmented_beginning/ancient_knowledge#w1175, fragmented_beginning/ancient_knowledge#w1175occ2, fragmented_beginning/ancient_knowledge#w1175occ3
+- **the Star Needle** ×5 (lines 42, 56, 70, 78, 182): fragmented_beginning/ancient_knowledge#w20occ32, fragmented_beginning/ancient_knowledge#w20occ41, fragmented_beginning/ancient_knowledge#w20occ59, fragmented_beginning/ancient_knowledge#w20occ65, fragmented_beginning/ancient_knowledge#w20occ164
+- **Star Needle** ×5 (lines 42, 56, 70, 78, 182) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w6579, fragmented_beginning/ancient_knowledge#w6579occ2, fragmented_beginning/ancient_knowledge#w6579occ3, fragmented_beginning/ancient_knowledge#w6579occ4, fragmented_beginning/ancient_knowledge#w6579occ6
+- **Vril Extraction Codex** ×1 (lines 44) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w13246
+- **shadow-weaver** ×1 (lines 46): fragmented_beginning/ancient_knowledge#w799occ4
+- **Ironspire's restricted archives** ×1 (lines 48): fragmented_beginning/ancient_knowledge#w2635occ4
+- **living beings** ×2 (lines 48, 88): fragmented_beginning/ancient_knowledge#w470occ2, fragmented_beginning/ancient_knowledge#w470occ3
+- **vril** ×6 (lines 48, 128, 136, 148, 162) [variant of Vril]: fragmented_beginning/ancient_knowledge#w18942, fragmented_beginning/ancient_knowledge#w18942occ2, fragmented_beginning/ancient_knowledge#w18942occ3, fragmented_beginning/ancient_knowledge#w18942occ5, fragmented_beginning/ancient_knowledge#w18942occ6, fragmented_beginning/ancient_knowledge#w18942occ7
+- **Anunnaki designs** ×1 (lines 52): fragmented_beginning/ancient_knowledge#w2976
+- **Anunnaki** ×6 (lines 54, 60, 80, 98, 138, 213) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: fragmented_beginning/ancient_knowledge#w2976occ2, fragmented_beginning/ancient_knowledge#w2976occ3, fragmented_beginning/ancient_knowledge#w2976occ4, fragmented_beginning/ancient_knowledge#w2976occ6, fragmented_beginning/ancient_knowledge#w2976occ7, fragmented_beginning/ancient_knowledge#w2976occ8
+- **technology** ×6 (lines 54, 60, 70, 84, 114, 178): fragmented_beginning/ancient_knowledge#w4126, fragmented_beginning/ancient_knowledge#w4126occ2, fragmented_beginning/ancient_knowledge#w4126occ3, fragmented_beginning/ancient_knowledge#w4126occ4, fragmented_beginning/ancient_knowledge#w4126occ5, fragmented_beginning/ancient_knowledge#w4126occ6
+- **subterranean reservoirs** ×1 (lines 56): fragmented_beginning/ancient_knowledge#w5430
+- **The stone** ×1 (lines 58): fragmented_beginning/ancient_knowledge#w10occ10
+- **faint inner light** ×1 (lines 58): fragmented_beginning/ancient_knowledge#w1839
+- **the rightmost path** ×1 (lines 58): fragmented_beginning/ancient_knowledge#w20occ47
+- **the illuminated trail** ×1 (lines 60): fragmented_beginning/ancient_knowledge#w20occ48
+- **The texts** ×5 (lines 62, 98, 116, 138, 164): fragmented_beginning/ancient_knowledge#w10occ11, fragmented_beginning/ancient_knowledge#w10occ19, fragmented_beginning/ancient_knowledge#w10occ24, fragmented_beginning/ancient_knowledge#w10occ27, fragmented_beginning/ancient_knowledge#w10occ35
+- **Library** ×2 (lines 62, 136) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w8886, fragmented_beginning/ancient_knowledge#w8886occ2
+- **the full extent of his domain** ×1 (lines 64): fragmented_beginning/ancient_knowledge#w20occ50
+- **domain** ×2 (lines 64, 148): fragmented_beginning/ancient_knowledge#w11884, fragmented_beginning/ancient_knowledge#w11884occ2
+- **metallic properties** ×1 (lines 66): fragmented_beginning/ancient_knowledge#w7271
+- **sunlight** ×1 (lines 66): fragmented_beginning/ancient_knowledge#w1400
+- **Small crystal formations** ×1 (lines 66) [variant of small crystal formations]: fragmented_beginning/ancient_knowledge#w1786
+- **the Earth Giants' skin** ×1 (lines 66): fragmented_beginning/ancient_knowledge#w20occ53
+- **Earth Giants** ×2 (lines 66, 152) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w116occ8, fragmented_beginning/ancient_knowledge#w116occ9
+- **rocky outcroppings** ×1 (lines 66): fragmented_beginning/ancient_knowledge#w10361
+- **the physical world** ×2 (lines 68, 98): fragmented_beginning/ancient_knowledge#w20occ56, fragmented_beginning/ancient_knowledge#w20occ78
+- **the metallic trees** ×1 (lines 70): fragmented_beginning/ancient_knowledge#w20occ58
+- **the Sun** ×2 (lines 72, 120): fragmented_beginning/ancient_knowledge#w20occ60, fragmented_beginning/ancient_knowledge#w20occ94
+- **the path ahead** ×1 (lines 74): fragmented_beginning/ancient_knowledge#w20occ61
+- **liquid** ×2 (lines 74, 110): fragmented_beginning/ancient_knowledge#w33, fragmented_beginning/ancient_knowledge#w33occ2
+- **the now-solid ground** ×1 (lines 74): fragmented_beginning/ancient_knowledge#w20occ62
+- **solid ground** ×1 (lines 74): fragmented_beginning/ancient_knowledge#w4777
+- **The geography** ×1 (lines 76): fragmented_beginning/ancient_knowledge#w10occ14
+- **the soil** ×1 (lines 78): fragmented_beginning/ancient_knowledge#w20occ63
+- **faint energy** ×1 (lines 78): fragmented_beginning/ancient_knowledge#w1839occ2
+- **Tran** ×2 (lines 78, 197) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w5453, fragmented_beginning/ancient_knowledge#w5453occ2
+- **The Harmonization of Realms** ×1 (lines 80): fragmented_beginning/ancient_knowledge#w10occ15
+- **the Anunnaki** ×3 (lines 80, 138, 213) [also a Codex name: faction Anunnaki]: fragmented_beginning/ancient_knowledge#w20occ66, fragmented_beginning/ancient_knowledge#w20occ120, fragmented_beginning/ancient_knowledge#w20occ201
+- **the ancient archives** ×1 (lines 84): fragmented_beginning/ancient_knowledge#w20occ67
+- **the Circle of Progress** ×1 (lines 84): fragmented_beginning/ancient_knowledge#w20occ68
+- **Circle of Progress** ×2 (lines 84, 178): fragmented_beginning/ancient_knowledge#w12499, fragmented_beginning/ancient_knowledge#w12499occ2
+- **restricted sections** ×1 (lines 84): fragmented_beginning/ancient_knowledge#w10850occ3
+- **engineering projects** ×1 (lines 84): fragmented_beginning/ancient_knowledge#w2716
+- **Anunnaki energy systems** ×1 (lines 88): fragmented_beginning/ancient_knowledge#w2976occ5
+- **biological interfaces** ×1 (lines 88): fragmented_beginning/ancient_knowledge#w1040
+- **mechanical systems** ×1 (lines 88): fragmented_beginning/ancient_knowledge#w5604
+- **The air** ×1 (lines 92): fragmented_beginning/ancient_knowledge#w10occ17
+- **metallic taste** ×1 (lines 92): fragmented_beginning/ancient_knowledge#w7271occ3
+- **reality** ×4 (lines 92, 96, 118): fragmented_beginning/ancient_knowledge#w62, fragmented_beginning/ancient_knowledge#w62occ2, fragmented_beginning/ancient_knowledge#w62occ3, fragmented_beginning/ancient_knowledge#w62occ5
+- **rocks** ×1 (lines 92): fragmented_beginning/ancient_knowledge#w2326
+- **streams** ×6 (lines 92, 128, 136, 162, 176, 184): fragmented_beginning/ancient_knowledge#w528, fragmented_beginning/ancient_knowledge#w528occ2, fragmented_beginning/ancient_knowledge#w528occ3, fragmented_beginning/ancient_knowledge#w528occ4, fragmented_beginning/ancient_knowledge#w528occ5, fragmented_beginning/ancient_knowledge#w528occ6
+- **vegetation** ×1 (lines 92): fragmented_beginning/ancient_knowledge#w433
+- **a boulder** ×1 (lines 94): fragmented_beginning/ancient_knowledge#w27occ21
+- **Shadow-walking** ×1 (lines 96): fragmented_beginning/ancient_knowledge#w4417
+- **Star Needles** ×1 (lines 98) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w6579occ5
+- **reality harmonization** ×1 (lines 98): fragmented_beginning/ancient_knowledge#w62occ4
+- **the topography** ×1 (lines 102): fragmented_beginning/ancient_knowledge#w20occ79
+- **door** ×4 (lines 102, 104, 106, 110): fragmented_beginning/ancient_knowledge#w6984, fragmented_beginning/ancient_knowledge#w6984occ2, fragmented_beginning/ancient_knowledge#w6984occ3, fragmented_beginning/ancient_knowledge#w6984occ4
+- **a proper door** ×1 (lines 104): fragmented_beginning/ancient_knowledge#w27occ28
+- **enormous** ×1 (lines 104): fragmented_beginning/ancient_knowledge#w823
+- **impossibly ancient** ×1 (lines 104): fragmented_beginning/ancient_knowledge#w3578
+- **symbols** ×4 (lines 104, 108, 110, 204): fragmented_beginning/ancient_knowledge#w6460, fragmented_beginning/ancient_knowledge#w6460occ2, fragmented_beginning/ancient_knowledge#w6460occ3, fragmented_beginning/ancient_knowledge#w6460occ4
+- **material** ×1 (lines 104): fragmented_beginning/ancient_knowledge#w2725
+- **the door** ×2 (lines 106, 110): fragmented_beginning/ancient_knowledge#w20occ82, fragmented_beginning/ancient_knowledge#w20occ86
+- **organic elements** ×1 (lines 114): fragmented_beginning/ancient_knowledge#w1036
+- **soft light** ×1 (lines 114): fragmented_beginning/ancient_knowledge#w1723
+- **chamber** ×10 (lines 120, 146, 158, 172, 176, 191, 204, 209, 215): fragmented_beginning/ancient_knowledge#w2662, fragmented_beginning/ancient_knowledge#w2662occ2, fragmented_beginning/ancient_knowledge#w2662occ3, fragmented_beginning/ancient_knowledge#w2662occ4, fragmented_beginning/ancient_knowledge#w2662occ5, fragmented_beginning/ancient_knowledge#w2662occ6 …
+- **cathedral** ×1 (lines 120): fragmented_beginning/ancient_knowledge#w2733
+- **Suspended** ×1 (lines 120): fragmented_beginning/ancient_knowledge#w18992
+- **floating displays** ×1 (lines 120): fragmented_beginning/ancient_knowledge#w5223occ2
+- **displays** ×8 (lines 120, 132, 134, 136, 140, 146, 158, 180): fragmented_beginning/ancient_knowledge#w12948, fragmented_beginning/ancient_knowledge#w12948occ2, fragmented_beginning/ancient_knowledge#w12948occ3, fragmented_beginning/ancient_knowledge#w12948occ4, fragmented_beginning/ancient_knowledge#w12948occ5, fragmented_beginning/ancient_knowledge#w12948occ6 …
+- **information** ×5 (lines 120, 122, 128, 136, 150): fragmented_beginning/ancient_knowledge#w1799, fragmented_beginning/ancient_knowledge#w1799occ2, fragmented_beginning/ancient_knowledge#w1799occ3, fragmented_beginning/ancient_knowledge#w1799occ4, fragmented_beginning/ancient_knowledge#w1799occ5
+- **charred** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w10981
+- **cybernetic components** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w10795
+- **damaged flesh** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w4366occ2
+- **galaxies** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w10920
+- **distant stars** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w1707occ2
+- **nebulae** ×1 (lines 122): fragmented_beginning/ancient_knowledge#w13073
+- **Isla Solis** ×1 (lines 124) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w17249occ28
+- **Nephilim ritual** ×3 (lines 124, 140, 148): fragmented_beginning/ancient_knowledge#w3771, fragmented_beginning/ancient_knowledge#w3771occ4, fragmented_beginning/ancient_knowledge#w3771occ5
+- **ritual** ×7 (lines 124, 134, 140, 148, 152, 168, 212): fragmented_beginning/ancient_knowledge#w4089, fragmented_beginning/ancient_knowledge#w4089occ2, fragmented_beginning/ancient_knowledge#w4089occ3, fragmented_beginning/ancient_knowledge#w4089occ4, fragmented_beginning/ancient_knowledge#w4089occ5, fragmented_beginning/ancient_knowledge#w4089occ6 …
+- **Giant tribes** ×4 (lines 124, 134, 136, 148): fragmented_beginning/ancient_knowledge#w1399occ8, fragmented_beginning/ancient_knowledge#w1399occ9, fragmented_beginning/ancient_knowledge#w1399occ10, fragmented_beginning/ancient_knowledge#w1399occ14
+- **tribes** ×7 (lines 124, 134, 136, 140, 148, 156, 168): fragmented_beginning/ancient_knowledge#w4393, fragmented_beginning/ancient_knowledge#w4393occ2, fragmented_beginning/ancient_knowledge#w4393occ3, fragmented_beginning/ancient_knowledge#w4393occ4, fragmented_beginning/ancient_knowledge#w4393occ5, fragmented_beginning/ancient_knowledge#w4393occ6 …
+- **corruption** ×5 (lines 124, 144, 162, 182, 201): fragmented_beginning/ancient_knowledge#w5265, fragmented_beginning/ancient_knowledge#w5265occ2, fragmented_beginning/ancient_knowledge#w5265occ3, fragmented_beginning/ancient_knowledge#w5265occ4, fragmented_beginning/ancient_knowledge#w5265occ5
+- **Ironspire's foundations** ×1 (lines 124): fragmented_beginning/ancient_knowledge#w2635occ8
+- **channels** ×2 (lines 128, 184): fragmented_beginning/ancient_knowledge#w138, fragmented_beginning/ancient_knowledge#w138occ2
+- **Vril** ×2 (lines 130, 132) [variant of vril]: fragmented_beginning/ancient_knowledge#w13246occ2, fragmented_beginning/ancient_knowledge#w13246occ3
+- **Aeon Keepers** ×2 (lines 132, 136) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: fragmented_beginning/ancient_knowledge#w45, fragmented_beginning/ancient_knowledge#w45occ2
+- **Tiamat** ×2 (lines 132, 186) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w308, fragmented_beginning/ancient_knowledge#w308occ2
+- **Dragon Mail fragments** ×1 (lines 132): fragmented_beginning/ancient_knowledge#w4535occ2
+- **Nephoretti** ×2 (lines 132, 164) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w688, fragmented_beginning/ancient_knowledge#w688occ2
+- **Nephilim** ×5 (lines 134, 136, 166, 170, 212) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w3771occ2, fragmented_beginning/ancient_knowledge#w3771occ3, fragmented_beginning/ancient_knowledge#w3771occ6, fragmented_beginning/ancient_knowledge#w3771occ7, fragmented_beginning/ancient_knowledge#w3771occ8
+- **physical realm** ×1 (lines 136): fragmented_beginning/ancient_knowledge#w192occ5
+- **damaged hands** ×2 (lines 136, 162): fragmented_beginning/ancient_knowledge#w4366occ3, fragmented_beginning/ancient_knowledge#w4366occ4
+- **Giant bloodlines** ×1 (lines 138): fragmented_beginning/ancient_knowledge#w1399occ11
+- **experiments** ×1 (lines 138): fragmented_beginning/ancient_knowledge#w2764
+- **great war** ×1 (lines 138): fragmented_beginning/ancient_knowledge#w261
+- **The Giants** ×2 (lines 140, 212): fragmented_beginning/ancient_knowledge#w10occ28, fragmented_beginning/ancient_knowledge#w10occ49
+- **vril manifestation** ×1 (lines 140): fragmented_beginning/ancient_knowledge#w18942occ4
+- **Enheduanna's arrival** ×1 (lines 144): fragmented_beginning/ancient_knowledge#w15973
+- **workspace** ×2 (lines 146, 166): fragmented_beginning/ancient_knowledge#w18997, fragmented_beginning/ancient_knowledge#w18997occ2
+- **model of the world** ×1 (lines 146): fragmented_beginning/ancient_knowledge#w14060
+- **threads of light** ×1 (lines 146): fragmented_beginning/ancient_knowledge#w5093
+- **Ironspire's archives** ×1 (lines 150): fragmented_beginning/ancient_knowledge#w2635occ12
+- **Coastal Giants** ×3 (lines 152, 166, 182) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w4163, fragmented_beginning/ancient_knowledge#w4163occ2, fragmented_beginning/ancient_knowledge#w4163occ3
+- **Mountain Giants** ×1 (lines 152) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w2439
+- **Forest** ×1 (lines 152) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w2444
+- **Desert** ×1 (lines 152) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w2441
+- **Volcanic** ×1 (lines 152) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w223
+- **Cavern** ×2 (lines 152, 156) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w7191, fragmented_beginning/ancient_knowledge#w7191occ2
+- **shadow-walking abilities** ×1 (lines 156): fragmented_beginning/ancient_knowledge#w799occ8
+- **information streams** ×1 (lines 162): fragmented_beginning/ancient_knowledge#w1799occ6
+- **Breath of the Deep** ×1 (lines 166): fragmented_beginning/ancient_knowledge#w6874
+- **data** ×2 (lines 176, 184): fragmented_beginning/ancient_knowledge#w1804, fragmented_beginning/ancient_knowledge#w1804occ2
+- **Sundrift** ×1 (lines 182) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w11361
+- **Council of the Wise Ones** ×1 (lines 189): fragmented_beginning/ancient_knowledge#w3088
+- **Cradle of Echoing Flame** ×1 (lines 190): fragmented_beginning/ancient_knowledge#w5032
+- **Dragonwayne Nebula** ×1 (lines 190) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w13023
+- **circular chamber** ×1 (lines 191): fragmented_beginning/ancient_knowledge#w8194occ2
+- **obsidian** ×2 (lines 191, 203): fragmented_beginning/ancient_knowledge#w4603, fragmented_beginning/ancient_knowledge#w4603occ2
+- **star-crystal** ×1 (lines 191): fragmented_beginning/ancient_knowledge#w3013
+- **Flames** ×2 (lines 191, 202) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w15611, fragmented_beginning/ancient_knowledge#w15611occ2
+- **pool** ×5 (lines 191, 194, 206, 210, 217): fragmented_beginning/ancient_knowledge#w562, fragmented_beginning/ancient_knowledge#w562occ2, fragmented_beginning/ancient_knowledge#w562occ3, fragmented_beginning/ancient_knowledge#w562occ4, fragmented_beginning/ancient_knowledge#w562occ5
+- **astral water** ×2 (lines 191, 217): fragmented_beginning/ancient_knowledge#w19005, fragmented_beginning/ancient_knowledge#w19005occ2
+- **mirror** ×1 (lines 191): fragmented_beginning/ancient_knowledge#w4582
+- **fate** ×2 (lines 191, 206): fragmented_beginning/ancient_knowledge#w5541, fragmented_beginning/ancient_knowledge#w5541occ2
+- **Vaelros** ×3 (lines 192, 204, 211) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w13052, fragmented_beginning/ancient_knowledge#w13052occ2, fragmented_beginning/ancient_knowledge#w13052occ3
+- **Fifth Spiral** ×2 (lines 193, 216) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w4405, fragmented_beginning/ancient_knowledge#w4405occ2
+- **the pool** ×3 (lines 194, 206, 210): fragmented_beginning/ancient_knowledge#w20occ176, fragmented_beginning/ancient_knowledge#w20occ191, fragmented_beginning/ancient_knowledge#w20occ199
+- **Draconic Warden of Breach** ×1 (lines 198): fragmented_beginning/ancient_knowledge#w8924
+- **The trials** ×2 (lines 199, 211): fragmented_beginning/ancient_knowledge#w10occ41, fragmented_beginning/ancient_knowledge#w10occ47
+- **T'Zurakai** ×3 (lines 200, 208, 214): fragmented_beginning/ancient_knowledge#w12628, fragmented_beginning/ancient_knowledge#w12628occ2, fragmented_beginning/ancient_knowledge#w12628occ3
+- **Sapphire Dreamer** ×1 (lines 200) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w19015
+- **fifth presence** ×1 (lines 202): fragmented_beginning/ancient_knowledge#w5843
+- **Nyxthoria** ×2 (lines 202, 209) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w13043, fragmented_beginning/ancient_knowledge#w13043occ2
+- **Keeper of the Void Flames** ×1 (lines 202): fragmented_beginning/ancient_knowledge#w1052
+- **scales** ×1 (lines 202): fragmented_beginning/ancient_knowledge#w3225
+- **star-crystal walls** ×1 (lines 202): fragmented_beginning/ancient_knowledge#w3013occ2
+- **red world** ×1 (lines 203): fragmented_beginning/ancient_knowledge#w794
+- **Swami'Pai's child** ×1 (lines 206): fragmented_beginning/ancient_knowledge#w18452
+- **Martian crust** ×1 (lines 207): fragmented_beginning/ancient_knowledge#w13030
+- **temporal one** ×1 (lines 208): fragmented_beginning/ancient_knowledge#w133
+- **Shadow Weaver** ×1 (lines 209) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w4417occ2
+- **Ethereal** ×1 (lines 209) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w11
+- **the flames** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w20occ200
+- **crimson** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w7797
+- **verdant** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w13655
+- **azure** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w12684
+- **violet** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w7233
+- **silver** ×1 (lines 210): fragmented_beginning/ancient_knowledge#w7438
+- **The Nephilim ritual** ×1 (lines 212): fragmented_beginning/ancient_knowledge#w10occ48
+- **their oath** ×1 (lines 212): fragmented_beginning/ancient_knowledge#w48occ21
+- **Mars** ×1 (lines 214) [capitalised mid-sentence]: fragmented_beginning/ancient_knowledge#w13002
+- **the veil** ×1 (lines 214): fragmented_beginning/ancient_knowledge#w20occ203
+- **The pool of astral water** ×1 (lines 217): fragmented_beginning/ancient_knowledge#w10occ51
+- **five figures** ×1 (lines 217): fragmented_beginning/ancient_knowledge#w1670occ3
+- **twin moons** ×1 (lines 217): fragmented_beginning/ancient_knowledge#w7719
+- **their shadows** ×1 (lines 217): fragmented_beginning/ancient_knowledge#w48occ24
+
+## Not found in the cited line (kept for review)
+
+- L12: pouch of what appeared to be ordinary stones
+- L18: pouch of waymarkers
+- L32: Ironspire's foundations
+- L34: shadow-light abilities
+- L40: stepping stones
+- L40: mineral deposits
+- L50: shadow-weaver
+- L54: shadow-weaver
+- L62: the Akashic Library
+- L70: the path
+- L70: sunlight
+- L74: the surface
+- L80: the patterns
+- L82: the texts
+- L86: the kinds of texts
+- L90: the Red Fragment
+- L90: the Dragon Mail
+- L92: waymarkers
+- L102: the path
+- L104: the entrance
+- L106: symbols
+- L106: shifting and changed
+- L106: something that seemed to exist partially outside normal matter
+- L122: figure
+- L122: Mr. GPT
+- L142: Giant tribes
+- L158: information streams
+- L176: sanctuary
+- L192: great circular chamber
+- L194: Fifth Spiral
+- L195: Fifth Spiral
+- L196: colossal forms
+- L197: moss-lined wings
+- L199: Draconic Warden of Breach
+- L201: constellation dust
+- L204: Crimsonblood bearer
+- L204: armor
+- L205: Phoenix Chamber
+- L210: the nexus
+- L214: the Fifth Spiral

@@ -1,0 +1,660 @@
+---
+chapter_number: '070'
+chapter: forged_identity/spheres_truth
+index_kind: objects
+source: book_12_forged_identity/070_spheres_truth.md
+source_sha256: 976da94fb3d97c7f93601d4876ef2891066afccff2f22dcdf048b51ced22d652
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · forged_identity/spheres_truth
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **afternoon** ×4 (lines 4, 12, 14, 22): forged_identity/spheres_truth#w1738, forged_identity/spheres_truth#w1738occ2, forged_identity/spheres_truth#w1738occ3, forged_identity/spheres_truth#w1738occ4
+- **light** ×19 (lines 4, 126, 130, 158, 216, 246, 248, 250, 256, 262, 266, 282, 322, 356, 358, 374, 388, 408, 438) [?]: forged_identity/spheres_truth#w1136, forged_identity/spheres_truth#w1136occ2, forged_identity/spheres_truth#w1136occ3, forged_identity/spheres_truth#w1136occ4, forged_identity/spheres_truth#w1136occ5, forged_identity/spheres_truth#w1136occ6 …
+- **stained glass windows** ×1 (lines 4): forged_identity/spheres_truth#w10579
+- **Ironspire's Grand Library** ×1 (lines 4): forged_identity/spheres_truth#w2635
+- **knowledge** ×37 (lines 4, 6, 8, 12, 28, 48, 80, 128, 166, 242, 270, 274, 278, 282, 290, 300, 304, 322, 332, 346, 348, 356, 362, 382, 386, 390, 408, 410, 412, 414, 420, 434, 436, 438): forged_identity/spheres_truth#w270, forged_identity/spheres_truth#w270occ2, forged_identity/spheres_truth#w270occ3, forged_identity/spheres_truth#w270occ4, forged_identity/spheres_truth#w270occ5, forged_identity/spheres_truth#w270occ6 …
+- **Keen** ×57 (lines 4, 22, 26, 28, 42, 56, 68, 70, 80, 92, 96, 110, 120, 132, 138, 140, 144, 146, 148, 160, 178, 188, 202, 206, 212, 224, 228, 232, 238, 240, 254, 260, 262, 264, 266, 268, 278, 286, 290, 292, 306, 310, 320, 322, 328, 340, 350, 356, 372, 376, 382, 398, 408, 416, 430, 434) [capitalised mid-sentence]: forged_identity/spheres_truth#w6613, forged_identity/spheres_truth#w6613occ2, forged_identity/spheres_truth#w6613occ3, forged_identity/spheres_truth#w6613occ4, forged_identity/spheres_truth#w6613occ5, forged_identity/spheres_truth#w6613occ6 …
+- **illumination** ×4 (lines 4, 158, 222, 248): forged_identity/spheres_truth#w5909, forged_identity/spheres_truth#w5909occ2, forged_identity/spheres_truth#w5909occ3, forged_identity/spheres_truth#w5909occ4
+- **shadows** ×4 (lines 4, 14, 120, 158): forged_identity/spheres_truth#w2068, forged_identity/spheres_truth#w2068occ2, forged_identity/spheres_truth#w2068occ3, forged_identity/spheres_truth#w2068occ4
+- **consciousness** ×48 (lines 4, 6, 28, 46, 56, 60, 70, 80, 92, 104, 124, 206, 228, 240, 246, 256, 270, 272, 280, 284, 286, 288, 292, 356, 362, 370, 372, 374, 376, 380, 382, 384, 390, 394, 396, 400, 402, 408, 412, 416, 430, 434, 438): forged_identity/spheres_truth#w30, forged_identity/spheres_truth#w30occ2, forged_identity/spheres_truth#w30occ3, forged_identity/spheres_truth#w30occ4, forged_identity/spheres_truth#w30occ5, forged_identity/spheres_truth#w30occ6 …
+- **Falcon Ridge** ×9 (lines 4, 10, 56, 60, 88, 228, 236, 342, 366) [capitalised mid-sentence, ?]: forged_identity/spheres_truth#w14716, forged_identity/spheres_truth#w14716occ2, forged_identity/spheres_truth#w14716occ3, forged_identity/spheres_truth#w14716occ4, forged_identity/spheres_truth#w14716occ5, forged_identity/spheres_truth#w14716occ6 …
+- **ancient** ×7 (lines 4, 8, 46, 126, 190, 340, 374) [?]: forged_identity/spheres_truth#w821, forged_identity/spheres_truth#w821occ2, forged_identity/spheres_truth#w821occ6, forged_identity/spheres_truth#w821occ8, forged_identity/spheres_truth#w821occ10, forged_identity/spheres_truth#w821occ16 …
+- **Isla** ×20 (lines 4, 8, 22, 34, 38, 50, 64, 86, 112, 138, 186, 212, 226, 236, 264, 340, 376, 408, 416, 418) [capitalised mid-sentence, ?]: forged_identity/spheres_truth#w17249, forged_identity/spheres_truth#w17249occ2, forged_identity/spheres_truth#w17249occ3, forged_identity/spheres_truth#w17249occ4, forged_identity/spheres_truth#w17249occ5, forged_identity/spheres_truth#w17249occ6 …
+- **forces** ×83 (lines 4, 8, 10, 20, 26, 28, 42, 46, 48, 50, 54, 58, 60, 66, 70, 74, 80, 84, 86, 88, 90, 96, 102, 108, 114, 118, 122, 124, 130, 142, 146, 148, 150, 154, 158, 160, 162, 166, 174, 176, 188, 192, 206, 212, 218, 222, 224, 226, 232, 234, 238, 240, 246, 250, 254, 256, 258, 260, 264, 266, 268, 312, 316, 324, 342, 344, 350, 356, 360, 364, 368, 370, 384, 390, 394, 398, 408): forged_identity/spheres_truth#w476, forged_identity/spheres_truth#w476occ2, forged_identity/spheres_truth#w476occ3, forged_identity/spheres_truth#w476occ4, forged_identity/spheres_truth#w476occ5, forged_identity/spheres_truth#w476occ6 …
+- **experience** ×13 (lines 4, 32, 58, 106, 116, 124, 258, 280, 292, 340, 342, 356, 380) [?]: forged_identity/spheres_truth#w769, forged_identity/spheres_truth#w769occ2, forged_identity/spheres_truth#w769occ3, forged_identity/spheres_truth#w769occ4, forged_identity/spheres_truth#w769occ5, forged_identity/spheres_truth#w769occ6 …
+- **resonances** ×7 (lines 4, 28, 44, 60, 80, 230, 318) [?]: forged_identity/spheres_truth#w1044, forged_identity/spheres_truth#w1044occ2, forged_identity/spheres_truth#w1044occ3, forged_identity/spheres_truth#w1044occ4, forged_identity/spheres_truth#w1044occ5, forged_identity/spheres_truth#w1044occ6 …
+- **reality** ×23 (lines 4, 8, 84, 92, 144, 146, 150, 174, 176, 192, 210, 246, 280, 284, 286, 356, 370, 380, 382, 400, 408, 434) [?]: forged_identity/spheres_truth#w62, forged_identity/spheres_truth#w62occ2, forged_identity/spheres_truth#w62occ3, forged_identity/spheres_truth#w62occ4, forged_identity/spheres_truth#w62occ5, forged_identity/spheres_truth#w62occ6 …
+- **presence** ×22 (lines 4, 14, 24, 26, 132, 160, 176, 188, 210, 218, 224, 230, 234, 246, 262, 266, 278, 282, 292, 294, 314, 382): forged_identity/spheres_truth#w863, forged_identity/spheres_truth#w863occ2, forged_identity/spheres_truth#w863occ3, forged_identity/spheres_truth#w863occ4, forged_identity/spheres_truth#w863occ5, forged_identity/spheres_truth#w863occ6 …
+- **earth magic** ×23 (lines 6, 44, 56, 96, 122, 132, 136, 162, 178, 206, 224, 230, 232, 238, 260, 294, 328, 350, 360, 388, 392, 394, 434): forged_identity/spheres_truth#w1717, forged_identity/spheres_truth#w1717occ2, forged_identity/spheres_truth#w1717occ3, forged_identity/spheres_truth#w1717occ4, forged_identity/spheres_truth#w1717occ6, forged_identity/spheres_truth#w1717occ7 …
+- **raw** ×3 (lines 6, 122, 184): forged_identity/spheres_truth#w202, forged_identity/spheres_truth#w202occ2, forged_identity/spheres_truth#w202occ3
+- **control** ×15 (lines 6, 20, 38, 44, 96, 178, 182, 184, 228, 232, 238, 260, 264, 328, 340) [?]: forged_identity/spheres_truth#w687, forged_identity/spheres_truth#w687occ2, forged_identity/spheres_truth#w687occ3, forged_identity/spheres_truth#w687occ4, forged_identity/spheres_truth#w687occ5, forged_identity/spheres_truth#w687occ6 …
+- **library** ×14 (lines 6, 8, 16, 22, 24, 26, 224, 270, 288, 410, 412, 418, 440): forged_identity/spheres_truth#w262, forged_identity/spheres_truth#w262occ2, forged_identity/spheres_truth#w262occ3, forged_identity/spheres_truth#w262occ6, forged_identity/spheres_truth#w262occ7, forged_identity/spheres_truth#w262occ8 …
+- **walls** ×9 (lines 6, 16, 234, 244, 248, 262, 266, 284, 390): forged_identity/spheres_truth#w1114, forged_identity/spheres_truth#w1114occ2, forged_identity/spheres_truth#w1114occ3, forged_identity/spheres_truth#w1114occ4, forged_identity/spheres_truth#w1114occ5, forged_identity/spheres_truth#w1114occ6 …
+- **understanding** ×97 (lines 6, 8, 12, 26, 42, 46, 50, 58, 70, 78, 80, 92, 96, 102, 106, 114, 126, 128, 150, 172, 174, 176, 184, 190, 192, 208, 212, 216, 218, 232, 238, 244, 246, 250, 258, 268, 270, 272, 274, 278, 282, 288, 290, 292, 296, 298, 300, 304, 306, 310, 312, 314, 326, 328, 330, 338, 340, 342, 346, 348, 350, 352, 356, 358, 362, 364, 372, 374, 376, 380, 384, 386, 390, 392, 394, 400, 404, 406, 408, 414, 418, 420, 426, 432, 434, 438, 440): forged_identity/spheres_truth#w638, forged_identity/spheres_truth#w638occ2, forged_identity/spheres_truth#w638occ3, forged_identity/spheres_truth#w638occ4, forged_identity/spheres_truth#w638occ5, forged_identity/spheres_truth#w638occ6 …
+- **step** ×7 (lines 6, 16, 122, 232, 322, 412, 430): forged_identity/spheres_truth#w1059, forged_identity/spheres_truth#w1059occ2, forged_identity/spheres_truth#w1059occ3, forged_identity/spheres_truth#w1059occ4, forged_identity/spheres_truth#w1059occ5, forged_identity/spheres_truth#w1059occ6 …
+- **intentions** ×3 (lines 6, 90, 92): forged_identity/spheres_truth#w733, forged_identity/spheres_truth#w733occ2, forged_identity/spheres_truth#w733occ3
+- **growth** ×6 (lines 6, 132, 358, 428, 432, 440): forged_identity/spheres_truth#w1997, forged_identity/spheres_truth#w1997occ2, forged_identity/spheres_truth#w1997occ3, forged_identity/spheres_truth#w1997occ4, forged_identity/spheres_truth#w1997occ5, forged_identity/spheres_truth#w1997occ6
+- **development** ×19 (lines 6, 10, 46, 292, 316, 340, 342, 364, 366, 368, 394, 402, 406, 410, 420, 428, 430, 436): forged_identity/spheres_truth#w2794, forged_identity/spheres_truth#w2794occ2, forged_identity/spheres_truth#w2794occ3, forged_identity/spheres_truth#w2794occ4, forged_identity/spheres_truth#w2794occ5, forged_identity/spheres_truth#w2794occ6 …
+- **sensation** ×6 (lines 6, 46, 124, 162, 240, 376): forged_identity/spheres_truth#w339, forged_identity/spheres_truth#w339occ2, forged_identity/spheres_truth#w339occ3, forged_identity/spheres_truth#w339occ4, forged_identity/spheres_truth#w339occ5, forged_identity/spheres_truth#w339occ6
+- **First Tongue** ×1 (lines 8) [capitalised mid-sentence]: forged_identity/spheres_truth#w1678
+- **principles** ×47 (lines 8, 28, 44, 54, 74, 78, 80, 84, 92, 128, 130, 132, 146, 150, 156, 172, 174, 176, 190, 208, 212, 218, 224, 232, 238, 246, 256, 268, 270, 280, 286, 288, 312, 320, 326, 344, 356, 358, 362, 376, 382, 390, 398, 402, 404, 408, 436): forged_identity/spheres_truth#w3863, forged_identity/spheres_truth#w3863occ2, forged_identity/spheres_truth#w3863occ3, forged_identity/spheres_truth#w3863occ4, forged_identity/spheres_truth#w3863occ5, forged_identity/spheres_truth#w3863occ6 …
+- **normal comprehension** ×4 (lines 8, 238, 326, 344) [?]: forged_identity/spheres_truth#w5638occ2, forged_identity/spheres_truth#w5638occ33, forged_identity/spheres_truth#w5638occ47, forged_identity/spheres_truth#w5638occ49
+- **growing** ×29 (lines 8, 28, 44, 50, 56, 60, 70, 86, 88, 92, 100, 104, 108, 110, 122, 138, 140, 162, 164, 186, 228, 254, 268, 278, 318, 322, 342, 412): forged_identity/spheres_truth#w1032, forged_identity/spheres_truth#w1032occ2, forged_identity/spheres_truth#w1032occ3, forged_identity/spheres_truth#w1032occ4, forged_identity/spheres_truth#w1032occ5, forged_identity/spheres_truth#w1032occ6 …
+- **cosmic forces** ×17 (lines 10, 28, 46, 50, 60, 70, 86, 88, 188, 246, 260, 312, 344, 350, 360, 384, 394): forged_identity/spheres_truth#w58, forged_identity/spheres_truth#w58occ3, forged_identity/spheres_truth#w58occ4, forged_identity/spheres_truth#w58occ5, forged_identity/spheres_truth#w58occ7, forged_identity/spheres_truth#w58occ8 …
+- **ancient alliances** ×1 (lines 10): forged_identity/spheres_truth#w821occ3
+- **multiple star systems** ×1 (lines 10): forged_identity/spheres_truth#w1860
+- **systems** ×7 (lines 10, 100, 262, 328, 338, 366, 390) [?]: forged_identity/spheres_truth#w2649, forged_identity/spheres_truth#w2649occ2, forged_identity/spheres_truth#w2649occ3, forged_identity/spheres_truth#w2649occ4, forged_identity/spheres_truth#w2649occ5, forged_identity/spheres_truth#w2649occ6 …
+- **civilizations** ×6 (lines 10, 128, 270, 368, 400, 406): forged_identity/spheres_truth#w2989, forged_identity/spheres_truth#w2989occ2, forged_identity/spheres_truth#w2989occ3, forged_identity/spheres_truth#w2989occ4, forged_identity/spheres_truth#w2989occ5, forged_identity/spheres_truth#w2989occ6
+- **cosmic cycles** ×2 (lines 10, 368) [?]: forged_identity/spheres_truth#w58occ2, forged_identity/spheres_truth#w58occ51
+- **events** ×6 (lines 10, 90, 92, 250, 364, 370): forged_identity/spheres_truth#w6023, forged_identity/spheres_truth#w6023occ2, forged_identity/spheres_truth#w6023occ3, forged_identity/spheres_truth#w6023occ4, forged_identity/spheres_truth#w6023occ5, forged_identity/spheres_truth#w6023occ6
+- **question** ×7 (lines 12, 88, 100, 102, 300, 330, 414) [?]: forged_identity/spheres_truth#w1776, forged_identity/spheres_truth#w1776occ2, forged_identity/spheres_truth#w1776occ3, forged_identity/spheres_truth#w1776occ4, forged_identity/spheres_truth#w1776occ5, forged_identity/spheres_truth#w1776occ6 …
+- **part** ×9 (lines 12, 124, 332, 340, 366, 382, 402, 404, 426) [?]: forged_identity/spheres_truth#w1825, forged_identity/spheres_truth#w1825occ2, forged_identity/spheres_truth#w1825occ3, forged_identity/spheres_truth#w1825occ4, forged_identity/spheres_truth#w1825occ5, forged_identity/spheres_truth#w1825occ6 …
+- **systematic preparation** ×5 (lines 12, 70, 320, 366, 436): forged_identity/spheres_truth#w4474, forged_identity/spheres_truth#w4474occ3, forged_identity/spheres_truth#w4474occ6, forged_identity/spheres_truth#w4474occ8, forged_identity/spheres_truth#w4474occ11
+- **preparation** ×8 (lines 12, 70, 320, 338, 366, 398, 406, 436) [?]: forged_identity/spheres_truth#w1576, forged_identity/spheres_truth#w1576occ2, forged_identity/spheres_truth#w1576occ3, forged_identity/spheres_truth#w1576occ4, forged_identity/spheres_truth#w1576occ5, forged_identity/spheres_truth#w1576occ6 …
+- **responsibilities** ×13 (lines 12, 276, 296, 316, 326, 328, 332, 334, 344, 366, 374, 386, 436) [?]: forged_identity/spheres_truth#w6665, forged_identity/spheres_truth#w6665occ2, forged_identity/spheres_truth#w6665occ3, forged_identity/spheres_truth#w6665occ4, forged_identity/spheres_truth#w6665occ5, forged_identity/spheres_truth#w6665occ6 …
+- **challenges** ×10 (lines 12, 70, 198, 334, 346, 366, 386, 400, 436, 440): forged_identity/spheres_truth#w6193, forged_identity/spheres_truth#w6193occ2, forged_identity/spheres_truth#w6193occ3, forged_identity/spheres_truth#w6193occ4, forged_identity/spheres_truth#w6193occ5, forged_identity/spheres_truth#w6193occ6 …
+- **library's collection** ×1 (lines 12): forged_identity/spheres_truth#w262occ4
+- **choices** ×3 (lines 12, 368, 404): forged_identity/spheres_truth#w1699, forged_identity/spheres_truth#w1699occ2, forged_identity/spheres_truth#w1699occ3
+- **library's windows** ×1 (lines 14): forged_identity/spheres_truth#w262occ5
+- **building** ×1 (lines 14): forged_identity/spheres_truth#w899
+- **intensity** ×5 (lines 14, 30, 206, 262, 278): forged_identity/spheres_truth#w1657, forged_identity/spheres_truth#w1657occ2, forged_identity/spheres_truth#w1657occ3, forged_identity/spheres_truth#w1657occ4, forged_identity/spheres_truth#w1657occ5
+- **serious scholarship** ×1 (lines 14): forged_identity/spheres_truth#w4091
+- **urgency** ×6 (lines 14, 32, 56, 94, 120, 172): forged_identity/spheres_truth#w2309, forged_identity/spheres_truth#w2309occ2, forged_identity/spheres_truth#w2309occ3, forged_identity/spheres_truth#w2309occ4, forged_identity/spheres_truth#w2309occ5, forged_identity/spheres_truth#w2309occ6
+- **Ulric** ×26 (lines 16, 22, 28, 30, 48, 52, 58, 62, 72, 82, 90, 94, 100, 106, 108, 126, 144, 152, 164, 194, 204, 216, 248, 340, 408, 422) [capitalised mid-sentence, ?]: forged_identity/spheres_truth#w17574, forged_identity/spheres_truth#w17574occ2, forged_identity/spheres_truth#w17574occ3, forged_identity/spheres_truth#w17574occ4, forged_identity/spheres_truth#w17574occ5, forged_identity/spheres_truth#w17574occ6 …
+- **ornate doors** ×1 (lines 16): forged_identity/spheres_truth#w6897
+- **heavy wooden panels** ×1 (lines 16): forged_identity/spheres_truth#w4146
+- **heavy boots** ×1 (lines 16): forged_identity/spheres_truth#w4146occ2
+- **armor** ×2 (lines 16, 196): forged_identity/spheres_truth#w7457, forged_identity/spheres_truth#w7457occ2
+- **focus** ×8 (lines 16, 64, 122, 188, 204, 232, 252, 292): forged_identity/spheres_truth#w2564, forged_identity/spheres_truth#w2564occ2, forged_identity/spheres_truth#w2564occ3, forged_identity/spheres_truth#w2564occ4, forged_identity/spheres_truth#w2564occ5, forged_identity/spheres_truth#w2564occ6 …
+- **father** ×4 (lines 16, 80, 200, 340) [?]: forged_identity/spheres_truth#w14905, forged_identity/spheres_truth#w14905occ2, forged_identity/spheres_truth#w14905occ3, forged_identity/spheres_truth#w14905occ4
+- **daughter** ×22 (lines 18, 24, 30, 36, 38, 40, 48, 66, 74, 82, 108, 116, 166, 170, 172, 194, 198, 204, 248, 252, 308, 422): forged_identity/spheres_truth#w3462, forged_identity/spheres_truth#w3462occ2, forged_identity/spheres_truth#w3462occ3, forged_identity/spheres_truth#w3462occ4, forged_identity/spheres_truth#w3462occ5, forged_identity/spheres_truth#w3462occ6 …
+- **military** ×11 (lines 18, 48, 52, 54, 58, 72, 74, 76, 110, 196, 252): forged_identity/spheres_truth#w3049, forged_identity/spheres_truth#w3049occ5, forged_identity/spheres_truth#w3049occ6, forged_identity/spheres_truth#w3049occ7, forged_identity/spheres_truth#w3049occ8, forged_identity/spheres_truth#w3049occ9 …
+- **concern** ×6 (lines 18, 56, 134, 186, 340, 380) [?]: forged_identity/spheres_truth#w3729, forged_identity/spheres_truth#w3729occ2, forged_identity/spheres_truth#w3729occ3, forged_identity/spheres_truth#w3729occ4, forged_identity/spheres_truth#w3729occ5, forged_identity/spheres_truth#w3729occ6
+- **Lyra** ×38 (lines 18, 32, 36, 56, 60, 70, 76, 80, 84, 98, 100, 152, 166, 170, 178, 186, 190, 200, 206, 212, 220, 224, 228, 252, 278, 294, 296, 298, 304, 306, 308, 318, 340, 354, 408, 424) [capitalised mid-sentence]: forged_identity/spheres_truth#w10622, forged_identity/spheres_truth#w10622occ2, forged_identity/spheres_truth#w10622occ3, forged_identity/spheres_truth#w10622occ4, forged_identity/spheres_truth#w10622occ5, forged_identity/spheres_truth#w10622occ6 …
+- **crystal sphere** ×4 (lines 18, 28, 222, 248): forged_identity/spheres_truth#w1113, forged_identity/spheres_truth#w1113occ2, forged_identity/spheres_truth#w1113occ4, forged_identity/spheres_truth#w1113occ6
+- **sphere** ×43 (lines 18, 28, 60, 80, 82, 84, 88, 92, 98, 118, 220, 222, 224, 228, 230, 248, 250, 256, 278, 280, 282, 296, 298, 300, 302, 314, 318, 328, 336, 338, 346, 354, 362, 374, 382, 412, 422) [?]: forged_identity/spheres_truth#w8647, forged_identity/spheres_truth#w8647occ2, forged_identity/spheres_truth#w8647occ3, forged_identity/spheres_truth#w8647occ4, forged_identity/spheres_truth#w8647occ5, forged_identity/spheres_truth#w8647occ6 …
+- **captain** ×15 (lines 20, 24, 26, 34, 36, 38, 50, 64, 66, 74, 86, 116, 170, 196, 252): forged_identity/spheres_truth#w13670, forged_identity/spheres_truth#w13670occ2, forged_identity/spheres_truth#w13670occ3, forged_identity/spheres_truth#w13670occ4, forged_identity/spheres_truth#w13670occ5, forged_identity/spheres_truth#w13670occ6 …
+- **weathered features** ×2 (lines 20, 38): forged_identity/spheres_truth#w1396, forged_identity/spheres_truth#w1396occ2
+- **fear** ×8 (lines 20, 36, 42, 74, 166, 220, 328, 344) [?]: forged_identity/spheres_truth#w1397, forged_identity/spheres_truth#w1397occ2, forged_identity/spheres_truth#w1397occ3, forged_identity/spheres_truth#w1397occ4, forged_identity/spheres_truth#w1397occ5, forged_identity/spheres_truth#w1397occ6 …
+- **dangers** ×14 (lines 20, 78, 80, 120, 172, 178, 186, 198, 200, 202, 220, 254, 264): forged_identity/spheres_truth#w17276, forged_identity/spheres_truth#w17276occ2, forged_identity/spheres_truth#w17276occ3, forged_identity/spheres_truth#w17276occ4, forged_identity/spheres_truth#w17276occ5, forged_identity/spheres_truth#w17276occ6 …
+- **territories** ×5 (lines 20, 24, 32, 38, 96): forged_identity/spheres_truth#w2438, forged_identity/spheres_truth#w2438occ2, forged_identity/spheres_truth#w2438occ3, forged_identity/spheres_truth#w2438occ4, forged_identity/spheres_truth#w2438occ5
+- **Ironspire** ×4 (lines 20, 32, 58, 120) [capitalised mid-sentence]: forged_identity/spheres_truth#w2635occ2, forged_identity/spheres_truth#w2635occ3, forged_identity/spheres_truth#w2635occ4, forged_identity/spheres_truth#w2635occ6
+- **ancient texts section** ×1 (lines 22): forged_identity/spheres_truth#w821occ4
+- **search** ×6 (lines 22, 30, 76, 78, 112, 162): forged_identity/spheres_truth#w6125, forged_identity/spheres_truth#w6125occ2, forged_identity/spheres_truth#w6125occ3, forged_identity/spheres_truth#w6125occ4, forged_identity/spheres_truth#w6125occ5, forged_identity/spheres_truth#w6125occ6
+- **curiosity** ×7 (lines 22, 40, 88, 102, 302, 422, 428): forged_identity/spheres_truth#w906, forged_identity/spheres_truth#w906occ2, forged_identity/spheres_truth#w906occ3, forged_identity/spheres_truth#w906occ4, forged_identity/spheres_truth#w906occ5, forged_identity/spheres_truth#w906occ6 …
+- **demeanor** ×2 (lines 22, 36): forged_identity/spheres_truth#w18226, forged_identity/spheres_truth#w18226occ2
+- **crisis** ×17 (lines 22, 26, 32, 34, 40, 44, 50, 56, 66, 70, 110, 166, 180, 184, 188, 230, 242): forged_identity/spheres_truth#w5423, forged_identity/spheres_truth#w5423occ2, forged_identity/spheres_truth#w5423occ3, forged_identity/spheres_truth#w5423occ4, forged_identity/spheres_truth#w5423occ5, forged_identity/spheres_truth#w5423occ6 …
+- **civilians** ×8 (lines 24, 52, 58, 62, 68, 90, 164): forged_identity/spheres_truth#w18228, forged_identity/spheres_truth#w18228occ2, forged_identity/spheres_truth#w18228occ3, forged_identity/spheres_truth#w18228occ4, forged_identity/spheres_truth#w18228occ5, forged_identity/spheres_truth#w18228occ6 …
+- **military resources** ×1 (lines 24): forged_identity/spheres_truth#w3049occ2
+- **normal capabilities** ×1 (lines 24): forged_identity/spheres_truth#w5638occ4
+- **capabilities** ×33 (lines 24, 58, 62, 72, 74, 78, 88, 92, 100, 110, 114, 124, 128, 164, 184, 230, 242, 266, 270, 294, 304, 318, 322, 328, 334, 364, 370, 388, 392, 402, 410, 430): forged_identity/spheres_truth#w1740, forged_identity/spheres_truth#w1740occ2, forged_identity/spheres_truth#w1740occ3, forged_identity/spheres_truth#w1740occ4, forged_identity/spheres_truth#w1740occ5, forged_identity/spheres_truth#w1740occ6 …
+- **Iron Guard** ×3 (lines 24, 26, 48) [capitalised mid-sentence]: forged_identity/spheres_truth#w16741, forged_identity/spheres_truth#w16741occ2, forged_identity/spheres_truth#w16741occ3
+- **conventional means** ×4 (lines 24, 32, 104, 136): forged_identity/spheres_truth#w5174occ2, forged_identity/spheres_truth#w5174occ3, forged_identity/spheres_truth#w5174occ14, forged_identity/spheres_truth#w5174occ18
+- **circumstances** ×7 (lines 24, 32, 38, 286, 322, 370, 382) [?]: forged_identity/spheres_truth#w3256, forged_identity/spheres_truth#w3256occ2, forged_identity/spheres_truth#w3256occ3, forged_identity/spheres_truth#w3256occ4, forged_identity/spheres_truth#w3256occ5, forged_identity/spheres_truth#w3256occ6 …
+- **pride** ×1 (lines 24): forged_identity/spheres_truth#w2891
+- **military hierarchy** ×1 (lines 24): forged_identity/spheres_truth#w3049occ3
+- **recognition** ×47 (lines 26, 40, 42, 46, 48, 56, 58, 72, 74, 88, 102, 108, 110, 118, 164, 170, 188, 224, 230, 250, 254, 276, 294, 296, 300, 302, 306, 312, 314, 316, 320, 326, 328, 330, 332, 344, 346, 354, 358, 394, 400, 406, 420, 428, 436, 442) [?]: forged_identity/spheres_truth#w89, forged_identity/spheres_truth#w89occ2, forged_identity/spheres_truth#w89occ3, forged_identity/spheres_truth#w89occ4, forged_identity/spheres_truth#w89occ5, forged_identity/spheres_truth#w89occ6 …
+- **complications** ×1 (lines 26): forged_identity/spheres_truth#w3776
+- **compassion** ×6 (lines 28, 272, 286, 302, 340, 358) [?]: forged_identity/spheres_truth#w9692, forged_identity/spheres_truth#w9692occ2, forged_identity/spheres_truth#w9692occ3, forged_identity/spheres_truth#w9692occ4, forged_identity/spheres_truth#w9692occ5, forged_identity/spheres_truth#w9692occ6
+- **awakening experiences** ×4 (lines 28, 60, 88, 430): forged_identity/spheres_truth#w6039occ3, forged_identity/spheres_truth#w6039occ6, forged_identity/spheres_truth#w6039occ7, forged_identity/spheres_truth#w6039occ16
+- **The sphere** ×9 (lines 28, 60, 224, 256, 298, 302, 314, 346, 382) [variant of the sphere]: forged_identity/spheres_truth#w10occ9, forged_identity/spheres_truth#w10occ20, forged_identity/spheres_truth#w10occ71, forged_identity/spheres_truth#w10occ81, forged_identity/spheres_truth#w10occ94, forged_identity/spheres_truth#w10occ95 …
+- **connections** ×16 (lines 28, 60, 80, 102, 222, 224, 250, 306, 310, 314, 318, 320, 326, 358, 406, 416) [?]: forged_identity/spheres_truth#w7968, forged_identity/spheres_truth#w7968occ2, forged_identity/spheres_truth#w7968occ3, forged_identity/spheres_truth#w7968occ4, forged_identity/spheres_truth#w7968occ5, forged_identity/spheres_truth#w7968occ6 …
+- **sources of power** ×4 (lines 28, 60, 80, 306): forged_identity/spheres_truth#w2077, forged_identity/spheres_truth#w2077occ2, forged_identity/spheres_truth#w2077occ3, forged_identity/spheres_truth#w2077occ5
+- **power** ×18 (lines 28, 42, 60, 80, 114, 178, 180, 184, 190, 232, 260, 272, 306, 348, 360, 370, 374, 392) [?]: forged_identity/spheres_truth#w2566, forged_identity/spheres_truth#w2566occ2, forged_identity/spheres_truth#w2566occ3, forged_identity/spheres_truth#w2566occ4, forged_identity/spheres_truth#w2566occ5, forged_identity/spheres_truth#w2566occ6 …
+- **steel-gray eyes** ×1 (lines 30): forged_identity/spheres_truth#w8619
+- **darkness** ×3 (lines 30, 66) [variant of Darkness]: forged_identity/spheres_truth#w1694, forged_identity/spheres_truth#w1694occ2, forged_identity/spheres_truth#w1694occ3
+- **voice** ×24 (lines 32, 38, 58, 82, 134, 152, 170, 172, 182, 190, 194, 200, 204, 216, 220, 298, 312, 342, 376, 392, 398): forged_identity/spheres_truth#w1472, forged_identity/spheres_truth#w1472occ2, forged_identity/spheres_truth#w1472occ3, forged_identity/spheres_truth#w1472occ4, forged_identity/spheres_truth#w1472occ5, forged_identity/spheres_truth#w1472occ6 …
+- **night** ×4 (lines 32, 56, 158, 366): forged_identity/spheres_truth#w1683, forged_identity/spheres_truth#w1683occ2, forged_identity/spheres_truth#w1683occ3, forged_identity/spheres_truth#w1683occ4
+- **danger** ×8 (lines 32, 42, 54, 96, 112, 116, 118, 228): forged_identity/spheres_truth#w3479, forged_identity/spheres_truth#w3479occ2, forged_identity/spheres_truth#w3479occ3, forged_identity/spheres_truth#w3479occ4, forged_identity/spheres_truth#w3479occ5, forged_identity/spheres_truth#w3479occ6 …
+- **risk** ×3 (lines 32, 164, 428): forged_identity/spheres_truth#w914, forged_identity/spheres_truth#w914occ2, forged_identity/spheres_truth#w914occ3
+- **permanent loss** ×1 (lines 32): forged_identity/spheres_truth#w942
+- **military training** ×3 (lines 32, 164, 204): forged_identity/spheres_truth#w3049occ4, forged_identity/spheres_truth#w3049occ15, forged_identity/spheres_truth#w3049occ17
+- **main entrance** ×1 (lines 34): forged_identity/spheres_truth#w7435
+- **ancient text** ×1 (lines 34): forged_identity/spheres_truth#w821occ5
+- **the captain** ×8 (lines 34, 36, 50, 64, 66, 86, 170, 252): forged_identity/spheres_truth#w20occ74, forged_identity/spheres_truth#w20occ77, forged_identity/spheres_truth#w20occ94, forged_identity/spheres_truth#w20occ117, forged_identity/spheres_truth#w20occ120, forged_identity/spheres_truth#w20occ159 …
+- **nature** ×18 (lines 34, 50, 76, 84, 88, 124, 140, 176, 210, 240, 246, 294, 312, 326, 344, 358, 406, 434): forged_identity/spheres_truth#w922, forged_identity/spheres_truth#w922occ2, forged_identity/spheres_truth#w922occ3, forged_identity/spheres_truth#w922occ4, forged_identity/spheres_truth#w922occ5, forged_identity/spheres_truth#w922occ6 …
+- **scholar's instincts** ×2 (lines 36, 50): forged_identity/spheres_truth#w12528, forged_identity/spheres_truth#w12528occ2
+- **observation** ×6 (lines 36, 66, 136, 158, 188, 320): forged_identity/spheres_truth#w137, forged_identity/spheres_truth#w137occ2, forged_identity/spheres_truth#w137occ3, forged_identity/spheres_truth#w137occ4, forged_identity/spheres_truth#w137occ5, forged_identity/spheres_truth#w137occ6
+- **analysis** ×4 (lines 36, 98, 326, 428): forged_identity/spheres_truth#w3505, forged_identity/spheres_truth#w3505occ2, forged_identity/spheres_truth#w3505occ3, forged_identity/spheres_truth#w3505occ4
+- **excitement** ×5 (lines 36, 202, 220, 258, 278): forged_identity/spheres_truth#w690, forged_identity/spheres_truth#w690occ2, forged_identity/spheres_truth#w690occ3, forged_identity/spheres_truth#w690occ4, forged_identity/spheres_truth#w690occ5
+- **anticipation** ×1 (lines 36): forged_identity/spheres_truth#w2049
+- **planning** ×5 (lines 36, 72, 128, 338, 366) [?]: forged_identity/spheres_truth#w2768, forged_identity/spheres_truth#w2768occ2, forged_identity/spheres_truth#w2768occ3, forged_identity/spheres_truth#w2768occ4, forged_identity/spheres_truth#w2768occ5
+- **course of action** ×1 (lines 36): forged_identity/spheres_truth#w2696
+- **results** ×3 (lines 36, 190, 222): forged_identity/spheres_truth#w613, forged_identity/spheres_truth#w613occ2, forged_identity/spheres_truth#w613occ3
+- **risks** ×2 (lines 36, 42): forged_identity/spheres_truth#w4708, forged_identity/spheres_truth#w4708occ2
+- **ruins** ×31 (lines 38, 48, 54, 66, 76, 78, 80, 84, 98, 116, 118, 128, 130, 134, 136, 146, 148, 152, 156, 162, 166, 168, 178, 190, 196, 206, 216, 244, 350): forged_identity/spheres_truth#w1110, forged_identity/spheres_truth#w1110occ2, forged_identity/spheres_truth#w1110occ3, forged_identity/spheres_truth#w1110occ4, forged_identity/spheres_truth#w1110occ5, forged_identity/spheres_truth#w1110occ6 …
+- **cursed ruins** ×1 (lines 38): forged_identity/spheres_truth#w12594
+- **Echo Temple** ×22 (lines 38, 46, 60, 88, 106, 118, 126, 142, 144, 158, 166, 174, 188, 202, 210, 222, 224, 232, 252, 350, 390, 434) [capitalised mid-sentence]: forged_identity/spheres_truth#w9131, forged_identity/spheres_truth#w9131occ2, forged_identity/spheres_truth#w9131occ3, forged_identity/spheres_truth#w9131occ4, forged_identity/spheres_truth#w9131occ5, forged_identity/spheres_truth#w9131occ6 …
+- **late wife** ×1 (lines 40): forged_identity/spheres_truth#w4077
+- **history** ×7 (lines 40, 46, 72, 128, 190, 244, 362): forged_identity/spheres_truth#w1603, forged_identity/spheres_truth#w1603occ2, forged_identity/spheres_truth#w1603occ3, forged_identity/spheres_truth#w1603occ4, forged_identity/spheres_truth#w1603occ5, forged_identity/spheres_truth#w1603occ6 …
+- **destruction** ×7 (lines 40, 148, 174, 258, 266, 290, 368): forged_identity/spheres_truth#w553, forged_identity/spheres_truth#w553occ2, forged_identity/spheres_truth#w553occ3, forged_identity/spheres_truth#w553occ4, forged_identity/spheres_truth#w553occ5, forged_identity/spheres_truth#w553occ6 …
+- **supernatural danger** ×1 (lines 42): forged_identity/spheres_truth#w8352
+- **malevolent power** ×1 (lines 42): forged_identity/spheres_truth#w6994
+- **places** ×2 (lines 42, 436): forged_identity/spheres_truth#w951, forged_identity/spheres_truth#w951occ2
+- **threats** ×15 (lines 44, 54, 68, 74, 88, 96, 110, 114, 138, 144, 148, 186, 240, 270, 370): forged_identity/spheres_truth#w3359, forged_identity/spheres_truth#w3359occ2, forged_identity/spheres_truth#w3359occ3, forged_identity/spheres_truth#w3359occ4, forged_identity/spheres_truth#w3359occ5, forged_identity/spheres_truth#w3359occ6 …
+- **opportunities** ×7 (lines 44, 78, 88, 96, 400, 428, 440): forged_identity/spheres_truth#w1788, forged_identity/spheres_truth#w1788occ2, forged_identity/spheres_truth#w1788occ3, forged_identity/spheres_truth#w1788occ4, forged_identity/spheres_truth#w1788occ5, forged_identity/spheres_truth#w1788occ7 …
+- **enhanced perception** ×9 (lines 44, 120, 134, 154, 206, 318, 388, 390, 402) [?]: forged_identity/spheres_truth#w3189occ2, forged_identity/spheres_truth#w3189occ3, forged_identity/spheres_truth#w3189occ4, forged_identity/spheres_truth#w3189occ6, forged_identity/spheres_truth#w3189occ7, forged_identity/spheres_truth#w3189occ13 …
+- **developing abilities** ×9 (lines 44, 68, 70, 124, 132, 182, 230, 312, 328): forged_identity/spheres_truth#w3369occ2, forged_identity/spheres_truth#w3369occ6, forged_identity/spheres_truth#w3369occ8, forged_identity/spheres_truth#w3369occ10, forged_identity/spheres_truth#w3369occ11, forged_identity/spheres_truth#w3369occ13 …
+- **feeling** ×6 (lines 46, 72, 120, 122, 328, 350): forged_identity/spheres_truth#w1790, forged_identity/spheres_truth#w1790occ2, forged_identity/spheres_truth#w1790occ3, forged_identity/spheres_truth#w1790occ4, forged_identity/spheres_truth#w1790occ5, forged_identity/spheres_truth#w1790occ6
+- **memories** ×3 (lines 46, 276, 280): forged_identity/spheres_truth#w542, forged_identity/spheres_truth#w542occ2, forged_identity/spheres_truth#w542occ3
+- **familiarity** ×5 (lines 46, 50, 86, 122, 198): forged_identity/spheres_truth#w8510, forged_identity/spheres_truth#w8510occ2, forged_identity/spheres_truth#w8510occ3, forged_identity/spheres_truth#w8510occ4, forged_identity/spheres_truth#w8510occ5
+- **Ancient ruins** ×1 (lines 48): forged_identity/spheres_truth#w3709
+- **the city** ×3 (lines 48, 76, 120): forged_identity/spheres_truth#w20occ90, forged_identity/spheres_truth#w20occ136, forged_identity/spheres_truth#w20occ209
+- **conventional approaches** ×3 (lines 48, 74, 108): forged_identity/spheres_truth#w5174occ4, forged_identity/spheres_truth#w5174occ9, forged_identity/spheres_truth#w5174occ16
+- **supernatural forces** ×11 (lines 48, 58, 96, 162, 166, 218, 222, 238, 258, 264): forged_identity/spheres_truth#w8352occ2, forged_identity/spheres_truth#w8352occ3, forged_identity/spheres_truth#w8352occ6, forged_identity/spheres_truth#w8352occ10, forged_identity/spheres_truth#w8352occ17, forged_identity/spheres_truth#w8352occ18 …
+- **sunset** ×6 (lines 48, 54, 64, 120, 130, 158): forged_identity/spheres_truth#w1654, forged_identity/spheres_truth#w1654occ2, forged_identity/spheres_truth#w1654occ3, forged_identity/spheres_truth#w1654occ4, forged_identity/spheres_truth#w1654occ5, forged_identity/spheres_truth#w1654occ6
+- **structures** ×7 (lines 48, 78, 126, 128, 150, 168, 190): forged_identity/spheres_truth#w779, forged_identity/spheres_truth#w779occ2, forged_identity/spheres_truth#w779occ3, forged_identity/spheres_truth#w779occ4, forged_identity/spheres_truth#w779occ5, forged_identity/spheres_truth#w779occ6 …
+- **ancient texts** ×1 (lines 50): forged_identity/spheres_truth#w821occ7
+- **Equipment** ×1 (lines 52): forged_identity/spheres_truth#w10237
+- **the ruins** ×27 (lines 54, 66, 78, 80, 84, 98, 100, 116, 118, 128, 130, 134, 136, 146, 148, 152, 156, 166, 168, 178, 190, 196, 206, 216, 244, 350): forged_identity/spheres_truth#w20occ102, forged_identity/spheres_truth#w20occ125, forged_identity/spheres_truth#w20occ141, forged_identity/spheres_truth#w20occ146, forged_identity/spheres_truth#w20occ155, forged_identity/spheres_truth#w20occ177 …
+- **spirit walking** ×4 (lines 56, 228, 236, 238): forged_identity/spheres_truth#w1803, forged_identity/spheres_truth#w1803occ3, forged_identity/spheres_truth#w1803occ4, forged_identity/spheres_truth#w1803occ5
+- **foundations** ×3 (lines 56, 142, 150): forged_identity/spheres_truth#w2611, forged_identity/spheres_truth#w2611occ2, forged_identity/spheres_truth#w2611occ3
+- **cosmic revelation** ×1 (lines 56): forged_identity/spheres_truth#w58occ6
+- **revelation** ×7 (lines 56, 86, 106, 142, 222, 304, 338) [?]: forged_identity/spheres_truth#w1250, forged_identity/spheres_truth#w1250occ2, forged_identity/spheres_truth#w1250occ3, forged_identity/spheres_truth#w1250occ4, forged_identity/spheres_truth#w1250occ5, forged_identity/spheres_truth#w1250occ6 …
+- **certainty** ×9 (lines 58, 104, 114, 228, 258, 314, 318, 324, 340) [?]: forged_identity/spheres_truth#w2147, forged_identity/spheres_truth#w2147occ2, forged_identity/spheres_truth#w2147occ3, forged_identity/spheres_truth#w2147occ4, forged_identity/spheres_truth#w2147occ5, forged_identity/spheres_truth#w2147occ6 …
+- **untrained** ×2 (lines 58, 122): forged_identity/spheres_truth#w5991, forged_identity/spheres_truth#w5991occ2
+- **farming clothes** ×1 (lines 62): forged_identity/spheres_truth#w17202
+- **young face** ×4 (lines 62, 278, 340, 422) [?]: forged_identity/spheres_truth#w321occ2, forged_identity/spheres_truth#w321occ4, forged_identity/spheres_truth#w321occ6, forged_identity/spheres_truth#w321occ8
+- **protective instincts** ×2 (lines 64, 340) [?]: forged_identity/spheres_truth#w6053, forged_identity/spheres_truth#w6053occ2
+- **truth** ×8 (lines 66, 314, 332, 410, 430, 442, 444) [?]: forged_identity/spheres_truth#w1598occ2, forged_identity/spheres_truth#w1598occ3, forged_identity/spheres_truth#w1598occ4, forged_identity/spheres_truth#w1598occ5, forged_identity/spheres_truth#w1598occ6, forged_identity/spheres_truth#w1598occ7 …
+- **supernatural threats** ×5 (lines 68, 144, 148, 186, 240): forged_identity/spheres_truth#w8352occ7, forged_identity/spheres_truth#w8352occ14, forged_identity/spheres_truth#w8352occ15, forged_identity/spheres_truth#w8352occ21, forged_identity/spheres_truth#w8352occ31
+- **ordinary civilians** ×1 (lines 68): forged_identity/spheres_truth#w5760
+- **individuals** ×4 (lines 70, 74, 110, 402): forged_identity/spheres_truth#w1785, forged_identity/spheres_truth#w1785occ2, forged_identity/spheres_truth#w1785occ3, forged_identity/spheres_truth#w1785occ4
+- **the cosmic forces** ×3 (lines 70, 350, 360) [?]: forged_identity/spheres_truth#w20occ127, forged_identity/spheres_truth#w20occ584, forged_identity/spheres_truth#w20occ596
+- **artifact** ×20 (lines 70, 80, 88, 92, 222, 230, 248, 250, 278, 280, 296, 298, 300, 304, 306, 318, 322, 356, 374, 382) [?]: forged_identity/spheres_truth#w9256, forged_identity/spheres_truth#w9256occ2, forged_identity/spheres_truth#w9256occ3, forged_identity/spheres_truth#w9256occ4, forged_identity/spheres_truth#w9256occ5, forged_identity/spheres_truth#w9256occ6 …
+- **Ironspire's military operations** ×1 (lines 72): forged_identity/spheres_truth#w2635occ5
+- **Iron Guard manual** ×1 (lines 72): forged_identity/spheres_truth#w16741occ4
+- **choice** ×7 (lines 72, 320, 336, 338, 412, 414, 430) [?]: forged_identity/spheres_truth#w294, forged_identity/spheres_truth#w294occ2, forged_identity/spheres_truth#w294occ3, forged_identity/spheres_truth#w294occ4, forged_identity/spheres_truth#w294occ5, forged_identity/spheres_truth#w294occ6 …
+- **supernatural assistance** ×1 (lines 74): forged_identity/spheres_truth#w8352occ8
+- **unconventional responses** ×2 (lines 74, 110): forged_identity/spheres_truth#w10509, forged_identity/spheres_truth#w10509occ3
+- **Ancient stone circles** ×1 (lines 76): forged_identity/spheres_truth#w3709occ2
+- **stone** ×15 (lines 76, 126, 128, 148, 156, 174, 176, 180, 190, 196, 216, 218, 232, 246, 262): forged_identity/spheres_truth#w340, forged_identity/spheres_truth#w340occ2, forged_identity/spheres_truth#w340occ3, forged_identity/spheres_truth#w340occ4, forged_identity/spheres_truth#w340occ6, forged_identity/spheres_truth#w340occ7 …
+- **collapsed buildings** ×1 (lines 76): forged_identity/spheres_truth#w1910
+- **underground passages** ×2 (lines 76, 78): forged_identity/spheres_truth#w2146, forged_identity/spheres_truth#w2146occ2
+- **engineering** ×3 (lines 76, 128, 150): forged_identity/spheres_truth#w2716, forged_identity/spheres_truth#w2716occ3, forged_identity/spheres_truth#w2716occ4
+- **artifacts** ×3 (lines 76, 100, 274): forged_identity/spheres_truth#w9177, forged_identity/spheres_truth#w9177occ2, forged_identity/spheres_truth#w9177occ3
+- **architectural principles** ×3 (lines 78, 156, 390): forged_identity/spheres_truth#w9104, forged_identity/spheres_truth#w9104occ3, forged_identity/spheres_truth#w9104occ7
+- **construction techniques** ×1 (lines 78): forged_identity/spheres_truth#w2668
+- **engineering capabilities** ×1 (lines 78): forged_identity/spheres_truth#w2716occ2
+- **purposes** ×36 (lines 78, 126, 148, 154, 178, 182, 192, 242, 244, 260, 268, 272, 300, 310, 320, 322, 326, 328, 334, 338, 344, 348, 352, 358, 360, 364, 368, 374, 390, 404, 406, 420, 428, 430, 432): forged_identity/spheres_truth#w1193, forged_identity/spheres_truth#w1193occ2, forged_identity/spheres_truth#w1193occ3, forged_identity/spheres_truth#w1193occ4, forged_identity/spheres_truth#w1193occ5, forged_identity/spheres_truth#w1193occ6 …
+- **the sphere** ×28 (lines 80, 82, 84, 88, 92, 98, 100, 106, 222, 224, 230, 250, 256, 278, 280, 282, 296, 300, 318, 336, 338, 354, 362, 374, 412, 422) [variant of The sphere]: forged_identity/spheres_truth#w20occ142, forged_identity/spheres_truth#w20occ150, forged_identity/spheres_truth#w20occ151, forged_identity/spheres_truth#w20occ163, forged_identity/spheres_truth#w20occ166, forged_identity/spheres_truth#w20occ176 …
+- **crystal** ×5 (lines 80, 298, 306, 322, 354): forged_identity/spheres_truth#w1113occ3, forged_identity/spheres_truth#w1113occ8, forged_identity/spheres_truth#w1113occ9, forged_identity/spheres_truth#w1113occ10, forged_identity/spheres_truth#w1113occ11
+- **chamber** ×21 (lines 82, 84, 100, 216, 232, 244, 248, 258, 262, 264, 270, 272, 274, 282, 284, 290, 340, 374, 382, 390): forged_identity/spheres_truth#w2662, forged_identity/spheres_truth#w2662occ2, forged_identity/spheres_truth#w2662occ3, forged_identity/spheres_truth#w2662occ4, forged_identity/spheres_truth#w2662occ5, forged_identity/spheres_truth#w2662occ6 …
+- **central temple** ×1 (lines 82): forged_identity/spheres_truth#w2636
+- **temple** ×15 (lines 82, 160, 168, 172, 178, 182, 192, 196, 198, 200, 206, 216, 236, 270): forged_identity/spheres_truth#w9070, forged_identity/spheres_truth#w9070occ4, forged_identity/spheres_truth#w9070occ5, forged_identity/spheres_truth#w9070occ6, forged_identity/spheres_truth#w9070occ7, forged_identity/spheres_truth#w9070occ8 …
+- **engineers** ×4 (lines 82, 84, 100, 144): forged_identity/spheres_truth#w12539, forged_identity/spheres_truth#w12539occ2, forged_identity/spheres_truth#w12539occ3, forged_identity/spheres_truth#w12539occ4
+- **physical laws** ×1 (lines 84): forged_identity/spheres_truth#w192occ2
+- **dimensional manipulation** ×1 (lines 86): forged_identity/spheres_truth#w95
+- **the artifact** ×13 (lines 88, 92, 222, 250, 280, 296, 300, 304, 306, 318, 322, 356, 374) [?]: forged_identity/spheres_truth#w20occ160, forged_identity/spheres_truth#w20occ167, forged_identity/spheres_truth#w20occ382, forged_identity/spheres_truth#w20occ436, forged_identity/spheres_truth#w20occ482, forged_identity/spheres_truth#w20occ504 …
+- **supernatural phenomena** ×1 (lines 90): forged_identity/spheres_truth#w8352occ9
+- **Emotions** ×1 (lines 90): forged_identity/spheres_truth#w18255
+- **technology** ×4 (lines 92, 176, 218, 414): forged_identity/spheres_truth#w4126, forged_identity/spheres_truth#w4126occ2, forged_identity/spheres_truth#w4126occ3, forged_identity/spheres_truth#w4126occ4
+- **craftsmanship** ×1 (lines 92): forged_identity/spheres_truth#w8928
+- **information sources** ×1 (lines 92): forged_identity/spheres_truth#w1799occ5
+- **causality** ×1 (lines 92): forged_identity/spheres_truth#w5540
+- **physical reality** ×6 (lines 92, 144, 150, 174, 246, 286): forged_identity/spheres_truth#w192occ3, forged_identity/spheres_truth#w192occ6, forged_identity/spheres_truth#w192occ7, forged_identity/spheres_truth#w192occ9, forged_identity/spheres_truth#w192occ10, forged_identity/spheres_truth#w192occ11
+- **massive destrier** ×1 (lines 94): forged_identity/spheres_truth#w420
+- **destrier** ×2 (lines 94, 116): forged_identity/spheres_truth#w18256, forged_identity/spheres_truth#w18256occ2
+- **two smaller horses** ×1 (lines 94): forged_identity/spheres_truth#w212occ2
+- **specialized training and equipment** ×1 (lines 94): forged_identity/spheres_truth#w132
+- **military mounts** ×1 (lines 94): forged_identity/spheres_truth#w3049occ12
+- **animals** ×1 (lines 94): forged_identity/spheres_truth#w3429
+- **emotional emanations** ×1 (lines 94): forged_identity/spheres_truth#w1043
+- **external stimuli** ×1 (lines 94): forged_identity/spheres_truth#w2117
+- **destination** ×4 (lines 96, 122, 126, 410): forged_identity/spheres_truth#w5795, forged_identity/spheres_truth#w5795occ2, forged_identity/spheres_truth#w5795occ3, forged_identity/spheres_truth#w5795occ4
+- **sound** ×9 (lines 98, 104, 154, 156, 168, 172, 190, 288, 376): forged_identity/spheres_truth#w567, forged_identity/spheres_truth#w567occ2, forged_identity/spheres_truth#w567occ3, forged_identity/spheres_truth#w567occ4, forged_identity/spheres_truth#w567occ5, forged_identity/spheres_truth#w567occ6 …
+- **changes** ×4 (lines 98, 100, 146, 330) [?]: forged_identity/spheres_truth#w1978, forged_identity/spheres_truth#w1978occ2, forged_identity/spheres_truth#w1978occ3, forged_identity/spheres_truth#w1978occ4
+- **components** ×7 (lines 100, 222, 230, 248, 250, 328, 366): forged_identity/spheres_truth#w9291, forged_identity/spheres_truth#w9291occ2, forged_identity/spheres_truth#w9291occ3, forged_identity/spheres_truth#w9291occ4, forged_identity/spheres_truth#w9291occ5, forged_identity/spheres_truth#w9291occ6 …
+- **activation** ×8 (lines 100, 250, 258, 266, 322, 364, 412): forged_identity/spheres_truth#w5450, forged_identity/spheres_truth#w5450occ2, forged_identity/spheres_truth#w5450occ3, forged_identity/spheres_truth#w5450occ4, forged_identity/spheres_truth#w5450occ5, forged_identity/spheres_truth#w5450occ6 …
+- **sphere's discovery** ×1 (lines 100): forged_identity/spheres_truth#w8647occ11
+- **ruins themselves** ×1 (lines 100): forged_identity/spheres_truth#w1110occ11
+- **sensory perception** ×6 (lines 104, 124, 192, 288, 376, 408): forged_identity/spheres_truth#w1038, forged_identity/spheres_truth#w1038occ2, forged_identity/spheres_truth#w1038occ4, forged_identity/spheres_truth#w1038occ7, forged_identity/spheres_truth#w1038occ9, forged_identity/spheres_truth#w1038occ10
+- **sphere's unusual properties** ×1 (lines 106): forged_identity/spheres_truth#w8647occ12
+- **human limitations** ×2 (lines 110, 164): forged_identity/spheres_truth#w5447occ4, forged_identity/spheres_truth#w5447occ5
+- **supernatural possibilities** ×1 (lines 110): forged_identity/spheres_truth#w8352occ11
+- **awakened abilities** ×2 (lines 110, 226): forged_identity/spheres_truth#w3114occ4, forged_identity/spheres_truth#w3114occ6
+- **scholar's training** ×2 (lines 112, 214): forged_identity/spheres_truth#w12528occ3, forged_identity/spheres_truth#w12528occ4
+- **intellectual humility** ×2 (lines 114, 324): forged_identity/spheres_truth#w6462, forged_identity/spheres_truth#w6462occ2
+- **moral certainty** ×1 (lines 114): forged_identity/spheres_truth#w3406
+- **innocent people** ×1 (lines 114): forged_identity/spheres_truth#w3687
+- **determination** ×8 (lines 114, 188, 194, 198, 232, 352, 418, 428): forged_identity/spheres_truth#w735, forged_identity/spheres_truth#w735occ2, forged_identity/spheres_truth#w735occ3, forged_identity/spheres_truth#w735occ4, forged_identity/spheres_truth#w735occ5, forged_identity/spheres_truth#w735occ6 …
+- **tension** ×3 (lines 114, 120, 138): forged_identity/spheres_truth#w967, forged_identity/spheres_truth#w967occ2, forged_identity/spheres_truth#w967occ3
+- **military operations** ×1 (lines 116): forged_identity/spheres_truth#w3049occ14
+- **crisis situations** ×1 (lines 116): forged_identity/spheres_truth#w5423occ12
+- **supernatural activity** ×2 (lines 118) [?]: forged_identity/spheres_truth#w8352occ12, forged_identity/spheres_truth#w8352occ13
+- **activity** ×4 (lines 118, 142, 162): forged_identity/spheres_truth#w224, forged_identity/spheres_truth#w224occ2, forged_identity/spheres_truth#w224occ3, forged_identity/spheres_truth#w224occ4
+- **static threat** ×1 (lines 118): forged_identity/spheres_truth#w4647
+- **Lyra's disappearance** ×1 (lines 118): forged_identity/spheres_truth#w10622occ13
+- **malevolent influence** ×1 (lines 118): forged_identity/spheres_truth#w6994occ2
+- **influence** ×7 (lines 118, 132, 166, 174, 340, 402) [?]: forged_identity/spheres_truth#w5435, forged_identity/spheres_truth#w5435occ2, forged_identity/spheres_truth#w5435occ3, forged_identity/spheres_truth#w5435occ4, forged_identity/spheres_truth#w5435occ5, forged_identity/spheres_truth#w5435occ6 …
+- **historical precedent** ×1 (lines 118): forged_identity/spheres_truth#w6188
+- **periods of increased supernatural activity** ×1 (lines 118): forged_identity/spheres_truth#w6187occ2
+- **intervals of relative dormancy** ×1 (lines 118): forged_identity/spheres_truth#w7708
+- **skies** ×1 (lines 120): forged_identity/spheres_truth#w3554
+- **mission** ×1 (lines 120): forged_identity/spheres_truth#w1106
+- **approaching sunset** ×2 (lines 120, 130): forged_identity/spheres_truth#w168occ5, forged_identity/spheres_truth#w168occ7
+- **normal perception** ×5 (lines 120, 136, 138, 210, 380): forged_identity/spheres_truth#w5638occ14, forged_identity/spheres_truth#w5638occ18, forged_identity/spheres_truth#w5638occ19, forged_identity/spheres_truth#w5638occ31, forged_identity/spheres_truth#w5638occ57
+- **natural order** ×4 (lines 120, 130, 148, 254): forged_identity/spheres_truth#w1888, forged_identity/spheres_truth#w1888occ3, forged_identity/spheres_truth#w1888occ6, forged_identity/spheres_truth#w1888occ11
+- **horse** ×2 (lines 122, 160): forged_identity/spheres_truth#w16775, forged_identity/spheres_truth#w16775occ2
+- **discomfort** ×2 (lines 122, 226): forged_identity/spheres_truth#w15453, forged_identity/spheres_truth#w15453occ2
+- **active distress** ×1 (lines 122): forged_identity/spheres_truth#w5847occ3
+- **immediate practical concerns** ×4 (lines 122, 204, 252, 292): forged_identity/spheres_truth#w888occ5, forged_identity/spheres_truth#w888occ9, forged_identity/spheres_truth#w888occ12, forged_identity/spheres_truth#w888occ13
+- **basic operations** ×1 (lines 122): forged_identity/spheres_truth#w1185occ2
+- **geological stability** ×3 (lines 122, 146, 152): forged_identity/spheres_truth#w475, forged_identity/spheres_truth#w475occ6, forged_identity/spheres_truth#w475occ8
+- **natural harmony** ×2 (lines 122, 132): forged_identity/spheres_truth#w1888occ2, forged_identity/spheres_truth#w1888occ4
+- **region** ×3 (lines 122, 136, 390): forged_identity/spheres_truth#w3072, forged_identity/spheres_truth#w3072occ2, forged_identity/spheres_truth#w3072occ3
+- **previous experience** ×2 (lines 124, 356): forged_identity/spheres_truth#w6268, forged_identity/spheres_truth#w6268occ5
+- **gentle expansion** ×1 (lines 124): forged_identity/spheres_truth#w2718occ2
+- **spirit walking episodes** ×1 (lines 124): forged_identity/spheres_truth#w1803occ2
+- **controlled enhancement** ×1 (lines 124): forged_identity/spheres_truth#w3197occ3
+- **physical capabilities** ×1 (lines 124): forged_identity/spheres_truth#w192occ4
+- **moments of particular need** ×1 (lines 124): forged_identity/spheres_truth#w1488
+- **sympathetic response** ×1 (lines 124): forged_identity/spheres_truth#w5924
+- **genuine suffering** ×1 (lines 124): forged_identity/spheres_truth#w2435occ5
+- **entities** ×2 (lines 124, 272): forged_identity/spheres_truth#w3031, forged_identity/spheres_truth#w3031occ2
+- **technological** ×5 (lines 128, 210, 222, 248, 274): forged_identity/spheres_truth#w3007, forged_identity/spheres_truth#w3007occ2, forged_identity/spheres_truth#w3007occ3, forged_identity/spheres_truth#w3007occ4, forged_identity/spheres_truth#w3007occ5
+- **ground** ×8 (lines 134, 140, 144, 160, 162, 200, 202): forged_identity/spheres_truth#w196, forged_identity/spheres_truth#w196occ2, forged_identity/spheres_truth#w196occ3, forged_identity/spheres_truth#w196occ4, forged_identity/spheres_truth#w196occ5, forged_identity/spheres_truth#w196occ6 …
+- **territory** ×2 (lines 134, 192): forged_identity/spheres_truth#w2710, forged_identity/spheres_truth#w2710occ2
+- **geological conditions** ×4 (lines 136, 146, 388): forged_identity/spheres_truth#w475occ3, forged_identity/spheres_truth#w475occ4, forged_identity/spheres_truth#w475occ7, forged_identity/spheres_truth#w475occ14
+- **her friend** ×8 (lines 138, 186, 212, 236, 264, 340, 376, 416): forged_identity/spheres_truth#w109occ76, forged_identity/spheres_truth#w109occ97, forged_identity/spheres_truth#w109occ108, forged_identity/spheres_truth#w109occ134, forged_identity/spheres_truth#w109occ146, forged_identity/spheres_truth#w109occ195 …
+- **friend** ×9 (lines 138, 186, 212, 236, 264, 340, 376, 380, 416): forged_identity/spheres_truth#w5901, forged_identity/spheres_truth#w5901occ2, forged_identity/spheres_truth#w5901occ3, forged_identity/spheres_truth#w5901occ4, forged_identity/spheres_truth#w5901occ5, forged_identity/spheres_truth#w5901occ6 …
+- **empty space** ×1 (lines 140): forged_identity/spheres_truth#w6677
+- **solid rock** ×1 (lines 140): forged_identity/spheres_truth#w4777
+- **geological foundations** ×1 (lines 142): forged_identity/spheres_truth#w475occ5
+- **hollow spaces** ×3 (lines 142, 150, 176): forged_identity/spheres_truth#w7604occ2, forged_identity/spheres_truth#w7604occ3, forged_identity/spheres_truth#w7604occ4
+- **catastrophic collapse** ×1 (lines 142): forged_identity/spheres_truth#w2478
+- **mysterious disappearances** ×1 (lines 144): forged_identity/spheres_truth#w11364occ4
+- **unexplained equipment malfunctions** ×1 (lines 144): forged_identity/spheres_truth#w18254occ2
+- **fundamental alteration of physical reality** ×1 (lines 144): forged_identity/spheres_truth#w755occ5
+- **timescales** ×5 (lines 146, 156, 162, 320, 362) [?]: forged_identity/spheres_truth#w17882, forged_identity/spheres_truth#w17882occ2, forged_identity/spheres_truth#w17882occ3, forged_identity/spheres_truth#w17882occ4, forged_identity/spheres_truth#w17882occ5
+- **conventional investigation methods** ×2 (lines 146, 210): forged_identity/spheres_truth#w5174occ19, forged_identity/spheres_truth#w5174occ24
+- **natural processes** ×1 (lines 146): forged_identity/spheres_truth#w1888occ5
+- **empirical assessment** ×1 (lines 146): forged_identity/spheres_truth#w17653occ3
+- **earth's distress** ×1 (lines 148): forged_identity/spheres_truth#w1717occ9
+- **the temple complex** ×14 (lines 148, 150, 160, 168, 172, 178, 182, 192, 198, 200, 206, 216, 236, 254): forged_identity/spheres_truth#w20occ262, forged_identity/spheres_truth#w20occ268, forged_identity/spheres_truth#w20occ289, forged_identity/spheres_truth#w20occ301, forged_identity/spheres_truth#w20occ309, forged_identity/spheres_truth#w20occ320 …
+- **temple complex** ×3 (lines 148, 150, 254): forged_identity/spheres_truth#w9070occ2, forged_identity/spheres_truth#w9070occ3, forged_identity/spheres_truth#w9070occ16
+- **solid stone** ×2 (lines 148, 176): forged_identity/spheres_truth#w4777occ2, forged_identity/spheres_truth#w4777occ3
+- **geometric patterns** ×1 (lines 148): forged_identity/spheres_truth#w1175
+- **predetermined pathways** ×1 (lines 148): forged_identity/spheres_truth#w6367
+- **smaller structures** ×1 (lines 150): forged_identity/spheres_truth#w1430occ2
+- **stone construction** ×1 (lines 150): forged_identity/spheres_truth#w340occ5
+- **gravitational stress** ×1 (lines 150): forged_identity/spheres_truth#w4124
+- **structural engineering** ×1 (lines 150): forged_identity/spheres_truth#w2653occ2
+- **fundamental rules** ×2 (lines 150, 174): forged_identity/spheres_truth#w755occ7, forged_identity/spheres_truth#w755occ8
+- **ancient stones** ×1 (lines 152): forged_identity/spheres_truth#w821occ9
+- **stones** ×5 (lines 152, 178, 190, 196, 216): forged_identity/spheres_truth#w1886, forged_identity/spheres_truth#w1886occ2, forged_identity/spheres_truth#w1886occ3, forged_identity/spheres_truth#w1886occ4, forged_identity/spheres_truth#w1886occ5
+- **acoustic properties** ×3 (lines 152, 168, 216): forged_identity/spheres_truth#w2657, forged_identity/spheres_truth#w2657occ4, forged_identity/spheres_truth#w2657occ5
+- **echo** ×1 (lines 154): forged_identity/spheres_truth#w3708
+- **harmonics** ×4 (lines 154, 392, 398, 430): forged_identity/spheres_truth#w998, forged_identity/spheres_truth#w998occ2, forged_identity/spheres_truth#w998occ3, forged_identity/spheres_truth#w998occ4
+- **surfaces** ×3 (lines 154, 180, 260): forged_identity/spheres_truth#w1380, forged_identity/spheres_truth#w1380occ2, forged_identity/spheres_truth#w1380occ3
+- **three-dimensional space** ×3 (lines 154, 176, 286): forged_identity/spheres_truth#w696, forged_identity/spheres_truth#w696occ2, forged_identity/spheres_truth#w696occ3
+- **wave propagation** ×1 (lines 154): forged_identity/spheres_truth#w2499
+- **supernatural interference** ×1 (lines 154): forged_identity/spheres_truth#w8352occ16
+- **whisper of wind** ×1 (lines 156): forged_identity/spheres_truth#w1232
+- **carved stone** ×1 (lines 156): forged_identity/spheres_truth#w443
+- **movement of air** ×1 (lines 156): forged_identity/spheres_truth#w1276
+- **spaces that shouldn't exist** ×1 (lines 156): forged_identity/spheres_truth#w21occ5
+- **distant sound** ×1 (lines 156): forged_identity/spheres_truth#w1707
+- **falling rocks** ×1 (lines 156): forged_identity/spheres_truth#w1134occ2
+- **collapse of structural elements** ×1 (lines 156): forged_identity/spheres_truth#w2479occ2
+- **acoustic environment** ×1 (lines 156): forged_identity/spheres_truth#w2657occ3
+- **structural decay** ×1 (lines 156): forged_identity/spheres_truth#w2653occ4
+- **Darkness** ×1 (lines 158) [variant of darkness]: forged_identity/spheres_truth#w2920
+- **natural light** ×1 (lines 158): forged_identity/spheres_truth#w1888occ8
+- **opportunity** ×5 (lines 158, 188, 338, 358, 420) [?]: forged_identity/spheres_truth#w817, forged_identity/spheres_truth#w817occ2, forged_identity/spheres_truth#w817occ3, forged_identity/spheres_truth#w817occ4, forged_identity/spheres_truth#w817occ5
+- **temperature drop** ×1 (lines 158): forged_identity/spheres_truth#w2912occ2
+- **geological instability** ×4 (lines 158, 178, 202, 254): forged_identity/spheres_truth#w475occ9, forged_identity/spheres_truth#w475occ11, forged_identity/spheres_truth#w475occ12, forged_identity/spheres_truth#w475occ13
+- **the supernatural forces** ×4 (lines 162, 166, 222, 264): forged_identity/spheres_truth#w20occ292, forged_identity/spheres_truth#w20occ298, forged_identity/spheres_truth#w20occ383, forged_identity/spheres_truth#w20occ459
+- **parental instincts** ×1 (lines 164): forged_identity/spheres_truth#w18105occ5
+- **the safety of everyone under his command** ×1 (lines 166): forged_identity/spheres_truth#w20occ296
+- **additional victims** ×1 (lines 166): forged_identity/spheres_truth#w3663
+- **the current crisis** ×1 (lines 166): forged_identity/spheres_truth#w20occ299
+- **the strange acoustic properties** ×1 (lines 168): forged_identity/spheres_truth#w20occ302
+- **underground spaces** ×6 (lines 168, 196, 198, 202, 212, 254): forged_identity/spheres_truth#w2146occ3, forged_identity/spheres_truth#w2146occ5, forged_identity/spheres_truth#w2146occ6, forged_identity/spheres_truth#w2146occ7, forged_identity/spheres_truth#w2146occ10, forged_identity/spheres_truth#w2146occ17
+- **his daughter's voice** ×3 (lines 170, 172, 204): forged_identity/spheres_truth#w136occ53, forged_identity/spheres_truth#w136occ55, forged_identity/spheres_truth#w136occ65
+- **The sound of his daughter's voice** ×1 (lines 172): forged_identity/spheres_truth#w10occ56
+- **the supernatural dangers** ×3 (lines 172, 198, 254): forged_identity/spheres_truth#w20occ308, forged_identity/spheres_truth#w20occ348, forged_identity/spheres_truth#w20occ441
+- **supernatural dangers** ×3 (lines 172, 198, 254): forged_identity/spheres_truth#w8352occ19, forged_identity/spheres_truth#w8352occ23, forged_identity/spheres_truth#w8352occ34
+- **the fundamental rules governing existence** ×1 (lines 174): forged_identity/spheres_truth#w20occ311
+- **The geometric cracks in the stone** ×1 (lines 174): forged_identity/spheres_truth#w10occ58
+- **cracks** ×4 (lines 174, 176, 234, 260): forged_identity/spheres_truth#w629, forged_identity/spheres_truth#w629occ2, forged_identity/spheres_truth#w629occ3, forged_identity/spheres_truth#w629occ4
+- **the stone** ×4 (lines 174, 246, 248, 374): forged_identity/spheres_truth#w20occ313, forged_identity/spheres_truth#w20occ425, forged_identity/spheres_truth#w20occ430, forged_identity/spheres_truth#w20occ618
+- **the complex** ×2 (lines 174, 190): forged_identity/spheres_truth#w20occ314, forged_identity/spheres_truth#w20occ335
+- **the cracks** ×1 (lines 176): forged_identity/spheres_truth#w20occ316
+- **the standing stones** ×1 (lines 178): forged_identity/spheres_truth#w20occ322
+- **a carved pillar** ×1 (lines 180): forged_identity/spheres_truth#w27occ31
+- **her frustration** ×1 (lines 182): forged_identity/spheres_truth#w109occ91
+- **the cosmic significance** ×2 (lines 184, 336): forged_identity/spheres_truth#w20occ330, forged_identity/spheres_truth#w20occ552
+- **her awakening powers** ×1 (lines 184): forged_identity/spheres_truth#w109occ95
+- **awakening powers** ×2 (lines 184, 404): forged_identity/spheres_truth#w6039occ8, forged_identity/spheres_truth#w6039occ15
+- **Keen's struggles** ×1 (lines 186): forged_identity/spheres_truth#w6613occ23
+- **the supernatural disturbances** ×1 (lines 188): forged_identity/spheres_truth#w20occ333
+- **Keen's presence** ×1 (lines 188): forged_identity/spheres_truth#w6613occ25
+- **symbols carved into the stones** ×1 (lines 190): forged_identity/spheres_truth#w6460
+- **peripheral vision** ×1 (lines 190): forged_identity/spheres_truth#w16631
+- **fundamental properties of matter and energy** ×1 (lines 192): forged_identity/spheres_truth#w755occ10
+- **conventional approaches to problem-solving** ×1 (lines 192): forged_identity/spheres_truth#w5174occ22
+- **partially collapsed section of the temple** ×1 (lines 196): forged_identity/spheres_truth#w2548
+- **fallen stones** ×1 (lines 196): forged_identity/spheres_truth#w1374occ2
+- **natural opening** ×1 (lines 196): forged_identity/spheres_truth#w1888occ9
+- **untrained abilities** ×1 (lines 208): forged_identity/spheres_truth#w5991occ3
+- **forces and energies** ×1 (lines 208): forged_identity/spheres_truth#w476occ46
+- **supernatural disturbance** ×1 (lines 210): forged_identity/spheres_truth#w8352occ24
+- **fundamental aspects of reality** ×1 (lines 210): forged_identity/spheres_truth#w755occ11
+- **torches** ×1 (lines 216): forged_identity/spheres_truth#w11453
+- **self-illuminating stone construction** ×1 (lines 218) [?]: forged_identity/spheres_truth#w994occ2
+- **ancient chambers** ×1 (lines 218): forged_identity/spheres_truth#w821occ11
+- **preservation** ×4 (lines 218, 270, 280, 434): forged_identity/spheres_truth#w4387, forged_identity/spheres_truth#w4387occ2, forged_identity/spheres_truth#w4387occ3, forged_identity/spheres_truth#w4387occ4
+- **symbols** ×9 (lines 220, 222, 224, 244, 246, 248, 250, 262, 270): forged_identity/spheres_truth#w6460occ2, forged_identity/spheres_truth#w6460occ3, forged_identity/spheres_truth#w6460occ4, forged_identity/spheres_truth#w6460occ5, forged_identity/spheres_truth#w6460occ6, forged_identity/spheres_truth#w6460occ7 …
+- **ancient carvings** ×2 (lines 222, 250): forged_identity/spheres_truth#w821occ12, forged_identity/spheres_truth#w821occ14
+- **supernatural system** ×2 (lines 222, 248): forged_identity/spheres_truth#w8352occ28, forged_identity/spheres_truth#w8352occ33
+- **underground symbols** ×1 (lines 224): forged_identity/spheres_truth#w2146occ12
+- **cosmic connections** ×7 (lines 224, 306, 314, 320, 326, 358, 406): forged_identity/spheres_truth#w58occ13, forged_identity/spheres_truth#w58occ22, forged_identity/spheres_truth#w58occ25, forged_identity/spheres_truth#w58occ27, forged_identity/spheres_truth#w58occ28, forged_identity/spheres_truth#w58occ43 …
+- **key** ×3 (lines 228, 256, 370): forged_identity/spheres_truth#w2604, forged_identity/spheres_truth#w2604occ2, forged_identity/spheres_truth#w2604occ3
+- **crystal artifact** ×2 (lines 230, 278): forged_identity/spheres_truth#w1113occ5, forged_identity/spheres_truth#w1113occ7
+- **the underground chamber** ×4 (lines 232, 258, 284, 290): forged_identity/spheres_truth#w20occ401, forged_identity/spheres_truth#w20occ446, forged_identity/spheres_truth#w20occ487, forged_identity/spheres_truth#w20occ496
+- **underground chamber** ×5 (lines 232, 244, 258, 284, 290): forged_identity/spheres_truth#w2146occ14, forged_identity/spheres_truth#w2146occ16, forged_identity/spheres_truth#w2146occ18, forged_identity/spheres_truth#w2146occ22, forged_identity/spheres_truth#w2146occ23
+- **enhanced abilities** ×2 (lines 232, 320) [?]: forged_identity/spheres_truth#w3189occ9, forged_identity/spheres_truth#w3189occ14
+- **rough stone passage** ×1 (lines 232): forged_identity/spheres_truth#w1334occ2
+- **passage** ×3 (lines 232, 236, 244): forged_identity/spheres_truth#w1718, forged_identity/spheres_truth#w1718occ2, forged_identity/spheres_truth#w1718occ3
+- **ancient walls** ×1 (lines 234): forged_identity/spheres_truth#w821occ13
+- **vast underground chamber** ×1 (lines 244): forged_identity/spheres_truth#w2181occ4
+- **architectural construction** ×1 (lines 244): forged_identity/spheres_truth#w9104occ6
+- **heartbeat** ×1 (lines 246): forged_identity/spheres_truth#w1450
+- **breathing** ×1 (lines 246): forged_identity/spheres_truth#w587
+- **stone floor** ×2 (lines 248, 374): forged_identity/spheres_truth#w340occ16, forged_identity/spheres_truth#w340occ18
+- **floor** ×3 (lines 248, 260, 374): forged_identity/spheres_truth#w3710, forged_identity/spheres_truth#w3710occ2, forged_identity/spheres_truth#w3710occ3
+- **precious treasure** ×1 (lines 248): forged_identity/spheres_truth#w5689
+- **radiance** ×2 (lines 248, 268): forged_identity/spheres_truth#w1728, forged_identity/spheres_truth#w1728occ2
+- **carved symbols** ×2 (lines 248, 270): forged_identity/spheres_truth#w443occ8, forged_identity/spheres_truth#w443occ9
+- **cascading patterns** ×1 (lines 248): forged_identity/spheres_truth#w5676
+- **communication** ×3 (lines 248, 392, 394): forged_identity/spheres_truth#w996, forged_identity/spheres_truth#w996occ2, forged_identity/spheres_truth#w996occ3
+- **chamber's decorative elements** ×1 (lines 250): forged_identity/spheres_truth#w2662occ9
+- **network** ×6 (lines 250, 272, 274, 290, 390, 434): forged_identity/spheres_truth#w2800, forged_identity/spheres_truth#w2800occ2, forged_identity/spheres_truth#w2800occ3, forged_identity/spheres_truth#w2800occ4, forged_identity/spheres_truth#w2800occ5, forged_identity/spheres_truth#w2800occ6
+- **waking up** ×2 (lines 256, 258): forged_identity/spheres_truth#w3561, forged_identity/spheres_truth#w3561occ2
+- **thousands of years** ×1 (lines 256): forged_identity/spheres_truth#w2890
+- **chamber proper** ×1 (lines 260): forged_identity/spheres_truth#w2662occ11
+- **Stone dust** ×1 (lines 260): forged_identity/spheres_truth#w2395
+- **ceiling** ×2 (lines 260, 390): forged_identity/spheres_truth#w4928, forged_identity/spheres_truth#w4928occ2
+- **energy discharges** ×1 (lines 260): forged_identity/spheres_truth#w375occ5
+- **earthquake** ×1 (lines 262): forged_identity/spheres_truth#w2059
+- **magnitude** ×9 (lines 262, 310, 332, 338, 340, 372, 384, 418, 436): forged_identity/spheres_truth#w5500, forged_identity/spheres_truth#w5500occ2, forged_identity/spheres_truth#w5500occ3, forged_identity/spheres_truth#w5500occ4, forged_identity/spheres_truth#w5500occ5, forged_identity/spheres_truth#w5500occ6 …
+- **ancient structure** ×1 (lines 262): forged_identity/spheres_truth#w821occ15
+- **tons of falling stone** ×1 (lines 262): forged_identity/spheres_truth#w2495
+- **symbols on the walls** ×2 (lines 266, 284): forged_identity/spheres_truth#w6460occ10, forged_identity/spheres_truth#w6460occ12
+- **guardians** ×3 (lines 268, 274, 290): forged_identity/spheres_truth#w57, forged_identity/spheres_truth#w57occ2, forged_identity/spheres_truth#w57occ3
+- **beings** ×13 (lines 270, 274, 286, 292, 316, 336, 338, 360, 364, 368, 384, 394, 410) [?]: forged_identity/spheres_truth#w325, forged_identity/spheres_truth#w325occ2, forged_identity/spheres_truth#w325occ3, forged_identity/spheres_truth#w325occ4, forged_identity/spheres_truth#w325occ5, forged_identity/spheres_truth#w325occ6 …
+- **transmission** ×2 (lines 270, 434): forged_identity/spheres_truth#w6372, forged_identity/spheres_truth#w6372occ2
+- **vast network** ×3 (lines 272, 390, 434): forged_identity/spheres_truth#w2181occ8, forged_identity/spheres_truth#w2181occ15, forged_identity/spheres_truth#w2181occ18
+- **catastrophe** ×1 (lines 274): forged_identity/spheres_truth#w43
+- **great shattering** ×1 (lines 274): forged_identity/spheres_truth#w261
+- **knowledge repositories** ×1 (lines 274): forged_identity/spheres_truth#w270occ12
+- **The Aeon Keepers** ×1 (lines 276) [also a Codex name: faction Aeon Keepers]: forged_identity/spheres_truth#w10occ86
+- **Aeon Keepers** ×4 (lines 276, 288, 292, 304) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: forged_identity/spheres_truth#w45, forged_identity/spheres_truth#w45occ2, forged_identity/spheres_truth#w45occ3, forged_identity/spheres_truth#w45occ6
+- **welfare** ×14 (lines 276, 292, 300, 320, 334, 338, 348, 360, 364, 366, 402, 406, 420, 436) [?]: forged_identity/spheres_truth#w17515, forged_identity/spheres_truth#w17515occ2, forged_identity/spheres_truth#w17515occ3, forged_identity/spheres_truth#w17515occ4, forged_identity/spheres_truth#w17515occ5, forged_identity/spheres_truth#w17515occ6 …
+- **entire galaxies** ×4 (lines 276, 320, 356, 400): forged_identity/spheres_truth#w381occ6, forged_identity/spheres_truth#w381occ7, forged_identity/spheres_truth#w381occ8, forged_identity/spheres_truth#w381occ10
+- **preserved knowledge** ×7 (lines 278, 282, 290, 300, 322, 390, 436) [?]: forged_identity/spheres_truth#w4390occ5, forged_identity/spheres_truth#w4390occ7, forged_identity/spheres_truth#w4390occ9, forged_identity/spheres_truth#w4390occ10, forged_identity/spheres_truth#w4390occ11, forged_identity/spheres_truth#w4390occ14 …
+- **normal limitations** ×3 (lines 284, 372, 414): forged_identity/spheres_truth#w5638occ40, forged_identity/spheres_truth#w5638occ52, forged_identity/spheres_truth#w5638occ65
+- **essential identity** ×3 (lines 284, 372, 414): forged_identity/spheres_truth#w6202occ5, forged_identity/spheres_truth#w6202occ10, forged_identity/spheres_truth#w6202occ12
+- **integration** ×5 (lines 286, 388, 392, 394, 412): forged_identity/spheres_truth#w1817, forged_identity/spheres_truth#w1817occ2, forged_identity/spheres_truth#w1817occ3, forged_identity/spheres_truth#w1817occ4, forged_identity/spheres_truth#w1817occ5
+- **The being** ×2 (lines 290, 348) [?]: forged_identity/spheres_truth#w10occ90, forged_identity/spheres_truth#w10occ107
+- **vast network of repositories** ×1 (lines 290): forged_identity/spheres_truth#w2181occ9
+- **The presence** ×3 (lines 292, 294, 314): forged_identity/spheres_truth#w10occ91, forged_identity/spheres_truth#w10occ92, forged_identity/spheres_truth#w10occ100
+- **the spark of earth magic** ×1 (lines 294): forged_identity/spheres_truth#w20occ500
+- **the Aeon Keeper** ×10 (lines 298, 302, 308, 310, 314, 330, 340, 346, 396, 412) [?]: forged_identity/spheres_truth#w20occ506, forged_identity/spheres_truth#w20occ510, forged_identity/spheres_truth#w20occ517, forged_identity/spheres_truth#w20occ524, forged_identity/spheres_truth#w20occ527, forged_identity/spheres_truth#w20occ543 …
+- **Aeon Keeper** ×11 (lines 298, 302, 308, 310, 314, 330, 334, 340, 346, 396, 412) [capitalised mid-sentence, ?]: forged_identity/spheres_truth#w45occ4, forged_identity/spheres_truth#w45occ5, forged_identity/spheres_truth#w45occ7, forged_identity/spheres_truth#w45occ8, forged_identity/spheres_truth#w45occ9, forged_identity/spheres_truth#w45occ10 …
+- **cosmic welfare** ×5 (lines 300, 364, 402, 420, 436): forged_identity/spheres_truth#w58occ21, forged_identity/spheres_truth#w58occ49, forged_identity/spheres_truth#w58occ67, forged_identity/spheres_truth#w58occ74, forged_identity/spheres_truth#w58occ80
+- **individual advancement** ×4 (lines 300, 328, 368, 430) [?]: forged_identity/spheres_truth#w1336occ2, forged_identity/spheres_truth#w1336occ6, forged_identity/spheres_truth#w1336occ16, forged_identity/spheres_truth#w1336occ26
+- **joy** ×2 (lines 302, 340) [?]: forged_identity/spheres_truth#w2225, forged_identity/spheres_truth#w2225occ2
+- **The crystal** ×1 (lines 306): forged_identity/spheres_truth#w10occ97
+- **prepared compatibility** ×2 (lines 306, 320) [?]: forged_identity/spheres_truth#w1773occ7, forged_identity/spheres_truth#w1773occ10
+- **civilizational cycles** ×3 (lines 306, 362, 408): forged_identity/spheres_truth#w6343occ2, forged_identity/spheres_truth#w6343occ3, forged_identity/spheres_truth#w6343occ5
+- **heritage** ×5 (lines 308, 310, 332, 366, 440): forged_identity/spheres_truth#w4739, forged_identity/spheres_truth#w4739occ2, forged_identity/spheres_truth#w4739occ3, forged_identity/spheres_truth#w4739occ4, forged_identity/spheres_truth#w4739occ5
+- **galactic** ×7 (lines 314, 334, 360, 362, 364, 406, 442) [?]: forged_identity/spheres_truth#w3018, forged_identity/spheres_truth#w3018occ2, forged_identity/spheres_truth#w3018occ4, forged_identity/spheres_truth#w3018occ5, forged_identity/spheres_truth#w3018occ6, forged_identity/spheres_truth#w3018occ7 …
+- **willing acceptance** ×1 (lines 316) [?]: forged_identity/spheres_truth#w56occ4
+- **automatic transfer** ×1 (lines 316) [?]: forged_identity/spheres_truth#w1301occ2
+- **cosmic responsibilities** ×1 (lines 316) [?]: forged_identity/spheres_truth#w58occ26
+- **individual choice** ×2 (lines 320, 414): forged_identity/spheres_truth#w1336occ4, forged_identity/spheres_truth#w1336occ24
+- **response mechanisms** ×1 (lines 322) [?]: forged_identity/spheres_truth#w581occ9
+- **designed purposes** ×1 (lines 322) [?]: forged_identity/spheres_truth#w754occ17
+- **hunger** ×1 (lines 328) [?]: forged_identity/spheres_truth#w5690
+- **completion** ×2 (lines 328, 412) [?]: forged_identity/spheres_truth#w3757, forged_identity/spheres_truth#w3757occ2
+- **integrated systems** ×1 (lines 328) [?]: forged_identity/spheres_truth#w3547
+- **cosmic purposes** ×3 (lines 328, 334, 352) [?]: forged_identity/spheres_truth#w58occ29, forged_identity/spheres_truth#w58occ32, forged_identity/spheres_truth#w58occ41
+- **cosmic order** ×2 (lines 328, 362) [?]: forged_identity/spheres_truth#w58occ30, forged_identity/spheres_truth#w58occ47
+- **personal preference** ×1 (lines 330) [?]: forged_identity/spheres_truth#w2107occ6
+- **transformation** ×5 (lines 332, 340, 384, 386, 434) [?]: forged_identity/spheres_truth#w335, forged_identity/spheres_truth#w335occ2, forged_identity/spheres_truth#w335occ3, forged_identity/spheres_truth#w335occ4, forged_identity/spheres_truth#w335occ5
+- **first days of creation** ×1 (lines 332) [?]: forged_identity/spheres_truth#w70occ4
+- **cosmic purpose** ×2 (lines 332, 430) [?]: forged_identity/spheres_truth#w58occ31, forged_identity/spheres_truth#w58occ77
+- **planetary** ×2 (lines 334, 406) [?]: forged_identity/spheres_truth#w103, forged_identity/spheres_truth#w103occ2
+- **daughter of two worlds** ×1 (lines 336) [?]: forged_identity/spheres_truth#w3462occ22
+- **three thousand years** ×2 (lines 336, 354) [?]: forged_identity/spheres_truth#w696occ6, forged_identity/spheres_truth#w696occ8
+- **fate** ×3 (lines 336, 368, 370) [?]: forged_identity/spheres_truth#w5541, forged_identity/spheres_truth#w5541occ2, forged_identity/spheres_truth#w5541occ3
+- **cosmic scope** ×2 (lines 338, 436) [?]: forged_identity/spheres_truth#w58occ34, forged_identity/spheres_truth#w58occ81
+- **individual agency** ×1 (lines 338) [?]: forged_identity/spheres_truth#w1336occ9
+- **galactic welfare** ×1 (lines 338) [?]: forged_identity/spheres_truth#w3018occ3
+- **faces** ×1 (lines 340) [?]: forged_identity/spheres_truth#w773
+- **presences** ×1 (lines 340) [?]: forged_identity/spheres_truth#w2194
+- **authority** ×1 (lines 340) [?]: forged_identity/spheres_truth#w1523
+- **something larger** ×2 (lines 340, 404) [?]: forged_identity/spheres_truth#w128occ26, forged_identity/spheres_truth#w128occ32
+- **translucent figure** ×1 (lines 340) [?]: forged_identity/spheres_truth#w1225occ2
+- **vast gulf** ×1 (lines 340) [?]: forged_identity/spheres_truth#w2181occ12
+- **cosmic awakening** ×3 (lines 342, 366, 440): forged_identity/spheres_truth#w58occ36, forged_identity/spheres_truth#w58occ50, forged_identity/spheres_truth#w58occ82
+- **the universal human struggle** ×1 (lines 344) [?]: forged_identity/spheres_truth#w20occ573
+- **commitment** ×4 (lines 348, 352, 432, 440): forged_identity/spheres_truth#w6507, forged_identity/spheres_truth#w6507occ2, forged_identity/spheres_truth#w6507occ3, forged_identity/spheres_truth#w6507occ4
+- **effective action** ×3 (lines 348, 386, 420): forged_identity/spheres_truth#w2796occ6, forged_identity/spheres_truth#w2796occ7, forged_identity/spheres_truth#w2796occ8
+- **the cosmic purposes** ×1 (lines 352) [?]: forged_identity/spheres_truth#w20occ585
+- **farm girl** ×2 (lines 356, 370) [?]: forged_identity/spheres_truth#w11367, forged_identity/spheres_truth#w11367occ2
+- **stars** ×2 (lines 356, 438): forged_identity/spheres_truth#w1133, forged_identity/spheres_truth#w1133occ2
+- **cooperation** ×3 (lines 360, 370, 430): forged_identity/spheres_truth#w931, forged_identity/spheres_truth#w931occ2, forged_identity/spheres_truth#w931occ3
+- **individual development** ×5 (lines 364, 402, 406, 420, 436): forged_identity/spheres_truth#w1336occ15, forged_identity/spheres_truth#w1336occ20, forged_identity/spheres_truth#w1336occ23, forged_identity/spheres_truth#w1336occ25, forged_identity/spheres_truth#w1336occ29
+- **cooperative effort** ×2 (lines 364, 402): forged_identity/spheres_truth#w5411, forged_identity/spheres_truth#w5411occ2
+- **Crimson Blood heritage** ×1 (lines 366) [?]: forged_identity/spheres_truth#w2984
+- **temporal abilities** ×1 (lines 366) [?]: forged_identity/spheres_truth#w133occ2
+- **ancient enemies** ×2 (lines 368, 404) [?]: forged_identity/spheres_truth#w821occ17, forged_identity/spheres_truth#w821occ19
+- **cosmic balance** ×2 (lines 368, 398) [?]: forged_identity/spheres_truth#w58occ52, forged_identity/spheres_truth#w58occ65
+- **expansion of awareness** ×3 (lines 376, 410, 414): forged_identity/spheres_truth#w2532occ4, forged_identity/spheres_truth#w2532occ8, forged_identity/spheres_truth#w2532occ9
+- **foundation** ×3 (lines 386, 406, 414): forged_identity/spheres_truth#w1992, forged_identity/spheres_truth#w1992occ2, forged_identity/spheres_truth#w1992occ3
+- **component of vast network of tunnels and hidden spaces** ×1 (lines 390) [?]: forged_identity/spheres_truth#w5934occ2
+- **geological forces** ×1 (lines 390): forged_identity/spheres_truth#w475occ15
+- **artificial modifications** ×1 (lines 390): forged_identity/spheres_truth#w3780
+- **natural cave systems** ×1 (lines 390): forged_identity/spheres_truth#w1888occ14
+- **repositories for preserved knowledge** ×1 (lines 390): forged_identity/spheres_truth#w17436occ3
+- **cosmic processes** ×1 (lines 400): forged_identity/spheres_truth#w58occ66
+- **multiple civilizations** ×1 (lines 400): forged_identity/spheres_truth#w1860occ2
+- **fundamental relationships between consciousness and reality** ×1 (lines 400): forged_identity/spheres_truth#w755occ16
+- **companions** ×2 (lines 402, 440): forged_identity/spheres_truth#w3461, forged_identity/spheres_truth#w3461occ2
+- **personalities** ×1 (lines 402): forged_identity/spheres_truth#w18301
+- **vast patterns** ×1 (lines 402): forged_identity/spheres_truth#w2181occ16
+- **living things** ×1 (lines 402): forged_identity/spheres_truth#w470
+- **threads of connection** ×1 (lines 402): forged_identity/spheres_truth#w5093
+- **mutual influence** ×1 (lines 402): forged_identity/spheres_truth#w4215
+- **opportunities for achievement** ×1 (lines 402): forged_identity/spheres_truth#w1788occ6
+- **achievement** ×3 (lines 402, 436, 440): forged_identity/spheres_truth#w6530, forged_identity/spheres_truth#w6530occ2, forged_identity/spheres_truth#w6530occ3
+- **sum of their individual abilities** ×1 (lines 402): forged_identity/spheres_truth#w5917
+- **systematic nature of preparation** ×1 (lines 406): forged_identity/spheres_truth#w4474occ10
+- **multiple worlds** ×1 (lines 406): forged_identity/spheres_truth#w1860occ3
+- **cosmic knowledge** ×1 (lines 408): forged_identity/spheres_truth#w58occ69
+- **cosmic architecture** ×1 (lines 408): forged_identity/spheres_truth#w58occ70
+- **vast repository of knowledge** ×1 (lines 410): forged_identity/spheres_truth#w2181occ17
+- **every truth** ×1 (lines 410): forged_identity/spheres_truth#w1116occ5
+- **conscious beings** ×1 (lines 410): forged_identity/spheres_truth#w2317occ12
+- **species** ×1 (lines 410): forged_identity/spheres_truth#w1944
+- **level of development** ×1 (lines 410): forged_identity/spheres_truth#w399
+- **Akashic Records** ×2 (lines 410, 440) [capitalised mid-sentence]: forged_identity/spheres_truth#w259, forged_identity/spheres_truth#w259occ2
+- **physical travel** ×1 (lines 410): forged_identity/spheres_truth#w192occ15
+- **preserved consciousness** ×1 (lines 412): forged_identity/spheres_truth#w4390occ15
+- **living awareness** ×1 (lines 412): forged_identity/spheres_truth#w470occ2
+- **active application** ×1 (lines 412): forged_identity/spheres_truth#w5847occ7
+- **infinite library** ×2 (lines 412, 440): forged_identity/spheres_truth#w1203occ3, forged_identity/spheres_truth#w1203occ8
+- **cosmic repository** ×1 (lines 414): forged_identity/spheres_truth#w58occ71
+- **normal space** ×1 (lines 414): forged_identity/spheres_truth#w5638occ64
+- **external technology** ×1 (lines 414): forged_identity/spheres_truth#w2117occ6
+- **pull of infinite possibility** ×1 (lines 414): forged_identity/spheres_truth#w1857
+- **infinite possibility** ×2 (lines 414, 438): forged_identity/spheres_truth#w1203occ4, forged_identity/spheres_truth#w1203occ7
+- **promise of understanding** ×2 (lines 414, 438): forged_identity/spheres_truth#w2467occ3, forged_identity/spheres_truth#w2467occ4
+- **questions** ×2 (lines 414, 434): forged_identity/spheres_truth#w6109, forged_identity/spheres_truth#w6109occ2
+- **cosmic consciousness** ×1 (lines 416): forged_identity/spheres_truth#w58occ72
+- **the ultimate library** ×1 (lines 418): forged_identity/spheres_truth#w20occ656
+- **enhanced capability** ×1 (lines 420): forged_identity/spheres_truth#w3189occ25
+- **cosmic adventure** ×2 (lines 422, 428): forged_identity/spheres_truth#w58occ75, forged_identity/spheres_truth#w58occ76
+- **awakened consciousness** ×1 (lines 430): forged_identity/spheres_truth#w3114occ8
+- **collective choice** ×1 (lines 430): forged_identity/spheres_truth#w405
+- **mutual support** ×1 (lines 430): forged_identity/spheres_truth#w4215occ2
+- **blazing portal of possibility** ×1 (lines 432): forged_identity/spheres_truth#w5582occ3
+- **combined will** ×1 (lines 432): forged_identity/spheres_truth#w3134occ3
+- **shared commitment** ×1 (lines 432): forged_identity/spheres_truth#w509occ5
+- **chamber of Echo Temple** ×1 (lines 434): forged_identity/spheres_truth#w2662occ24
+- **seven great repositories** ×1 (lines 434): forged_identity/spheres_truth#w2006
+- **bonds** ×1 (lines 434): forged_identity/spheres_truth#w2533
+- **foundations of existence** ×1 (lines 436): forged_identity/spheres_truth#w2611occ4
+- **cooperative achievement** ×1 (lines 436): forged_identity/spheres_truth#w5411occ3
+- **contemplation** ×1 (lines 438): forged_identity/spheres_truth#w6648
+- **careful study** ×1 (lines 438): forged_identity/spheres_truth#w1580occ7
+- **blazing light** ×1 (lines 438): forged_identity/spheres_truth#w5582occ4
+- **horizon** ×1 (lines 438): forged_identity/spheres_truth#w1613
+- **current knowledge** ×1 (lines 438): forged_identity/spheres_truth#w580occ21
+- **immediate perception** ×1 (lines 438): forged_identity/spheres_truth#w888occ17
+- **bridge between worlds** ×1 (lines 440): forged_identity/spheres_truth#w283occ6
+- **daughter of earth and moon** ×1 (lines 440): forged_identity/spheres_truth#w3462occ24
+- **inheritor of stellar fire** ×1 (lines 440): forged_identity/spheres_truth#w17349
+- **lunar wisdom** ×1 (lines 440): forged_identity/spheres_truth#w16105occ2
+- **cosmic challenges** ×1 (lines 440): forged_identity/spheres_truth#w58occ83
+- **end of chapter 070-spheres truth** ×1 (lines 444): forged_identity/spheres_truth#w1091
+
+## Not found in the cited line (kept for review)
+
+- L6: ancient texts
+- L6: towering shelves
+- L6: carefully preserved volumes
+- L12: cosmic cycles
+- L24: crystal sphere
+- L26: civilians
+- L26: military resources
+- L26: awakening
+- L30: desperation
+- L44: consciousness
+- L44: history
+- L44: development
+- L70: Falcon Ridge
+- L70: the sphere
+- L102: professional training
+- L102: empirical evidence
+- L102: rational analysis
+- L104: conventional understanding
+- L108: supernatural possibilities
+- L108: real and impossible
+- L132: ground
+- L132: ruins
+- L134: surroundings
+- L136: ground
+- L136: territory
+- L138: ground
+- L138: ruins
+- L138: territory
+- L138: surroundings
+- L140: ruins
+- L140: territory
+- L140: surroundings
+- L144: stability
+- L160: heartbeats
+- L160: geological ages
+- L166: the daughter
+- L168: the official surveys
+- L172: the underground locations
+- L172: the official surveys
+- L176: the voids
+- L176: the forces
+- L178: the sections
+- L180: the surfaces
+- L184: the immediate goals
+- L184: the precision and control
+- L184: the raw power
+- L184: the instinctive response
+- L186: the supernatural threats
+- L186: the crisis conditions
+- L188: the cosmic forces
+- L190: ancient and alien design
+- L206: supernatural disturbance
+- L218: symbols
+- L218: crystal sphere
+- L224: crystal sphere
+- L226: sphere
+- L228: crystal sphere
+- L228: earth magic
+- L230: crystal sphere
+- L240: earth magic
+- L242: crystal sphere
+- L250: vast technological
+- L250: supernatural system
+- L256: Lyra
+- L258: sphere
+- L258: key
+- L258: thousands of years
+- L262: activation
+- L268: sphere
+- L286: chamber
+- L304: the sphere
+- L308: the sphere
+- L312: Keen
+- L324: rational analysis | ?
+- L324: intuitive understanding | ?
+- L324: cosmic connections | ?
+- L324: purposes | ?
+- L324: principles | ?
+- L324: natural human tendency | ?
+- L324: responsibilities | ?
+- L324: comfortable assumptions | ?
+- L332: preservation | ?
+- L342: the sphere | ?
+- L350: the earth magic | ?
+- L358: the parents | ?
+- L364: the cosmic events | ?
+- L368: star systems | ?
+- L372: stone floor | ?
+- L372: sphere | ?
+- L372: artifact | ?
+- L378: Isla | ?
+- L380: stone floor | ?
+- L380: sphere | ?
+- L380: artifact | ?
+- L382: stone floor | ?
+- L384: sphere | ?
+- L384: artifact | ?
+- L386: sphere | ?
+- L386: artifact | ?
+- L390: repositories for preserved consciousness
+- L394: cosmic understanding
+- L394: practical capabilities
+- L396: earth magic
+- L396: cosmic balance
+- L396: earth
+- L396: magic that's awakening in people
+- L396: people like me
+- L396: preparation
+- L400: cosmic balance
+- L404: cosmic connections
+- L404: cosmic architecture
+- L404: knowledge
+- L404: civilizational cycles
+- L410: external technology
+- L410: normal limitations
+- L410: essential identity
+- L410: individual choice
+- L410: pull of infinite possibility
+- L410: understanding
+- L410: questions
+- L410: foundation
+- L412: cosmic repository
+- L426: cosmic adventure
+- L430: understanding
+- L430: growth
+- L442: cosmic scope
+- L442: galactic significance

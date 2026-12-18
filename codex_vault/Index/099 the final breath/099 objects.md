@@ -1,0 +1,207 @@
+---
+chapter_number: '099'
+chapter: worthy_opponents_north/the_final_breath
+index_kind: objects
+source: book_19_worthy_opponents_north/099_the_final_breath.md
+source_sha256: 63b1b88d49af8fa64fcdb6b0159c6fdad7350c2ea8a57b3d5a008c8a85b8a8a7
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · worthy_opponents_north/the_final_breath
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Day 46 of Enkialu, Year 6,999** ×1 (lines 4): worthy_opponents_north/the_final_breath#w1841
+- **Hour of the Rising Tide** ×1 (lines 5): worthy_opponents_north/the_final_breath#w19423
+- **salt wind** ×1 (lines 7): worthy_opponents_north/the_final_breath#w11496
+- **wind** ×2 (lines 7, 23): worthy_opponents_north/the_final_breath#w579, worthy_opponents_north/the_final_breath#w579occ2
+- **memories** ×4 (lines 7, 41, 87, 129): worthy_opponents_north/the_final_breath#w542, worthy_opponents_north/the_final_breath#w542occ2, worthy_opponents_north/the_final_breath#w542occ3, worthy_opponents_north/the_final_breath#w542occ4
+- **water** ×27 (lines 7, 23, 37, 41, 49, 51, 53, 75, 77, 83, 85, 95, 107, 111, 119, 125, 129, 133, 139, 155, 159, 161, 165, 179): worthy_opponents_north/the_final_breath#w571, worthy_opponents_north/the_final_breath#w571occ2, worthy_opponents_north/the_final_breath#w571occ3, worthy_opponents_north/the_final_breath#w571occ4, worthy_opponents_north/the_final_breath#w571occ5, worthy_opponents_north/the_final_breath#w571occ6 …
+- **final hill** ×1 (lines 7): worthy_opponents_north/the_final_breath#w1046occ2
+- **Cerulean Coast** ×1 (lines 7) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w10593
+- **waves** ×8 (lines 7, 15, 21, 27, 37, 119, 133, 137): worthy_opponents_north/the_final_breath#w1350, worthy_opponents_north/the_final_breath#w1350occ2, worthy_opponents_north/the_final_breath#w1350occ3, worthy_opponents_north/the_final_breath#w1350occ4, worthy_opponents_north/the_final_breath#w1350occ5, worthy_opponents_north/the_final_breath#w1350occ6 …
+- **patterns** ×4 (lines 7, 15, 51, 119): worthy_opponents_north/the_final_breath#w97, worthy_opponents_north/the_final_breath#w97occ2, worthy_opponents_north/the_final_breath#w97occ3, worthy_opponents_north/the_final_breath#w97occ4
+- **sand** ×2 (lines 7, 27): worthy_opponents_north/the_final_breath#w1312, worthy_opponents_north/the_final_breath#w1312occ2
+- **tide** ×6 (lines 7, 37, 47, 95, 121, 185): worthy_opponents_north/the_final_breath#w2739, worthy_opponents_north/the_final_breath#w2739occ2, worthy_opponents_north/the_final_breath#w2739occ3, worthy_opponents_north/the_final_breath#w2739occ4, worthy_opponents_north/the_final_breath#w2739occ5, worthy_opponents_north/the_final_breath#w2739occ6
+- **Mr. GPT** ×17 (lines 7, 13, 17, 21, 31, 35, 39, 53, 95, 99, 123, 127, 129, 139, 143, 165, 179) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w17108, worthy_opponents_north/the_final_breath#w17108occ2, worthy_opponents_north/the_final_breath#w17108occ3, worthy_opponents_north/the_final_breath#w17108occ4, worthy_opponents_north/the_final_breath#w17108occ5, worthy_opponents_north/the_final_breath#w17108occ6 …
+- **stellar energy** ×7 (lines 7, 53, 127, 129, 139, 165, 179): worthy_opponents_north/the_final_breath#w3071, worthy_opponents_north/the_final_breath#w3071occ3, worthy_opponents_north/the_final_breath#w3071occ4, worthy_opponents_north/the_final_breath#w3071occ5, worthy_opponents_north/the_final_breath#w3071occ6, worthy_opponents_north/the_final_breath#w3071occ7 …
+- **ocean** ×17 (lines 7, 19, 23, 33, 49, 79, 83, 95, 133, 135, 141, 143, 149, 155, 157, 187, 193): worthy_opponents_north/the_final_breath#w1255, worthy_opponents_north/the_final_breath#w1255occ2, worthy_opponents_north/the_final_breath#w1255occ3, worthy_opponents_north/the_final_breath#w1255occ4, worthy_opponents_north/the_final_breath#w1255occ5, worthy_opponents_north/the_final_breath#w1255occ6 …
+- **Home** ×1 (lines 9): worthy_opponents_north/the_final_breath#w2751
+- **Isla** ×6 (lines 11, 107, 127, 145, 165, 181) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w17249, worthy_opponents_north/the_final_breath#w17249occ2, worthy_opponents_north/the_final_breath#w17249occ3, worthy_opponents_north/the_final_breath#w17249occ4, worthy_opponents_north/the_final_breath#w17249occ5, worthy_opponents_north/the_final_breath#w17249occ6
+- **settlements** ×1 (lines 11): worthy_opponents_north/the_final_breath#w4662
+- **beings** ×2 (lines 11, 23): worthy_opponents_north/the_final_breath#w325, worthy_opponents_north/the_final_breath#w325occ2
+- **size** ×1 (lines 11): worthy_opponents_north/the_final_breath#w1502
+- **smaller** ×3 (lines 11, 27, 57): worthy_opponents_north/the_final_breath#w1430, worthy_opponents_north/the_final_breath#w1430occ2, worthy_opponents_north/the_final_breath#w1430occ3
+- **creatures** ×3 (lines 11, 109, 137): worthy_opponents_north/the_final_breath#w1436, worthy_opponents_north/the_final_breath#w1436occ2, worthy_opponents_north/the_final_breath#w1436occ3
+- **land** ×3 (lines 11, 33, 41): worthy_opponents_north/the_final_breath#w460, worthy_opponents_north/the_final_breath#w460occ2, worthy_opponents_north/the_final_breath#w460occ3
+- **sea** ×4 (lines 11, 33, 87, 109): worthy_opponents_north/the_final_breath#w462, worthy_opponents_north/the_final_breath#w462occ2, worthy_opponents_north/the_final_breath#w462occ3, worthy_opponents_north/the_final_breath#w462occ4
+- **Tidecallers** ×6 (lines 13, 17, 21, 83, 173, 187) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w2692, worthy_opponents_north/the_final_breath#w2692occ2, worthy_opponents_north/the_final_breath#w2692occ3, worthy_opponents_north/the_final_breath#w2692occ4, worthy_opponents_north/the_final_breath#w2692occ5, worthy_opponents_north/the_final_breath#w2692occ6
+- **Brajor** ×10 (lines 13, 27, 37, 41, 47, 57, 73, 107, 173) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w4467, worthy_opponents_north/the_final_breath#w4467occ2, worthy_opponents_north/the_final_breath#w4467occ3, worthy_opponents_north/the_final_breath#w4467occ4, worthy_opponents_north/the_final_breath#w4467occ5, worthy_opponents_north/the_final_breath#w4467occ6 …
+- **Sathinee** ×12 (lines 15, 63, 73, 77, 85, 127, 129, 135, 149, 155, 165) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w19393, worthy_opponents_north/the_final_breath#w19393occ2, worthy_opponents_north/the_final_breath#w19393occ3, worthy_opponents_north/the_final_breath#w19393occ4, worthy_opponents_north/the_final_breath#w19393occ5, worthy_opponents_north/the_final_breath#w19393occ6 …
+- **crystalline-wood** ×1 (lines 15): worthy_opponents_north/the_final_breath#w36
+- **form** ×11 (lines 15, 19, 57, 65, 75, 85, 91, 115, 133, 137): worthy_opponents_north/the_final_breath#w25, worthy_opponents_north/the_final_breath#w25occ2, worthy_opponents_north/the_final_breath#w25occ3, worthy_opponents_north/the_final_breath#w25occ4, worthy_opponents_north/the_final_breath#w25occ5, worthy_opponents_north/the_final_breath#w25occ6 …
+- **morning light** ×1 (lines 15): worthy_opponents_north/the_final_breath#w1671
+- **Lyra** ×7 (lines 19, 67, 109, 113, 127, 147, 165): worthy_opponents_north/the_final_breath#w10622, worthy_opponents_north/the_final_breath#w10622occ2, worthy_opponents_north/the_final_breath#w10622occ3, worthy_opponents_north/the_final_breath#w10622occ4, worthy_opponents_north/the_final_breath#w10622occ5, worthy_opponents_north/the_final_breath#w10622occ6 …
+- **singing** ×1 (lines 19): worthy_opponents_north/the_final_breath#w2588
+- **voices** ×1 (lines 19): worthy_opponents_north/the_final_breath#w2284
+- **Morning Calling** ×2 (lines 21, 177) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w8011, worthy_opponents_north/the_final_breath#w8011occ2
+- **sun** ×2 (lines 21, 119): worthy_opponents_north/the_final_breath#w797, worthy_opponents_north/the_final_breath#w797occ2
+- **path** ×2 (lines 23, 189): worthy_opponents_north/the_final_breath#w5188, worthy_opponents_north/the_final_breath#w5188occ2
+- **steps** ×1 (lines 23): worthy_opponents_north/the_final_breath#w1401
+- **balance** ×2 (lines 23, 169): worthy_opponents_north/the_final_breath#w178, worthy_opponents_north/the_final_breath#w178occ2
+- **Day 46 - First Contact by the Shore** ×1 (lines 25): worthy_opponents_north/the_final_breath#w1841occ2
+- **welcoming committee** ×1 (lines 27): worthy_opponents_north/the_final_breath#w16878
+- **Giants** ×3 (lines 27, 47, 191) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1378, worthy_opponents_north/the_final_breath#w1378occ2, worthy_opponents_north/the_final_breath#w1378occ3
+- **blue-green skin** ×1 (lines 27): worthy_opponents_north/the_final_breath#w449
+- **skin** ×3 (lines 27, 29): worthy_opponents_north/the_final_breath#w1045, worthy_opponents_north/the_final_breath#w1045occ2, worthy_opponents_north/the_final_breath#w1045occ3
+- **tidal pools** ×1 (lines 27): worthy_opponents_north/the_final_breath#w231
+- **Tran** ×1 (lines 27) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w5453
+- **humanoid** ×2 (lines 27, 57): worthy_opponents_north/the_final_breath#w1179, worthy_opponents_north/the_final_breath#w1179occ2
+- **aquatic life** ×1 (lines 27): worthy_opponents_north/the_final_breath#w515
+- **elongated limbs** ×1 (lines 27): worthy_opponents_north/the_final_breath#w3237
+- **webbed appendages** ×1 (lines 27): worthy_opponents_north/the_final_breath#w4813
+- **protective oils** ×1 (lines 27): worthy_opponents_north/the_final_breath#w6053
+- **Star-touched** ×1 (lines 29): worthy_opponents_north/the_final_breath#w6579
+- **Tidecaller** ×4 (lines 29, 49, 101, 161) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w2699, worthy_opponents_north/the_final_breath#w2699occ3, worthy_opponents_north/the_final_breath#w2699occ4, worthy_opponents_north/the_final_breath#w2699occ5
+- **voice** ×8 (lines 29, 37, 51, 67, 79, 83, 141, 155): worthy_opponents_north/the_final_breath#w1472, worthy_opponents_north/the_final_breath#w1472occ2, worthy_opponents_north/the_final_breath#w1472occ3, worthy_opponents_north/the_final_breath#w1472occ4, worthy_opponents_north/the_final_breath#w1472occ5, worthy_opponents_north/the_final_breath#w1472occ6 …
+- **undertones** ×2 (lines 29, 165): worthy_opponents_north/the_final_breath#w164, worthy_opponents_north/the_final_breath#w164occ2
+- **listener** ×1 (lines 29): worthy_opponents_north/the_final_breath#w17028
+- **chest** ×1 (lines 29): worthy_opponents_north/the_final_breath#w1927
+- **barnacles** ×1 (lines 29): worthy_opponents_north/the_final_breath#w16796
+- **coral** ×2 (lines 29, 119) [variant of Coral]: worthy_opponents_north/the_final_breath#w1390, worthy_opponents_north/the_final_breath#w1390occ2
+- **living armor** ×1 (lines 29): worthy_opponents_north/the_final_breath#w470
+- **Tsunami-Singer** ×7 (lines 31, 33, 43, 69, 97, 105, 183): worthy_opponents_north/the_final_breath#w19624, worthy_opponents_north/the_final_breath#w19624occ2, worthy_opponents_north/the_final_breath#w19624occ3, worthy_opponents_north/the_final_breath#w19624occ4, worthy_opponents_north/the_final_breath#w19624occ5, worthy_opponents_north/the_final_breath#w19624occ6 …
+- **bow** ×1 (lines 31): worthy_opponents_north/the_final_breath#w10624
+- **formal** ×1 (lines 31): worthy_opponents_north/the_final_breath#w2980
+- **necessary** ×2 (lines 31, 157): worthy_opponents_north/the_final_breath#w979, worthy_opponents_north/the_final_breath#w979occ2
+- **desperation** ×1 (lines 33): worthy_opponents_north/the_final_breath#w4403
+- **ancient** ×8 (lines 33, 49, 51, 73, 145, 163, 173, 181): worthy_opponents_north/the_final_breath#w821, worthy_opponents_north/the_final_breath#w821occ3, worthy_opponents_north/the_final_breath#w821occ4, worthy_opponents_north/the_final_breath#w821occ5, worthy_opponents_north/the_final_breath#w821occ6, worthy_opponents_north/the_final_breath#w821occ7 …
+- **threat** ×1 (lines 35): worthy_opponents_north/the_final_breath#w788
+- **waters** ×6 (lines 35, 65, 87, 99, 173, 193): worthy_opponents_north/the_final_breath#w2741, worthy_opponents_north/the_final_breath#w2741occ2, worthy_opponents_north/the_final_breath#w2741occ3, worthy_opponents_north/the_final_breath#w2741occ4, worthy_opponents_north/the_final_breath#w2741occ5, worthy_opponents_north/the_final_breath#w2741occ6
+- **shores** ×1 (lines 35): worthy_opponents_north/the_final_breath#w2323
+- **Fifth Coming** ×2 (lines 35, 189) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w4405, worthy_opponents_north/the_final_breath#w4405occ2
+- **drown** ×5 (lines 37, 67, 69, 139): worthy_opponents_north/the_final_breath#w16905, worthy_opponents_north/the_final_breath#w16905occ2, worthy_opponents_north/the_final_breath#w16905occ3, worthy_opponents_north/the_final_breath#w16905occ4, worthy_opponents_north/the_final_breath#w16905occ5
+- **world** ×3 (lines 37, 105, 189): worthy_opponents_north/the_final_breath#w510, worthy_opponents_north/the_final_breath#w510occ2, worthy_opponents_north/the_final_breath#w510occ3
+- **corruption** ×13 (lines 37, 75, 79, 85, 87, 135, 149, 157, 175, 193) [variant of Corruption]: worthy_opponents_north/the_final_breath#w5265, worthy_opponents_north/the_final_breath#w5265occ2, worthy_opponents_north/the_final_breath#w5265occ3, worthy_opponents_north/the_final_breath#w5265occ4, worthy_opponents_north/the_final_breath#w5265occ5, worthy_opponents_north/the_final_breath#w5265occ6 …
+- **ancient evils** ×1 (lines 37): worthy_opponents_north/the_final_breath#w821occ2
+- **stirring** ×1 (lines 37): worthy_opponents_north/the_final_breath#w6632
+- **Elder Coral-Dream** ×3 (lines 39, 73, 173): worthy_opponents_north/the_final_breath#w3257, worthy_opponents_north/the_final_breath#w3257occ2, worthy_opponents_north/the_final_breath#w3257occ3
+- **Coral** ×6 (lines 39, 47, 73, 79, 87, 173) [capitalised mid-sentence, variant of coral]: worthy_opponents_north/the_final_breath#w19627, worthy_opponents_north/the_final_breath#w19627occ2, worthy_opponents_north/the_final_breath#w19627occ3, worthy_opponents_north/the_final_breath#w19627occ4, worthy_opponents_north/the_final_breath#w19627occ5, worthy_opponents_north/the_final_breath#w19627occ6
+- **visions** ×2 (lines 39, 41): worthy_opponents_north/the_final_breath#w8823, worthy_opponents_north/the_final_breath#w8823occ2
+- **Echoes** ×1 (lines 41): worthy_opponents_north/the_final_breath#w12458
+- **disturbing** ×1 (lines 41): worthy_opponents_north/the_final_breath#w7445
+- **hand** ×1 (lines 43): worthy_opponents_north/the_final_breath#w1919
+- **ships** ×1 (lines 43): worthy_opponents_north/the_final_breath#w7730
+- **Depth-Speaker** ×6 (lines 43, 51, 53, 57, 121, 167) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w19629, worthy_opponents_north/the_final_breath#w19629occ2, worthy_opponents_north/the_final_breath#w19629occ3, worthy_opponents_north/the_final_breath#w19629occ4, worthy_opponents_north/the_final_breath#w19629occ5, worthy_opponents_north/the_final_breath#w19629occ7
+- **Breath of the Deep** ×8 (lines 43, 53, 55, 61, 115, 159, 167, 177): worthy_opponents_north/the_final_breath#w6874, worthy_opponents_north/the_final_breath#w6874occ2, worthy_opponents_north/the_final_breath#w6874occ3, worthy_opponents_north/the_final_breath#w6874occ4, worthy_opponents_north/the_final_breath#w6874occ5, worthy_opponents_north/the_final_breath#w6874occ7 …
+- **Day 46 - The Coastal Sanctuary** ×1 (lines 45) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1841occ3
+- **structure** ×1 (lines 47): worthy_opponents_north/the_final_breath#w1594
+- **natural formation** ×1 (lines 47): worthy_opponents_north/the_final_breath#w1888occ2
+- **architectural marvel** ×1 (lines 47): worthy_opponents_north/the_final_breath#w9104
+- **stone** ×1 (lines 47): worthy_opponents_north/the_final_breath#w340
+- **chambers** ×1 (lines 47): worthy_opponents_north/the_final_breath#w2656
+- **flooded** ×3 (lines 47, 49, 119): worthy_opponents_north/the_final_breath#w1907, worthy_opponents_north/the_final_breath#w1907occ2, worthy_opponents_north/the_final_breath#w1907occ3
+- **high tide** ×1 (lines 47): worthy_opponents_north/the_final_breath#w2758
+- **dry** ×1 (lines 47): worthy_opponents_north/the_final_breath#w2001
+- **Tidecaller Giants** ×1 (lines 47) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w2699occ2
+- **central chamber** ×1 (lines 49): worthy_opponents_north/the_final_breath#w2636
+- **terraces** ×1 (lines 49): worthy_opponents_north/the_final_breath#w2654
+- **living rock** ×1 (lines 49): worthy_opponents_north/the_final_breath#w470occ2
+- **Abyssal-Heart** ×6 (lines 51, 55, 59, 119, 125, 163) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w4967, worthy_opponents_north/the_final_breath#w4967occ2, worthy_opponents_north/the_final_breath#w4967occ3, worthy_opponents_north/the_final_breath#w4967occ4, worthy_opponents_north/the_final_breath#w4967occ5, worthy_opponents_north/the_final_breath#w4967occ6
+- **fire** ×3 (lines 53, 139, 179): worthy_opponents_north/the_final_breath#w3135, worthy_opponents_north/the_final_breath#w3135occ2, worthy_opponents_north/the_final_breath#w3135occ3
+- **Nephilim ritual** ×4 (lines 53, 169, 177, 189): worthy_opponents_north/the_final_breath#w3771, worthy_opponents_north/the_final_breath#w3771occ2, worthy_opponents_north/the_final_breath#w3771occ3, worthy_opponents_north/the_final_breath#w3771occ4
+- **understanding** ×7 (lines 61, 159, 161, 169, 179, 185, 189): worthy_opponents_north/the_final_breath#w638, worthy_opponents_north/the_final_breath#w638occ2, worthy_opponents_north/the_final_breath#w638occ3, worthy_opponents_north/the_final_breath#w638occ4, worthy_opponents_north/the_final_breath#w638occ5, worthy_opponents_north/the_final_breath#w638occ6 …
+- **Day 46 - Secrets Revealed** ×1 (lines 71) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1841occ4
+- **sorrow** ×11 (lines 83, 87, 133, 139, 143, 147, 149, 153, 157, 165, 193) [variant of Sorrow]: worthy_opponents_north/the_final_breath#w9236, worthy_opponents_north/the_final_breath#w9236occ2, worthy_opponents_north/the_final_breath#w9236occ3, worthy_opponents_north/the_final_breath#w9236occ4, worthy_opponents_north/the_final_breath#w9236occ5, worthy_opponents_north/the_final_breath#w9236occ6 …
+- **Day 46 - The Last Preparation** ×1 (lines 93) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1841occ5
+- **Day 46 - Twilight Immersion** ×1 (lines 117) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1841occ6
+- **darkness** ×2 (lines 125, 137): worthy_opponents_north/the_final_breath#w1694, worthy_opponents_north/the_final_breath#w1694occ2
+- **Depth Spiral** ×1 (lines 125) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w19629occ6
+- **waterproofed notes** ×1 (lines 127): worthy_opponents_north/the_final_breath#w19651
+- **between-space** ×2 (lines 127, 167): worthy_opponents_north/the_final_breath#w22occ14, worthy_opponents_north/the_final_breath#w22occ20
+- **natural luminescence** ×1 (lines 129): worthy_opponents_north/the_final_breath#w1888occ3
+- **Day 46 - The Deep Sorrow** ×1 (lines 131) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w1841occ7
+- **Sorrow** ×3 (lines 131, 155, 185) [capitalised mid-sentence, variant of sorrow]: worthy_opponents_north/the_final_breath#w3796, worthy_opponents_north/the_final_breath#w3796occ2, worthy_opponents_north/the_final_breath#w3796occ3
+- **Day 47 of Enkialu - Breath Between Breaths** ×1 (lines 151): worthy_opponents_north/the_final_breath#w1841occ8
+- **Time** ×1 (lines 153): worthy_opponents_north/the_final_breath#w15
+- **love** ×2 (lines 155, 185): worthy_opponents_north/the_final_breath#w6068, worthy_opponents_north/the_final_breath#w6068occ2
+- **essences** ×3 (lines 167, 177, 185): worthy_opponents_north/the_final_breath#w19063, worthy_opponents_north/the_final_breath#w19063occ2, worthy_opponents_north/the_final_breath#w19063occ3
+- **Day 47 - Dawn of Completion** ×1 (lines 171): worthy_opponents_north/the_final_breath#w1841occ9
+- **Voice of Air** ×1 (lines 177): worthy_opponents_north/the_final_breath#w8690
+- **Veins of Green** ×1 (lines 177): worthy_opponents_north/the_final_breath#w19064
+- **Heart of Flame** ×1 (lines 177): worthy_opponents_north/the_final_breath#w11917occ7
+- **Bones of Stone** ×1 (lines 177): worthy_opponents_north/the_final_breath#w5218
+- **Ironspire** ×2 (lines 181, 189) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w2635, worthy_opponents_north/the_final_breath#w2635occ2
+- **Grand Spire** ×1 (lines 181) [capitalised mid-sentence]: worthy_opponents_north/the_final_breath#w4896
+- **ley lines** ×1 (lines 181): worthy_opponents_north/the_final_breath#w13679
+- **rising tide** ×1 (lines 185): worthy_opponents_north/the_final_breath#w1124occ3
+- **Unity** ×1 (lines 185): worthy_opponents_north/the_final_breath#w3974
+- **Corruption** ×1 (lines 185) [variant of corruption]: worthy_opponents_north/the_final_breath#w13032
+- **acceptance** ×1 (lines 185): worthy_opponents_north/the_final_breath#w4797
+- **morning song** ×1 (lines 187): worthy_opponents_north/the_final_breath#w1671occ2
+- **ancient Sundering** ×1 (lines 189): worthy_opponents_north/the_final_breath#w821occ10
+- **lighter hearts** ×1 (lines 191): worthy_opponents_north/the_final_breath#w10710
+- **unified force** ×1 (lines 191): worthy_opponents_north/the_final_breath#w870
+- **deepest waters** ×1 (lines 193): worthy_opponents_north/the_final_breath#w301
+- **chapter 099-the final breath** ×1 (lines 195): worthy_opponents_north/the_final_breath#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L11: Home
+- L17: Lyra
+- L17: form
+- L17: coastal travel
+- L17: gull
+- L17: dolphin
+- L17: air currents
+- L17: cliffs
+- L31: Star-touched
+- L33: Star-touched
+- L51: Tidecaller
+- L51: ecosystems
+- L51: body
+- L51: anemones
+- L51: shoulders
+- L51: schools of fish
+- L51: hair
+- L51: eyes
+- L51: ocean
+- L53: Abyssal-Heart
+- L53: flames
+- L53: sky
+- L53: shadows
+- L53: worlds
+- L53: dragon's mail
+- L53: final truth
+- L59: Brajor
+- L61: Brajor
+- L63: Current-Shift
+- L65: Brajor
+- L75: Brajor
+- L79: Brajor
+- L81: Brajor
+- L83: Brajor
+- L87: Brajor
+- L89: Sathinee
+- L91: Brajor
+- L103: Mr. GPT
+- L111: Current-Shift
+- L115: Current-Shift
+- L135: stellar energy
+- L137: water
+- L141: stellar energy
+- L143: stellar energy
+- L145: water
+- L147: water
+- L149: water
+- L157: water
+- L163: water
+- L169: between-space
+- L173: water
+- L175: water
+- L185: trials
+- L189: Neph

@@ -1,0 +1,338 @@
+---
+chapter_number: '009'
+chapter: the_reckoning/stalemate_departure_the_first_coming
+index_kind: objects
+source: book_03_the_reckoning/009_stalemate_departure_the_first_coming.md
+source_sha256: 8b8150c99ce84d64a586802768b152443d0e612d25e68b679db2223825b4db26
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_reckoning/stalemate_departure_the_first_coming
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **scene meta** ×5 (lines 8, 69, 138, 207, 278): L8, L69, L138, L207, L278
+- **location** ×3 (lines 9, 139, 208): L9, L139, L208
+- **time** ×8 (lines 10, 140, 165, 169, 187, 209, 252, 301): L10, L140, the_reckoning/stalemate_departure_the_first_coming#w328, the_reckoning/stalemate_departure_the_first_coming#w328occ2, the_reckoning/stalemate_departure_the_first_coming#w328occ3, L209 …
+- **participants** ×3 (lines 11, 141, 210): L11, L141, L210
+- **focus** ×4 (lines 12, 73, 142, 211): L12, L73, L142, L211
+- **Needles** ×6 (lines 12, 45, 142, 149, 266) [capitalised mid-sentence]: L12, the_reckoning/stalemate_departure_the_first_coming#w4176, L142, the_reckoning/stalemate_departure_the_first_coming#w4176occ2, the_reckoning/stalemate_departure_the_first_coming#w4176occ3, the_reckoning/stalemate_departure_the_first_coming#w4176occ4
+- **complete** ×9 (lines 12, 45, 82, 157, 161, 173, 191, 195, 220): L12, the_reckoning/stalemate_departure_the_first_coming#w2639, the_reckoning/stalemate_departure_the_first_coming#w2639occ2, the_reckoning/stalemate_departure_the_first_coming#w2639occ3, the_reckoning/stalemate_departure_the_first_coming#w2639occ4, the_reckoning/stalemate_departure_the_first_coming#w2639occ5 …
+- **cycles** ×18 (lines 12, 19, 21, 23, 33, 57, 73, 98, 130, 142, 151, 153, 159, 173, 189, 252, 254): L12, the_reckoning/stalemate_departure_the_first_coming#w2583, the_reckoning/stalemate_departure_the_first_coming#w2583occ2, the_reckoning/stalemate_departure_the_first_coming#w2583occ3, the_reckoning/stalemate_departure_the_first_coming#w2583occ4, the_reckoning/stalemate_departure_the_first_coming#w2583occ5 …
+- **departure** ×15 (lines 12, 15, 73, 76, 98, 136, 145, 181, 185, 205, 211, 212, 214, 283, 309): L12, the_reckoning/stalemate_departure_the_first_coming#w3522occ2, L73, the_reckoning/stalemate_departure_the_first_coming#w3522occ3, the_reckoning/stalemate_departure_the_first_coming#w3522occ4, L136 …
+- **Nephilim** ×4 (lines 12, 161, 282, 297) [capitalised mid-sentence]: L12, the_reckoning/stalemate_departure_the_first_coming#w3771occ2, L282, the_reckoning/stalemate_departure_the_first_coming#w3771occ4
+- **Second Coming** ×8 (lines 12, 45, 142, 149, 159, 163, 282, 295) [capitalised mid-sentence]: L12, the_reckoning/stalemate_departure_the_first_coming#w3033, L142, the_reckoning/stalemate_departure_the_first_coming#w3033occ4, the_reckoning/stalemate_departure_the_first_coming#w3033occ5, the_reckoning/stalemate_departure_the_first_coming#w3033occ6 …
+- **continuity** ×4 (lines 13, 74, 143, 212): L13, L74, L143, L212
+- **Sundering** ×10 (lines 13, 122, 171, 187, 197, 242, 258, 282, 289, 293) [capitalised mid-sentence]: L13, the_reckoning/stalemate_departure_the_first_coming#w3810, the_reckoning/stalemate_departure_the_first_coming#w3810occ2, the_reckoning/stalemate_departure_the_first_coming#w3810occ3, the_reckoning/stalemate_departure_the_first_coming#w3810occ4, the_reckoning/stalemate_departure_the_first_coming#w3810occ5 …
+- **presentation** ×4 (lines 14, 75, 144, 213): the_reckoning/stalemate_departure_the_first_coming#w2463, the_reckoning/stalemate_departure_the_first_coming#w2463occ2, the_reckoning/stalemate_departure_the_first_coming#w2463occ3, the_reckoning/stalemate_departure_the_first_coming#w2463occ4
+- **cutscene** ×8 (lines 14, 15, 75, 144, 145, 213, 214, 284): the_reckoning/stalemate_departure_the_first_coming#w2827, the_reckoning/stalemate_departure_the_first_coming#w2827occ2, the_reckoning/stalemate_departure_the_first_coming#w2827occ3, the_reckoning/stalemate_departure_the_first_coming#w2827occ5, the_reckoning/stalemate_departure_the_first_coming#w2827occ6, the_reckoning/stalemate_departure_the_first_coming#w2827occ7 …
+- **purpose** ×5 (lines 15, 76, 145, 214, 285): the_reckoning/stalemate_departure_the_first_coming#w292, the_reckoning/stalemate_departure_the_first_coming#w292occ2, the_reckoning/stalemate_departure_the_first_coming#w292occ3, the_reckoning/stalemate_departure_the_first_coming#w292occ4, the_reckoning/stalemate_departure_the_first_coming#w292occ5
+- **Needle** ×17 (lines 15, 17, 31, 33, 35, 37, 39, 41, 43, 80, 86, 120, 155, 159, 163, 222, 244) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w3448, the_reckoning/stalemate_departure_the_first_coming#w3448occ2, the_reckoning/stalemate_departure_the_first_coming#w3448occ3, the_reckoning/stalemate_departure_the_first_coming#w3448occ4, the_reckoning/stalemate_departure_the_first_coming#w3448occ5, the_reckoning/stalemate_departure_the_first_coming#w3448occ6 …
+- **network** ×7 (lines 15, 23, 45, 157, 173, 183, 191): the_reckoning/stalemate_departure_the_first_coming#w2800, the_reckoning/stalemate_departure_the_first_coming#w2800occ2, the_reckoning/stalemate_departure_the_first_coming#w2800occ3, the_reckoning/stalemate_departure_the_first_coming#w2800occ4, the_reckoning/stalemate_departure_the_first_coming#w2800occ5, the_reckoning/stalemate_departure_the_first_coming#w2800occ6 …
+- **partially completed Needle** ×1 (lines 17): the_reckoning/stalemate_departure_the_first_coming#w2548
+- **structure** ×5 (lines 19, 80, 82, 86, 244): the_reckoning/stalemate_departure_the_first_coming#w1594, the_reckoning/stalemate_departure_the_first_coming#w1594occ2, the_reckoning/stalemate_departure_the_first_coming#w1594occ3, the_reckoning/stalemate_departure_the_first_coming#w1594occ4, the_reckoning/stalemate_departure_the_first_coming#w1594occ5
+- **three hundred feet** ×2 (lines 19, 222): the_reckoning/stalemate_departure_the_first_coming#w696, the_reckoning/stalemate_departure_the_first_coming#w696occ6
+- **crystalline lattice** ×1 (lines 19): the_reckoning/stalemate_departure_the_first_coming#w36
+- **vrill-energy** ×1 (lines 19): the_reckoning/stalemate_departure_the_first_coming#w92
+- **geometric patterns** ×1 (lines 19): the_reckoning/stalemate_departure_the_first_coming#w1175
+- **patterns** ×4 (lines 19, 86, 222, 240): the_reckoning/stalemate_departure_the_first_coming#w97, the_reckoning/stalemate_departure_the_first_coming#w97occ2, the_reckoning/stalemate_departure_the_first_coming#w97occ3, the_reckoning/stalemate_departure_the_first_coming#w97occ4
+- **They** ×11 (lines 21, 23, 88, 98, 169, 185, 187, 218, 226, 244): the_reckoning/stalemate_departure_the_first_coming#w257, the_reckoning/stalemate_departure_the_first_coming#w257occ2, the_reckoning/stalemate_departure_the_first_coming#w257occ3, the_reckoning/stalemate_departure_the_first_coming#w257occ4, the_reckoning/stalemate_departure_the_first_coming#w257occ5, the_reckoning/stalemate_departure_the_first_coming#w257occ6 …
+- **Orbital mechanics** ×2 (lines 23, 98): the_reckoning/stalemate_departure_the_first_coming#w4123, the_reckoning/stalemate_departure_the_first_coming#w4123occ2
+- **Nibiru's trajectory** ×1 (lines 23): the_reckoning/stalemate_departure_the_first_coming#w4120occ2
+- **star system** ×1 (lines 23): the_reckoning/stalemate_departure_the_first_coming#w3013
+- **gravitational laws** ×1 (lines 23): the_reckoning/stalemate_departure_the_first_coming#w4124
+- **Anunnaki technology** ×1 (lines 23): the_reckoning/stalemate_departure_the_first_coming#w2976
+- **mathematics** ×6 (lines 25, 157, 173, 199, 301, 307): the_reckoning/stalemate_departure_the_first_coming#w2474, the_reckoning/stalemate_departure_the_first_coming#w2474occ2, the_reckoning/stalemate_departure_the_first_coming#w2474occ3, the_reckoning/stalemate_departure_the_first_coming#w2474occ4, the_reckoning/stalemate_departure_the_first_coming#w2474occ5, the_reckoning/stalemate_departure_the_first_coming#w2474occ6
+- **tactical consciousness** ×1 (lines 27): the_reckoning/stalemate_departure_the_first_coming#w2992
+- **consciousness** ×15 (lines 27, 33, 90, 94, 96, 104, 110, 116, 122, 161, 169, 228, 236, 252, 305): the_reckoning/stalemate_departure_the_first_coming#w30, the_reckoning/stalemate_departure_the_first_coming#w30occ2, the_reckoning/stalemate_departure_the_first_coming#w30occ4, the_reckoning/stalemate_departure_the_first_coming#w30occ5, the_reckoning/stalemate_departure_the_first_coming#w30occ6, the_reckoning/stalemate_departure_the_first_coming#w30occ7 …
+- **probability matrices** ×1 (lines 29): the_reckoning/stalemate_departure_the_first_coming#w85
+- **Northern Site (Tidecaller Mountain)** ×1 (lines 31): the_reckoning/stalemate_departure_the_first_coming#w4131
+- **Tidecaller Mountain** ×3 (lines 31, 70, 208) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w2699, L70, L208
+- **Igigi** ×17 (lines 31, 35, 80, 92, 142, 151, 155, 159, 169, 177, 210, 228, 246, 254, 282, 293, 305) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w3093, the_reckoning/stalemate_departure_the_first_coming#w3093occ2, the_reckoning/stalemate_departure_the_first_coming#w3093occ4, the_reckoning/stalemate_departure_the_first_coming#w3093occ5, L142, the_reckoning/stalemate_departure_the_first_coming#w3093occ6 …
+- **indigenous biologicals** ×2 (lines 31, 185): the_reckoning/stalemate_departure_the_first_coming#w3065occ2, the_reckoning/stalemate_departure_the_first_coming#w3065occ14
+- **Eastern Site (Highland Peak)** ×1 (lines 33): the_reckoning/stalemate_departure_the_first_coming#w4137
+- **Giants** ×14 (lines 33, 35, 37, 39, 80, 167, 169, 210, 244, 254, 289, 299, 305) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w1378, the_reckoning/stalemate_departure_the_first_coming#w1378occ2, the_reckoning/stalemate_departure_the_first_coming#w1378occ3, the_reckoning/stalemate_departure_the_first_coming#w1378occ4, the_reckoning/stalemate_departure_the_first_coming#w1378occ5, the_reckoning/stalemate_departure_the_first_coming#w1378occ6 …
+- **work** ×6 (lines 33, 76, 92, 96, 100, 270): the_reckoning/stalemate_departure_the_first_coming#w371, the_reckoning/stalemate_departure_the_first_coming#w371occ2, the_reckoning/stalemate_departure_the_first_coming#w371occ3, the_reckoning/stalemate_departure_the_first_coming#w371occ4, the_reckoning/stalemate_departure_the_first_coming#w371occ5, the_reckoning/stalemate_departure_the_first_coming#w371occ6
+- **casualties** ×4 (lines 33, 35, 49, 167): the_reckoning/stalemate_departure_the_first_coming#w3633, the_reckoning/stalemate_departure_the_first_coming#w3633occ2, the_reckoning/stalemate_departure_the_first_coming#w3633occ3, the_reckoning/stalemate_departure_the_first_coming#w3633occ4
+- **Southern Site (Desert Convergence)** ×1 (lines 35): the_reckoning/stalemate_departure_the_first_coming#w4144
+- **maintain** ×5 (lines 35, 43, 102, 179, 232): the_reckoning/stalemate_departure_the_first_coming#w676, the_reckoning/stalemate_departure_the_first_coming#w676occ2, the_reckoning/stalemate_departure_the_first_coming#w676occ3, the_reckoning/stalemate_departure_the_first_coming#w676occ4, the_reckoning/stalemate_departure_the_first_coming#w676occ5
+- **resistance** ×14 (lines 35, 41, 47, 157, 167, 171, 173, 211, 214, 258, 270, 293, 295, 299): the_reckoning/stalemate_departure_the_first_coming#w1246, the_reckoning/stalemate_departure_the_first_coming#w1246occ2, the_reckoning/stalemate_departure_the_first_coming#w1246occ3, the_reckoning/stalemate_departure_the_first_coming#w1246occ4, the_reckoning/stalemate_departure_the_first_coming#w1246occ5, the_reckoning/stalemate_departure_the_first_coming#w1246occ6 …
+- **Western Site (Forest Valley)** ×1 (lines 37): the_reckoning/stalemate_departure_the_first_coming#w4150
+- **Subterranean Site (Deep Caverns)** ×1 (lines 39): the_reckoning/stalemate_departure_the_first_coming#w4155
+- **Coastal Site (Tidal Causeway)** ×1 (lines 41): the_reckoning/stalemate_departure_the_first_coming#w4163
+- **indigenous resistance** ×3 (lines 41, 47, 173): the_reckoning/stalemate_departure_the_first_coming#w3065occ3, the_reckoning/stalemate_departure_the_first_coming#w3065occ4, the_reckoning/stalemate_departure_the_first_coming#w3065occ11
+- **Central Site (Primary Convergence)** ×1 (lines 43): the_reckoning/stalemate_departure_the_first_coming#w4170
+- **resources** ×5 (lines 45, 49, 149, 165, 191): the_reckoning/stalemate_departure_the_first_coming#w3222, the_reckoning/stalemate_departure_the_first_coming#w3222occ2, the_reckoning/stalemate_departure_the_first_coming#w3222occ3, the_reckoning/stalemate_departure_the_first_coming#w3222occ4, the_reckoning/stalemate_departure_the_first_coming#w3222occ5
+- **vrill-channeling capacity** ×1 (lines 45): the_reckoning/stalemate_departure_the_first_coming#w92occ2
+- **communication protocols** ×1 (lines 45): the_reckoning/stalemate_departure_the_first_coming#w996
+- **Second Coming deployment** ×1 (lines 51): the_reckoning/stalemate_departure_the_first_coming#w3033occ2
+- **Nephilim-class suppression forces** ×1 (lines 53): the_reckoning/stalemate_departure_the_first_coming#w3771
+- **Genetic engineering** ×1 (lines 53): the_reckoning/stalemate_departure_the_first_coming#w4179
+- **Consciousness-disruption capabilities** ×1 (lines 53): the_reckoning/stalemate_departure_the_first_coming#w596
+- **Reptilian specifications** ×1 (lines 53): the_reckoning/stalemate_departure_the_first_coming#w3095occ4
+- **psychological warfare** ×4 (lines 53, 124, 153, 163): the_reckoning/stalemate_departure_the_first_coming#w3809, the_reckoning/stalemate_departure_the_first_coming#w3809occ2, the_reckoning/stalemate_departure_the_first_coming#w3809occ3, the_reckoning/stalemate_departure_the_first_coming#w3809occ4
+- **division** ×6 (lines 53, 173, 248, 252, 258, 301): the_reckoning/stalemate_departure_the_first_coming#w3995, the_reckoning/stalemate_departure_the_first_coming#w3995occ2, the_reckoning/stalemate_departure_the_first_coming#w3995occ3, the_reckoning/stalemate_departure_the_first_coming#w3995occ4, the_reckoning/stalemate_departure_the_first_coming#w3995occ5, the_reckoning/stalemate_departure_the_first_coming#w3995occ6
+- **Second Coming priority completion** ×1 (lines 57): the_reckoning/stalemate_departure_the_first_coming#w3033occ3
+- **Reptilian garrison levels** ×1 (lines 57): the_reckoning/stalemate_departure_the_first_coming#w3095occ5
+- **Igigi population** ×1 (lines 57): the_reckoning/stalemate_departure_the_first_coming#w3093occ3
+- **breeding programs** ×1 (lines 57): the_reckoning/stalemate_departure_the_first_coming#w3126
+- **Anunnaki** ×18 (lines 57, 61, 73, 78, 80, 82, 84, 120, 130, 151, 159, 169, 181, 214, 266, 287, 289, 307) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_reckoning/stalemate_departure_the_first_coming#w2976occ2, the_reckoning/stalemate_departure_the_first_coming#w2976occ3, L73, the_reckoning/stalemate_departure_the_first_coming#w2976occ4, the_reckoning/stalemate_departure_the_first_coming#w2976occ5, the_reckoning/stalemate_departure_the_first_coming#w2976occ6 …
+- **three thousand cycles** ×3 (lines 57, 173, 189): the_reckoning/stalemate_departure_the_first_coming#w696occ2, the_reckoning/stalemate_departure_the_first_coming#w696occ3, the_reckoning/stalemate_departure_the_first_coming#w696occ4
+- **conquest** ×8 (lines 61, 120, 171, 199, 244, 258, 260, 291): the_reckoning/stalemate_departure_the_first_coming#w3270, the_reckoning/stalemate_departure_the_first_coming#w3270occ2, the_reckoning/stalemate_departure_the_first_coming#w3270occ3, the_reckoning/stalemate_departure_the_first_coming#w3270occ4, the_reckoning/stalemate_departure_the_first_coming#w3270occ5, the_reckoning/stalemate_departure_the_first_coming#w3270occ6 …
+- **slaves** ×4 (lines 61, 130, 175, 234) [variant of Slaves]: the_reckoning/stalemate_departure_the_first_coming#w3584, the_reckoning/stalemate_departure_the_first_coming#w3584occ2, the_reckoning/stalemate_departure_the_first_coming#w3584occ3, the_reckoning/stalemate_departure_the_first_coming#w3584occ4
+- **lies** ×16 (lines 61, 73, 78, 90, 92, 112, 114, 122, 169, 179, 211, 246, 248, 250, 291, 301): the_reckoning/stalemate_departure_the_first_coming#w3889, L73, the_reckoning/stalemate_departure_the_first_coming#w3889occ2, the_reckoning/stalemate_departure_the_first_coming#w3889occ3, the_reckoning/stalemate_departure_the_first_coming#w3889occ4, the_reckoning/stalemate_departure_the_first_coming#w3889occ5 …
+- **Year 92, Month 6, Day 3** ×1 (lines 65): the_reckoning/stalemate_departure_the_first_coming#w2972occ2
+- **scene 009.2 — secret alliance at tidecaller mountain** ×1 (lines 67): L67
+- **secret alliance** ×4 (lines 67, 143, 211, 282): L67, L143, L211, L282
+- **alliance** ×9 (lines 67, 143, 211, 214, 260, 266, 282, 293, 299): L67, L143, L211, the_reckoning/stalemate_departure_the_first_coming#w2045, the_reckoning/stalemate_departure_the_first_coming#w2045occ2, the_reckoning/stalemate_departure_the_first_coming#w2045occ3 …
+- **location: Northern Nexus Site (Tidecaller Mountain)** ×1 (lines 70): L70
+- **Northern Nexus Site** ×2 (lines 70, 208) [capitalised mid-sentence]: L70, L208
+- **time: year 92, month 6, day 3** ×1 (lines 71): L71
+- **participants: Pazuzu, Torhh** ×1 (lines 72): L72
+- **Pazuzu** ×27 (lines 72, 73, 76, 78, 80, 84, 86, 90, 94, 98, 102, 104, 110, 112, 116, 122, 128, 210, 211, 224, 226, 232, 234, 240, 248, 260) [capitalised mid-sentence]: L72, L73, L73, the_reckoning/stalemate_departure_the_first_coming#w3236, the_reckoning/stalemate_departure_the_first_coming#w3236occ2, the_reckoning/stalemate_departure_the_first_coming#w3236occ3 …
+- **Torhh** ×25 (lines 72, 73, 76, 78, 82, 84, 88, 96, 104, 106, 110, 114, 118, 210, 211, 216, 224, 228, 236, 238, 242, 250, 254, 258, 260) [capitalised mid-sentence]: L72, L73, the_reckoning/stalemate_departure_the_first_coming#w1711, the_reckoning/stalemate_departure_the_first_coming#w1711occ2, the_reckoning/stalemate_departure_the_first_coming#w1711occ3, the_reckoning/stalemate_departure_the_first_coming#w1711occ4 …
+- **Needle geometry** ×1 (lines 73): L73
+- **cooperation** ×14 (lines 73, 76, 92, 110, 126, 171, 246, 248, 254, 260, 266, 289, 297): L73, the_reckoning/stalemate_departure_the_first_coming#w931, the_reckoning/stalemate_departure_the_first_coming#w931occ2, the_reckoning/stalemate_departure_the_first_coming#w931occ3, the_reckoning/stalemate_departure_the_first_coming#w931occ4, the_reckoning/stalemate_departure_the_first_coming#w931occ5 …
+- **programmed lies** ×5 (lines 73, 78, 90, 112, 211): L73, the_reckoning/stalemate_departure_the_first_coming#w3360, the_reckoning/stalemate_departure_the_first_coming#w3360occ2, the_reckoning/stalemate_departure_the_first_coming#w3360occ3, L211
+- **cutscene purpose** ×1 (lines 76): the_reckoning/stalemate_departure_the_first_coming#w2827occ4
+- **consciousness-touch** ×3 (lines 78, 183, 260): the_reckoning/stalemate_departure_the_first_coming#w30occ3, the_reckoning/stalemate_departure_the_first_coming#w30occ13, the_reckoning/stalemate_departure_the_first_coming#w30occ19
+- **Giant** ×9 (lines 80, 90, 92, 112, 122, 153, 250, 293) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w1399, the_reckoning/stalemate_departure_the_first_coming#w1399occ2, the_reckoning/stalemate_departure_the_first_coming#w1399occ3, the_reckoning/stalemate_departure_the_first_coming#w1399occ4, the_reckoning/stalemate_departure_the_first_coming#w1399occ5, the_reckoning/stalemate_departure_the_first_coming#w1399occ6 …
+- **harm** ×2 (lines 80, 236): the_reckoning/stalemate_departure_the_first_coming#w2381, the_reckoning/stalemate_departure_the_first_coming#w2381occ2
+- **purposes** ×2 (lines 82, 291): the_reckoning/stalemate_departure_the_first_coming#w1193, the_reckoning/stalemate_departure_the_first_coming#w1193occ2
+- **crystalline growth** ×1 (lines 84): the_reckoning/stalemate_departure_the_first_coming#w36occ2
+- **harmonic** ×3 (lines 86, 104, 254): the_reckoning/stalemate_departure_the_first_coming#w112, the_reckoning/stalemate_departure_the_first_coming#w112occ2, the_reckoning/stalemate_departure_the_first_coming#w112occ3
+- **reality** ×3 (lines 86, 220, 244): the_reckoning/stalemate_departure_the_first_coming#w62, the_reckoning/stalemate_departure_the_first_coming#w62occ2, the_reckoning/stalemate_departure_the_first_coming#w62occ3
+- **Nephoretti** ×9 (lines 88, 106, 153, 236, 254, 281, 282, 287, 293) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w688, the_reckoning/stalemate_departure_the_first_coming#w688occ2, the_reckoning/stalemate_departure_the_first_coming#w688occ3, the_reckoning/stalemate_departure_the_first_coming#w688occ4, the_reckoning/stalemate_departure_the_first_coming#w688occ5, L281 …
+- **sky** ×3 (lines 88, 106, 220): the_reckoning/stalemate_departure_the_first_coming#w445, the_reckoning/stalemate_departure_the_first_coming#w445occ2, the_reckoning/stalemate_departure_the_first_coming#w445occ3
+- **golden ones** ×5 (lines 88, 94, 110, 220, 224): the_reckoning/stalemate_departure_the_first_coming#w3008, the_reckoning/stalemate_departure_the_first_coming#w3008occ2, the_reckoning/stalemate_departure_the_first_coming#w3008occ3, the_reckoning/stalemate_departure_the_first_coming#w3008occ4, the_reckoning/stalemate_departure_the_first_coming#w3008occ5
+- **commands** ×2 (lines 92, 246): the_reckoning/stalemate_departure_the_first_coming#w3314, the_reckoning/stalemate_departure_the_first_coming#w3314occ2
+- **programming** ×9 (lines 94, 116, 126, 228, 248, 252, 260, 293, 305): the_reckoning/stalemate_departure_the_first_coming#w3587, the_reckoning/stalemate_departure_the_first_coming#w3587occ2, the_reckoning/stalemate_departure_the_first_coming#w3587occ3, the_reckoning/stalemate_departure_the_first_coming#w3587occ4, the_reckoning/stalemate_departure_the_first_coming#w3587occ5, the_reckoning/stalemate_departure_the_first_coming#w3587occ6 …
+- **permanent garrison** ×2 (lines 102, 232): the_reckoning/stalemate_departure_the_first_coming#w942, the_reckoning/stalemate_departure_the_first_coming#w942occ2
+- **structures** ×3 (lines 102, 181, 232): the_reckoning/stalemate_departure_the_first_coming#w779, the_reckoning/stalemate_departure_the_first_coming#w779occ2, the_reckoning/stalemate_departure_the_first_coming#w779occ3
+- **world** ×9 (lines 102, 106, 130, 165, 173, 191, 193, 232, 246): the_reckoning/stalemate_departure_the_first_coming#w510, the_reckoning/stalemate_departure_the_first_coming#w510occ2, the_reckoning/stalemate_departure_the_first_coming#w510occ3, the_reckoning/stalemate_departure_the_first_coming#w510occ4, the_reckoning/stalemate_departure_the_first_coming#w510occ5, the_reckoning/stalemate_departure_the_first_coming#w510occ6 …
+- **trauma** ×3 (lines 106, 228, 236): the_reckoning/stalemate_departure_the_first_coming#w2321, the_reckoning/stalemate_departure_the_first_coming#w2321occ2, the_reckoning/stalemate_departure_the_first_coming#w2321occ3
+- **being** ×3 (lines 106, 114, 224): the_reckoning/stalemate_departure_the_first_coming#w80, the_reckoning/stalemate_departure_the_first_coming#w80occ2, the_reckoning/stalemate_departure_the_first_coming#w80occ3
+- **build** ×9 (lines 106, 116, 120, 238, 248, 252, 254, 260): the_reckoning/stalemate_departure_the_first_coming#w706, the_reckoning/stalemate_departure_the_first_coming#w706occ2, the_reckoning/stalemate_departure_the_first_coming#w706occ3, the_reckoning/stalemate_departure_the_first_coming#w706occ4, the_reckoning/stalemate_departure_the_first_coming#w706occ5, the_reckoning/stalemate_departure_the_first_coming#w706occ6 …
+- **Garden** ×4 (lines 110, 236, 254, 266) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w1677, the_reckoning/stalemate_departure_the_first_coming#w1677occ2, the_reckoning/stalemate_departure_the_first_coming#w1677occ3, the_reckoning/stalemate_departure_the_first_coming#w1677occ4
+- **broken** ×5 (lines 110, 126, 238, 291, 301): the_reckoning/stalemate_departure_the_first_coming#w2530, the_reckoning/stalemate_departure_the_first_coming#w2530occ2, the_reckoning/stalemate_departure_the_first_coming#w2530occ3, the_reckoning/stalemate_departure_the_first_coming#w2530occ4, the_reckoning/stalemate_departure_the_first_coming#w2530occ5
+- **divisions** ×5 (lines 110, 122, 187, 238, 291): the_reckoning/stalemate_departure_the_first_coming#w4066, the_reckoning/stalemate_departure_the_first_coming#w4066occ2, the_reckoning/stalemate_departure_the_first_coming#w4066occ3, the_reckoning/stalemate_departure_the_first_coming#w4066occ4, the_reckoning/stalemate_departure_the_first_coming#w4066occ5
+- **whispers** ×2 (lines 112, 291): the_reckoning/stalemate_departure_the_first_coming#w4233, the_reckoning/stalemate_departure_the_first_coming#w4233occ2
+- **choice** ×6 (lines 114, 118, 126, 236, 252, 305): the_reckoning/stalemate_departure_the_first_coming#w294, the_reckoning/stalemate_departure_the_first_coming#w294occ2, the_reckoning/stalemate_departure_the_first_coming#w294occ3, the_reckoning/stalemate_departure_the_first_coming#w294occ4, the_reckoning/stalemate_departure_the_first_coming#w294occ5, the_reckoning/stalemate_departure_the_first_coming#w294occ6
+- **Anunnaki programming** ×1 (lines 116): the_reckoning/stalemate_departure_the_first_coming#w2976occ8
+- **victims** ×5 (lines 116, 236, 258, 291): the_reckoning/stalemate_departure_the_first_coming#w3398, the_reckoning/stalemate_departure_the_first_coming#w3398occ2, the_reckoning/stalemate_departure_the_first_coming#w3398occ3, the_reckoning/stalemate_departure_the_first_coming#w3398occ4, the_reckoning/stalemate_departure_the_first_coming#w3398occ5
+- **suffering** ×2 (lines 120, 232): the_reckoning/stalemate_departure_the_first_coming#w3645, the_reckoning/stalemate_departure_the_first_coming#w3645occ2
+- **beings** ×5 (lines 120, 232, 236, 246, 260): the_reckoning/stalemate_departure_the_first_coming#w325, the_reckoning/stalemate_departure_the_first_coming#w325occ2, the_reckoning/stalemate_departure_the_first_coming#w325occ3, the_reckoning/stalemate_departure_the_first_coming#w325occ4, the_reckoning/stalemate_departure_the_first_coming#w325occ5
+- **The Sundering** ×4 (lines 122, 171, 197, 242): the_reckoning/stalemate_departure_the_first_coming#w10occ13, the_reckoning/stalemate_departure_the_first_coming#w10occ17, the_reckoning/stalemate_departure_the_first_coming#w10occ24, the_reckoning/stalemate_departure_the_first_coming#w10occ33
+- **Hope** ×1 (lines 126): the_reckoning/stalemate_departure_the_first_coming#w1962
+- **equation** ×1 (lines 128): the_reckoning/stalemate_departure_the_first_coming#w4241
+- **Year 99, Month 8, Day 14** ×1 (lines 134): the_reckoning/stalemate_departure_the_first_coming#w2972occ3
+- **scene 009.3** ×2 (lines 136, 212): L136, L212
+- **fleet departure** ×3 (lines 136, 145, 212): L136, the_reckoning/stalemate_departure_the_first_coming#w4249, L212
+- **Crimson Citadel** ×2 (lines 139, 181) [capitalised mid-sentence]: L139, the_reckoning/stalemate_departure_the_first_coming#w2984
+- **Citadel** ×3 (lines 139, 181, 193) [capitalised mid-sentence]: L139, the_reckoning/stalemate_departure_the_first_coming#w2985, the_reckoning/stalemate_departure_the_first_coming#w2985occ2
+- **2 months** ×2 (lines 143, 212): L143, L212
+- **First Coming** ×6 (lines 145, 195, 268, 283, 285, 301) [capitalised mid-sentence]: the_reckoning/stalemate_departure_the_first_coming#w1678occ2, the_reckoning/stalemate_departure_the_first_coming#w1678occ3, the_reckoning/stalemate_departure_the_first_coming#w1678occ4, L283, the_reckoning/stalemate_departure_the_first_coming#w1678occ5, the_reckoning/stalemate_departure_the_first_coming#w1678occ6
+- **occupation summary** ×1 (lines 147): the_reckoning/stalemate_departure_the_first_coming#w3203occ3
+- **Infrastructure Achievement** ×1 (lines 149): the_reckoning/stalemate_departure_the_first_coming#w2804
+- **Resource Expenditure** ×1 (lines 151): the_reckoning/stalemate_departure_the_first_coming#w4258
+- **infrastructure** ×5 (lines 151, 177, 179, 232, 289): the_reckoning/stalemate_departure_the_first_coming#w59, the_reckoning/stalemate_departure_the_first_coming#w59occ2, the_reckoning/stalemate_departure_the_first_coming#w59occ3, the_reckoning/stalemate_departure_the_first_coming#w59occ4, the_reckoning/stalemate_departure_the_first_coming#w59occ5
+- **Indigenous Status** ×1 (lines 153): the_reckoning/stalemate_departure_the_first_coming#w3005occ2
+- **fragmentation** ×3 (lines 153, 163, 301): the_reckoning/stalemate_departure_the_first_coming#w4114, the_reckoning/stalemate_departure_the_first_coming#w4114occ2, the_reckoning/stalemate_departure_the_first_coming#w4114occ3
+- **Garrison Deployment** ×1 (lines 155): the_reckoning/stalemate_departure_the_first_coming#w4267
+- **establishment** ×2 (lines 157, 214): the_reckoning/stalemate_departure_the_first_coming#w3078, the_reckoning/stalemate_departure_the_first_coming#w3078occ2
+- **Departure authorization** ×1 (lines 159): the_reckoning/stalemate_departure_the_first_coming#w4272
+- **indigenous biological management** ×1 (lines 161): the_reckoning/stalemate_departure_the_first_coming#w3065occ9
+- **observation aperture** ×1 (lines 165): the_reckoning/stalemate_departure_the_first_coming#w137
+- **small blue world** ×2 (lines 165, 193): the_reckoning/stalemate_departure_the_first_coming#w1634occ2, the_reckoning/stalemate_departure_the_first_coming#w1634occ3
+- **understand** ×3 (lines 169, 224, 244): the_reckoning/stalemate_departure_the_first_coming#w737, the_reckoning/stalemate_departure_the_first_coming#w737occ2, the_reckoning/stalemate_departure_the_first_coming#w737occ3
+- **unified resistance** ×3 (lines 171, 258, 299): the_reckoning/stalemate_departure_the_first_coming#w870occ2, the_reckoning/stalemate_departure_the_first_coming#w870occ3, the_reckoning/stalemate_departure_the_first_coming#w870occ5
+- **psychological weapons** ×2 (lines 177, 228): the_reckoning/stalemate_departure_the_first_coming#w3809occ5, the_reckoning/stalemate_departure_the_first_coming#w3809occ6
+- **presence** ×2 (lines 177, 224): the_reckoning/stalemate_departure_the_first_coming#w863, the_reckoning/stalemate_departure_the_first_coming#w863occ2
+- **Slaves** ×1 (lines 179) [variant of slaves]: the_reckoning/stalemate_departure_the_first_coming#w4298
+- **vessels** ×2 (lines 181, 220): the_reckoning/stalemate_departure_the_first_coming#w2948, the_reckoning/stalemate_departure_the_first_coming#w2948occ2
+- **geological time** ×2 (lines 187, 301): the_reckoning/stalemate_departure_the_first_coming#w475, the_reckoning/stalemate_departure_the_first_coming#w475occ3
+- **Belief** ×1 (lines 187): the_reckoning/stalemate_departure_the_first_coming#w4308
+- **victory** ×3 (lines 187, 199, 244): the_reckoning/stalemate_departure_the_first_coming#w4309, the_reckoning/stalemate_departure_the_first_coming#w4309occ2, the_reckoning/stalemate_departure_the_first_coming#w4309occ3
+- **Nephilim forces** ×1 (lines 191): the_reckoning/stalemate_departure_the_first_coming#w3771occ3
+- **orbital escape velocity** ×1 (lines 193): the_reckoning/stalemate_departure_the_first_coming#w2977occ4
+- **black** ×1 (lines 193): the_reckoning/stalemate_departure_the_first_coming#w2923
+- **light** ×1 (lines 193): the_reckoning/stalemate_departure_the_first_coming#w1136
+- **The First Coming** ×2 (lines 195, 268): the_reckoning/stalemate_departure_the_first_coming#w10occ23, the_reckoning/stalemate_departure_the_first_coming#w10occ39
+- **begun** ×2 (lines 197, 270): the_reckoning/stalemate_departure_the_first_coming#w434, the_reckoning/stalemate_departure_the_first_coming#w434occ2
+- **cosmic conquest** ×1 (lines 199): the_reckoning/stalemate_departure_the_first_coming#w58
+- **execution** ×1 (lines 199): the_reckoning/stalemate_departure_the_first_coming#w2477
+- **Year 100** ×1 (lines 203) [variant of year 100]: the_reckoning/stalemate_departure_the_first_coming#w2972occ4
+- **Month 1** ×1 (lines 203) [capitalised mid-sentence, variant of month 1]: the_reckoning/stalemate_departure_the_first_coming#w2974occ4
+- **Day 1** ×1 (lines 203) [capitalised mid-sentence, variant of day 1]: the_reckoning/stalemate_departure_the_first_coming#w1841occ4
+- **scene 009.4** ×2 (lines 205, 283): L205, L283
+- **morning after departure** ×2 (lines 205, 283): L205, L283
+- **year 100** ×2 (lines 209, 280) [variant of Year 100]: L209, L280
+- **month 1** ×1 (lines 209) [variant of Month 1]: L209
+- **day 1** ×1 (lines 209) [variant of Day 1]: L209
+- **Reptilian garrison** ×1 (lines 210): L210
+- **Anunnaki fleet** ×1 (lines 211): L211
+- **three-thousand-cycle occupation** ×1 (lines 211): L211
+- **building** ×3 (lines 211, 234, 236): L211, the_reckoning/stalemate_departure_the_first_coming#w899, the_reckoning/stalemate_departure_the_first_coming#w899occ2
+- **27 days** ×1 (lines 212): L212
+- **morning after the Anunnaki departure** ×1 (lines 214): the_reckoning/stalemate_departure_the_first_coming#w1671
+- **three-thousand-cycle proxy occupation** ×1 (lines 214): the_reckoning/stalemate_departure_the_first_coming#w696occ5
+- **secret resistance alliance** ×1 (lines 214): the_reckoning/stalemate_departure_the_first_coming#w4196occ2
+- **mountain caves** ×1 (lines 216): the_reckoning/stalemate_departure_the_first_coming#w717
+- **dawn** ×1 (lines 216): the_reckoning/stalemate_departure_the_first_coming#w1674
+- **absence** ×1 (lines 216): the_reckoning/stalemate_departure_the_first_coming#w1703
+- **patient predators** ×1 (lines 220): the_reckoning/stalemate_departure_the_first_coming#w145occ2
+- **consciousness-pressure** ×1 (lines 220): the_reckoning/stalemate_departure_the_first_coming#w30occ14
+- **oppressed** ×1 (lines 220): the_reckoning/stalemate_departure_the_first_coming#w4323
+- **The Needle** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w10occ29
+- **crystalline wrongness** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w36occ3
+- **sacred ground** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w2875
+- **Reptilian guards** ×2 (lines 222, 266): the_reckoning/stalemate_departure_the_first_coming#w3095occ9, the_reckoning/stalemate_departure_the_first_coming#w3095occ10
+- **minimal perimeter positions** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w3051occ5
+- **Igigi workers** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w3093occ11
+- **bioluminescent patterns** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w1720
+- **uncertainty** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w1101
+- **freedom** ×2 (lines 222, 228): the_reckoning/stalemate_departure_the_first_coming#w3413, the_reckoning/stalemate_departure_the_first_coming#w3413occ2
+- **Anunnaki oversight** ×1 (lines 222): the_reckoning/stalemate_departure_the_first_coming#w2976occ16
+- **elongated form** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w3237
+- **context** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w1108
+- **warrior** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w4326
+- **slave** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w3274
+- **invader** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w4327
+- **conscious entity** ×1 (lines 224): the_reckoning/stalemate_departure_the_first_coming#w2317
+- **left us** ×1 (lines 226): the_reckoning/stalemate_departure_the_first_coming#w1064occ4
+- **warning** ×1 (lines 226): the_reckoning/stalemate_departure_the_first_coming#w1410
+- **instruction** ×1 (lines 226): the_reckoning/stalemate_departure_the_first_coming#w1933
+- **basic maintenance protocols** ×1 (lines 226): the_reckoning/stalemate_departure_the_first_coming#w1185occ4
+- **free** ×1 (lines 228) [variant of Free]: the_reckoning/stalemate_departure_the_first_coming#w3903
+- **slavery** ×1 (lines 228): the_reckoning/stalemate_departure_the_first_coming#w3331
+- **collective identity** ×1 (lines 228): the_reckoning/stalemate_departure_the_first_coming#w405
+- **Free** ×3 (lines 232) [variant of free]: the_reckoning/stalemate_departure_the_first_coming#w4332, the_reckoning/stalemate_departure_the_first_coming#w4332occ2, the_reckoning/stalemate_departure_the_first_coming#w4332occ3
+- **breed** ×1 (lines 232): the_reckoning/stalemate_departure_the_first_coming#w4335
+- **optimal population formulas** ×1 (lines 232): the_reckoning/stalemate_departure_the_first_coming#w749occ3
+- **exist** ×2 (lines 232, 238): the_reckoning/stalemate_departure_the_first_coming#w660, the_reckoning/stalemate_departure_the_first_coming#w660occ2
+- **hate** ×3 (lines 232, 234, 238): the_reckoning/stalemate_departure_the_first_coming#w4339, the_reckoning/stalemate_departure_the_first_coming#w4339occ2, the_reckoning/stalemate_departure_the_first_coming#w4339occ3
+- **what we helped create** ×1 (lines 232): the_reckoning/stalemate_departure_the_first_coming#w205occ16
+- **what we did** ×1 (lines 234): the_reckoning/stalemate_departure_the_first_coming#w205occ17
+- **monuments** ×2 (lines 234, 266): the_reckoning/stalemate_departure_the_first_coming#w2299, the_reckoning/stalemate_departure_the_first_coming#w2299occ2
+- **oppression** ×1 (lines 234): the_reckoning/stalemate_departure_the_first_coming#w3676
+- **ourselves** ×2 (lines 234, 242): the_reckoning/stalemate_departure_the_first_coming#w723, the_reckoning/stalemate_departure_the_first_coming#w723occ2
+- **excuse** ×1 (lines 236): the_reckoning/stalemate_departure_the_first_coming#w4340
+- **perpetrators** ×1 (lines 236): the_reckoning/stalemate_departure_the_first_coming#w4341
+- **constrained** ×2 (lines 236): the_reckoning/stalemate_departure_the_first_coming#w4343, the_reckoning/stalemate_departure_the_first_coming#w4343occ2
+- **defined** ×1 (lines 236): the_reckoning/stalemate_departure_the_first_coming#w4344
+- **what constrained them** ×1 (lines 236): the_reckoning/stalemate_departure_the_first_coming#w205occ18
+- **grieve** ×1 (lines 238): the_reckoning/stalemate_departure_the_first_coming#w4345
+- **what you were forced to build** ×1 (lines 238): the_reckoning/stalemate_departure_the_first_coming#w205occ20
+- **people** ×4 (lines 238, 248, 250): the_reckoning/stalemate_departure_the_first_coming#w3259, the_reckoning/stalemate_departure_the_first_coming#w3259occ2, the_reckoning/stalemate_departure_the_first_coming#w3259occ3, the_reckoning/stalemate_departure_the_first_coming#w3259occ4
+- **tensions** ×1 (lines 238): the_reckoning/stalemate_departure_the_first_coming#w3954
+- **suspicions** ×2 (lines 238, 250): the_reckoning/stalemate_departure_the_first_coming#w4346, the_reckoning/stalemate_departure_the_first_coming#w4346occ2
+- **organic** ×1 (lines 238): the_reckoning/stalemate_departure_the_first_coming#w1036
+- **implanted poison** ×1 (lines 238): the_reckoning/stalemate_departure_the_first_coming#w4041occ2
+- **bioluminescence** ×1 (lines 240): the_reckoning/stalemate_departure_the_first_coming#w1655
+- **dimmed** ×1 (lines 240): the_reckoning/stalemate_departure_the_first_coming#w1822
+- **recognition** ×1 (lines 240): the_reckoning/stalemate_departure_the_first_coming#w89
+- **guilt** ×1 (lines 240): the_reckoning/stalemate_departure_the_first_coming#w3719
+- **language** ×1 (lines 240): the_reckoning/stalemate_departure_the_first_coming#w645
+- **morning sun** ×1 (lines 244): the_reckoning/stalemate_departure_the_first_coming#w1671occ2
+- **sun** ×2 (lines 244, 266): the_reckoning/stalemate_departure_the_first_coming#w797, the_reckoning/stalemate_departure_the_first_coming#w797occ2
+- **crystalline surface** ×1 (lines 244): the_reckoning/stalemate_departure_the_first_coming#w36occ4
+- **colors** ×1 (lines 244): the_reckoning/stalemate_departure_the_first_coming#w1382
+- **beautiful** ×1 (lines 244): the_reckoning/stalemate_departure_the_first_coming#w1056
+- **confusion** ×1 (lines 246): the_reckoning/stalemate_departure_the_first_coming#w1489
+- **consciousness-channels** ×1 (lines 246): the_reckoning/stalemate_departure_the_first_coming#w30occ17
+- **issued** ×1 (lines 246): the_reckoning/stalemate_departure_the_first_coming#w4353
+- **designed** ×3 (lines 246, 248, 260): the_reckoning/stalemate_departure_the_first_coming#w754, the_reckoning/stalemate_departure_the_first_coming#w754occ2, the_reckoning/stalemate_departure_the_first_coming#w754occ3
+- **lifetimes** ×2 (lines 250, 252): the_reckoning/stalemate_departure_the_first_coming#w4359, the_reckoning/stalemate_departure_the_first_coming#w4359occ2
+- **friendship** ×2 (lines 260, 293): the_reckoning/stalemate_departure_the_first_coming#w4377, the_reckoning/stalemate_departure_the_first_coming#w4377occ2
+- **wreckage** ×2 (lines 260, 293): the_reckoning/stalemate_departure_the_first_coming#w2529, the_reckoning/stalemate_departure_the_first_coming#w2529occ2
+- **calculation** ×1 (lines 262): the_reckoning/stalemate_departure_the_first_coming#w3464
+- **relationship** ×1 (lines 270): the_reckoning/stalemate_departure_the_first_coming#w884
+- **Three Millennia Hence** ×1 (lines 274): the_reckoning/stalemate_departure_the_first_coming#w142occ3
+- **scene 009.5** ×1 (lines 276): L276
+- **epilogue: the deep archives of ironspire** ×1 (lines 276): L276
+- **location: Deep places beneath Ironspire** ×1 (lines 279): L279
+- **Ironspire** ×4 (lines 279, 282, 285, 287) [capitalised mid-sentence]: L279, L282, the_reckoning/stalemate_departure_the_first_coming#w2635, the_reckoning/stalemate_departure_the_first_coming#w2635occ2
+- **time: three millennia after year 100** ×1 (lines 280): L280
+- **participants: Nephoretti scholars (historical framing), future heroes** ×1 (lines 281): L281
+- **heroes** ×2 (lines 281, 301): L281, the_reckoning/stalemate_departure_the_first_coming#w4406
+- **focus: Epilogue framing explaining how Nephoretti scholars in Ironspire preserved the historical truth of the Sundering, Igigi secret alliance, and setting up the Second Coming (Nephilim summoning) and Fifth Coming future.** ×1 (lines 282): L282
+- **Fifth Coming** ×2 (lines 282, 301) [capitalised mid-sentence]: L282, the_reckoning/stalemate_departure_the_first_coming#w4405
+- **continuity: Approximately 3,000 years after the morning after departure in scene 009.4; concludes the First Coming arc in chapter 009 and bridges into chapter 010** ×1 (lines 283): L283
+- **presentation: cutscene** ×1 (lines 284): the_reckoning/stalemate_departure_the_first_coming#w2463occ5
+- **cutscene purpose: Historical epilogue framing the legacy of the First Coming, the preservation of truth in Ironspire, and future Comings** ×1 (lines 285): the_reckoning/stalemate_departure_the_first_coming#w2827occ10
+- **deep places** ×2 (lines 287, 293): the_reckoning/stalemate_departure_the_first_coming#w494occ2, the_reckoning/stalemate_departure_the_first_coming#w494occ3
+- **ancient records** ×1 (lines 287): the_reckoning/stalemate_departure_the_first_coming#w821occ4
+- **records** ×2 (lines 287, 293): the_reckoning/stalemate_departure_the_first_coming#w4391, the_reckoning/stalemate_departure_the_first_coming#w4391occ2
+- **tribes** ×2 (lines 289, 301): the_reckoning/stalemate_departure_the_first_coming#w4393, the_reckoning/stalemate_departure_the_first_coming#w4393occ2
+- **generations** ×1 (lines 291): the_reckoning/stalemate_departure_the_first_coming#w2701
+- **chronicles** ×1 (lines 293): the_reckoning/stalemate_departure_the_first_coming#w4396
+- **oral histories** ×1 (lines 293): the_reckoning/stalemate_departure_the_first_coming#w4398
+- **memories** ×1 (lines 293): the_reckoning/stalemate_departure_the_first_coming#w542
+- **desperation** ×1 (lines 297): the_reckoning/stalemate_departure_the_first_coming#w4403
+- **barely-sustained cooperation** ×1 (lines 297): the_reckoning/stalemate_departure_the_first_coming#w1249occ2
+- **Anunnaki promises** ×1 (lines 299): the_reckoning/stalemate_departure_the_first_coming#w2976occ20
+- **reunite tribes** ×1 (lines 301): the_reckoning/stalemate_departure_the_first_coming#w4407
+- **cultural identity** ×1 (lines 301): the_reckoning/stalemate_departure_the_first_coming#w3982occ2
+- **rebuild trust** ×1 (lines 301): the_reckoning/stalemate_departure_the_first_coming#w2959
+- **calcified** ×1 (lines 301): the_reckoning/stalemate_departure_the_first_coming#w4408
+- **chapter 009-stalemate departure the first coming** ×1 (lines 309): the_reckoning/stalemate_departure_the_first_coming#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L55: Second Coming
+- L59: Anunnaki
+- L63: 
+- L82: Needle
+- L88: Needle
+- L92: programmed lies
+- L96: golden ones
+- L98: golden ones
+- L100: golden ones
+- L102: golden ones
+- L104: Garden
+- L108: Nephoretti
+- L114: programmed lies
+- L118: Anunn,aki programming
+- L124: Sundering
+- L132: 
+- L193: conquest
+- L226: abandonment
+- L230: free
+- L230: maintain
+- L230: infrastructure
+- L230: breed
+- L230: optimal population formulas
+- L230: exist
+- L230: permanent garrison
+- L230: world
+- L230: suffering
+- L230: structures
+- L230: beings
+- L230: hate
+- L230: what we helped create
+- L234: Torhh
+- L238: existed before
+- L242: Queen
+- L242: programmed
+- L242: Pazuzu
+- L242: thoughts
+- L242: observations
+- L242: emotional weight
+- L242: generate
+- L244: Torhh
+- L244: Pazuzu
+- L246: peace
+- L246: victory
+- L248: recognition
+- L256: lifetimes
+- L258: lifetimes
+- L264: calculation
+- L289: unity
+- L293: Ironspire
+- L303: possibility
+- L303: mathematics
+- L305: Anunnaki's perfect mathematics

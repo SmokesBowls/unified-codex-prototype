@@ -1,0 +1,940 @@
+---
+chapter_number: '060'
+chapter: blood_and_legacy/echoes_of_the_cradle
+index_kind: objects
+source: book_11_blood_and_legacy/060_echoes_of_the_cradle.md
+source_sha256: 6c28a7613d2eab117c512900ec65fe251c690edb49f92585ee59123c2b934d26
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/echoes_of_the_cradle
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The morning sun** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w10
+- **morning** ×20 (lines 4, 8, 14, 16, 26, 30, 34, 38, 48, 52, 64, 80, 100, 164, 198, 200, 204, 210, 218, 282) [?]: blood_and_legacy/echoes_of_the_cradle#w1671, blood_and_legacy/echoes_of_the_cradle#w1671occ3, blood_and_legacy/echoes_of_the_cradle#w1671occ4, blood_and_legacy/echoes_of_the_cradle#w1671occ5, blood_and_legacy/echoes_of_the_cradle#w1671occ7, blood_and_legacy/echoes_of_the_cradle#w1671occ8 …
+- **sun** ×10 (lines 4, 14, 70, 218, 266, 270, 272, 276, 290): blood_and_legacy/echoes_of_the_cradle#w797, blood_and_legacy/echoes_of_the_cradle#w797occ2, blood_and_legacy/echoes_of_the_cradle#w797occ3, blood_and_legacy/echoes_of_the_cradle#w797occ4, blood_and_legacy/echoes_of_the_cradle#w797occ5, blood_and_legacy/echoes_of_the_cradle#w797occ6 …
+- **Sundrift Valley** ×1 (lines 4) [capitalised mid-sentence, ?]: blood_and_legacy/echoes_of_the_cradle#w11361
+- **in** ×154 (lines 4, 6, 8, 10, 12, 14, 16, 22, 24, 26, 28, 32, 34, 36, 38, 40, 42, 46, 50, 52, 54, 56, 64, 74, 76, 80, 86, 88, 94, 96, 98, 104, 106, 108, 110, 116, 118, 120, 124, 126, 132, 134, 138, 142, 144, 148, 152, 154, 156, 158, 166, 172, 178, 180, 186, 192, 196, 198, 204, 208, 210, 218, 222, 226, 228, 234, 236, 238, 240, 244, 246, 250, 254, 256, 260, 262, 266, 270, 272, 274, 282, 288, 290, 292, 294, 300, 302): blood_and_legacy/echoes_of_the_cradle#w19, blood_and_legacy/echoes_of_the_cradle#w19occ2, blood_and_legacy/echoes_of_the_cradle#w19occ3, blood_and_legacy/echoes_of_the_cradle#w19occ4, blood_and_legacy/echoes_of_the_cradle#w19occ5, blood_and_legacy/echoes_of_the_cradle#w19occ6 …
+- **shades of gold and amber** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w1615
+- **of** ×345 (lines 4, 6, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 64, 66, 68, 70, 76, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 116, 120, 122, 124, 126, 128, 130, 132, 134, 138, 140, 142, 144, 146, 148, 152, 154, 156, 158, 162, 164, 166, 168, 172, 178, 180, 182, 186, 190, 192, 194, 196, 198, 200, 202, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 254, 256, 260, 262, 264, 270, 272, 274, 276, 282, 284, 286, 288, 290, 292, 294, 296, 298, 300, 302, 304, 306): blood_and_legacy/echoes_of_the_cradle#w38occ2, blood_and_legacy/echoes_of_the_cradle#w38occ3, blood_and_legacy/echoes_of_the_cradle#w38occ4, blood_and_legacy/echoes_of_the_cradle#w38occ5, blood_and_legacy/echoes_of_the_cradle#w38occ6, blood_and_legacy/echoes_of_the_cradle#w38occ7 …
+- **gold** ×3 (lines 4, 32, 148): blood_and_legacy/echoes_of_the_cradle#w7454, blood_and_legacy/echoes_of_the_cradle#w7454occ2, blood_and_legacy/echoes_of_the_cradle#w7454occ3
+- **and** ×223 (lines 4, 6, 10, 12, 14, 16, 18, 22, 24, 32, 34, 38, 40, 42, 44, 46, 48, 50, 52, 56, 58, 60, 64, 68, 70, 74, 80, 82, 86, 88, 90, 92, 96, 98, 100, 102, 106, 108, 110, 114, 118, 120, 122, 124, 130, 132, 134, 136, 142, 144, 148, 150, 154, 156, 158, 160, 162, 164, 166, 172, 184, 186, 190, 192, 194, 196, 198, 200, 202, 204, 206, 208, 210, 212, 214, 216, 218, 220, 224, 228, 230, 232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 256, 258, 260, 262, 264, 266, 270, 276, 282, 286, 288, 290, 292, 294, 296, 298, 300, 302, 304): blood_and_legacy/echoes_of_the_cradle#w24, blood_and_legacy/echoes_of_the_cradle#w24occ2, blood_and_legacy/echoes_of_the_cradle#w24occ3, blood_and_legacy/echoes_of_the_cradle#w24occ4, blood_and_legacy/echoes_of_the_cradle#w24occ5, blood_and_legacy/echoes_of_the_cradle#w24occ6 …
+- **light** ×16 (lines 4, 12, 16, 20, 52, 70, 88, 112, 124, 148, 200, 264, 270, 290) [?, variant of Light]: blood_and_legacy/echoes_of_the_cradle#w1136, blood_and_legacy/echoes_of_the_cradle#w1136occ2, blood_and_legacy/echoes_of_the_cradle#w1136occ3, blood_and_legacy/echoes_of_the_cradle#w1136occ4, blood_and_legacy/echoes_of_the_cradle#w1136occ5, blood_and_legacy/echoes_of_the_cradle#w1136occ6 …
+- **like** ×35 (lines 4, 6, 10, 24, 32, 36, 50, 70, 88, 92, 96, 112, 118, 154, 158, 182, 194, 198, 230, 246, 248, 270, 272, 290, 298): blood_and_legacy/echoes_of_the_cradle#w32, blood_and_legacy/echoes_of_the_cradle#w32occ2, blood_and_legacy/echoes_of_the_cradle#w32occ3, blood_and_legacy/echoes_of_the_cradle#w32occ4, blood_and_legacy/echoes_of_the_cradle#w32occ5, blood_and_legacy/echoes_of_the_cradle#w32occ6 …
+- **honey** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w13294
+- **across** ×14 (lines 4, 8, 34, 70, 114, 154, 224, 230, 270, 274, 290, 294, 300): blood_and_legacy/echoes_of_the_cradle#w84, blood_and_legacy/echoes_of_the_cradle#w84occ2, blood_and_legacy/echoes_of_the_cradle#w84occ3, blood_and_legacy/echoes_of_the_cradle#w84occ4, blood_and_legacy/echoes_of_the_cradle#w84occ5, blood_and_legacy/echoes_of_the_cradle#w84occ6 …
+- **the** ×559 (lines 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 70, 74, 76, 78, 80, 82, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 110, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 154, 156, 158, 160, 162, 164, 166, 168, 170, 172, 176, 178, 180, 186, 188, 190, 192, 194, 196, 198, 200, 202, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 254, 256, 258, 260, 262, 264, 266, 270, 272, 274, 276, 278, 282, 284, 286, 288, 290, 292, 294, 296, 298, 300, 302, 304, 306) [variant of The]: blood_and_legacy/echoes_of_the_cradle#w20occ2, blood_and_legacy/echoes_of_the_cradle#w20occ3, blood_and_legacy/echoes_of_the_cradle#w20occ4, blood_and_legacy/echoes_of_the_cradle#w20occ5, blood_and_legacy/echoes_of_the_cradle#w20occ6, blood_and_legacy/echoes_of_the_cradle#w20occ7 …
+- **endless fields of grain** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w5681
+- **fields** ×3 (lines 4, 22, 52) [?]: blood_and_legacy/echoes_of_the_cradle#w3303, blood_and_legacy/echoes_of_the_cradle#w3303occ2, blood_and_legacy/echoes_of_the_cradle#w3303occ3
+- **grain** ×11 (lines 4, 6, 12, 14, 20, 26, 32, 34, 52, 58, 96) [?]: blood_and_legacy/echoes_of_the_cradle#w1337, blood_and_legacy/echoes_of_the_cradle#w1337occ2, blood_and_legacy/echoes_of_the_cradle#w1337occ3, blood_and_legacy/echoes_of_the_cradle#w1337occ4, blood_and_legacy/echoes_of_the_cradle#w1337occ5, blood_and_legacy/echoes_of_the_cradle#w1337occ6 …
+- **that** ×248 (lines 4, 10, 12, 14, 16, 18, 20, 22, 24, 26, 30, 34, 38, 40, 42, 44, 46, 48, 50, 52, 56, 58, 60, 62, 64, 66, 70, 74, 76, 80, 82, 86, 88, 90, 92, 94, 98, 100, 104, 106, 108, 110, 114, 116, 118, 120, 124, 126, 128, 130, 132, 134, 138, 142, 144, 146, 148, 152, 156, 158, 160, 162, 164, 166, 168, 172, 178, 186, 190, 192, 194, 196, 198, 200, 202, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 226, 228, 230, 232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 256, 258, 260, 262, 264, 270, 274, 282, 284, 288, 294, 296, 298, 300, 302) [variant of That]: blood_and_legacy/echoes_of_the_cradle#w60, blood_and_legacy/echoes_of_the_cradle#w60occ2, blood_and_legacy/echoes_of_the_cradle#w60occ3, blood_and_legacy/echoes_of_the_cradle#w60occ4, blood_and_legacy/echoes_of_the_cradle#w60occ5, blood_and_legacy/echoes_of_the_cradle#w60occ6 …
+- **from** ×68 (lines 4, 6, 16, 20, 22, 30, 34, 46, 52, 58, 62, 76, 78, 80, 86, 90, 94, 96, 98, 100, 106, 118, 126, 130, 132, 138, 142, 144, 146, 148, 154, 162, 164, 172, 184, 192, 200, 202, 206, 214, 218, 224, 226, 228, 230, 238, 242, 248, 250, 258, 264, 272, 296, 300) [variant of From]: blood_and_legacy/echoes_of_the_cradle#w63, blood_and_legacy/echoes_of_the_cradle#w63occ2, blood_and_legacy/echoes_of_the_cradle#w63occ3, blood_and_legacy/echoes_of_the_cradle#w63occ4, blood_and_legacy/echoes_of_the_cradle#w63occ5, blood_and_legacy/echoes_of_the_cradle#w63occ6 …
+- **ancient stone foundations** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w821
+- **foundations** ×4 (lines 4, 86, 102, 294): blood_and_legacy/echoes_of_the_cradle#w2611, blood_and_legacy/echoes_of_the_cradle#w2611occ2, blood_and_legacy/echoes_of_the_cradle#w2611occ3, blood_and_legacy/echoes_of_the_cradle#w2611occ4
+- **village** ×24 (lines 4, 36, 38, 42, 46, 50, 78, 82, 94, 114, 128, 142, 148, 154, 162, 168, 172, 176, 180, 198, 214, 236, 240) [?]: blood_and_legacy/echoes_of_the_cradle#w17149, blood_and_legacy/echoes_of_the_cradle#w17149occ2, blood_and_legacy/echoes_of_the_cradle#w17149occ3, blood_and_legacy/echoes_of_the_cradle#w17149occ4, blood_and_legacy/echoes_of_the_cradle#w17149occ5, blood_and_legacy/echoes_of_the_cradle#w17149occ6 …
+- **to** ×252 (lines 4, 8, 12, 14, 16, 20, 22, 24, 28, 30, 34, 38, 40, 42, 44, 48, 50, 52, 54, 56, 58, 62, 64, 68, 70, 74, 76, 80, 82, 86, 90, 92, 96, 98, 106, 108, 110, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142, 146, 148, 150, 152, 154, 156, 158, 160, 162, 164, 166, 170, 176, 178, 180, 182, 184, 186, 188, 190, 192, 194, 196, 198, 200, 202, 204, 206, 208, 210, 212, 214, 216, 218, 220, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 254, 256, 258, 260, 262, 266, 270, 274, 278, 280, 282, 284, 286, 288, 290, 292, 294, 296, 302): blood_and_legacy/echoes_of_the_cradle#w71, blood_and_legacy/echoes_of_the_cradle#w71occ2, blood_and_legacy/echoes_of_the_cradle#w71occ3, blood_and_legacy/echoes_of_the_cradle#w71occ4, blood_and_legacy/echoes_of_the_cradle#w71occ5, blood_and_legacy/echoes_of_the_cradle#w71occ6 …
+- **mysterious, pulsing spire** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w11364
+- **spire** ×2 (lines 4, 148): blood_and_legacy/echoes_of_the_cradle#w4655, blood_and_legacy/echoes_of_the_cradle#w4655occ2
+- **northern horizon** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w958
+- **The Star Needle** ×1 (lines 4) [?, variant of the Star Needle]: blood_and_legacy/echoes_of_the_cradle#w10occ2
+- **Star** ×6 (lines 4, 32, 42, 82, 148, 212) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w6579, blood_and_legacy/echoes_of_the_cradle#w6579occ3, blood_and_legacy/echoes_of_the_cradle#w6579occ4, blood_and_legacy/echoes_of_the_cradle#w6579occ7, blood_and_legacy/echoes_of_the_cradle#w6579occ11, blood_and_legacy/echoes_of_the_cradle#w6579occ13
+- **as** ×88 (lines 4, 6, 10, 16, 18, 20, 24, 26, 28, 30, 32, 42, 46, 48, 50, 52, 56, 58, 64, 68, 74, 76, 80, 90, 92, 94, 96, 106, 110, 112, 116, 120, 122, 124, 128, 134, 146, 148, 154, 158, 172, 182, 192, 196, 200, 208, 210, 226, 232, 236, 238, 244, 254, 266, 274, 286, 288) [variant of As]: blood_and_legacy/echoes_of_the_cradle#w52, blood_and_legacy/echoes_of_the_cradle#w52occ2, blood_and_legacy/echoes_of_the_cradle#w52occ3, blood_and_legacy/echoes_of_the_cradle#w52occ4, blood_and_legacy/echoes_of_the_cradle#w52occ5, blood_and_legacy/echoes_of_the_cradle#w52occ6 …
+- **it** ×67 (lines 4, 8, 14, 16, 24, 28, 30, 32, 40, 50, 56, 58, 60, 64, 70, 72, 80, 96, 100, 106, 114, 116, 128, 134, 146, 148, 172, 178, 194, 202, 218, 228, 234, 236, 238, 240, 242, 246, 248, 250, 252, 254, 256, 272, 274, 276, 278, 282, 286, 288, 290, 298, 302) [variant of It]: blood_and_legacy/echoes_of_the_cradle#w281, blood_and_legacy/echoes_of_the_cradle#w281occ2, blood_and_legacy/echoes_of_the_cradle#w281occ3, blood_and_legacy/echoes_of_the_cradle#w281occ4, blood_and_legacy/echoes_of_the_cradle#w281occ5, blood_and_legacy/echoes_of_the_cradle#w281occ6 …
+- **had** ×120 (lines 4, 6, 8, 10, 12, 14, 22, 24, 30, 32, 38, 40, 42, 46, 48, 50, 52, 56, 64, 70, 74, 92, 94, 98, 100, 102, 104, 106, 108, 118, 120, 124, 126, 134, 138, 140, 142, 144, 146, 148, 150, 160, 162, 164, 166, 168, 172, 178, 182, 184, 190, 196, 200, 202, 208, 210, 212, 216, 218, 220, 224, 226, 230, 232, 244, 246, 250, 256, 260, 264, 278, 282, 286, 288, 294, 296, 298, 300, 304): blood_and_legacy/echoes_of_the_cradle#w98, blood_and_legacy/echoes_of_the_cradle#w98occ2, blood_and_legacy/echoes_of_the_cradle#w98occ3, blood_and_legacy/echoes_of_the_cradle#w98occ4, blood_and_legacy/echoes_of_the_cradle#w98occ5, blood_and_legacy/echoes_of_the_cradle#w98occ6 …
+- **been** ×32 (lines 4, 12, 22, 28, 32, 42, 64, 70, 74, 82, 92, 104, 148, 162, 182, 204, 210, 212, 220, 222, 230, 234, 256, 260, 264, 266, 276, 278, 282, 298, 300): blood_and_legacy/echoes_of_the_cradle#w244, blood_and_legacy/echoes_of_the_cradle#w244occ2, blood_and_legacy/echoes_of_the_cradle#w244occ3, blood_and_legacy/echoes_of_the_cradle#w244occ4, blood_and_legacy/echoes_of_the_cradle#w244occ5, blood_and_legacy/echoes_of_the_cradle#w244occ6 …
+- **for** ×59 (lines 4, 10, 16, 28, 34, 38, 40, 42, 46, 48, 50, 52, 54, 60, 66, 74, 88, 96, 98, 102, 110, 126, 148, 156, 164, 166, 168, 172, 184, 194, 196, 200, 202, 204, 212, 214, 218, 224, 238, 240, 256, 262, 276, 286, 292, 294) [variant of For]: blood_and_legacy/echoes_of_the_cradle#w324, blood_and_legacy/echoes_of_the_cradle#w324occ2, blood_and_legacy/echoes_of_the_cradle#w324occ3, blood_and_legacy/echoes_of_the_cradle#w324occ4, blood_and_legacy/echoes_of_the_cradle#w324occ5, blood_and_legacy/echoes_of_the_cradle#w324occ6 …
+- **generations beyond memory** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w2701
+- **beyond** ×22 (lines 4, 32, 34, 48, 68, 76, 108, 120, 122, 136, 152, 166, 168, 180, 190, 196, 222, 236, 252, 260): blood_and_legacy/echoes_of_the_cradle#w378, blood_and_legacy/echoes_of_the_cradle#w378occ2, blood_and_legacy/echoes_of_the_cradle#w378occ3, blood_and_legacy/echoes_of_the_cradle#w378occ4, blood_and_legacy/echoes_of_the_cradle#w378occ5, blood_and_legacy/echoes_of_the_cradle#w378occ6 …
+- **rose** ×5 (lines 4, 118, 142, 240, 264): blood_and_legacy/echoes_of_the_cradle#w422, blood_and_legacy/echoes_of_the_cradle#w422occ2, blood_and_legacy/echoes_of_the_cradle#w422occ3, blood_and_legacy/echoes_of_the_cradle#w422occ4, blood_and_legacy/echoes_of_the_cradle#w422occ5
+- **three hundred feet** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w696
+- **feet** ×9 (lines 4, 26, 58, 88, 110, 152, 182, 232, 250): blood_and_legacy/echoes_of_the_cradle#w342, blood_and_legacy/echoes_of_the_cradle#w342occ2, blood_and_legacy/echoes_of_the_cradle#w342occ3, blood_and_legacy/echoes_of_the_cradle#w342occ4, blood_and_legacy/echoes_of_the_cradle#w342occ5, blood_and_legacy/echoes_of_the_cradle#w342occ6 …
+- **into** ×28 (lines 4, 16, 22, 34, 60, 82, 96, 100, 108, 110, 120, 122, 144, 148, 162, 186, 202, 210, 212, 214, 216, 256, 260, 270): blood_and_legacy/echoes_of_the_cradle#w65, blood_and_legacy/echoes_of_the_cradle#w65occ2, blood_and_legacy/echoes_of_the_cradle#w65occ3, blood_and_legacy/echoes_of_the_cradle#w65occ4, blood_and_legacy/echoes_of_the_cradle#w65occ5, blood_and_legacy/echoes_of_the_cradle#w65occ6 …
+- **sky** ×12 (lines 4, 32, 62, 66, 70, 200, 266, 274, 276, 278, 290, 292) [?]: blood_and_legacy/echoes_of_the_cradle#w445, blood_and_legacy/echoes_of_the_cradle#w445occ2, blood_and_legacy/echoes_of_the_cradle#w445occ3, blood_and_legacy/echoes_of_the_cradle#w445occ4, blood_and_legacy/echoes_of_the_cradle#w445occ5, blood_and_legacy/echoes_of_the_cradle#w445occ6 …
+- **a** ×149 (lines 4, 6, 10, 12, 14, 16, 20, 24, 26, 28, 32, 34, 38, 40, 46, 48, 50, 56, 58, 60, 64, 68, 70, 74, 76, 80, 92, 94, 96, 100, 106, 108, 110, 112, 114, 120, 122, 128, 134, 138, 144, 148, 152, 154, 156, 158, 164, 168, 172, 180, 190, 192, 194, 196, 198, 202, 204, 206, 210, 212, 214, 218, 222, 230, 244, 246, 248, 250, 252, 254, 256, 266, 270, 272, 274, 276, 284, 290, 292, 298, 300, 302): blood_and_legacy/echoes_of_the_cradle#w27, blood_and_legacy/echoes_of_the_cradle#w27occ2, blood_and_legacy/echoes_of_the_cradle#w27occ3, blood_and_legacy/echoes_of_the_cradle#w27occ4, blood_and_legacy/echoes_of_the_cradle#w27occ5, blood_and_legacy/echoes_of_the_cradle#w27occ6 …
+- **crystalline finger** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w36
+- **heavens** ×3 (lines 4, 270, 290) [?]: blood_and_legacy/echoes_of_the_cradle#w2928, blood_and_legacy/echoes_of_the_cradle#w2928occ2, blood_and_legacy/echoes_of_the_cradle#w2928occ3
+- **with** ×95 (lines 4, 6, 12, 14, 18, 20, 22, 24, 26, 32, 38, 42, 46, 48, 52, 56, 58, 68, 74, 76, 88, 90, 94, 104, 106, 108, 120, 124, 128, 130, 134, 136, 138, 142, 144, 148, 152, 158, 162, 164, 166, 168, 178, 180, 182, 190, 192, 194, 198, 200, 204, 206, 210, 216, 220, 232, 234, 240, 246, 248, 250, 254, 258, 264, 274, 296, 300): blood_and_legacy/echoes_of_the_cradle#w88, blood_and_legacy/echoes_of_the_cradle#w88occ2, blood_and_legacy/echoes_of_the_cradle#w88occ3, blood_and_legacy/echoes_of_the_cradle#w88occ4, blood_and_legacy/echoes_of_the_cradle#w88occ5, blood_and_legacy/echoes_of_the_cradle#w88occ6 …
+- **geometric patterns** ×4 (lines 4, 52, 200, 270) [?]: blood_and_legacy/echoes_of_the_cradle#w1175, blood_and_legacy/echoes_of_the_cradle#w1175occ3, blood_and_legacy/echoes_of_the_cradle#w1175occ7, blood_and_legacy/echoes_of_the_cradle#w1175occ8
+- **patterns** ×18 (lines 4, 42, 52, 56, 58, 112, 114, 118, 126, 148, 200, 236, 270, 274): blood_and_legacy/echoes_of_the_cradle#w97, blood_and_legacy/echoes_of_the_cradle#w97occ2, blood_and_legacy/echoes_of_the_cradle#w97occ3, blood_and_legacy/echoes_of_the_cradle#w97occ4, blood_and_legacy/echoes_of_the_cradle#w97occ5, blood_and_legacy/echoes_of_the_cradle#w97occ6 …
+- **shifted** ×4 (lines 4, 122, 148, 278): blood_and_legacy/echoes_of_the_cradle#w1572, blood_and_legacy/echoes_of_the_cradle#w1572occ2, blood_and_legacy/echoes_of_the_cradle#w1572occ3, blood_and_legacy/echoes_of_the_cradle#w1572occ4
+- **early light** ×1 (lines 4) [?]: blood_and_legacy/echoes_of_the_cradle#w2642
+- **writing** ×2 (lines 4, 118) [?]: blood_and_legacy/echoes_of_the_cradle#w7077, blood_and_legacy/echoes_of_the_cradle#w7077occ2
+- **if** ×23 (lines 4, 24, 30, 42, 52, 56, 68, 76, 90, 92, 96, 122, 128, 134, 148, 154, 200, 208, 224, 238, 254, 274): blood_and_legacy/echoes_of_the_cradle#w75, blood_and_legacy/echoes_of_the_cradle#w75occ2, blood_and_legacy/echoes_of_the_cradle#w75occ3, blood_and_legacy/echoes_of_the_cradle#w75occ4, blood_and_legacy/echoes_of_the_cradle#w75occ5, blood_and_legacy/echoes_of_the_cradle#w75occ6 …
+- **one** ×11 (lines 4, 10, 20, 22, 106, 130, 144, 148, 202, 244, 270): blood_and_legacy/echoes_of_the_cradle#w556, blood_and_legacy/echoes_of_the_cradle#w556occ2, blood_and_legacy/echoes_of_the_cradle#w556occ3, blood_and_legacy/echoes_of_the_cradle#w556occ4, blood_and_legacy/echoes_of_the_cradle#w556occ5, blood_and_legacy/echoes_of_the_cradle#w556occ6 …
+- **eyes** ×13 (lines 4, 34, 46, 88, 92, 106, 150, 168, 186, 220, 228, 240, 266) [?]: blood_and_legacy/echoes_of_the_cradle#w1180, blood_and_legacy/echoes_of_the_cradle#w1180occ2, blood_and_legacy/echoes_of_the_cradle#w1180occ3, blood_and_legacy/echoes_of_the_cradle#w1180occ4, blood_and_legacy/echoes_of_the_cradle#w1180occ5, blood_and_legacy/echoes_of_the_cradle#w1180occ6 …
+- **read** ×3 (lines 4, 24, 96) [?]: blood_and_legacy/echoes_of_the_cradle#w149, blood_and_legacy/echoes_of_the_cradle#w149occ2, blood_and_legacy/echoes_of_the_cradle#w149occ3
+- **Tran Valenheart** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w5453
+- **paused** ×7 (lines 6, 28, 148, 180, 224, 238, 240): blood_and_legacy/echoes_of_the_cradle#w2196, blood_and_legacy/echoes_of_the_cradle#w2196occ2, blood_and_legacy/echoes_of_the_cradle#w2196occ3, blood_and_legacy/echoes_of_the_cradle#w2196occ4, blood_and_legacy/echoes_of_the_cradle#w2196occ5, blood_and_legacy/echoes_of_the_cradle#w2196occ6 …
+- **his** ×109 (lines 6, 8, 10, 12, 14, 16, 18, 34, 42, 44, 46, 48, 50, 56, 68, 74, 76, 94, 96, 108, 110, 112, 114, 116, 118, 144, 146, 148, 152, 154, 156, 160, 168, 184, 206, 208, 216, 220, 222, 224, 232, 240, 246, 248, 252, 254, 282): blood_and_legacy/echoes_of_the_cradle#w136, blood_and_legacy/echoes_of_the_cradle#w136occ2, blood_and_legacy/echoes_of_the_cradle#w136occ3, blood_and_legacy/echoes_of_the_cradle#w136occ4, blood_and_legacy/echoes_of_the_cradle#w136occ5, blood_and_legacy/echoes_of_the_cradle#w136occ6 …
+- **morning labor** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w1671occ2
+- **back** ×8 (lines 6, 38, 138, 148, 238, 272, 280, 282): blood_and_legacy/echoes_of_the_cradle#w276, blood_and_legacy/echoes_of_the_cradle#w276occ2, blood_and_legacy/echoes_of_the_cradle#w276occ3, blood_and_legacy/echoes_of_the_cradle#w276occ4, blood_and_legacy/echoes_of_the_cradle#w276occ5, blood_and_legacy/echoes_of_the_cradle#w276occ6 …
+- **weathered hand** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w1396
+- **moment** ×15 (lines 6, 16, 18, 34, 74, 100, 104, 150, 160, 202, 234, 240): blood_and_legacy/echoes_of_the_cradle#w573, blood_and_legacy/echoes_of_the_cradle#w573occ2, blood_and_legacy/echoes_of_the_cradle#w573occ3, blood_and_legacy/echoes_of_the_cradle#w573occ4, blood_and_legacy/echoes_of_the_cradle#w573occ5, blood_and_legacy/echoes_of_the_cradle#w573occ6 …
+- **quiet pride** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w1783
+- **he** ×77 (lines 6, 8, 12, 14, 16, 18, 42, 44, 46, 48, 50, 56, 68, 74, 94, 106, 108, 110, 112, 114, 116, 118, 148, 152, 156, 160, 168, 170, 172, 176, 184, 216, 224, 226, 232, 234, 240, 248, 282): blood_and_legacy/echoes_of_the_cradle#w161, blood_and_legacy/echoes_of_the_cradle#w161occ2, blood_and_legacy/echoes_of_the_cradle#w161occ3, blood_and_legacy/echoes_of_the_cradle#w161occ4, blood_and_legacy/echoes_of_the_cradle#w161occ5, blood_and_legacy/echoes_of_the_cradle#w161occ6 …
+- **golden ocean** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w3008
+- **before** ×20 (lines 6, 18, 26, 30, 32, 42, 64, 68, 70, 138, 148, 208, 226, 236, 258, 272, 298, 300): blood_and_legacy/echoes_of_the_cradle#w326, blood_and_legacy/echoes_of_the_cradle#w326occ2, blood_and_legacy/echoes_of_the_cradle#w326occ3, blood_and_legacy/echoes_of_the_cradle#w326occ4, blood_and_legacy/echoes_of_the_cradle#w326occ5, blood_and_legacy/echoes_of_the_cradle#w326occ6 …
+- **him** ×29 (lines 6, 14, 18, 42, 50, 74, 108, 110, 112, 114, 116, 146, 148, 156, 194, 208, 220, 240, 246, 248, 272, 290): blood_and_legacy/echoes_of_the_cradle#w3149, blood_and_legacy/echoes_of_the_cradle#w3149occ2, blood_and_legacy/echoes_of_the_cradle#w3149occ3, blood_and_legacy/echoes_of_the_cradle#w3149occ4, blood_and_legacy/echoes_of_the_cradle#w3149occ5, blood_and_legacy/echoes_of_the_cradle#w3149occ6 …
+- **twenty-three** ×2 (lines 6, 74) [?]: blood_and_legacy/echoes_of_the_cradle#w465, blood_and_legacy/echoes_of_the_cradle#w465occ3
+- **solid confidence** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w4777
+- **man** ×6 (lines 6, 46, 96, 144, 152, 168) [?]: blood_and_legacy/echoes_of_the_cradle#w10598, blood_and_legacy/echoes_of_the_cradle#w10598occ2, blood_and_legacy/echoes_of_the_cradle#w10598occ3, blood_and_legacy/echoes_of_the_cradle#w10598occ4, blood_and_legacy/echoes_of_the_cradle#w10598occ5, blood_and_legacy/echoes_of_the_cradle#w10598occ6
+- **who** ×36 (lines 6, 14, 24, 46, 52, 64, 96, 106, 144, 146, 148, 150, 160, 162, 164, 172, 194, 196, 202, 204, 210, 220, 228, 232, 240, 284, 288, 298, 302): blood_and_legacy/echoes_of_the_cradle#w81, blood_and_legacy/echoes_of_the_cradle#w81occ2, blood_and_legacy/echoes_of_the_cradle#w81occ3, blood_and_legacy/echoes_of_the_cradle#w81occ4, blood_and_legacy/echoes_of_the_cradle#w81occ5, blood_and_legacy/echoes_of_the_cradle#w81occ6 …
+- **found** ×14 (lines 6, 60, 76, 120, 152, 168, 206, 208, 250, 254, 256, 288): blood_and_legacy/echoes_of_the_cradle#w206, blood_and_legacy/echoes_of_the_cradle#w206occ2, blood_and_legacy/echoes_of_the_cradle#w206occ3, blood_and_legacy/echoes_of_the_cradle#w206occ4, blood_and_legacy/echoes_of_the_cradle#w206occ5, blood_and_legacy/echoes_of_the_cradle#w206occ6 …
+- **place** ×11 (lines 6, 106, 122, 130, 134, 152, 172, 214, 282, 294): blood_and_legacy/echoes_of_the_cradle#w2711, blood_and_legacy/echoes_of_the_cradle#w2711occ2, blood_and_legacy/echoes_of_the_cradle#w2711occ3, blood_and_legacy/echoes_of_the_cradle#w2711occ4, blood_and_legacy/echoes_of_the_cradle#w2711occ5, blood_and_legacy/echoes_of_the_cradle#w2711occ6 …
+- **world** ×30 (lines 6, 20, 34, 44, 52, 58, 62, 70, 76, 86, 102, 106, 122, 126, 146, 152, 166, 198, 202, 222, 244, 250, 274, 278, 282, 290, 294, 300): blood_and_legacy/echoes_of_the_cradle#w510, blood_and_legacy/echoes_of_the_cradle#w510occ2, blood_and_legacy/echoes_of_the_cradle#w510occ3, blood_and_legacy/echoes_of_the_cradle#w510occ4, blood_and_legacy/echoes_of_the_cradle#w510occ5, blood_and_legacy/echoes_of_the_cradle#w510occ6 …
+- **strong shoulders** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w3896
+- **calloused hands** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w10764
+- **hands** ×10 (lines 6, 14, 16, 20, 38, 56, 88, 148, 234): blood_and_legacy/echoes_of_the_cradle#w570, blood_and_legacy/echoes_of_the_cradle#w570occ2, blood_and_legacy/echoes_of_the_cradle#w570occ3, blood_and_legacy/echoes_of_the_cradle#w570occ4, blood_and_legacy/echoes_of_the_cradle#w570occ5, blood_and_legacy/echoes_of_the_cradle#w570occ6 …
+- **years** ×6 (lines 6, 8, 46, 74, 106, 232) [?]: blood_and_legacy/echoes_of_the_cradle#w144, blood_and_legacy/echoes_of_the_cradle#w144occ2, blood_and_legacy/echoes_of_the_cradle#w144occ3, blood_and_legacy/echoes_of_the_cradle#w144occ4, blood_and_legacy/echoes_of_the_cradle#w144occ5, blood_and_legacy/echoes_of_the_cradle#w144occ6
+- **communion with the earth** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w248
+- **earth** ×16 (lines 6, 22, 24, 26, 28, 58, 62, 80, 86, 120, 154, 186, 200, 236, 250, 274) [also a Codex name: location Earth]: blood_and_legacy/echoes_of_the_cradle#w1717, blood_and_legacy/echoes_of_the_cradle#w1717occ2, blood_and_legacy/echoes_of_the_cradle#w1717occ3, blood_and_legacy/echoes_of_the_cradle#w1717occ4, blood_and_legacy/echoes_of_the_cradle#w1717occ5, blood_and_legacy/echoes_of_the_cradle#w1717occ6 …
+- **The** ×83 (lines 6, 10, 14, 18, 24, 26, 28, 32, 42, 44, 48, 52, 62, 64, 68, 70, 74, 80, 84, 86, 96, 98, 100, 102, 108, 110, 114, 122, 126, 128, 136, 138, 142, 144, 148, 152, 156, 158, 160, 172, 192, 198, 200, 202, 204, 212, 230, 236, 238, 240, 244, 246, 248, 258, 262, 272, 274, 276, 278, 286, 290, 294, 296) [capitalised mid-sentence, variant of the]: blood_and_legacy/echoes_of_the_cradle#w10occ3, blood_and_legacy/echoes_of_the_cradle#w10occ4, blood_and_legacy/echoes_of_the_cradle#w10occ5, blood_and_legacy/echoes_of_the_cradle#w10occ6, blood_and_legacy/echoes_of_the_cradle#w10occ7, blood_and_legacy/echoes_of_the_cradle#w10occ8 …
+- **stalk** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w16687
+- **heavy** ×2 (lines 6, 240) [?]: blood_and_legacy/echoes_of_the_cradle#w4146, blood_and_legacy/echoes_of_the_cradle#w4146occ2
+- **promise of harvest** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w2467
+- **harvest** ×8 (lines 6, 8, 10, 14, 24, 32, 48, 50) [?]: blood_and_legacy/echoes_of_the_cradle#w2952, blood_and_legacy/echoes_of_the_cradle#w2952occ2, blood_and_legacy/echoes_of_the_cradle#w2952occ3, blood_and_legacy/echoes_of_the_cradle#w2952occ4, blood_and_legacy/echoes_of_the_cradle#w2952occ5, blood_and_legacy/echoes_of_the_cradle#w2952occ6 …
+- **swaying** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w7217
+- **gentle breeze** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w2718
+- **on** ×31 (lines 6, 18, 32, 34, 42, 44, 56, 76, 82, 106, 114, 118, 138, 148, 150, 186, 192, 194, 198, 204, 214, 236, 246, 250, 270, 274, 276): blood_and_legacy/echoes_of_the_cradle#w605, blood_and_legacy/echoes_of_the_cradle#w605occ2, blood_and_legacy/echoes_of_the_cradle#w605occ3, blood_and_legacy/echoes_of_the_cradle#w605occ4, blood_and_legacy/echoes_of_the_cradle#w605occ5, blood_and_legacy/echoes_of_the_cradle#w605occ6 …
+- **terrestrial sea** ×1 (lines 6) [?]: blood_and_legacy/echoes_of_the_cradle#w14587
+- **Another good harvest** ×1 (lines 8) [?]: blood_and_legacy/echoes_of_the_cradle#w2689
+- **said** ×7 (lines 8, 152, 180, 188, 232, 236, 282): blood_and_legacy/echoes_of_the_cradle#w299, blood_and_legacy/echoes_of_the_cradle#w299occ2, blood_and_legacy/echoes_of_the_cradle#w299occ3, blood_and_legacy/echoes_of_the_cradle#w299occ4, blood_and_legacy/echoes_of_the_cradle#w299occ5, blood_and_legacy/echoes_of_the_cradle#w299occ6 …
+- **words** ×13 (lines 8, 22, 30, 32, 34, 60, 74, 96, 152, 154, 182): blood_and_legacy/echoes_of_the_cradle#w1130, blood_and_legacy/echoes_of_the_cradle#w1130occ2, blood_and_legacy/echoes_of_the_cradle#w1130occ3, blood_and_legacy/echoes_of_the_cradle#w1130occ4, blood_and_legacy/echoes_of_the_cradle#w1130occ5, blood_and_legacy/echoes_of_the_cradle#w1130occ6 …
+- **still** ×15 (lines 8, 142, 154, 156, 158, 184, 226, 230, 232, 234, 246, 264): blood_and_legacy/echoes_of_the_cradle#w428, blood_and_legacy/echoes_of_the_cradle#w428occ2, blood_and_legacy/echoes_of_the_cradle#w428occ3, blood_and_legacy/echoes_of_the_cradle#w428occ4, blood_and_legacy/echoes_of_the_cradle#w428occ5, blood_and_legacy/echoes_of_the_cradle#w428occ6 …
+- **air** ×5 (lines 8, 74, 110, 222, 240): blood_and_legacy/echoes_of_the_cradle#w1245, blood_and_legacy/echoes_of_the_cradle#w1245occ2, blood_and_legacy/echoes_of_the_cradle#w1245occ3, blood_and_legacy/echoes_of_the_cradle#w1245occ4, blood_and_legacy/echoes_of_the_cradle#w1245occ5
+- **where** ×12 (lines 8, 22, 76, 122, 142, 162, 168, 172, 174, 186, 266): blood_and_legacy/echoes_of_the_cradle#w29, blood_and_legacy/echoes_of_the_cradle#w29occ2, blood_and_legacy/echoes_of_the_cradle#w29occ3, blood_and_legacy/echoes_of_the_cradle#w29occ4, blood_and_legacy/echoes_of_the_cradle#w29occ5, blood_and_legacy/echoes_of_the_cradle#w29occ6 …
+- **field** ×4 (lines 8, 20, 34, 138): blood_and_legacy/echoes_of_the_cradle#w125, blood_and_legacy/echoes_of_the_cradle#w125occ2, blood_and_legacy/echoes_of_the_cradle#w125occ3, blood_and_legacy/echoes_of_the_cradle#w125occ4
+- **Garric** ×11 (lines 8, 46, 50, 96, 168, 176, 198, 220, 222, 232) [capitalised mid-sentence, ?]: blood_and_legacy/echoes_of_the_cradle#w17151, blood_and_legacy/echoes_of_the_cradle#w17151occ2, blood_and_legacy/echoes_of_the_cradle#w17151occ3, blood_and_legacy/echoes_of_the_cradle#w17151occ4, blood_and_legacy/echoes_of_the_cradle#w17151occ5, blood_and_legacy/echoes_of_the_cradle#w17151occ6 …
+- **best yield** ×1 (lines 8) [?]: blood_and_legacy/echoes_of_the_cradle#w4380
+- **we** ×25 (lines 8, 140, 180, 184, 222, 224, 226, 228, 232, 234, 238, 280, 282, 284) [variant of We]: blood_and_legacy/echoes_of_the_cradle#w309, blood_and_legacy/echoes_of_the_cradle#w309occ2, blood_and_legacy/echoes_of_the_cradle#w309occ3, blood_and_legacy/echoes_of_the_cradle#w309occ4, blood_and_legacy/echoes_of_the_cradle#w309occ5, blood_and_legacy/echoes_of_the_cradle#w309occ6 …
+- **satisfaction** ×2 (lines 10, 48) [?]: blood_and_legacy/echoes_of_the_cradle#w165, blood_and_legacy/echoes_of_the_cradle#w165occ2
+- **voice** ×10 (lines 10, 30, 66, 68, 112, 138, 150, 152, 222, 240) [?]: blood_and_legacy/echoes_of_the_cradle#w1472, blood_and_legacy/echoes_of_the_cradle#w1472occ2, blood_and_legacy/echoes_of_the_cradle#w1472occ3, blood_and_legacy/echoes_of_the_cradle#w1472occ4, blood_and_legacy/echoes_of_the_cradle#w1472occ5, blood_and_legacy/echoes_of_the_cradle#w1472occ6 …
+- **was** ×98 (lines 10, 14, 18, 22, 24, 26, 30, 38, 40, 42, 48, 50, 54, 58, 62, 64, 66, 68, 70, 72, 76, 84, 88, 96, 100, 106, 108, 112, 116, 122, 126, 128, 132, 134, 136, 138, 142, 144, 146, 148, 156, 160, 162, 164, 166, 172, 178, 182, 190, 192, 196, 198, 206, 212, 220, 232, 238, 246, 248, 250, 252, 254, 260, 266, 272, 274, 276, 284, 286, 290, 292, 294, 302): blood_and_legacy/echoes_of_the_cradle#w69, blood_and_legacy/echoes_of_the_cradle#w69occ2, blood_and_legacy/echoes_of_the_cradle#w69occ3, blood_and_legacy/echoes_of_the_cradle#w69occ4, blood_and_legacy/echoes_of_the_cradle#w69occ5, blood_and_legacy/echoes_of_the_cradle#w69occ6 …
+- **countless dawns** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w852
+- **this** ×22 (lines 10, 24, 28, 30, 70, 74, 94, 100, 108, 114, 124, 144, 160, 178, 222, 226, 246, 272, 284, 292) [variant of This]: blood_and_legacy/echoes_of_the_cradle#w530, blood_and_legacy/echoes_of_the_cradle#w530occ2, blood_and_legacy/echoes_of_the_cradle#w530occ3, blood_and_legacy/echoes_of_the_cradle#w530occ4, blood_and_legacy/echoes_of_the_cradle#w530occ5, blood_and_legacy/echoes_of_the_cradle#w530occ6 …
+- **countless seasons** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w852occ2
+- **planting** ×2 (lines 10, 24) [?]: blood_and_legacy/echoes_of_the_cradle#w4007, blood_and_legacy/echoes_of_the_cradle#w4007occ2
+- **tending** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w11953
+- **gathering** ×7 (lines 10, 172, 176, 186, 214, 220, 230) [?]: blood_and_legacy/echoes_of_the_cradle#w1084, blood_and_legacy/echoes_of_the_cradle#w1084occ2, blood_and_legacy/echoes_of_the_cradle#w1084occ3, blood_and_legacy/echoes_of_the_cradle#w1084occ4, blood_and_legacy/echoes_of_the_cradle#w1084occ5, blood_and_legacy/echoes_of_the_cradle#w1084occ6 …
+- **This** ×15 (lines 10, 26, 48, 70, 100, 146, 198, 254, 274, 276, 290, 292) [variant of this]: blood_and_legacy/echoes_of_the_cradle#w1999, blood_and_legacy/echoes_of_the_cradle#w1999occ2, blood_and_legacy/echoes_of_the_cradle#w1999occ3, blood_and_legacy/echoes_of_the_cradle#w1999occ4, blood_and_legacy/echoes_of_the_cradle#w1999occ5, blood_and_legacy/echoes_of_the_cradle#w1999occ6 …
+- **rhythm** ×7 (lines 10, 42, 64, 116, 148, 248) [?]: blood_and_legacy/echoes_of_the_cradle#w2060, blood_and_legacy/echoes_of_the_cradle#w2060occ2, blood_and_legacy/echoes_of_the_cradle#w2060occ3, blood_and_legacy/echoes_of_the_cradle#w2060occ4, blood_and_legacy/echoes_of_the_cradle#w2060occ5, blood_and_legacy/echoes_of_the_cradle#w2060occ6 …
+- **generations** ×6 (lines 10, 14, 48, 190, 286): blood_and_legacy/echoes_of_the_cradle#w2701occ2, blood_and_legacy/echoes_of_the_cradle#w2701occ3, blood_and_legacy/echoes_of_the_cradle#w2701occ4, blood_and_legacy/echoes_of_the_cradle#w2701occ5, blood_and_legacy/echoes_of_the_cradle#w2701occ6, blood_and_legacy/echoes_of_the_cradle#w2701occ7
+- **seed** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w970
+- **rain** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w2740
+- **sunshine** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w17153
+- **human will** ×2 (lines 10, 22) [?]: blood_and_legacy/echoes_of_the_cradle#w5447, blood_and_legacy/echoes_of_the_cradle#w5447occ2
+- **nature's abundance** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w922
+- **It** ×21 (lines 10, 24, 36, 64, 100, 112, 132, 144, 170, 172, 178, 232, 234, 248, 254, 266, 270, 276) [variant of it]: blood_and_legacy/echoes_of_the_cradle#w291, blood_and_legacy/echoes_of_the_cradle#w291occ2, blood_and_legacy/echoes_of_the_cradle#w291occ3, blood_and_legacy/echoes_of_the_cradle#w291occ4, blood_and_legacy/echoes_of_the_cradle#w291occ5, blood_and_legacy/echoes_of_the_cradle#w291occ6 …
+- **Tran's blood** ×1 (lines 10) [?]: blood_and_legacy/echoes_of_the_cradle#w5453occ2
+- **blood** ×17 (lines 10, 12, 14, 20, 34, 68, 74, 104, 118, 148, 186, 208, 234, 246, 282, 288, 290): blood_and_legacy/echoes_of_the_cradle#w3611, blood_and_legacy/echoes_of_the_cradle#w3611occ2, blood_and_legacy/echoes_of_the_cradle#w3611occ3, blood_and_legacy/echoes_of_the_cradle#w3611occ4, blood_and_legacy/echoes_of_the_cradle#w3611occ5, blood_and_legacy/echoes_of_the_cradle#w3611occ6 …
+- **second heartbeat** ×2 (lines 10, 24) [?]: blood_and_legacy/echoes_of_the_cradle#w1449, blood_and_legacy/echoes_of_the_cradle#w1449occ2
+- **heartbeat** ×5 (lines 10, 24, 114, 148, 248): blood_and_legacy/echoes_of_the_cradle#w1450, blood_and_legacy/echoes_of_the_cradle#w1450occ2, blood_and_legacy/echoes_of_the_cradle#w1450occ3, blood_and_legacy/echoes_of_the_cradle#w1450occ4, blood_and_legacy/echoes_of_the_cradle#w1450occ5
+- **breathing** ×3 (lines 10, 64, 76) [?]: blood_and_legacy/echoes_of_the_cradle#w587, blood_and_legacy/echoes_of_the_cradle#w587occ2, blood_and_legacy/echoes_of_the_cradle#w587occ3
+- **familiar** ×7 (lines 12, 16, 80, 152, 162, 270, 302): blood_and_legacy/echoes_of_the_cradle#w2932, blood_and_legacy/echoes_of_the_cradle#w2932occ2, blood_and_legacy/echoes_of_the_cradle#w2932occ3, blood_and_legacy/echoes_of_the_cradle#w2932occ4, blood_and_legacy/echoes_of_the_cradle#w2932occ5, blood_and_legacy/echoes_of_the_cradle#w2932occ6 …
+- **something** ×43 (lines 12, 16, 24, 28, 32, 34, 38, 50, 56, 60, 64, 68, 74, 80, 86, 108, 124, 156, 162, 172, 180, 182, 196, 210, 216, 226, 230, 232, 234, 236, 238, 252, 266, 270, 278, 286, 294, 298) [?]: blood_and_legacy/echoes_of_the_cradle#w128, blood_and_legacy/echoes_of_the_cradle#w128occ2, blood_and_legacy/echoes_of_the_cradle#w128occ3, blood_and_legacy/echoes_of_the_cradle#w128occ4, blood_and_legacy/echoes_of_the_cradle#w128occ5, blood_and_legacy/echoes_of_the_cradle#w128occ6 …
+- **depths** ×7 (lines 12, 98, 126, 142, 160, 180, 300): blood_and_legacy/echoes_of_the_cradle#w1088, blood_and_legacy/echoes_of_the_cradle#w1088occ2, blood_and_legacy/echoes_of_the_cradle#w1088occ3, blood_and_legacy/echoes_of_the_cradle#w1088occ4, blood_and_legacy/echoes_of_the_cradle#w1088occ5, blood_and_legacy/echoes_of_the_cradle#w1088occ6 …
+- **consciousness** ×11 (lines 12, 34, 52, 76, 92, 120, 128, 136, 158, 178, 300): blood_and_legacy/echoes_of_the_cradle#w30, blood_and_legacy/echoes_of_the_cradle#w30occ2, blood_and_legacy/echoes_of_the_cradle#w30occ3, blood_and_legacy/echoes_of_the_cradle#w30occ4, blood_and_legacy/echoes_of_the_cradle#w30occ5, blood_and_legacy/echoes_of_the_cradle#w30occ6 …
+- **strange restlessness** ×1 (lines 12) [?]: blood_and_legacy/echoes_of_the_cradle#w1546
+- **growing** ×10 (lines 12, 30, 36, 40, 54, 58, 62, 150, 168): blood_and_legacy/echoes_of_the_cradle#w1032, blood_and_legacy/echoes_of_the_cradle#w1032occ2, blood_and_legacy/echoes_of_the_cradle#w1032occ3, blood_and_legacy/echoes_of_the_cradle#w1032occ4, blood_and_legacy/echoes_of_the_cradle#w1032occ5, blood_and_legacy/echoes_of_the_cradle#w1032occ6 …
+- **stronger** ×5 (lines 12, 16, 26, 58, 150): blood_and_legacy/echoes_of_the_cradle#w3471, blood_and_legacy/echoes_of_the_cradle#w3471occ2, blood_and_legacy/echoes_of_the_cradle#w3471occ3, blood_and_legacy/echoes_of_the_cradle#w3471occ4, blood_and_legacy/echoes_of_the_cradle#w3471occ5
+- **passing day** ×1 (lines 12) [?]: blood_and_legacy/echoes_of_the_cradle#w5511
+- **when** ×15 (lines 12, 20, 32, 64, 114, 148, 160, 170, 206, 234, 240, 264, 288, 302) [variant of When]: blood_and_legacy/echoes_of_the_cradle#w722, blood_and_legacy/echoes_of_the_cradle#w722occ2, blood_and_legacy/echoes_of_the_cradle#w722occ3, blood_and_legacy/echoes_of_the_cradle#w722occ4, blood_and_legacy/echoes_of_the_cradle#w722occ5, blood_and_legacy/echoes_of_the_cradle#w722occ6 …
+- **plow** ×2 (lines 12, 20) [?]: blood_and_legacy/echoes_of_the_cradle#w17158, blood_and_legacy/echoes_of_the_cradle#w17158occ2
+- **through** ×35 (lines 12, 14, 20, 24, 36, 46, 50, 52, 64, 80, 90, 92, 108, 110, 128, 130, 134, 144, 156, 162, 178, 190, 198, 206, 218, 230, 240, 246, 248, 258): blood_and_legacy/echoes_of_the_cradle#w35, blood_and_legacy/echoes_of_the_cradle#w35occ2, blood_and_legacy/echoes_of_the_cradle#w35occ3, blood_and_legacy/echoes_of_the_cradle#w35occ4, blood_and_legacy/echoes_of_the_cradle#w35occ5, blood_and_legacy/echoes_of_the_cradle#w35occ6 …
+- **soil** ×6 (lines 12, 14, 22, 24, 32) [?]: blood_and_legacy/echoes_of_the_cradle#w1254, blood_and_legacy/echoes_of_the_cradle#w1254occ2, blood_and_legacy/echoes_of_the_cradle#w1254occ3, blood_and_legacy/echoes_of_the_cradle#w1254occ4, blood_and_legacy/echoes_of_the_cradle#w1254occ5, blood_and_legacy/echoes_of_the_cradle#w1254occ6
+- **warmth** ×4 (lines 12, 14, 16, 68) [?]: blood_and_legacy/echoes_of_the_cradle#w1744, blood_and_legacy/echoes_of_the_cradle#w1744occ2, blood_and_legacy/echoes_of_the_cradle#w1744occ3, blood_and_legacy/echoes_of_the_cradle#w1744occ4
+- **veins** ×6 (lines 12, 16, 76, 248, 270, 288) [?]: blood_and_legacy/echoes_of_the_cradle#w1423, blood_and_legacy/echoes_of_the_cradle#w1423occ2, blood_and_legacy/echoes_of_the_cradle#w1423occ3, blood_and_legacy/echoes_of_the_cradle#w1423occ4, blood_and_legacy/echoes_of_the_cradle#w1423occ5, blood_and_legacy/echoes_of_the_cradle#w1423occ6
+- **physical exertion** ×1 (lines 12) [?]: blood_and_legacy/echoes_of_the_cradle#w192
+- **struck** ×3 (lines 12, 96, 148): blood_and_legacy/echoes_of_the_cradle#w2118, blood_and_legacy/echoes_of_the_cradle#w2118occ2, blood_and_legacy/echoes_of_the_cradle#w2118occ3
+- **Star Needle** ×8 (lines 12, 52, 56, 96, 114, 118, 200, 264) [capitalised mid-sentence, ?]: blood_and_legacy/echoes_of_the_cradle#w6579occ2, blood_and_legacy/echoes_of_the_cradle#w6579occ5, blood_and_legacy/echoes_of_the_cradle#w6579occ6, blood_and_legacy/echoes_of_the_cradle#w6579occ8, blood_and_legacy/echoes_of_the_cradle#w6579occ9, blood_and_legacy/echoes_of_the_cradle#w6579occ10 …
+- **just** ×29 (lines 12, 16, 58, 70, 76, 124, 126, 128, 140, 146, 152, 156, 160, 206, 222, 236, 250, 252, 256, 262, 272, 276, 278, 292, 296, 298): blood_and_legacy/echoes_of_the_cradle#w1079, blood_and_legacy/echoes_of_the_cradle#w1079occ2, blood_and_legacy/echoes_of_the_cradle#w1079occ3, blood_and_legacy/echoes_of_the_cradle#w1079occ4, blood_and_legacy/echoes_of_the_cradle#w1079occ5, blood_and_legacy/echoes_of_the_cradle#w1079occ6 …
+- **whispers** ×2 (lines 12, 302) [?]: blood_and_legacy/echoes_of_the_cradle#w4233, blood_and_legacy/echoes_of_the_cradle#w4233occ2
+- **language** ×1 (lines 12) [?]: blood_and_legacy/echoes_of_the_cradle#w645
+- **but** ×67 (lines 12, 14, 18, 20, 30, 34, 38, 52, 58, 62, 64, 68, 70, 74, 76, 80, 88, 92, 96, 108, 116, 120, 122, 124, 126, 142, 146, 150, 152, 154, 156, 158, 168, 172, 176, 178, 180, 184, 186, 206, 210, 218, 220, 228, 232, 246, 248, 250, 252, 256, 262, 270, 278, 292, 296, 298, 300) [variant of But]: blood_and_legacy/echoes_of_the_cradle#w55, blood_and_legacy/echoes_of_the_cradle#w55occ2, blood_and_legacy/echoes_of_the_cradle#w55occ3, blood_and_legacy/echoes_of_the_cradle#w55occ4, blood_and_legacy/echoes_of_the_cradle#w55occ5, blood_and_legacy/echoes_of_the_cradle#w55occ6 …
+- **somehow** ×6 (lines 12, 30, 116, 120, 122, 152): blood_and_legacy/echoes_of_the_cradle#w1595, blood_and_legacy/echoes_of_the_cradle#w1595occ2, blood_and_legacy/echoes_of_the_cradle#w1595occ3, blood_and_legacy/echoes_of_the_cradle#w1595occ4, blood_and_legacy/echoes_of_the_cradle#w1595occ5, blood_and_legacy/echoes_of_the_cradle#w1595occ6
+- **understood** ×13 (lines 12, 14, 32, 40, 106, 134, 138, 146, 198, 204, 216, 254, 298): blood_and_legacy/echoes_of_the_cradle#w1102, blood_and_legacy/echoes_of_the_cradle#w1102occ2, blood_and_legacy/echoes_of_the_cradle#w1102occ3, blood_and_legacy/echoes_of_the_cradle#w1102occ4, blood_and_legacy/echoes_of_the_cradle#w1102occ5, blood_and_legacy/echoes_of_the_cradle#w1102occ6 …
+- **fire** ×15 (lines 12, 14, 42, 56, 76, 108, 110, 114, 118, 120, 156, 206, 248, 252): blood_and_legacy/echoes_of_the_cradle#w3135, blood_and_legacy/echoes_of_the_cradle#w3135occ2, blood_and_legacy/echoes_of_the_cradle#w3135occ3, blood_and_legacy/echoes_of_the_cradle#w3135occ4, blood_and_legacy/echoes_of_the_cradle#w3135occ5, blood_and_legacy/echoes_of_the_cradle#w3135occ6 …
+- **ancient power** ×2 (lines 12, 54) [?]: blood_and_legacy/echoes_of_the_cradle#w821occ2, blood_and_legacy/echoes_of_the_cradle#w821occ6
+- **power** ×15 (lines 12, 54, 90, 132, 146, 156, 160, 184, 208, 216, 246, 248, 282, 292): blood_and_legacy/echoes_of_the_cradle#w2566, blood_and_legacy/echoes_of_the_cradle#w2566occ2, blood_and_legacy/echoes_of_the_cradle#w2566occ3, blood_and_legacy/echoes_of_the_cradle#w2566occ4, blood_and_legacy/echoes_of_the_cradle#w2566occ5, blood_and_legacy/echoes_of_the_cradle#w2566occ6 …
+- **sensations** ×1 (lines 14) [?]: blood_and_legacy/echoes_of_the_cradle#w10902
+- **not** ×58 (lines 14, 34, 36, 44, 58, 62, 64, 68, 70, 76, 80, 86, 96, 98, 106, 108, 124, 126, 128, 132, 146, 148, 152, 156, 178, 186, 196, 198, 206, 216, 218, 228, 232, 234, 236, 238, 246, 248, 250, 252, 256, 262, 284, 288, 292, 296, 298, 300): blood_and_legacy/echoes_of_the_cradle#w51, blood_and_legacy/echoes_of_the_cradle#w51occ2, blood_and_legacy/echoes_of_the_cradle#w51occ3, blood_and_legacy/echoes_of_the_cradle#w51occ4, blood_and_legacy/echoes_of_the_cradle#w51occ5, blood_and_legacy/echoes_of_the_cradle#w51occ6 …
+- **they** ×88 (lines 14, 36, 48, 52, 56, 60, 78, 82, 90, 92, 100, 102, 104, 124, 144, 146, 148, 152, 160, 162, 164, 168, 172, 174, 176, 182, 192, 198, 200, 202, 208, 210, 214, 216, 220, 224, 230, 238, 240, 242, 244, 254, 256, 258, 260, 262, 286, 288, 292, 294, 298): blood_and_legacy/echoes_of_the_cradle#w139, blood_and_legacy/echoes_of_the_cradle#w139occ2, blood_and_legacy/echoes_of_the_cradle#w139occ3, blood_and_legacy/echoes_of_the_cradle#w139occ4, blood_and_legacy/echoes_of_the_cradle#w139occ5, blood_and_legacy/echoes_of_the_cradle#w139occ6 …
+- **were** ×61 (lines 14, 36, 42, 52, 56, 68, 76, 80, 86, 88, 90, 98, 100, 102, 118, 122, 126, 132, 136, 142, 146, 148, 150, 160, 166, 182, 186, 192, 204, 208, 210, 214, 216, 224, 240, 242, 244, 252, 254, 256, 258, 260, 276, 284, 288, 292, 298): blood_and_legacy/echoes_of_the_cradle#w365, blood_and_legacy/echoes_of_the_cradle#w365occ2, blood_and_legacy/echoes_of_the_cradle#w365occ3, blood_and_legacy/echoes_of_the_cradle#w365occ4, blood_and_legacy/echoes_of_the_cradle#w365occ5, blood_and_legacy/echoes_of_the_cradle#w365occ6 …
+- **quite** ×5 (lines 14, 64, 68, 152): blood_and_legacy/echoes_of_the_cradle#w1190, blood_and_legacy/echoes_of_the_cradle#w1190occ2, blood_and_legacy/echoes_of_the_cradle#w1190occ3, blood_and_legacy/echoes_of_the_cradle#w1190occ4, blood_and_legacy/echoes_of_the_cradle#w1190occ5
+- **so** ×5 (lines 14, 70, 82, 146, 182): blood_and_legacy/echoes_of_the_cradle#w559, blood_and_legacy/echoes_of_the_cradle#w559occ2, blood_and_legacy/echoes_of_the_cradle#w559occ3, blood_and_legacy/echoes_of_the_cradle#w559occ4, blood_and_legacy/echoes_of_the_cradle#w559occ5
+- **life** ×16 (lines 14, 18, 46, 48, 50, 54, 60, 100, 124, 144, 166, 244, 286, 294, 300) [?]: blood_and_legacy/echoes_of_the_cradle#w452, blood_and_legacy/echoes_of_the_cradle#w452occ2, blood_and_legacy/echoes_of_the_cradle#w452occ3, blood_and_legacy/echoes_of_the_cradle#w452occ4, blood_and_legacy/echoes_of_the_cradle#w452occ5, blood_and_legacy/echoes_of_the_cradle#w452occ6 …
+- **Tran** ×36 (lines 14, 22, 28, 34, 40, 56, 66, 68, 74, 76, 82, 100, 106, 108, 110, 116, 120, 150, 154, 164, 170, 184, 206, 208, 216, 228, 232, 246, 252, 254, 264, 272, 282, 290) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w5453occ3, blood_and_legacy/echoes_of_the_cradle#w5453occ4, blood_and_legacy/echoes_of_the_cradle#w5453occ5, blood_and_legacy/echoes_of_the_cradle#w5453occ6, blood_and_legacy/echoes_of_the_cradle#w5453occ7, blood_and_legacy/echoes_of_the_cradle#w5453occ8 …
+- **farmer** ×2 (lines 14, 128) [?]: blood_and_legacy/echoes_of_the_cradle#w8610, blood_and_legacy/echoes_of_the_cradle#w8610occ2
+- **son of farmers** ×1 (lines 14) [?]: blood_and_legacy/echoes_of_the_cradle#w8856
+- **farmers** ×8 (lines 14, 22, 24, 154, 196, 286, 296) [?]: blood_and_legacy/echoes_of_the_cradle#w6752, blood_and_legacy/echoes_of_the_cradle#w6752occ2, blood_and_legacy/echoes_of_the_cradle#w6752occ3, blood_and_legacy/echoes_of_the_cradle#w6752occ4, blood_and_legacy/echoes_of_the_cradle#w6752occ5, blood_and_legacy/echoes_of_the_cradle#w6752occ6 …
+- **heir** ×1 (lines 14) [?]: blood_and_legacy/echoes_of_the_cradle#w16226
+- **more** ×41 (lines 14, 24, 38, 42, 52, 56, 58, 88, 96, 108, 116, 118, 122, 124, 132, 142, 156, 172, 180, 196, 200, 206, 208, 216, 222, 232, 242, 244, 248, 284, 294): blood_and_legacy/echoes_of_the_cradle#w359, blood_and_legacy/echoes_of_the_cradle#w359occ2, blood_and_legacy/echoes_of_the_cradle#w359occ3, blood_and_legacy/echoes_of_the_cradle#w359occ4, blood_and_legacy/echoes_of_the_cradle#w359occ5, blood_and_legacy/echoes_of_the_cradle#w359occ6 …
+- **fertile soil** ×1 (lines 14) [?]: blood_and_legacy/echoes_of_the_cradle#w2631
+- **knowledge** ×8 (lines 14, 24, 56, 158, 160, 178, 244, 298) [?]: blood_and_legacy/echoes_of_the_cradle#w270, blood_and_legacy/echoes_of_the_cradle#w270occ2, blood_and_legacy/echoes_of_the_cradle#w270occ3, blood_and_legacy/echoes_of_the_cradle#w270occ4, blood_and_legacy/echoes_of_the_cradle#w270occ5, blood_and_legacy/echoes_of_the_cradle#w270occ6 …
+- **passed** ×6 (lines 14, 18, 34, 96, 142, 264): blood_and_legacy/echoes_of_the_cradle#w664, blood_and_legacy/echoes_of_the_cradle#w664occ2, blood_and_legacy/echoes_of_the_cradle#w664occ3, blood_and_legacy/echoes_of_the_cradle#w664occ4, blood_and_legacy/echoes_of_the_cradle#w664occ5, blood_and_legacy/echoes_of_the_cradle#w664occ6
+- **down** ×5 (lines 14, 76, 106, 148, 234): blood_and_legacy/echoes_of_the_cradle#w402, blood_and_legacy/echoes_of_the_cradle#w402occ2, blood_and_legacy/echoes_of_the_cradle#w402occ3, blood_and_legacy/echoes_of_the_cradle#w402occ4, blood_and_legacy/echoes_of_the_cradle#w402occ5
+- **those** ×20 (lines 14, 52, 54, 92, 114, 142, 148, 150, 158, 164, 172, 194, 202, 204, 208, 224, 228, 238, 260, 262): blood_and_legacy/echoes_of_the_cradle#w407, blood_and_legacy/echoes_of_the_cradle#w407occ2, blood_and_legacy/echoes_of_the_cradle#w407occ3, blood_and_legacy/echoes_of_the_cradle#w407occ4, blood_and_legacy/echoes_of_the_cradle#w407occ5, blood_and_legacy/echoes_of_the_cradle#w407occ6 …
+- **strange** ×13 (lines 14, 26, 30, 50, 82, 88, 124, 136, 142, 158, 178, 250): blood_and_legacy/echoes_of_the_cradle#w1546occ2, blood_and_legacy/echoes_of_the_cradle#w1546occ3, blood_and_legacy/echoes_of_the_cradle#w1546occ4, blood_and_legacy/echoes_of_the_cradle#w1546occ5, blood_and_legacy/echoes_of_the_cradle#w1546occ6, blood_and_legacy/echoes_of_the_cradle#w1546occ7 …
+- **dreams** ×3 (lines 14, 22, 58) [?]: blood_and_legacy/echoes_of_the_cradle#w5886, blood_and_legacy/echoes_of_the_cradle#w5886occ2, blood_and_legacy/echoes_of_the_cradle#w5886occ3
+- **these things** ×2 (lines 14, 176): blood_and_legacy/echoes_of_the_cradle#w511, blood_and_legacy/echoes_of_the_cradle#w511occ5
+- **things** ×16 (lines 14, 44, 52, 58, 62, 126, 128, 132, 150, 158, 176, 200, 230, 250, 290): blood_and_legacy/echoes_of_the_cradle#w1112, blood_and_legacy/echoes_of_the_cradle#w1112occ2, blood_and_legacy/echoes_of_the_cradle#w1112occ3, blood_and_legacy/echoes_of_the_cradle#w1112occ4, blood_and_legacy/echoes_of_the_cradle#w1112occ5, blood_and_legacy/echoes_of_the_cradle#w1112occ6 …
+- **belonged** ×7 (lines 14, 16, 44, 86, 144, 186, 278): blood_and_legacy/echoes_of_the_cradle#w5502, blood_and_legacy/echoes_of_the_cradle#w5502occ2, blood_and_legacy/echoes_of_the_cradle#w5502occ3, blood_and_legacy/echoes_of_the_cradle#w5502occ4, blood_and_legacy/echoes_of_the_cradle#w5502occ5, blood_and_legacy/echoes_of_the_cradle#w5502occ6 …
+- **practical reality** ×1 (lines 14) [?]: blood_and_legacy/echoes_of_the_cradle#w1487
+- **reality** ×17 (lines 14, 34, 100, 102, 122, 124, 128, 134, 136, 154, 164, 198, 216, 232, 242, 288, 294): blood_and_legacy/echoes_of_the_cradle#w62, blood_and_legacy/echoes_of_the_cradle#w62occ2, blood_and_legacy/echoes_of_the_cradle#w62occ3, blood_and_legacy/echoes_of_the_cradle#w62occ4, blood_and_legacy/echoes_of_the_cradle#w62occ5, blood_and_legacy/echoes_of_the_cradle#w62occ6 …
+- **honest work** ×2 (lines 14, 18) [?]: blood_and_legacy/echoes_of_the_cradle#w8360, blood_and_legacy/echoes_of_the_cradle#w8360occ2
+- **work** ×14 (lines 14, 18, 24, 28, 34, 42, 80, 90, 130, 148, 214, 248, 286, 300): blood_and_legacy/echoes_of_the_cradle#w371, blood_and_legacy/echoes_of_the_cradle#w371occ2, blood_and_legacy/echoes_of_the_cradle#w371occ3, blood_and_legacy/echoes_of_the_cradle#w371occ4, blood_and_legacy/echoes_of_the_cradle#w371occ5, blood_and_legacy/echoes_of_the_cradle#w371occ6 …
+- **But** ×34 (lines 16, 22, 36, 42, 50, 54, 70, 76, 86, 98, 102, 118, 136, 140, 146, 154, 166, 178, 180, 196, 208, 216, 222, 226, 232, 234, 238, 244, 254, 260, 284, 286, 294, 298) [variant of but]: blood_and_legacy/echoes_of_the_cradle#w285, blood_and_legacy/echoes_of_the_cradle#w285occ2, blood_and_legacy/echoes_of_the_cradle#w285occ3, blood_and_legacy/echoes_of_the_cradle#w285occ4, blood_and_legacy/echoes_of_the_cradle#w285occ5, blood_and_legacy/echoes_of_the_cradle#w285occ6 …
+- **there** ×10 (lines 16, 96, 148, 186, 206, 212, 246, 276, 282): blood_and_legacy/echoes_of_the_cradle#w207, blood_and_legacy/echoes_of_the_cradle#w207occ2, blood_and_legacy/echoes_of_the_cradle#w207occ3, blood_and_legacy/echoes_of_the_cradle#w207occ4, blood_and_legacy/echoes_of_the_cradle#w207occ5, blood_and_legacy/echoes_of_the_cradle#w207occ6 …
+- **tools** ×7 (lines 16, 56, 82, 206, 210, 216, 246): blood_and_legacy/echoes_of_the_cradle#w2862, blood_and_legacy/echoes_of_the_cradle#w2862occ2, blood_and_legacy/echoes_of_the_cradle#w2862occ3, blood_and_legacy/echoes_of_the_cradle#w2862occ4, blood_and_legacy/echoes_of_the_cradle#w2862occ5, blood_and_legacy/echoes_of_the_cradle#w2862occ6 …
+- **weight** ×8 (lines 16, 70, 96, 116, 166, 250, 274, 276): blood_and_legacy/echoes_of_the_cradle#w343, blood_and_legacy/echoes_of_the_cradle#w343occ2, blood_and_legacy/echoes_of_the_cradle#w343occ3, blood_and_legacy/echoes_of_the_cradle#w343occ4, blood_and_legacy/echoes_of_the_cradle#w343occ5, blood_and_legacy/echoes_of_the_cradle#w343occ6 …
+- **scythe** ×6 (lines 16, 110, 114, 156, 184): blood_and_legacy/echoes_of_the_cradle#w17161, blood_and_legacy/echoes_of_the_cradle#w17161occ2, blood_and_legacy/echoes_of_the_cradle#w17161occ3, blood_and_legacy/echoes_of_the_cradle#w17161occ4, blood_and_legacy/echoes_of_the_cradle#w17161occ5, blood_and_legacy/echoes_of_the_cradle#w17161occ6
+- **For** ×9 (lines 16, 32, 96, 100, 106, 114, 148, 246) [variant of for]: blood_and_legacy/echoes_of_the_cradle#w572, blood_and_legacy/echoes_of_the_cradle#w572occ2, blood_and_legacy/echoes_of_the_cradle#w572occ3, blood_and_legacy/echoes_of_the_cradle#w572occ4, blood_and_legacy/echoes_of_the_cradle#w572occ5, blood_and_legacy/echoes_of_the_cradle#w572occ6 …
+- **blade** ×5 (lines 16, 96, 110, 114, 118) [?]: blood_and_legacy/echoes_of_the_cradle#w4553, blood_and_legacy/echoes_of_the_cradle#w4553occ2, blood_and_legacy/echoes_of_the_cradle#w4553occ3, blood_and_legacy/echoes_of_the_cradle#w4553occ4, blood_and_legacy/echoes_of_the_cradle#w4553occ5
+- **simple** ×13 (lines 16, 38, 46, 68, 144, 192, 196, 206, 230, 244, 246, 276, 286): blood_and_legacy/echoes_of_the_cradle#w985, blood_and_legacy/echoes_of_the_cradle#w985occ2, blood_and_legacy/echoes_of_the_cradle#w985occ3, blood_and_legacy/echoes_of_the_cradle#w985occ4, blood_and_legacy/echoes_of_the_cradle#w985occ5, blood_and_legacy/echoes_of_the_cradle#w985occ7 …
+- **farm steel** ×1 (lines 16) [?]: blood_and_legacy/echoes_of_the_cradle#w11367
+- **steel** ×4 (lines 16, 96, 184, 206): blood_and_legacy/echoes_of_the_cradle#w8619, blood_and_legacy/echoes_of_the_cradle#w8619occ2, blood_and_legacy/echoes_of_the_cradle#w8619occ3, blood_and_legacy/echoes_of_the_cradle#w8619occ4
+- **legends** ×10 (lines 16, 34, 44, 86, 156, 186, 232, 288, 296) [?]: blood_and_legacy/echoes_of_the_cradle#w14881, blood_and_legacy/echoes_of_the_cradle#w14881occ2, blood_and_legacy/echoes_of_the_cradle#w14881occ3, blood_and_legacy/echoes_of_the_cradle#w14881occ4, blood_and_legacy/echoes_of_the_cradle#w14881occ5, blood_and_legacy/echoes_of_the_cradle#w14881occ6 …
+- **echo** ×2 (lines 16, 158) [?]: blood_and_legacy/echoes_of_the_cradle#w3708, blood_and_legacy/echoes_of_the_cradle#w3708occ2
+- **vast and powerful** ×1 (lines 16) [?]: blood_and_legacy/echoes_of_the_cradle#w2181
+- **waiting** ×2 (lines 16, 28) [?]: blood_and_legacy/echoes_of_the_cradle#w1067, blood_and_legacy/echoes_of_the_cradle#w1067occ2
+- **right moment** ×1 (lines 16) [?]: blood_and_legacy/echoes_of_the_cradle#w943occ2
+- **wake** ×1 (lines 16) [?]: blood_and_legacy/echoes_of_the_cradle#w5800
+- **always** ×11 (lines 18, 24, 50, 94, 100, 106, 144, 220, 232, 238, 300): blood_and_legacy/echoes_of_the_cradle#w366, blood_and_legacy/echoes_of_the_cradle#w366occ2, blood_and_legacy/echoes_of_the_cradle#w366occ3, blood_and_legacy/echoes_of_the_cradle#w366occ4, blood_and_legacy/echoes_of_the_cradle#w366occ5, blood_and_legacy/echoes_of_the_cradle#w366occ6 …
+- **did** ×5 (lines 18, 140, 260, 262): blood_and_legacy/echoes_of_the_cradle#w695occ2, blood_and_legacy/echoes_of_the_cradle#w695occ5, blood_and_legacy/echoes_of_the_cradle#w695occ10, blood_and_legacy/echoes_of_the_cradle#w695occ11, blood_and_legacy/echoes_of_the_cradle#w695occ12
+- **nagging certainty** ×1 (lines 18) [?]: blood_and_legacy/echoes_of_the_cradle#w17162
+- **edge** ×4 (lines 18, 66, 114, 264) [?]: blood_and_legacy/echoes_of_the_cradle#w561, blood_and_legacy/echoes_of_the_cradle#w561occ2, blood_and_legacy/echoes_of_the_cradle#w561occ3, blood_and_legacy/echoes_of_the_cradle#w561occ4
+- **great change** ×1 (lines 18) [?]: blood_and_legacy/echoes_of_the_cradle#w261
+- **couldn't** ×9 (lines 18, 56, 60, 100, 102, 116, 152, 194): blood_and_legacy/echoes_of_the_cradle#w78occ2, blood_and_legacy/echoes_of_the_cradle#w78occ6, blood_and_legacy/echoes_of_the_cradle#w78occ9, blood_and_legacy/echoes_of_the_cradle#w78occ12, blood_and_legacy/echoes_of_the_cradle#w78occ13, blood_and_legacy/echoes_of_the_cradle#w78occ14 …
+- **name** ×4 (lines 18, 96, 116, 152): blood_and_legacy/echoes_of_the_cradle#w969, blood_and_legacy/echoes_of_the_cradle#w969occ2, blood_and_legacy/echoes_of_the_cradle#w969occ3, blood_and_legacy/echoes_of_the_cradle#w969occ4
+- **by** ×33 (lines 20, 70, 80, 82, 86, 100, 102, 112, 116, 138, 144, 150, 154, 164, 166, 192, 200, 204, 210, 212, 218, 238, 244, 246, 250, 258, 272, 274, 282): blood_and_legacy/echoes_of_the_cradle#w618, blood_and_legacy/echoes_of_the_cradle#w618occ2, blood_and_legacy/echoes_of_the_cradle#w618occ3, blood_and_legacy/echoes_of_the_cradle#w618occ4, blood_and_legacy/echoes_of_the_cradle#w618occ5, blood_and_legacy/echoes_of_the_cradle#w618occ6 …
+- **perhaps** ×12 (lines 20, 122, 126, 144, 166, 172, 186, 196, 208, 222, 244, 254): blood_and_legacy/echoes_of_the_cradle#w839, blood_and_legacy/echoes_of_the_cradle#w839occ2, blood_and_legacy/echoes_of_the_cradle#w839occ3, blood_and_legacy/echoes_of_the_cradle#w839occ4, blood_and_legacy/echoes_of_the_cradle#w839occ5, blood_and_legacy/echoes_of_the_cradle#w839occ6 …
+- **fifty yards** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w2485
+- **golden grain** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w3008occ3
+- **bonds** ×7 (lines 20, 126, 132, 190, 220, 222, 254) [?]: blood_and_legacy/echoes_of_the_cradle#w2533, blood_and_legacy/echoes_of_the_cradle#w2533occ2, blood_and_legacy/echoes_of_the_cradle#w2533occ3, blood_and_legacy/echoes_of_the_cradle#w2533occ4, blood_and_legacy/echoes_of_the_cradle#w2533occ5, blood_and_legacy/echoes_of_the_cradle#w2533occ6 …
+- **distance** ×2 (lines 20, 78) [?]: blood_and_legacy/echoes_of_the_cradle#w1516, blood_and_legacy/echoes_of_the_cradle#w1516occ2
+- **Keen Astraleth** ×2 (lines 20, 128) [capitalised mid-sentence, ?]: blood_and_legacy/echoes_of_the_cradle#w6613, blood_and_legacy/echoes_of_the_cradle#w6613occ17
+- **her** ×91 (lines 20, 22, 24, 26, 28, 30, 32, 38, 58, 64, 66, 68, 76, 106, 120, 122, 128, 130, 136, 138, 148, 150, 152, 158, 174, 178, 180, 186, 194, 208, 216, 236, 238, 250, 252, 254, 274, 284): blood_and_legacy/echoes_of_the_cradle#w109, blood_and_legacy/echoes_of_the_cradle#w109occ2, blood_and_legacy/echoes_of_the_cradle#w109occ3, blood_and_legacy/echoes_of_the_cradle#w109occ4, blood_and_legacy/echoes_of_the_cradle#w109occ5, blood_and_legacy/echoes_of_the_cradle#w109occ6 …
+- **own** ×14 (lines 20, 26, 34, 44, 96, 144, 146, 160, 214, 220, 248, 264, 292): blood_and_legacy/echoes_of_the_cradle#w928, blood_and_legacy/echoes_of_the_cradle#w928occ2, blood_and_legacy/echoes_of_the_cradle#w928occ3, blood_and_legacy/echoes_of_the_cradle#w928occ4, blood_and_legacy/echoes_of_the_cradle#w928occ5, blood_and_legacy/echoes_of_the_cradle#w928occ6 …
+- **same** ×13 (lines 20, 32, 36, 38, 40, 148, 210, 212, 218, 262, 276, 304): blood_and_legacy/echoes_of_the_cradle#w1018, blood_and_legacy/echoes_of_the_cradle#w1018occ2, blood_and_legacy/echoes_of_the_cradle#w1018occ3, blood_and_legacy/echoes_of_the_cradle#w1018occ4, blood_and_legacy/echoes_of_the_cradle#w1018occ5, blood_and_legacy/echoes_of_the_cradle#w1018occ6 …
+- **marked** ×3 (lines 20, 144, 232): blood_and_legacy/echoes_of_the_cradle#w2125, blood_and_legacy/echoes_of_the_cradle#w2125occ2, blood_and_legacy/echoes_of_the_cradle#w2125occ3
+- **people** ×23 (lines 20, 24, 92, 94, 102, 118, 128, 134, 196, 204, 208, 216, 218, 224, 226, 232, 244, 262, 288, 296) [?]: blood_and_legacy/echoes_of_the_cradle#w3259, blood_and_legacy/echoes_of_the_cradle#w3259occ2, blood_and_legacy/echoes_of_the_cradle#w3259occ3, blood_and_legacy/echoes_of_the_cradle#w3259occ4, blood_and_legacy/echoes_of_the_cradle#w3259occ5, blood_and_legacy/echoes_of_the_cradle#w3259occ6 …
+- **twenty-one** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w465occ2
+- **she** ×58 (lines 20, 22, 24, 26, 28, 30, 32, 38, 40, 58, 66, 106, 120, 122, 124, 128, 130, 134, 136, 138, 140, 150, 158, 178, 180, 186, 188, 236, 250, 284): blood_and_legacy/echoes_of_the_cradle#w90, blood_and_legacy/echoes_of_the_cradle#w90occ2, blood_and_legacy/echoes_of_the_cradle#w90occ3, blood_and_legacy/echoes_of_the_cradle#w90occ4, blood_and_legacy/echoes_of_the_cradle#w90occ5, blood_and_legacy/echoes_of_the_cradle#w90occ6 …
+- **dancer's grace** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w15602
+- **dark hair** ×2 (lines 20, 28) [?]: blood_and_legacy/echoes_of_the_cradle#w1698occ2, blood_and_legacy/echoes_of_the_cradle#w1698occ3
+- **morning light** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w1671occ6
+- **know** ×12 (lines 20, 140, 222, 224, 226, 234, 238): blood_and_legacy/echoes_of_the_cradle#w874, blood_and_legacy/echoes_of_the_cradle#w874occ2, blood_and_legacy/echoes_of_the_cradle#w874occ3, blood_and_legacy/echoes_of_the_cradle#w874occ4, blood_and_legacy/echoes_of_the_cradle#w874occ5, blood_and_legacy/echoes_of_the_cradle#w874occ6 …
+- **much** ×5 (lines 20, 128, 146, 182, 248): blood_and_legacy/echoes_of_the_cradle#w812, blood_and_legacy/echoes_of_the_cradle#w812occ2, blood_and_legacy/echoes_of_the_cradle#w812occ3, blood_and_legacy/echoes_of_the_cradle#w812occ4, blood_and_legacy/echoes_of_the_cradle#w812occ5
+- **pressure** ×2 (lines 20, 76) [?]: blood_and_legacy/echoes_of_the_cradle#w527, blood_and_legacy/echoes_of_the_cradle#w527occ2
+- **adjust** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w2526
+- **grip** ×3 (lines 20, 96, 110) [?]: blood_and_legacy/echoes_of_the_cradle#w5855, blood_and_legacy/echoes_of_the_cradle#w5855occ2, blood_and_legacy/echoes_of_the_cradle#w5855occ3
+- **maximum yield** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w2311
+- **furrow** ×1 (lines 20) [?]: blood_and_legacy/echoes_of_the_cradle#w17165
+- **relationship** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w884
+- **land** ×4 (lines 22, 24, 58, 132) [?]: blood_and_legacy/echoes_of_the_cradle#w460, blood_and_legacy/echoes_of_the_cradle#w460occ2, blood_and_legacy/echoes_of_the_cradle#w460occ3, blood_and_legacy/echoes_of_the_cradle#w460occ4
+- **partnership** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w3560
+- **harmony** ×6 (lines 22, 80, 126, 148, 248, 254): blood_and_legacy/echoes_of_the_cradle#w720, blood_and_legacy/echoes_of_the_cradle#w720occ2, blood_and_legacy/echoes_of_the_cradle#w720occ3, blood_and_legacy/echoes_of_the_cradle#w720occ4, blood_and_legacy/echoes_of_the_cradle#w720occ5, blood_and_legacy/echoes_of_the_cradle#w720occ6
+- **natural forces** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w1888occ2
+- **forces** ×12 (lines 22, 34, 90, 102, 116, 138, 146, 156, 200, 216, 228, 300): blood_and_legacy/echoes_of_the_cradle#w476, blood_and_legacy/echoes_of_the_cradle#w476occ2, blood_and_legacy/echoes_of_the_cradle#w476occ3, blood_and_legacy/echoes_of_the_cradle#w476occ5, blood_and_legacy/echoes_of_the_cradle#w476occ6, blood_and_legacy/echoes_of_the_cradle#w476occ7 …
+- **Keen** ×41 (lines 22, 24, 32, 40, 58, 64, 76, 82, 100, 120, 122, 128, 132, 134, 138, 150, 154, 164, 170, 174, 178, 186, 194, 206, 208, 216, 228, 236, 250, 252, 254, 264, 274, 276, 280, 284, 290) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w6613occ2, blood_and_legacy/echoes_of_the_cradle#w6613occ3, blood_and_legacy/echoes_of_the_cradle#w6613occ4, blood_and_legacy/echoes_of_the_cradle#w6613occ5, blood_and_legacy/echoes_of_the_cradle#w6613occ6, blood_and_legacy/echoes_of_the_cradle#w6613occ7 …
+- **connection** ×4 (lines 22, 26, 58, 252) [?]: blood_and_legacy/echoes_of_the_cradle#w302, blood_and_legacy/echoes_of_the_cradle#w302occ2, blood_and_legacy/echoes_of_the_cradle#w302occ3, blood_and_legacy/echoes_of_the_cradle#w302occ4
+- **territories** ×2 (lines 22, 120) [?]: blood_and_legacy/echoes_of_the_cradle#w2438, blood_and_legacy/echoes_of_the_cradle#w2438occ2
+- **no** ×21 (lines 22, 40, 88, 90, 98, 118, 122, 124, 132, 142, 156, 166, 210, 214, 256, 276, 282): blood_and_legacy/echoes_of_the_cradle#w828, blood_and_legacy/echoes_of_the_cradle#w828occ2, blood_and_legacy/echoes_of_the_cradle#w828occ3, blood_and_legacy/echoes_of_the_cradle#w828occ4, blood_and_legacy/echoes_of_the_cradle#w828occ5, blood_and_legacy/echoes_of_the_cradle#w828occ6 …
+- **common tongue** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w6540
+- **merchants** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w7753
+- **When** ×15 (lines 22, 56, 58, 92, 96, 130, 148, 156, 206, 254) [variant of when]: blood_and_legacy/echoes_of_the_cradle#w543, blood_and_legacy/echoes_of_the_cradle#w543occ2, blood_and_legacy/echoes_of_the_cradle#w543occ3, blood_and_legacy/echoes_of_the_cradle#w543occ4, blood_and_legacy/echoes_of_the_cradle#w543occ5, blood_and_legacy/echoes_of_the_cradle#w543occ6 …
+- **knelt** ×3 (lines 22, 120, 148): blood_and_legacy/echoes_of_the_cradle#w564, blood_and_legacy/echoes_of_the_cradle#w564occ2, blood_and_legacy/echoes_of_the_cradle#w564occ3
+- **examine** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w2392
+- **moods** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w16405
+- **desires** ×2 (lines 22, 58) [?]: blood_and_legacy/echoes_of_the_cradle#w14654, blood_and_legacy/echoes_of_the_cradle#w14654occ2
+- **seeds** ×2 (lines 22, 54) [?]: blood_and_legacy/echoes_of_the_cradle#w760, blood_and_legacy/echoes_of_the_cradle#w760occ2
+- **whispered** ×5 (lines 22, 74, 140, 150, 276): blood_and_legacy/echoes_of_the_cradle#w1566, blood_and_legacy/echoes_of_the_cradle#w1566occ2, blood_and_legacy/echoes_of_the_cradle#w1566occ3, blood_and_legacy/echoes_of_the_cradle#w1566occ4, blood_and_legacy/echoes_of_the_cradle#w1566occ5
+- **deep well** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w494
+- **instinct** ×4 (lines 22, 50, 116, 218) [?]: blood_and_legacy/echoes_of_the_cradle#w636, blood_and_legacy/echoes_of_the_cradle#w636occ2, blood_and_legacy/echoes_of_the_cradle#w636occ3, blood_and_legacy/echoes_of_the_cradle#w636occ4
+- **walked** ×3 (lines 22, 58, 146): blood_and_legacy/echoes_of_the_cradle#w886, blood_and_legacy/echoes_of_the_cradle#w886occ2, blood_and_legacy/echoes_of_the_cradle#w886occ3
+- **boundaries** ×7 (lines 22, 52, 122, 136, 198, 288, 302) [?]: blood_and_legacy/echoes_of_the_cradle#w432, blood_and_legacy/echoes_of_the_cradle#w432occ2, blood_and_legacy/echoes_of_the_cradle#w432occ3, blood_and_legacy/echoes_of_the_cradle#w432occ4, blood_and_legacy/echoes_of_the_cradle#w432occ5, blood_and_legacy/echoes_of_the_cradle#w432occ6 …
+- **dawn** ×6 (lines 22, 42, 256, 264, 276, 292) [?]: blood_and_legacy/echoes_of_the_cradle#w1674, blood_and_legacy/echoes_of_the_cradle#w1674occ2, blood_and_legacy/echoes_of_the_cradle#w1674occ3, blood_and_legacy/echoes_of_the_cradle#w1674occ4, blood_and_legacy/echoes_of_the_cradle#w1674occ5, blood_and_legacy/echoes_of_the_cradle#w1674occ6
+- **dusk** ×1 (lines 22) [?]: blood_and_legacy/echoes_of_the_cradle#w5256
+- **respond** ×2 (lines 22, 56) [?]: blood_and_legacy/echoes_of_the_cradle#w1569, blood_and_legacy/echoes_of_the_cradle#w1569occ2
+- **presence** ×11 (lines 22, 24, 58, 86, 126, 144, 190, 196, 200, 208, 254) [?]: blood_and_legacy/echoes_of_the_cradle#w863, blood_and_legacy/echoes_of_the_cradle#w863occ2, blood_and_legacy/echoes_of_the_cradle#w863occ3, blood_and_legacy/echoes_of_the_cradle#w863occ4, blood_and_legacy/echoes_of_the_cradle#w863occ5, blood_and_legacy/echoes_of_the_cradle#w863occ6 …
+- **strength** ×12 (lines 22, 98, 108, 156, 168, 194, 204, 206, 218, 226, 230, 254) [?]: blood_and_legacy/echoes_of_the_cradle#w167, blood_and_legacy/echoes_of_the_cradle#w167occ2, blood_and_legacy/echoes_of_the_cradle#w167occ3, blood_and_legacy/echoes_of_the_cradle#w167occ4, blood_and_legacy/echoes_of_the_cradle#w167occ5, blood_and_legacy/echoes_of_the_cradle#w167occ6 …
+- **footsteps** ×2 (lines 22, 90) [?]: blood_and_legacy/echoes_of_the_cradle#w2061, blood_and_legacy/echoes_of_the_cradle#w2061occ2
+- **assumed** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w8530
+- **normal** ×9 (lines 24, 122, 136, 148, 164, 168, 216, 262, 302) [?]: blood_and_legacy/echoes_of_the_cradle#w5638, blood_and_legacy/echoes_of_the_cradle#w5638occ2, blood_and_legacy/echoes_of_the_cradle#w5638occ3, blood_and_legacy/echoes_of_the_cradle#w5638occ4, blood_and_legacy/echoes_of_the_cradle#w5638occ5, blood_and_legacy/echoes_of_the_cradle#w5638occ6 …
+- **intimacies** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w17166
+- **over** ×5 (lines 24, 52, 142, 264, 278): blood_and_legacy/echoes_of_the_cradle#w490, blood_and_legacy/echoes_of_the_cradle#w490occ2, blood_and_legacy/echoes_of_the_cradle#w490occ3, blood_and_legacy/echoes_of_the_cradle#w490occ4, blood_and_legacy/echoes_of_the_cradle#w490occ5
+- **time** ×11 (lines 24, 114, 118, 148, 160, 178, 202, 210, 218, 226, 276): blood_and_legacy/echoes_of_the_cradle#w328, blood_and_legacy/echoes_of_the_cradle#w328occ2, blood_and_legacy/echoes_of_the_cradle#w328occ3, blood_and_legacy/echoes_of_the_cradle#w328occ4, blood_and_legacy/echoes_of_the_cradle#w328occ5, blood_and_legacy/echoes_of_the_cradle#w328occ6 …
+- **others** ×10 (lines 24, 36, 46, 64, 106, 116, 140, 192, 208, 252): blood_and_legacy/echoes_of_the_cradle#w114, blood_and_legacy/echoes_of_the_cradle#w114occ2, blood_and_legacy/echoes_of_the_cradle#w114occ3, blood_and_legacy/echoes_of_the_cradle#w114occ4, blood_and_legacy/echoes_of_the_cradle#w114occ5, blood_and_legacy/echoes_of_the_cradle#w114occ6 …
+- **age** ×3 (lines 24, 144, 304): blood_and_legacy/echoes_of_the_cradle#w2859, blood_and_legacy/echoes_of_the_cradle#w2859occ2, blood_and_legacy/echoes_of_the_cradle#w2859occ3
+- **gift** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w911
+- **unusual** ×4 (lines 24, 42, 52, 66) [?]: blood_and_legacy/echoes_of_the_cradle#w1847, blood_and_legacy/echoes_of_the_cradle#w1847occ2, blood_and_legacy/echoes_of_the_cradle#w1847occ3, blood_and_legacy/echoes_of_the_cradle#w1847occ4
+- **signs** ×3 (lines 24, 54, 142) [?]: blood_and_legacy/echoes_of_the_cradle#w5005, blood_and_legacy/echoes_of_the_cradle#w5005occ2, blood_and_legacy/echoes_of_the_cradle#w5005occ3
+- **weather** ×3 (lines 24, 40, 258) [?]: blood_and_legacy/echoes_of_the_cradle#w3963, blood_and_legacy/echoes_of_the_cradle#w3963occ2, blood_and_legacy/echoes_of_the_cradle#w3963occ3
+- **season** ×3 (lines 24, 32, 40) [?]: blood_and_legacy/echoes_of_the_cradle#w5057, blood_and_legacy/echoes_of_the_cradle#w5057occ2, blood_and_legacy/echoes_of_the_cradle#w5057occ3
+- **practical indicators** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w1487occ2
+- **chest** ×6 (lines 24, 26, 56, 74, 108, 110): blood_and_legacy/echoes_of_the_cradle#w1927, blood_and_legacy/echoes_of_the_cradle#w1927occ2, blood_and_legacy/echoes_of_the_cradle#w1927occ3, blood_and_legacy/echoes_of_the_cradle#w1927occ4, blood_and_legacy/echoes_of_the_cradle#w1927occ5, blood_and_legacy/echoes_of_the_cradle#w1927occ6
+- **hard work** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w2305
+- **plants** ×2 (lines 24, 58) [?]: blood_and_legacy/echoes_of_the_cradle#w2152, blood_and_legacy/echoes_of_the_cradle#w2152occ2
+- **vibrantly** ×1 (lines 24) [?]: blood_and_legacy/echoes_of_the_cradle#w17168
+- **simply** ×13 (lines 24, 58, 92, 122, 132, 134, 152, 178, 188, 198, 210, 232, 250): blood_and_legacy/echoes_of_the_cradle#w837, blood_and_legacy/echoes_of_the_cradle#w837occ2, blood_and_legacy/echoes_of_the_cradle#w837occ3, blood_and_legacy/echoes_of_the_cradle#w837occ4, blood_and_legacy/echoes_of_the_cradle#w837occ5, blood_and_legacy/echoes_of_the_cradle#w837occ6 …
+- **near** ×4 (lines 24, 58, 154, 218): blood_and_legacy/echoes_of_the_cradle#w1226, blood_and_legacy/echoes_of_the_cradle#w1226occ2, blood_and_legacy/echoes_of_the_cradle#w1226occ3, blood_and_legacy/echoes_of_the_cradle#w1226occ4
+- **awakened** ×9 (lines 24, 104, 154, 164, 198, 200, 228, 234, 238) [?]: blood_and_legacy/echoes_of_the_cradle#w3114, blood_and_legacy/echoes_of_the_cradle#w3114occ2, blood_and_legacy/echoes_of_the_cradle#w3114occ3, blood_and_legacy/echoes_of_the_cradle#w3114occ4, blood_and_legacy/echoes_of_the_cradle#w3114occ6, blood_and_legacy/echoes_of_the_cradle#w3114occ7 …
+- **itself** ×14 (lines 24, 32, 42, 52, 80, 124, 132, 144, 154, 198, 212, 216, 236, 274): blood_and_legacy/echoes_of_the_cradle#w271, blood_and_legacy/echoes_of_the_cradle#w271occ2, blood_and_legacy/echoes_of_the_cradle#w271occ3, blood_and_legacy/echoes_of_the_cradle#w271occ4, blood_and_legacy/echoes_of_the_cradle#w271occ5, blood_and_legacy/echoes_of_the_cradle#w271occ6 …
+- **sense** ×11 (lines 26, 36, 58, 126, 128, 132, 140, 152, 158, 210, 248): blood_and_legacy/echoes_of_the_cradle#w611, blood_and_legacy/echoes_of_the_cradle#w611occ2, blood_and_legacy/echoes_of_the_cradle#w611occ3, blood_and_legacy/echoes_of_the_cradle#w611occ4, blood_and_legacy/echoes_of_the_cradle#w611occ5, blood_and_legacy/echoes_of_the_cradle#w611occ6 …
+- **an** ×29 (lines 26, 32, 36, 38, 42, 50, 58, 66, 70, 82, 88, 96, 126, 148, 152, 156, 198, 232, 236, 238, 248, 274, 276, 290, 292, 294): blood_and_legacy/echoes_of_the_cradle#w1138, blood_and_legacy/echoes_of_the_cradle#w1138occ2, blood_and_legacy/echoes_of_the_cradle#w1138occ3, blood_and_legacy/echoes_of_the_cradle#w1138occ4, blood_and_legacy/echoes_of_the_cradle#w1138occ5, blood_and_legacy/echoes_of_the_cradle#w1138occ6 …
+- **energy** ×4 (lines 26, 32, 36, 50) [?]: blood_and_legacy/echoes_of_the_cradle#w375, blood_and_legacy/echoes_of_the_cradle#w375occ2, blood_and_legacy/echoes_of_the_cradle#w375occ3, blood_and_legacy/echoes_of_the_cradle#w375occ4
+- **restless eagerness** ×1 (lines 26) [?]: blood_and_legacy/echoes_of_the_cradle#w14704
+- **anticipation** ×2 (lines 26, 50) [?]: blood_and_legacy/echoes_of_the_cradle#w2049, blood_and_legacy/echoes_of_the_cradle#w2049occ2
+- **eager** ×2 (lines 28, 42) [?]: blood_and_legacy/echoes_of_the_cradle#w5294, blood_and_legacy/echoes_of_the_cradle#w5294occ2
+- **year** ×1 (lines 28) [?]: blood_and_legacy/echoes_of_the_cradle#w2461
+- **tucking** ×1 (lines 28) [?]: blood_and_legacy/echoes_of_the_cradle#w14572
+- **strand** ×1 (lines 28) [?]: blood_and_legacy/echoes_of_the_cradle#w11789
+- **behind** ×5 (lines 28, 70, 112, 148, 192) [?]: blood_and_legacy/echoes_of_the_cradle#w2506, blood_and_legacy/echoes_of_the_cradle#w2506occ2, blood_and_legacy/echoes_of_the_cradle#w2506occ3, blood_and_legacy/echoes_of_the_cradle#w2506occ4, blood_and_legacy/echoes_of_the_cradle#w2506occ5
+- **ear** ×1 (lines 28) [?]: blood_and_legacy/echoes_of_the_cradle#w5863
+- **The words** ×1 (lines 30): blood_and_legacy/echoes_of_the_cradle#w10occ10
+- **spoke** ×6 (lines 30, 56, 144, 172, 232, 240): blood_and_legacy/echoes_of_the_cradle#w2216, blood_and_legacy/echoes_of_the_cradle#w2216occ2, blood_and_legacy/echoes_of_the_cradle#w2216occ3, blood_and_legacy/echoes_of_the_cradle#w2216occ4, blood_and_legacy/echoes_of_the_cradle#w2216occ5, blood_and_legacy/echoes_of_the_cradle#w2216occ6
+- **help** ×6 (lines 30, 140, 180, 192, 214, 220): blood_and_legacy/echoes_of_the_cradle#w1109, blood_and_legacy/echoes_of_the_cradle#w1109occ2, blood_and_legacy/echoes_of_the_cradle#w1109occ3, blood_and_legacy/echoes_of_the_cradle#w1109occ4, blood_and_legacy/echoes_of_the_cradle#w1109occ5, blood_and_legacy/echoes_of_the_cradle#w1109occ6
+- **different** ×6 (lines 30, 38, 56, 120, 146, 250): blood_and_legacy/echoes_of_the_cradle#w390, blood_and_legacy/echoes_of_the_cradle#w390occ2, blood_and_legacy/echoes_of_the_cradle#w390occ3, blood_and_legacy/echoes_of_the_cradle#w390occ4, blood_and_legacy/echoes_of_the_cradle#w390occ5, blood_and_legacy/echoes_of_the_cradle#w390occ6
+- **ground** ×6 (lines 32, 90, 112, 170, 182, 276): blood_and_legacy/echoes_of_the_cradle#w196, blood_and_legacy/echoes_of_the_cradle#w196occ2, blood_and_legacy/echoes_of_the_cradle#w196occ3, blood_and_legacy/echoes_of_the_cradle#w196occ4, blood_and_legacy/echoes_of_the_cradle#w196occ5, blood_and_legacy/echoes_of_the_cradle#w196occ6
+- **warning** ×2 (lines 32, 242): blood_and_legacy/echoes_of_the_cradle#w1410, blood_and_legacy/echoes_of_the_cradle#w1410occ2
+- **what** ×19 (lines 32, 68, 100, 128, 140, 176, 208, 220, 222, 224, 230, 234, 250, 256, 260, 262, 302) [variant of What]: blood_and_legacy/echoes_of_the_cradle#w205, blood_and_legacy/echoes_of_the_cradle#w205occ2, blood_and_legacy/echoes_of_the_cradle#w205occ3, blood_and_legacy/echoes_of_the_cradle#w205occ4, blood_and_legacy/echoes_of_the_cradle#w205occ5, blood_and_legacy/echoes_of_the_cradle#w205occ6 …
+- **instant** ×4 (lines 32, 34, 96, 148): blood_and_legacy/echoes_of_the_cradle#w8264, blood_and_legacy/echoes_of_the_cradle#w8264occ2, blood_and_legacy/echoes_of_the_cradle#w8264occ3, blood_and_legacy/echoes_of_the_cradle#w8264occ4
+- **faint** ×3 (lines 32, 96, 148): blood_and_legacy/echoes_of_the_cradle#w1839, blood_and_legacy/echoes_of_the_cradle#w1839occ2, blood_and_legacy/echoes_of_the_cradle#w1839occ3
+- **the Star Needle** ×1 (lines 32) [variant of The Star Needle]: blood_and_legacy/echoes_of_the_cradle#w20occ82
+- **Needle's** ×4 (lines 32, 96, 148, 290): blood_and_legacy/echoes_of_the_cradle#w3448occ3, blood_and_legacy/echoes_of_the_cradle#w3448occ8, blood_and_legacy/echoes_of_the_cradle#w3448occ11, blood_and_legacy/echoes_of_the_cradle#w3448occ16
+- **their** ×108 (lines 34, 36, 38, 46, 50, 52, 58, 60, 62, 82, 88, 90, 92, 94, 98, 100, 102, 104, 106, 112, 124, 132, 144, 146, 148, 154, 160, 162, 164, 166, 172, 178, 182, 190, 192, 194, 196, 198, 202, 204, 206, 208, 214, 216, 218, 220, 230, 238, 242, 244, 252, 254, 256, 260, 262, 264, 266, 272, 276, 286, 288, 292, 296, 298): blood_and_legacy/echoes_of_the_cradle#w48, blood_and_legacy/echoes_of_the_cradle#w48occ2, blood_and_legacy/echoes_of_the_cradle#w48occ3, blood_and_legacy/echoes_of_the_cradle#w48occ4, blood_and_legacy/echoes_of_the_cradle#w48occ5, blood_and_legacy/echoes_of_the_cradle#w48occ6 …
+- **the field of grain** ×1 (lines 34): blood_and_legacy/echoes_of_the_cradle#w20occ84
+- **recognition** ×3 (lines 34, 110, 166): blood_and_legacy/echoes_of_the_cradle#w89, blood_and_legacy/echoes_of_the_cradle#w89occ2, blood_and_legacy/echoes_of_the_cradle#w89occ3
+- **powers** ×15 (lines 34, 40, 104, 154, 166, 194, 196, 200, 228, 234, 238, 262, 296, 300): blood_and_legacy/echoes_of_the_cradle#w6164, blood_and_legacy/echoes_of_the_cradle#w6164occ2, blood_and_legacy/echoes_of_the_cradle#w6164occ3, blood_and_legacy/echoes_of_the_cradle#w6164occ4, blood_and_legacy/echoes_of_the_cradle#w6164occ5, blood_and_legacy/echoes_of_the_cradle#w6164occ6 …
+- **awakening** ×14 (lines 34, 40, 44, 74, 106, 144, 156, 200, 254, 262, 294, 298, 300, 304): blood_and_legacy/echoes_of_the_cradle#w6039, blood_and_legacy/echoes_of_the_cradle#w6039occ2, blood_and_legacy/echoes_of_the_cradle#w6039occ3, blood_and_legacy/echoes_of_the_cradle#w6039occ4, blood_and_legacy/echoes_of_the_cradle#w6039occ5, blood_and_legacy/echoes_of_the_cradle#w6039occ6 …
+- **first** ×9 (lines 34, 62, 64, 78, 122, 150, 286, 294, 302): blood_and_legacy/echoes_of_the_cradle#w70, blood_and_legacy/echoes_of_the_cradle#w70occ2, blood_and_legacy/echoes_of_the_cradle#w70occ3, blood_and_legacy/echoes_of_the_cradle#w70occ4, blood_and_legacy/echoes_of_the_cradle#w70occ5, blood_and_legacy/echoes_of_the_cradle#w70occ6 …
+- **forge** ×6 (lines 34, 42, 94, 148, 176): blood_and_legacy/echoes_of_the_cradle#w4376, blood_and_legacy/echoes_of_the_cradle#w4376occ2, blood_and_legacy/echoes_of_the_cradle#w4376occ3, blood_and_legacy/echoes_of_the_cradle#w4376occ4, blood_and_legacy/echoes_of_the_cradle#w4376occ5, blood_and_legacy/echoes_of_the_cradle#w4376occ6
+- **the village of Sundrift** ×1 (lines 36): blood_and_legacy/echoes_of_the_cradle#w20occ90
+- **yet** ×8 (lines 36, 60, 148, 152, 216, 250, 256): blood_and_legacy/echoes_of_the_cradle#w557, blood_and_legacy/echoes_of_the_cradle#w557occ2, blood_and_legacy/echoes_of_the_cradle#w557occ3, blood_and_legacy/echoes_of_the_cradle#w557occ4, blood_and_legacy/echoes_of_the_cradle#w557occ5, blood_and_legacy/echoes_of_the_cradle#w557occ6 …
+- **the healer's cottage** ×1 (lines 38): blood_and_legacy/echoes_of_the_cradle#w20occ94
+- **healer** ×2 (lines 38, 150): blood_and_legacy/echoes_of_the_cradle#w12756, blood_and_legacy/echoes_of_the_cradle#w12756occ2
+- **the village's heart** ×1 (lines 38): blood_and_legacy/echoes_of_the_cradle#w20occ95
+- **gentle** ×3 (lines 38, 70, 152): blood_and_legacy/echoes_of_the_cradle#w2718occ2, blood_and_legacy/echoes_of_the_cradle#w2718occ3, blood_and_legacy/echoes_of_the_cradle#w2718occ4
+- **decades** ×5 (lines 38, 40, 46, 96, 224): blood_and_legacy/echoes_of_the_cradle#w2544, blood_and_legacy/echoes_of_the_cradle#w2544occ2, blood_and_legacy/echoes_of_the_cradle#w2544occ3, blood_and_legacy/echoes_of_the_cradle#w2544occ4, blood_and_legacy/echoes_of_the_cradle#w2544occ5
+- **The herbs in her garden** ×1 (lines 38): blood_and_legacy/echoes_of_the_cradle#w10occ14
+- **The simple salves and tinctures** ×1 (lines 38): blood_and_legacy/echoes_of_the_cradle#w10occ15
+- **healing** ×5 (lines 40, 148, 160, 194, 206): blood_and_legacy/echoes_of_the_cradle#w417, blood_and_legacy/echoes_of_the_cradle#w417occ2, blood_and_legacy/echoes_of_the_cradle#w417occ3, blood_and_legacy/echoes_of_the_cradle#w417occ4, blood_and_legacy/echoes_of_the_cradle#w417occ5
+- **the village forge** ×1 (lines 42): blood_and_legacy/echoes_of_the_cradle#w20occ102
+- **Rowan** ×4 (lines 42, 94, 148, 210) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w17186, blood_and_legacy/echoes_of_the_cradle#w17186occ2, blood_and_legacy/echoes_of_the_cradle#w17186occ3, blood_and_legacy/echoes_of_the_cradle#w17186occ5
+- **The fire in his forge** ×1 (lines 42): blood_and_legacy/echoes_of_the_cradle#w10occ17
+- **have** ×31 (lines 42, 52, 70, 82, 92, 98, 108, 132, 140, 176, 184, 190, 196, 206, 208, 226, 228, 234, 240, 242, 256, 258, 264, 266, 298): blood_and_legacy/echoes_of_the_cradle#w243, blood_and_legacy/echoes_of_the_cradle#w243occ2, blood_and_legacy/echoes_of_the_cradle#w243occ3, blood_and_legacy/echoes_of_the_cradle#w243occ4, blood_and_legacy/echoes_of_the_cradle#w243occ5, blood_and_legacy/echoes_of_the_cradle#w243occ6 …
+- **be** ×26 (lines 44, 82, 90, 100, 106, 148, 174, 180, 192, 198, 202, 224, 248, 250, 258, 278, 280, 282, 284, 286, 296, 304): blood_and_legacy/echoes_of_the_cradle#w368, blood_and_legacy/echoes_of_the_cradle#w368occ2, blood_and_legacy/echoes_of_the_cradle#w368occ3, blood_and_legacy/echoes_of_the_cradle#w368occ4, blood_and_legacy/echoes_of_the_cradle#w368occ5, blood_and_legacy/echoes_of_the_cradle#w368occ6 …
+- **abilities** ×14 (lines 44, 98, 136, 160, 164, 194, 206, 208, 244, 248, 254, 262, 296, 302): blood_and_legacy/echoes_of_the_cradle#w593, blood_and_legacy/echoes_of_the_cradle#w593occ2, blood_and_legacy/echoes_of_the_cradle#w593occ3, blood_and_legacy/echoes_of_the_cradle#w593occ4, blood_and_legacy/echoes_of_the_cradle#w593occ5, blood_and_legacy/echoes_of_the_cradle#w593occ6 …
+- **understanding** ×7 (lines 44, 164, 190, 192, 222, 250, 292): blood_and_legacy/echoes_of_the_cradle#w638, blood_and_legacy/echoes_of_the_cradle#w638occ2, blood_and_legacy/echoes_of_the_cradle#w638occ3, blood_and_legacy/echoes_of_the_cradle#w638occ4, blood_and_legacy/echoes_of_the_cradle#w638occ5, blood_and_legacy/echoes_of_the_cradle#w638occ6 …
+- **flame** ×2 (lines 44, 108): blood_and_legacy/echoes_of_the_cradle#w5258, blood_and_legacy/echoes_of_the_cradle#w5258occ2
+- **the modest stone cottage** ×1 (lines 46): blood_and_legacy/echoes_of_the_cradle#w20occ113
+- **the village's unofficial center of governance** ×1 (lines 46): blood_and_legacy/echoes_of_the_cradle#w20occ114
+- **center** ×5 (lines 46, 148, 154, 162, 220): blood_and_legacy/echoes_of_the_cradle#w2070, blood_and_legacy/echoes_of_the_cradle#w2070occ2, blood_and_legacy/echoes_of_the_cradle#w2070occ3, blood_and_legacy/echoes_of_the_cradle#w2070occ4, blood_and_legacy/echoes_of_the_cradle#w2070occ5
+- **the ledgers** ×1 (lines 46): blood_and_legacy/echoes_of_the_cradle#w20occ116
+- **crisis** ×10 (lines 46, 104, 120, 142, 190, 198, 204, 218, 246, 278): blood_and_legacy/echoes_of_the_cradle#w5423, blood_and_legacy/echoes_of_the_cradle#w5423occ2, blood_and_legacy/echoes_of_the_cradle#w5423occ3, blood_and_legacy/echoes_of_the_cradle#w5423occ4, blood_and_legacy/echoes_of_the_cradle#w5423occ5, blood_and_legacy/echoes_of_the_cradle#w5423occ6 …
+- **face** ×13 (lines 46, 94, 144, 168, 196, 220, 228, 254, 270, 286, 288): blood_and_legacy/echoes_of_the_cradle#w625, blood_and_legacy/echoes_of_the_cradle#w625occ2, blood_and_legacy/echoes_of_the_cradle#w625occ3, blood_and_legacy/echoes_of_the_cradle#w625occ4, blood_and_legacy/echoes_of_the_cradle#w625occ5, blood_and_legacy/echoes_of_the_cradle#w625occ6 …
+- **wisdom** ×5 (lines 46, 50, 230, 250, 296): blood_and_legacy/echoes_of_the_cradle#w3432, blood_and_legacy/echoes_of_the_cradle#w3432occ2, blood_and_legacy/echoes_of_the_cradle#w3432occ3, blood_and_legacy/echoes_of_the_cradle#w3432occ4, blood_and_legacy/echoes_of_the_cradle#w3432occ5
+- **went** ×3 (lines 48, 90, 152): blood_and_legacy/echoes_of_the_cradle#w540, blood_and_legacy/echoes_of_the_cradle#w540occ2, blood_and_legacy/echoes_of_the_cradle#w540occ3
+- **agricultural** ×5 (lines 48, 100, 144, 166, 286): blood_and_legacy/echoes_of_the_cradle#w5716, blood_and_legacy/echoes_of_the_cradle#w5716occ3, blood_and_legacy/echoes_of_the_cradle#w5716occ4, blood_and_legacy/echoes_of_the_cradle#w5716occ5, blood_and_legacy/echoes_of_the_cradle#w5716occ9
+- **continued** ×3 (lines 48, 142, 200): blood_and_legacy/echoes_of_the_cradle#w659, blood_and_legacy/echoes_of_the_cradle#w659occ2, blood_and_legacy/echoes_of_the_cradle#w659occ3
+- **throughout** ×2 (lines 50, 142): blood_and_legacy/echoes_of_the_cradle#w946, blood_and_legacy/echoes_of_the_cradle#w946occ2
+- **carrying** ×6 (lines 52, 66, 88, 152, 222, 276): blood_and_legacy/echoes_of_the_cradle#w163, blood_and_legacy/echoes_of_the_cradle#w163occ2, blood_and_legacy/echoes_of_the_cradle#w163occ3, blood_and_legacy/echoes_of_the_cradle#w163occ4, blood_and_legacy/echoes_of_the_cradle#w163occ6, blood_and_legacy/echoes_of_the_cradle#w163occ7
+- **intelligence** ×4 (lines 52, 76, 88, 274): blood_and_legacy/echoes_of_the_cradle#w2173, blood_and_legacy/echoes_of_the_cradle#w2173occ2, blood_and_legacy/echoes_of_the_cradle#w2173occ3, blood_and_legacy/echoes_of_the_cradle#w2173occ4
+- **physical** ×12 (lines 52, 56, 70, 76, 120, 122, 130, 152, 156, 206, 272): blood_and_legacy/echoes_of_the_cradle#w192occ2, blood_and_legacy/echoes_of_the_cradle#w192occ3, blood_and_legacy/echoes_of_the_cradle#w192occ4, blood_and_legacy/echoes_of_the_cradle#w192occ5, blood_and_legacy/echoes_of_the_cradle#w192occ6, blood_and_legacy/echoes_of_the_cradle#w192occ7 …
+- **watch** ×3 (lines 52, 148, 204): blood_and_legacy/echoes_of_the_cradle#w3642, blood_and_legacy/echoes_of_the_cradle#w3642occ2, blood_and_legacy/echoes_of_the_cradle#w3642occ3
+- **pulse** ×5 (lines 52, 148, 200, 282, 290): blood_and_legacy/echoes_of_the_cradle#w1838, blood_and_legacy/echoes_of_the_cradle#w1838occ2, blood_and_legacy/echoes_of_the_cradle#w1838occ3, blood_and_legacy/echoes_of_the_cradle#w1838occ4, blood_and_legacy/echoes_of_the_cradle#w1838occ5
+- **villagers** ×6 (lines 54, 98, 124, 132, 134, 190): blood_and_legacy/echoes_of_the_cradle#w17200, blood_and_legacy/echoes_of_the_cradle#w17200occ2, blood_and_legacy/echoes_of_the_cradle#w17200occ3, blood_and_legacy/echoes_of_the_cradle#w17200occ4, blood_and_legacy/echoes_of_the_cradle#w17200occ5, blood_and_legacy/echoes_of_the_cradle#w17200occ6
+- **bloodlines** ×2 (lines 54, 300): blood_and_legacy/echoes_of_the_cradle#w17201, blood_and_legacy/echoes_of_the_cradle#w17201occ2
+- **farming tools** ×4 (lines 56, 82, 206, 246): blood_and_legacy/echoes_of_the_cradle#w17202, blood_and_legacy/echoes_of_the_cradle#w17202occ2, blood_and_legacy/echoes_of_the_cradle#w17202occ4, blood_and_legacy/echoes_of_the_cradle#w17202occ5
+- **caught** ×3 (lines 56, 146, 154): blood_and_legacy/echoes_of_the_cradle#w1652, blood_and_legacy/echoes_of_the_cradle#w1652occ2, blood_and_legacy/echoes_of_the_cradle#w1652occ3
+- **connections** ×9 (lines 58, 128, 132, 158, 206, 216, 236, 250, 290): blood_and_legacy/echoes_of_the_cradle#w7968, blood_and_legacy/echoes_of_the_cradle#w7968occ2, blood_and_legacy/echoes_of_the_cradle#w7968occ3, blood_and_legacy/echoes_of_the_cradle#w7968occ4, blood_and_legacy/echoes_of_the_cradle#w7968occ5, blood_and_legacy/echoes_of_the_cradle#w7968occ6 …
+- **agricultural life** ×3 (lines 60, 244, 294): blood_and_legacy/echoes_of_the_cradle#w5716occ2, blood_and_legacy/echoes_of_the_cradle#w5716occ7, blood_and_legacy/echoes_of_the_cradle#w5716occ10
+- **larger** ×9 (lines 60, 90, 92, 142, 182, 234, 254, 260, 298): blood_and_legacy/echoes_of_the_cradle#w1452, blood_and_legacy/echoes_of_the_cradle#w1452occ2, blood_and_legacy/echoes_of_the_cradle#w1452occ3, blood_and_legacy/echoes_of_the_cradle#w1452occ4, blood_and_legacy/echoes_of_the_cradle#w1452occ5, blood_and_legacy/echoes_of_the_cradle#w1452occ6 …
+- **environment** ×1 (lines 64): blood_and_legacy/echoes_of_the_cradle#w5874
+- **aware** ×2 (lines 64, 144): blood_and_legacy/echoes_of_the_cradle#w1827, blood_and_legacy/echoes_of_the_cradle#w1827occ2
+- **became** ×6 (lines 64, 122, 144, 208, 252, 290): blood_and_legacy/echoes_of_the_cradle#w329, blood_and_legacy/echoes_of_the_cradle#w329occ2, blood_and_legacy/echoes_of_the_cradle#w329occ3, blood_and_legacy/echoes_of_the_cradle#w329occ4, blood_and_legacy/echoes_of_the_cradle#w329occ5, blood_and_legacy/echoes_of_the_cradle#w329occ6
+- **What** ×10 (lines 68, 74, 150, 174, 186, 190, 260) [variant of what]: blood_and_legacy/echoes_of_the_cradle#w411, blood_and_legacy/echoes_of_the_cradle#w411occ2, blood_and_legacy/echoes_of_the_cradle#w411occ3, blood_and_legacy/echoes_of_the_cradle#w411occ4, blood_and_legacy/echoes_of_the_cradle#w411occ5, blood_and_legacy/echoes_of_the_cradle#w411occ6 …
+- **then** ×5 (lines 68, 122, 144, 150, 178): blood_and_legacy/echoes_of_the_cradle#w235, blood_and_legacy/echoes_of_the_cradle#w235occ2, blood_and_legacy/echoes_of_the_cradle#w235occ3, blood_and_legacy/echoes_of_the_cradle#w235occ4, blood_and_legacy/echoes_of_the_cradle#w235occ5
+- **morning sky** ×1 (lines 70): blood_and_legacy/echoes_of_the_cradle#w1671occ14
+- **shadow** ×15 (lines 70, 76, 82, 130, 142, 162, 200, 218, 242, 256, 264, 272, 290): blood_and_legacy/echoes_of_the_cradle#w799, blood_and_legacy/echoes_of_the_cradle#w799occ2, blood_and_legacy/echoes_of_the_cradle#w799occ3, blood_and_legacy/echoes_of_the_cradle#w799occ4, blood_and_legacy/echoes_of_the_cradle#w799occ5, blood_and_legacy/echoes_of_the_cradle#w799occ6 …
+- **storm** ×3 (lines 70, 226, 274): blood_and_legacy/echoes_of_the_cradle#w4716, blood_and_legacy/echoes_of_the_cradle#w4716occ2, blood_and_legacy/echoes_of_the_cradle#w4716occ3
+- **darkness** ×5 (lines 70, 76, 82, 92, 242): blood_and_legacy/echoes_of_the_cradle#w1694, blood_and_legacy/echoes_of_the_cradle#w1694occ2, blood_and_legacy/echoes_of_the_cradle#w1694occ3, blood_and_legacy/echoes_of_the_cradle#w1694occ4, blood_and_legacy/echoes_of_the_cradle#w1694occ5
+- **is** ×6 (lines 74, 152, 228, 236, 284): blood_and_legacy/echoes_of_the_cradle#w237, blood_and_legacy/echoes_of_the_cradle#w237occ2, blood_and_legacy/echoes_of_the_cradle#w237occ3, blood_and_legacy/echoes_of_the_cradle#w237occ4, blood_and_legacy/echoes_of_the_cradle#w237occ5, blood_and_legacy/echoes_of_the_cradle#w237occ6
+- **left** ×2 (lines 74, 148): blood_and_legacy/echoes_of_the_cradle#w1064, blood_and_legacy/echoes_of_the_cradle#w1064occ2
+- **threat** ×2 (lines 74, 142): blood_and_legacy/echoes_of_the_cradle#w788, blood_and_legacy/echoes_of_the_cradle#w788occ2
+- **form** ×4 (lines 76, 88, 92, 278): blood_and_legacy/echoes_of_the_cradle#w25, blood_and_legacy/echoes_of_the_cradle#w25occ2, blood_and_legacy/echoes_of_the_cradle#w25occ3, blood_and_legacy/echoes_of_the_cradle#w25occ4
+- **voices** ×1 (lines 80): blood_and_legacy/echoes_of_the_cradle#w2284
+- **terror** ×3 (lines 80, 124, 190): blood_and_legacy/echoes_of_the_cradle#w1520, blood_and_legacy/echoes_of_the_cradle#w1520occ2, blood_and_legacy/echoes_of_the_cradle#w1520occ3
+- **other** ×8 (lines 80, 142, 162, 222, 254, 258, 286, 298): blood_and_legacy/echoes_of_the_cradle#w199, blood_and_legacy/echoes_of_the_cradle#w199occ2, blood_and_legacy/echoes_of_the_cradle#w199occ3, blood_and_legacy/echoes_of_the_cradle#w199occ4, blood_and_legacy/echoes_of_the_cradle#w199occ5, blood_and_legacy/echoes_of_the_cradle#w199occ6 …
+- **sounds** ×3 (lines 80, 142, 162): blood_and_legacy/echoes_of_the_cradle#w1704, blood_and_legacy/echoes_of_the_cradle#w1704occ2, blood_and_legacy/echoes_of_the_cradle#w1704occ3
+- **breaking wood** ×1 (lines 80): blood_and_legacy/echoes_of_the_cradle#w3330
+- **massive** ×2 (lines 80, 182): blood_and_legacy/echoes_of_the_cradle#w420, blood_and_legacy/echoes_of_the_cradle#w420occ3
+- **moving** ×8 (lines 80, 116, 144, 148, 184, 198, 208, 224): blood_and_legacy/echoes_of_the_cradle#w789, blood_and_legacy/echoes_of_the_cradle#w789occ2, blood_and_legacy/echoes_of_the_cradle#w789occ3, blood_and_legacy/echoes_of_the_cradle#w789occ4, blood_and_legacy/echoes_of_the_cradle#w789occ5, blood_and_legacy/echoes_of_the_cradle#w789occ6 …
+- **streets** ×3 (lines 80, 142, 162): blood_and_legacy/echoes_of_the_cradle#w14768, blood_and_legacy/echoes_of_the_cradle#w14768occ2, blood_and_legacy/echoes_of_the_cradle#w14768occ3
+- **only** ×14 (lines 82, 90, 126, 148, 156, 158, 170, 234, 240, 250, 258, 284, 290): blood_and_legacy/echoes_of_the_cradle#w507, blood_and_legacy/echoes_of_the_cradle#w507occ2, blood_and_legacy/echoes_of_the_cradle#w507occ3, blood_and_legacy/echoes_of_the_cradle#w507occ4, blood_and_legacy/echoes_of_the_cradle#w507occ5, blood_and_legacy/echoes_of_the_cradle#w507occ6 …
+- **friends** ×2 (lines 82, 162): blood_and_legacy/echoes_of_the_cradle#w4080, blood_and_legacy/echoes_of_the_cradle#w4080occ2
+- **neighbors** ×4 (lines 82, 102, 162, 192): blood_and_legacy/echoes_of_the_cradle#w16008, blood_and_legacy/echoes_of_the_cradle#w16008occ2, blood_and_legacy/echoes_of_the_cradle#w16008occ3, blood_and_legacy/echoes_of_the_cradle#w16008occ4
+- **As** ×15 (lines 82, 118, 120, 136, 154, 162, 168, 198, 214, 218, 242, 252, 256, 264, 300) [variant of as]: blood_and_legacy/echoes_of_the_cradle#w764, blood_and_legacy/echoes_of_the_cradle#w764occ2, blood_and_legacy/echoes_of_the_cradle#w764occ3, blood_and_legacy/echoes_of_the_cradle#w764occ4, blood_and_legacy/echoes_of_the_cradle#w764occ5, blood_and_legacy/echoes_of_the_cradle#w764occ6 …
+- **overhead** ×3 (lines 82, 142, 218): blood_and_legacy/echoes_of_the_cradle#w6038, blood_and_legacy/echoes_of_the_cradle#w6038occ2, blood_and_legacy/echoes_of_the_cradle#w6038occ3
+- **valley** ×7 (lines 82, 154, 186, 196, 236, 264, 290): blood_and_legacy/echoes_of_the_cradle#w2643, blood_and_legacy/echoes_of_the_cradle#w2643occ2, blood_and_legacy/echoes_of_the_cradle#w2643occ3, blood_and_legacy/echoes_of_the_cradle#w2643occ4, blood_and_legacy/echoes_of_the_cradle#w2643occ5, blood_and_legacy/echoes_of_the_cradle#w2643occ6 …
+- **unnatural** ×3 (lines 82, 142, 218): blood_and_legacy/echoes_of_the_cradle#w6027, blood_and_legacy/echoes_of_the_cradle#w6027occ3, blood_and_legacy/echoes_of_the_cradle#w6027occ5
+- **twilight** ×10 (lines 82, 124, 136, 142, 158, 240, 242, 266, 272, 290): blood_and_legacy/echoes_of_the_cradle#w7891, blood_and_legacy/echoes_of_the_cradle#w7891occ2, blood_and_legacy/echoes_of_the_cradle#w7891occ3, blood_and_legacy/echoes_of_the_cradle#w7891occ4, blood_and_legacy/echoes_of_the_cradle#w7891occ5, blood_and_legacy/echoes_of_the_cradle#w7891occ6 …
+- **glow** ×3 (lines 82, 96, 240): blood_and_legacy/echoes_of_the_cradle#w1791, blood_and_legacy/echoes_of_the_cradle#w1791occ2, blood_and_legacy/echoes_of_the_cradle#w1791occ3
+- **village of Sundrift** ×1 (lines 84): blood_and_legacy/echoes_of_the_cradle#w17149occ10
+- **enemies** ×6 (lines 86, 96, 98, 258, 260): blood_and_legacy/echoes_of_the_cradle#w3804, blood_and_legacy/echoes_of_the_cradle#w3804occ2, blood_and_legacy/echoes_of_the_cradle#w3804occ3, blood_and_legacy/echoes_of_the_cradle#w3804occ4, blood_and_legacy/echoes_of_the_cradle#w3804occ5, blood_and_legacy/echoes_of_the_cradle#w3804occ6
+- **creatures** ×16 (lines 86, 92, 98, 100, 106, 118, 126, 130, 138, 142, 154, 182, 186, 206, 224, 234): blood_and_legacy/echoes_of_the_cradle#w1436, blood_and_legacy/echoes_of_the_cradle#w1436occ2, blood_and_legacy/echoes_of_the_cradle#w1436occ3, blood_and_legacy/echoes_of_the_cradle#w1436occ4, blood_and_legacy/echoes_of_the_cradle#w1436occ5, blood_and_legacy/echoes_of_the_cradle#w1436occ6 …
+- **cracks in the earth** ×1 (lines 86): blood_and_legacy/echoes_of_the_cradle#w629
+- **concealed tunnels beneath the ancient foundations** ×1 (lines 86): blood_and_legacy/echoes_of_the_cradle#w8490
+- **entities** ×3 (lines 86, 92, 124): blood_and_legacy/echoes_of_the_cradle#w3031, blood_and_legacy/echoes_of_the_cradle#w3031occ2, blood_and_legacy/echoes_of_the_cradle#w3031occ3
+- **natural order** ×2 (lines 86, 274): blood_and_legacy/echoes_of_the_cradle#w1888occ8, blood_and_legacy/echoes_of_the_cradle#w1888occ15
+- **reptilian** ×3 (lines 88, 96, 110): blood_and_legacy/echoes_of_the_cradle#w6990, blood_and_legacy/echoes_of_the_cradle#w6990occ2, blood_and_legacy/echoes_of_the_cradle#w6990occ4
+- **scales** ×4 (lines 88, 110, 132, 246): blood_and_legacy/echoes_of_the_cradle#w3225, blood_and_legacy/echoes_of_the_cradle#w3225occ2, blood_and_legacy/echoes_of_the_cradle#w3225occ3, blood_and_legacy/echoes_of_the_cradle#w3225occ4
+- **dark metal** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w1698occ4
+- **movements** ×2 (lines 88, 232): blood_and_legacy/echoes_of_the_cradle#w477, blood_and_legacy/echoes_of_the_cradle#w477occ2
+- **deadly grace** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w4903
+- **apex predators** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w7476
+- **clawed hands** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w7172
+- **fanged mouths** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w17207
+- **killing** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w5787
+- **ruthless efficiency** ×1 (lines 88): blood_and_legacy/echoes_of_the_cradle#w7623
+- **alien** ×6 (lines 88, 154, 162, 266, 290): blood_and_legacy/echoes_of_the_cradle#w3010, blood_and_legacy/echoes_of_the_cradle#w3010occ2, blood_and_legacy/echoes_of_the_cradle#w3010occ3, blood_and_legacy/echoes_of_the_cradle#w3010occ4, blood_and_legacy/echoes_of_the_cradle#w3010occ5, blood_and_legacy/echoes_of_the_cradle#w3010occ6
+- **hope** ×9 (lines 88, 124, 164, 168, 196, 208, 216, 228, 260) [variant of Hope]: blood_and_legacy/echoes_of_the_cradle#w3297, blood_and_legacy/echoes_of_the_cradle#w3297occ2, blood_and_legacy/echoes_of_the_cradle#w3297occ3, blood_and_legacy/echoes_of_the_cradle#w3297occ4, blood_and_legacy/echoes_of_the_cradle#w3297occ5, blood_and_legacy/echoes_of_the_cradle#w3297occ6 …
+- **massive humanoid forms** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w420occ2
+- **living stone** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w470occ3
+- **boulder-sized fists** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w4638
+- **buildings** ×2 (lines 90, 142): blood_and_legacy/echoes_of_the_cradle#w9890, blood_and_legacy/echoes_of_the_cradle#w9890occ2
+- **kindling** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w7182
+- **emotion** ×2 (lines 90, 156): blood_and_legacy/echoes_of_the_cradle#w5280, blood_and_legacy/echoes_of_the_cradle#w5280occ2
+- **rage** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w3706
+- **bloodlust** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w17208
+- **mechanical efficiency** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w5604
+- **forces of nature** ×1 (lines 90): blood_and_legacy/echoes_of_the_cradle#w476occ4
+- **nature** ×8 (lines 90, 146, 198, 208, 246, 254, 288): blood_and_legacy/echoes_of_the_cradle#w922occ2, blood_and_legacy/echoes_of_the_cradle#w922occ3, blood_and_legacy/echoes_of_the_cradle#w922occ4, blood_and_legacy/echoes_of_the_cradle#w922occ5, blood_and_legacy/echoes_of_the_cradle#w922occ6, blood_and_legacy/echoes_of_the_cradle#w922occ7 …
+- **human civilization** ×2 (lines 90, 200): blood_and_legacy/echoes_of_the_cradle#w5447occ5, blood_and_legacy/echoes_of_the_cradle#w5447occ10
+- **living darkness** ×1 (lines 92): blood_and_legacy/echoes_of_the_cradle#w470occ4
+- **smaller entities** ×1 (lines 92): blood_and_legacy/echoes_of_the_cradle#w1430
+- **shadows** ×2 (lines 92, 270): blood_and_legacy/echoes_of_the_cradle#w2068, blood_and_legacy/echoes_of_the_cradle#w2068occ2
+- **spaces** ×2 (lines 92, 250): blood_and_legacy/echoes_of_the_cradle#w21, blood_and_legacy/echoes_of_the_cradle#w21occ2
+- **motionless** ×1 (lines 92): blood_and_legacy/echoes_of_the_cradle#w6454
+- **courage** ×6 (lines 94, 124, 134, 190, 288, 296): blood_and_legacy/echoes_of_the_cradle#w1085, blood_and_legacy/echoes_of_the_cradle#w1085occ2, blood_and_legacy/echoes_of_the_cradle#w1085occ3, blood_and_legacy/echoes_of_the_cradle#w1085occ4, blood_and_legacy/echoes_of_the_cradle#w1085occ5, blood_and_legacy/echoes_of_the_cradle#w1085occ6
+- **war hammer** ×1 (lines 94): blood_and_legacy/echoes_of_the_cradle#w4695
+- **runic heat** ×1 (lines 94): blood_and_legacy/echoes_of_the_cradle#w17209
+- **grim determination** ×1 (lines 94): blood_and_legacy/echoes_of_the_cradle#w4956
+- **determination** ×5 (lines 94, 98, 168, 190, 216): blood_and_legacy/echoes_of_the_cradle#w735, blood_and_legacy/echoes_of_the_cradle#w735occ2, blood_and_legacy/echoes_of_the_cradle#w735occ3, blood_and_legacy/echoes_of_the_cradle#w735occ4, blood_and_legacy/echoes_of_the_cradle#w735occ5
+- **strongest men** ×1 (lines 94): blood_and_legacy/echoes_of_the_cradle#w8107
+- **invaders** ×4 (lines 94, 126, 132, 142): blood_and_legacy/echoes_of_the_cradle#w3562, blood_and_legacy/echoes_of_the_cradle#w3562occ2, blood_and_legacy/echoes_of_the_cradle#w3562occ3, blood_and_legacy/echoes_of_the_cradle#w3562occ4
+- **square** ×3 (lines 96, 168, 174): blood_and_legacy/echoes_of_the_cradle#w17211, blood_and_legacy/echoes_of_the_cradle#w17211occ2, blood_and_legacy/echoes_of_the_cradle#w17211occ3
+- **boots** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w11037
+- **scattered grain** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w783
+- **breath** ×5 (lines 96, 110, 112, 148): blood_and_legacy/echoes_of_the_cradle#w2163, blood_and_legacy/echoes_of_the_cradle#w2163occ2, blood_and_legacy/echoes_of_the_cradle#w2163occ3, blood_and_legacy/echoes_of_the_cradle#w2163occ4, blood_and_legacy/echoes_of_the_cradle#w2163occ5
+- **unnatural chill** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w6027occ2
+- **sword** ×2 (lines 96): blood_and_legacy/echoes_of_the_cradle#w11229, blood_and_legacy/echoes_of_the_cradle#w11229occ2
+- **old negotiation chant** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w2286
+- **Treaty of Six Rivers** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w17212
+- **someone** ×5 (lines 96, 144, 146, 240): blood_and_legacy/echoes_of_the_cradle#w680, blood_and_legacy/echoes_of_the_cradle#w680occ2, blood_and_legacy/echoes_of_the_cradle#w680occ3, blood_and_legacy/echoes_of_the_cradle#w680occ4, blood_and_legacy/echoes_of_the_cradle#w680occ5
+- **dusty records** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w7738
+- **talons** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w12871
+- **hooks** ×1 (lines 96): blood_and_legacy/echoes_of_the_cradle#w17214
+- **cut** ×5 (lines 96, 132, 148, 240, 246): blood_and_legacy/echoes_of_the_cradle#w4694, blood_and_legacy/echoes_of_the_cradle#w4694occ2, blood_and_legacy/echoes_of_the_cradle#w4694occ3, blood_and_legacy/echoes_of_the_cradle#w4694occ4, blood_and_legacy/echoes_of_the_cradle#w4694occ5
+- **purpose** ×4 (lines 96, 128, 210): blood_and_legacy/echoes_of_the_cradle#w292, blood_and_legacy/echoes_of_the_cradle#w292occ2, blood_and_legacy/echoes_of_the_cradle#w292occ3, blood_and_legacy/echoes_of_the_cradle#w292occ4
+- **desperate** ×5 (lines 98, 124, 132, 142, 168): blood_and_legacy/echoes_of_the_cradle#w2402, blood_and_legacy/echoes_of_the_cradle#w2402occ2, blood_and_legacy/echoes_of_the_cradle#w2402occ3, blood_and_legacy/echoes_of_the_cradle#w2402occ4, blood_and_legacy/echoes_of_the_cradle#w2402occ5
+- **erupted** ×3 (lines 98, 126, 154): blood_and_legacy/echoes_of_the_cradle#w3694, blood_and_legacy/echoes_of_the_cradle#w3694occ2, blood_and_legacy/echoes_of_the_cradle#w3694occ3
+- **weapons** ×9 (lines 98, 132, 156, 176, 206, 210, 216): blood_and_legacy/echoes_of_the_cradle#w3042, blood_and_legacy/echoes_of_the_cradle#w3042occ2, blood_and_legacy/echoes_of_the_cradle#w3042occ3, blood_and_legacy/echoes_of_the_cradle#w3042occ4, blood_and_legacy/echoes_of_the_cradle#w3042occ5, blood_and_legacy/echoes_of_the_cradle#w3042occ6 …
+- **skillfully wielded** ×1 (lines 98): blood_and_legacy/echoes_of_the_cradle#w17217
+- **Conventional tactics** ×1 (lines 98): blood_and_legacy/echoes_of_the_cradle#w5628
+- **courageously implemented** ×1 (lines 98): blood_and_legacy/echoes_of_the_cradle#w17220
+- **basic laws of physics** ×1 (lines 98): blood_and_legacy/echoes_of_the_cradle#w1185
+- **chaos** ×4 (lines 100, 106, 126, 144): blood_and_legacy/echoes_of_the_cradle#w67, blood_and_legacy/echoes_of_the_cradle#w67occ2, blood_and_legacy/echoes_of_the_cradle#w67occ3, blood_and_legacy/echoes_of_the_cradle#w67occ4
+- **transition** ×3 (lines 100, 138, 256): blood_and_legacy/echoes_of_the_cradle#w1063, blood_and_legacy/echoes_of_the_cradle#w1063occ2, blood_and_legacy/echoes_of_the_cradle#w1063occ3
+- **peaceful morning** ×1 (lines 100): blood_and_legacy/echoes_of_the_cradle#w6646occ3
+- **known** ×11 (lines 100, 102, 104, 144, 168, 202, 212, 224, 244, 294): blood_and_legacy/echoes_of_the_cradle#w2772, blood_and_legacy/echoes_of_the_cradle#w2772occ2, blood_and_legacy/echoes_of_the_cradle#w2772occ3, blood_and_legacy/echoes_of_the_cradle#w2772occ4, blood_and_legacy/echoes_of_the_cradle#w2772occ5, blood_and_legacy/echoes_of_the_cradle#w2772occ6 …
+- **hellish reality** ×1 (lines 100): blood_and_legacy/echoes_of_the_cradle#w17221
+- **real** ×5 (lines 100, 122, 146, 154, 286): blood_and_legacy/echoes_of_the_cradle#w2053, blood_and_legacy/echoes_of_the_cradle#w2053occ2, blood_and_legacy/echoes_of_the_cradle#w2053occ3, blood_and_legacy/echoes_of_the_cradle#w2053occ4, blood_and_legacy/echoes_of_the_cradle#w2053occ5
+- **happening** ×3 (lines 100, 150, 234): blood_and_legacy/echoes_of_the_cradle#w1525, blood_and_legacy/echoes_of_the_cradle#w1525occ2, blood_and_legacy/echoes_of_the_cradle#w1525occ3
+- **quiet agricultural life** ×1 (lines 100): blood_and_legacy/echoes_of_the_cradle#w1783occ3
+- **battles** ×2 (lines 100, 204): blood_and_legacy/echoes_of_the_cradle#w9733, blood_and_legacy/echoes_of_the_cradle#w9733occ2
+- **legend** ×2 (lines 100, 198): blood_and_legacy/echoes_of_the_cradle#w2753, blood_and_legacy/echoes_of_the_cradle#w2753occ2
+- **nightmare** ×2 (lines 100, 144): blood_and_legacy/echoes_of_the_cradle#w4886, blood_and_legacy/echoes_of_the_cradle#w4886occ2
+- **claws** ×3 (lines 102, 130): blood_and_legacy/echoes_of_the_cradle#w3703, blood_and_legacy/echoes_of_the_cradle#w3703occ2, blood_and_legacy/echoes_of_the_cradle#w3703occ3
+- **balance** ×1 (lines 104): blood_and_legacy/echoes_of_the_cradle#w178
+- **watched** ×3 (lines 106, 148, 224): blood_and_legacy/echoes_of_the_cradle#w555, blood_and_legacy/echoes_of_the_cradle#w555occ2, blood_and_legacy/echoes_of_the_cradle#w555occ3
+- **reptilian creatures** ×1 (lines 106): blood_and_legacy/echoes_of_the_cradle#w6990occ3
+- **children** ×4 (lines 106, 192, 204, 224) [variant of Children]: blood_and_legacy/echoes_of_the_cradle#w640, blood_and_legacy/echoes_of_the_cradle#w640occ2, blood_and_legacy/echoes_of_the_cradle#w640occ3, blood_and_legacy/echoes_of_the_cradle#w640occ4
+- **families** ×2 (lines 106, 220) [variant of Families]: blood_and_legacy/echoes_of_the_cradle#w3435, blood_and_legacy/echoes_of_the_cradle#w3435occ2
+- **little Sara** ×1 (lines 106): blood_and_legacy/echoes_of_the_cradle#w978occ2
+- **leg** ×1 (lines 106): blood_and_legacy/echoes_of_the_cradle#w4631
+- **injured** ×2 (lines 106, 174): blood_and_legacy/echoes_of_the_cradle#w2511, blood_and_legacy/echoes_of_the_cradle#w2511occ2
+- **fleeing** ×1 (lines 106): blood_and_legacy/echoes_of_the_cradle#w5534
+- **far** ×14 (lines 108, 136, 142, 144, 168, 172, 182, 196, 216, 236, 244, 252, 288, 294): blood_and_legacy/echoes_of_the_cradle#w2165, blood_and_legacy/echoes_of_the_cradle#w2165occ2, blood_and_legacy/echoes_of_the_cradle#w2165occ3, blood_and_legacy/echoes_of_the_cradle#w2165occ4, blood_and_legacy/echoes_of_the_cradle#w2165occ5, blood_and_legacy/echoes_of_the_cradle#w2165occ6 …
+- **burning** ×3 (lines 108, 142, 240): blood_and_legacy/echoes_of_the_cradle#w4858, blood_and_legacy/echoes_of_the_cradle#w4858occ2, blood_and_legacy/echoes_of_the_cradle#w4858occ3
+- **soul** ×2 (lines 108, 274): blood_and_legacy/echoes_of_the_cradle#w4523, blood_and_legacy/echoes_of_the_cradle#w4523occ2
+- **conflagration** ×2 (lines 108, 156): blood_and_legacy/echoes_of_the_cradle#w17225, blood_and_legacy/echoes_of_the_cradle#w17225occ2
+- **dirt** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w8436
+- **wooden shaft** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w11316occ2
+- **palms** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w1335
+- **head** ×2 (lines 110, 198): blood_and_legacy/echoes_of_the_cradle#w1224, blood_and_legacy/echoes_of_the_cradle#w1224occ2
+- **predator** ×2 (lines 110): blood_and_legacy/echoes_of_the_cradle#w5709, blood_and_legacy/echoes_of_the_cradle#w5709occ2
+- **another** ×4 (lines 110, 144, 154, 202): blood_and_legacy/echoes_of_the_cradle#w1484, blood_and_legacy/echoes_of_the_cradle#w1484occ2, blood_and_legacy/echoes_of_the_cradle#w1484occ3, blood_and_legacy/echoes_of_the_cradle#w1484occ4
+- **creature** ×4 (lines 110, 114, 130): blood_and_legacy/echoes_of_the_cradle#w563, blood_and_legacy/echoes_of_the_cradle#w563occ2, blood_and_legacy/echoes_of_the_cradle#w563occ3, blood_and_legacy/echoes_of_the_cradle#w563occ4
+- **forearm** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w4873
+- **impact** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w534
+- **butt-end** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w7011
+- **ribs** ×1 (lines 110): blood_and_legacy/echoes_of_the_cradle#w8605
+- **From** ×3 (lines 112, 148) [variant of from]: blood_and_legacy/echoes_of_the_cradle#w6812, blood_and_legacy/echoes_of_the_cradle#w6812occ2, blood_and_legacy/echoes_of_the_cradle#w6812occ3
+- **followed** ×4 (lines 112, 148, 190, 204): blood_and_legacy/echoes_of_the_cradle#w801, blood_and_legacy/echoes_of_the_cradle#w801occ2, blood_and_legacy/echoes_of_the_cradle#w801occ3, blood_and_legacy/echoes_of_the_cradle#w801occ4
+- **half-eaten loaf** ×1 (lines 112): blood_and_legacy/echoes_of_the_cradle#w1208occ2
+- **dust** ×1 (lines 112): blood_and_legacy/echoes_of_the_cradle#w2508
+- **mid** ×3 (lines 114, 148): blood_and_legacy/echoes_of_the_cradle#w1173, blood_and_legacy/echoes_of_the_cradle#w1173occ2, blood_and_legacy/echoes_of_the_cradle#w1173occ3
+- **stride** ×2 (lines 114, 144): blood_and_legacy/echoes_of_the_cradle#w11979, blood_and_legacy/echoes_of_the_cradle#w11979occ2
+- **swing** ×2 (lines 114, 148): blood_and_legacy/echoes_of_the_cradle#w7840, blood_and_legacy/echoes_of_the_cradle#w7840occ2
+- **echoed** ×3 (lines 114, 118, 142): blood_and_legacy/echoes_of_the_cradle#w2236, blood_and_legacy/echoes_of_the_cradle#w2236occ2, blood_and_legacy/echoes_of_the_cradle#w2236occ3
+- **battle** ×5 (lines 116, 134, 144, 162, 178): blood_and_legacy/echoes_of_the_cradle#w5483, blood_and_legacy/echoes_of_the_cradle#w5483occ2, blood_and_legacy/echoes_of_the_cradle#w5483occ3, blood_and_legacy/echoes_of_the_cradle#w5483occ4, blood_and_legacy/echoes_of_the_cradle#w5483occ5
+- **strikes** ×2 (lines 116, 132): blood_and_legacy/echoes_of_the_cradle#w8637, blood_and_legacy/echoes_of_the_cradle#w8637occ2
+- **smoke** ×1 (lines 118) [variant of Smoke]: blood_and_legacy/echoes_of_the_cradle#w7928
+- **mysterious** ×5 (lines 118, 150, 160, 200, 264): blood_and_legacy/echoes_of_the_cradle#w11364occ2, blood_and_legacy/echoes_of_the_cradle#w11364occ3, blood_and_legacy/echoes_of_the_cradle#w11364occ4, blood_and_legacy/echoes_of_the_cradle#w11364occ5, blood_and_legacy/echoes_of_the_cradle#w11364occ7
+- **violence** ×4 (lines 120, 138, 278): blood_and_legacy/echoes_of_the_cradle#w3107, blood_and_legacy/echoes_of_the_cradle#w3107occ2, blood_and_legacy/echoes_of_the_cradle#w3107occ3, blood_and_legacy/echoes_of_the_cradle#w3107occ4
+- **reach** ×4 (lines 120, 148, 236, 250): blood_and_legacy/echoes_of_the_cradle#w1938, blood_and_legacy/echoes_of_the_cradle#w1938occ2, blood_and_legacy/echoes_of_the_cradle#w1938occ3, blood_and_legacy/echoes_of_the_cradle#w1938occ4
+- **cracked earth** ×1 (lines 120): blood_and_legacy/echoes_of_the_cradle#w2010
+- **beside** ×2 (lines 120, 148): blood_and_legacy/echoes_of_the_cradle#w2217, blood_and_legacy/echoes_of_the_cradle#w2217occ2
+- **wounded** ×6 (lines 120, 174, 178, 192, 204, 206): blood_and_legacy/echoes_of_the_cradle#w1538, blood_and_legacy/echoes_of_the_cradle#w1538occ2, blood_and_legacy/echoes_of_the_cradle#w1538occ3, blood_and_legacy/echoes_of_the_cradle#w1538occ4, blood_and_legacy/echoes_of_the_cradle#w1538occ5, blood_and_legacy/echoes_of_the_cradle#w1538occ6
+- **Colors** ×1 (lines 122): blood_and_legacy/echoes_of_the_cradle#w17233
+- **attackers** ×1 (lines 124): blood_and_legacy/echoes_of_the_cradle#w11302
+- **flesh and scale** ×1 (lines 124): blood_and_legacy/echoes_of_the_cradle#w790
+- **auras** ×1 (lines 124): blood_and_legacy/echoes_of_the_cradle#w17235
+- **pure appetite** ×1 (lines 124): blood_and_legacy/echoes_of_the_cradle#w39occ2
+- **threads** ×3 (lines 126, 148, 250): blood_and_legacy/echoes_of_the_cradle#w5093, blood_and_legacy/echoes_of_the_cradle#w5093occ2, blood_and_legacy/echoes_of_the_cradle#w5093occ3
+- **physical invaders** ×1 (lines 126): blood_and_legacy/echoes_of_the_cradle#w192occ9
+- **agents of disconnection** ×1 (lines 126): blood_and_legacy/echoes_of_the_cradle#w895
+- **natural world** ×1 (lines 126): blood_and_legacy/echoes_of_the_cradle#w1888occ9
+- **survival** ×5 (lines 128, 192, 202, 204, 292): blood_and_legacy/echoes_of_the_cradle#w814, blood_and_legacy/echoes_of_the_cradle#w814occ2, blood_and_legacy/echoes_of_the_cradle#w814occ3, blood_and_legacy/echoes_of_the_cradle#w814occ4, blood_and_legacy/echoes_of_the_cradle#w814occ5
+- **Sundrift village** ×2 (lines 128, 214): blood_and_legacy/echoes_of_the_cradle#w11361occ11, blood_and_legacy/echoes_of_the_cradle#w11361occ15
+- **safety** ×2 (lines 130, 148): blood_and_legacy/echoes_of_the_cradle#w1065, blood_and_legacy/echoes_of_the_cradle#w1065occ2
+- **defenders** ×3 (lines 132, 142, 162): blood_and_legacy/echoes_of_the_cradle#w5108, blood_and_legacy/echoes_of_the_cradle#w5108occ2, blood_and_legacy/echoes_of_the_cradle#w5108occ3
+- **blades** ×1 (lines 132): blood_and_legacy/echoes_of_the_cradle#w5734
+- **probability** ×2 (lines 132, 158): blood_and_legacy/echoes_of_the_cradle#w85, blood_and_legacy/echoes_of_the_cradle#w85occ2
+- **tide of battle** ×1 (lines 134): blood_and_legacy/echoes_of_the_cradle#w2739occ2
+- **luck** ×2 (lines 134): blood_and_legacy/echoes_of_the_cradle#w9960, blood_and_legacy/echoes_of_the_cradle#w9960occ2
+- **reshaping** ×2 (lines 134, 146): blood_and_legacy/echoes_of_the_cradle#w2538, blood_and_legacy/echoes_of_the_cradle#w2538occ2
+- **surrounded** ×2 (lines 138, 146): blood_and_legacy/echoes_of_the_cradle#w1242, blood_and_legacy/echoes_of_the_cradle#w1242occ2
+- **bodies** ×1 (lines 138): blood_and_legacy/echoes_of_the_cradle#w316
+- **invincible** ×1 (lines 138): blood_and_legacy/echoes_of_the_cradle#w7279
+- **exhaustion** ×4 (lines 138, 194, 206, 240): blood_and_legacy/echoes_of_the_cradle#w1736, blood_and_legacy/echoes_of_the_cradle#w1736occ2, blood_and_legacy/echoes_of_the_cradle#w1736occ3, blood_and_legacy/echoes_of_the_cradle#w1736occ4
+- **I** ×21 (lines 140, 148, 152, 222, 224, 226, 234, 236, 238, 240, 282) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w337, blood_and_legacy/echoes_of_the_cradle#w337occ2, blood_and_legacy/echoes_of_the_cradle#w337occ3, blood_and_legacy/echoes_of_the_cradle#w337occ4, blood_and_legacy/echoes_of_the_cradle#w337occ5, blood_and_legacy/echoes_of_the_cradle#w337occ6 …
+- **don't** ×8 (lines 140, 224, 228, 234, 282): blood_and_legacy/echoes_of_the_cradle#w879occ5, blood_and_legacy/echoes_of_the_cradle#w879occ6, blood_and_legacy/echoes_of_the_cradle#w879occ8, blood_and_legacy/echoes_of_the_cradle#w879occ9, blood_and_legacy/echoes_of_the_cradle#w879occ10, blood_and_legacy/echoes_of_the_cradle#w879occ11 …
+- **happened** ×2 (lines 140, 210): blood_and_legacy/echoes_of_the_cradle#w575, blood_and_legacy/echoes_of_the_cradle#w575occ2
+- **go** ×3 (lines 140, 180, 280): blood_and_legacy/echoes_of_the_cradle#w3850, blood_and_legacy/echoes_of_the_cradle#w3850occ2, blood_and_legacy/echoes_of_the_cradle#w3850occ3
+- **We** ×19 (lines 140, 170, 176, 188, 222, 226, 228, 232, 234, 236, 238, 282) [variant of we]: blood_and_legacy/echoes_of_the_cradle#w354, blood_and_legacy/echoes_of_the_cradle#w354occ2, blood_and_legacy/echoes_of_the_cradle#w354occ3, blood_and_legacy/echoes_of_the_cradle#w354occ4, blood_and_legacy/echoes_of_the_cradle#w354occ5, blood_and_legacy/echoes_of_the_cradle#w354occ6 …
+- **immediate** ×5 (lines 142, 202, 258, 260, 278): blood_and_legacy/echoes_of_the_cradle#w888, blood_and_legacy/echoes_of_the_cradle#w888occ2, blood_and_legacy/echoes_of_the_cradle#w888occ3, blood_and_legacy/echoes_of_the_cradle#w888occ4, blood_and_legacy/echoes_of_the_cradle#w888occ5
+- **Smoke** ×2 (lines 142, 264) [variant of smoke]: blood_and_legacy/echoes_of_the_cradle#w11687, blood_and_legacy/echoes_of_the_cradle#w11687occ2
+- **continuing** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w6705
+- **conflict** ×2 (lines 142, 260): blood_and_legacy/echoes_of_the_cradle#w1563, blood_and_legacy/echoes_of_the_cradle#w1563occ2
+- **squares** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w17247
+- **groups** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w1539
+- **locked** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w4568
+- **combat** ×2 (lines 142, 164): blood_and_legacy/echoes_of_the_cradle#w3380, blood_and_legacy/echoes_of_the_cradle#w3380occ2
+- **persisted** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w5756
+- **showing** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w1633
+- **lifting** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w8655
+- **emerge** ×2 (lines 142, 294): blood_and_legacy/echoes_of_the_cradle#w1903, blood_and_legacy/echoes_of_the_cradle#w1903occ2
+- **replace** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w4297
+- **fallen** ×1 (lines 142): blood_and_legacy/echoes_of_the_cradle#w1374
+- **purposeful** ×2 (lines 144, 156): blood_and_legacy/echoes_of_the_cradle#w4945, blood_and_legacy/echoes_of_the_cradle#w4945occ2
+- **landscape** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w782
+- **magical** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w374
+- **figure** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w6896
+- **resolved** ×2 (lines 144, 198): blood_and_legacy/echoes_of_the_cradle#w8442, blood_and_legacy/echoes_of_the_cradle#w8442occ2
+- **young** ×2 (lines 144, 152): blood_and_legacy/echoes_of_the_cradle#w321, blood_and_legacy/echoes_of_the_cradle#w321occ2
+- **clothes** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w7169
+- **travel** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w2820
+- **stained** ×2 (lines 144, 234): blood_and_legacy/echoes_of_the_cradle#w10579, blood_and_legacy/echoes_of_the_cradle#w10579occ2
+- **experiences** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w6190
+- **journeys** ×1 (lines 144): blood_and_legacy/echoes_of_the_cradle#w17248
+- **appearance** ×1 (lines 146): blood_and_legacy/echoes_of_the_cradle#w1507
+- **attention** ×1 (lines 146): blood_and_legacy/echoes_of_the_cradle#w454
+- **aura** ×1 (lines 146): blood_and_legacy/echoes_of_the_cradle#w15402
+- **unmistakably** ×2 (lines 146): blood_and_legacy/echoes_of_the_cradle#w101, blood_and_legacy/echoes_of_the_cradle#w101occ2
+- **significant** ×3 (lines 146, 208, 294): blood_and_legacy/echoes_of_the_cradle#w876, blood_and_legacy/echoes_of_the_cradle#w876occ2, blood_and_legacy/echoes_of_the_cradle#w876occ3
+- **already** ×2 (lines 146, 274): blood_and_legacy/echoes_of_the_cradle#w858, blood_and_legacy/echoes_of_the_cradle#w858occ2
+- **path** ×4 (lines 146, 226, 250, 298): blood_and_legacy/echoes_of_the_cradle#w5188, blood_and_legacy/echoes_of_the_cradle#w5188occ2, blood_and_legacy/echoes_of_the_cradle#w5188occ3, blood_and_legacy/echoes_of_the_cradle#w5188occ4
+- **beginning** ×11 (lines 146, 156, 160, 234, 236, 238, 258, 284, 286, 294, 300): blood_and_legacy/echoes_of_the_cradle#w859, blood_and_legacy/echoes_of_the_cradle#w859occ2, blood_and_legacy/echoes_of_the_cradle#w859occ3, blood_and_legacy/echoes_of_the_cradle#w859occ4, blood_and_legacy/echoes_of_the_cradle#w859occ5, blood_and_legacy/echoes_of_the_cradle#w859occ6 …
+- **discover** ×1 (lines 146): blood_and_legacy/echoes_of_the_cradle#w1780
+- **Isla** ×1 (lines 148) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w17249
+- **Moonwhisper** ×1 (lines 148) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w17250
+- **while** ×7 (lines 148, 192, 194, 212, 220, 256): blood_and_legacy/echoes_of_the_cradle#w312, blood_and_legacy/echoes_of_the_cradle#w312occ2, blood_and_legacy/echoes_of_the_cradle#w312occ3, blood_and_legacy/echoes_of_the_cradle#w312occ4, blood_and_legacy/echoes_of_the_cradle#w312occ5, blood_and_legacy/echoes_of_the_cradle#w312occ6 …
+- **trying** ×2 (lines 148, 178): blood_and_legacy/echoes_of_the_cradle#w1016, blood_and_legacy/echoes_of_the_cradle#w1016occ2
+- **pressed** ×2 (lines 148): blood_and_legacy/echoes_of_the_cradle#w952, blood_and_legacy/echoes_of_the_cradle#w952occ2
+- **wounds** ×2 (lines 148, 206): blood_and_legacy/echoes_of_the_cradle#w3672, blood_and_legacy/echoes_of_the_cradle#w3672occ2
+- **amazement** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w17251
+- **palm** ×2 (lines 148): blood_and_legacy/echoes_of_the_cradle#w2253, blood_and_legacy/echoes_of_the_cradle#w2253occ2
+- **dripped** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w17252
+- **appeared** ×2 (lines 148, 160): blood_and_legacy/echoes_of_the_cradle#w1877, blood_and_legacy/echoes_of_the_cradle#w1877occ2
+- **glyph** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w7043
+- **wound** ×2 (lines 148): blood_and_legacy/echoes_of_the_cradle#w3571, blood_and_legacy/echoes_of_the_cradle#w3571occ2
+- **unsteady** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w17253
+- **pale** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w4951
+- **smeared** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w17254
+- **lifted** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w2259
+- **ruin** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w4823
+- **nearby** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w2017
+- **That** ×1 (lines 148) [variant of that]: blood_and_legacy/echoes_of_the_cradle#w721
+- **Light** ×1 (lines 148) [variant of light]: blood_and_legacy/echoes_of_the_cradle#w6849
+- **bled** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w3572
+- **Viên's** ×2 (lines 148): blood_and_legacy/echoes_of_the_cradle#w5454, blood_and_legacy/echoes_of_the_cradle#w5454occ2
+- **fingers** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w1757
+- **weaving** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w7930
+- **tissue** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w3347
+- **per** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w13896
+- **lending** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w11005
+- **blink** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w13800
+- **irises** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w12364
+- **mirrored** ×2 (lines 148, 248): blood_and_legacy/echoes_of_the_cradle#w11998, blood_and_legacy/echoes_of_the_cradle#w11998occ2
+- **glyphs** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w9137
+- **returning** ×2 (lines 148, 214): blood_and_legacy/echoes_of_the_cradle#w5431, blood_and_legacy/echoes_of_the_cradle#w5431occ2
+- **hue** ×1 (lines 148): blood_and_legacy/echoes_of_the_cradle#w13290
+- **Isla's** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w17249occ2
+- **fluttered** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w13259
+- **open** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w4455
+- **focusing** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w5123
+- **rushed** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w2704
+- **side** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w2961
+- **weak** ×1 (lines 150): blood_and_legacy/echoes_of_the_cradle#w6147
+- **helped** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w715
+- **care** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w3423
+- **touch** ×2 (lines 152, 206): blood_and_legacy/echoes_of_the_cradle#w597, blood_and_legacy/echoes_of_the_cradle#w597occ2
+- **conveying** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w7549
+- **support** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w2349
+- **reassurance** ×2 (lines 152, 238): blood_and_legacy/echoes_of_the_cradle#w7652, blood_and_legacy/echoes_of_the_cradle#w7652occ2
+- **My** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w3848
+- **Viên** ×10 (lines 152, 160, 194, 206, 208, 216, 228, 240, 254, 298) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w5454occ3, blood_and_legacy/echoes_of_the_cradle#w5454occ4, blood_and_legacy/echoes_of_the_cradle#w5454occ5, blood_and_legacy/echoes_of_the_cradle#w5454occ7, blood_and_legacy/echoes_of_the_cradle#w5454occ8, blood_and_legacy/echoes_of_the_cradle#w5454occ9 …
+- **accent** ×1 (lines 152): blood_and_legacy/echoes_of_the_cradle#w6149
+- **underscore** ×1 (lines 154): blood_and_legacy/echoes_of_the_cradle#w17256
+- **wave** ×1 (lines 154): blood_and_legacy/echoes_of_the_cradle#w2499
+- **fresh** ×1 (lines 154): blood_and_legacy/echoes_of_the_cradle#w7657
+- **crack** ×1 (lines 154): blood_and_legacy/echoes_of_the_cradle#w2416
+- **roars** ×1 (lines 154): blood_and_legacy/echoes_of_the_cradle#w11639
+- **ancient legacies** ×2 (lines 154, 196): blood_and_legacy/echoes_of_the_cradle#w821occ8, blood_and_legacy/echoes_of_the_cradle#w821occ10
+- **supernatural** ×2 (lines 164, 194): blood_and_legacy/echoes_of_the_cradle#w8352, blood_and_legacy/echoes_of_the_cradle#w8352occ2
+- **humanity** ×7 (lines 164, 196, 228, 262, 292, 296, 302): blood_and_legacy/echoes_of_the_cradle#w7416, blood_and_legacy/echoes_of_the_cradle#w7416occ2, blood_and_legacy/echoes_of_the_cradle#w7416occ3, blood_and_legacy/echoes_of_the_cradle#w7416occ4, blood_and_legacy/echoes_of_the_cradle#w7416occ5, blood_and_legacy/echoes_of_the_cradle#w7416occ6 …
+- **The comfortable anonymity of agricultural life** ×1 (lines 166): blood_and_legacy/echoes_of_the_cradle#w10occ59
+- **the burden and privilege of wielding powers** ×1 (lines 166): blood_and_legacy/echoes_of_the_cradle#w20occ325
+- **the village square** ×1 (lines 168): blood_and_legacy/echoes_of_the_cradle#w20occ328
+- **a command post** ×1 (lines 168): blood_and_legacy/echoes_of_the_cradle#w27occ79
+- **The elder's weathered face** ×1 (lines 168): blood_and_legacy/echoes_of_the_cradle#w10occ60
+- **Falcon Ridge** ×4 (lines 170, 198, 202, 210) [capitalised mid-sentence]: blood_and_legacy/echoes_of_the_cradle#w14716, blood_and_legacy/echoes_of_the_cradle#w14716occ2, blood_and_legacy/echoes_of_the_cradle#w14716occ3, blood_and_legacy/echoes_of_the_cradle#w14716occ4
+- **a natural formation** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w27occ83
+- **a rocky outcropping** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w27occ84
+- **defensive advantages** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w2081
+- **a clear view of the surrounding terrain** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w27occ85
+- **terrain** ×2 (lines 172, 212): blood_and_legacy/echoes_of_the_cradle#w3128, blood_and_legacy/echoes_of_the_cradle#w3128occ2
+- **a gathering place** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w27occ86
+- **festivals and ceremonies** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w14800
+- **sanctuary** ×1 (lines 172): blood_and_legacy/echoes_of_the_cradle#w4884
+- **the wounded** ×1 (lines 174): blood_and_legacy/echoes_of_the_cradle#w20occ335
+- **the square** ×1 (lines 174): blood_and_legacy/echoes_of_the_cradle#w20occ336
+- **the injured** ×1 (lines 174): blood_and_legacy/echoes_of_the_cradle#w20occ337
+- **Rowan's gathering** ×1 (lines 176): blood_and_legacy/echoes_of_the_cradle#w17186occ4
+- **whatever they are** ×1 (lines 176): blood_and_legacy/echoes_of_the_cradle#w1836
+- **they're too strong** ×1 (lines 176): blood_and_legacy/echoes_of_the_cradle#w139occ41
+- **the pull** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w20occ339
+- **the strange expansion of awareness** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w20occ340
+- **the earlier battle** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w20occ341
+- **the sensation** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w20occ342
+- **Her consciousness** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w74occ6
+- **the minds of the wounded** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w20occ343
+- **direct spiritual contact** ×1 (lines 178): blood_and_legacy/echoes_of_the_cradle#w647
+- **the ground beneath their feet** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w20occ347
+- **the approach of something massive** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w20occ348
+- **The creatures they had faced so far** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w10occ62
+- **the advance scouts** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w20occ349
+- **scouts** ×2 (lines 182, 204): blood_and_legacy/echoes_of_the_cradle#w5631, blood_and_legacy/echoes_of_the_cradle#w5631occ2
+- **a much larger force** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w27occ89
+- **Whatever was coming next** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w5115
+- **their previous trials** ×1 (lines 182): blood_and_legacy/echoes_of_the_cradle#w48occ56
+- **trials** ×2 (lines 182, 296): blood_and_legacy/echoes_of_the_cradle#w9006, blood_and_legacy/echoes_of_the_cradle#w9006occ2
+- **the scythe at his belt** ×1 (lines 184): blood_and_legacy/echoes_of_the_cradle#w20occ350
+- **The weapon** ×1 (lines 184): blood_and_legacy/echoes_of_the_cradle#w10occ63
+- **its earlier blazing state** ×1 (lines 184): blood_and_legacy/echoes_of_the_cradle#w265occ14
+- **the potential for power** ×1 (lines 184): blood_and_legacy/echoes_of_the_cradle#w20occ351
+- **potential** ×5 (lines 184, 244, 252, 288, 294): blood_and_legacy/echoes_of_the_cradle#w40, blood_and_legacy/echoes_of_the_cradle#w40occ2, blood_and_legacy/echoes_of_the_cradle#w40occ3, blood_and_legacy/echoes_of_the_cradle#w40occ4, blood_and_legacy/echoes_of_the_cradle#w40occ5
+- **simple steel and wood construction** ×1 (lines 184): blood_and_legacy/echoes_of_the_cradle#w985occ6
+- **the earth** ×1 (lines 186) [variant of The earth, also a Codex name: location Earth]: blood_and_legacy/echoes_of_the_cradle#w20occ352
+- **the new threats** ×1 (lines 186): blood_and_legacy/echoes_of_the_cradle#w20occ353
+- **An army of beings** ×1 (lines 186): blood_and_legacy/echoes_of_the_cradle#w1702
+- **nightmares and ancient legends** ×1 (lines 186): blood_and_legacy/echoes_of_the_cradle#w7997occ2
+- **the complete annihilation of everything human in the valley** ×1 (lines 186): blood_and_legacy/echoes_of_the_cradle#w20occ354
+- **the bonds of community** ×1 (lines 190): blood_and_legacy/echoes_of_the_cradle#w20occ357
+- **the presence of threats** ×1 (lines 190): blood_and_legacy/echoes_of_the_cradle#w20occ360
+- **the villagers** ×1 (lines 190): blood_and_legacy/echoes_of_the_cradle#w20occ361
+- **the crisis** ×1 (lines 190): blood_and_legacy/echoes_of_the_cradle#w20occ362
+- **Families** ×1 (lines 192) [variant of families]: blood_and_legacy/echoes_of_the_cradle#w17270
+- **essential possessions** ×1 (lines 192): blood_and_legacy/echoes_of_the_cradle#w6202
+- **lifetimes of accumulated memories** ×1 (lines 192): blood_and_legacy/echoes_of_the_cradle#w4359
+- **The elderly and infirm** ×1 (lines 192): blood_and_legacy/echoes_of_the_cradle#w10occ64
+- **elderly** ×3 (lines 192, 204, 206): blood_and_legacy/echoes_of_the_cradle#w17271, blood_and_legacy/echoes_of_the_cradle#w17271occ2, blood_and_legacy/echoes_of_the_cradle#w17271occ3
+- **Parents** ×1 (lines 192) [variant of parents]: blood_and_legacy/echoes_of_the_cradle#w17273
+- **an adventure** ×1 (lines 192): blood_and_legacy/echoes_of_the_cradle#w1138occ19
+- **Tran, Keen, and Viên** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w5453occ26
+- **awakened abilities** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w3114occ5
+- **Tran's enhanced strength** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w5453occ27
+- **clearing blocked paths** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w2539
+- **carrying those who couldn't walk** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w163occ5
+- **Keen's expanded awareness** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w6613occ29
+- **expanded awareness** ×3 (lines 194, 208, 284): blood_and_legacy/echoes_of_the_cradle#w2483occ3, blood_and_legacy/echoes_of_the_cradle#w2483occ4, blood_and_legacy/echoes_of_the_cradle#w2483occ5
+- **guide the column** ×2 (lines 194, 208): blood_and_legacy/echoes_of_the_cradle#w683, blood_and_legacy/echoes_of_the_cradle#w683occ2
+- **dangers** ×4 (lines 194, 204, 208, 286): blood_and_legacy/echoes_of_the_cradle#w17276, blood_and_legacy/echoes_of_the_cradle#w17276occ2, blood_and_legacy/echoes_of_the_cradle#w17276occ3, blood_and_legacy/echoes_of_the_cradle#w17276occ4
+- **safe resting places** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w2408occ2
+- **the most vulnerable** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w20occ368
+- **Viên's healing powers** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w5454occ6
+- **minor injuries** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w2665
+- **injuries** ×2 (lines 194, 206): blood_and_legacy/echoes_of_the_cradle#w2666, blood_and_legacy/echoes_of_the_cradle#w2666occ2
+- **incapacitation** ×1 (lines 194): blood_and_legacy/echoes_of_the_cradle#w10513
+- **The quiet farmers and artisans of Sundrift** ×1 (lines 196): blood_and_legacy/echoes_of_the_cradle#w10occ66
+- **legends and destinies** ×1 (lines 196): blood_and_legacy/echoes_of_the_cradle#w14881occ7
+- **unnatural shadow** ×1 (lines 200): blood_and_legacy/echoes_of_the_cradle#w6027occ4
+- **journey** ×3 (lines 202, 206, 296): blood_and_legacy/echoes_of_the_cradle#w2275, blood_and_legacy/echoes_of_the_cradle#w2275occ2, blood_and_legacy/echoes_of_the_cradle#w2275occ3
+- **guards** ×1 (lines 204): blood_and_legacy/echoes_of_the_cradle#w3476
+- **improvised stretchers** ×1 (lines 204): blood_and_legacy/echoes_of_the_cradle#w9645occ2
+- **parents** ×2 (lines 204, 220) [variant of Parents]: blood_and_legacy/echoes_of_the_cradle#w17283, blood_and_legacy/echoes_of_the_cradle#w17283occ2
+- **shadow creatures** ×1 (lines 206): blood_and_legacy/echoes_of_the_cradle#w799occ10
+- **crimson fire** ×2 (lines 206, 252): blood_and_legacy/echoes_of_the_cradle#w7797occ2, blood_and_legacy/echoes_of_the_cradle#w7797occ4
+- **legendary weapons** ×2 (lines 206, 216): blood_and_legacy/echoes_of_the_cradle#w5652, blood_and_legacy/echoes_of_the_cradle#w5652occ2
+- **fire in his blood** ×2 (lines 208, 246): blood_and_legacy/echoes_of_the_cradle#w3135occ14, blood_and_legacy/echoes_of_the_cradle#w3135occ15
+- **emotional resources** ×1 (lines 208): blood_and_legacy/echoes_of_the_cradle#w1043
+- **agricultural workers** ×1 (lines 210): blood_and_legacy/echoes_of_the_cradle#w5716occ6
+- **individuals** ×3 (lines 210, 220, 222): blood_and_legacy/echoes_of_the_cradle#w1785, blood_and_legacy/echoes_of_the_cradle#w1785occ2, blood_and_legacy/echoes_of_the_cradle#w1785occ3
+- **rocky slopes** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w10361occ2
+- **defensive positions** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w2081occ2
+- **elevation** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w7675
+- **Ancient stone formations** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w3709
+- **natural shelters** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w1888occ12
+- **vulnerable members** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w1730occ4
+- **caves** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w548
+- **overhangs** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w17288
+- **supplies** ×3 (lines 212, 242, 258): blood_and_legacy/echoes_of_the_cradle#w10752, blood_and_legacy/echoes_of_the_cradle#w10752occ2, blood_and_legacy/echoes_of_the_cradle#w10752occ3
+- **equipment** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w7783
+- **water** ×5 (lines 212, 218, 230, 236, 242): blood_and_legacy/echoes_of_the_cradle#w571, blood_and_legacy/echoes_of_the_cradle#w571occ2, blood_and_legacy/echoes_of_the_cradle#w571occ3, blood_and_legacy/echoes_of_the_cradle#w571occ4, blood_and_legacy/echoes_of_the_cradle#w571occ5
+- **spring** ×3 (lines 212, 218, 244): blood_and_legacy/echoes_of_the_cradle#w6070, blood_and_legacy/echoes_of_the_cradle#w6070occ2, blood_and_legacy/echoes_of_the_cradle#w6070occ3
+- **underground sources** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w2146occ3
+- **geological systems** ×1 (lines 212): blood_and_legacy/echoes_of_the_cradle#w475occ2
+- **temporary encampment** ×1 (lines 214): blood_and_legacy/echoes_of_the_cradle#w2437
+- **ceremonial gathering place** ×1 (lines 214): blood_and_legacy/echoes_of_the_cradle#w7458
+- **refuge** ×1 (lines 214): blood_and_legacy/echoes_of_the_cradle#w5321
+- **displaced** ×1 (lines 214): blood_and_legacy/echoes_of_the_cradle#w2128
+- **practical advantages** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w1487occ6
+- **location** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w5048
+- **awakening mastery** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w6039occ9
+- **simple tools** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w985occ10
+- **expanding awareness** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w2177occ2
+- **hidden connections** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w2715
+- **mysterious background** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w11364occ6
+- **current situation** ×1 (lines 216): blood_and_legacy/echoes_of_the_cradle#w580occ3
+- **survivors of Sundrift** ×5 (lines 218, 242, 256, 286, 300): blood_and_legacy/echoes_of_the_cradle#w903occ3, blood_and_legacy/echoes_of_the_cradle#w903occ5, blood_and_legacy/echoes_of_the_cradle#w903occ6, blood_and_legacy/echoes_of_the_cradle#w903occ7, blood_and_legacy/echoes_of_the_cradle#w903occ8
+- **the spring** ×1 (lines 218): blood_and_legacy/echoes_of_the_cradle#w20occ428
+- **Children** ×1 (lines 220) [variant of children]: blood_and_legacy/echoes_of_the_cradle#w5139
+- **the evening air** ×1 (lines 222): blood_and_legacy/echoes_of_the_cradle#w20occ438
+- **the faces of people** ×1 (lines 224): blood_and_legacy/echoes_of_the_cradle#w20occ440
+- **the main group** ×1 (lines 228): blood_and_legacy/echoes_of_the_cradle#w20occ444
+- **Hope** ×1 (lines 230) [variant of hope]: blood_and_legacy/echoes_of_the_cradle#w1962
+- **the people of Sundrift** ×1 (lines 232): blood_and_legacy/echoes_of_the_cradle#w20occ451
+- **the people who stood against impossible odds** ×1 (lines 232): blood_and_legacy/echoes_of_the_cradle#w20occ452
+- **the people who discovered that legends and reality are not as separate as we thought** ×1 (lines 232): blood_and_legacy/echoes_of_the_cradle#w20occ453
+- **his hands** ×1 (lines 234): blood_and_legacy/echoes_of_the_cradle#w136occ97
+- **dark blood** ×1 (lines 234): blood_and_legacy/echoes_of_the_cradle#w1698occ5
+- **The earth** ×1 (lines 236) [variant of the earth, also a Codex name: location Earth]: blood_and_legacy/echoes_of_the_cradle#w10occ74
+- **witnesses to the beginning of something vast and transformative** ×1 (lines 236): blood_and_legacy/echoes_of_the_cradle#w7042
+- **the minds and hearts of those around her** ×1 (lines 238): blood_and_legacy/echoes_of_the_cradle#w20occ457
+- **heritage** ×2 (lines 238, 302): blood_and_legacy/echoes_of_the_cradle#w4739, blood_and_legacy/echoes_of_the_cradle#w4739occ2
+- **human history** ×1 (lines 238): blood_and_legacy/echoes_of_the_cradle#w5447occ13
+- **unnatural twilight** ×3 (lines 240, 266, 272): blood_and_legacy/echoes_of_the_cradle#w6027occ6, blood_and_legacy/echoes_of_the_cradle#w6027occ7, blood_and_legacy/echoes_of_the_cradle#w6027occ8
+- **distant glow of the burning village** ×1 (lines 240): blood_and_legacy/echoes_of_the_cradle#w1707occ2
+- **Temporary shelters** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w9331
+- **salvaged materials** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w9823
+- **natural formations** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w1888occ14
+- **Watch schedules** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w5464
+- **camp** ×3 (lines 242, 264, 286): blood_and_legacy/echoes_of_the_cradle#w9436, blood_and_legacy/echoes_of_the_cradle#w9436occ2, blood_and_legacy/echoes_of_the_cradle#w9436occ3
+- **approaching threats** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w168occ5
+- **Food** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w5723
+- **permanent arrangements** ×1 (lines 242): blood_and_legacy/echoes_of_the_cradle#w942
+- **plant in spring** ×1 (lines 244): blood_and_legacy/echoes_of_the_cradle#w3969
+- **tend in summer** ×1 (lines 244): blood_and_legacy/echoes_of_the_cradle#w6747
+- **harvest in fall** ×1 (lines 244): blood_and_legacy/echoes_of_the_cradle#w2952occ9
+- **rest in winter** ×1 (lines 244): blood_and_legacy/echoes_of_the_cradle#w3791
+- **crimson flames** ×1 (lines 248): blood_and_legacy/echoes_of_the_cradle#w7797occ3
+- **wild animal** ×1 (lines 248): blood_and_legacy/echoes_of_the_cradle#w6058occ2
+- **twilight state** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w7891occ8
+- **silvery threads** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w16201occ2
+- **subtle flows** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w1451occ6
+- **exhaustion radiating from a watchman** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w1736occ5
+- **underlying fear masked by a child's sleep** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w5999
+- **minute shifts in the earth beneath her feet** ×1 (lines 250): blood_and_legacy/echoes_of_the_cradle#w11216
+- **reality-shifting moments** ×1 (lines 252): blood_and_legacy/echoes_of_the_cradle#w62occ16
+- **profound attunement** ×1 (lines 252): blood_and_legacy/echoes_of_the_cradle#w3705occ4
+- **fire-enhanced presence** ×1 (lines 254): blood_and_legacy/echoes_of_the_cradle#w3135occ18
+- **communal bonds** ×1 (lines 254): blood_and_legacy/echoes_of_the_cradle#w13968occ2
+- **hidden fissure in the rock face** ×1 (lines 254): blood_and_legacy/echoes_of_the_cradle#w2715occ2
+- **agricultural community** ×1 (lines 256): blood_and_legacy/echoes_of_the_cradle#w5716occ8
+- **Food supplies** ×1 (lines 258): blood_and_legacy/echoes_of_the_cradle#w5723occ2
+- **permanent shelter** ×1 (lines 258): blood_and_legacy/echoes_of_the_cradle#w942occ3
+- **Defenses** ×1 (lines 258): blood_and_legacy/echoes_of_the_cradle#w17313
+- **role** ×2 (lines 260): blood_and_legacy/echoes_of_the_cradle#w1444, blood_and_legacy/echoes_of_the_cradle#w1444occ2
+- **larger story** ×1 (lines 260): blood_and_legacy/echoes_of_the_cradle#w1452occ9
+- **possibilities** ×4 (lines 262, 284, 298, 302): blood_and_legacy/echoes_of_the_cradle#w6041, blood_and_legacy/echoes_of_the_cradle#w6041occ2, blood_and_legacy/echoes_of_the_cradle#w6041occ3, blood_and_legacy/echoes_of_the_cradle#w6041occ4
+- **essential humanity** ×1 (lines 262): blood_and_legacy/echoes_of_the_cradle#w6202occ3
+- **bruised sky** ×1 (lines 266): blood_and_legacy/echoes_of_the_cradle#w10885
+- **planet** ×1 (lines 268): blood_and_legacy/echoes_of_the_cradle#w268
+- **deep, bruised purples** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w494occ8
+- **sickly ochres** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w11127
+- **dull, throbbing crimson** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w7112
+- **Jagged mountain ranges** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w11340
+- **continental proportions** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w217
+- **stark, angular shadows** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w10950
+- **Star Needle’s cryptic script** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w6579occ15
+- **Thin, luminous rings** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w17317
+- **fractured and asymmetrical** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w2541
+- **cosmic shroud** ×1 (lines 270): blood_and_legacy/echoes_of_the_cradle#w58occ2
+- **umbral penumbra** ×1 (lines 272): blood_and_legacy/echoes_of_the_cradle#w17319
+- **monstrous celestial body** ×1 (lines 272): blood_and_legacy/echoes_of_the_cradle#w11610
+- **connection to the world** ×1 (lines 274): blood_and_legacy/echoes_of_the_cradle#w302occ5
+- **eclipse** ×1 (lines 274): blood_and_legacy/echoes_of_the_cradle#w5594
+- **invasion** ×1 (lines 274): blood_and_legacy/echoes_of_the_cradle#w2888
+- **extinction** ×1 (lines 276): blood_and_legacy/echoes_of_the_cradle#w3251
+- **monstrous, silent usurper** ×1 (lines 276): blood_and_legacy/echoes_of_the_cradle#w11610occ2
+- **uncertainties** ×1 (lines 286): blood_and_legacy/echoes_of_the_cradle#w17324
+- **colossal alien world** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w11571occ2
+- **bruised hues** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w10885occ3
+- **jagged silhouette** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w11110
+- **Star Needle's eerie pulse** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w6579occ16
+- **dying embers of Sundrift** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w1620occ2
+- **fire in Tran's blood** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w3135occ19
+- **defiant, solitary sun** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w7020occ2
+- **deep connections** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w494occ9
+- **fragile web of light** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w4906
+- **universe** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w3472
+- **vast and hostile** ×1 (lines 290): blood_and_legacy/echoes_of_the_cradle#w2181occ9
+- **suffocating gloom** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w4672
+- **different kind of dawn** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w390occ7
+- **new chapter for humanity** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w523occ9
+- **perpetual night** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w4539
+- **alien sky** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w3010occ7
+- **first sparks** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w70occ8
+- **fate of their entire species** ×1 (lines 292): blood_and_legacy/echoes_of_the_cradle#w5541occ3
+- **entire species** ×2 (lines 292, 298): blood_and_legacy/echoes_of_the_cradle#w381occ4, blood_and_legacy/echoes_of_the_cradle#w381occ5
+- **peaceful agricultural life** ×1 (lines 294): blood_and_legacy/echoes_of_the_cradle#w6646occ6
+- **transformation** ×2 (lines 296, 298): blood_and_legacy/echoes_of_the_cradle#w335, blood_and_legacy/echoes_of_the_cradle#w335occ2
+- **fundamental humanity** ×1 (lines 296): blood_and_legacy/echoes_of_the_cradle#w755occ5
+- **guides** ×1 (lines 298): blood_and_legacy/echoes_of_the_cradle#w6066
+- **perils** ×1 (lines 298): blood_and_legacy/echoes_of_the_cradle#w17326
+- **evolution** ×1 (lines 298): blood_and_legacy/echoes_of_the_cradle#w2403
+- **the ashes of the old** ×1 (lines 300): blood_and_legacy/echoes_of_the_cradle#w20occ590
+- **human consciousness** ×1 (lines 300): blood_and_legacy/echoes_of_the_cradle#w5447occ17
+- **The Fifth Coming** ×1 (lines 300): blood_and_legacy/echoes_of_the_cradle#w10occ97
+- **the familiar boundaries of ordinary existence** ×1 (lines 302): blood_and_legacy/echoes_of_the_cradle#w20occ600
+- **the vast, dangerous, magnificent possibilities** ×1 (lines 302): blood_and_legacy/echoes_of_the_cradle#w20occ601
+- **its full heritage** ×1 (lines 302): blood_and_legacy/echoes_of_the_cradle#w265occ30
+- **The age of awakening** ×1 (lines 304): blood_and_legacy/echoes_of_the_cradle#w10occ98
+
+## Not found in the cited line (kept for review)
+
+- L16: morning sun | ?
+- L22: kneel | ?
+- L22: plant | ?
+- L22: whisper | ?
+- L22: walk | ?
+- L24: common tongue | ?
+- L24: merchants | ?
+- L26: hum | ?
+- L28: presence | ?
+- L28: Keen | ?
+- L28: pause | ?
+- L34: the golden morning
+- L40: the herbs in her garden
+- L40: the simple salves and tinctures
+- L42: the hammer
+- L42: the anvil
+- L44: the forge
+- L44: the iron
+- L44: the fire
+- L44: the patterns in the flames
+- L44: the Star Needle
+- L46: the simple wooden desk
+- L48: the columns of figures
+- L50: the village of Sund,drift
+- L50: the ancient rhythms of agricultural life
+- L72: shadow
+- L76: air
+- L88: natural order of the world
+- L92: temporary
+- L106: wide eyes
+- L108: cells
+- L108: consume
+- L116: fire
+- L122: light
+- L140: ourselves
+- L144: hands
+- L150: ...
+- L154: echoed
+- L168: the elder's eyes
+- L170: the village square
+- L170: the ridge
+- L172: Falcon Ridge
+- L174: Elyse's work
+- L176: the weapons he can forge
+- L176: they're too many
+- L180: the wounded
+- L180: the conditions
+- L180: medical knowledge
+- L180: spiritual contact
+- L184: Tran's hand
+- L186: Keen's eyes
+- L186: the depths below the village
+- L186: the threats were gathering
+- L188: the ground beneath their feet
+- L188: the approach of something massive
+- L190: the masterwork of improvised organization
+- L230: healing touch
+- L208: connections
+- L216: resources
+- L216: help
+- L226: the inner source
+- L236: survivors of an attack on their village
+- L248: simple farming tools
+- L254: Star Needle
+- L280: sky
+- L282: generations
+- L284: legends
+- L284: reality
+- L284: heroes
+- L284: legends
+- L284: ordinary men and women
+- L284: courage
+- L288: agricultural life
+- L288: agricultural life
+- L288: agricultural life
+- L288: farmers
+- L288: artisans
+- L288: challenges
+- L288: agricultural life
+- L288: agricultural life
+- L288: agricultural life
+- L288: agricultural life
+- L288: agricultural life
+- L294: transformation
+- L294: farmers
+- L294: legends
+- L294: ordinary mortals
+- L294: inheritors of powers
+- L294: deepest mysteries of existence
+- L298: transcendence
+- L298: limitations of mortal existence
+- L298: conflicts
+- L298: alliances
+- L298: foundations of reality
+- L300: the ancient prophecies
+- L300: the long-dormant bloodlines
+
+> Output cut off at the token cap for lines 140–164: objects late in those lines may be missing.

@@ -1,0 +1,399 @@
+---
+chapter_number: '104'
+chapter: the_discordant_pulse_south/the_rising_tide
+index_kind: objects
+source: book_20_the_discordant_pulse_south/104_the_rising_tide.md
+source_sha256: 25236699e329a1072fedd9c992e5207737c8796e8e95f31041b474a31c8da294
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_discordant_pulse_south/the_rising_tide
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **the grove giants** ×11 (lines 8, 12, 298, 366, 538, 546, 598, 630, 674, 682, 686) [variant of The grove giants]: the_discordant_pulse_south/the_rising_tide#w20occ2, the_discordant_pulse_south/the_rising_tide#w20occ15, the_discordant_pulse_south/the_rising_tide#w20occ319, the_discordant_pulse_south/the_rising_tide#w20occ384, the_discordant_pulse_south/the_rising_tide#w20occ523, the_discordant_pulse_south/the_rising_tide#w20occ542 …
+- **grove giants** ×27 (lines 8, 12, 20, 32, 298, 300, 344, 356, 366, 392, 396, 414, 418, 458, 464, 538, 546, 578, 592, 598, 614, 616, 630, 668, 674, 682, 686): the_discordant_pulse_south/the_rising_tide#w18738, the_discordant_pulse_south/the_rising_tide#w18738occ2, the_discordant_pulse_south/the_rising_tide#w18738occ3, the_discordant_pulse_south/the_rising_tide#w18738occ4, the_discordant_pulse_south/the_rising_tide#w18738occ5, the_discordant_pulse_south/the_rising_tide#w18738occ6 …
+- **giants** ×62 (lines 8, 12, 20, 32, 36, 64, 208, 284, 294, 298, 300, 302, 304, 318, 336, 344, 354, 356, 366, 374, 386, 392, 396, 412, 414, 418, 422, 430, 448, 458, 460, 464, 538, 542, 546, 578, 592, 594, 598, 600, 614, 616, 630, 654, 668, 674, 680, 682, 686): the_discordant_pulse_south/the_rising_tide#w1126, the_discordant_pulse_south/the_rising_tide#w1126occ2, the_discordant_pulse_south/the_rising_tide#w1126occ3, the_discordant_pulse_south/the_rising_tide#w1126occ4, the_discordant_pulse_south/the_rising_tide#w1126occ5, the_discordant_pulse_south/the_rising_tide#w1126occ6 …
+- **the boundary** ×20 (lines 8, 208, 228, 284, 294, 318, 400, 404, 420, 458, 462, 466, 500, 538, 558, 592, 630, 644, 668, 676) [variant of The Boundary]: the_discordant_pulse_south/the_rising_tide#w20occ3, the_discordant_pulse_south/the_rising_tide#w20occ229, the_discordant_pulse_south/the_rising_tide#w20occ255, the_discordant_pulse_south/the_rising_tide#w20occ306, the_discordant_pulse_south/the_rising_tide#w20occ318, the_discordant_pulse_south/the_rising_tide#w20occ341 …
+- **boundary** ×23 (lines 8, 32, 208, 228, 284, 294, 318, 400, 404, 414, 420, 458, 462, 466, 500, 538, 558, 592, 600, 630, 644, 668, 676): the_discordant_pulse_south/the_rising_tide#w1047, the_discordant_pulse_south/the_rising_tide#w1047occ2, the_discordant_pulse_south/the_rising_tide#w1047occ3, the_discordant_pulse_south/the_rising_tide#w1047occ4, the_discordant_pulse_south/the_rising_tide#w1047occ5, the_discordant_pulse_south/the_rising_tide#w1047occ6 …
+- **crystal‑veined face** ×1 (lines 10): the_discordant_pulse_south/the_rising_tide#w1113
+- **water** ×36 (lines 10, 52, 54, 70, 84, 104, 112, 118, 124, 182, 218, 232, 246, 248, 252, 264, 266, 268, 272, 278, 384, 460, 474, 488, 504, 514, 518, 520, 526, 624, 654, 660): the_discordant_pulse_south/the_rising_tide#w571, the_discordant_pulse_south/the_rising_tide#w571occ2, the_discordant_pulse_south/the_rising_tide#w571occ3, the_discordant_pulse_south/the_rising_tide#w571occ4, the_discordant_pulse_south/the_rising_tide#w571occ5, the_discordant_pulse_south/the_rising_tide#w571occ6 …
+- **stone** ×30 (lines 10, 12, 22, 98, 116, 126, 162, 172, 184, 196, 198, 206, 212, 216, 218, 242, 250, 316, 334, 340, 386, 414, 434, 488, 520, 526, 586, 640, 644, 654): the_discordant_pulse_south/the_rising_tide#w340, the_discordant_pulse_south/the_rising_tide#w340occ2, the_discordant_pulse_south/the_rising_tide#w340occ3, the_discordant_pulse_south/the_rising_tide#w340occ4, the_discordant_pulse_south/the_rising_tide#w340occ5, the_discordant_pulse_south/the_rising_tide#w340occ6 …
+- **Nephoretti** ×6 (lines 10, 58, 110, 334, 512, 640) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w688, the_discordant_pulse_south/the_rising_tide#w688occ2, the_discordant_pulse_south/the_rising_tide#w688occ3, the_discordant_pulse_south/the_rising_tide#w688occ4, the_discordant_pulse_south/the_rising_tide#w688occ5, the_discordant_pulse_south/the_rising_tide#w688occ6
+- **Sera** ×74 (lines 12, 20, 38, 48, 72, 94, 98, 116, 118, 120, 140, 156, 158, 174, 178, 182, 184, 212, 234, 236, 252, 256, 276, 308, 312, 316, 324, 334, 352, 360, 362, 366, 370, 400, 404, 416, 420, 422, 424, 426, 430, 432, 436, 438, 448, 452, 466, 478, 490, 498, 510, 516, 520, 524, 538, 542, 558, 602, 610, 612, 618, 622, 624, 628, 630, 640, 642, 658, 670, 682, 684) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w11213, the_discordant_pulse_south/the_rising_tide#w11213occ2, the_discordant_pulse_south/the_rising_tide#w11213occ3, the_discordant_pulse_south/the_rising_tide#w11213occ4, the_discordant_pulse_south/the_rising_tide#w11213occ5, the_discordant_pulse_south/the_rising_tide#w11213occ6 …
+- **eyes** ×24 (lines 12, 20, 90, 168, 178, 216, 256, 286, 312, 316, 324, 370, 386, 418, 422, 434, 448, 504, 512, 524, 610, 640, 682): the_discordant_pulse_south/the_rising_tide#w1180, the_discordant_pulse_south/the_rising_tide#w1180occ2, the_discordant_pulse_south/the_rising_tide#w1180occ3, the_discordant_pulse_south/the_rising_tide#w1180occ4, the_discordant_pulse_south/the_rising_tide#w1180occ5, the_discordant_pulse_south/the_rising_tide#w1180occ6 …
+- **the slow arc of the sun** ×1 (lines 12): the_discordant_pulse_south/the_rising_tide#w20occ12
+- **something** ×53 (lines 12, 14, 22, 30, 46, 104, 110, 122, 142, 158, 162, 202, 212, 242, 250, 256, 264, 298, 312, 322, 344, 362, 372, 394, 418, 432, 436, 438, 440, 464, 472, 494, 504, 506, 512, 570, 576, 598, 614, 618, 644, 654, 658, 662): the_discordant_pulse_south/the_rising_tide#w128, the_discordant_pulse_south/the_rising_tide#w128occ2, the_discordant_pulse_south/the_rising_tide#w128occ3, the_discordant_pulse_south/the_rising_tide#w128occ4, the_discordant_pulse_south/the_rising_tide#w128occ5, the_discordant_pulse_south/the_rising_tide#w128occ6 …
+- **the swamp giants** ×7 (lines 12, 32, 300, 392, 414, 418, 680) [variant of The swamp giants]: the_discordant_pulse_south/the_rising_tide#w20occ14, the_discordant_pulse_south/the_rising_tide#w20occ41, the_discordant_pulse_south/the_rising_tide#w20occ323, the_discordant_pulse_south/the_rising_tide#w20occ412, the_discordant_pulse_south/the_rising_tide#w20occ430, the_discordant_pulse_south/the_rising_tide#w20occ436 …
+- **swamp giants** ×13 (lines 12, 32, 300, 392, 414, 418, 460, 464, 538, 600, 614, 674, 680): the_discordant_pulse_south/the_rising_tide#w12831, the_discordant_pulse_south/the_rising_tide#w12831occ2, the_discordant_pulse_south/the_rising_tide#w12831occ5, the_discordant_pulse_south/the_rising_tide#w12831occ7, the_discordant_pulse_south/the_rising_tide#w12831occ8, the_discordant_pulse_south/the_rising_tide#w12831occ9 …
+- **food** ×5 (lines 12, 34, 64, 206, 602): the_discordant_pulse_south/the_rising_tide#w8219, the_discordant_pulse_south/the_rising_tide#w8219occ2, the_discordant_pulse_south/the_rising_tide#w8219occ3, the_discordant_pulse_south/the_rising_tide#w8219occ4, the_discordant_pulse_south/the_rising_tide#w8219occ5
+- **light** ×34 (lines 12, 26, 54, 98, 104, 116, 126, 136, 146, 174, 196, 202, 206, 242, 246, 250, 272, 412, 416, 470, 472, 484, 488, 504, 510, 512, 514, 528, 546, 558, 640, 654, 682) [variant of Light]: the_discordant_pulse_south/the_rising_tide#w1136, the_discordant_pulse_south/the_rising_tide#w1136occ2, the_discordant_pulse_south/the_rising_tide#w1136occ3, the_discordant_pulse_south/the_rising_tide#w1136occ4, the_discordant_pulse_south/the_rising_tide#w1136occ5, the_discordant_pulse_south/the_rising_tide#w1136occ6 …
+- **Kael** ×33 (lines 14, 22, 30, 164, 170, 200, 238, 258, 292, 352, 388, 394, 400, 406, 428, 446, 466, 470, 476, 494, 526, 548, 552, 556, 560, 576, 586, 602, 608, 622, 640, 646, 680) [capitalised mid-sentence, also a Codex name: character Kael]: the_discordant_pulse_south/the_rising_tide#w8998, the_discordant_pulse_south/the_rising_tide#w8998occ2, the_discordant_pulse_south/the_rising_tide#w8998occ3, the_discordant_pulse_south/the_rising_tide#w8998occ4, the_discordant_pulse_south/the_rising_tide#w8998occ5, the_discordant_pulse_south/the_rising_tide#w8998occ6 …
+- **Teryn** ×63 (lines 14, 24, 26, 34, 36, 40, 146, 152, 164, 168, 176, 184, 198, 208, 216, 230, 236, 242, 254, 260, 264, 272, 300, 306, 340, 346, 352, 364, 372, 386, 390, 396, 402, 416, 418, 428, 434, 440, 448, 464, 468, 472, 492, 496, 506, 510, 520, 528, 546, 550, 562, 578, 602, 612, 616, 624, 632, 654, 658, 674, 682, 684, 686) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w19867, the_discordant_pulse_south/the_rising_tide#w19867occ2, the_discordant_pulse_south/the_rising_tide#w19867occ3, the_discordant_pulse_south/the_rising_tide#w19867occ4, the_discordant_pulse_south/the_rising_tide#w19867occ5, the_discordant_pulse_south/the_rising_tide#w19867occ6 …
+- **the wall** ×18 (lines 14, 22, 146, 164, 204, 228, 230, 288, 308, 340, 386, 464, 546, 578, 622, 674, 680, 686): the_discordant_pulse_south/the_rising_tide#w20occ17, the_discordant_pulse_south/the_rising_tide#w20occ32, the_discordant_pulse_south/the_rising_tide#w20occ160, the_discordant_pulse_south/the_rising_tide#w20occ182, the_discordant_pulse_south/the_rising_tide#w20occ223, the_discordant_pulse_south/the_rising_tide#w20occ254 …
+- **wall** ×25 (lines 14, 22, 116, 136, 146, 164, 204, 228, 230, 270, 288, 308, 340, 386, 416, 464, 546, 572, 578, 602, 622, 674, 680, 686): the_discordant_pulse_south/the_rising_tide#w1709, the_discordant_pulse_south/the_rising_tide#w1709occ2, the_discordant_pulse_south/the_rising_tide#w1709occ3, the_discordant_pulse_south/the_rising_tide#w1709occ4, the_discordant_pulse_south/the_rising_tide#w1709occ5, the_discordant_pulse_south/the_rising_tide#w1709occ6 …
+- **the old road** ×3 (lines 16, 392, 542): the_discordant_pulse_south/the_rising_tide#w20occ19, the_discordant_pulse_south/the_rising_tide#w20occ410, the_discordant_pulse_south/the_rising_tide#w20occ525
+- **massive form** ×1 (lines 16): the_discordant_pulse_south/the_rising_tide#w420
+- **crystal formations** ×4 (lines 16, 246, 264, 512) [variant of Crystal formations]: the_discordant_pulse_south/the_rising_tide#w1113occ2, the_discordant_pulse_south/the_rising_tide#w1113occ13, the_discordant_pulse_south/the_rising_tide#w1113occ16, the_discordant_pulse_south/the_rising_tide#w1113occ27
+- **mountains** ×3 (lines 18, 26, 580): the_discordant_pulse_south/the_rising_tide#w2184, the_discordant_pulse_south/the_rising_tide#w2184occ2, the_discordant_pulse_south/the_rising_tide#w2184occ3
+- **The grove giants** ×15 (lines 20, 32, 300, 344, 356, 396, 414, 418, 458, 464, 578, 592, 614, 616, 668) [variant of the grove giants]: the_discordant_pulse_south/the_rising_tide#w10occ5, the_discordant_pulse_south/the_rising_tide#w10occ11, the_discordant_pulse_south/the_rising_tide#w10occ66, the_discordant_pulse_south/the_rising_tide#w10occ75, the_discordant_pulse_south/the_rising_tide#w10occ77, the_discordant_pulse_south/the_rising_tide#w10occ84 …
+- **the needle** ×41 (lines 22, 36, 48, 68, 90, 136, 144, 150, 162, 188, 194, 212, 234, 246, 258, 294, 316, 322, 362, 376, 394, 432, 436, 466, 470, 488, 512, 520, 526, 544, 562, 576, 594, 602, 616, 622, 624, 638, 676, 682, 684) [variant of The needle]: the_discordant_pulse_south/the_rising_tide#w20occ26, the_discordant_pulse_south/the_rising_tide#w20occ52, the_discordant_pulse_south/the_rising_tide#w20occ63, the_discordant_pulse_south/the_rising_tide#w20occ91, the_discordant_pulse_south/the_rising_tide#w20occ107, the_discordant_pulse_south/the_rising_tide#w20occ148 …
+- **needle** ×47 (lines 22, 36, 48, 68, 90, 136, 144, 150, 188, 194, 212, 234, 246, 258, 294, 316, 322, 362, 376, 394, 400, 416, 432, 436, 466, 470, 488, 494, 512, 520, 526, 544, 546, 562, 576, 594, 602, 614, 616, 622, 624, 638, 648, 676, 682, 684): the_discordant_pulse_south/the_rising_tide#w3481, the_discordant_pulse_south/the_rising_tide#w3481occ2, the_discordant_pulse_south/the_rising_tide#w3481occ3, the_discordant_pulse_south/the_rising_tide#w3481occ4, the_discordant_pulse_south/the_rising_tide#w3481occ5, the_discordant_pulse_south/the_rising_tide#w3481occ6 …
+- **pulse** ×46 (lines 22, 30, 32, 38, 48, 60, 84, 90, 110, 146, 162, 164, 174, 182, 188, 196, 206, 208, 212, 214, 220, 238, 258, 292, 294, 308, 312, 322, 334, 366, 372, 400, 466, 488, 576, 614, 622, 628, 640, 646, 650, 660, 680): the_discordant_pulse_south/the_rising_tide#w1838, the_discordant_pulse_south/the_rising_tide#w1838occ2, the_discordant_pulse_south/the_rising_tide#w1838occ3, the_discordant_pulse_south/the_rising_tide#w1838occ4, the_discordant_pulse_south/the_rising_tide#w1838occ5, the_discordant_pulse_south/the_rising_tide#w1838occ6 …
+- **the rhythm** ×2 (lines 22, 470): the_discordant_pulse_south/the_rising_tide#w20occ27, the_discordant_pulse_south/the_rising_tide#w20occ469
+- **the plaza** ×6 (lines 22, 288, 386, 414, 460, 544): the_discordant_pulse_south/the_rising_tide#w20occ30, the_discordant_pulse_south/the_rising_tide#w20occ311, the_discordant_pulse_south/the_rising_tide#w20occ403, the_discordant_pulse_south/the_rising_tide#w20occ429, the_discordant_pulse_south/the_rising_tide#w20occ459, the_discordant_pulse_south/the_rising_tide#w20occ534
+- **plaza** ×6 (lines 22, 288, 386, 414, 460, 544): the_discordant_pulse_south/the_rising_tide#w11686, the_discordant_pulse_south/the_rising_tide#w11686occ2, the_discordant_pulse_south/the_rising_tide#w11686occ3, the_discordant_pulse_south/the_rising_tide#w11686occ4, the_discordant_pulse_south/the_rising_tide#w11686occ5, the_discordant_pulse_south/the_rising_tide#w11686occ6
+- **hand** ×12 (lines 22, 118, 164, 198, 252, 258, 434, 494, 602, 640, 654, 680): the_discordant_pulse_south/the_rising_tide#w1919, the_discordant_pulse_south/the_rising_tide#w1919occ2, the_discordant_pulse_south/the_rising_tide#w1919occ3, the_discordant_pulse_south/the_rising_tide#w1919occ4, the_discordant_pulse_south/the_rising_tide#w1919occ5, the_discordant_pulse_south/the_rising_tide#w1919occ6 …
+- **fused stone** ×2 (lines 22, 196): the_discordant_pulse_south/the_rising_tide#w4842, the_discordant_pulse_south/the_rising_tide#w4842occ2
+- **snow** ×10 (lines 22, 46, 134, 150, 226, 336, 344, 386, 538, 646): the_discordant_pulse_south/the_rising_tide#w2130, the_discordant_pulse_south/the_rising_tide#w2130occ2, the_discordant_pulse_south/the_rising_tide#w2130occ3, the_discordant_pulse_south/the_rising_tide#w2130occ4, the_discordant_pulse_south/the_rising_tide#w2130occ5, the_discordant_pulse_south/the_rising_tide#w2130occ6 …
+- **dust** ×4 (lines 22, 580, 586): the_discordant_pulse_south/the_rising_tide#w2508, the_discordant_pulse_south/the_rising_tide#w2508occ2, the_discordant_pulse_south/the_rising_tide#w2508occ3, the_discordant_pulse_south/the_rising_tide#w2508occ4
+- **The cold** ×2 (lines 24, 194) [variant of the cold]: the_discordant_pulse_south/the_rising_tide#w10occ6, the_discordant_pulse_south/the_rising_tide#w10occ34
+- **The mountains** ×1 (lines 26): the_discordant_pulse_south/the_rising_tide#w10occ7
+- **The wind** ×3 (lines 26, 46, 318): the_discordant_pulse_south/the_rising_tide#w10occ8, the_discordant_pulse_south/the_rising_tide#w10occ13, the_discordant_pulse_south/the_rising_tide#w10occ72
+- **wind** ×8 (lines 26, 46, 142, 204, 228, 318, 386, 580): the_discordant_pulse_south/the_rising_tide#w579, the_discordant_pulse_south/the_rising_tide#w579occ2, the_discordant_pulse_south/the_rising_tide#w579occ3, the_discordant_pulse_south/the_rising_tide#w579occ4, the_discordant_pulse_south/the_rising_tide#w579occ5, the_discordant_pulse_south/the_rising_tide#w579occ6 …
+- **The pulse** ×13 (lines 30, 32, 60, 196, 220, 258, 312, 366, 466, 576, 650, 660, 680) [variant of the pulse]: the_discordant_pulse_south/the_rising_tide#w10occ9, the_discordant_pulse_south/the_rising_tide#w10occ10, the_discordant_pulse_south/the_rising_tide#w10occ15, the_discordant_pulse_south/the_rising_tide#w10occ35, the_discordant_pulse_south/the_rising_tide#w10occ41, the_discordant_pulse_south/the_rising_tide#w10occ52 …
+- **vrill** ×7 (lines 30, 66, 206, 216, 334, 400, 570): the_discordant_pulse_south/the_rising_tide#w92, the_discordant_pulse_south/the_rising_tide#w92occ2, the_discordant_pulse_south/the_rising_tide#w92occ3, the_discordant_pulse_south/the_rising_tide#w92occ4, the_discordant_pulse_south/the_rising_tide#w92occ5, the_discordant_pulse_south/the_rising_tide#w92occ6 …
+- **the pulse** ×26 (lines 30, 38, 48, 90, 110, 146, 162, 164, 174, 182, 206, 208, 212, 214, 238, 292, 294, 308, 312, 334, 372, 466, 614, 628, 640, 646) [variant of The pulse]: the_discordant_pulse_south/the_rising_tide#w20occ39, the_discordant_pulse_south/the_rising_tide#w20occ53, the_discordant_pulse_south/the_rising_tide#w20occ60, the_discordant_pulse_south/the_rising_tide#w20occ105, the_discordant_pulse_south/the_rising_tide#w20occ121, the_discordant_pulse_south/the_rising_tide#w20occ159 …
+- **the giants** ×14 (lines 32, 64, 208, 284, 302, 354, 366, 374, 386, 412, 422, 448, 542, 654): the_discordant_pulse_south/the_rising_tide#w20occ40, the_discordant_pulse_south/the_rising_tide#w20occ84, the_discordant_pulse_south/the_rising_tide#w20occ228, the_discordant_pulse_south/the_rising_tide#w20occ305, the_discordant_pulse_south/the_rising_tide#w20occ324, the_discordant_pulse_south/the_rising_tide#w20occ372 …
+- **the highlands** ×15 (lines 32, 228, 316, 340, 344, 352, 358, 366, 394, 442, 538, 578, 592, 646, 672): the_discordant_pulse_south/the_rising_tide#w20occ43, the_discordant_pulse_south/the_rising_tide#w20occ257, the_discordant_pulse_south/the_rising_tide#w20occ338, the_discordant_pulse_south/the_rising_tide#w20occ363, the_discordant_pulse_south/the_rising_tide#w20occ364, the_discordant_pulse_south/the_rising_tide#w20occ368 …
+- **highlands** ×15 (lines 32, 228, 316, 340, 344, 352, 358, 366, 394, 442, 538, 578, 592, 646, 672): the_discordant_pulse_south/the_rising_tide#w5429, the_discordant_pulse_south/the_rising_tide#w5429occ2, the_discordant_pulse_south/the_rising_tide#w5429occ3, the_discordant_pulse_south/the_rising_tide#w5429occ4, the_discordant_pulse_south/the_rising_tide#w5429occ5, the_discordant_pulse_south/the_rising_tide#w5429occ6 …
+- **the shelters** ×2 (lines 34, 376): the_discordant_pulse_south/the_rising_tide#w20occ44, the_discordant_pulse_south/the_rising_tide#w20occ397
+- **shelters** ×2 (lines 34, 376): the_discordant_pulse_south/the_rising_tide#w5666, the_discordant_pulse_south/the_rising_tide#w5666occ2
+- **survivors** ×27 (lines 34, 52, 58, 66, 84, 88, 116, 118, 138, 150, 162, 186, 202, 288, 302, 306, 336, 352, 366, 376, 500, 544, 572, 630, 686): the_discordant_pulse_south/the_rising_tide#w903, the_discordant_pulse_south/the_rising_tide#w903occ2, the_discordant_pulse_south/the_rising_tide#w903occ3, the_discordant_pulse_south/the_rising_tide#w903occ4, the_discordant_pulse_south/the_rising_tide#w903occ5, the_discordant_pulse_south/the_rising_tide#w903occ6 …
+- **Renn** ×38 (lines 36, 48, 52, 62, 66, 76, 90, 110, 118, 124, 136, 150, 154, 160, 174, 230, 234, 238, 246, 268, 298, 304, 352, 356, 394, 404, 444, 462, 478, 516, 594, 596, 600, 602, 604, 646, 670, 676) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w19896, the_discordant_pulse_south/the_rising_tide#w19896occ2, the_discordant_pulse_south/the_rising_tide#w19896occ3, the_discordant_pulse_south/the_rising_tide#w19896occ4, the_discordant_pulse_south/the_rising_tide#w19896occ5, the_discordant_pulse_south/the_rising_tide#w19896occ6 …
+- **voice** ×37 (lines 38, 48, 60, 88, 98, 114, 124, 146, 160, 168, 174, 200, 212, 216, 256, 268, 308, 316, 322, 370, 416, 426, 432, 438, 444, 490, 500, 510, 542, 558, 562, 596, 602, 630, 644, 646, 658): the_discordant_pulse_south/the_rising_tide#w1472, the_discordant_pulse_south/the_rising_tide#w1472occ2, the_discordant_pulse_south/the_rising_tide#w1472occ3, the_discordant_pulse_south/the_rising_tide#w1472occ4, the_discordant_pulse_south/the_rising_tide#w1472occ5, the_discordant_pulse_south/the_rising_tide#w1472occ6 …
+- **the storm** ×9 (lines 40, 86, 98, 142, 150, 152, 166, 186, 234) [variant of The storm]: the_discordant_pulse_south/the_rising_tide#w20occ54, the_discordant_pulse_south/the_rising_tide#w20occ102, the_discordant_pulse_south/the_rising_tide#w20occ111, the_discordant_pulse_south/the_rising_tide#w20occ157, the_discordant_pulse_south/the_rising_tide#w20occ164, the_discordant_pulse_south/the_rising_tide#w20occ172 …
+- **storm** ×13 (lines 40, 68, 76, 86, 98, 142, 150, 152, 160, 166, 186, 204, 234): the_discordant_pulse_south/the_rising_tide#w4716, the_discordant_pulse_south/the_rising_tide#w4716occ2, the_discordant_pulse_south/the_rising_tide#w4716occ3, the_discordant_pulse_south/the_rising_tide#w4716occ4, the_discordant_pulse_south/the_rising_tide#w4716occ5, the_discordant_pulse_south/the_rising_tide#w4716occ6 …
+- **The Western Cave** ×1 (lines 44): the_discordant_pulse_south/the_rising_tide#w10occ12
+- **the eastern marsh** ×3 (lines 46, 288, 460): the_discordant_pulse_south/the_rising_tide#w20occ55, the_discordant_pulse_south/the_rising_tide#w20occ312, the_discordant_pulse_south/the_rising_tide#w20occ460
+- **the distant sea** ×1 (lines 46): the_discordant_pulse_south/the_rising_tide#w20occ58
+- **the sharp tang of ozone** ×1 (lines 46): the_discordant_pulse_south/the_rising_tide#w20occ59
+- **melodies** ×4 (lines 48, 212, 542, 642): the_discordant_pulse_south/the_rising_tide#w6500, the_discordant_pulse_south/the_rising_tide#w6500occ2, the_discordant_pulse_south/the_rising_tide#w6500occ3, the_discordant_pulse_south/the_rising_tide#w6500occ4
+- **the settlement** ×15 (lines 48, 134, 142, 206, 286, 338, 376, 386, 438, 500, 544, 594, 632, 670): the_discordant_pulse_south/the_rising_tide#w20occ61, the_discordant_pulse_south/the_rising_tide#w20occ146, the_discordant_pulse_south/the_rising_tide#w20occ153, the_discordant_pulse_south/the_rising_tide#w20occ225, the_discordant_pulse_south/the_rising_tide#w20occ309, the_discordant_pulse_south/the_rising_tide#w20occ358 …
+- **settlement** ×17 (lines 48, 134, 142, 206, 286, 338, 376, 386, 438, 500, 544, 572, 594, 632, 638, 670): the_discordant_pulse_south/the_rising_tide#w10750, the_discordant_pulse_south/the_rising_tide#w10750occ2, the_discordant_pulse_south/the_rising_tide#w10750occ3, the_discordant_pulse_south/the_rising_tide#w10750occ4, the_discordant_pulse_south/the_rising_tide#w10750occ5, the_discordant_pulse_south/the_rising_tide#w10750occ6 …
+- **crystal shards** ×3 (lines 48, 84, 90): the_discordant_pulse_south/the_rising_tide#w1113occ3, the_discordant_pulse_south/the_rising_tide#w1113occ4, the_discordant_pulse_south/the_rising_tide#w1113occ5
+- **the marsh** ×3 (lines 50, 542, 568) [variant of The marsh]: the_discordant_pulse_south/the_rising_tide#w20occ65, the_discordant_pulse_south/the_rising_tide#w20occ526, the_discordant_pulse_south/the_rising_tide#w20occ551
+- **The cave** ×1 (lines 52) [variant of the cave]: the_discordant_pulse_south/the_rising_tide#w10occ14
+- **the water** ×16 (lines 52, 54, 84, 124, 182, 246, 252, 272, 278, 460, 474, 488, 504, 514, 518, 624) [variant of The water]: the_discordant_pulse_south/the_rising_tide#w20occ68, the_discordant_pulse_south/the_rising_tide#w20occ75, the_discordant_pulse_south/the_rising_tide#w20occ100, the_discordant_pulse_south/the_rising_tide#w20occ137, the_discordant_pulse_south/the_rising_tide#w20occ196, the_discordant_pulse_south/the_rising_tide#w20occ275 …
+- **the survivors** ×12 (lines 52, 58, 66, 88, 118, 138, 150, 186, 202, 366, 544, 630): the_discordant_pulse_south/the_rising_tide#w20occ69, the_discordant_pulse_south/the_rising_tide#w20occ79, the_discordant_pulse_south/the_rising_tide#w20occ87, the_discordant_pulse_south/the_rising_tide#w20occ104, the_discordant_pulse_south/the_rising_tide#w20occ130, the_discordant_pulse_south/the_rising_tide#w20occ151 …
+- **the light** ×4 (lines 54, 272, 412, 504) [variant of The light]: the_discordant_pulse_south/the_rising_tide#w20occ71, the_discordant_pulse_south/the_rising_tide#w20occ298, the_discordant_pulse_south/the_rising_tide#w20occ426, the_discordant_pulse_south/the_rising_tide#w20occ496
+- **the sea** ×4 (lines 54, 58, 74, 316): the_discordant_pulse_south/the_rising_tide#w20occ72, the_discordant_pulse_south/the_rising_tide#w20occ81, the_discordant_pulse_south/the_rising_tide#w20occ93, the_discordant_pulse_south/the_rising_tide#w20occ340
+- **waves** ×4 (lines 54, 250, 332, 488): the_discordant_pulse_south/the_rising_tide#w1350, the_discordant_pulse_south/the_rising_tide#w1350occ2, the_discordant_pulse_south/the_rising_tide#w1350occ3, the_discordant_pulse_south/the_rising_tide#w1350occ4
+- **the cave** ×3 (lines 56, 70, 76) [variant of The cave]: the_discordant_pulse_south/the_rising_tide#w20occ78, the_discordant_pulse_south/the_rising_tide#w20occ92, the_discordant_pulse_south/the_rising_tide#w20occ94
+- **chamber** ×27 (lines 58, 102, 104, 106, 112, 118, 124, 142, 158, 164, 174, 202, 204, 212, 232, 234, 244, 258, 270, 278, 362, 474, 486, 512, 516, 624, 654): the_discordant_pulse_south/the_rising_tide#w2662, the_discordant_pulse_south/the_rising_tide#w2662occ2, the_discordant_pulse_south/the_rising_tide#w2662occ3, the_discordant_pulse_south/the_rising_tide#w2662occ4, the_discordant_pulse_south/the_rising_tide#w2662occ5, the_discordant_pulse_south/the_rising_tide#w2662occ6 …
+- **bioluminescence** ×5 (lines 58, 202, 242, 484, 640): the_discordant_pulse_south/the_rising_tide#w1655, the_discordant_pulse_south/the_rising_tide#w1655occ2, the_discordant_pulse_south/the_rising_tide#w1655occ3, the_discordant_pulse_south/the_rising_tide#w1655occ4, the_discordant_pulse_south/the_rising_tide#w1655occ5
+- **the darkness** ×4 (lines 58, 64, 98, 168): the_discordant_pulse_south/the_rising_tide#w20occ80, the_discordant_pulse_south/the_rising_tide#w20occ85, the_discordant_pulse_south/the_rising_tide#w20occ112, the_discordant_pulse_south/the_rising_tide#w20occ186
+- **the faint vrill** ×2 (lines 66, 334): the_discordant_pulse_south/the_rising_tide#w20occ89, the_discordant_pulse_south/the_rising_tide#w20occ347
+- **The storm surge** ×1 (lines 76): the_discordant_pulse_south/the_rising_tide#w10occ18
+- **vibration** ×4 (lines 90, 576, 586, 654): the_discordant_pulse_south/the_rising_tide#w1473, the_discordant_pulse_south/the_rising_tide#w1473occ2, the_discordant_pulse_south/the_rising_tide#w1473occ3, the_discordant_pulse_south/the_rising_tide#w1473occ4
+- **narrow opening** ×1 (lines 92): the_discordant_pulse_south/the_rising_tide#w7153occ2
+- **passage** ×8 (lines 92, 98, 100, 112, 242, 270, 484, 518): the_discordant_pulse_south/the_rising_tide#w1718, the_discordant_pulse_south/the_rising_tide#w1718occ2, the_discordant_pulse_south/the_rising_tide#w1718occ3, the_discordant_pulse_south/the_rising_tide#w1718occ4, the_discordant_pulse_south/the_rising_tide#w1718occ5, the_discordant_pulse_south/the_rising_tide#w1718occ6 …
+- **the passage** ×5 (lines 98, 100, 112, 270, 518) [variant of The passage]: the_discordant_pulse_south/the_rising_tide#w20occ109, the_discordant_pulse_south/the_rising_tide#w20occ115, the_discordant_pulse_south/the_rising_tide#w20occ125, the_discordant_pulse_south/the_rising_tide#w20occ296, the_discordant_pulse_south/the_rising_tide#w20occ509
+- **rock walls** ×1 (lines 98): the_discordant_pulse_south/the_rising_tide#w632occ4
+- **walls** ×15 (lines 98, 104, 162, 168, 182, 196, 204, 216, 218, 242, 246, 344, 376, 528, 544): the_discordant_pulse_south/the_rising_tide#w1114, the_discordant_pulse_south/the_rising_tide#w1114occ2, the_discordant_pulse_south/the_rising_tide#w1114occ3, the_discordant_pulse_south/the_rising_tide#w1114occ4, the_discordant_pulse_south/the_rising_tide#w1114occ5, the_discordant_pulse_south/the_rising_tide#w1114occ6 …
+- **Stalactites** ×1 (lines 104): the_discordant_pulse_south/the_rising_tide#w12974
+- **the chamber** ×16 (lines 104, 112, 118, 124, 142, 164, 174, 202, 204, 232, 244, 270, 278, 362, 516, 654) [variant of The Chamber, variant of The chamber]: the_discordant_pulse_south/the_rising_tide#w20occ118, the_discordant_pulse_south/the_rising_tide#w20occ124, the_discordant_pulse_south/the_rising_tide#w20occ128, the_discordant_pulse_south/the_rising_tide#w20occ140, the_discordant_pulse_south/the_rising_tide#w20occ155, the_discordant_pulse_south/the_rising_tide#w20occ179 …
+- **pool** ×18 (lines 104, 118, 122, 158, 182, 234, 246, 248, 252, 264, 270, 362, 488, 490, 504, 514, 624, 654): the_discordant_pulse_south/the_rising_tide#w562, the_discordant_pulse_south/the_rising_tide#w562occ2, the_discordant_pulse_south/the_rising_tide#w562occ3, the_discordant_pulse_south/the_rising_tide#w562occ4, the_discordant_pulse_south/the_rising_tide#w562occ5, the_discordant_pulse_south/the_rising_tide#w562occ6 …
+- **its surface** ×6 (lines 104, 122, 250, 488, 504): the_discordant_pulse_south/the_rising_tide#w265, the_discordant_pulse_south/the_rising_tide#w265occ2, the_discordant_pulse_south/the_rising_tide#w265occ4, the_discordant_pulse_south/the_rising_tide#w265occ12, the_discordant_pulse_south/the_rising_tide#w265occ13, the_discordant_pulse_south/the_rising_tide#w265occ14
+- **surface** ×10 (lines 104, 122, 126, 246, 250, 278, 488, 504, 518): the_discordant_pulse_south/the_rising_tide#w398, the_discordant_pulse_south/the_rising_tide#w398occ2, the_discordant_pulse_south/the_rising_tide#w398occ3, the_discordant_pulse_south/the_rising_tide#w398occ4, the_discordant_pulse_south/the_rising_tide#w398occ5, the_discordant_pulse_south/the_rising_tide#w398occ6 …
+- **Crystal formations** ×2 (lines 104, 394) [variant of crystal formations]: the_discordant_pulse_south/the_rising_tide#w6504, the_discordant_pulse_south/the_rising_tide#w6504occ2
+- **the walls** ×11 (lines 104, 162, 168, 182, 204, 216, 218, 246, 376, 528, 544): the_discordant_pulse_south/the_rising_tide#w20occ119, the_discordant_pulse_south/the_rising_tide#w20occ174, the_discordant_pulse_south/the_rising_tide#w20occ187, the_discordant_pulse_south/the_rising_tide#w20occ195, the_discordant_pulse_south/the_rising_tide#w20occ219, the_discordant_pulse_south/the_rising_tide#w20occ243 …
+- **Sera’s humming** ×1 (lines 106): the_discordant_pulse_south/the_rising_tide#w11213occ8
+- **fissure** ×11 (lines 116, 118, 124, 126, 204, 232, 242, 476, 518, 654, 656): the_discordant_pulse_south/the_rising_tide#w11114, the_discordant_pulse_south/the_rising_tide#w11114occ2, the_discordant_pulse_south/the_rising_tide#w11114occ3, the_discordant_pulse_south/the_rising_tide#w11114occ4, the_discordant_pulse_south/the_rising_tide#w11114occ5, the_discordant_pulse_south/the_rising_tide#w11114occ6 …
+- **The water** ×7 (lines 118, 232, 264, 266, 268, 504, 660) [variant of the water]: the_discordant_pulse_south/the_rising_tide#w10occ25, the_discordant_pulse_south/the_rising_tide#w10occ46, the_discordant_pulse_south/the_rising_tide#w10occ53, the_discordant_pulse_south/the_rising_tide#w10occ55, the_discordant_pulse_south/the_rising_tide#w10occ57, the_discordant_pulse_south/the_rising_tide#w10occ123 …
+- **the pool** ×12 (lines 118, 122, 234, 248, 252, 264, 270, 362, 504, 514, 624, 654): the_discordant_pulse_south/the_rising_tide#w20occ133, the_discordant_pulse_south/the_rising_tide#w20occ135, the_discordant_pulse_south/the_rising_tide#w20occ265, the_discordant_pulse_south/the_rising_tide#w20occ279, the_discordant_pulse_south/the_rising_tide#w20occ282, the_discordant_pulse_south/the_rising_tide#w20occ288 …
+- **narrow chimney** ×1 (lines 126): the_discordant_pulse_south/the_rising_tide#w7153occ4
+- **the surface** ×3 (lines 126, 278, 518): the_discordant_pulse_south/the_rising_tide#w20occ143, the_discordant_pulse_south/the_rising_tide#w20occ301, the_discordant_pulse_south/the_rising_tide#w20occ512
+- **gate** ×3 (lines 148, 152, 688): the_discordant_pulse_south/the_rising_tide#w8675, the_discordant_pulse_south/the_rising_tide#w8675occ2, the_discordant_pulse_south/the_rising_tide#w8675occ3
+- **the snow** ×4 (lines 150, 226, 344, 646): the_discordant_pulse_south/the_rising_tide#w20occ165, the_discordant_pulse_south/the_rising_tide#w20occ250, the_discordant_pulse_south/the_rising_tide#w20occ366, the_discordant_pulse_south/the_rising_tide#w20occ632
+- **The storm** ×2 (lines 160, 204) [variant of the storm]: the_discordant_pulse_south/the_rising_tide#w10occ30, the_discordant_pulse_south/the_rising_tide#w10occ37
+- **needle’s base** ×1 (lines 162): the_discordant_pulse_south/the_rising_tide#w3481occ9
+- **base** ×7 (lines 162, 198, 212, 294, 466, 520, 638): the_discordant_pulse_south/the_rising_tide#w2480, the_discordant_pulse_south/the_rising_tide#w2480occ2, the_discordant_pulse_south/the_rising_tide#w2480occ3, the_discordant_pulse_south/the_rising_tide#w2480occ4, the_discordant_pulse_south/the_rising_tide#w2480occ5, the_discordant_pulse_south/the_rising_tide#w2480occ6 …
+- **the cold** ×10 (lines 162, 166, 218, 228, 242, 246, 286, 336, 384, 396) [variant of The cold]: the_discordant_pulse_south/the_rising_tide#w20occ177, the_discordant_pulse_south/the_rising_tide#w20occ183, the_discordant_pulse_south/the_rising_tide#w20occ247, the_discordant_pulse_south/the_rising_tide#w20occ251, the_discordant_pulse_south/the_rising_tide#w20occ271, the_discordant_pulse_south/the_rising_tide#w20occ278 …
+- **voices** ×4 (lines 162, 218, 322, 640): the_discordant_pulse_south/the_rising_tide#w2284, the_discordant_pulse_south/the_rising_tide#w2284occ2, the_discordant_pulse_south/the_rising_tide#w2284occ3, the_discordant_pulse_south/the_rising_tide#w2284occ4
+- **song** ×17 (lines 162, 174, 182, 184, 212, 234, 256, 276, 334, 372, 466, 500, 510, 528, 546, 644, 658): the_discordant_pulse_south/the_rising_tide#w2881, the_discordant_pulse_south/the_rising_tide#w2881occ2, the_discordant_pulse_south/the_rising_tide#w2881occ3, the_discordant_pulse_south/the_rising_tide#w2881occ4, the_discordant_pulse_south/the_rising_tide#w2881occ5, the_discordant_pulse_south/the_rising_tide#w2881occ6 …
+- **the crystal veins** ×8 (lines 164, 174, 196, 312, 484, 528, 650, 654) [variant of The crystal veins]: the_discordant_pulse_south/the_rising_tide#w20occ181, the_discordant_pulse_south/the_rising_tide#w20occ191, the_discordant_pulse_south/the_rising_tide#w20occ207, the_discordant_pulse_south/the_rising_tide#w20occ332, the_discordant_pulse_south/the_rising_tide#w20occ474, the_discordant_pulse_south/the_rising_tide#w20occ518 …
+- **crystal veins** ×12 (lines 164, 174, 196, 214, 294, 312, 316, 470, 484, 528, 650, 654): the_discordant_pulse_south/the_rising_tide#w1113occ6, the_discordant_pulse_south/the_rising_tide#w1113occ7, the_discordant_pulse_south/the_rising_tide#w1113occ8, the_discordant_pulse_south/the_rising_tide#w1113occ11, the_discordant_pulse_south/the_rising_tide#w1113occ17, the_discordant_pulse_south/the_rising_tide#w1113occ18 …
+- **the song** ×5 (lines 174, 184, 212, 372, 528): the_discordant_pulse_south/the_rising_tide#w20occ189, the_discordant_pulse_south/the_rising_tide#w20occ199, the_discordant_pulse_south/the_rising_tide#w20occ238, the_discordant_pulse_south/the_rising_tide#w20occ392, the_discordant_pulse_south/the_rising_tide#w20occ520
+- **The Keepers** ×5 (lines 178, 272, 370, 400, 550) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w10occ32, the_discordant_pulse_south/the_rising_tide#w10occ58, the_discordant_pulse_south/the_rising_tide#w10occ81, the_discordant_pulse_south/the_rising_tide#w10occ85, the_discordant_pulse_south/the_rising_tide#w10occ139
+- **the southern continent** ×1 (lines 184): the_discordant_pulse_south/the_rising_tide#w20occ197
+- **Winter’s Heart** ×1 (lines 192): the_discordant_pulse_south/the_rising_tide#w19924occ2
+- **the fused stone walls** ×1 (lines 196): the_discordant_pulse_south/the_rising_tide#w20occ205
+- **the spire** ×3 (lines 198, 472, 650): the_discordant_pulse_south/the_rising_tide#w20occ210, the_discordant_pulse_south/the_rising_tide#w20occ471, the_discordant_pulse_south/the_rising_tide#w20occ635
+- **crystal vein** ×2 (lines 198, 640): the_discordant_pulse_south/the_rising_tide#w1113occ9, the_discordant_pulse_south/the_rising_tide#w1113occ30
+- **The scouts** ×2 (lines 204, 544): the_discordant_pulse_south/the_rising_tide#w10occ38, the_discordant_pulse_south/the_rising_tide#w10occ134
+- **scouts** ×10 (lines 204, 304, 306, 394, 460, 544, 594, 598, 646, 670): the_discordant_pulse_south/the_rising_tide#w5631, the_discordant_pulse_south/the_rising_tide#w5631occ2, the_discordant_pulse_south/the_rising_tide#w5631occ3, the_discordant_pulse_south/the_rising_tide#w5631occ4, the_discordant_pulse_south/the_rising_tide#w5631occ5, the_discordant_pulse_south/the_rising_tide#w5631occ6 …
+- **The vrill‑crystals** ×1 (lines 206): the_discordant_pulse_south/the_rising_tide#w10occ39
+- **The crystal veins** ×4 (lines 214, 294, 316, 470) [variant of the crystal veins]: the_discordant_pulse_south/the_rising_tide#w10occ40, the_discordant_pulse_south/the_rising_tide#w10occ62, the_discordant_pulse_south/the_rising_tide#w10occ70, the_discordant_pulse_south/the_rising_tide#w10occ107
+- **The Chamber** ×1 (lines 224) [variant of the chamber, variant of The chamber]: the_discordant_pulse_south/the_rising_tide#w10occ42
+- **The fissure** ×3 (lines 232, 476, 654): the_discordant_pulse_south/the_rising_tide#w10occ45, the_discordant_pulse_south/the_rising_tide#w10occ110, the_discordant_pulse_south/the_rising_tide#w10occ172
+- **The chamber** ×4 (lines 234, 474, 486, 624) [variant of the chamber, variant of The Chamber]: the_discordant_pulse_south/the_rising_tide#w10occ47, the_discordant_pulse_south/the_rising_tide#w10occ109, the_discordant_pulse_south/the_rising_tide#w10occ116, the_discordant_pulse_south/the_rising_tide#w10occ160
+- **presence** ×9 (lines 234, 250, 266, 362, 472, 506, 514, 624, 658): the_discordant_pulse_south/the_rising_tide#w863, the_discordant_pulse_south/the_rising_tide#w863occ2, the_discordant_pulse_south/the_rising_tide#w863occ3, the_discordant_pulse_south/the_rising_tide#w863occ4, the_discordant_pulse_south/the_rising_tide#w863occ5, the_discordant_pulse_south/the_rising_tide#w863occ6 …
+- **The passage** ×2 (lines 242, 484) [variant of the passage]: the_discordant_pulse_south/the_rising_tide#w10occ48, the_discordant_pulse_south/the_rising_tide#w10occ115
+- **door** ×15 (lines 248, 250, 258, 272, 478, 488, 502, 504, 510, 514, 624, 628): the_discordant_pulse_south/the_rising_tide#w6984, the_discordant_pulse_south/the_rising_tide#w6984occ2, the_discordant_pulse_south/the_rising_tide#w6984occ3, the_discordant_pulse_south/the_rising_tide#w6984occ4, the_discordant_pulse_south/the_rising_tide#w6984occ5, the_discordant_pulse_south/the_rising_tide#w6984occ6 …
+- **Patterns** ×1 (lines 250): the_discordant_pulse_south/the_rising_tide#w17670
+- **spirals** ×2 (lines 250, 488): the_discordant_pulse_south/the_rising_tide#w591, the_discordant_pulse_south/the_rising_tide#w591occ2
+- **geometries** ×2 (lines 250, 488): the_discordant_pulse_south/the_rising_tide#w989, the_discordant_pulse_south/the_rising_tide#w989occ2
+- **the door** ×10 (lines 250, 272, 488, 504, 510, 514, 624, 628) [variant of The Door, variant of The door]: the_discordant_pulse_south/the_rising_tide#w20occ281, the_discordant_pulse_south/the_rising_tide#w20occ297, the_discordant_pulse_south/the_rising_tide#w20occ475, the_discordant_pulse_south/the_rising_tide#w20occ495, the_discordant_pulse_south/the_rising_tide#w20occ500, the_discordant_pulse_south/the_rising_tide#w20occ501 …
+- **consciousness** ×3 (lines 264, 506, 658): the_discordant_pulse_south/the_rising_tide#w30, the_discordant_pulse_south/the_rising_tide#w30occ2, the_discordant_pulse_south/the_rising_tide#w30occ3
+- **crack** ×1 (lines 270): the_discordant_pulse_south/the_rising_tide#w2416
+- **VII. The Thaw** ×1 (lines 282): the_discordant_pulse_south/the_rising_tide#w16941
+- **smaller ones** ×2 (lines 298, 348): the_discordant_pulse_south/the_rising_tide#w1430, the_discordant_pulse_south/the_rising_tide#w1430occ3
+- **the tools** ×2 (lines 298, 402): the_discordant_pulse_south/the_rising_tide#w20occ320, the_discordant_pulse_south/the_rising_tide#w20occ424
+- **tools** ×3 (lines 298, 340, 402): the_discordant_pulse_south/the_rising_tide#w2862, the_discordant_pulse_south/the_rising_tide#w2862occ2, the_discordant_pulse_south/the_rising_tide#w2862occ3
+- **note** ×11 (lines 316, 424, 426, 432, 436, 440, 500, 658, 660, 682): the_discordant_pulse_south/the_rising_tide#w4597, the_discordant_pulse_south/the_rising_tide#w4597occ2, the_discordant_pulse_south/the_rising_tide#w4597occ3, the_discordant_pulse_south/the_rising_tide#w4597occ4, the_discordant_pulse_south/the_rising_tide#w4597occ5, the_discordant_pulse_south/the_rising_tide#w4597occ6 …
+- **VIII. The Gathering** ×1 (lines 330): the_discordant_pulse_south/the_rising_tide#w16952
+- **frozen roots** ×2 (lines 334, 646): the_discordant_pulse_south/the_rising_tide#w1921occ3, the_discordant_pulse_south/the_rising_tide#w1921occ7
+- **tidal flats** ×1 (lines 336): the_discordant_pulse_south/the_rising_tide#w231
+- **volcanic glass** ×1 (lines 340): the_discordant_pulse_south/the_rising_tide#w1511occ2
+- **news** ×1 (lines 342): the_discordant_pulse_south/the_rising_tide#w11243
+- **council** ×6 (lines 352, 362, 544, 602, 610, 630): the_discordant_pulse_south/the_rising_tide#w2785, the_discordant_pulse_south/the_rising_tide#w2785occ2, the_discordant_pulse_south/the_rising_tide#w2785occ3, the_discordant_pulse_south/the_rising_tide#w2785occ4, the_discordant_pulse_south/the_rising_tide#w2785occ5, the_discordant_pulse_south/the_rising_tide#w2785occ6
+- **Spring** ×3 (lines 378, 384, 536): the_discordant_pulse_south/the_rising_tide#w19943, the_discordant_pulse_south/the_rising_tide#w19943occ2, the_discordant_pulse_south/the_rising_tide#w19943occ3
+- **IX. The First Note** ×1 (lines 382): the_discordant_pulse_south/the_rising_tide#w16958
+- **the northern slopes of the plaza wall** ×1 (lines 386): the_discordant_pulse_south/the_rising_tide#w20occ402
+- **the morning wind** ×1 (lines 386): the_discordant_pulse_south/the_rising_tide#w20occ404
+- **The marsh** ×1 (lines 386) [variant of the marsh]: the_discordant_pulse_south/the_rising_tide#w10occ83
+- **A circle of stones** ×1 (lines 394): the_discordant_pulse_south/the_rising_tide#w233occ8
+- **the outer complex** ×2 (lines 394, 594): the_discordant_pulse_south/the_rising_tide#w20occ417, the_discordant_pulse_south/the_rising_tide#w20occ580
+- **outer complex** ×2 (lines 394, 594): the_discordant_pulse_south/the_rising_tide#w12468, the_discordant_pulse_south/the_rising_tide#w12468occ4
+- **the needle’s pulse** ×1 (lines 400): the_discordant_pulse_south/the_rising_tide#w20occ421
+- **The Boundary** ×1 (lines 410) [variant of the boundary]: the_discordant_pulse_south/the_rising_tide#w10occ87
+- **the ancient stone road** ×1 (lines 414): the_discordant_pulse_south/the_rising_tide#w20occ428
+- **The crystal shard** ×3 (lines 416, 420, 432): the_discordant_pulse_south/the_rising_tide#w10occ90, the_discordant_pulse_south/the_rising_tide#w10occ92, the_discordant_pulse_south/the_rising_tide#w10occ96
+- **the needle’s outer wall** ×1 (lines 416): the_discordant_pulse_south/the_rising_tide#w20occ433
+- **peace** ×2 (lines 438, 574): the_discordant_pulse_south/the_rising_tide#w4310, the_discordant_pulse_south/the_rising_tide#w4310occ2
+- **The swamp giants** ×6 (lines 460, 464, 538, 600, 614, 674) [variant of the swamp giants]: the_discordant_pulse_south/the_rising_tide#w10occ101, the_discordant_pulse_south/the_rising_tide#w10occ103, the_discordant_pulse_south/the_rising_tide#w10occ133, the_discordant_pulse_south/the_rising_tide#w10occ153, the_discordant_pulse_south/the_rising_tide#w10occ156, the_discordant_pulse_south/the_rising_tide#w10occ177
+- **The needle** ×5 (lines 466, 494, 546, 614, 648) [variant of the needle]: the_discordant_pulse_south/the_rising_tide#w10occ106, the_discordant_pulse_south/the_rising_tide#w10occ121, the_discordant_pulse_south/the_rising_tide#w10occ135, the_discordant_pulse_south/the_rising_tide#w10occ155, the_discordant_pulse_south/the_rising_tide#w10occ170
+- **The light** ×3 (lines 470, 514, 528) [variant of the light]: the_discordant_pulse_south/the_rising_tide#w10occ108, the_discordant_pulse_south/the_rising_tide#w10occ125, the_discordant_pulse_south/the_rising_tide#w10occ130
+- **The melt** ×1 (lines 476): the_discordant_pulse_south/the_rising_tide#w10occ111
+- **The Door** ×1 (lines 482) [variant of the door, variant of The door]: the_discordant_pulse_south/the_rising_tide#w10occ113
+- **the bioluminescence** ×1 (lines 484): the_discordant_pulse_south/the_rising_tide#w20occ473
+- **a ring of stone** ×1 (lines 488): the_discordant_pulse_south/the_rising_tide#w27occ124
+- **The door** ×2 (lines 488, 502) [variant of the door, variant of The Door]: the_discordant_pulse_south/the_rising_tide#w10occ118, the_discordant_pulse_south/the_rising_tide#w10occ122
+- **the pool’s edge** ×1 (lines 490): the_discordant_pulse_south/the_rising_tide#w20occ479
+- **a crystal formation** ×1 (lines 494): the_discordant_pulse_south/the_rising_tide#w27occ125
+- **a song** ×1 (lines 500): the_discordant_pulse_south/the_rising_tide#w27occ126
+- **work‑songs of the settlement** ×1 (lines 500): the_discordant_pulse_south/the_rising_tide#w371occ5
+- **calls that had brought survivors home** ×1 (lines 500): the_discordant_pulse_south/the_rising_tide#w12177
+- **the note she had exchanged with the grove giant** ×1 (lines 500): the_discordant_pulse_south/the_rising_tide#w20occ489
+- **the voice of the settlement itself** ×1 (lines 500): the_discordant_pulse_south/the_rising_tide#w20occ491
+- **Light** ×2 (lines 504, 650) [variant of light]: the_discordant_pulse_south/the_rising_tide#w6849, the_discordant_pulse_south/the_rising_tide#w6849occ2
+- **a slow vortex** ×1 (lines 504): the_discordant_pulse_south/the_rising_tide#w27occ127
+- **a space** ×1 (lines 512): the_discordant_pulse_south/the_rising_tide#w27occ133
+- **a figure** ×1 (lines 512): the_discordant_pulse_south/the_rising_tide#w27occ134
+- **A wave** ×1 (lines 514): the_discordant_pulse_south/the_rising_tide#w233occ10
+- **the stone floor of the needle’s base** ×1 (lines 520): the_discordant_pulse_south/the_rising_tide#w20occ514
+- **The Keeper** ×10 (lines 526, 546, 562, 622, 628, 630, 632, 682, 686) [capitalised mid-sentence]: the_discordant_pulse_south/the_rising_tide#w10occ127, the_discordant_pulse_south/the_rising_tide#w10occ138, the_discordant_pulse_south/the_rising_tide#w10occ142, the_discordant_pulse_south/the_rising_tide#w10occ158, the_discordant_pulse_south/the_rising_tide#w10occ159, the_discordant_pulse_south/the_rising_tide#w10occ161 …
+- **The resonance keeper** ×1 (lines 526): the_discordant_pulse_south/the_rising_tide#w10occ128
+- **The one who makes the needle work** ×1 (lines 526): the_discordant_pulse_south/the_rising_tide#w10occ129
+- **XIII. The Turning** ×1 (lines 534): the_discordant_pulse_south/the_rising_tide#w16982
+- **rivers** ×1 (lines 538): the_discordant_pulse_south/the_rising_tide#w442
+- **the cleared fields** ×1 (lines 544): the_discordant_pulse_south/the_rising_tide#w20occ533
+- **a meeting hall** ×1 (lines 544): the_discordant_pulse_south/the_rising_tide#w27occ136
+- **the council** ×3 (lines 544, 602, 610): the_discordant_pulse_south/the_rising_tide#w20occ535, the_discordant_pulse_south/the_rising_tide#w20occ586, the_discordant_pulse_south/the_rising_tide#w20occ589
+- **the western sky** ×1 (lines 546): the_discordant_pulse_south/the_rising_tide#w20occ541
+- **a name for this place** ×1 (lines 548): the_discordant_pulse_south/the_rising_tide#w27occ137
+- **the Garden** ×1 (lines 550): the_discordant_pulse_south/the_rising_tide#w20occ544
+- **a grove giant** ×1 (lines 558): the_discordant_pulse_south/the_rising_tide#w27occ141
+- **XIV. The Dividing Line** ×1 (lines 566): the_discordant_pulse_south/the_rising_tide#w17005
+- **midsummer** ×1 (lines 568): the_discordant_pulse_south/the_rising_tide#w19948
+- **outer structures** ×1 (lines 572): the_discordant_pulse_south/the_rising_tide#w12468occ3
+- **old workshops** ×1 (lines 572): the_discordant_pulse_south/the_rising_tide#w2286occ6
+- **ring of fallen columns** ×1 (lines 572): the_discordant_pulse_south/the_rising_tide#w5898occ3
+- **ancient road** ×1 (lines 580): the_discordant_pulse_south/the_rising_tide#w821occ8
+- **XV. The Gathering of Giants** ×1 (lines 590): the_discordant_pulse_south/the_rising_tide#w17018
+- **stone circle** ×2 (lines 594, 674): the_discordant_pulse_south/the_rising_tide#w340occ28, the_discordant_pulse_south/the_rising_tide#w340occ33
+- **fingers** ×1 (lines 610): the_discordant_pulse_south/the_rising_tide#w1757
+- **table** ×1 (lines 610): the_discordant_pulse_south/the_rising_tide#w10197
+- **spring melt** ×1 (lines 624): the_discordant_pulse_south/the_rising_tide#w6070occ3
+- **calls** ×1 (lines 642): the_discordant_pulse_south/the_rising_tide#w12177occ2
+- **The First Blood** ×1 (lines 666): the_discordant_pulse_south/the_rising_tide#w10occ175
+- **stone axes** ×1 (lines 670): the_discordant_pulse_south/the_rising_tide#w340occ32
+- **smoke** ×2 (lines 674, 686): the_discordant_pulse_south/the_rising_tide#w7928, the_discordant_pulse_south/the_rising_tide#w7928occ2
+- **hundreds** ×1 (lines 686): the_discordant_pulse_south/the_rising_tide#w713
+
+## Not found in the cited line (kept for review)
+
+- L16: fused stone of the wall
+- L24: the pulse
+- L28: the wind
+- L36: the western group
+- L36: the ones Ione heard about
+- L38: the western group
+- L38: the ones Ione heard about
+- L50: the cave
+- L54: the clouds
+- L58: the cave
+- L60: the sea
+- L62: the pulse
+- L64: the cave
+- L66: the cave
+- L68: the storm
+- L70: the tide
+- L72: the tide
+- L86: crystal shards
+- L94: Sera’s humming
+- L108: needle
+- L110: needle
+- L114: fissure
+- L120: Sera’s hand
+- L134: needle
+- L140: Sera’s singing
+- L142: Sera’s singing
+- L146: needle
+- L154: gate
+- L156: Teryn
+- L158: Sera’s face
+- L170: the winter
+- L172: the chest
+- L176: the chamber
+- L178: the pool
+- L180: the water
+- L182: the tide
+- L190: 
+- L200: the crystal veins
+- L202: the bioluminescence
+- L210: the giants
+- L216: the pulse
+- L222: 
+- L230: the swamp
+- L234: the water
+- L236: the pool
+- L238: the highlands
+- L240: the pulse
+- L254: voice
+- L260: water
+- L260: crystal formations
+- L260: pulse
+- L262: water
+- L264: presence
+- L270: water
+- L274: song
+- L286: giants
+- L290: wall
+- L296: pulse
+- L300: pulse
+- L302: pulse
+- L310: pulse
+- L314: voice
+- L320: pulse
+- L324: pulse
+- L326: pulse
+- L346: the grove giants
+- L348: the highlands
+- L350: the giants
+- L352: the council
+- L360: the giants
+- L364: the giants
+- L368: the giants
+- L370: the giants
+- L374: the settlement
+- L374: the walls
+- L374: the shelters
+- L374: the needle
+- L380: 
+- L388: the giants
+- L390: the giants
+- L392: the grove giants
+- L406: 
+- L408: 
+- L414: the moss-covered blocks
+- L418: the giants
+- L418: the bodies
+- L418: the rocks
+- L418: the lava
+- L418: the obsidian
+- L418: the sunlight
+- L422: the jaw
+- L424: the giants
+- L426: the giants
+- L428: the stone knife
+- L430: the giants
+- L434: the giants
+- L436: the giants
+- L438: the giants
+- L440: the giants
+- L442: the giants
+- L444: the giants
+- L446: the giants
+- L448: the spire
+- L450: the giants
+- L452: the giants
+- L454: 
+- L456: the Boundary
+- L462: the swamp giants
+- L466: the crystal veins
+- L466: the light
+- L466: the rhythm
+- L468: the spire
+- L468: the core
+- L468: the light
+- L468: the labored rhythm
+- L472: the chamber
+- L478: the door
+- L480: 
+- L488: the upper half
+- L492: the heart
+- L496: the needle
+- L498: a song
+- L508: a song
+- L510: a song
+- L516: the fissure
+- L522: the crystal veins
+- L524: the song
+- L530: the song
+- L532: 
+- L540: the boundary
+- L552: Garden Grove
+- L560: the Second Song
+- L564: 
+- L582: dust cloud
+- L596: swamp giants
+- L598: maps
+- L600: lowlands
+- L604: Sera
+- L604: voice
+- L604: Kael
+- L604: needle’s wall
+- L604: Vairis
+- L604: ledgers
+- L604: food
+- L604: supplies
+- L604: maps
+- L606: Sera
+- L614: Sera
+- L618: Kael
+- L618: wall
+- L618: needle’s pulse
+- L620: Sera
+- L620: Kael
+- L620: door
+- L620: pool
+- L624: pulse
+- L626: Teryn
+- L630: Teryn
+- L634: XVI. The Song of the Grove
+- L642: work-songs
+- L642: stone
+- L644: Kael
+- L644: Vairis
+- L644: Renn
+- L644: scouts
+- L644: highlands
+- L644: caves
+- L644: journeys
+- L644: eastern group
+- L644: hills
+- L644: frozen roots
+- L644: pulse
+- L646: needle
+- L664: 
+- L670: obsidian-tipped spears
+- L676: pulse
+- L678: something
+- L682: wall
+- L684: note

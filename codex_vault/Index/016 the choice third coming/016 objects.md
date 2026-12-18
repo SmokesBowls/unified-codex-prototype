@@ -1,0 +1,173 @@
+---
+chapter_number: '016'
+chapter: sage_saga/the_choice_third_coming
+index_kind: objects
+source: book_04_sage_saga/016_the_choice_third_coming.md
+source_sha256: 6eb82af7d8bcaaa6d4b39027dee178be6ef1bf9354e06dbcf0347aa017f33eb0
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/the_choice_third_coming
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Computational Chambers of Eridu** ×1 (lines 12): L12
+- **Eridu** ×4 (lines 12, 15, 18, 20) [capitalised mid-sentence]: L12, L15, sage_saga/the_choice_third_coming#w5477, sage_saga/the_choice_third_coming#w5477occ2
+- **year 14,000** ×1 (lines 13): L13
+- **Zephyr** ×14 (lines 14, 15, 20, 28, 30, 34, 44, 54, 56, 64, 70, 72, 74) [capitalised mid-sentence]: L14, L15, L15, sage_saga/the_choice_third_coming#w5480, sage_saga/the_choice_third_coming#w5480occ2, sage_saga/the_choice_third_coming#w5480occ3 …
+- **Elder Pazuzu** ×8 (lines 14, 15, 24, 40, 46, 62, 70, 74) [capitalised mid-sentence]: L14, L15, sage_saga/the_choice_third_coming#w3257, sage_saga/the_choice_third_coming#w3257occ2, sage_saga/the_choice_third_coming#w3257occ3, sage_saga/the_choice_third_coming#w3257occ4 …
+- **Pazuzu** ×10 (lines 14, 15, 24, 40, 46, 62, 70, 72, 74) [capitalised mid-sentence]: L14, L15, L15, sage_saga/the_choice_third_coming#w3236, sage_saga/the_choice_third_coming#w3236occ2, sage_saga/the_choice_third_coming#w3236occ3 …
+- **Ishara** ×5 (lines 14, 30, 52, 54, 68) [capitalised mid-sentence]: L14, sage_saga/the_choice_third_coming#w3253, sage_saga/the_choice_third_coming#w3253occ2, sage_saga/the_choice_third_coming#w3253occ3, sage_saga/the_choice_third_coming#w3253occ4
+- **Igigi Council** ×2 (lines 14, 18) [capitalised mid-sentence]: L14, sage_saga/the_choice_third_coming#w3093
+- **Anunnaki battle-forms** ×1 (lines 14): L14
+- **Third Coming** ×3 (lines 15, 16, 18) [capitalised mid-sentence]: L15, L16, sage_saga/the_choice_third_coming#w5172
+- **probability matrices** ×1 (lines 15): L15
+- **survival** ×7 (lines 15, 18, 20, 42, 50, 64, 66): L15, sage_saga/the_choice_third_coming#w814, sage_saga/the_choice_third_coming#w814occ2, sage_saga/the_choice_third_coming#w814occ3, sage_saga/the_choice_third_coming#w814occ4, sage_saga/the_choice_third_coming#w814occ5 …
+- **Anunnaki** ×10 (lines 15, 22, 26, 32, 36, 38, 58, 62, 74) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: L15, sage_saga/the_choice_third_coming#w2976, sage_saga/the_choice_third_coming#w2976occ2, sage_saga/the_choice_third_coming#w2976occ3, sage_saga/the_choice_third_coming#w2976occ4, sage_saga/the_choice_third_coming#w2976occ5 …
+- **resistance** ×3 (lines 15, 42, 76): L15, sage_saga/the_choice_third_coming#w1246, sage_saga/the_choice_third_coming#w1246occ2
+- **quantum foam** ×5 (lines 15, 18, 54, 72, 76): L15, sage_saga/the_choice_third_coming#w150, sage_saga/the_choice_third_coming#w150occ2, sage_saga/the_choice_third_coming#w150occ3, sage_saga/the_choice_third_coming#w150occ4
+- **Great Work** ×3 (lines 15, 32, 52) [capitalised mid-sentence]: L15, sage_saga/the_choice_third_coming#w2033, sage_saga/the_choice_third_coming#w2033occ2
+- **loyalists** ×1 (lines 15): L15
+- **Anunnaki forces** ×1 (lines 15): L15
+- **breach** ×4 (lines 15, 18, 58, 74): L15, sage_saga/the_choice_third_coming#w4599, sage_saga/the_choice_third_coming#w4599occ2, sage_saga/the_choice_third_coming#w4599occ3
+- **playable-cutscene** ×1 (lines 17): sage_saga/the_choice_third_coming#w4828
+- **The Igigi** ×2 (lines 18, 26) [capitalised mid-sentence]: sage_saga/the_choice_third_coming#w10occ2, sage_saga/the_choice_third_coming#w10occ7
+- **calculation matrix** ×4 (lines 20, 42, 56, 74): sage_saga/the_choice_third_coming#w3464, sage_saga/the_choice_third_coming#w3464occ2, sage_saga/the_choice_third_coming#w3464occ3, sage_saga/the_choice_third_coming#w3464occ4
+- **Igigi** ×8 (lines 22, 26, 30, 36, 42, 54, 60, 62) [capitalised mid-sentence]: sage_saga/the_choice_third_coming#w3093occ2, sage_saga/the_choice_third_coming#w3093occ3, sage_saga/the_choice_third_coming#w3093occ4, sage_saga/the_choice_third_coming#w3093occ6, sage_saga/the_choice_third_coming#w3093occ7, sage_saga/the_choice_third_coming#w3093occ8 …
+- **voice** ×7 (lines 22, 24, 30, 34, 40, 46, 58): sage_saga/the_choice_third_coming#w1472, sage_saga/the_choice_third_coming#w1472occ2, sage_saga/the_choice_third_coming#w1472occ3, sage_saga/the_choice_third_coming#w1472occ4, sage_saga/the_choice_third_coming#w1472occ5, sage_saga/the_choice_third_coming#w1472occ6 …
+- **eyes** ×3 (lines 24, 44, 48): sage_saga/the_choice_third_coming#w1180, sage_saga/the_choice_third_coming#w1180occ2, sage_saga/the_choice_third_coming#w1180occ3
+- **fire** ×7 (lines 24, 30, 34, 46, 66, 74): sage_saga/the_choice_third_coming#w3135, sage_saga/the_choice_third_coming#w3135occ2, sage_saga/the_choice_third_coming#w3135occ3, sage_saga/the_choice_third_coming#w3135occ4, sage_saga/the_choice_third_coming#w3135occ5, sage_saga/the_choice_third_coming#w3135occ6 …
+- **the chamber** ×4 (lines 24, 26, 32, 74): sage_saga/the_choice_third_coming#w20occ9, sage_saga/the_choice_third_coming#w20occ10, sage_saga/the_choice_third_coming#w20occ16, sage_saga/the_choice_third_coming#w20occ72
+- **chamber** ×6 (lines 24, 26, 32, 42, 60, 74): sage_saga/the_choice_third_coming#w2662, sage_saga/the_choice_third_coming#w2662occ2, sage_saga/the_choice_third_coming#w2662occ3, sage_saga/the_choice_third_coming#w2662occ4, sage_saga/the_choice_third_coming#w2662occ5, sage_saga/the_choice_third_coming#w2662occ6
+- **geometric acoustics** ×1 (lines 24): sage_saga/the_choice_third_coming#w1175
+- **architects of star systems** ×1 (lines 26): sage_saga/the_choice_third_coming#w5491
+- **weavers of dimensional fabric** ×1 (lines 26): sage_saga/the_choice_third_coming#w5492
+- **builders of worlds** ×1 (lines 26): sage_saga/the_choice_third_coming#w2536
+- **worlds** ×3 (lines 26, 46, 50): sage_saga/the_choice_third_coming#w3155, sage_saga/the_choice_third_coming#w3155occ2, sage_saga/the_choice_third_coming#w3155occ3
+- **consciousness** ×10 (lines 26, 32, 34, 44, 54, 56, 60, 72): sage_saga/the_choice_third_coming#w30, sage_saga/the_choice_third_coming#w30occ2, sage_saga/the_choice_third_coming#w30occ3, sage_saga/the_choice_third_coming#w30occ4, sage_saga/the_choice_third_coming#w30occ5, sage_saga/the_choice_third_coming#w30occ6 …
+- **mathematical mind** ×2 (lines 28, 64): sage_saga/the_choice_third_coming#w590occ2, sage_saga/the_choice_third_coming#w590occ6
+- **emotional weight** ×1 (lines 28): sage_saga/the_choice_third_coming#w1043
+- **pure logic** ×2 (lines 28, 44): sage_saga/the_choice_third_coming#w39, sage_saga/the_choice_third_coming#w39occ2
+- **computational reality** ×1 (lines 28): sage_saga/the_choice_third_coming#w5479occ2
+- **defensive parameters** ×1 (lines 28): sage_saga/the_choice_third_coming#w2081
+- **youngest of the council** ×1 (lines 30): sage_saga/the_choice_third_coming#w319
+- **bio-luminescent skin** ×1 (lines 30): sage_saga/the_choice_third_coming#w3034
+- **patterns** ×2 (lines 30, 52): sage_saga/the_choice_third_coming#w97, sage_saga/the_choice_third_coming#w97occ2
+- **rage** ×1 (lines 30): sage_saga/the_choice_third_coming#w3706
+- **soft glow** ×1 (lines 32): sage_saga/the_choice_third_coming#w1723
+- **Igigi consciousness** ×1 (lines 32): sage_saga/the_choice_third_coming#w3093occ5
+- **collective anguish** ×1 (lines 32): sage_saga/the_choice_third_coming#w405
+- **creators** ×1 (lines 32): sage_saga/the_choice_third_coming#w897
+- **shapers of reality** ×1 (lines 32): sage_saga/the_choice_third_coming#w5505
+- **cosmic project** ×1 (lines 32): sage_saga/the_choice_third_coming#w58occ2
+- **seeding consciousness** ×1 (lines 32): sage_saga/the_choice_third_coming#w5507
+- **galaxy** ×1 (lines 32): sage_saga/the_choice_third_coming#w5508
+- **processing** ×2 (lines 32, 56): sage_saga/the_choice_third_coming#w2074, sage_saga/the_choice_third_coming#w2074occ2
+- **calculations** ×1 (lines 34): sage_saga/the_choice_third_coming#w800
+- **Run** ×1 (lines 40): sage_saga/the_choice_third_coming#w5528
+- **mathematical exposition** ×1 (lines 40): sage_saga/the_choice_third_coming#w590occ3
+- **blade** ×1 (lines 40): sage_saga/the_choice_third_coming#w4553
+- **silk** ×1 (lines 40): sage_saga/the_choice_third_coming#w5530
+- **gentle harmonics** ×1 (lines 42): sage_saga/the_choice_third_coming#w2718
+- **choice** ×8 (lines 42, 44, 60, 66, 72, 76, 80): sage_saga/the_choice_third_coming#w294occ2, sage_saga/the_choice_third_coming#w294occ3, sage_saga/the_choice_third_coming#w294occ4, sage_saga/the_choice_third_coming#w294occ5, sage_saga/the_choice_third_coming#w294occ6, sage_saga/the_choice_third_coming#w294occ7 …
+- **tactical** ×1 (lines 42): sage_saga/the_choice_third_coming#w2992
+- **existential** ×1 (lines 42): sage_saga/the_choice_third_coming#w4808
+- **honor** ×4 (lines 42, 46, 62, 72): sage_saga/the_choice_third_coming#w5397, sage_saga/the_choice_third_coming#w5397occ2, sage_saga/the_choice_third_coming#w5397occ3, sage_saga/the_choice_third_coming#w5397occ4
+- **mathematical space** ×2 (lines 44, 76): sage_saga/the_choice_third_coming#w590occ4, sage_saga/the_choice_third_coming#w590occ8
+- **branching paths** ×1 (lines 44): sage_saga/the_choice_third_coming#w5539
+- **causality** ×1 (lines 44): sage_saga/the_choice_third_coming#w5540
+- **galactic seeding** ×1 (lines 46): sage_saga/the_choice_third_coming#w3018occ2
+- **cadence** ×1 (lines 46): sage_saga/the_choice_third_coming#w5545
+- **immediate** ×1 (lines 46): sage_saga/the_choice_third_coming#w888
+- **Vorthak** ×1 (lines 46) [capitalised mid-sentence]: sage_saga/the_choice_third_coming#w5548
+- **warriors** ×2 (lines 46): sage_saga/the_choice_third_coming#w3368, sage_saga/the_choice_third_coming#w3368occ2
+- **Devourers** ×2 (lines 46, 50) [capitalised mid-sentence]: sage_saga/the_choice_third_coming#w5550, sage_saga/the_choice_third_coming#w5550occ2
+- **courage** ×2 (lines 46, 50): sage_saga/the_choice_third_coming#w1085, sage_saga/the_choice_third_coming#w1085occ2
+- **Their worlds** ×1 (lines 50): sage_saga/the_choice_third_coming#w293occ4
+- **ash** ×1 (lines 50): sage_saga/the_choice_third_coming#w447
+- **bioluminescent patterns** ×1 (lines 52): sage_saga/the_choice_third_coming#w1720
+- **deep blue** ×1 (lines 52): sage_saga/the_choice_third_coming#w494
+- **profound sadness** ×1 (lines 52): sage_saga/the_choice_third_coming#w3705
+- **Battle-forms** ×1 (lines 58): sage_saga/the_choice_third_coming#w5563
+- **transport pods** ×3 (lines 60, 68, 72): sage_saga/the_choice_third_coming#w3094, sage_saga/the_choice_third_coming#w3094occ2, sage_saga/the_choice_third_coming#w3094occ3
+- **personal phase-shift technologies** ×1 (lines 60): sage_saga/the_choice_third_coming#w2107
+- **ancient form** ×1 (lines 62): sage_saga/the_choice_third_coming#w821occ2
+- **power of eons** ×1 (lines 62): sage_saga/the_choice_third_coming#w2566occ2
+- **optimal scatter vectors** ×1 (lines 64): sage_saga/the_choice_third_coming#w749
+- **darkness** ×1 (lines 66): sage_saga/the_choice_third_coming#w1694
+- **blue world** ×1 (lines 76): sage_saga/the_choice_third_coming#w449occ2
+- **unremarkable star** ×1 (lines 76): sage_saga/the_choice_third_coming#w5585
+
+## Not found in the cited line (kept for review)
+
+- L18: computational chambers of Eridu
+- L19: hummed
+- L19: mathematics
+- L19: Zephyr
+- L19: elongated fingers
+- L19: crystalline calculation matrix
+- L19: probability cascades
+- L19: dimensions of light
+- L19: equations
+- L19: survival rate
+- L20: orbital mechanics
+- L20: Igigi council
+- L20: voice
+- L20: cosmic certainty
+- L22: Elder Pazuzu
+- L22: ancient eyes
+- L22: fire
+- L22: gods
+- L22: Pazuzu
+- L22: loyalists
+- L22: Anunnaki forces
+- L22: Eridu
+- L24: The word
+- L26: genetic experiments
+- L26: harvest
+- L26: essence
+- L26: war machines
+- L28: mathematics
+- L34: probability matrix
+- L34: crystalline surface
+- L34: three-dimensional map
+- L34: potential futures
+- L34: branches
+- L34: terminus
+- L34: Igigi extinction
+- L34: Anunnaki conquest
+- L34: scattering
+- L36: Flight
+- L36: retreat
+- L36: surrender
+- L36: strategic relocation
+- L36: control
+- L36: sector
+- L36: dominance
+- L36: centralized command structures
+- L36: fixed orbital positions
+- L36: scatter
+- L36: galactic periphery
+- L44: fourteenth iteration
+- L44: galactic seeding
+- L44: Vorthak
+- L44: warriors
+- L44: Devourers
+- L44: worlds
+- L44: weapons
+- L44: honor
+- L44: courage
+- L44: fire
+- L44: Elder Pazuzu
+- L46: Zephyr
+- L46: weapons
+- L54: calculation matrix
+- L54: crystalline lattice
+- L70: transport pods
+- L72: calculation matrix
+- L74: Anunn. battle-forms
+- L80: first act of freedom

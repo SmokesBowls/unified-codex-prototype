@@ -1,0 +1,258 @@
+---
+chapter_number: '047'
+chapter: the_vigil_of_the_anchor/mika
+index_kind: objects
+source: book_08_the_vigil_of_the_anchor/047_mika.md
+source_sha256: 81956d549bd7bda8518a93b407f3b698fd7f37197f6446617063cf07c8e3c09f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_vigil_of_the_anchor/mika
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **desert** ×4 (lines 7, 19, 43, 79): the_vigil_of_the_anchor/mika#w1508, the_vigil_of_the_anchor/mika#w1508occ2, the_vigil_of_the_anchor/mika#w1508occ3, the_vigil_of_the_anchor/mika#w1508occ4
+- **Legion veterans** ×2 (lines 7, 49): the_vigil_of_the_anchor/mika#w10923, the_vigil_of_the_anchor/mika#w10923occ3
+- **freed slaves** ×3 (lines 7, 41, 49): the_vigil_of_the_anchor/mika#w8012, the_vigil_of_the_anchor/mika#w8012occ3, the_vigil_of_the_anchor/mika#w8012occ4
+- **salt flats** ×1 (lines 7): the_vigil_of_the_anchor/mika#w11496
+- **Stage 1 wings** ×1 (lines 9): the_vigil_of_the_anchor/mika#w14588
+- **the sun** ×2 (lines 9, 103): the_vigil_of_the_anchor/mika#w20occ6, the_vigil_of_the_anchor/mika#w20occ88
+- **Star Needle** ×2 (lines 11, 107) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w6579, the_vigil_of_the_anchor/mika#w6579occ3
+- **walls** ×5 (lines 15, 19, 49, 152): the_vigil_of_the_anchor/mika#w1114, the_vigil_of_the_anchor/mika#w1114occ2, the_vigil_of_the_anchor/mika#w1114occ3, the_vigil_of_the_anchor/mika#w1114occ4, the_vigil_of_the_anchor/mika#w1114occ5
+- **mountain** ×2 (lines 15, 25): the_vigil_of_the_anchor/mika#w717, the_vigil_of_the_anchor/mika#w717occ2
+- **chimneys** ×1 (lines 15): the_vigil_of_the_anchor/mika#w11689
+- **Anunnaki ship** ×1 (lines 15): the_vigil_of_the_anchor/mika#w2976
+- **girders** ×1 (lines 15): the_vigil_of_the_anchor/mika#w11063
+- **support beams** ×1 (lines 15): the_vigil_of_the_anchor/mika#w2349
+- **hull plating** ×1 (lines 15): the_vigil_of_the_anchor/mika#w3818
+- **roofs** ×1 (lines 15): the_vigil_of_the_anchor/mika#w14675
+- **Ironspire** ×9 (lines 17, 41, 49, 51, 103, 105, 152, 192) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w2635, the_vigil_of_the_anchor/mika#w2635occ2, the_vigil_of_the_anchor/mika#w2635occ3, the_vigil_of_the_anchor/mika#w2635occ4, the_vigil_of_the_anchor/mika#w2635occ5, the_vigil_of_the_anchor/mika#w2635occ6 …
+- **Celly Sundrift** ×1 (lines 21): the_vigil_of_the_anchor/mika#w11839
+- **Celly** ×6 (lines 25, 29, 33, 37, 41, 43): the_vigil_of_the_anchor/mika#w11839occ2, the_vigil_of_the_anchor/mika#w11839occ3, the_vigil_of_the_anchor/mika#w11839occ4, the_vigil_of_the_anchor/mika#w11839occ5, the_vigil_of_the_anchor/mika#w11839occ6, the_vigil_of_the_anchor/mika#w11839occ7
+- **The town** ×2 (lines 25, 192): the_vigil_of_the_anchor/mika#w10occ7, the_vigil_of_the_anchor/mika#w10occ46
+- **Stone houses** ×1 (lines 25): the_vigil_of_the_anchor/mika#w2395
+- **metal-reinforced doors** ×1 (lines 25): the_vigil_of_the_anchor/mika#w6899
+- **central well** ×1 (lines 25): the_vigil_of_the_anchor/mika#w2636
+- **pulley system** ×1 (lines 25): the_vigil_of_the_anchor/mika#w14683
+- **Workshops** ×1 (lines 25): the_vigil_of_the_anchor/mika#w14684
+- **genetically-modified crops** ×1 (lines 25): the_vigil_of_the_anchor/mika#w3361
+- **terraced plots** ×1 (lines 25): the_vigil_of_the_anchor/mika#w14685
+- **founders** ×1 (lines 27): the_vigil_of_the_anchor/mika#w10751
+- **Roric** ×5 (lines 27, 31, 33, 35): the_vigil_of_the_anchor/mika#w10742, the_vigil_of_the_anchor/mika#w10742occ2, the_vigil_of_the_anchor/mika#w10742occ3, the_vigil_of_the_anchor/mika#w10742occ4, the_vigil_of_the_anchor/mika#w10742occ5
+- **Kael** ×3 (lines 27, 31, 35) [capitalised mid-sentence, also a Codex name: character Kael]: the_vigil_of_the_anchor/mika#w8998, the_vigil_of_the_anchor/mika#w8998occ2, the_vigil_of_the_anchor/mika#w8998occ3
+- **longhouse** ×1 (lines 31): the_vigil_of_the_anchor/mika#w14688
+- **maps** ×1 (lines 31): the_vigil_of_the_anchor/mika#w10201
+- **building plans** ×1 (lines 31): the_vigil_of_the_anchor/mika#w899
+- **Zephyr's report** ×1 (lines 39): the_vigil_of_the_anchor/mika#w5480
+- **school** ×1 (lines 41): the_vigil_of_the_anchor/mika#w14698
+- **infirmary** ×1 (lines 41): the_vigil_of_the_anchor/mika#w8746
+- **survivors** ×1 (lines 43): the_vigil_of_the_anchor/mika#w903
+- **temporary shelters** ×1 (lines 43): the_vigil_of_the_anchor/mika#w2437
+- **western edge of town** ×1 (lines 45): the_vigil_of_the_anchor/mika#w13877
+- **mountain scar** ×1 (lines 45): the_vigil_of_the_anchor/mika#w717occ3
+- **team** ×1 (lines 45): the_vigil_of_the_anchor/mika#w9754
+- **massive and metallic** ×1 (lines 45): the_vigil_of_the_anchor/mika#w420occ2
+- **rock** ×2 (lines 45, 59): the_vigil_of_the_anchor/mika#w632, the_vigil_of_the_anchor/mika#w632occ2
+- **low hum** ×1 (lines 45): the_vigil_of_the_anchor/mika#w1365
+- **Luminaire's Echo** ×1 (lines 47): the_vigil_of_the_anchor/mika#w11797
+- **dormant network node** ×1 (lines 47): the_vigil_of_the_anchor/mika#w7394
+- **Void Spire infrastructure** ×1 (lines 47): the_vigil_of_the_anchor/mika#w5570
+- **the earth** ×3 (lines 47, 91, 139) [also a Codex name: location Earth]: the_vigil_of_the_anchor/mika#w20occ42, the_vigil_of_the_anchor/mika#w20occ82, the_vigil_of_the_anchor/mika#w20occ111
+- **town's guard** ×1 (lines 49): the_vigil_of_the_anchor/mika#w14679occ4
+- **Star Needle Spire** ×1 (lines 51) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w6579occ2
+- **Nexus** ×2 (lines 51, 61) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w2766, the_vigil_of_the_anchor/mika#w2766occ2
+- **The place** ×2 (lines 57, 81): the_vigil_of_the_anchor/mika#w10occ12, the_vigil_of_the_anchor/mika#w10occ15
+- **her boots** ×1 (lines 59): the_vigil_of_the_anchor/mika#w109occ9
+- **the stone** ×2 (lines 59, 79) [variant of The stone]: the_vigil_of_the_anchor/mika#w20occ52, the_vigil_of_the_anchor/mika#w20occ66
+- **the space** ×1 (lines 63): the_vigil_of_the_anchor/mika#w20occ54
+- **The distance** ×1 (lines 63): the_vigil_of_the_anchor/mika#w10occ14
+- **Three falcons** ×1 (lines 67): the_vigil_of_the_anchor/mika#w142
+- **the valley** ×8 (lines 77, 89, 91, 105, 121, 209, 217) [variant of The valley]: the_vigil_of_the_anchor/mika#w20occ61, the_vigil_of_the_anchor/mika#w20occ74, the_vigil_of_the_anchor/mika#w20occ78, the_vigil_of_the_anchor/mika#w20occ92, the_vigil_of_the_anchor/mika#w20occ94, the_vigil_of_the_anchor/mika#w20occ104 …
+- **the eastern cliff** ×1 (lines 79): the_vigil_of_the_anchor/mika#w20occ63
+- **the slopes** ×1 (lines 79): the_vigil_of_the_anchor/mika#w20occ64
+- **the floor** ×1 (lines 79): the_vigil_of_the_anchor/mika#w20occ65
+- **the cliff face** ×1 (lines 83): the_vigil_of_the_anchor/mika#w20occ67
+- **the falcons' now-visible nest** ×1 (lines 83): the_vigil_of_the_anchor/mika#w20occ68
+- **the scarf** ×3 (lines 85, 91): the_vigil_of_the_anchor/mika#w20occ70, the_vigil_of_the_anchor/mika#w20occ75, the_vigil_of_the_anchor/mika#w20occ76
+- **The one** ×2 (lines 85, 125) [variant of the one]: the_vigil_of_the_anchor/mika#w10occ16, the_vigil_of_the_anchor/mika#w10occ31
+- **the one** ×1 (lines 85) [variant of The one]: the_vigil_of_the_anchor/mika#w20occ71
+- **the stain** ×1 (lines 85): the_vigil_of_the_anchor/mika#w20occ73
+- **His blood** ×1 (lines 85): the_vigil_of_the_anchor/mika#w3129
+- **Her history** ×1 (lines 85): the_vigil_of_the_anchor/mika#w74occ3
+- **The wind** ×1 (lines 89): the_vigil_of_the_anchor/mika#w10occ17
+- **the branch** ×1 (lines 91): the_vigil_of_the_anchor/mika#w20occ81
+- **The makeshift banner** ×1 (lines 93): the_vigil_of_the_anchor/mika#w10occ18
+- **the breeze** ×1 (lines 93): the_vigil_of_the_anchor/mika#w20occ83
+- **Falcon Ridge** ×7 (lines 95, 117, 148, 152, 180, 209, 227) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w14716, the_vigil_of_the_anchor/mika#w14716occ2, the_vigil_of_the_anchor/mika#w14716occ3, the_vigil_of_the_anchor/mika#w14716occ4, the_vigil_of_the_anchor/mika#w14716occ5, the_vigil_of_the_anchor/mika#w14716occ6 …
+- **the south-facing slope** ×1 (lines 103): the_vigil_of_the_anchor/mika#w20occ87
+- **The valley** ×2 (lines 107, 164) [variant of the valley]: the_vigil_of_the_anchor/mika#w10occ21, the_vigil_of_the_anchor/mika#w10occ38
+- **The Star Needle Spire** ×1 (lines 107): the_vigil_of_the_anchor/mika#w10occ22
+- **the western horizon** ×1 (lines 107): the_vigil_of_the_anchor/mika#w20occ96
+- **Zephyr** ×10 (lines 109, 119, 121, 129, 137, 150, 168, 223, 229) [capitalised mid-sentence]: the_vigil_of_the_anchor/mika#w5480occ2, the_vigil_of_the_anchor/mika#w5480occ3, the_vigil_of_the_anchor/mika#w5480occ4, the_vigil_of_the_anchor/mika#w5480occ5, the_vigil_of_the_anchor/mika#w5480occ6, the_vigil_of_the_anchor/mika#w5480occ7 …
+- **the masonry** ×1 (lines 109): the_vigil_of_the_anchor/mika#w20occ98
+- **the scent** ×1 (lines 113): the_vigil_of_the_anchor/mika#w20occ100
+- **ACT 4** ×1 (lines 115) [all caps]: the_vigil_of_the_anchor/mika#w13674occ4
+- **The fields** ×1 (lines 117): the_vigil_of_the_anchor/mika#w10occ23
+- **The huts** ×1 (lines 117): the_vigil_of_the_anchor/mika#w10occ24
+- **The archive** ×2 (lines 117, 148) [variant of the archive]: the_vigil_of_the_anchor/mika#w10occ25, the_vigil_of_the_anchor/mika#w10occ35
+- **the central fire** ×1 (lines 119): the_vigil_of_the_anchor/mika#w20occ101
+- **The First Tongue** ×1 (lines 121): the_vigil_of_the_anchor/mika#w10occ27
+- **the embers** ×2 (lines 121, 170): the_vigil_of_the_anchor/mika#w20occ103, the_vigil_of_the_anchor/mika#w20occ132
+- **The stones** ×1 (lines 121): the_vigil_of_the_anchor/mika#w10occ28
+- **The water** ×1 (lines 121): the_vigil_of_the_anchor/mika#w10occ29
+- **The language of creation** ×1 (lines 123): the_vigil_of_the_anchor/mika#w10occ30
+- **The sound** ×1 (lines 129): the_vigil_of_the_anchor/mika#w10occ32
+- **The stone** ×2 (lines 133, 139) [variant of the stone]: the_vigil_of_the_anchor/mika#w10occ33, the_vigil_of_the_anchor/mika#w10occ34
+- **the archive** ×2 (lines 141, 150) [variant of The archive]: the_vigil_of_the_anchor/mika#w20occ112, the_vigil_of_the_anchor/mika#w20occ117
+- **a blank ledger** ×1 (lines 141): the_vigil_of_the_anchor/mika#w27occ56
+- **the first page** ×2 (lines 143, 199): the_vigil_of_the_anchor/mika#w20occ114, the_vigil_of_the_anchor/mika#w20occ144
+- **The Needle Spire** ×1 (lines 148): the_vigil_of_the_anchor/mika#w10occ36
+- **the Sundrift family** ×1 (lines 148): the_vigil_of_the_anchor/mika#w20occ116
+- **the ridge** ×1 (lines 152): the_vigil_of_the_anchor/mika#w20occ122
+- **the Sundrift Spire-town** ×1 (lines 152): the_vigil_of_the_anchor/mika#w20occ125
+- **the valley entrance** ×1 (lines 154): the_vigil_of_the_anchor/mika#w20occ127
+- **THE QUIET YEARS** ×1 (lines 166) [all caps]: the_vigil_of_the_anchor/mika#w5472occ5
+- **An evening** ×1 (lines 168): the_vigil_of_the_anchor/mika#w1702
+- **The fire** ×1 (lines 168): the_vigil_of_the_anchor/mika#w10occ39
+- **The soldiers** ×1 (lines 168): the_vigil_of_the_anchor/mika#w10occ40
+- **the completed, massive tome** ×1 (lines 170): the_vigil_of_the_anchor/mika#w20occ133
+- **The First Tongue: A Primer for Those Who Would Speak Creation** ×1 (lines 170) [variant of THE FIRST TONGUE: A PRIMER FOR THOSE WHO WOULD SPEAK CREATION]: the_vigil_of_the_anchor/mika#w10occ41
+- **The book** ×1 (lines 172): the_vigil_of_the_anchor/mika#w10occ42
+- **The scars** ×1 (lines 174): the_vigil_of_the_anchor/mika#w10occ43
+- **The stars** ×1 (lines 180): the_vigil_of_the_anchor/mika#w10occ45
+- **the bustling streets of Ironspire** ×1 (lines 192): the_vigil_of_the_anchor/mika#w20occ137
+- **children** ×1 (lines 192): the_vigil_of_the_anchor/mika#w640
+- **blacksmiths** ×1 (lines 192): the_vigil_of_the_anchor/mika#w14769
+- **the smell of baking bread** ×1 (lines 192): the_vigil_of_the_anchor/mika#w20occ138
+- **the new library** ×1 (lines 192): the_vigil_of_the_anchor/mika#w20occ140
+- **Celly Sundrift's greatest project** ×1 (lines 192): the_vigil_of_the_anchor/mika#w11839occ8
+- **the hushed interior** ×1 (lines 194): the_vigil_of_the_anchor/mika#w20occ141
+- **the package** ×1 (lines 194): the_vigil_of_the_anchor/mika#w20occ142
+- **THE FIRST TONGUE: A PRIMER FOR THOSE WHO WOULD SPEAK CREATION** ×1 (lines 196) [all caps, variant of The First Tongue: A Primer for Those Who Would Speak Creation]: the_vigil_of_the_anchor/mika#w5472occ6
+- **the scholars** ×1 (lines 201): the_vigil_of_the_anchor/mika#w20occ145
+- **the seekers** ×1 (lines 201): the_vigil_of_the_anchor/mika#w20occ146
+- **the next generation** ×1 (lines 201): the_vigil_of_the_anchor/mika#w20occ147
+- **the gardener** ×1 (lines 205): the_vigil_of_the_anchor/mika#w20occ151
+- **the girl** ×1 (lines 207): the_vigil_of_the_anchor/mika#w20occ152
+- **the porch of their hut** ×1 (lines 209): the_vigil_of_the_anchor/mika#w20occ155
+- **the blueflowers** ×1 (lines 217): the_vigil_of_the_anchor/mika#w20occ161
+- **the cool stone** ×1 (lines 217): the_vigil_of_the_anchor/mika#w20occ162
+- **the weathered book** ×1 (lines 225): the_vigil_of_the_anchor/mika#w20occ171
+- **a hand** ×1 (lines 229): the_vigil_of_the_anchor/mika#w27occ78
+
+## Not found in the cited line (kept for review)
+
+- L13: horizon
+- L23: Legion
+- L23: freed slaves
+- L29: Roric
+- L29: Kael
+- L33: cots
+- L45: excavation
+- L53: plateau
+- L53: ridges
+- L53: wind-scoured stone
+- L61: the stone
+- L65: the sky
+- L67: the sky
+- L67: the sky
+- L69: the sky
+- L71: the sky
+- L73: the sky
+- L75: the valley
+- L77: the rise
+- L79: the valley
+- L79: the stream
+- L79: the waterfall
+- L79: the ancient, gnarled trees
+- L79: the soil
+- L81: the plateau
+- L85: the pattern
+- L85: the falcon
+- L85: the dragon
+- L85: the fabric
+- L87: the wind
+- L93: the fabric
+- L95: the valley
+- L95: the stream
+- L95: the north
+- L97: ACT 3
+- L99: ACT 4
+- L101: the fields
+- L101: the huts
+- L101: the archive
+- L101: the stone building
+- L101: the vaulted ceiling
+- L101: the shelves
+- L103: the seeds
+- L103: the tools
+- L103: the caravan
+- L103: the storage cache
+- L105: the perimeter wall
+- L107: the sightline
+- L109: the wall
+- L111: the perimeter
+- L117: the houses
+- L117: the stone building
+- L117: the vaulted ceiling
+- L117: the shelves
+- L121: the dreams
+- L125: the world
+- L125: the valley's dreams
+- L127: the word
+- L129: the vibration
+- L129: the pressure change
+- L129: the feeling
+- L129: the potential lifting
+- L131: the stone
+- L131: the fist-sized stone
+- L131: the hand
+- L135: the stone
+- L135: the hand
+- L137: the stone
+- L137: the hand
+- L144: the pen | ?
+- L148: the Falcon Ridge
+- L150: the Needle Spire
+- L150: the Sundrift Spire-town
+- L150: Falcon Ridge
+- L156: a pack
+- L158: the valley
+- L160: the valley
+- L162: the valley
+- L168: the commanders
+- L176: the book
+- L178: the book
+- L182: the bed
+- L184: the morning
+- L192: the grand structure of stone and glass
+- L194: the high windows
+- L194: the central pedestal of polished black stone
+- L197: the book
+- L199: the dedication
+- L203: the bread
+- L203: the blueflowers
+- L211: the banner
+- L211: the scarf
+- L211: the bloodstain
+- L211: the pattern
+- L211: the stone marker
+- L213: the stone marker
+- L214: the scarf
+- L214: the bloodstain
+- L214: the pattern
+- L214: the stone marker
+- L215: the banner
+- L219: the stream
+- L219: the trees
+- L219: the home
+- L219: the mission
+- L219: the life
+- L219: the love
+- L221: the bond
+- L221: Luminaire's distant, eternal Echo
+- L223: the wings

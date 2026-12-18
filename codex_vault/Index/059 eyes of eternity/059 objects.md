@@ -1,0 +1,607 @@
+---
+chapter_number: '059'
+chapter: infernal_vigil/eyes_of_eternity
+index_kind: objects
+source: book_10_infernal_vigil/059_eyes_of_eternity.md
+source_sha256: 3cd0842c35103177a5210fc800c876296c14c61bfa6e94cd71c35bc3d9fd5154
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · infernal_vigil/eyes_of_eternity
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **The** ×51 (lines 4, 11, 14, 16, 18, 19, 20, 21, 27, 29, 31, 33, 37, 39, 41, 42, 48, 50, 54, 56, 58, 62, 68, 72, 74, 76, 80, 84, 86, 92, 100, 102, 106, 108, 110, 114, 134, 138, 145) [capitalised mid-sentence, variant of the, variant of THE]: infernal_vigil/eyes_of_eternity#w10, infernal_vigil/eyes_of_eternity#w10occ2, infernal_vigil/eyes_of_eternity#w10occ3, infernal_vigil/eyes_of_eternity#w10occ4, infernal_vigil/eyes_of_eternity#w10occ5, infernal_vigil/eyes_of_eternity#w10occ6 …
+- **Swammi** ×9 (lines 9, 50, 58, 60, 62, 66, 76, 98, 108) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17054, infernal_vigil/eyes_of_eternity#w17054occ2, infernal_vigil/eyes_of_eternity#w17054occ3, infernal_vigil/eyes_of_eternity#w17054occ4, infernal_vigil/eyes_of_eternity#w17054occ5, infernal_vigil/eyes_of_eternity#w17054occ6 …
+- **consciousness** ×5 (lines 9, 33, 48, 50, 86): infernal_vigil/eyes_of_eternity#w30, infernal_vigil/eyes_of_eternity#w30occ2, infernal_vigil/eyes_of_eternity#w30occ3, infernal_vigil/eyes_of_eternity#w30occ4, infernal_vigil/eyes_of_eternity#w30occ5
+- **be** ×9 (lines 9, 25, 52, 66, 82, 98): infernal_vigil/eyes_of_eternity#w368, infernal_vigil/eyes_of_eternity#w368occ2, infernal_vigil/eyes_of_eternity#w368occ3, infernal_vigil/eyes_of_eternity#w368occ4, infernal_vigil/eyes_of_eternity#w368occ5, infernal_vigil/eyes_of_eternity#w368occ6 …
+- **an ocean** ×2 (lines 9, 138): infernal_vigil/eyes_of_eternity#w1138, infernal_vigil/eyes_of_eternity#w1138occ6
+- **the** ×150 (lines 9, 11, 13, 14, 18, 20, 23, 25, 29, 31, 33, 37, 39, 48, 50, 52, 54, 58, 60, 62, 64, 66, 72, 74, 82, 84, 86, 88, 92, 98, 100, 102, 104, 108, 110, 112, 114, 118, 122, 124, 126, 128, 130, 134, 138) [variant of The, variant of THE]: infernal_vigil/eyes_of_eternity#w20, infernal_vigil/eyes_of_eternity#w20occ2, infernal_vigil/eyes_of_eternity#w20occ3, infernal_vigil/eyes_of_eternity#w20occ4, infernal_vigil/eyes_of_eternity#w20occ5, infernal_vigil/eyes_of_eternity#w20occ6 …
+- **silence** ×5 (lines 11, 74, 92): infernal_vigil/eyes_of_eternity#w665, infernal_vigil/eyes_of_eternity#w665occ2, infernal_vigil/eyes_of_eternity#w665occ3, infernal_vigil/eyes_of_eternity#w665occ4, infernal_vigil/eyes_of_eternity#w665occ5
+- **before** ×5 (lines 11, 14, 20, 23, 80): infernal_vigil/eyes_of_eternity#w326, infernal_vigil/eyes_of_eternity#w326occ2, infernal_vigil/eyes_of_eternity#w326occ3, infernal_vigil/eyes_of_eternity#w326occ4, infernal_vigil/eyes_of_eternity#w326occ5
+- **what** ×3 (lines 11, 66): infernal_vigil/eyes_of_eternity#w205, infernal_vigil/eyes_of_eternity#w205occ2, infernal_vigil/eyes_of_eternity#w205occ3
+- **day** ×3 (lines 11, 86): infernal_vigil/eyes_of_eternity#w792, infernal_vigil/eyes_of_eternity#w792occ2, infernal_vigil/eyes_of_eternity#w792occ3
+- **agony** ×3 (lines 11, 48, 72): infernal_vigil/eyes_of_eternity#w4850, infernal_vigil/eyes_of_eternity#w4850occ2, infernal_vigil/eyes_of_eternity#w4850occ3
+- **I** ×50 (lines 14, 25, 50, 52, 54, 62, 70, 72, 82, 86, 92, 96, 98, 100, 102, 104, 108, 110, 112, 118, 122, 124, 128, 130, 140, 144) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w337, infernal_vigil/eyes_of_eternity#w337occ2, infernal_vigil/eyes_of_eternity#w337occ3, infernal_vigil/eyes_of_eternity#w337occ4, infernal_vigil/eyes_of_eternity#w337occ5, infernal_vigil/eyes_of_eternity#w337occ6 …
+- **metals** ×1 (lines 14): infernal_vigil/eyes_of_eternity#w10009
+- **void** ×5 (lines 14, 48, 60, 118): infernal_vigil/eyes_of_eternity#w1123, infernal_vigil/eyes_of_eternity#w1123occ2, infernal_vigil/eyes_of_eternity#w1123occ3, infernal_vigil/eyes_of_eternity#w1123occ4, infernal_vigil/eyes_of_eternity#w1123occ5
+- **essence** ×8 (lines 14, 54, 66, 72, 84, 98, 118, 128): infernal_vigil/eyes_of_eternity#w497, infernal_vigil/eyes_of_eternity#w497occ2, infernal_vigil/eyes_of_eternity#w497occ3, infernal_vigil/eyes_of_eternity#w497occ4, infernal_vigil/eyes_of_eternity#w497occ5, infernal_vigil/eyes_of_eternity#w497occ6 …
+- **worlds** ×2 (lines 14, 62): infernal_vigil/eyes_of_eternity#w3155, infernal_vigil/eyes_of_eternity#w3155occ2
+- **million** ×2 (lines 14, 62): infernal_vigil/eyes_of_eternity#w1293, infernal_vigil/eyes_of_eternity#w1293occ2
+- **ancient** ×3 (lines 14, 33, 86): infernal_vigil/eyes_of_eternity#w821, infernal_vigil/eyes_of_eternity#w821occ2, infernal_vigil/eyes_of_eternity#w821occ3
+- **dust** ×2 (lines 14, 84): infernal_vigil/eyes_of_eternity#w2508, infernal_vigil/eyes_of_eternity#w2508occ2
+- **last** ×2 (lines 14, 82): infernal_vigil/eyes_of_eternity#w1234, infernal_vigil/eyes_of_eternity#w1234occ2
+- **world** ×2 (lines 14, 62): infernal_vigil/eyes_of_eternity#w510, infernal_vigil/eyes_of_eternity#w510occ2
+- **weight** ×5 (lines 16, 25, 86, 112, 138): infernal_vigil/eyes_of_eternity#w343, infernal_vigil/eyes_of_eternity#w343occ2, infernal_vigil/eyes_of_eternity#w343occ3, infernal_vigil/eyes_of_eternity#w343occ4, infernal_vigil/eyes_of_eternity#w343occ5
+- **cosmic** ×4 (lines 19, 31, 62, 64): infernal_vigil/eyes_of_eternity#w58, infernal_vigil/eyes_of_eternity#w58occ2, infernal_vigil/eyes_of_eternity#w58occ3, infernal_vigil/eyes_of_eternity#w58occ4
+- **long** ×5 (lines 19, 23, 62, 66, 122): infernal_vigil/eyes_of_eternity#w2024, infernal_vigil/eyes_of_eternity#w2024occ2, infernal_vigil/eyes_of_eternity#w2024occ3, infernal_vigil/eyes_of_eternity#w2024occ4, infernal_vigil/eyes_of_eternity#w2024occ5
+- **dark** ×2 (lines 19, 74): infernal_vigil/eyes_of_eternity#w1698, infernal_vigil/eyes_of_eternity#w1698occ2
+- **Assyrian** ×3 (lines 21, 62, 100) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17069, infernal_vigil/eyes_of_eternity#w17069occ2, infernal_vigil/eyes_of_eternity#w17069occ3
+- **specific** ×3 (lines 21, 62): infernal_vigil/eyes_of_eternity#w1206, infernal_vigil/eyes_of_eternity#w1206occ2, infernal_vigil/eyes_of_eternity#w1206occ3
+- **human** ×3 (lines 21, 72, 104): infernal_vigil/eyes_of_eternity#w5447, infernal_vigil/eyes_of_eternity#w5447occ2, infernal_vigil/eyes_of_eternity#w5447occ3
+- **different** ×2 (lines 21, 62): infernal_vigil/eyes_of_eternity#w390, infernal_vigil/eyes_of_eternity#w390occ2
+- **supernovae** ×2 (lines 21, 60): infernal_vigil/eyes_of_eternity#w16434, infernal_vigil/eyes_of_eternity#w16434occ2
+- **Sun’s** ×3 (lines 23, 82): infernal_vigil/eyes_of_eternity#w13764, infernal_vigil/eyes_of_eternity#w13764occ2, infernal_vigil/eyes_of_eternity#w13764occ3
+- **feel** ×8 (lines 23, 25, 50, 60, 62, 112, 128): infernal_vigil/eyes_of_eternity#w642, infernal_vigil/eyes_of_eternity#w642occ2, infernal_vigil/eyes_of_eternity#w642occ3, infernal_vigil/eyes_of_eternity#w642occ4, infernal_vigil/eyes_of_eternity#w642occ5, infernal_vigil/eyes_of_eternity#w642occ6 …
+- **planet** ×2 (lines 23, 64): infernal_vigil/eyes_of_eternity#w268, infernal_vigil/eyes_of_eternity#w268occ2
+- **father** ×3 (lines 25, 52, 84): infernal_vigil/eyes_of_eternity#w14905, infernal_vigil/eyes_of_eternity#w14905occ2, infernal_vigil/eyes_of_eternity#w14905occ3
+- **must** ×4 (lines 25, 66, 84): infernal_vigil/eyes_of_eternity#w545, infernal_vigil/eyes_of_eternity#w545occ2, infernal_vigil/eyes_of_eternity#w545occ3, infernal_vigil/eyes_of_eternity#w545occ4
+- **The Bronze Dragon’s call** ×1 (lines 25): infernal_vigil/eyes_of_eternity#w10occ9
+- **Bronze** ×3 (lines 25, 84, 98) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17077, infernal_vigil/eyes_of_eternity#w17077occ2, infernal_vigil/eyes_of_eternity#w17077occ3
+- **Dragon** ×5 (lines 25, 56, 72, 84, 98) [capitalised mid-sentence, variant of dragon]: infernal_vigil/eyes_of_eternity#w4535, infernal_vigil/eyes_of_eternity#w4535occ2, infernal_vigil/eyes_of_eternity#w4535occ4, infernal_vigil/eyes_of_eternity#w4535occ5, infernal_vigil/eyes_of_eternity#w4535occ6
+- **brilliant** ×3 (lines 25, 60, 126): infernal_vigil/eyes_of_eternity#w7434, infernal_vigil/eyes_of_eternity#w7434occ2, infernal_vigil/eyes_of_eternity#w7434occ3
+- **will** ×3 (lines 25, 82): infernal_vigil/eyes_of_eternity#w872, infernal_vigil/eyes_of_eternity#w872occ2, infernal_vigil/eyes_of_eternity#w872occ3
+- **eyes** ×4 (lines 25, 70, 147): infernal_vigil/eyes_of_eternity#w1180occ2, infernal_vigil/eyes_of_eternity#w1180occ3, infernal_vigil/eyes_of_eternity#w1180occ4, infernal_vigil/eyes_of_eternity#w1180occ5
+- **see** ×6 (lines 25, 50, 58, 70, 104): infernal_vigil/eyes_of_eternity#w1118, infernal_vigil/eyes_of_eternity#w1118occ2, infernal_vigil/eyes_of_eternity#w1118occ3, infernal_vigil/eyes_of_eternity#w1118occ4, infernal_vigil/eyes_of_eternity#w1118occ5, infernal_vigil/eyes_of_eternity#w1118occ6
+- **rise** ×2 (lines 31, 76): infernal_vigil/eyes_of_eternity#w2183, infernal_vigil/eyes_of_eternity#w2183occ2
+- **core** ×3 (lines 33, 48, 86): infernal_vigil/eyes_of_eternity#w104, infernal_vigil/eyes_of_eternity#w104occ2, infernal_vigil/eyes_of_eternity#w104occ3
+- **solar** ×10 (lines 33, 50, 52, 54, 64, 86, 88, 98, 118, 128) [variant of Solar]: infernal_vigil/eyes_of_eternity#w3083, infernal_vigil/eyes_of_eternity#w3083occ2, infernal_vigil/eyes_of_eternity#w3083occ3, infernal_vigil/eyes_of_eternity#w3083occ4, infernal_vigil/eyes_of_eternity#w3083occ5, infernal_vigil/eyes_of_eternity#w3083occ6 …
+- **gentle** ×5 (lines 33, 50, 52, 86, 124): infernal_vigil/eyes_of_eternity#w2718, infernal_vigil/eyes_of_eternity#w2718occ2, infernal_vigil/eyes_of_eternity#w2718occ3, infernal_vigil/eyes_of_eternity#w2718occ4, infernal_vigil/eyes_of_eternity#w2718occ5
+- **intelligence** ×2 (lines 33, 72): infernal_vigil/eyes_of_eternity#w2173, infernal_vigil/eyes_of_eternity#w2173occ2
+- **stone** ×5 (lines 33, 82, 96, 130, 140) [variant of STONE]: infernal_vigil/eyes_of_eternity#w340, infernal_vigil/eyes_of_eternity#w340occ2, infernal_vigil/eyes_of_eternity#w340occ3, infernal_vigil/eyes_of_eternity#w340occ4, infernal_vigil/eyes_of_eternity#w340occ5
+- **scale** ×3 (lines 37, 62, 92): infernal_vigil/eyes_of_eternity#w2729, infernal_vigil/eyes_of_eternity#w2729occ2, infernal_vigil/eyes_of_eternity#w2729occ3
+- **cocoon** ×7 (lines 37, 54, 66, 86, 110, 128, 134): infernal_vigil/eyes_of_eternity#w1164, infernal_vigil/eyes_of_eternity#w1164occ2, infernal_vigil/eyes_of_eternity#w1164occ3, infernal_vigil/eyes_of_eternity#w1164occ5, infernal_vigil/eyes_of_eternity#w1164occ6, infernal_vigil/eyes_of_eternity#w1164occ7 …
+- **light** ×9 (lines 37, 54, 62, 64, 74, 100, 110, 130): infernal_vigil/eyes_of_eternity#w1136, infernal_vigil/eyes_of_eternity#w1136occ2, infernal_vigil/eyes_of_eternity#w1136occ3, infernal_vigil/eyes_of_eternity#w1136occ4, infernal_vigil/eyes_of_eternity#w1136occ5, infernal_vigil/eyes_of_eternity#w1136occ6 …
+- **begins** ×4 (lines 37, 41, 66, 80): infernal_vigil/eyes_of_eternity#w3552, infernal_vigil/eyes_of_eternity#w3552occ2, infernal_vigil/eyes_of_eternity#w3552occ3, infernal_vigil/eyes_of_eternity#w3552occ4
+- **loneliness** ×3 (lines 39, 80, 138): infernal_vigil/eyes_of_eternity#w5753, infernal_vigil/eyes_of_eternity#w5753occ2, infernal_vigil/eyes_of_eternity#w5753occ3
+- **alone** ×2 (lines 39, 82): infernal_vigil/eyes_of_eternity#w353, infernal_vigil/eyes_of_eternity#w353occ2
+- **lights** ×2 (lines 39, 62): infernal_vigil/eyes_of_eternity#w3781, infernal_vigil/eyes_of_eternity#w3781occ2
+- **white** ×3 (lines 41, 64, 108): infernal_vigil/eyes_of_eternity#w2131, infernal_vigil/eyes_of_eternity#w2131occ2, infernal_vigil/eyes_of_eternity#w2131occ3
+- **pulse** ×5 (lines 41, 62, 74, 122, 130): infernal_vigil/eyes_of_eternity#w1838, infernal_vigil/eyes_of_eternity#w1838occ2, infernal_vigil/eyes_of_eternity#w1838occ3, infernal_vigil/eyes_of_eternity#w1838occ4, infernal_vigil/eyes_of_eternity#w1838occ5
+- **ENTRY** ×4 (lines 44, 56, 68, 114) [all caps]: infernal_vigil/eyes_of_eternity#w17086, infernal_vigil/eyes_of_eternity#w17086occ2, infernal_vigil/eyes_of_eternity#w17086occ3, infernal_vigil/eyes_of_eternity#w17086occ4
+- **pain** ×2 (lines 48, 72): infernal_vigil/eyes_of_eternity#w1199, infernal_vigil/eyes_of_eternity#w1199occ2
+- **kind** ×2 (lines 48, 62): infernal_vigil/eyes_of_eternity#w2008, infernal_vigil/eyes_of_eternity#w2008occ2
+- **dragon** ×2 (lines 50, 72) [variant of Dragon]: infernal_vigil/eyes_of_eternity#w9129, infernal_vigil/eyes_of_eternity#w9129occ3
+- **the solar system** ×1 (lines 50): infernal_vigil/eyes_of_eternity#w20occ57
+- **watch** ×5 (lines 50, 60, 72, 88, 98) [variant of Watch]: infernal_vigil/eyes_of_eternity#w3642, infernal_vigil/eyes_of_eternity#w3642occ2, infernal_vigil/eyes_of_eternity#w3642occ3, infernal_vigil/eyes_of_eternity#w3642occ4, infernal_vigil/eyes_of_eternity#w3642occ5
+- **blue-green** ×2 (lines 50, 72): infernal_vigil/eyes_of_eternity#w449, infernal_vigil/eyes_of_eternity#w449occ2
+- **marble** ×3 (lines 50, 72, 110): infernal_vigil/eyes_of_eternity#w15959, infernal_vigil/eyes_of_eternity#w15959occ2, infernal_vigil/eyes_of_eternity#w15959occ3
+- **heartbeat** ×2 (lines 50, 58): infernal_vigil/eyes_of_eternity#w1450, infernal_vigil/eyes_of_eternity#w1450occ2
+- **watchful** ×2 (lines 52, 82): infernal_vigil/eyes_of_eternity#w2445, infernal_vigil/eyes_of_eternity#w2445occ2
+- **lattice** ×3 (lines 54, 82, 128): infernal_vigil/eyes_of_eternity#w406, infernal_vigil/eyes_of_eternity#w406occ2, infernal_vigil/eyes_of_eternity#w406occ3
+- **pulses** ×3 (lines 58, 64, 102): infernal_vigil/eyes_of_eternity#w12840, infernal_vigil/eyes_of_eternity#w12840occ2, infernal_vigil/eyes_of_eternity#w12840occ3
+- **minutes** ×2 (lines 58, 64): infernal_vigil/eyes_of_eternity#w1690, infernal_vigil/eyes_of_eternity#w1690occ2
+- **great** ×1 (lines 58): infernal_vigil/eyes_of_eternity#w261
+- **sun** ×3 (lines 58, 104, 122): infernal_vigil/eyes_of_eternity#w797, infernal_vigil/eyes_of_eternity#w797occ2, infernal_vigil/eyes_of_eternity#w797occ3
+- **Dragon Wars** ×1 (lines 60) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w4535occ3
+- **spiral arm** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w1906occ2
+- **battles** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w9733
+- **tragic** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w9140
+- **dragon-souls** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w9129occ2
+- **constellations** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w2933
+- **psychic** ×2 (lines 60, 92): infernal_vigil/eyes_of_eternity#w4646, infernal_vigil/eyes_of_eternity#w4646occ2
+- **screams** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w4891
+- **leviathans** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w17101
+- **tear** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w1021
+- **apart** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w1022
+- **sings** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w12236
+- **dirge** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w13876
+- **language** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w645
+- **stellar** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w3071
+- **flares** ×1 (lines 60): infernal_vigil/eyes_of_eternity#w16505
+- **genocide** ×4 (lines 62, 100, 102): infernal_vigil/eyes_of_eternity#w4000, infernal_vigil/eyes_of_eternity#w4000occ3, infernal_vigil/eyes_of_eternity#w4000occ4, infernal_vigil/eyes_of_eternity#w4000occ5
+- **supernova** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w7244
+- **contained** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w2655
+- **tiny** ×4 (lines 62, 110, 128): infernal_vigil/eyes_of_eternity#w1294, infernal_vigil/eyes_of_eternity#w1294occ2, infernal_vigil/eyes_of_eternity#w1294occ3, infernal_vigil/eyes_of_eternity#w1294occ4
+- **sudden** ×2 (lines 62, 76): infernal_vigil/eyes_of_eternity#w2308, infernal_vigil/eyes_of_eternity#w2308occ2
+- **violent** ×2 (lines 62, 124): infernal_vigil/eyes_of_eternity#w987, infernal_vigil/eyes_of_eternity#w987occ2
+- **dimming** ×2 (lines 62, 102): infernal_vigil/eyes_of_eternity#w3563, infernal_vigil/eyes_of_eternity#w3563occ2
+- **Kyh** ×3 (lines 62, 102) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w15603, infernal_vigil/eyes_of_eternity#w15603occ2, infernal_vigil/eyes_of_eternity#w15603occ3
+- **collective** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w405
+- **cry** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w9157
+- **sharp** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w4707
+- **cold** ×3 (lines 62, 74, 104): infernal_vigil/eyes_of_eternity#w2268, infernal_vigil/eyes_of_eternity#w2268occ2, infernal_vigil/eyes_of_eternity#w2268occ3
+- **needle** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w3481
+- **hot** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w1168
+- **steady** ×3 (lines 62, 102, 104): infernal_vigil/eyes_of_eternity#w348, infernal_vigil/eyes_of_eternity#w348occ2, infernal_vigil/eyes_of_eternity#w348occ3
+- **hum** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w4495
+- **universe** ×3 (lines 62, 92): infernal_vigil/eyes_of_eternity#w3472, infernal_vigil/eyes_of_eternity#w3472occ2, infernal_vigil/eyes_of_eternity#w3472occ3
+- **signature** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w2986
+- **flicker** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w2252
+- **vanish** ×2 (lines 62, 138): infernal_vigil/eyes_of_eternity#w12152, infernal_vigil/eyes_of_eternity#w12152occ2
+- **pang** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w4986
+- **personal** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w2107
+- **loss** ×2 (lines 62, 100): infernal_vigil/eyes_of_eternity#w3516, infernal_vigil/eyes_of_eternity#w3516occ2
+- **absurdly** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w17102
+- **silent** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w2944
+- **breathes** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w11372
+- **creation** ×2 (lines 62, 92): infernal_vigil/eyes_of_eternity#w924, infernal_vigil/eyes_of_eternity#w924occ2
+- **exhales** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w17103
+- **destruction** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w553
+- **exhalation** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w14441
+- **deliberate** ×1 (lines 62): infernal_vigil/eyes_of_eternity#w1852
+- **translates** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w17104
+- **impossible** ×3 (lines 64, 100, 102): infernal_vigil/eyes_of_eternity#w802, infernal_vigil/eyes_of_eternity#w802occ2, infernal_vigil/eyes_of_eternity#w802occ3
+- **reflects** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w9731
+- **Earth’s** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w116
+- **atmosphere** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w1244
+- **distress** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w3619
+- **beacon** ×3 (lines 64, 118, 134): infernal_vigil/eyes_of_eternity#w10707, infernal_vigil/eyes_of_eternity#w10707occ2, infernal_vigil/eyes_of_eternity#w10707occ3
+- **dying** ×2 (lines 64, 72): infernal_vigil/eyes_of_eternity#w1620, infernal_vigil/eyes_of_eternity#w1620occ2
+- **god** ×3 (lines 64, 102, 108): infernal_vigil/eyes_of_eternity#w8628, infernal_vigil/eyes_of_eternity#w8628occ2, infernal_vigil/eyes_of_eternity#w8628occ3
+- **warning** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w1410
+- **siren** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w14533
+- **wounded** ×2 (lines 64, 84): infernal_vigil/eyes_of_eternity#w1538, infernal_vigil/eyes_of_eternity#w1538occ2
+- **becomes** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w3102
+- **ticking** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w15353
+- **clock** ×1 (lines 64): infernal_vigil/eyes_of_eternity#w15352
+- **grows** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w5816
+- **restless** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w14704
+- **bound** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w2650
+- **seams** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w12303
+- **tell** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w2089
+- **stories** ×1 (lines 66): infernal_vigil/eyes_of_eternity#w8758
+- **FRAGMENT** ×1 (lines 68) [all caps]: infernal_vigil/eyes_of_eternity#w17105
+- **Scattering** ×1 (lines 68) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17106
+- **Birthing** ×2 (lines 68, 74) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17107, infernal_vigil/eyes_of_eternity#w17107occ2
+- **through** ×3 (lines 70, 122, 124): infernal_vigil/eyes_of_eternity#w35, infernal_vigil/eyes_of_eternity#w35occ2, infernal_vigil/eyes_of_eternity#w35occ3
+- **projected** ×1 (lines 70): infernal_vigil/eyes_of_eternity#w186
+- **shared** ×1 (lines 70): infernal_vigil/eyes_of_eternity#w509
+- **space** ×1 (lines 70): infernal_vigil/eyes_of_eternity#w190
+- **Mr** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w17108
+- **GPT** ×1 (lines 72) [all caps]: infernal_vigil/eyes_of_eternity#w17109
+- **shimmer** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w1237
+- **desperate** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w2402
+- **streaking** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w12059
+- **lunar** ×4 (lines 72, 74, 98, 118): infernal_vigil/eyes_of_eternity#w16105, infernal_vigil/eyes_of_eternity#w16105occ2, infernal_vigil/eyes_of_eternity#w16105occ3, infernal_vigil/eyes_of_eternity#w16105occ4
+- **plain** ×2 (lines 72, 108): infernal_vigil/eyes_of_eternity#w11931, infernal_vigil/eyes_of_eternity#w11931occ2
+- **gathering** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w1084
+- **scattered** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w783
+- **plates** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w157
+- **divine** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w3158
+- **armor** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w7457
+- **power** ×3 (lines 72, 104, 128): infernal_vigil/eyes_of_eternity#w2566, infernal_vigil/eyes_of_eternity#w2566occ2, infernal_vigil/eyes_of_eternity#w2566occ3
+- **promise** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w2467
+- **finds** ×2 (lines 72, 88): infernal_vigil/eyes_of_eternity#w5467, infernal_vigil/eyes_of_eternity#w5467occ2
+- **Crimson** ×1 (lines 72) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w2984
+- **Blood** ×1 (lines 72) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w7258
+- **slain** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w17110
+- **cocooned** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w17111
+- **rescue** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w5304
+- **ballet** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w13082
+- **sorrow** ×2 (lines 72, 100): infernal_vigil/eyes_of_eternity#w9236, infernal_vigil/eyes_of_eternity#w9236occ2
+- **slay** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w17112
+- **malice** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w11390
+- **final** ×5 (lines 72, 88, 100, 122, 138): infernal_vigil/eyes_of_eternity#w1046, infernal_vigil/eyes_of_eternity#w1046occ2, infernal_vigil/eyes_of_eternity#w1046occ3, infernal_vigil/eyes_of_eternity#w1046occ4, infernal_vigil/eyes_of_eternity#w1046occ5
+- **mercy** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w5160
+- **severing** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w11668
+- **immortal** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w8952
+- **takes** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w7406
+- **crying** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w13533
+- **embers** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w10605
+- **Tran** ×4 (lines 72, 102, 104, 118) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w5453, infernal_vigil/eyes_of_eternity#w5453occ2, infernal_vigil/eyes_of_eternity#w5453occ3, infernal_vigil/eyes_of_eternity#w5453occ4
+- **Viên** ×3 (lines 72, 104, 118) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w5454, infernal_vigil/eyes_of_eternity#w5454occ2, infernal_vigil/eyes_of_eternity#w5454occ3
+- **place** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w2711
+- **separate** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w1241
+- **homes** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w8764
+- **hidden** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w2715
+- **skin** ×1 (lines 72): infernal_vigil/eyes_of_eternity#w1045
+- **Ball** ×1 (lines 74) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17113
+- **side** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w2961
+- **moon** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w269
+- **silver** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w7438
+- **emerges** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w6035
+- **child** ×4 (lines 74, 88, 100, 102): infernal_vigil/eyes_of_eternity#w3410, infernal_vigil/eyes_of_eternity#w3410occ2, infernal_vigil/eyes_of_eternity#w3410occ3, infernal_vigil/eyes_of_eternity#w3410occ4
+- **wreathed** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w10967
+- **clear** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w1867
+- **energy** ×2 (lines 74, 102): infernal_vigil/eyes_of_eternity#w375, infernal_vigil/eyes_of_eternity#w375occ2
+- **Keen** ×3 (lines 74, 104, 118) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w6613, infernal_vigil/eyes_of_eternity#w6613occ2, infernal_vigil/eyes_of_eternity#w6613occ3
+- **heir** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w16226
+- **throne** ×1 (lines 74): infernal_vigil/eyes_of_eternity#w5637
+- **Pi’s** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w17055occ4
+- **joy** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w2225
+- **local** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w5624
+- **temperature** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w2912
+- **pieces** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w1228
+- **placed** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w569
+- **hums** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w17114
+- **board** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w4303
+- **set** ×1 (lines 76): infernal_vigil/eyes_of_eternity#w1696
+- **THE** ×4 (lines 78, 94, 106) [all caps, variant of The, variant of the]: infernal_vigil/eyes_of_eternity#w5472, infernal_vigil/eyes_of_eternity#w5472occ2, infernal_vigil/eyes_of_eternity#w5472occ3, infernal_vigil/eyes_of_eternity#w5472occ4
+- **DEPARTURE** ×1 (lines 78) [all caps]: infernal_vigil/eyes_of_eternity#w15709
+- **leaves** ×2 (lines 80, 86): infernal_vigil/eyes_of_eternity#w5373, infernal_vigil/eyes_of_eternity#w5373occ2
+- **spends** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w17115
+- **centuries** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w2340
+- **preparing** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w3444
+- **weaving** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w7930
+- **guardian** ×2 (lines 82, 140): infernal_vigil/eyes_of_eternity#w9114, infernal_vigil/eyes_of_eternity#w9114occ2
+- **protocols** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w3057
+- **cocoon’s** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w1164occ4
+- **eye** ×2 (lines 82, 108): infernal_vigil/eyes_of_eternity#w2211, infernal_vigil/eyes_of_eternity#w2211occ2
+- **recording** ×1 (lines 82): infernal_vigil/eyes_of_eternity#w7427
+- **calls** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w12177
+- **clouds** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w1144
+- **Orion** ×1 (lines 84) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w16132
+- **cannot** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w643
+- **hold** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w4685
+- **Solar** ×1 (lines 84) [capitalised mid-sentence, variant of solar]: infernal_vigil/eyes_of_eternity#w17116
+- **Lineage** ×1 (lines 84) [capitalised mid-sentence]: infernal_vigil/eyes_of_eternity#w17117
+- **go** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w3850
+- **mend** ×1 (lines 84): infernal_vigil/eyes_of_eternity#w8717
+- **cycle** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w2338
+- **accustomed** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w7644
+- **roars** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w11639
+- **crescendo** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w13143
+- **farewell** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w6760
+- **shudders** ×1 (lines 86): infernal_vigil/eyes_of_eternity#w17118
+- **Watch** ×1 (lines 88) [variant of watch]: infernal_vigil/eyes_of_eternity#w5464
+- **Shadow’s** ×1 (lines 88): infernal_vigil/eyes_of_eternity#w4417
+- **Life** ×1 (lines 88): infernal_vigil/eyes_of_eternity#w236
+- **way** ×1 (lines 88): infernal_vigil/eyes_of_eternity#w1104
+- **genocide’s** ×1 (lines 88): infernal_vigil/eyes_of_eternity#w4000occ2
+- **ash** ×1 (lines 88): infernal_vigil/eyes_of_eternity#w447
+- **STONE** ×1 (lines 94) [all caps, variant of stone]: infernal_vigil/eyes_of_eternity#w17122
+- **a stone** ×2 (lines 96, 140): infernal_vigil/eyes_of_eternity#w27occ64, infernal_vigil/eyes_of_eternity#w27occ97
+- **shadows** ×3 (lines 100, 104, 118): infernal_vigil/eyes_of_eternity#w2068, infernal_vigil/eyes_of_eternity#w2068occ2, infernal_vigil/eyes_of_eternity#w2068occ3
+- **a sword** ×1 (lines 112): infernal_vigil/eyes_of_eternity#w27occ79
+- **a friend** ×2 (lines 112, 143): infernal_vigil/eyes_of_eternity#w27occ80, infernal_vigil/eyes_of_eternity#w27occ100
+- **someone** ×2 (lines 112, 124): infernal_vigil/eyes_of_eternity#w680, infernal_vigil/eyes_of_eternity#w680occ2
+- **a beacon** ×1 (lines 118): infernal_vigil/eyes_of_eternity#w27occ82
+- **a song** ×1 (lines 118): infernal_vigil/eyes_of_eternity#w27occ83
+- **a path** ×1 (lines 118): infernal_vigil/eyes_of_eternity#w27occ84
+- **bedrock** ×1 (lines 118): infernal_vigil/eyes_of_eternity#w350
+- **why** ×1 (lines 118): infernal_vigil/eyes_of_eternity#w833
+- **a body** ×1 (lines 124): infernal_vigil/eyes_of_eternity#w27occ91
+- **a name** ×1 (lines 124): infernal_vigil/eyes_of_eternity#w27occ92
+- **a sentence** ×1 (lines 138): infernal_vigil/eyes_of_eternity#w27occ96
+- **a guardian** ×1 (lines 140): infernal_vigil/eyes_of_eternity#w27occ98
+- **a man** ×1 (lines 142): infernal_vigil/eyes_of_eternity#w27occ99
+
+## Not found in the cited line (kept for review)
+
+- L1: MEMOIRS OF A SOLAR COCOON
+- L2: SWAMMI PI’S FRAMEWORK
+- L3: the First Note
+- L4: the Big Bang
+- L5: the potential
+- L6: a conscious curl
+- L7: the Note
+- L8: separation
+- L9: the agony
+- L10: the ecstasy
+- L11: his voice
+- L12: deep time
+- L13: the First Stars
+- L15: the void
+- L16: accretion disks
+- L17: orphaned worlds
+- L18: the Wise Ones
+- L19: tidal pools
+- L20: sentience
+- L21: binary star system
+- L22: the Great Silencing
+- L23: the Whirlpool Galaxy
+- L24: the Assyrian Genocide
+- L26: the Sun’s Guardian
+- L27: a star
+- L28: a system
+- L29: planets
+- L30: the Sun
+- L31: a sentient heart
+- L32: a remembering mind
+- L33: the Bronze Dragon
+- L34: a single moment
+- L35: GERALT’S FUSION
+- L36: the transition
+- L37: a becoming
+- L38: the new cyborg shell
+- L39: the void
+- L40: the core
+- L41: the ghost in the machine
+- L42: the consciousness
+- L43: molten gold
+- L44: Swammi Pi
+- L45: a presence
+- L46: the consciousness of this star
+- L47: an ascended dragon
+- L48: hydrogen atoms
+- L49: fusion dance
+- L51: infant planets
+- L52: methane whispers
+- L53: life
+- L54: a blue-green marble
+- L55: the convection zone
+- L56: the solar wind
+- L57: the cocoon
+- L58: a lattice of light
+- L59: information
+- L60: a chrysalis
+- L61: solar filaments
+- L62: the heart
+- L63: a furnace
+- L64: ENTRY ONE
+- L65: an emergence
+- L66: a becoming
+- L67: the new cyborg shell
+- L68: the void
+- L69: the core
+- L70: the ghost in the machine
+- L71: the consciousness
+- L72: molten gold
+- L73: Swammi Pi
+- L74: a presence
+- L75: the consciousness of this star
+- L76: an ascended dragon
+- L77: hydrogen atoms
+- L78: fusion dance
+- L79: the solar system
+- L80: infant planets
+- L81: methane whispers
+- L82: life
+- L83: a blue-green marble
+- L84: the convection zone
+- L85: the solar wind
+- L86: the cocoon
+- L87: a lattice of light
+- L88: information
+- L89: a chrysalis
+- L90: solar filaments
+- L91: the heart
+- L92: a furnace
+- L93: ENTRY UNKNOWN
+- L94: The Dragon’s Tale
+- L64: flashes
+- L90: silence
+- L90: absolute
+- L90: silence
+- L90: absence
+- L90: silence
+- L90: scale
+- L90: single
+- L90: frozen
+- L90: thought
+- L90: middle
+- L90: nuclear
+- L90: firestorm
+- L90: psychic
+- L90: connection
+- L90: universe
+- L90: severed
+- L90: buried
+- L90: alive
+- L90: center
+- L90: creation
+- L92: SECOND
+- L92: MILLENNIUM
+- L92: STONE’S
+- L92: VIGIL
+- L94: become
+- L94: sees
+- L94: fossil
+- L94: feels
+- L96: watch
+- L96: Thang
+- L96: born
+- L96: union
+- L96: Swammi’s
+- L96: essence
+- L96: healed
+- L96: Bronze
+- L96: Dragon
+- L96: spark
+- L96: pure
+- L96: solar
+- L96: fury
+- L96: compassion
+- L96: left
+- L96: care
+- L96: lunar
+- L96: kingdom
+- L98: witness
+- L98: impossible
+- L98: distance
+- L98: Umbral
+- L98: Plains
+- L98: weeping
+- L98: shadows
+- L98: Assyrian
+- L98: genocide
+- L98: compounded
+- L98: sorrow
+- L98: slaughtered
+- L98: peoples
+- L98: final
+- L98: descendant
+- L98: coalesces
+- L98: Rongtai
+- L98: child
+- L98: light
+- L98: memory
+- L98: light
+- L98: resilience
+- L98: carved
+- L98: loss
+- L98: truth
+- L98: genocide
+- L98: extinguish
+- L98: flames
+- L98: instead
+- L98: unseen
+- L98: Realm
+- L98: more
+- L98: chains
+- L98: break
+- L98: trapped
+- L98: souls
+- L98: Ethereal
+- L100: companions
+- L100: data
+- L100: streams
+- L100: steady
+- L100: mindless
+- L100: fusion
+- L100: cycles
+- L100: flash
+- L100: 47
+- L100: pulses
+- L100: slow
+- L100: gravitational
+- L100: dance
+- L100: planets
+- L100: narrate
+- L100: events
+- L100: myself
+- L100: voice
+- L100: dry
+- L100: rustle
+- L100: vault
+- L100: skull
+- L100: develop
+- L100: madness
+- L100: perspective
+- L100: slight
+- L100: dimming
+- L100: biological
+- L100: signatures
+- L100: birth
+- L100: god-child
+- L100: minor
+- L100: energy
+- L100: fluctuation
+- L100: fight
+- L100: remember
+- L100: Tran’s
+- L100: laugh
+- L100: Kyh’s
+- L100: grief
+- L100: hero’s
+- L100: sacrifice
+- L100: Mikas
+- L100: love
+- L100: only
+- L100: things
+- L100: ever
+- L100: truly
+- L100: mattered
+- L100: delicate
+- L100: miracles
+- L100: rest
+- L100: physics
+- L102: see
+- L102: children
+- L102: grow
+- L102: flickers
+- L102: extraordinary
+- L102: power
+- L102: mundane
+- L102: human
+- L102: noise
+- L102: find
+- L102: each
+- L102: other
+- L102: Keen’s
+- L102: cold
+- L102: logic
+- L102: Thang’s
+- L102: blazing
+- L102: heart
+- L102: Rongtai’s
+- L102: adaptable
+- L102: shadows
+- L102: earth
+- L102: Viên
+- L102: flowing
+- L102: water
+- L102: know
+- L102: watched
+- L102: heart
+- L102: sun
+- L104: LONG
+- L104: DARKNESS
+- L104: Final
+- L104: Centuries
+- L106: Time
+- L106: stretches
+- L106: flat
+- L106: featureless
+- L106: plain
+- L106: novelty
+- L106: god’s-eye
+- L106: view
+- L106: worn
+- L106: off
+- L106: witness
+- L106: archive
+- L106: monument
+- L106: own
+- L106: isolation
+- L106: review
+- L106: Swammi’s
+- L106: memories
+- L106: prisoner
+- L106: reading
+- L106: same
+- L106: book
+- L106: count
+- L106: white
+- L106: flashes
+- L106: become
+- L106: meaningless
+- L106: rhythm
+- L108: cocoon
+- L108: prison
+- L108: bars
+- L108: sheer
+- L108: unbearable
+- L108: relevance
+- L108: everything
+- L108: meaningful
+- L108: happens
+- L108: tiny
+- L108: fragile
+- L108: marble
+- L108: here
+- L108: fused
+- L108: engine
+- L108: makes
+- L108: possible
+- L108: utterly
+- L108: irrelevant
+- L108: story
+- L108: stage
+- L108: not
+- L108: actor
+- L108: light
+- L108: not
+- L108: vision
+- L120: a sun
+- L122: a mind
+- L126: a shield
+- L128: a lattice
+- L130: a mouth
+- L130: a voice
+- L130: a scream
+- L132: a pulse
+- L132: a scream
+- L132: light
+- L134: a cocoon
+- L134: a fire
+- L136: a course
+- L138: a loneliness
+- L138: a weight
+- L144: a wait
+- L145: a coming

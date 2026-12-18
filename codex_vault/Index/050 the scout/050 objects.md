@@ -1,0 +1,488 @@
+---
+chapter_number: '050'
+chapter: bureaucratic_debt/the_scout
+index_kind: objects
+source: book_09_bureaucratic_debt/050_the_scout.md
+source_sha256: c70b20c40b3e7ce14079e3b879341b4d8aa747ceb59aa77ad919ad9aab4d1325
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/the_scout
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **ACT** ×16 (lines 4, 205, 227, 249, 269, 289, 319, 351, 381, 409, 441, 461, 477, 495, 519, 543) [all caps]: bureaucratic_debt/the_scout#w13674, bureaucratic_debt/the_scout#w13674occ9, bureaucratic_debt/the_scout#w13674occ10, bureaucratic_debt/the_scout#w13674occ11, bureaucratic_debt/the_scout#w13674occ12, bureaucratic_debt/the_scout#w13674occ13 …
+- **shattered obsidian plains** ×1 (lines 6): bureaucratic_debt/the_scout#w307
+- **roiling, mustard-yellow fog** ×1 (lines 6): bureaucratic_debt/the_scout#w11999
+- **air** ×14 (lines 6, 14, 53, 103, 113, 159, 171, 191, 207, 221, 241, 309, 321, 491): bureaucratic_debt/the_scout#w1245, bureaucratic_debt/the_scout#w1245occ2, bureaucratic_debt/the_scout#w1245occ3, bureaucratic_debt/the_scout#w1245occ4, bureaucratic_debt/the_scout#w1245occ5, bureaucratic_debt/the_scout#w1245occ6 …
+- **acid** ×1 (lines 6): bureaucratic_debt/the_scout#w12888
+- **regret** ×1 (lines 6): bureaucratic_debt/the_scout#w333
+- **Inversion threshold** ×1 (lines 8): bureaucratic_debt/the_scout#w15294
+- **Luminaire** ×33 (lines 8, 14, 43, 47, 65, 77, 99, 101, 113, 125, 145, 149, 157, 173, 175, 181, 193, 219, 281, 285, 303, 323, 335, 353, 363, 391, 449, 485, 487, 523, 547, 557, 563) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w11797, bureaucratic_debt/the_scout#w11797occ2, bureaucratic_debt/the_scout#w11797occ3, bureaucratic_debt/the_scout#w11797occ4, bureaucratic_debt/the_scout#w11797occ5, bureaucratic_debt/the_scout#w11797occ6 …
+- **voice** ×28 (lines 8, 57, 61, 73, 77, 93, 103, 141, 145, 183, 217, 221, 237, 243, 263, 265, 277, 299, 373, 391, 395, 415, 431, 449, 505, 513, 537): bureaucratic_debt/the_scout#w1472, bureaucratic_debt/the_scout#w1472occ2, bureaucratic_debt/the_scout#w1472occ3, bureaucratic_debt/the_scout#w1472occ4, bureaucratic_debt/the_scout#w1472occ5, bureaucratic_debt/the_scout#w1472occ6 …
+- **Geralt** ×57 (lines 8, 41, 61, 65, 77, 83, 99, 103, 119, 121, 123, 125, 135, 137, 147, 157, 175, 191, 199, 207, 221, 235, 263, 277, 281, 285, 291, 303, 305, 315, 323, 325, 335, 343, 353, 363, 377, 389, 405, 407, 411, 417, 421, 423, 435, 445, 451, 455, 469, 471, 491, 511, 523, 551, 561, 565) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/the_scout#w6822, bureaucratic_debt/the_scout#w6822occ3, bureaucratic_debt/the_scout#w6822occ4, bureaucratic_debt/the_scout#w6822occ5, bureaucratic_debt/the_scout#w6822occ6, bureaucratic_debt/the_scout#w6822occ7 …
+- **neural architecture** ×1 (lines 8): bureaucratic_debt/the_scout#w1037
+- **Umbra Planes** ×7 (lines 8, 113, 149, 253, 275, 297, 567) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w15262, bureaucratic_debt/the_scout#w15262occ2, bureaucratic_debt/the_scout#w15262occ4, bureaucratic_debt/the_scout#w15262occ9, bureaucratic_debt/the_scout#w15262occ10, bureaucratic_debt/the_scout#w15262occ12 …
+- **Federation skirmishers** ×1 (lines 10): bureaucratic_debt/the_scout#w7822
+- **angular, grey ships** ×1 (lines 10): bureaucratic_debt/the_scout#w7846
+- **search grid** ×1 (lines 10): bureaucratic_debt/the_scout#w6125
+- **Oreck** ×37 (lines 12, 18, 22, 55, 59, 61, 73, 79, 81, 91, 93, 135, 147, 157, 177, 197, 233, 271, 273, 311, 315, 335, 339, 355, 367, 373, 411, 423, 425, 437, 451, 491, 511, 523, 555) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/the_scout#w8879, bureaucratic_debt/the_scout#w8879occ2, bureaucratic_debt/the_scout#w8879occ3, bureaucratic_debt/the_scout#w8879occ4, bureaucratic_debt/the_scout#w8879occ5, bureaucratic_debt/the_scout#w8879occ6 …
+- **scales** ×2 (lines 12, 271): bureaucratic_debt/the_scout#w3225, bureaucratic_debt/the_scout#w3225occ2
+- **toxic dust** ×1 (lines 12): bureaucratic_debt/the_scout#w12989
+- **Geralt’s armor** ×1 (lines 14) [variant of Geralt's armor]: bureaucratic_debt/the_scout#w6822occ2
+- **armor** ×13 (lines 14, 135, 191, 211, 235, 353, 363, 367, 405, 411, 491, 523): bureaucratic_debt/the_scout#w7457, bureaucratic_debt/the_scout#w7457occ2, bureaucratic_debt/the_scout#w7457occ3, bureaucratic_debt/the_scout#w7457occ4, bureaucratic_debt/the_scout#w7457occ5, bureaucratic_debt/the_scout#w7457occ6 …
+- **defensive charge** ×1 (lines 14): bureaucratic_debt/the_scout#w2081
+- **ozone** ×2 (lines 14, 171): bureaucratic_debt/the_scout#w9894, bureaucratic_debt/the_scout#w9894occ2
+- **applicator** ×4 (lines 14, 45, 63, 209): bureaucratic_debt/the_scout#w10896, bureaucratic_debt/the_scout#w10896occ2, bureaucratic_debt/the_scout#w10896occ3, bureaucratic_debt/the_scout#w10896occ4
+- **threat assessments** ×1 (lines 14): bureaucratic_debt/the_scout#w788occ2
+- **resonance map** ×1 (lines 14): bureaucratic_debt/the_scout#w496
+- **chroniton decay** ×1 (lines 14) [variant of Chroniton Decay]: bureaucratic_debt/the_scout#w10964
+- **instability** ×1 (lines 16): bureaucratic_debt/the_scout#w2489
+- **temporal states** ×1 (lines 16): bureaucratic_debt/the_scout#w133
+- **expression** ×3 (lines 18, 65, 151): bureaucratic_debt/the_scout#w1756, bureaucratic_debt/the_scout#w1756occ2, bureaucratic_debt/the_scout#w1756occ3
+- **anchor** ×2 (lines 18, 429) [variant of Anchor]: bureaucratic_debt/the_scout#w278, bureaucratic_debt/the_scout#w278occ2
+- **person** ×1 (lines 18): bureaucratic_debt/the_scout#w8102
+- **purpose** ×2 (lines 18, 91): bureaucratic_debt/the_scout#w292, bureaucratic_debt/the_scout#w292occ2
+- **place** ×1 (lines 18): bureaucratic_debt/the_scout#w2711
+- **settlement** ×2 (lines 20, 233): bureaucratic_debt/the_scout#w10750, bureaucratic_debt/the_scout#w10750occ2
+- **acrid stench** ×1 (lines 20): bureaucratic_debt/the_scout#w10884
+- **phospor-fire** ×1 (lines 20): bureaucratic_debt/the_scout#w15359
+- **layered** ×4 (lines 20, 45, 183, 241): bureaucratic_debt/the_scout#w2140, bureaucratic_debt/the_scout#w2140occ2, bureaucratic_debt/the_scout#w2140occ3, bureaucratic_debt/the_scout#w2140occ4
+- **prefab domes** ×1 (lines 20): bureaucratic_debt/the_scout#w14482
+- **Scorched earth** ×1 (lines 20): bureaucratic_debt/the_scout#w11347
+- **blast patterns** ×1 (lines 22): bureaucratic_debt/the_scout#w12441
+- **tracks** ×1 (lines 22): bureaucratic_debt/the_scout#w8019
+- **Igigi** ×1 (lines 22) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w3093
+- **limp** ×1 (lines 22): bureaucratic_debt/the_scout#w13577
+- **dark, crystalline substance** ×1 (lines 22): bureaucratic_debt/the_scout#w1698
+- **chroniton-tainted blood** ×1 (lines 22): bureaucratic_debt/the_scout#w10964occ2
+- **scout** ×7 (lines 24, 30, 45, 65, 425, 569, 571): bureaucratic_debt/the_scout#w4991occ2, bureaucratic_debt/the_scout#w4991occ3, bureaucratic_debt/the_scout#w4991occ4, bureaucratic_debt/the_scout#w4991occ5, bureaucratic_debt/the_scout#w4991occ6, bureaucratic_debt/the_scout#w4991occ7 …
+- **running** ×2 (lines 24, 45): bureaucratic_debt/the_scout#w1424, bureaucratic_debt/the_scout#w1424occ2
+- **ACT 2: THE TRACKING** ×1 (lines 28) [all caps]: bureaucratic_debt/the_scout#w13674occ2
+- **false trails** ×1 (lines 32): bureaucratic_debt/the_scout#w8528
+- **unstable silica sinks** ×1 (lines 32): bureaucratic_debt/the_scout#w4425occ2
+- **defiles** ×1 (lines 32): bureaucratic_debt/the_scout#w15366
+- **collapse charges** ×1 (lines 32): bureaucratic_debt/the_scout#w2479
+- **black obsidian cliff** ×1 (lines 34): bureaucratic_debt/the_scout#w2923
+- **chroniton energy** ×2 (lines 34, 151): bureaucratic_debt/the_scout#w10964occ3, bureaucratic_debt/the_scout#w10964occ11
+- **letters** ×1 (lines 34): bureaucratic_debt/the_scout#w14880
+- **time** ×6 (lines 34, 79, 99, 185, 313, 403): bureaucratic_debt/the_scout#w328, bureaucratic_debt/the_scout#w328occ2, bureaucratic_debt/the_scout#w328occ3, bureaucratic_debt/the_scout#w328occ4, bureaucratic_debt/the_scout#w328occ5, bureaucratic_debt/the_scout#w328occ6
+- **STOP FOLLOWING.** ×1 (lines 36) [all caps]: bureaucratic_debt/the_scout#w14523
+- **I’M DONE.** ×1 (lines 37) [all caps]: bureaucratic_debt/the_scout#w337
+- **THE WAR IS OVER.** ×1 (lines 38) [all caps]: bureaucratic_debt/the_scout#w5472occ3
+- **LET IT STAY DEAD.** ×1 (lines 39) [all caps]: bureaucratic_debt/the_scout#w15371
+- **chroniton signature** ×1 (lines 45): bureaucratic_debt/the_scout#w10964occ4
+- **lighthouse** ×2 (lines 45, 195): bureaucratic_debt/the_scout#w15376, bureaucratic_debt/the_scout#w15376occ2
+- **temporal fog** ×1 (lines 45): bureaucratic_debt/the_scout#w133occ2
+- **Vek’tar** ×19 (lines 45, 59, 63, 65, 73, 75, 79, 85, 91, 95, 101, 105, 117, 121, 135, 137, 139, 151, 157): bureaucratic_debt/the_scout#w15378, bureaucratic_debt/the_scout#w15378occ2, bureaucratic_debt/the_scout#w15378occ3, bureaucratic_debt/the_scout#w15378occ4, bureaucratic_debt/the_scout#w15378occ5, bureaucratic_debt/the_scout#w15378occ6 …
+- **sleeping** ×1 (lines 45): bureaucratic_debt/the_scout#w1125
+- **fighting** ×3 (lines 45, 61, 505): bureaucratic_debt/the_scout#w1217, bureaucratic_debt/the_scout#w1217occ2, bureaucratic_debt/the_scout#w1217occ3
+- **dying** ×6 (lines 45, 61, 65, 231): bureaucratic_debt/the_scout#w1620, bureaucratic_debt/the_scout#w1620occ2, bureaucratic_debt/the_scout#w1620occ3, bureaucratic_debt/the_scout#w1620occ4, bureaucratic_debt/the_scout#w1620occ5, bureaucratic_debt/the_scout#w1620occ6
+- **phasing** ×2 (lines 47, 135): bureaucratic_debt/the_scout#w11161, bureaucratic_debt/the_scout#w11161occ2
+- **cohesion** ×1 (lines 47): bureaucratic_debt/the_scout#w2493
+- **ACT 3: THE AMBUSH THAT WASN’T** ×1 (lines 51) [all caps]: bureaucratic_debt/the_scout#w13674occ3
+- **box canyon** ×1 (lines 53): bureaucratic_debt/the_scout#w13460
+- **jagged, purple crystalline formations** ×1 (lines 53): bureaucratic_debt/the_scout#w11110
+- **crystalline formations** ×3 (lines 53, 385, 395): bureaucratic_debt/the_scout#w36occ2, bureaucratic_debt/the_scout#w36occ5, bureaucratic_debt/the_scout#w36occ6
+- **displaced chroniton particles** ×1 (lines 53): bureaucratic_debt/the_scout#w2128
+- **chroniton** ×11 (lines 53, 75, 135, 145, 327, 357, 401, 413, 423, 429, 449): bureaucratic_debt/the_scout#w10964occ5, bureaucratic_debt/the_scout#w10964occ7, bureaucratic_debt/the_scout#w10964occ9, bureaucratic_debt/the_scout#w10964occ10, bureaucratic_debt/the_scout#w10964occ13, bureaucratic_debt/the_scout#w10964occ14 …
+- **cleaver** ×11 (lines 55, 59, 135, 177, 233, 311, 339, 355, 405, 437, 491): bureaucratic_debt/the_scout#w12374, bureaucratic_debt/the_scout#w12374occ2, bureaucratic_debt/the_scout#w12374occ3, bureaucratic_debt/the_scout#w12374occ4, bureaucratic_debt/the_scout#w12374occ5, bureaucratic_debt/the_scout#w12374occ6 …
+- **crystal** ×10 (lines 59, 193, 399, 451, 469, 481, 505, 517, 535, 549): bureaucratic_debt/the_scout#w1113, bureaucratic_debt/the_scout#w1113occ2, bureaucratic_debt/the_scout#w1113occ3, bureaucratic_debt/the_scout#w1113occ4, bureaucratic_debt/the_scout#w1113occ5, bureaucratic_debt/the_scout#w1113occ6 …
+- **skin** ×1 (lines 59): bureaucratic_debt/the_scout#w1045
+- **tarnished copper** ×1 (lines 59): bureaucratic_debt/the_scout#w15385
+- **grey fatigue-lines** ×1 (lines 59): bureaucratic_debt/the_scout#w1388occ2
+- **eye** ×8 (lines 59, 61, 79, 95, 105, 117, 187, 375): bureaucratic_debt/the_scout#w2211, bureaucratic_debt/the_scout#w2211occ2, bureaucratic_debt/the_scout#w2211occ3, bureaucratic_debt/the_scout#w2211occ4, bureaucratic_debt/the_scout#w2211occ5, bureaucratic_debt/the_scout#w2211occ6 …
+- **sharp, intelligent amber** ×1 (lines 59): bureaucratic_debt/the_scout#w4707
+- **clouded solid white** ×1 (lines 59): bureaucratic_debt/the_scout#w15386
+- **solid** ×6 (lines 59, 91, 135, 213, 229, 335): bureaucratic_debt/the_scout#w4777, bureaucratic_debt/the_scout#w4777occ2, bureaucratic_debt/the_scout#w4777occ3, bureaucratic_debt/the_scout#w4777occ4, bureaucratic_debt/the_scout#w4777occ5, bureaucratic_debt/the_scout#w4777occ7
+- **chroniton feedback** ×1 (lines 59): bureaucratic_debt/the_scout#w10964occ6
+- **serrated** ×1 (lines 59): bureaucratic_debt/the_scout#w7025
+- **crystalline teeth** ×1 (lines 59): bureaucratic_debt/the_scout#w36occ3
+- **temporal dissonance** ×1 (lines 59): bureaucratic_debt/the_scout#w133occ3
+- **Subject** ×1 (lines 63) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w5871
+- **Chroniton Decay** ×1 (lines 63) [variant of chroniton decay]: bureaucratic_debt/the_scout#w11004occ2
+- **Temporal Displacement** ×1 (lines 63): bureaucratic_debt/the_scout#w6535
+- **Cohesion Risk** ×1 (lines 63): bureaucratic_debt/the_scout#w15389
+- **shock** ×1 (lines 65): bureaucratic_debt/the_scout#w482
+- **recognition** ×2 (lines 65, 363): bureaucratic_debt/the_scout#w89, bureaucratic_debt/the_scout#w89occ2
+- **horror** ×1 (lines 65): bureaucratic_debt/the_scout#w1348
+- **Anchor** ×6 (lines 65, 85, 161, 219, 285, 293) [capitalised mid-sentence, variant of anchor]: bureaucratic_debt/the_scout#w11030, bureaucratic_debt/the_scout#w11030occ2, bureaucratic_debt/the_scout#w11030occ3, bureaucratic_debt/the_scout#w11030occ5, bureaucratic_debt/the_scout#w11030occ6, bureaucratic_debt/the_scout#w11030occ7
+- **the folds** ×2 (lines 65, 81) [variant of The folds]: bureaucratic_debt/the_scout#w20occ31, bureaucratic_debt/the_scout#w20occ52
+- **feet** ×4 (lines 65, 181, 279, 549): bureaucratic_debt/the_scout#w342, bureaucratic_debt/the_scout#w342occ2, bureaucratic_debt/the_scout#w342occ3, bureaucratic_debt/the_scout#w342occ4
+- **eyes** ×10 (lines 65, 207, 241, 291, 315, 327, 357, 423, 469): bureaucratic_debt/the_scout#w1180, bureaucratic_debt/the_scout#w1180occ2, bureaucratic_debt/the_scout#w1180occ3, bureaucratic_debt/the_scout#w1180occ4, bureaucratic_debt/the_scout#w1180occ5, bureaucratic_debt/the_scout#w1180occ6 …
+- **ACT 4: THE NEGOTIATION** ×1 (lines 71) [all caps]: bureaucratic_debt/the_scout#w13674occ4
+- **name** ×1 (lines 73): bureaucratic_debt/the_scout#w969
+- **Scout-Sergeant** ×1 (lines 73): bureaucratic_debt/the_scout#w13661
+- **7th Deep Strikers** ×1 (lines 73): bureaucratic_debt/the_scout#w15394
+- **mapped** ×1 (lines 73): bureaucratic_debt/the_scout#w11097
+- **shifting voids** ×1 (lines 73): bureaucratic_debt/the_scout#w173occ2
+- **Xal’Zirith** ×1 (lines 73) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w10250
+- **Was** ×2 (lines 75): bureaucratic_debt/the_scout#w1928, bureaucratic_debt/the_scout#w1928occ2
+- **sensitivity** ×1 (lines 77): bureaucratic_debt/the_scout#w997
+- **the Legion** ×2 (lines 77, 93) [also a Codex name: faction Liberation movement (Geralt's)]: bureaucratic_debt/the_scout#w20occ43, bureaucratic_debt/the_scout#w20occ56
+- **Legion** ×2 (lines 77, 93) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: bureaucratic_debt/the_scout#w10923, bureaucratic_debt/the_scout#w10923occ2
+- **navigator** ×2 (lines 77, 85): bureaucratic_debt/the_scout#w15396, bureaucratic_debt/the_scout#w15396occ2
+- **dimensional folds** ×1 (lines 77): bureaucratic_debt/the_scout#w95occ2
+- **entered** ×1 (lines 77): bureaucratic_debt/the_scout#w310
+- **the white eye** ×1 (lines 79): bureaucratic_debt/the_scout#w20occ49
+- **memories** ×2 (lines 79, 229): bureaucratic_debt/the_scout#w542, bureaucratic_debt/the_scout#w542occ2
+- **children** ×2 (lines 81, 233): bureaucratic_debt/the_scout#w640, bureaucratic_debt/the_scout#w640occ2
+- **laugh** ×4 (lines 85, 121, 193, 259): bureaucratic_debt/the_scout#w5620, bureaucratic_debt/the_scout#w5620occ2, bureaucratic_debt/the_scout#w5620occ3, bureaucratic_debt/the_scout#w5620occ4
+- **Void** ×3 (lines 85, 145, 261) [capitalised mid-sentence, variant of void]: bureaucratic_debt/the_scout#w5570, bureaucratic_debt/the_scout#w5570occ2, bureaucratic_debt/the_scout#w5570occ4
+- **chest** ×4 (lines 85, 105, 191, 235): bureaucratic_debt/the_scout#w1927, bureaucratic_debt/the_scout#w1927occ2, bureaucratic_debt/the_scout#w1927occ3, bureaucratic_debt/the_scout#w1927occ4
+- **ACT 5: THE OFFER** ×1 (lines 89) [all caps]: bureaucratic_debt/the_scout#w13674occ5
+- **Mir’s Reach** ×1 (lines 95): bureaucratic_debt/the_scout#w15406
+- **faint** ×6 (lines 97, 171, 241, 353, 505, 537): bureaucratic_debt/the_scout#w1839, bureaucratic_debt/the_scout#w1839occ2, bureaucratic_debt/the_scout#w1839occ3, bureaucratic_debt/the_scout#w1839occ4, bureaucratic_debt/the_scout#w1839occ5, bureaucratic_debt/the_scout#w1839occ6
+- **the toxic winds** ×1 (lines 97): bureaucratic_debt/the_scout#w20occ60
+- **Luminaire’s resonance** ×1 (lines 99): bureaucratic_debt/the_scout#w11797occ7
+- **chroniton rot** ×1 (lines 101): bureaucratic_debt/the_scout#w10964occ8
+- **Luminaire’s voice** ×1 (lines 103) [variant of Luminaire's voice]: bureaucratic_debt/the_scout#w11797occ10
+- **Spire** ×12 (lines 103, 195, 213, 245, 281, 295, 307, 309, 313, 343, 547, 559) [capitalised mid-sentence, variant of spire]: bureaucratic_debt/the_scout#w11128, bureaucratic_debt/the_scout#w11128occ2, bureaucratic_debt/the_scout#w11128occ3, bureaucratic_debt/the_scout#w11128occ4, bureaucratic_debt/the_scout#w11128occ5, bureaucratic_debt/the_scout#w11128occ6 …
+- **the first target** ×1 (lines 107): bureaucratic_debt/the_scout#w20occ66
+- **ACT 6: UMBRA PLANES** ×1 (lines 111) [all caps]: bureaucratic_debt/the_scout#w13674occ6
+- **the network map** ×2 (lines 113, 313): bureaucratic_debt/the_scout#w20occ67, bureaucratic_debt/the_scout#w20occ173
+- **network** ×19 (lines 113, 127, 253, 263, 265, 275, 279, 281, 301, 303, 313, 325, 335, 453, 483, 485, 487, 497, 547): bureaucratic_debt/the_scout#w2800, bureaucratic_debt/the_scout#w2800occ2, bureaucratic_debt/the_scout#w2800occ3, bureaucratic_debt/the_scout#w2800occ4, bureaucratic_debt/the_scout#w2800occ5, bureaucratic_debt/the_scout#w2800occ6 …
+- **light** ×27 (lines 113, 115, 121, 159, 171, 175, 181, 183, 185, 199, 253, 297, 303, 317, 353, 385, 387, 391, 395, 399, 405, 431, 433, 437, 443) [variant of Light, variant of LIGHT]: bureaucratic_debt/the_scout#w1136, bureaucratic_debt/the_scout#w1136occ2, bureaucratic_debt/the_scout#w1136occ3, bureaucratic_debt/the_scout#w1136occ4, bureaucratic_debt/the_scout#w1136occ5, bureaucratic_debt/the_scout#w1136occ6 …
+- **shadow** ×22 (lines 113, 115, 121, 161, 197, 213, 251, 275, 297, 307, 321, 355, 391, 483, 497, 505, 517, 523, 547, 557, 569) [variant of Shadow]: bureaucratic_debt/the_scout#w799, bureaucratic_debt/the_scout#w799occ2, bureaucratic_debt/the_scout#w799occ3, bureaucratic_debt/the_scout#w799occ4, bureaucratic_debt/the_scout#w799occ6, bureaucratic_debt/the_scout#w799occ8 …
+- **the Umbra Planes node** ×1 (lines 113): bureaucratic_debt/the_scout#w20occ69
+- **node** ×5 (lines 113, 115, 253, 313, 497): bureaucratic_debt/the_scout#w6219, bureaucratic_debt/the_scout#w6219occ2, bureaucratic_debt/the_scout#w6219occ3, bureaucratic_debt/the_scout#w6219occ4, bureaucratic_debt/the_scout#w6219occ5
+- **darkness** ×17 (lines 113, 189, 195, 201, 215, 241, 253, 285, 295, 341, 345, 353, 355, 387, 491, 525, 547): bureaucratic_debt/the_scout#w1694, bureaucratic_debt/the_scout#w1694occ2, bureaucratic_debt/the_scout#w1694occ3, bureaucratic_debt/the_scout#w1694occ4, bureaucratic_debt/the_scout#w1694occ5, bureaucratic_debt/the_scout#w1694occ6 …
+- **the luminous lattice** ×2 (lines 113, 313): bureaucratic_debt/the_scout#w20occ70, bureaucratic_debt/the_scout#w20occ172
+- **The Keeper** ×2 (lines 115, 563): bureaucratic_debt/the_scout#w10occ23, bureaucratic_debt/the_scout#w10occ129
+- **corruption** ×6 (lines 115, 261, 395, 505, 517, 559): bureaucratic_debt/the_scout#w5265, bureaucratic_debt/the_scout#w5265occ2, bureaucratic_debt/the_scout#w5265occ3, bureaucratic_debt/the_scout#w5265occ4, bureaucratic_debt/the_scout#w5265occ5, bureaucratic_debt/the_scout#w5265occ6
+- **The Umbra Sovereign** ×3 (lines 115, 187, 223) [variant of the Umbra Sovereign]: bureaucratic_debt/the_scout#w10occ24, bureaucratic_debt/the_scout#w10occ37, bureaucratic_debt/the_scout#w10occ43
+- **Sovereign** ×38 (lines 115, 187, 223, 237, 239, 251, 265, 273, 279, 283, 291, 299, 307, 309, 313, 317, 331, 335, 343, 457, 465, 467, 471, 479, 483, 489, 491, 497, 503, 509, 511, 517, 523, 527, 531, 555, 559) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w3870, bureaucratic_debt/the_scout#w3870occ2, bureaucratic_debt/the_scout#w3870occ3, bureaucratic_debt/the_scout#w3870occ4, bureaucratic_debt/the_scout#w3870occ5, bureaucratic_debt/the_scout#w3870occ6 …
+- **spire** ×8 (lines 115, 229, 253, 257, 261, 263, 279, 563) [variant of Spire]: bureaucratic_debt/the_scout#w4655, bureaucratic_debt/the_scout#w4655occ2, bureaucratic_debt/the_scout#w4655occ3, bureaucratic_debt/the_scout#w4655occ4, bureaucratic_debt/the_scout#w4655occ5, bureaucratic_debt/the_scout#w4655occ6 …
+- **The folds** ×1 (lines 117) [variant of the folds]: bureaucratic_debt/the_scout#w10occ25
+- **Reality** ×1 (lines 117): bureaucratic_debt/the_scout#w1157
+- **the network access spike** ×1 (lines 127): bureaucratic_debt/the_scout#w20occ77
+- **ACT 7: THE CHASE BEGINS** ×1 (lines 131) [all caps]: bureaucratic_debt/the_scout#w13674occ7
+- **the canyon walls** ×1 (lines 135): bureaucratic_debt/the_scout#w20occ81
+- **walls** ×5 (lines 135, 213, 229, 385, 491): bureaucratic_debt/the_scout#w1114, bureaucratic_debt/the_scout#w1114occ2, bureaucratic_debt/the_scout#w1114occ3, bureaucratic_debt/the_scout#w1114occ4, bureaucratic_debt/the_scout#w1114occ5
+- **The ships** ×1 (lines 141): bureaucratic_debt/the_scout#w10occ27
+- **cold** ×5 (lines 141, 171, 255, 265, 353): bureaucratic_debt/the_scout#w2268, bureaucratic_debt/the_scout#w2268occ2, bureaucratic_debt/the_scout#w2268occ3, bureaucratic_debt/the_scout#w2268occ4, bureaucratic_debt/the_scout#w2268occ5
+- **THE COORDINATES OF THE ACTIVATED SPIRE** ×1 (lines 143) [all caps]: bureaucratic_debt/the_scout#w5472occ9
+- **the ambient chroniton chaos** ×1 (lines 145): bureaucratic_debt/the_scout#w20occ85
+- **dimensional stress** ×1 (lines 149): bureaucratic_debt/the_scout#w95occ4
+- **shadow bleed** ×1 (lines 149): bureaucratic_debt/the_scout#w799occ5
+- **flat basin** ×1 (lines 151): bureaucratic_debt/the_scout#w2507
+- **ventral bays** ×1 (lines 155): bureaucratic_debt/the_scout#w15436
+- **Drop-ships** ×1 (lines 155): bureaucratic_debt/the_scout#w15438
+- **Void Gate** ×1 (lines 159) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w5570occ3
+- **Father** ×1 (lines 161) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w14955
+- **Broken Scout** ×1 (lines 161) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w4932
+- **ACT 1: ARRIVAL - THE COST OF PASSAGE** ×1 (lines 167) [all caps]: bureaucratic_debt/the_scout#w13674occ8
+- **obsidian plain** ×1 (lines 169): bureaucratic_debt/the_scout#w4603occ3
+- **Gravity** ×1 (lines 171): bureaucratic_debt/the_scout#w10828
+- **ragged portal** ×1 (lines 173): bureaucratic_debt/the_scout#w11043
+- **neural scars** ×1 (lines 175): bureaucratic_debt/the_scout#w1037occ2
+- **Anchor bond** ×1 (lines 175): bureaucratic_debt/the_scout#w11030occ4
+- **bond** ×3 (lines 175, 285, 419): bureaucratic_debt/the_scout#w5738, bureaucratic_debt/the_scout#w5738occ2, bureaucratic_debt/the_scout#w5738occ3
+- **formless dark** ×2 (lines 177, 239): bureaucratic_debt/the_scout#w7901, bureaucratic_debt/the_scout#w7901occ2
+- **whisper** ×3 (lines 179, 299, 357): bureaucratic_debt/the_scout#w1232, bureaucratic_debt/the_scout#w1232occ2, bureaucratic_debt/the_scout#w1232occ3
+- **mercury** ×1 (lines 181): bureaucratic_debt/the_scout#w11747
+- **dimensional hostility** ×1 (lines 183): bureaucratic_debt/the_scout#w95occ5
+- **chroniton ghosts** ×1 (lines 187): bureaucratic_debt/the_scout#w10964occ12
+- **Humanoid shadows** ×1 (lines 189): bureaucratic_debt/the_scout#w10259
+- **shadows** ×13 (lines 189, 201, 241, 255, 279, 291, 295, 313, 467, 471, 489, 531, 563): bureaucratic_debt/the_scout#w2068, bureaucratic_debt/the_scout#w2068occ2, bureaucratic_debt/the_scout#w2068occ3, bureaucratic_debt/the_scout#w2068occ4, bureaucratic_debt/the_scout#w2068occ5, bureaucratic_debt/the_scout#w2068occ6 …
+- **faces** ×2 (lines 189, 207): bureaucratic_debt/the_scout#w773, bureaucratic_debt/the_scout#w773occ2
+- **dragon armor** ×5 (lines 191, 211, 353, 405, 523): bureaucratic_debt/the_scout#w9129, bureaucratic_debt/the_scout#w9129occ2, bureaucratic_debt/the_scout#w9129occ3, bureaucratic_debt/the_scout#w9129occ4, bureaucratic_debt/the_scout#w9129occ5
+- **shadow-figures** ×1 (lines 195): bureaucratic_debt/the_scout#w799occ7
+- **corridor** ×3 (lines 195, 201, 213): bureaucratic_debt/the_scout#w7141, bureaucratic_debt/the_scout#w7141occ2, bureaucratic_debt/the_scout#w7141occ3
+- **Umbra Spire** ×4 (lines 195, 281, 547, 559) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w15262occ6, bureaucratic_debt/the_scout#w15262occ11, bureaucratic_debt/the_scout#w15262occ15, bureaucratic_debt/the_scout#w15262occ16
+- **void** ×8 (lines 195, 241, 291, 367, 469, 533, 569) [variant of Void]: bureaucratic_debt/the_scout#w1123, bureaucratic_debt/the_scout#w1123occ3, bureaucratic_debt/the_scout#w1123occ4, bureaucratic_debt/the_scout#w1123occ5, bureaucratic_debt/the_scout#w1123occ8, bureaucratic_debt/the_scout#w1123occ9 …
+- **throne room** ×9 (lines 197, 239, 295, 321, 467, 489, 505, 547, 567): bureaucratic_debt/the_scout#w5637, bureaucratic_debt/the_scout#w5637occ2, bureaucratic_debt/the_scout#w5637occ3, bureaucratic_debt/the_scout#w5637occ4, bureaucratic_debt/the_scout#w5637occ5, bureaucratic_debt/the_scout#w5637occ6 …
+- **room** ×11 (lines 197, 239, 255, 285, 295, 321, 467, 489, 505, 547, 567): bureaucratic_debt/the_scout#w8229, bureaucratic_debt/the_scout#w8229occ2, bureaucratic_debt/the_scout#w8229occ3, bureaucratic_debt/the_scout#w8229occ4, bureaucratic_debt/the_scout#w8229occ5, bureaucratic_debt/the_scout#w8229occ6 …
+- **blood-tinged light** ×1 (lines 199): bureaucratic_debt/the_scout#w3611occ3
+- **shadow entities** ×1 (lines 207): bureaucratic_debt/the_scout#w799occ9
+- **courtyard** ×1 (lines 213): bureaucratic_debt/the_scout#w11996
+- **figure** ×3 (lines 215, 241, 457): bureaucratic_debt/the_scout#w6896, bureaucratic_debt/the_scout#w6896occ2, bureaucratic_debt/the_scout#w6896occ3
+- **bone** ×2 (lines 217, 371): bureaucratic_debt/the_scout#w1282, bureaucratic_debt/the_scout#w1282occ2
+- **Herald** ×5 (lines 223, 237, 321, 331, 463) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w15460, bureaucratic_debt/the_scout#w15460occ2, bureaucratic_debt/the_scout#w15460occ3, bureaucratic_debt/the_scout#w15460occ4, bureaucratic_debt/the_scout#w15460occ5
+- **robe** ×1 (lines 223): bureaucratic_debt/the_scout#w15461
+- **liquid night** ×1 (lines 223): bureaucratic_debt/the_scout#w33
+- **scenes** ×1 (lines 229): bureaucratic_debt/the_scout#w6289
+- **possibilities** ×1 (lines 229): bureaucratic_debt/the_scout#w6041
+- **wall** ×1 (lines 233): bureaucratic_debt/the_scout#w1709
+- **flames** ×1 (lines 233): bureaucratic_debt/the_scout#w11751
+- **scattered** ×1 (lines 233): bureaucratic_debt/the_scout#w783
+- **still** ×4 (lines 233, 363, 443, 535): bureaucratic_debt/the_scout#w428, bureaucratic_debt/the_scout#w428occ2, bureaucratic_debt/the_scout#w428occ3, bureaucratic_debt/the_scout#w428occ4
+- **cavern** ×1 (lines 239): bureaucratic_debt/the_scout#w7142
+- **negative space** ×1 (lines 239): bureaucratic_debt/the_scout#w15414occ3
+- **ceiling** ×2 (lines 239, 251): bureaucratic_debt/the_scout#w4928, bureaucratic_debt/the_scout#w4928occ2
+- **dais** ×2 (lines 239, 471): bureaucratic_debt/the_scout#w12201, bureaucratic_debt/the_scout#w12201occ2
+- **void-glass** ×3 (lines 239, 329, 355): bureaucratic_debt/the_scout#w1123occ2, bureaucratic_debt/the_scout#w1123occ6, bureaucratic_debt/the_scout#w1123occ7
+- **the Umbra Sovereign** ×2 (lines 239, 467) [variant of The Umbra Sovereign]: bureaucratic_debt/the_scout#w20occ137, bureaucratic_debt/the_scout#w20occ254
+- **shifting shadows** ×1 (lines 241): bureaucratic_debt/the_scout#w173occ4
+- **crowned** ×1 (lines 241): bureaucratic_debt/the_scout#w2777
+- **dying stars** ×1 (lines 241): bureaucratic_debt/the_scout#w1620occ7
+- **stars** ×2 (lines 241, 297): bureaucratic_debt/the_scout#w1133, bureaucratic_debt/the_scout#w1133occ2
+- **apertures** ×1 (lines 241): bureaucratic_debt/the_scout#w10247
+- **deeper darkness** ×1 (lines 241): bureaucratic_debt/the_scout#w847occ2
+- **Light-Bearer** ×1 (lines 245) [capitalised mid-sentence]: bureaucratic_debt/the_scout#w6849
+- **The Sovereign** ×19 (lines 251, 265, 273, 291, 299, 307, 309, 313, 331, 465, 471, 479, 497, 503, 509, 511, 527, 531, 559): bureaucratic_debt/the_scout#w10occ49, bureaucratic_debt/the_scout#w10occ56, bureaucratic_debt/the_scout#w10occ57, bureaucratic_debt/the_scout#w10occ61, bureaucratic_debt/the_scout#w10occ64, bureaucratic_debt/the_scout#w10occ67 …
+- **legs** ×1 (lines 251): bureaucratic_debt/the_scout#w1220
+- **unfolded** ×1 (lines 251): bureaucratic_debt/the_scout#w10969
+- **Luminaire's architects** ×1 (lines 253): bureaucratic_debt/the_scout#w11797occ21
+- **tangible** ×2 (lines 255, 353): bureaucratic_debt/the_scout#w11101, bureaucratic_debt/the_scout#w11101occ2
+- **smooth surfaces** ×1 (lines 255): bureaucratic_debt/the_scout#w2732occ2
+- **possessive weight** ×1 (lines 255): bureaucratic_debt/the_scout#w11937
+- **destabilizing** ×1 (lines 257): bureaucratic_debt/the_scout#w4141
+- **tectonic plates grinding** ×1 (lines 259): bureaucratic_debt/the_scout#w431
+- **true nature** ×1 (lines 261): bureaucratic_debt/the_scout#w923occ2
+- **Shadow** ×2 (lines 261, 489) [variant of shadow]: bureaucratic_debt/the_scout#w4417, bureaucratic_debt/the_scout#w4417occ2
+- **quiet** ×1 (lines 261): bureaucratic_debt/the_scout#w1783
+- **first arrogant photon** ×1 (lines 261): bureaucratic_debt/the_scout#w70occ4
+- **Luminaire's voice** ×1 (lines 263) [variant of Luminaire’s voice]: bureaucratic_debt/the_scout#w11797occ22
+- **bridge** ×1 (lines 263): bureaucratic_debt/the_scout#w283
+- **neutral instrument** ×1 (lines 263): bureaucratic_debt/the_scout#w5282
+- **stolen** ×2 (lines 265, 297): bureaucratic_debt/the_scout#w8140, bureaucratic_debt/the_scout#w8140occ2
+- **solid color** ×1 (lines 271): bureaucratic_debt/the_scout#w4777occ6
+- **sea** ×1 (lines 271): bureaucratic_debt/the_scout#w462
+- **shifting gloom** ×1 (lines 271): bureaucratic_debt/the_scout#w173occ5
+- **cascade failure** ×1 (lines 275): bureaucratic_debt/the_scout#w871
+- **Light** ×13 (lines 275, 297, 307, 375, 423, 455, 471, 481, 505, 517, 523, 531, 569) [capitalised mid-sentence, variant of light, variant of LIGHT]: bureaucratic_debt/the_scout#w6849occ2, bureaucratic_debt/the_scout#w6849occ3, bureaucratic_debt/the_scout#w6849occ4, bureaucratic_debt/the_scout#w6849occ5, bureaucratic_debt/the_scout#w6849occ6, bureaucratic_debt/the_scout#w6849occ7 …
+- **order** ×1 (lines 275): bureaucratic_debt/the_scout#w3229
+- **crumbling house** ×1 (lines 275): bureaucratic_debt/the_scout#w3718
+- **curling like smoke** ×1 (lines 279): bureaucratic_debt/the_scout#w11356
+- **pressing in** ×1 (lines 285): bureaucratic_debt/the_scout#w2022
+- **fight** ×6 (lines 285, 403, 491, 539, 555, 563): bureaucratic_debt/the_scout#w1421, bureaucratic_debt/the_scout#w1421occ2, bureaucratic_debt/the_scout#w1421occ3, bureaucratic_debt/the_scout#w1421occ4, bureaucratic_debt/the_scout#w1421occ5, bureaucratic_debt/the_scout#w1421occ6
+- **gentle** ×3 (lines 297, 385, 481): bureaucratic_debt/the_scout#w2718, bureaucratic_debt/the_scout#w2718occ2, bureaucratic_debt/the_scout#w2718occ3
+- **primal radiance** ×1 (lines 297): bureaucratic_debt/the_scout#w6939
+- **Deep Vaults** ×4 (lines 297, 317, 323, 353) [capitalised mid-sentence, variant of DEEP VAULTS]: bureaucratic_debt/the_scout#w4156occ2, bureaucratic_debt/the_scout#w4156occ3, bureaucratic_debt/the_scout#w4156occ4, bureaucratic_debt/the_scout#w4156occ5
+- **feared** ×1 (lines 297): bureaucratic_debt/the_scout#w4224
+- **command** ×2 (lines 297, 483): bureaucratic_debt/the_scout#w892, bureaucratic_debt/the_scout#w892occ2
+- **the Shard** ×25 (lines 301, 309, 331, 335, 343, 365, 375, 385, 399, 401, 403, 407, 419, 429, 433, 449, 455, 459, 471, 479, 491, 511, 525, 551, 565) [variant of The Shard, variant of THE SHARD]: bureaucratic_debt/the_scout#w20occ166, bureaucratic_debt/the_scout#w20occ169, bureaucratic_debt/the_scout#w20occ185, bureaucratic_debt/the_scout#w20occ187, bureaucratic_debt/the_scout#w20occ192, bureaucratic_debt/the_scout#w20occ205 …
+- **Shard of First Dawn** ×2 (lines 301, 385): bureaucratic_debt/the_scout#w15481, bureaucratic_debt/the_scout#w15481occ10
+- **The Shard** ×11 (lines 303, 323, 447, 453, 469, 481, 483, 501, 503, 517, 533) [variant of the Shard, variant of THE SHARD]: bureaucratic_debt/the_scout#w10occ65, bureaucratic_debt/the_scout#w10occ75, bureaucratic_debt/the_scout#w10occ97, bureaucratic_debt/the_scout#w10occ98, bureaucratic_debt/the_scout#w10occ101, bureaucratic_debt/the_scout#w10occ105 …
+- **Shard** ×38 (lines 303, 309, 323, 331, 335, 343, 365, 375, 399, 401, 403, 407, 419, 429, 433, 443, 447, 449, 453, 455, 459, 469, 471, 479, 481, 483, 485, 491, 497, 501, 503, 511, 517, 525, 533, 551, 561, 565) [capitalised mid-sentence, variant of SHARD]: bureaucratic_debt/the_scout#w15481occ2, bureaucratic_debt/the_scout#w15481occ3, bureaucratic_debt/the_scout#w15481occ4, bureaucratic_debt/the_scout#w15481occ5, bureaucratic_debt/the_scout#w15481occ6, bureaucratic_debt/the_scout#w15481occ7 …
+- **The Herald** ×2 (lines 321, 463): bureaucratic_debt/the_scout#w10occ72, bureaucratic_debt/the_scout#w10occ99
+- **spiraling staircase** ×1 (lines 321): bureaucratic_debt/the_scout#w1945
+- **DEEP VAULTS** ×1 (lines 349) [all caps, variant of Deep Vaults]: bureaucratic_debt/the_scout#w6223
+- **a memory** ×2 (lines 357, 391): bureaucratic_debt/the_scout#w27occ124, bureaucratic_debt/the_scout#w27occ131
+- **SHARD** ×2 (lines 369, 529) [all caps, variant of Shard]: bureaucratic_debt/the_scout#w15503, bureaucratic_debt/the_scout#w15503occ2
+- **geodesic space** ×1 (lines 385): bureaucratic_debt/the_scout#w15509
+- **A tear of captured sunlight** ×1 (lines 387): bureaucratic_debt/the_scout#w233occ17
+- **a world** ×1 (lines 387): bureaucratic_debt/the_scout#w27occ129
+- **warmth** ×1 (lines 387): bureaucratic_debt/the_scout#w1744
+- **A piece of the first dawn** ×1 (lines 391): bureaucratic_debt/the_scout#w233occ18
+- **a humanoid form** ×1 (lines 395): bureaucratic_debt/the_scout#w27occ133
+- **VESSELS** ×1 (lines 397) [all caps]: bureaucratic_debt/the_scout#w15512
+- **LIGHT** ×1 (lines 397) [all caps, variant of light, variant of Light]: bureaucratic_debt/the_scout#w15215
+- **The Guardian** ×3 (lines 399, 403, 411): bureaucratic_debt/the_scout#w10occ88, bureaucratic_debt/the_scout#w10occ91, bureaucratic_debt/the_scout#w10occ92
+- **the Vault** ×2 (lines 401, 463): bureaucratic_debt/the_scout#w20occ222, bureaucratic_debt/the_scout#w20occ252
+- **Oreck's cleaver** ×2 (lines 405, 491): bureaucratic_debt/the_scout#w8879occ29, bureaucratic_debt/the_scout#w8879occ36
+- **The Shard of First Dawn** ×1 (lines 443): bureaucratic_debt/the_scout#w10occ96
+- **the corrupted Shard** ×2 (lines 485, 497): bureaucratic_debt/the_scout#w20occ266, bureaucratic_debt/the_scout#w20occ273
+- **Geralt's armor** ×1 (lines 491) [variant of Geralt’s armor]: bureaucratic_debt/the_scout#w6822occ54
+- **THE SHARD** ×1 (lines 529) [all caps, variant of the Shard, variant of The Shard]: bureaucratic_debt/the_scout#w5472occ25
+
+## Not found in the cited line (kept for review)
+
+- L16: Luminaire
+- L20: blast
+- L26: 
+- L32: biosign readings
+- L49: 
+- L61: Vek’tar
+- L61: leg
+- L67: 
+- L83: the philosopher Anchor
+- L85: the Void Jumps
+- L85: the spires
+- L85: the dimensional unraveling
+- L87: 
+- L91: the toxic winds
+- L105: the Ghost Spire
+- L105: the Ghost Spire’s resonance
+- L105: the present moment
+- L105: the single, stable timeline
+- L109: 
+- L115: the Anunnaki corruption
+- L115: the shadow realm
+- L117: the inverted folds
+- L119: the spire’s power
+- L121: the shadow dimension
+- L121: the temporal senses
+- L121: the five different ways we die
+- L121: the body
+- L123: the two days
+- L125: the harmonic dissonance
+- L127: the Federation fleet
+- L127: the cruisers
+- L127: the fighters
+- L129: 
+- L133: the toxic fog
+- L135: the cleaver
+- L135: the armor
+- L135: the wings
+- L137: the searchlights
+- L139: the chroniton-blood
+- L141: the thrusters
+- L143: the Federation
+- L143: the containment protocol ALPHA
+- L143: the detention
+- L143: the lethal force
+- L145: the Void Jump
+- L145: Luminaire’s core resonance
+- L147: the Void Jump
+- L163: Epic 2: UMBRA
+- L189: timelines
+- L189: Umbra Sovereign
+- L197: dragon armor
+- L203: ACT 2: THE WELCOME PARTY - PROTOCOL OF ABSENCE
+- L215: structure
+- L215: buttresses
+- L215: arches
+- L215: stairways
+- L215: crystallized shadow
+- L217: figure
+- L217: robed
+- L217: darkness
+- L217: smoke
+- L219: voice
+- L219: windchimes
+- L219: bone
+- L219: marrow
+- L229: shifting
+- L231: robe
+- L231: flowing like liquid night
+- L245: Herald
+- L247: node
+- L247: Luminaire's architects
+- L247: network
+- L265: dimensional transit capabilities
+- L265: Umbra Spire
+- L265: primary nexus
+- L267: ACT
+- L275: inversion
+- L281: Anchor
+- L281: bond
+- L281: fight
+- L283: network
+- L283: dimensional transit capabilities
+- L283: Umbra Spire
+- L283: primary nexus
+- L287: ACT
+- L289: Sovereign
+- L289: form
+- L289: solidified
+- L289: shadows
+- L289: collapsing star
+- L289: void-eyes
+- L289: Geralt
+- L291: words
+- L291: logic
+- L291: partnership
+- L291: action
+- L293: shadows
+- L293: throne room
+- L293: map
+- L293: twisting
+- L293: treacherous path
+- L293: Spire
+- L293: caverns
+- L293: pulsing
+- L293: malevolent darkness
+- L301: primordial light-source
+- L301: light-based protocols
+- L301: within
+- L305: cleaver
+- L315: cleaver
+- L319: Deep Vaults
+- L325: Shard
+- L327: Deep Vaults
+- L331: Deep Vaults
+- L333: void-glass
+- L335: dragon armor
+- L337: cleaver
+- L341: cleaver
+- L347: 
+- L351: Deep Vaults
+- L353: void-glass
+- L357: cleaver
+- L359: chroniton-scarred eyes
+- L361: armor
+- L365: Luminaire
+- L367: cleaver
+- L373: cleaver
+- L377: Shard
+- L379: Shard
+- L381: Deep Vaults
+- L383: Deep Vaults
+- L389: the Saltwick ledger | ?
+- L393: a chamber
+- L395: a tall
+- L395: a majestic
+- L395: a twisted
+- L395: a corruption
+- L395: a voice
+- L399: a Shard
+- L403: a fight
+- L407: a Shard
+- L411: a Guardian
+- L411: a Shard
+- L413: a chroniton sight
+- L415: a connection
+- L417: a beam
+- L419: a chroniton sight
+- L421: a chroniton structure
+- L423: a Shard
+- L425: a cleaver
+- L427: a cleaver
+- L429: a Guardian
+- L429: a Shard
+- L431: a scream
+- L433: a Guardian
+- L433: a connection
+- L433: a Shard
+- L435: a cleaver
+- L437: a cleaver
+- L439: a chamber
+- L449: a chroniton signature
+- L449: a Shard
+- L453: a Shard
+- L455: a Shard
+- L457: a Sovereign
+- L459: a Shard
+- L469: a throne room
+- L473: a dais
+- L475: a dual-authorization
+- L481: a Shard
+- L485: the Shard
+- L487: the Shard
+- L489: the Shard
+- L493: the Shard
+- L495: the Shard
+- L499: the Shard
+- L505: the Shard
+- L507: the Shard
+- L509: the Shard
+- L513: the Shard
+- L515: the Shard
+- L519: the Shard
+- L521: the Shard
+- L523: the Shard
+- L527: the Shard
+- L531: the Shard
+- L535: the Shard
+- L537: the Shard
+- L539: the Shard
+- L541: the Shard
+- L543: the Shard
+- L545: the Shard
+- L547: the Shard
+- L549: the Shard
+- L553: the Shard
+- L555: the Shard
+- L557: the Shard
+- L559: the Shard
+- L561: the Shard
+- L563: the Shard
+- L567: the Shard
+- L569: the Shard
+- L571: the Shard

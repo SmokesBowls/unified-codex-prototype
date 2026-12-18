@@ -1,0 +1,377 @@
+---
+chapter_number: '008'
+chapter: age_of_servitude/queens_assessment
+index_kind: objects
+source: book_02_age_of_servitude/008_queens_assessment.md
+source_sha256: 44a5a76828486f7a5bb77cc5c38da579faf7c10ecddedadac0f5bf5095ceeb08
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · age_of_servitude/queens_assessment
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year** ×2 (lines 4, 214) [variant of year]: age_of_servitude/queens_assessment#w2972, age_of_servitude/queens_assessment#w2972occ3
+- **Month** ×2 (lines 4, 214) [capitalised mid-sentence, variant of month]: age_of_servitude/queens_assessment#w2974, age_of_servitude/queens_assessment#w2974occ3
+- **Day** ×2 (lines 4, 214) [capitalised mid-sentence, variant of day]: age_of_servitude/queens_assessment#w1841, age_of_servitude/queens_assessment#w1841occ3
+- **scene** ×6 (lines 6, 8, 13, 216, 218, 223): L6, L8, L13, L216, L218, L223
+- **location** ×3 (lines 9, 144, 219): L9, L144, L219
+- **Northern Nexus Site** ×2 (lines 9, 219) [capitalised mid-sentence]: L9, L219
+- **Tidecaller Mountain** ×2 (lines 9, 219) [capitalised mid-sentence]: L9, L219
+- **time** ×10 (lines 10, 17, 21, 43, 53, 57, 119, 145, 220, 251): L10, age_of_servitude/queens_assessment#w328, age_of_servitude/queens_assessment#w328occ2, age_of_servitude/queens_assessment#w328occ3, age_of_servitude/queens_assessment#w328occ4, age_of_servitude/queens_assessment#w328occ5 …
+- **year** ×3 (lines 10, 220, 222) [variant of Year]: L10, L220, L222
+- **month** ×3 (lines 10, 200, 220) [variant of Month]: L10, age_of_servitude/queens_assessment#w3181, L220
+- **day** ×2 (lines 10, 220) [variant of Day]: L10, L220
+- **participants** ×3 (lines 11, 146, 221): L11, L146, L221
+- **Queen** ×13 (lines 11, 12, 15, 17, 47, 51, 103, 133, 152, 178, 184, 208, 255) [capitalised mid-sentence]: L11, L12, age_of_servitude/queens_assessment#w2978, age_of_servitude/queens_assessment#w2978occ2, age_of_servitude/queens_assessment#w2978occ3, age_of_servitude/queens_assessment#w2978occ4 …
+- **Overseer Marduk** ×3 (lines 11, 25, 152) [capitalised mid-sentence]: L11, age_of_servitude/queens_assessment#w3087, age_of_servitude/queens_assessment#w3087occ2
+- **jade-green Giant** ×5 (lines 11, 12, 15, 131, 247): L11, L12, age_of_servitude/queens_assessment#w1384, age_of_servitude/queens_assessment#w1384occ4, age_of_servitude/queens_assessment#w1384occ5
+- **Giant** ×19 (lines 11, 12, 15, 53, 57, 61, 67, 73, 77, 81, 85, 87, 99, 131, 168, 190, 222, 247) [capitalised mid-sentence]: L11, L12, L12, age_of_servitude/queens_assessment#w1399, age_of_servitude/queens_assessment#w1399occ2, age_of_servitude/queens_assessment#w1399occ3 …
+- **focus** ×3 (lines 12, 147, 222): L12, L147, L222
+- **Needle** ×2 (lines 12, 33) [capitalised mid-sentence]: L12, age_of_servitude/queens_assessment#w3448
+- **delays** ×5 (lines 12, 17, 79, 125, 131): L12, age_of_servitude/queens_assessment#w3812, age_of_servitude/queens_assessment#w3812occ2, age_of_servitude/queens_assessment#w3812occ3, age_of_servitude/queens_assessment#w3812occ4
+- **consciousness** ×23 (lines 12, 21, 23, 33, 39, 47, 55, 59, 61, 67, 79, 91, 109, 113, 121, 160, 178, 180, 190, 198, 210, 243): L12, age_of_servitude/queens_assessment#w30, age_of_servitude/queens_assessment#w30occ2, age_of_servitude/queens_assessment#w30occ3, age_of_servitude/queens_assessment#w30occ5, age_of_servitude/queens_assessment#w30occ6 …
+- **resistance** ×8 (lines 12, 79, 87, 91, 111, 129, 131, 135): L12, age_of_servitude/queens_assessment#w1246, age_of_servitude/queens_assessment#w1246occ2, age_of_servitude/queens_assessment#w1246occ3, age_of_servitude/queens_assessment#w1246occ4, age_of_servitude/queens_assessment#w1246occ5 …
+- **psychological warfare** ×3 (lines 12, 109, 208): L12, age_of_servitude/queens_assessment#w3809occ2, age_of_servitude/queens_assessment#w3809occ5
+- **factions** ×5 (lines 12, 123, 147, 170, 190): L12, age_of_servitude/queens_assessment#w2644, L147, age_of_servitude/queens_assessment#w2644occ2, age_of_servitude/queens_assessment#w2644occ3
+- **continuity** ×3 (lines 13, 148, 223): L13, L148, L223
+- **2** ×6 (lines 13, 139, 141, 145, 223) [capitalised mid-sentence]: L13, age_of_servitude/queens_assessment#w2457occ2, L141, L145, L223, L223
+- **4 months** ×2 (lines 13, 148): L13, L148
+- **Torhh** ×10 (lines 13, 221, 222, 225, 227, 233, 235, 239, 243, 245) [capitalised mid-sentence]: L13, L221, L222, age_of_servitude/queens_assessment#w1711, age_of_servitude/queens_assessment#w1711occ2, age_of_servitude/queens_assessment#w1711occ3 …
+- **Igigi** ×15 (lines 13, 29, 33, 51, 87, 119, 125, 131, 146, 147, 150, 156, 180, 200, 229) [capitalised mid-sentence]: L13, age_of_servitude/queens_assessment#w3093, age_of_servitude/queens_assessment#w3093occ2, age_of_servitude/queens_assessment#w3093occ3, age_of_servitude/queens_assessment#w3093occ4, age_of_servitude/queens_assessment#w3093occ5 …
+- **5** ×3 (lines 13, 214, 220) [capitalised mid-sentence]: L13, age_of_servitude/queens_assessment#w3482, L220
+- **presentation** ×3 (lines 14, 149, 224): age_of_servitude/queens_assessment#w2463, age_of_servitude/queens_assessment#w2463occ2, age_of_servitude/queens_assessment#w2463occ3
+- **cutscene** ×4 (lines 14, 15, 149, 224): age_of_servitude/queens_assessment#w2827, age_of_servitude/queens_assessment#w2827occ2, age_of_servitude/queens_assessment#w2827occ3, age_of_servitude/queens_assessment#w2827occ5
+- **vessel** ×5 (lines 17, 21, 125, 131, 133): age_of_servitude/queens_assessment#w2960, age_of_servitude/queens_assessment#w2960occ2, age_of_servitude/queens_assessment#w2960occ3, age_of_servitude/queens_assessment#w2960occ4, age_of_servitude/queens_assessment#w2960occ5
+- **mountain** ×8 (lines 17, 33, 35, 51, 109, 117, 131, 190): age_of_servitude/queens_assessment#w717, age_of_servitude/queens_assessment#w717occ2, age_of_servitude/queens_assessment#w717occ3, age_of_servitude/queens_assessment#w717occ4, age_of_servitude/queens_assessment#w717occ6, age_of_servitude/queens_assessment#w717occ7 …
+- **network** ×2 (lines 17, 129): age_of_servitude/queens_assessment#w2800, age_of_servitude/queens_assessment#w2800occ2
+- **world** ×10 (lines 17, 23, 69, 71, 79, 87, 89, 91, 129): age_of_servitude/queens_assessment#w510, age_of_servitude/queens_assessment#w510occ2, age_of_servitude/queens_assessment#w510occ3, age_of_servitude/queens_assessment#w510occ4, age_of_servitude/queens_assessment#w510occ5, age_of_servitude/queens_assessment#w510occ6 …
+- **enough** ×5 (lines 19, 53, 119, 164, 172): age_of_servitude/queens_assessment#w370, age_of_servitude/queens_assessment#w370occ2, age_of_servitude/queens_assessment#w370occ3, age_of_servitude/queens_assessment#w370occ4, age_of_servitude/queens_assessment#w370occ5
+- **assessment** ×3 (lines 19, 184, 257): age_of_servitude/queens_assessment#w1556occ2, age_of_servitude/queens_assessment#w1556occ3, age_of_servitude/queens_assessment#w1556occ4
+- **ground** ×2 (lines 21, 135): age_of_servitude/queens_assessment#w196, age_of_servitude/queens_assessment#w196occ2
+- **vegetation** ×3 (lines 23, 115, 168): age_of_servitude/queens_assessment#w433, age_of_servitude/queens_assessment#w433occ2, age_of_servitude/queens_assessment#w433occ3
+- **something** ×5 (lines 23, 81, 85, 158, 229): age_of_servitude/queens_assessment#w128, age_of_servitude/queens_assessment#w128occ2, age_of_servitude/queens_assessment#w128occ3, age_of_servitude/queens_assessment#w128occ4, age_of_servitude/queens_assessment#w128occ5
+- **approach** ×4 (lines 29, 53, 95, 99): age_of_servitude/queens_assessment#w560, age_of_servitude/queens_assessment#w560occ2, age_of_servitude/queens_assessment#w560occ3, age_of_servitude/queens_assessment#w560occ4
+- **Show** ×2 (lines 31, 225) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w1932, age_of_servitude/queens_assessment#w1932occ2
+- **indigenous biologicals** ×3 (lines 35, 47, 105): age_of_servitude/queens_assessment#w3065, age_of_servitude/queens_assessment#w3065occ2, age_of_servitude/queens_assessment#w3065occ3
+- **consciousness-touch** ×2 (lines 37, 231): age_of_servitude/queens_assessment#w30occ4, age_of_servitude/queens_assessment#w30occ28
+- **I** ×12 (lines 45, 69, 79, 97, 125, 184, 190, 192, 231, 241) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w337, age_of_servitude/queens_assessment#w337occ2, age_of_servitude/queens_assessment#w337occ3, age_of_servitude/queens_assessment#w337occ4, age_of_servitude/queens_assessment#w337occ5, age_of_servitude/queens_assessment#w337occ6 …
+- **My Queen** ×2 (lines 47, 103): age_of_servitude/queens_assessment#w3848, age_of_servitude/queens_assessment#w3848occ2
+- **Giants** ×20 (lines 51, 91, 109, 119, 121, 125, 135, 156, 166, 168, 170, 176, 192, 200, 202, 208, 241, 243) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w1378, age_of_servitude/queens_assessment#w1378occ2, age_of_servitude/queens_assessment#w1378occ3, age_of_servitude/queens_assessment#w1378occ4, age_of_servitude/queens_assessment#w1378occ5, age_of_servitude/queens_assessment#w1378occ6 …
+- **awareness** ×4 (lines 57, 61, 73, 182): age_of_servitude/queens_assessment#w83, age_of_servitude/queens_assessment#w83occ2, age_of_servitude/queens_assessment#w83occ3, age_of_servitude/queens_assessment#w83occ4
+- **genuine** ×8 (lines 57, 63, 97, 123, 182, 196, 231, 247): age_of_servitude/queens_assessment#w2435, age_of_servitude/queens_assessment#w2435occ2, age_of_servitude/queens_assessment#w2435occ3, age_of_servitude/queens_assessment#w2435occ4, age_of_servitude/queens_assessment#w2435occ5, age_of_servitude/queens_assessment#w2435occ6 …
+- **knowledge** ×3 (lines 59, 117, 170): age_of_servitude/queens_assessment#w270, age_of_servitude/queens_assessment#w270occ2, age_of_servitude/queens_assessment#w270occ3
+- **Understanding** ×2 (lines 59, 113): age_of_servitude/queens_assessment#w2319, age_of_servitude/queens_assessment#w2319occ2
+- **techniques** ×2 (lines 61, 170): age_of_servitude/queens_assessment#w488, age_of_servitude/queens_assessment#w488occ2
+- **unified** ×4 (lines 63, 109, 135, 202): age_of_servitude/queens_assessment#w870, age_of_servitude/queens_assessment#w870occ2, age_of_servitude/queens_assessment#w870occ3, age_of_servitude/queens_assessment#w870occ4
+- **cooperation** ×10 (lines 63, 71, 73, 109, 113, 115, 119, 200, 229, 247): age_of_servitude/queens_assessment#w931, age_of_servitude/queens_assessment#w931occ2, age_of_servitude/queens_assessment#w931occ3, age_of_servitude/queens_assessment#w931occ4, age_of_servitude/queens_assessment#w931occ5, age_of_servitude/queens_assessment#w931occ6 …
+- **harmonic vocalization** ×1 (lines 67): age_of_servitude/queens_assessment#w112
+- **consciousness-channels** ×1 (lines 69): age_of_servitude/queens_assessment#w30occ12
+- **five hundred years** ×2 (lines 71, 253): age_of_servitude/queens_assessment#w1670, age_of_servitude/queens_assessment#w1670occ2
+- **civilization** ×3 (lines 73, 85, 131): age_of_servitude/queens_assessment#w709, age_of_servitude/queens_assessment#w709occ2, age_of_servitude/queens_assessment#w709occ3
+- **sacred sites** ×1 (lines 77): age_of_servitude/queens_assessment#w2875
+- **continued** ×2 (lines 77, 135): age_of_servitude/queens_assessment#w659, age_of_servitude/queens_assessment#w659occ2
+- **do** ×4 (lines 77, 152, 176): age_of_servitude/queens_assessment#w879, age_of_servitude/queens_assessment#w879occ2, age_of_servitude/queens_assessment#w879occ3, age_of_servitude/queens_assessment#w879occ6
+- **lies** ×8 (lines 79, 117, 123, 125, 164, 178, 190, 206): age_of_servitude/queens_assessment#w3889, age_of_servitude/queens_assessment#w3889occ2, age_of_servitude/queens_assessment#w3889occ3, age_of_servitude/queens_assessment#w3889occ4, age_of_servitude/queens_assessment#w3889occ5, age_of_servitude/queens_assessment#w3889occ6 …
+- **infrastructure** ×1 (lines 79): age_of_servitude/queens_assessment#w59
+- **resources** ×3 (lines 79, 125, 202): age_of_servitude/queens_assessment#w3222, age_of_servitude/queens_assessment#w3222occ2, age_of_servitude/queens_assessment#w3222occ3
+- **mathematics** ×6 (lines 79, 81, 85, 154, 208, 255) [variant of Mathematics]: age_of_servitude/queens_assessment#w2474, age_of_servitude/queens_assessment#w2474occ2, age_of_servitude/queens_assessment#w2474occ3, age_of_servitude/queens_assessment#w2474occ4, age_of_servitude/queens_assessment#w2474occ5, age_of_servitude/queens_assessment#w2474occ6
+- **Mathematics** ×1 (lines 81) [variant of mathematics]: age_of_servitude/queens_assessment#w3456
+- **learned** ×5 (lines 81, 131, 200, 210): age_of_servitude/queens_assessment#w2134, age_of_servitude/queens_assessment#w2134occ2, age_of_servitude/queens_assessment#w2134occ3, age_of_servitude/queens_assessment#w2134occ4, age_of_servitude/queens_assessment#w2134occ5
+- **strong** ×2 (lines 81, 135): age_of_servitude/queens_assessment#w3896, age_of_servitude/queens_assessment#w3896occ2
+- **yes** ×2 (lines 85, 184): age_of_servitude/queens_assessment#w3901, age_of_servitude/queens_assessment#w3901occ2
+- **strategic choices** ×1 (lines 87): age_of_servitude/queens_assessment#w3068
+- **lesson** ×2 (lines 89, 131): age_of_servitude/queens_assessment#w3643, age_of_servitude/queens_assessment#w3643occ2
+- **probability** ×2 (lines 91, 152): age_of_servitude/queens_assessment#w85, age_of_servitude/queens_assessment#w85occ2
+- **Direct military suppression** ×1 (lines 93): age_of_servitude/queens_assessment#w3920
+- **honesty** ×1 (lines 97): age_of_servitude/queens_assessment#w3923
+- **retreated** ×2 (lines 99, 131): age_of_servitude/queens_assessment#w546, age_of_servitude/queens_assessment#w546occ2
+- **mountain caves** ×1 (lines 99): age_of_servitude/queens_assessment#w717occ5
+- **overseer** ×1 (lines 101): age_of_servitude/queens_assessment#w3931
+- **initial assessments** ×1 (lines 105): age_of_servitude/queens_assessment#w552occ2
+- **delayed occupation** ×1 (lines 107): age_of_servitude/queens_assessment#w3934
+- **desert populations** ×3 (lines 117, 166, 237): age_of_servitude/queens_assessment#w1508occ3, age_of_servitude/queens_assessment#w1508occ4, age_of_servitude/queens_assessment#w1508occ11
+- **expansion** ×2 (lines 117, 168): age_of_servitude/queens_assessment#w2532, age_of_servitude/queens_assessment#w2532occ2
+- **hoard** ×2 (lines 117, 170): age_of_servitude/queens_assessment#w3965, age_of_servitude/queens_assessment#w3965occ2
+- **lie** ×5 (lines 119, 172, 174, 196, 225): age_of_servitude/queens_assessment#w3966, age_of_servitude/queens_assessment#w3966occ2, age_of_servitude/queens_assessment#w3966occ3, age_of_servitude/queens_assessment#w3966occ4, age_of_servitude/queens_assessment#w3966occ5
+- **truth** ×3 (lines 119, 164, 172): age_of_servitude/queens_assessment#w1598, age_of_servitude/queens_assessment#w1598occ2, age_of_servitude/queens_assessment#w1598occ3
+- **root** ×3 (lines 119, 225, 247): age_of_servitude/queens_assessment#w2648, age_of_servitude/queens_assessment#w2648occ2, age_of_servitude/queens_assessment#w2648occ3
+- **plant** ×4 (lines 119, 123, 172, 200): age_of_servitude/queens_assessment#w3969, age_of_servitude/queens_assessment#w3969occ2, age_of_servitude/queens_assessment#w3969occ3, age_of_servitude/queens_assessment#w3969occ4
+- **suspicion** ×5 (lines 119, 147, 172, 198, 247): age_of_servitude/queens_assessment#w3973, L147, age_of_servitude/queens_assessment#w3973occ2, age_of_servitude/queens_assessment#w3973occ3, age_of_servitude/queens_assessment#w3973occ4
+- **return** ×3 (lines 119, 127, 129): age_of_servitude/queens_assessment#w3975, age_of_servitude/queens_assessment#w3975occ2, age_of_servitude/queens_assessment#w3975occ3
+- **advanced suppression forces** ×1 (lines 121): age_of_servitude/queens_assessment#w3036occ3
+- **remember** ×2 (lines 123, 176): age_of_servitude/queens_assessment#w819, age_of_servitude/queens_assessment#w819occ2
+- **three thousand years** ×2 (lines 123, 202): age_of_servitude/queens_assessment#w696occ2, age_of_servitude/queens_assessment#w696occ4
+- **cultural divergence** ×1 (lines 123): age_of_servitude/queens_assessment#w3982
+- **believe** ×4 (lines 123, 168, 176, 184): age_of_servitude/queens_assessment#w3984, age_of_servitude/queens_assessment#w3984occ2, age_of_servitude/queens_assessment#w3984occ3, age_of_servitude/queens_assessment#w3984occ4
+- **organic** ×1 (lines 123): age_of_servitude/queens_assessment#w1036
+- **secondary purposes** ×1 (lines 125): age_of_servitude/queens_assessment#w3988
+- **departure** ×1 (lines 125): age_of_servitude/queens_assessment#w3522
+- **program** ×1 (lines 125): age_of_servitude/queens_assessment#w3990
+- **select Igigi** ×1 (lines 125): age_of_servitude/queens_assessment#w3991
+- **consciousness-commands** ×1 (lines 125): age_of_servitude/queens_assessment#w30occ18
+- **trust** ×5 (lines 125, 176, 200, 206, 253): age_of_servitude/queens_assessment#w1582, age_of_servitude/queens_assessment#w1582occ2, age_of_servitude/queens_assessment#w1582occ3, age_of_servitude/queens_assessment#w1582occ4, age_of_servitude/queens_assessment#w1582occ5
+- **victims** ×5 (lines 125, 206, 249): age_of_servitude/queens_assessment#w3398, age_of_servitude/queens_assessment#w3398occ2, age_of_servitude/queens_assessment#w3398occ3, age_of_servitude/queens_assessment#w3398occ4, age_of_servitude/queens_assessment#w3398occ5
+- **Anunnaki conquest** ×1 (lines 125): age_of_servitude/queens_assessment#w2976occ3
+- **indigenous resistance capabilities** ×1 (lines 129): age_of_servitude/queens_assessment#w3065occ4
+- **degraded** ×1 (lines 129): age_of_servitude/queens_assessment#w3993
+- **self-inflicted division** ×1 (lines 129): age_of_servitude/queens_assessment#w994
+- **deploy** ×1 (lines 129): age_of_servitude/queens_assessment#w3996
+- **Nephilim-class forces** ×1 (lines 129): age_of_servitude/queens_assessment#w3771
+- **controlled status** ×1 (lines 129): age_of_servitude/queens_assessment#w3197
+- **entrance** ×1 (lines 131): age_of_servitude/queens_assessment#w3573
+- **direct resistance** ×1 (lines 131): age_of_servitude/queens_assessment#w647occ3
+- **prevent conquest** ×1 (lines 131): age_of_servitude/queens_assessment#w3201
+- **chains** ×1 (lines 131): age_of_servitude/queens_assessment#w427
+- **orbital position** ×2 (lines 133, 208): age_of_servitude/queens_assessment#w2977, age_of_servitude/queens_assessment#w2977occ2
+- **conceived** ×1 (lines 133): age_of_servitude/queens_assessment#w3999
+- **genocide** ×1 (lines 133): age_of_servitude/queens_assessment#w4000
+- **three millennia** ×1 (lines 133): age_of_servitude/queens_assessment#w696occ3
+- **execute** ×1 (lines 133): age_of_servitude/queens_assessment#w4001
+- **unaware** ×1 (lines 135): age_of_servitude/queens_assessment#w3289
+- **doom** ×2 (lines 135, 210): age_of_servitude/queens_assessment#w4002, age_of_servitude/queens_assessment#w4002occ2
+- **mathematically optimized** ×1 (lines 135): age_of_servitude/queens_assessment#w4003
+- **Year 18** ×1 (lines 139) [variant of year 18]: age_of_servitude/queens_assessment#w2972occ2
+- **Month 2** ×1 (lines 139) [capitalised mid-sentence, variant of month 2]: age_of_servitude/queens_assessment#w2974occ2
+- **Day 9** ×1 (lines 139) [capitalised mid-sentence, variant of day 9]: age_of_servitude/queens_assessment#w1841occ2
+- **scene 008.2** ×1 (lines 141): L141
+- **008.2** ×2 (lines 141, 223) [capitalised mid-sentence]: L141, L223
+- **brainwashing** ×2 (lines 141, 150): L141, age_of_servitude/queens_assessment#w4006
+- **igigi emissaries** ×1 (lines 141): L141
+- **scene meta** ×1 (lines 143): L143
+- **Manufacturing Complex** ×1 (lines 144) [capitalised mid-sentence]: L144
+- **Consciousness-Programming Chamber** ×1 (lines 144) [capitalised mid-sentence, variant of consciousness-programming chamber]: L144
+- **year 18** ×1 (lines 145) [variant of Year 18]: L145
+- **month 2** ×1 (lines 145) [variant of Month 2]: L145
+- **day 9** ×1 (lines 145) [variant of Day 9]: L145
+- **Queen Eduhauana** ×3 (lines 146, 147, 160) [capitalised mid-sentence]: L146, L147, age_of_servitude/queens_assessment#w2978occ8
+- **Pazuzu** ×16 (lines 146, 147, 158, 172, 178, 184, 188, 196, 221, 222, 227, 231, 237, 241, 247) [capitalised mid-sentence]: L146, L147, L147, age_of_servitude/queens_assessment#w3236, age_of_servitude/queens_assessment#w3236occ2, age_of_servitude/queens_assessment#w3236occ3 …
+- **Ishara** ×5 (lines 146, 147, 182, 192, 198) [capitalised mid-sentence]: L146, L147, age_of_servitude/queens_assessment#w3253, age_of_servitude/queens_assessment#w3253occ2, age_of_servitude/queens_assessment#w3253occ3
+- **forty-seven other selected Igigi** ×1 (lines 146): L146
+- **selected** ×2 (lines 146, 156): L146, age_of_servitude/queens_assessment#w1843
+- **brainwashes** ×1 (lines 147): L147
+- **forty-eight Igigi** ×1 (lines 147): L147
+- **surgical false narratives** ×1 (lines 147): L147
+- **spread** ×1 (lines 147): L147
+- **targeted suspicions** ×1 (lines 147): L147
+- **Giant factions** ×1 (lines 147): L147
+- **5 days** ×1 (lines 148): L148
+- **Queen's descent** ×1 (lines 148): L148
+- **scene 008.1** ×1 (lines 148): L148
+- **cutscene purpose** ×2 (lines 150, 225): age_of_servitude/queens_assessment#w2827occ4, age_of_servitude/queens_assessment#w2827occ6
+- **Eduhauana's brainwashing** ×1 (lines 150): age_of_servitude/queens_assessment#w2979occ21
+- **planting** ×1 (lines 150): age_of_servitude/queens_assessment#w4007
+- **Sundering narrative** ×1 (lines 150): age_of_servitude/queens_assessment#w3810occ2
+- **consciousness-programming chamber** ×1 (lines 152) [variant of Consciousness-Programming Chamber]: age_of_servitude/queens_assessment#w30occ19
+- **programming** ×6 (lines 152, 160, 176, 180, 184, 223): age_of_servitude/queens_assessment#w3587, age_of_servitude/queens_assessment#w3587occ2, age_of_servitude/queens_assessment#w3587occ3, age_of_servitude/queens_assessment#w3587occ4, age_of_servitude/queens_assessment#w3587occ5, L223
+- **tried not to calculate** ×1 (lines 152): age_of_servitude/queens_assessment#w1324
+- **not encouraging** ×1 (lines 154): age_of_servitude/queens_assessment#w51occ8
+- **interface history** ×1 (lines 156): age_of_servitude/queens_assessment#w3206occ2
+- **demonstrated capability** ×1 (lines 156): age_of_servitude/queens_assessment#w3604occ3
+- **complex communication** ×1 (lines 156): age_of_servitude/queens_assessment#w1313
+- **positioning** ×1 (lines 156): age_of_servitude/queens_assessment#w4009
+- **construction sites** ×2 (lines 156, 200): age_of_servitude/queens_assessment#w2668occ9, age_of_servitude/queens_assessment#w2668occ12
+- **stated purpose** ×1 (lines 156): age_of_servitude/queens_assessment#w4010
+- **enhanced diplomatic coordination protocols** ×1 (lines 156): age_of_servitude/queens_assessment#w3189
+- **mathematical mind** ×3 (lines 158, 178, 198): age_of_servitude/queens_assessment#w590, age_of_servitude/queens_assessment#w590occ2, age_of_servitude/queens_assessment#w590occ4
+- **euphemism** ×1 (lines 158): age_of_servitude/queens_assessment#w4011
+- **far more sinister** ×1 (lines 158): age_of_servitude/queens_assessment#w2165occ2
+- **administered** ×1 (lines 160): age_of_servitude/queens_assessment#w4013
+- **crude technological interfaces** ×1 (lines 160): age_of_servitude/queens_assessment#w614occ3
+- **direct consciousness-touch** ×1 (lines 160): age_of_servitude/queens_assessment#w647occ4
+- **bypassed** ×1 (lines 160): age_of_servitude/queens_assessment#w2270
+- **defenses** ×1 (lines 160): age_of_servitude/queens_assessment#w3707
+- **Igigi psychology** ×1 (lines 160): age_of_servitude/queens_assessment#w3093occ10
+- **mustered** ×1 (lines 160): age_of_servitude/queens_assessment#w4015
+- **layers** ×1 (lines 164): age_of_servitude/queens_assessment#w1029
+- **wrapped** ×2 (lines 164, 196): age_of_servitude/queens_assessment#w1587, age_of_servitude/queens_assessment#w1587occ2
+- **survive** ×1 (lines 164): age_of_servitude/queens_assessment#w838
+- **logical analysis** ×1 (lines 164): age_of_servitude/queens_assessment#w3685
+- **analysis** ×3 (lines 164, 176, 188): age_of_servitude/queens_assessment#w3505, age_of_servitude/queens_assessment#w3505occ2, age_of_servitude/queens_assessment#w3505occ3
+- **Tidecaller Giants** ×1 (lines 166) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w2699
+- **creating** ×2 (lines 166, 194): age_of_servitude/queens_assessment#w588, age_of_servitude/queens_assessment#w588occ2
+- **weather patterns** ×2 (lines 166, 243): age_of_servitude/queens_assessment#w3963occ2, age_of_servitude/queens_assessment#w3963occ5
+- **increased humidity** ×1 (lines 166): age_of_servitude/queens_assessment#w4018
+- **desert Giants** ×4 (lines 166, 192, 241, 243): age_of_servitude/queens_assessment#w1508occ5, age_of_servitude/queens_assessment#w1508occ7, age_of_servitude/queens_assessment#w1508occ12, age_of_servitude/queens_assessment#w1508occ13
+- **struggle** ×2 (lines 166, 235): age_of_servitude/queens_assessment#w4020, age_of_servitude/queens_assessment#w4020occ2
+- **coastal visits** ×1 (lines 166): age_of_servitude/queens_assessment#w458
+- **accident** ×1 (lines 166): age_of_servitude/queens_assessment#w1896
+- **territorial manipulation** ×1 (lines 166): age_of_servitude/queens_assessment#w505occ2
+- **Forest Giants** ×1 (lines 168) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w2444
+- **mountain territories** ×1 (lines 168): age_of_servitude/queens_assessment#w717occ9
+- **communion sessions** ×1 (lines 168): age_of_servitude/queens_assessment#w248occ2
+- **high peaks** ×1 (lines 168): age_of_servitude/queens_assessment#w2758
+- **changes** ×1 (lines 168): age_of_servitude/queens_assessment#w1978
+- **mountain Giant habitat** ×1 (lines 168): age_of_servitude/queens_assessment#w717occ10
+- **Highland Giants** ×1 (lines 170) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w4023
+- **aerial meditations** ×1 (lines 170): age_of_servitude/queens_assessment#w4024
+- **help** ×1 (lines 170): age_of_servitude/queens_assessment#w1109
+- **maintain** ×1 (lines 170): age_of_servitude/queens_assessment#w676
+- **superiority** ×1 (lines 170): age_of_servitude/queens_assessment#w4028
+- **private councils** ×1 (lines 170): age_of_servitude/queens_assessment#w4029
+- **share** ×3 (lines 170, 176, 200): age_of_servitude/queens_assessment#w4030, age_of_servitude/queens_assessment#w4030occ2, age_of_servitude/queens_assessment#w4030occ3
+- **less** ×1 (lines 170): age_of_servitude/queens_assessment#w4031
+- **claim** ×1 (lines 170): age_of_servitude/queens_assessment#w1761
+- **crafted** ×1 (lines 172): age_of_servitude/queens_assessment#w759
+- **surgical precision** ×2 (lines 172, 206): age_of_servitude/queens_assessment#w4032, age_of_servitude/queens_assessment#w4032occ2
+- **precision** ×2 (lines 172, 206): age_of_servitude/queens_assessment#w153, age_of_servitude/queens_assessment#w153occ2
+- **observations** ×4 (lines 172, 176, 188, 200): age_of_servitude/queens_assessment#w3558, age_of_servitude/queens_assessment#w3558occ2, age_of_servitude/queens_assessment#w3558occ3, age_of_servitude/queens_assessment#w3558occ4
+- **twisted** ×1 (lines 172): age_of_servitude/queens_assessment#w4034
+- **believable** ×1 (lines 172): age_of_servitude/queens_assessment#w4035
+- **consciousness-command** ×1 (lines 174): age_of_servitude/queens_assessment#w30occ21
+- **naturally** ×2 (lines 176, 196): age_of_servitude/queens_assessment#w2906, age_of_servitude/queens_assessment#w2906occ2
+- **casual conversation** ×1 (lines 176): age_of_servitude/queens_assessment#w2341occ2
+- **concerns** ×1 (lines 176): age_of_servitude/queens_assessment#w4038
+- **violated** ×1 (lines 178): age_of_servitude/queens_assessment#w4040
+- **process** ×1 (lines 178): age_of_servitude/queens_assessment#w698
+- **bioluminescent patterns** ×1 (lines 180): age_of_servitude/queens_assessment#w1720
+- **flickering** ×1 (lines 180): age_of_servitude/queens_assessment#w3548
+- **distress** ×1 (lines 180): age_of_servitude/queens_assessment#w3619
+- **name** ×1 (lines 180): age_of_servitude/queens_assessment#w969
+- **Are you well** ×1 (lines 182): age_of_servitude/queens_assessment#w2863
+- **concern** ×3 (lines 182, 198, 231): age_of_servitude/queens_assessment#w3729, age_of_servitude/queens_assessment#w3729occ2, age_of_servitude/queens_assessment#w3729occ3
+- **detect** ×1 (lines 182): age_of_servitude/queens_assessment#w4046
+- **psychological weapons** ×2 (lines 182, 200): age_of_servitude/queens_assessment#w3809occ3, age_of_servitude/queens_assessment#w3809occ4
+- **weapons** ×3 (lines 182, 200, 206): age_of_servitude/queens_assessment#w3042, age_of_servitude/queens_assessment#w3042occ2, age_of_servitude/queens_assessment#w3042occ3
+- **thorough** ×1 (lines 184): age_of_servitude/queens_assessment#w4049
+- **insight** ×1 (lines 186): age_of_servitude/queens_assessment#w4050
+- **strategic planning** ×1 (lines 186): age_of_servitude/queens_assessment#w3068occ3
+- **trigger** ×1 (lines 188): age_of_servitude/queens_assessment#w4051
+- **mathematical consciousness** ×1 (lines 190): age_of_servitude/queens_assessment#w590occ3
+- **bioluminescence** ×1 (lines 192): age_of_servitude/queens_assessment#w1655
+- **armies** ×1 (lines 206): age_of_servitude/queens_assessment#w4070
+- **direct conquest** ×1 (lines 206): age_of_servitude/queens_assessment#w647occ5
+- **slaves** ×1 (lines 210): age_of_servitude/queens_assessment#w3584
+- **allies** ×1 (lines 210): age_of_servitude/queens_assessment#w4073
+- **20** ×2 (lines 214, 220) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w4074, L220
+- **16** ×2 (lines 214, 220) [capitalised mid-sentence]: age_of_servitude/queens_assessment#w4075, L220
+- **008.3** ×1 (lines 216) [capitalised mid-sentence]: L216
+- **first seeds** ×1 (lines 216): L216
+- **sundering** ×1 (lines 216): L216
+- **programmed narrative** ×1 (lines 222): L222
+- **joint stone-shaping** ×1 (lines 222): L222
+- **ocean rituals** ×2 (lines 222, 243): L222, age_of_servitude/queens_assessment#w1255occ8
+- **three-thousand-year Sundering** ×1 (lines 222): L222
+- **2 years** ×1 (lines 223): L223
+- **3 months** ×1 (lines 223): L223
+- **7 days** ×1 (lines 223): L223
+- **Igigi programming** ×1 (lines 223): L223
+- **visible beginning** ×1 (lines 223): L223
+- **book** ×1 (lines 223): L223
+- **First Coming occupation** ×1 (lines 223): L223
+- **chapter** ×2 (lines 223, 257): L223, age_of_servitude/queens_assessment#w1092occ2
+- **009** ×1 (lines 223) [capitalised mid-sentence]: L223
+- **first programmed lie** ×1 (lines 225): age_of_servitude/queens_assessment#w70occ6
+- **long-term Sundering** ×1 (lines 225): age_of_servitude/queens_assessment#w2024occ2
+- **late afternoon light** ×1 (lines 227): age_of_servitude/queens_assessment#w4077
+- **consciousness-touches** ×1 (lines 227): age_of_servitude/queens_assessment#w30occ27
+- **shape stone** ×1 (lines 227): age_of_servitude/queens_assessment#w716
+- **Needle's foundation** ×1 (lines 227): age_of_servitude/queens_assessment#w3448occ2
+- **friends** ×1 (lines 229): age_of_servitude/queens_assessment#w4080
+- **Colleagues** ×1 (lines 229): age_of_servitude/queens_assessment#w4081
+- **suffering** ×1 (lines 229): age_of_servitude/queens_assessment#w3645
+- **Anunnaki will** ×1 (lines 229): age_of_servitude/queens_assessment#w2976occ5
+- **dignities** ×1 (lines 229): age_of_servitude/queens_assessment#w4082
+- **violence** ×1 (lines 229): age_of_servitude/queens_assessment#w3107
+- **sacred practices** ×2 (lines 239, 243): age_of_servitude/queens_assessment#w2875occ3, age_of_servitude/queens_assessment#w2875occ4
+- **Garden's unity** ×1 (lines 253): age_of_servitude/queens_assessment#w1677occ2
+- **hard-won trust** ×1 (lines 253): age_of_servitude/queens_assessment#w2305
+- **cold mathematics** ×1 (lines 255) [?]: age_of_servitude/queens_assessment#w2268
+- **cosmic conquest** ×1 (lines 255) [?]: age_of_servitude/queens_assessment#w58occ2
+- **end of chapter 008-queens assessment** ×1 (lines 257) [?]: age_of_servitude/queens_assessment#w1091occ2
+
+## Not found in the cited line (kept for review)
+
+- L19: vessel
+- L27: Queen Eduhauana
+- L29: Queen Eduhauana
+- L31: Queen Eduhauana
+- L39: consciousness-touch
+- L41: Queen Eduhauana
+- L43: Overseer Marduk
+- L45: Queen Eduhauana
+- L47: Overseer Marduk
+- L49: Queen Eduhauana
+- L51: Queen Eduhauana
+- L55: Queen Eduhauana
+- L63: awareness
+- L65: awareness
+- L71: consciousness-channels
+- L73: consciousness-channels
+- L75: resources
+- L83: mathematics
+- L89: resistance
+- L91: military suppression
+- L111: cooperation
+- L115: environmental adaptations
+- L117: moisture
+- L117: cool temperatures
+- L117: deep water
+- L117: heat
+- L117: aridity
+- L117: vegetation
+- L117: rainfall
+- L119: weather
+- L119: territorial expansion
+- L119: sacred knowledge
+- L123: separation
+- L131: Giants
+- L131: forged
+- L162: presence
+- L162: mind
+- L162: overwhelming
+- L162: ancient
+- L162: civilizations
+- L162: destroyed
+- L166: threatening
+- L178: programming
+- L178: psychological weapons
+- L178: contamination
+- L194: mathematical mind
+- L196: psychological weapons
+- L202: armies
+- L202: weapons
+- L202: direct conquest
+- L206: psychological warfare
+- L223: long-term Sundering
+- L227: Igigi
+- L227: friends
+- L227: colleagues
+- L227: suffering
+- L227: Anunnaki will
+- L227: cooperation
+- L227: violence
+- L227: dignities
+- L231: shape stone
+- L231: Needle's foundation
+- L231: Igigi
+- L231: friends
+- L231: colleagues
+- L231: suffering
+- L231: Anunnaki will
+- L231: cooperation
+- L231: violence
+- L231: dignities
+- L233: consciousness
+- L233: ocean-colored ones
+- L233: desert-dwellers
+- L233: tribal gatherings
+- L235: ocean-colored ones
+- L235: desert-dwellers
+- L235: resource allocation
+- L235: territorial boundaries
+- L235: ritual scheduling
+- L237: desert ones
+- L237: moisture levels
+- L239: ritual intensity
+- L241: sacred practices
+- L245: consciousness
+- L247: consciousness
+- L249: consciousness
+- L251: Garden's unity
+- L251: five hundred years
+- L251: hard-won trust

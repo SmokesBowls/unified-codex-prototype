@@ -1,0 +1,531 @@
+---
+chapter_number: '022'
+chapter: sage_saga/final_calculation
+index_kind: objects
+source: book_04_sage_saga/022_final_calculation.md
+source_sha256: cfeeea6f52bcc1d7622b935e59034e0034ce47c889a1435f61c23180b629dcc2
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/final_calculation
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year 13,847** ×4 (lines 4, 38, 76, 119) [capitalised mid-sentence, variant of year 13,847]: sage_saga/final_calculation#w2972, sage_saga/final_calculation#w2972occ7, sage_saga/final_calculation#w2972occ8, sage_saga/final_calculation#w2972occ10
+- **Year 3,347** ×3 (lines 4, 10, 19) [capitalised mid-sentence]: sage_saga/final_calculation#w2972occ2, sage_saga/final_calculation#w2972occ3, sage_saga/final_calculation#w2972occ5
+- **Great Convergence** ×10 (lines 4, 10, 12, 13, 19, 210, 212, 215, 218, 219) [capitalised mid-sentence]: sage_saga/final_calculation#w2033, sage_saga/final_calculation#w2033occ2, sage_saga/final_calculation#w2033occ3, sage_saga/final_calculation#w2033occ4, sage_saga/final_calculation#w2033occ5, sage_saga/final_calculation#w2033occ6 …
+- **scene meta** ×5 (lines 8, 42, 80, 123, 208): L8, L42, L80, L123, L208
+- **location** ×4 (lines 9, 43, 124, 181): sage_saga/final_calculation#w5048, sage_saga/final_calculation#w5048occ2, sage_saga/final_calculation#w5048occ4, sage_saga/final_calculation#w5048occ6
+- **time** ×12 (lines 10, 21, 44, 93, 105, 106, 125, 146, 219, 235): sage_saga/final_calculation#w328, sage_saga/final_calculation#w328occ2, sage_saga/final_calculation#w328occ3, sage_saga/final_calculation#w328occ5, sage_saga/final_calculation#w328occ6, sage_saga/final_calculation#w328occ7 …
+- **year 13,847** ×4 (lines 10, 44, 82, 125) [variant of Year 13,847]: sage_saga/final_calculation#w2461, sage_saga/final_calculation#w2461occ2, sage_saga/final_calculation#w2461occ3, sage_saga/final_calculation#w2461occ4
+- **participants** ×3 (lines 11, 45, 126): sage_saga/final_calculation#w6117, sage_saga/final_calculation#w6117occ2, sage_saga/final_calculation#w6117occ4
+- **The Sage** ×27 (lines 11, 20, 24, 33, 45, 58, 63, 83, 92, 96, 99, 103, 107, 111, 126, 130, 135, 139, 144, 151, 173, 182, 211, 215, 219, 241, 247) [capitalised mid-sentence, variant of the Sage]: sage_saga/final_calculation#w10, sage_saga/final_calculation#w10occ2, sage_saga/final_calculation#w10occ3, sage_saga/final_calculation#w10occ10, sage_saga/final_calculation#w10occ12, sage_saga/final_calculation#w10occ19 …
+- **Sage** ×60 (lines 11, 12, 15, 20, 24, 26, 31, 33, 45, 46, 49, 53, 56, 58, 61, 63, 66, 67, 68, 70, 83, 84, 87, 92, 94, 96, 99, 103, 105, 107, 108, 111, 126, 127, 130, 135, 139, 140, 144, 146, 148, 151, 154, 155, 157, 159, 173, 174, 177, 182, 186, 187, 211, 212, 215, 219, 241, 247) [capitalised mid-sentence]: sage_saga/final_calculation#w5627, sage_saga/final_calculation#w5627occ2, sage_saga/final_calculation#w5627occ3, sage_saga/final_calculation#w5627occ4, sage_saga/final_calculation#w5627occ5, sage_saga/final_calculation#w5627occ6 …
+- **focus** ×4 (lines 12, 46, 127, 174): sage_saga/final_calculation#w2564, sage_saga/final_calculation#w2564occ2, sage_saga/final_calculation#w2564occ4, sage_saga/final_calculation#w2564occ5
+- **the Sage** ×33 (lines 12, 15, 26, 31, 46, 49, 53, 56, 61, 66, 67, 68, 70, 84, 87, 94, 105, 108, 127, 140, 146, 148, 154, 155, 157, 159, 174, 177, 186, 187, 212) [variant of The Sage]: sage_saga/final_calculation#w20occ3, sage_saga/final_calculation#w20occ8, sage_saga/final_calculation#w20occ26, sage_saga/final_calculation#w20occ37, sage_saga/final_calculation#w20occ45, sage_saga/final_calculation#w20occ47 …
+- **individual** ×63 (lines 12, 25, 27, 28, 30, 32, 33, 49, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 67, 68, 93, 98, 99, 101, 102, 104, 105, 106, 107, 109, 134, 150, 153, 154, 156, 157, 158, 159, 161, 182, 183, 185, 189, 192, 197, 236, 242, 243, 244, 245, 247, 254): sage_saga/final_calculation#w1336, sage_saga/final_calculation#w1336occ2, sage_saga/final_calculation#w1336occ3, sage_saga/final_calculation#w1336occ4, sage_saga/final_calculation#w1336occ5, sage_saga/final_calculation#w1336occ6 …
+- **synthesis** ×85 (lines 12, 22, 25, 26, 27, 29, 31, 46, 55, 56, 57, 58, 60, 63, 64, 66, 69, 70, 84, 93, 95, 97, 98, 100, 101, 102, 104, 107, 111, 113, 127, 130, 135, 140, 148, 151, 155, 157, 158, 159, 162, 174, 177, 182, 183, 187, 188, 190, 191, 192, 197, 199, 200, 215, 229, 236, 237, 240, 241, 245, 246, 247, 248, 252, 253, 255) [variant of Synthesis]: sage_saga/final_calculation#w5749, sage_saga/final_calculation#w5749occ2, sage_saga/final_calculation#w5749occ3, sage_saga/final_calculation#w5749occ4, sage_saga/final_calculation#w5749occ5, sage_saga/final_calculation#w5749occ6 …
+- **wisdom** ×73 (lines 12, 22, 25, 27, 28, 30, 31, 32, 33, 49, 54, 55, 56, 57, 60, 62, 65, 66, 68, 69, 70, 72, 92, 95, 96, 97, 98, 99, 102, 103, 105, 106, 109, 111, 115, 139, 140, 143, 144, 145, 148, 152, 154, 156, 157, 183, 184, 186, 188, 190, 191, 192, 193, 196, 198, 236, 240, 242, 243, 246, 248, 249, 251, 254) [variant of Wisdom]: sage_saga/final_calculation#w3432, sage_saga/final_calculation#w3432occ2, sage_saga/final_calculation#w3432occ3, sage_saga/final_calculation#w3432occ4, sage_saga/final_calculation#w3432occ5, sage_saga/final_calculation#w3432occ6 …
+- **universal** ×36 (lines 12, 15, 28, 30, 32, 34, 46, 49, 55, 57, 58, 59, 61, 62, 68, 99, 103, 106, 109, 110, 111, 154, 156, 157, 161, 186, 189, 193, 197, 240, 241, 242, 254): sage_saga/final_calculation#w6105, sage_saga/final_calculation#w6105occ2, sage_saga/final_calculation#w6105occ3, sage_saga/final_calculation#w6105occ4, sage_saga/final_calculation#w6105occ5, sage_saga/final_calculation#w6105occ6 …
+- **evolution** ×65 (lines 12, 26, 27, 30, 53, 55, 58, 60, 65, 66, 67, 69, 71, 72, 92, 93, 95, 98, 100, 101, 102, 104, 105, 106, 107, 109, 112, 115, 137, 161, 183, 185, 190, 191, 192, 193, 194, 195, 199, 201, 236, 237, 238, 239, 240, 241, 246, 247, 249, 251, 252): sage_saga/final_calculation#w2403, sage_saga/final_calculation#w2403occ2, sage_saga/final_calculation#w2403occ3, sage_saga/final_calculation#w2403occ4, sage_saga/final_calculation#w2403occ5, sage_saga/final_calculation#w2403occ6 …
+- **continuity** ×5 (lines 13, 47, 56, 128, 213): sage_saga/final_calculation#w5573, sage_saga/final_calculation#w5573occ2, sage_saga/final_calculation#w5573occ3, sage_saga/final_calculation#w5573occ5, sage_saga/final_calculation#w5573occ7
+- **teaching** ×44 (lines 13, 27, 30, 55, 60, 61, 62, 66, 70, 95, 98, 100, 102, 105, 111, 113, 114, 121, 130, 145, 146, 154, 157, 162, 168, 172, 177, 180, 182, 196, 199, 201, 235, 236, 237, 238, 245, 248, 249, 251, 255): sage_saga/final_calculation#w2026, sage_saga/final_calculation#w2026occ2, sage_saga/final_calculation#w2026occ3, sage_saga/final_calculation#w2026occ4, sage_saga/final_calculation#w2026occ5, sage_saga/final_calculation#w2026occ6 …
+- **presentation** ×3 (lines 14, 48, 129): sage_saga/final_calculation#w2463, sage_saga/final_calculation#w2463occ2, sage_saga/final_calculation#w2463occ4
+- **cutscene** ×9 (lines 14, 15, 48, 49, 86, 129, 130, 176, 214): sage_saga/final_calculation#w2827, sage_saga/final_calculation#w2827occ2, sage_saga/final_calculation#w2827occ3, sage_saga/final_calculation#w2827occ4, sage_saga/final_calculation#w2827occ5, sage_saga/final_calculation#w2827occ7 …
+- **purpose** ×7 (lines 15, 49, 87, 130, 177, 215, 238): sage_saga/final_calculation#w292, sage_saga/final_calculation#w292occ2, sage_saga/final_calculation#w292occ3, sage_saga/final_calculation#w292occ4, sage_saga/final_calculation#w292occ5, sage_saga/final_calculation#w292occ6 …
+- **service** ×16 (lines 15, 30, 34, 46, 55, 61, 65, 69, 91, 98, 107, 111, 154, 198, 242): sage_saga/final_calculation#w6445, sage_saga/final_calculation#w6445occ2, sage_saga/final_calculation#w6445occ3, sage_saga/final_calculation#w6445occ4, sage_saga/final_calculation#w6445occ5, sage_saga/final_calculation#w6445occ6 …
+- **silence** ×2 (lines 20, 91): sage_saga/final_calculation#w665, sage_saga/final_calculation#w665occ2
+- **world** ×2 (lines 20, 92): sage_saga/final_calculation#w510, sage_saga/final_calculation#w510occ2
+- **existence** ×14 (lines 21, 29, 57, 106, 109, 113, 137, 161, 184, 196, 197, 239, 250, 252): sage_saga/final_calculation#w377, sage_saga/final_calculation#w377occ2, sage_saga/final_calculation#w377occ3, sage_saga/final_calculation#w377occ4, sage_saga/final_calculation#w377occ5, sage_saga/final_calculation#w377occ6 …
+- **Torrhen's presence** ×2 (lines 21, 196): sage_saga/final_calculation#w5046occ4, sage_saga/final_calculation#w5046occ44
+- **Deep Waters** ×6 (lines 21, 55, 106, 197, 221, 251) [capitalised mid-sentence]: sage_saga/final_calculation#w4156, sage_saga/final_calculation#w4156occ2, sage_saga/final_calculation#w4156occ3, sage_saga/final_calculation#w4156occ4, sage_saga/final_calculation#w4156occ5, sage_saga/final_calculation#w4156occ6
+- **all consciousness** ×12 (lines 21, 57, 62, 65, 72, 101, 108, 111, 182, 197, 198, 242): sage_saga/final_calculation#w148, sage_saga/final_calculation#w148occ6, sage_saga/final_calculation#w148occ8, sage_saga/final_calculation#w148occ9, sage_saga/final_calculation#w148occ10, sage_saga/final_calculation#w148occ12 …
+- **consciousness** ×154 (lines 21, 24, 25, 26, 27, 29, 30, 31, 32, 33, 53, 55, 57, 58, 59, 60, 62, 63, 64, 65, 66, 68, 69, 70, 71, 91, 92, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 111, 112, 113, 115, 134, 135, 136, 138, 139, 140, 141, 143, 144, 147, 149, 150, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 181, 182, 183, 184, 185, 186, 187, 189, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 212, 219, 225, 233, 236, 237, 238, 239, 240, 241, 242, 243, 245, 246, 247, 248, 250, 251, 252, 254, 255): sage_saga/final_calculation#w30, sage_saga/final_calculation#w30occ2, sage_saga/final_calculation#w30occ3, sage_saga/final_calculation#w30occ4, sage_saga/final_calculation#w30occ5, sage_saga/final_calculation#w30occ6 …
+- **probability matrices** ×9 (lines 22, 27, 105, 135, 142, 149, 183, 195, 237): sage_saga/final_calculation#w85, sage_saga/final_calculation#w85occ2, sage_saga/final_calculation#w85occ4, sage_saga/final_calculation#w85occ5, sage_saga/final_calculation#w85occ7, sage_saga/final_calculation#w85occ8 …
+- **loss** ×8 (lines 22, 31, 33, 94, 103, 107, 110, 201): sage_saga/final_calculation#w3516, sage_saga/final_calculation#w3516occ2, sage_saga/final_calculation#w3516occ3, sage_saga/final_calculation#w3516occ4, sage_saga/final_calculation#w3516occ5, sage_saga/final_calculation#w3516occ6 …
+- **awareness** ×61 (lines 22, 31, 54, 56, 57, 58, 64, 65, 67, 68, 71, 92, 96, 97, 99, 102, 106, 107, 111, 115, 134, 135, 137, 138, 142, 144, 145, 148, 150, 151, 152, 153, 154, 156, 157, 159, 162, 181, 182, 183, 185, 186, 189, 190, 192, 195, 196, 198, 237, 242, 244, 245, 247, 248, 251): sage_saga/final_calculation#w83, sage_saga/final_calculation#w83occ2, sage_saga/final_calculation#w83occ3, sage_saga/final_calculation#w83occ4, sage_saga/final_calculation#w83occ5, sage_saga/final_calculation#w83occ6 …
+- **partnership** ×38 (lines 22, 25, 27, 29, 31, 32, 33, 56, 57, 59, 63, 64, 66, 69, 71, 72, 95, 99, 103, 105, 107, 110, 111, 155, 160, 162, 182, 187, 206, 212, 241, 246, 253) [variant of Partnership]: sage_saga/final_calculation#w3560, sage_saga/final_calculation#w3560occ2, sage_saga/final_calculation#w3560occ3, sage_saga/final_calculation#w3560occ4, sage_saga/final_calculation#w3560occ5, sage_saga/final_calculation#w3560occ6 …
+- **quantum foam** ×4 (lines 24, 62, 101, 108): sage_saga/final_calculation#w150, sage_saga/final_calculation#w150occ3, sage_saga/final_calculation#w150occ4, sage_saga/final_calculation#w150occ5
+- **become** ×30 (lines 24, 33, 46, 61, 62, 63, 71, 106, 109, 138, 159, 193, 195, 199, 201, 237, 249, 251, 253, 254, 255): sage_saga/final_calculation#w363, sage_saga/final_calculation#w363occ2, sage_saga/final_calculation#w363occ3, sage_saga/final_calculation#w363occ4, sage_saga/final_calculation#w363occ5, sage_saga/final_calculation#w363occ6 …
+- **mathematical precision** ×15 (lines 24, 31, 32, 56, 67, 68, 69, 94, 99, 145, 154, 155, 243, 246) [variant of Mathematical precision]: sage_saga/final_calculation#w590occ2, sage_saga/final_calculation#w590occ5, sage_saga/final_calculation#w590occ6, sage_saga/final_calculation#w590occ9, sage_saga/final_calculation#w590occ11, sage_saga/final_calculation#w590occ12 …
+- **everything** ×11 (lines 24, 28, 33, 55, 63, 138, 148, 150, 153): sage_saga/final_calculation#w649, sage_saga/final_calculation#w649occ2, sage_saga/final_calculation#w649occ3, sage_saga/final_calculation#w649occ4, sage_saga/final_calculation#w649occ5, sage_saga/final_calculation#w649occ6 …
+- **boundaries** ×5 (lines 25, 106, 199, 236, 240): sage_saga/final_calculation#w432, sage_saga/final_calculation#w432occ2, sage_saga/final_calculation#w432occ3, sage_saga/final_calculation#w432occ4, sage_saga/final_calculation#w432occ5
+- **distinctive** ×15 (lines 25, 54, 56, 58, 65, 66, 71, 95, 97, 102, 106, 109, 111, 242, 254): sage_saga/final_calculation#w6595, sage_saga/final_calculation#w6595occ2, sage_saga/final_calculation#w6595occ3, sage_saga/final_calculation#w6595occ4, sage_saga/final_calculation#w6595occ5, sage_saga/final_calculation#w6595occ6 …
+- **geological wisdom** ×5 (lines 25, 65, 95, 109, 243): sage_saga/final_calculation#w475, sage_saga/final_calculation#w475occ3, sage_saga/final_calculation#w475occ8, sage_saga/final_calculation#w475occ13, sage_saga/final_calculation#w475occ14
+- **mystical intuition** ×9 (lines 25, 31, 56, 68, 94, 145, 155, 186, 223): sage_saga/final_calculation#w5912, sage_saga/final_calculation#w5912occ2, sage_saga/final_calculation#w5912occ4, sage_saga/final_calculation#w5912occ5, sage_saga/final_calculation#w5912occ8, sage_saga/final_calculation#w5912occ10 …
+- **ancient patience** ×2 (lines 25, 243): sage_saga/final_calculation#w821, sage_saga/final_calculation#w821occ5
+- **patience** ×4 (lines 25, 221, 225, 243): sage_saga/final_calculation#w474, sage_saga/final_calculation#w474occ2, sage_saga/final_calculation#w474occ3, sage_saga/final_calculation#w474occ4
+- **reality** ×6 (lines 25, 27, 60, 92, 184, 250): sage_saga/final_calculation#w62, sage_saga/final_calculation#w62occ2, sage_saga/final_calculation#w62occ3, sage_saga/final_calculation#w62occ4, sage_saga/final_calculation#w62occ5, sage_saga/final_calculation#w62occ6
+- **dimensional barriers** ×5 (lines 25, 53, 60, 91, 109): sage_saga/final_calculation#w95, sage_saga/final_calculation#w95occ2, sage_saga/final_calculation#w95occ3, sage_saga/final_calculation#w95occ4, sage_saga/final_calculation#w95occ5
+- **forces** ×8 (lines 25, 32, 96, 134, 140, 152, 186, 246): sage_saga/final_calculation#w476, sage_saga/final_calculation#w476occ2, sage_saga/final_calculation#w476occ3, sage_saga/final_calculation#w476occ4, sage_saga/final_calculation#w476occ5, sage_saga/final_calculation#w476occ6 …
+- **voice** ×14 (lines 26, 55, 93, 101, 108, 140, 143, 147, 152, 154, 197, 221, 239, 251): sage_saga/final_calculation#w1472, sage_saga/final_calculation#w1472occ2, sage_saga/final_calculation#w1472occ3, sage_saga/final_calculation#w1472occ4, sage_saga/final_calculation#w1472occ5, sage_saga/final_calculation#w1472occ6 …
+- **sanctuary** ×12 (lines 26, 71, 92, 111, 135, 137, 143, 159, 174, 181, 235): sage_saga/final_calculation#w4884, sage_saga/final_calculation#w4884occ3, sage_saga/final_calculation#w4884occ4, sage_saga/final_calculation#w4884occ5, sage_saga/final_calculation#w4884occ6, sage_saga/final_calculation#w4884occ7 …
+- **convergences** ×8 (lines 26, 27, 33, 70, 114, 194, 195, 247): sage_saga/final_calculation#w6132, sage_saga/final_calculation#w6132occ2, sage_saga/final_calculation#w6132occ3, sage_saga/final_calculation#w6132occ4, sage_saga/final_calculation#w6132occ6, sage_saga/final_calculation#w6132occ7 …
+- **mathematical consciousness** ×7 (lines 27, 96, 105, 139, 149, 193, 237): sage_saga/final_calculation#w590occ3, sage_saga/final_calculation#w590occ18, sage_saga/final_calculation#w590occ20, sage_saga/final_calculation#w590occ21, sage_saga/final_calculation#w590occ23, sage_saga/final_calculation#w590occ28 …
+- **pattern** ×3 (lines 27, 223, 241): sage_saga/final_calculation#w982, sage_saga/final_calculation#w982occ2, sage_saga/final_calculation#w982occ3
+- **Year 7,000** ×5 (lines 27, 101, 194, 195, 244) [capitalised mid-sentence]: sage_saga/final_calculation#w2972occ6, sage_saga/final_calculation#w2972occ9, sage_saga/final_calculation#w2972occ12, sage_saga/final_calculation#w2972occ13, sage_saga/final_calculation#w2972occ20
+- **challenges** ×6 (lines 27, 101, 161, 200, 236, 247): sage_saga/final_calculation#w6193, sage_saga/final_calculation#w6193occ2, sage_saga/final_calculation#w6193occ3, sage_saga/final_calculation#w6193occ4, sage_saga/final_calculation#w6193occ5, sage_saga/final_calculation#w6193occ6
+- **The teaching** ×13 (lines 27, 30, 98, 114, 162, 187, 201, 235, 238, 245, 249, 251, 255): sage_saga/final_calculation#w10occ6, sage_saga/final_calculation#w10occ8, sage_saga/final_calculation#w10occ36, sage_saga/final_calculation#w10occ48, sage_saga/final_calculation#w10occ60, sage_saga/final_calculation#w10occ65 …
+- **encoded** ×2 (lines 27, 93): sage_saga/final_calculation#w1592, sage_saga/final_calculation#w1592occ2
+- **students** ×21 (lines 27, 31, 60, 62, 63, 70, 94, 98, 100, 114, 161, 173, 182, 184, 187, 190, 192, 200, 229, 251) [variant of Students]: sage_saga/final_calculation#w6000, sage_saga/final_calculation#w6000occ2, sage_saga/final_calculation#w6000occ3, sage_saga/final_calculation#w6000occ4, sage_saga/final_calculation#w6000occ5, sage_saga/final_calculation#w6000occ6 …
+- **understanding** ×22 (lines 28, 33, 53, 64, 65, 66, 95, 97, 109, 112, 143, 144, 151, 152, 153, 184, 190, 191, 195, 240, 243): sage_saga/final_calculation#w638, sage_saga/final_calculation#w638occ2, sage_saga/final_calculation#w638occ3, sage_saga/final_calculation#w638occ4, sage_saga/final_calculation#w638occ5, sage_saga/final_calculation#w638occ6 …
+- **recognition** ×17 (lines 28, 33, 94, 99, 103, 107, 110, 115, 144, 147, 152, 159, 188, 189, 190, 198, 244): sage_saga/final_calculation#w89, sage_saga/final_calculation#w89occ2, sage_saga/final_calculation#w89occ3, sage_saga/final_calculation#w89occ4, sage_saga/final_calculation#w89occ5, sage_saga/final_calculation#w89occ6 …
+- **dissolution** ×20 (lines 28, 44, 46, 47, 52, 53, 58, 63, 82, 84, 85, 90, 91, 104, 107, 110, 125, 133, 146, 240): sage_saga/final_calculation#w5133, sage_saga/final_calculation#w5133occ2, sage_saga/final_calculation#w5133occ3, sage_saga/final_calculation#w5133occ4, sage_saga/final_calculation#w5133occ5, sage_saga/final_calculation#w5133occ6 …
+- **moment** ×7 (lines 28, 108, 147, 149, 196, 239, 241): sage_saga/final_calculation#w573, sage_saga/final_calculation#w573occ2, sage_saga/final_calculation#w573occ3, sage_saga/final_calculation#w573occ4, sage_saga/final_calculation#w573occ5, sage_saga/final_calculation#w573occ6 …
+- **response** ×4 (lines 29, 198, 240, 243): sage_saga/final_calculation#w581, sage_saga/final_calculation#w581occ2, sage_saga/final_calculation#w581occ3, sage_saga/final_calculation#w581occ4
+- **source** ×5 (lines 29, 97, 142, 235, 240): sage_saga/final_calculation#w1477, sage_saga/final_calculation#w1477occ2, sage_saga/final_calculation#w1477occ3, sage_saga/final_calculation#w1477occ4, sage_saga/final_calculation#w1477occ5
+- **frequencies** ×5 (lines 29, 108, 140, 197, 239): sage_saga/final_calculation#w113, sage_saga/final_calculation#w113occ2, sage_saga/final_calculation#w113occ3, sage_saga/final_calculation#w113occ4, sage_saga/final_calculation#w113occ5
+- **Individual identity** ×7 (lines 30, 65, 69, 97, 111, 154, 252) [variant of individual identity]: sage_saga/final_calculation#w5126, sage_saga/final_calculation#w5126occ4, sage_saga/final_calculation#w5126occ6, sage_saga/final_calculation#w5126occ7, sage_saga/final_calculation#w5126occ9, sage_saga/final_calculation#w5126occ12 …
+- **limitation** ×21 (lines 30, 55, 59, 70, 99, 107, 109, 111, 149, 156, 158, 159, 181, 198, 241, 244, 248, 252, 254): sage_saga/final_calculation#w345, sage_saga/final_calculation#w345occ2, sage_saga/final_calculation#w345occ3, sage_saga/final_calculation#w345occ4, sage_saga/final_calculation#w345occ5, sage_saga/final_calculation#w345occ6 …
+- **loneliness** ×5 (lines 31, 64, 103, 112, 160): sage_saga/final_calculation#w5753, sage_saga/final_calculation#w5753occ2, sage_saga/final_calculation#w5753occ3, sage_saga/final_calculation#w5753occ4, sage_saga/final_calculation#w5753occ5
+- **perspectives** ×7 (lines 31, 60, 68, 94, 95, 157): sage_saga/final_calculation#w1765, sage_saga/final_calculation#w1765occ2, sage_saga/final_calculation#w1765occ3, sage_saga/final_calculation#w1765occ4, sage_saga/final_calculation#w1765occ5, sage_saga/final_calculation#w1765occ6 …
+- **Synthesis** ×6 (lines 32, 153, 154, 186, 189, 252) [variant of synthesis]: sage_saga/final_calculation#w6250, sage_saga/final_calculation#w6250occ2, sage_saga/final_calculation#w6250occ3, sage_saga/final_calculation#w6250occ4, sage_saga/final_calculation#w6250occ5, sage_saga/final_calculation#w6250occ6
+- **Mathematical precision** ×2 (lines 32, 186) [variant of mathematical precision]: sage_saga/final_calculation#w3798, sage_saga/final_calculation#w3798occ2
+- **mystical wisdom** ×6 (lines 32, 69, 96, 154, 246): sage_saga/final_calculation#w5912occ3, sage_saga/final_calculation#w5912occ6, sage_saga/final_calculation#w5912occ7, sage_saga/final_calculation#w5912occ9, sage_saga/final_calculation#w5912occ11, sage_saga/final_calculation#w5912occ18
+- **logic** ×4 (lines 34, 67, 96, 188): sage_saga/final_calculation#w929, sage_saga/final_calculation#w929occ2, sage_saga/final_calculation#w929occ3, sage_saga/final_calculation#w929occ4
+- **Sanctuary Central Chamber** ×2 (lines 43, 124) [capitalised mid-sentence]: sage_saga/final_calculation#w6173occ2, sage_saga/final_calculation#w6173occ4
+- **Torrhen (translucent form)** ×1 (lines 45): sage_saga/final_calculation#w5046occ8
+- **personal identity** ×1 (lines 46): sage_saga/final_calculation#w2107occ3
+- **integrated** ×5 (lines 46, 84, 144, 154, 212): sage_saga/final_calculation#w3547, sage_saga/final_calculation#w3547occ2, sage_saga/final_calculation#w3547occ5, sage_saga/final_calculation#w3547occ6, sage_saga/final_calculation#w3547occ7
+- **SECOND MOVEMENT: THE CONSCIOUS SACRIFICE** ×1 (lines 51) [all caps]: sage_saga/final_calculation#w5589
+- **process** ×1 (lines 53): sage_saga/final_calculation#w698
+- **transformation** ×10 (lines 53, 70, 72, 92, 96, 103, 107, 110, 201, 241): sage_saga/final_calculation#w335, sage_saga/final_calculation#w335occ2, sage_saga/final_calculation#w335occ3, sage_saga/final_calculation#w335occ4, sage_saga/final_calculation#w335occ5, sage_saga/final_calculation#w335occ6 …
+- **coherence** ×5 (lines 53, 60, 91, 104, 184): sage_saga/final_calculation#w5199, sage_saga/final_calculation#w5199occ2, sage_saga/final_calculation#w5199occ3, sage_saga/final_calculation#w5199occ4, sage_saga/final_calculation#w5199occ5
+- **sanctuary's central chamber** ×1 (lines 54): sage_saga/final_calculation#w4884occ2
+- **central chamber** ×2 (lines 54, 137): sage_saga/final_calculation#w2636, sage_saga/final_calculation#w2636occ2
+- **guidance** ×9 (lines 54, 71, 91, 94, 96, 101, 134, 140, 238): sage_saga/final_calculation#w728, sage_saga/final_calculation#w728occ2, sage_saga/final_calculation#w728occ3, sage_saga/final_calculation#w728occ4, sage_saga/final_calculation#w728occ5, sage_saga/final_calculation#w728occ6 …
+- **The Deep Waters** ×2 (lines 55, 251): sage_saga/final_calculation#w10occ14, sage_saga/final_calculation#w10occ96
+- **geological formations** ×2 (lines 55, 98): sage_saga/final_calculation#w475occ2, sage_saga/final_calculation#w475occ9
+- **memory** ×5 (lines 55, 93, 147, 150): sage_saga/final_calculation#w768, sage_saga/final_calculation#w768occ2, sage_saga/final_calculation#w768occ3, sage_saga/final_calculation#w768occ4, sage_saga/final_calculation#w768occ5
+- **future** ×5 (lines 55, 194, 212, 225, 233): sage_saga/final_calculation#w2638, sage_saga/final_calculation#w2638occ2, sage_saga/final_calculation#w2638occ3, sage_saga/final_calculation#w2638occ4, sage_saga/final_calculation#w2638occ5
+- **individual awareness** ×2 (lines 56, 196) [variant of Individual awareness]: sage_saga/final_calculation#w1336occ16, sage_saga/final_calculation#w1336occ87
+- **ancient eyes** ×2 (lines 57, 98): sage_saga/final_calculation#w821occ2, sage_saga/final_calculation#w821occ3
+- **individual calculation** ×1 (lines 57): sage_saga/final_calculation#w1336occ18
+- **separation** ×6 (lines 57, 110, 201, 241, 249): sage_saga/final_calculation#w6008, sage_saga/final_calculation#w6008occ2, sage_saga/final_calculation#w6008occ3, sage_saga/final_calculation#w6008occ4, sage_saga/final_calculation#w6008occ5, sage_saga/final_calculation#w6008occ6
+- **individual identity** ×15 (lines 58, 66, 72, 152, 184, 186, 190, 195, 196, 198, 199, 246) [variant of Individual identity]: sage_saga/final_calculation#w1336occ20, sage_saga/final_calculation#w1336occ29, sage_saga/final_calculation#w1336occ36, sage_saga/final_calculation#w1336occ61, sage_saga/final_calculation#w1336occ62, sage_saga/final_calculation#w1336occ77 …
+- **Individual consciousness** ×2 (lines 59, 153) [variant of individual consciousness]: sage_saga/final_calculation#w5126occ3, sage_saga/final_calculation#w5126occ11
+- **individual limitation** ×2 (lines 59, 156): sage_saga/final_calculation#w1336occ21, sage_saga/final_calculation#w1336occ67
+- **availability** ×12 (lines 59, 65, 72, 103, 110, 111, 160, 181, 183, 197, 198, 241): sage_saga/final_calculation#w6664, sage_saga/final_calculation#w6664occ2, sage_saga/final_calculation#w6664occ3, sage_saga/final_calculation#w6664occ4, sage_saga/final_calculation#w6664occ5, sage_saga/final_calculation#w6664occ6 …
+- **teachers** ×12 (lines 60, 93, 102, 138, 157, 193, 200, 212, 215, 229, 237, 251) [variant of Teachers]: sage_saga/final_calculation#w1989, sage_saga/final_calculation#w1989occ2, sage_saga/final_calculation#w1989occ3, sage_saga/final_calculation#w1989occ4, sage_saga/final_calculation#w1989occ5, sage_saga/final_calculation#w1989occ6 …
+- **integration** ×18 (lines 60, 63, 97, 102, 103, 110, 115, 148, 155, 156, 157, 184, 201, 233, 248, 249): sage_saga/final_calculation#w1817, sage_saga/final_calculation#w1817occ2, sage_saga/final_calculation#w1817occ3, sage_saga/final_calculation#w1817occ4, sage_saga/final_calculation#w1817occ5, sage_saga/final_calculation#w1817occ6 …
+- **I** ×21 (lines 61, 97, 105, 138, 140, 141, 150, 153, 221, 229, 233) [capitalised mid-sentence]: sage_saga/final_calculation#w337, sage_saga/final_calculation#w337occ2, sage_saga/final_calculation#w337occ3, sage_saga/final_calculation#w337occ4, sage_saga/final_calculation#w337occ6, sage_saga/final_calculation#w337occ7 …
+- **possibilities** ×6 (lines 62, 104, 115, 159, 187, 190): sage_saga/final_calculation#w6041, sage_saga/final_calculation#w6041occ2, sage_saga/final_calculation#w6041occ3, sage_saga/final_calculation#w6041occ4, sage_saga/final_calculation#w6041occ5, sage_saga/final_calculation#w6041occ6
+- **growth** ×8 (lines 62, 70, 134, 158, 190, 191, 193, 221): sage_saga/final_calculation#w1997, sage_saga/final_calculation#w1997occ2, sage_saga/final_calculation#w1997occ3, sage_saga/final_calculation#w1997occ4, sage_saga/final_calculation#w1997occ5, sage_saga/final_calculation#w1997occ6 …
+- **teacher** ×5 (lines 62, 155, 159, 191, 247): sage_saga/final_calculation#w5098, sage_saga/final_calculation#w5098occ2, sage_saga/final_calculation#w5098occ3, sage_saga/final_calculation#w5098occ4, sage_saga/final_calculation#w5098occ5
+- **teaching methods** ×3 (lines 63, 144, 187): sage_saga/final_calculation#w2026occ8, sage_saga/final_calculation#w2026occ21, sage_saga/final_calculation#w2026occ33
+- **Torrhen's dissolution** ×5 (lines 63, 125, 133, 146, 240): sage_saga/final_calculation#w5046occ18, sage_saga/final_calculation#w5046occ38, sage_saga/final_calculation#w5046occ40, sage_saga/final_calculation#w5046occ41, sage_saga/final_calculation#w5046occ47
+- **responsibility** ×2 (lines 64, 146): sage_saga/final_calculation#w295, sage_saga/final_calculation#w295occ3
+- **every awareness** ×3 (lines 64, 107, 251): sage_saga/final_calculation#w1116occ5, sage_saga/final_calculation#w1116occ11, sage_saga/final_calculation#w1116occ26
+- **transcendence** ×38 (lines 64, 66, 70, 92, 101, 102, 104, 107, 111, 140, 149, 150, 154, 157, 158, 160, 181, 183, 188, 189, 191, 192, 193, 194, 198, 200, 236, 241, 246, 248, 251, 252) [variant of Transcendence]: sage_saga/final_calculation#w5926, sage_saga/final_calculation#w5926occ2, sage_saga/final_calculation#w5926occ3, sage_saga/final_calculation#w5926occ4, sage_saga/final_calculation#w5926occ5, sage_saga/final_calculation#w5926occ6 …
+- **guiding** ×5 (lines 65, 102, 109, 127, 187): sage_saga/final_calculation#w5869, sage_saga/final_calculation#w5869occ2, sage_saga/final_calculation#w5869occ3, sage_saga/final_calculation#w5869occ4, sage_saga/final_calculation#w5869occ5
+- **scales** ×3 (lines 65, 102, 183): sage_saga/final_calculation#w3225, sage_saga/final_calculation#w3225occ2, sage_saga/final_calculation#w3225occ3
+- **individual lifetime** ×1 (lines 65): sage_saga/final_calculation#w1336occ28
+- **universal service** ×4 (lines 65, 91, 107, 198): sage_saga/final_calculation#w6105occ16, sage_saga/final_calculation#w6105occ23, sage_saga/final_calculation#w6105occ30, sage_saga/final_calculation#w6105occ54
+- **Distinctive wisdom** ×1 (lines 65) [variant of distinctive wisdom]: sage_saga/final_calculation#w6591
+- **instruction** ×11 (lines 66, 94, 99, 134, 138, 140, 155, 159, 181, 183, 237): sage_saga/final_calculation#w1933, sage_saga/final_calculation#w1933occ2, sage_saga/final_calculation#w1933occ3, sage_saga/final_calculation#w1933occ4, sage_saga/final_calculation#w1933occ5, sage_saga/final_calculation#w1933occ6 …
+- **essential wisdom** ×2 (lines 66, 188): sage_saga/final_calculation#w6202, sage_saga/final_calculation#w6202occ2
+- **universal evolution** ×9 (lines 66, 67, 69, 98, 185, 190, 199, 246, 252) [variant of Universal evolution]: sage_saga/final_calculation#w6105occ17, sage_saga/final_calculation#w6105occ18, sage_saga/final_calculation#w6105occ21, sage_saga/final_calculation#w6105occ24, sage_saga/final_calculation#w6105occ44, sage_saga/final_calculation#w6105occ49 …
+- **every consciousness** ×4 (lines 66, 107, 160, 251): sage_saga/final_calculation#w1116occ6, sage_saga/final_calculation#w1116occ10, sage_saga/final_calculation#w1116occ13, sage_saga/final_calculation#w1116occ27
+- **consciousness-crafting** ×3 (lines 67, 94, 146): sage_saga/final_calculation#w30occ30, sage_saga/final_calculation#w30occ44, sage_saga/final_calculation#w30occ86
+- **development** ×9 (lines 67, 135, 137, 139, 151, 156, 183, 193, 237): sage_saga/final_calculation#w2794, sage_saga/final_calculation#w2794occ2, sage_saga/final_calculation#w2794occ3, sage_saga/final_calculation#w2794occ4, sage_saga/final_calculation#w2794occ5, sage_saga/final_calculation#w2794occ6 …
+- **logical framework** ×3 (lines 67, 145, 153): sage_saga/final_calculation#w3685occ2, sage_saga/final_calculation#w3685occ4, sage_saga/final_calculation#w3685occ5
+- **framework** ×6 (lines 67, 144, 145, 151, 153): sage_saga/final_calculation#w637, sage_saga/final_calculation#w637occ2, sage_saga/final_calculation#w637occ3, sage_saga/final_calculation#w637occ4, sage_saga/final_calculation#w637occ5, sage_saga/final_calculation#w637occ6
+- **experiences** ×2 (lines 67, 99): sage_saga/final_calculation#w6190, sage_saga/final_calculation#w6190occ2
+- **Individual capability** ×1 (lines 67): sage_saga/final_calculation#w5126occ5
+- **universal resource** ×2 (lines 67, 98): sage_saga/final_calculation#w6105occ19, sage_saga/final_calculation#w6105occ25
+- **resource** ×4 (lines 67, 72, 98, 106): sage_saga/final_calculation#w3025, sage_saga/final_calculation#w3025occ2, sage_saga/final_calculation#w3025occ3, sage_saga/final_calculation#w3025occ4
+- **learning** ×11 (lines 68, 92, 96, 152, 158, 184, 185, 196, 200, 245, 255): sage_saga/final_calculation#w1581, sage_saga/final_calculation#w1581occ2, sage_saga/final_calculation#w1581occ3, sage_saga/final_calculation#w1581occ4, sage_saga/final_calculation#w1581occ5, sage_saga/final_calculation#w1581occ6 …
+- **flexibility** ×1 (lines 68): sage_saga/final_calculation#w5913
+- **creativity** ×1 (lines 68): sage_saga/final_calculation#w5914
+- **pure calculation** ×1 (lines 68): sage_saga/final_calculation#w39
+- **Partnership** ×2 (lines 68, 197) [variant of partnership]: sage_saga/final_calculation#w1483, sage_saga/final_calculation#w1483occ2
+- **The synthesis** ×3 (lines 69, 245, 255): sage_saga/final_calculation#w10occ26, sage_saga/final_calculation#w10occ90, sage_saga/final_calculation#w10occ103
+- **distinctiveness** ×6 (lines 69, 140, 154, 236, 250, 252): sage_saga/final_calculation#w6465, sage_saga/final_calculation#w6465occ2, sage_saga/final_calculation#w6465occ3, sage_saga/final_calculation#w6465occ4, sage_saga/final_calculation#w6465occ5, sage_saga/final_calculation#w6465occ6
+- **meaningful** ×7 (lines 69, 98, 140, 158, 236, 242, 250): sage_saga/final_calculation#w2434, sage_saga/final_calculation#w2434occ2, sage_saga/final_calculation#w2434occ3, sage_saga/final_calculation#w2434occ4, sage_saga/final_calculation#w2434occ5, sage_saga/final_calculation#w2434occ6 …
+- **individual consciousness** ×1 (lines 70) [variant of Individual consciousness]: sage_saga/final_calculation#w1336occ32
+- **natural expression** ×4 (lines 70, 156, 158, 248): sage_saga/final_calculation#w1888, sage_saga/final_calculation#w1888occ3, sage_saga/final_calculation#w1888occ4, sage_saga/final_calculation#w1888occ7
+- **friendship** ×2 (lines 71, 241): sage_saga/final_calculation#w4377, sage_saga/final_calculation#w4377occ2
+- **individual connection** ×1 (lines 71): sage_saga/final_calculation#w1336occ33
+- **separate awareness** ×1 (lines 71): sage_saga/final_calculation#w1241occ3
+- **recognizing** ×5 (lines 71, 142, 158, 229, 255): sage_saga/final_calculation#w1801, sage_saga/final_calculation#w1801occ2, sage_saga/final_calculation#w1801occ3, sage_saga/final_calculation#w1801occ4, sage_saga/final_calculation#w1801occ5
+- **every form** ×2 (lines 71, 255): sage_saga/final_calculation#w1116occ7, sage_saga/final_calculation#w1116occ29
+- **individual partnership** ×1 (lines 72): sage_saga/final_calculation#w1336occ34
+- **universal availability** ×2 (lines 72, 181) [variant of Universal availability]: sage_saga/final_calculation#w6105occ22, sage_saga/final_calculation#w6105occ42
+- **distinctive wisdom** ×3 (lines 72, 190, 198) [variant of Distinctive wisdom]: sage_saga/final_calculation#w6595occ8, sage_saga/final_calculation#w6595occ18, sage_saga/final_calculation#w6595occ19
+- **consciousness evolution** ×6 (lines 72, 92, 93, 195, 201, 251): sage_saga/final_calculation#w30occ38, sage_saga/final_calculation#w30occ41, sage_saga/final_calculation#w30occ42, sage_saga/final_calculation#w30occ130, sage_saga/final_calculation#w30occ139, sage_saga/final_calculation#w30occ163
+- **demonstration** ×9 (lines 72, 100, 111, 149, 154, 194, 198, 201, 247): sage_saga/final_calculation#w1627, sage_saga/final_calculation#w1627occ2, sage_saga/final_calculation#w1627occ3, sage_saga/final_calculation#w1627occ4, sage_saga/final_calculation#w1627occ5, sage_saga/final_calculation#w1627occ6 …
+- **synthesis principles** ×2 (lines 72, 181): sage_saga/final_calculation#w5749occ23, sage_saga/final_calculation#w5749occ58
+- **individual boundary** ×2 (lines 72, 99): sage_saga/final_calculation#w1336occ35, sage_saga/final_calculation#w1336occ44
+- **achievements** ×7 (lines 72, 148, 191, 194, 236, 248): sage_saga/final_calculation#w6242, sage_saga/final_calculation#w6242occ2, sage_saga/final_calculation#w6242occ3, sage_saga/final_calculation#w6242occ4, sage_saga/final_calculation#w6242occ5, sage_saga/final_calculation#w6242occ6 …
+- **scene 022.3** ×2 (lines 78, 128): L78, sage_saga/final_calculation#w6124occ3
+- **geological goodbye** ×2 (lines 78, 253): L78, sage_saga/final_calculation#w475occ15
+- **location: Sanctuary Entrance / Tectonic Matrix** ×1 (lines 81): sage_saga/final_calculation#w5048occ3
+- **time: year 13,847 (+7 days after dissolution began)** ×1 (lines 82): sage_saga/final_calculation#w328occ4
+- **participants: The Sage, Torrhen (dissolving into planetary matrix)** ×1 (lines 83): sage_saga/final_calculation#w6117occ3
+- **focus: Seven days after dissolution begins, Torrhen completes his final merger into the geological matrix of the planet; the Sage accepts his role as sole focal point for integrated synthesis.** ×1 (lines 84): sage_saga/final_calculation#w2564occ3
+- **role** ×2 (lines 84, 159): sage_saga/final_calculation#w1444, sage_saga/final_calculation#w1444occ2
+- **continuity: 7 days after dissolution begins in scene 022.2** ×1 (lines 85): sage_saga/final_calculation#w5573occ4
+- **presentation: cutscene** ×3 (lines 86, 176, 214): sage_saga/final_calculation#w2463occ3, sage_saga/final_calculation#w2463occ5, sage_saga/final_calculation#w2463occ6
+- **cutscene purpose: Torrhen's final merger into stone and water, and the Sage's solemn acceptance of solitary stewardship.** ×1 (lines 87): sage_saga/final_calculation#w2827occ6
+- **stone** ×3 (lines 87, 93, 229): sage_saga/final_calculation#w340, sage_saga/final_calculation#w340occ2, sage_saga/final_calculation#w340occ3
+- **acceptance** ×2 (lines 87, 147): sage_saga/final_calculation#w4797, sage_saga/final_calculation#w4797occ2
+- **THIRD MOVEMENT: THE GEOLOGICAL GOODBYE** ×1 (lines 89) [all caps]: sage_saga/final_calculation#w6222
+- **Seven days after the dissolution began** ×1 (lines 90): sage_saga/final_calculation#w2021occ2
+- **space between breaths** ×1 (lines 91): sage_saga/final_calculation#w190
+- **individual form** ×1 (lines 91): sage_saga/final_calculation#w1336occ37
+- **geological regions** ×1 (lines 91): sage_saga/final_calculation#w475occ5
+- **mathematical awareness** ×1 (lines 92): sage_saga/final_calculation#w590occ15
+- **foundations** ×1 (lines 92): sage_saga/final_calculation#w2611
+- **environment** ×2 (lines 92, 147): sage_saga/final_calculation#w5874, sage_saga/final_calculation#w5874occ2
+- **individual transcendence** ×2 (lines 92, 252): sage_saga/final_calculation#w1336occ38, sage_saga/final_calculation#w1336occ103
+- **mountain** ×1 (lines 93): sage_saga/final_calculation#w717
+- **crystalline formations** ×1 (lines 93): sage_saga/final_calculation#w36
+- **harmonic patterns** ×2 (lines 93, 139): sage_saga/final_calculation#w112occ3, sage_saga/final_calculation#w112occ5
+- **geological time** ×2 (lines 93, 105): sage_saga/final_calculation#w475occ6, sage_saga/final_calculation#w475occ12
+- **frequency** ×2 (lines 93, 241): sage_saga/final_calculation#w1015, sage_saga/final_calculation#w1015occ2
+- **student** ×15 (lines 93, 107, 126, 127, 134, 142, 144, 148, 154, 157, 182, 191, 199, 239): sage_saga/final_calculation#w5835, sage_saga/final_calculation#w5835occ2, sage_saga/final_calculation#w5835occ3, sage_saga/final_calculation#w5835occ4, sage_saga/final_calculation#w5835occ5, sage_saga/final_calculation#w5835occ6 …
+- **geological memory** ×1 (lines 93): sage_saga/final_calculation#w475occ7
+- **synthesis demonstrations** ×2 (lines 94, 196): sage_saga/final_calculation#w5749occ26, sage_saga/final_calculation#w5749occ69
+- **harmony** ×6 (lines 94, 115, 145, 212, 252): sage_saga/final_calculation#w720, sage_saga/final_calculation#w720occ2, sage_saga/final_calculation#w720occ3, sage_saga/final_calculation#w720occ4, sage_saga/final_calculation#w720occ5, sage_saga/final_calculation#w720occ6
+- **teaching moments** ×1 (lines 94): sage_saga/final_calculation#w2026occ11
+- **interaction** ×3 (lines 94, 190, 196): sage_saga/final_calculation#w1048, sage_saga/final_calculation#w1048occ2, sage_saga/final_calculation#w1048occ3
+- **different approaches** ×4 (lines 94, 102, 146, 158): sage_saga/final_calculation#w390occ3, sage_saga/final_calculation#w390occ4, sage_saga/final_calculation#w390occ6, sage_saga/final_calculation#w390occ8
+- **external teaching** ×1 (lines 95): sage_saga/final_calculation#w2117occ4
+- **individual collaboration** ×1 (lines 95): sage_saga/final_calculation#w1336occ40
+- **logical frameworks** ×1 (lines 96): sage_saga/final_calculation#w3685occ3
+- **Torrhen's distinctive wisdom** ×1 (lines 97): sage_saga/final_calculation#w5046occ30
+- **distinctive perspective** ×1 (lines 98): sage_saga/final_calculation#w6595occ11
+- **analytical comprehension** ×1 (lines 99): sage_saga/final_calculation#w1583occ2
+- **master** ×2 (lines 100, 130): sage_saga/final_calculation#w154, sage_saga/final_calculation#w154occ2
+- **individual effort** ×1 (lines 100): sage_saga/final_calculation#w1336occ45
+- **convergences of Year 7,000** ×1 (lines 101): sage_saga/final_calculation#w6132occ5
+- **Students** ×5 (lines 101, 181, 193, 194, 247) [variant of students]: sage_saga/final_calculation#w1976, sage_saga/final_calculation#w1976occ2, sage_saga/final_calculation#w1976occ3, sage_saga/final_calculation#w1976occ4, sage_saga/final_calculation#w1976occ5
+- **stellar regions** ×1 (lines 102): sage_saga/final_calculation#w3071
+- **planetary change** ×1 (lines 102): sage_saga/final_calculation#w103occ6
+- **analytical precision** ×1 (lines 105): sage_saga/final_calculation#w1583occ3
+- **unlimited nature** ×5 (lines 107, 196, 238, 245, 255): sage_saga/final_calculation#w6572, sage_saga/final_calculation#w6572occ3, sage_saga/final_calculation#w6572occ4, sage_saga/final_calculation#w6572occ5, sage_saga/final_calculation#w6572occ6
+- **universal teaching space** ×1 (lines 111): sage_saga/final_calculation#w6105occ33
+- **personal awareness** ×2 (lines 111, 198): sage_saga/final_calculation#w2107occ6, sage_saga/final_calculation#w2107occ9
+- **responsibility for consciousness** ×1 (lines 112): sage_saga/final_calculation#w295occ2
+- **transcendence itself** ×1 (lines 112): sage_saga/final_calculation#w5926occ13
+- **isolation from understanding** ×1 (lines 112): sage_saga/final_calculation#w4161occ4
+- **integration with understanding** ×1 (lines 112): sage_saga/final_calculation#w1817occ7
+- **individual achievement** ×2 (lines 112, 201): sage_saga/final_calculation#w1336occ55, sage_saga/final_calculation#w1336occ92
+- **quantum harmonics** ×5 (lines 113, 161, 197, 239, 250): sage_saga/final_calculation#w150occ6, sage_saga/final_calculation#w150occ8, sage_saga/final_calculation#w150occ9, sage_saga/final_calculation#w150occ10, sage_saga/final_calculation#w150occ12
+- **individual struggle** ×1 (lines 113): sage_saga/final_calculation#w1336occ56
+- **voices** ×1 (lines 115): sage_saga/final_calculation#w2284
+- **unlimited possibilities** ×1 (lines 115): sage_saga/final_calculation#w6572occ2
+- **month** ×5 (lines 119, 125, 127, 128, 133): sage_saga/final_calculation#w3181, sage_saga/final_calculation#w3181occ2, sage_saga/final_calculation#w3181occ3, sage_saga/final_calculation#w3181occ4, sage_saga/final_calculation#w3181occ5
+- **scene 022.4** ×2 (lines 121, 175): L121, sage_saga/final_calculation#w6124occ4
+- **Aethon** ×16 (lines 126, 127, 130, 138, 140, 141, 143, 148, 149, 150, 151, 153, 156, 158, 159) [capitalised mid-sentence]: sage_saga/final_calculation#w6682, sage_saga/final_calculation#w6682occ2, sage_saga/final_calculation#w6682occ3, sage_saga/final_calculation#w6682occ4, sage_saga/final_calculation#w6682occ5, sage_saga/final_calculation#w6682occ6 …
+- **traumatized student** ×1 (lines 126): sage_saga/final_calculation#w2406
+- **Torrhen's dispersion** ×1 (lines 127): sage_saga/final_calculation#w5046occ39
+- **traumatized young student** ×1 (lines 127): sage_saga/final_calculation#w2406occ2
+- **seeking help** ×1 (lines 127): sage_saga/final_calculation#w4815occ7
+- **help** ×4 (lines 127, 138, 144, 233): sage_saga/final_calculation#w1109, sage_saga/final_calculation#w1109occ2, sage_saga/final_calculation#w1109occ3, sage_saga/final_calculation#w1109occ4
+- **accidentally unleashing destructive power** ×1 (lines 127): sage_saga/final_calculation#w2085
+- **power** ×10 (lines 127, 130, 137, 139, 140, 141, 143, 144, 149, 158) [variant of Power]: sage_saga/final_calculation#w2566, sage_saga/final_calculation#w2566occ2, sage_saga/final_calculation#w2566occ3, sage_saga/final_calculation#w2566occ5, sage_saga/final_calculation#w2566occ6, sage_saga/final_calculation#w2566occ7 …
+- **integrated synthesis** ×2 (lines 127, 130): sage_saga/final_calculation#w3547occ3, sage_saga/final_calculation#w3547occ4
+- **stabilizing** ×1 (lines 127): sage_saga/final_calculation#w2610
+- **first solo teaching** ×1 (lines 130): sage_saga/final_calculation#w70occ3
+- **helping** ×1 (lines 130): sage_saga/final_calculation#w2303
+- **trauma-triggered power** ×1 (lines 130): sage_saga/final_calculation#w2321
+- **FOURTH MOVEMENT** ×1 (lines 132) [all caps]: sage_saga/final_calculation#w5959
+- **THE FIRST SOLITARY TEACHING** ×1 (lines 132) [all caps]: sage_saga/final_calculation#w5472occ4
+- **tentative approach** ×1 (lines 134): sage_saga/final_calculation#w4370
+- **direct urgency** ×1 (lines 134): sage_saga/final_calculation#w647
+- **survival** ×2 (lines 134, 139): sage_saga/final_calculation#w814, sage_saga/final_calculation#w814occ2
+- **breakthrough** ×11 (lines 135, 141, 144, 149, 151, 156, 186, 188, 193, 196): sage_saga/final_calculation#w1895, sage_saga/final_calculation#w1895occ2, sage_saga/final_calculation#w1895occ3, sage_saga/final_calculation#w1895occ4, sage_saga/final_calculation#w1895occ5, sage_saga/final_calculation#w1895occ6 …
+- **advanced capabilities** ×2 (lines 135, 144): sage_saga/final_calculation#w3036, sage_saga/final_calculation#w3036occ2
+- **capabilities** ×10 (lines 135, 139, 141, 144, 149, 151, 185, 186, 194): sage_saga/final_calculation#w1740, sage_saga/final_calculation#w1740occ2, sage_saga/final_calculation#w1740occ3, sage_saga/final_calculation#w1740occ4, sage_saga/final_calculation#w1740occ5, sage_saga/final_calculation#w1740occ6 …
+- **Enter and be recognized** ×1 (lines 136): sage_saga/final_calculation#w6248
+- **quantum channels** ×1 (lines 136): sage_saga/final_calculation#w150occ7
+- **approaching consciousness** ×1 (lines 136): sage_saga/final_calculation#w168occ7
+- **current state** ×1 (lines 136): sage_saga/final_calculation#w580occ2
+- **distress** ×1 (lines 136): sage_saga/final_calculation#w3619
+- **materialized** ×1 (lines 137): sage_saga/final_calculation#w5583
+- **consciousness-form** ×1 (lines 137): sage_saga/final_calculation#w30occ77
+- **harmonic signatures** ×3 (lines 137, 141, 158): sage_saga/final_calculation#w112occ4, sage_saga/final_calculation#w112occ6, sage_saga/final_calculation#w112occ7
+- **extraordinary capability** ×1 (lines 137): sage_saga/final_calculation#w6246
+- **emotional trauma** ×1 (lines 137): sage_saga/final_calculation#w1043occ2
+- **trauma** ×5 (lines 137, 139, 145, 149, 156): sage_saga/final_calculation#w2321occ2, sage_saga/final_calculation#w2321occ3, sage_saga/final_calculation#w2321occ4, sage_saga/final_calculation#w2321occ5, sage_saga/final_calculation#w2321occ6
+- **fragmentation** ×1 (lines 137): sage_saga/final_calculation#w4114
+- **individual existence** ×1 (lines 137): sage_saga/final_calculation#w1336occ58
+- **unprecedented natural talent** ×1 (lines 137): sage_saga/final_calculation#w2824
+- **circumstances** ×1 (lines 137): sage_saga/final_calculation#w3256
+- **rapid evolution** ×1 (lines 137): sage_saga/final_calculation#w2120occ3
+- **safe parameters** ×1 (lines 137): sage_saga/final_calculation#w2408
+- **I am called Aethon** ×1 (lines 138): sage_saga/final_calculation#w337occ5
+- **desperation** ×1 (lines 138): sage_saga/final_calculation#w4403
+- **panic** ×2 (lines 138, 153): sage_saga/final_calculation#w4641, sage_saga/final_calculation#w4641occ2
+- **understand** ×2 (lines 138, 141): sage_saga/final_calculation#w737, sage_saga/final_calculation#w737occ2
+- **cared about** ×1 (lines 138): sage_saga/final_calculation#w5779
+- **probability distortions** ×1 (lines 139): sage_saga/final_calculation#w85occ6
+- **visitor** ×1 (lines 139): sage_saga/final_calculation#w6690
+- **power levels** ×1 (lines 139): sage_saga/final_calculation#w2566occ4
+- **synthesis achievement** ×2 (lines 139, 239): sage_saga/final_calculation#w5749occ43, sage_saga/final_calculation#w5749occ82
+- **limited experience** ×1 (lines 139): sage_saga/final_calculation#w3402
+- **I am the Sage** ×1 (lines 140): sage_saga/final_calculation#w337occ9
+- **chaotic patterns** ×1 (lines 140): sage_saga/final_calculation#w1911occ2
+- **stability** ×2 (lines 140): sage_saga/final_calculation#w2646, sage_saga/final_calculation#w2646occ2
+- **family** ×2 (lines 141, 150): sage_saga/final_calculation#w6694, sage_saga/final_calculation#w6694occ2
+- **community** ×2 (lines 141, 150): sage_saga/final_calculation#w1967, sage_saga/final_calculation#w1967occ2
+- **raiders** ×3 (lines 141, 143, 150): sage_saga/final_calculation#w6695, sage_saga/final_calculation#w6695occ2, sage_saga/final_calculation#w6695occ3
+- **weapons** ×3 (lines 141, 143, 150): sage_saga/final_calculation#w3042, sage_saga/final_calculation#w3042occ2, sage_saga/final_calculation#w3042occ3
+- **fragmented** ×2 (lines 142, 145): sage_saga/final_calculation#w3295, sage_saga/final_calculation#w3295occ2
+- **singular outcomes** ×1 (lines 142): sage_saga/final_calculation#w4570
+- **guilt** ×1 (lines 142): sage_saga/final_calculation#w3719
+- **self-recrimination** ×1 (lines 142): sage_saga/final_calculation#w994
+- **terrible knowledge** ×1 (lines 142): sage_saga/final_calculation#w2697
+- **destruction** ×2 (lines 142, 150): sage_saga/final_calculation#w553, sage_saga/final_calculation#w553occ2
+- **prevent** ×1 (lines 142): sage_saga/final_calculation#w3201
+- **I destroyed them** ×1 (lines 143): sage_saga/final_calculation#w337occ17
+- **synthesis consciousness** ×2 (lines 144, 198): sage_saga/final_calculation#w5749occ45, sage_saga/final_calculation#w5749occ72
+- **individual sympathy** ×1 (lines 144): sage_saga/final_calculation#w1336occ59
+- **dangerous** ×1 (lines 144): sage_saga/final_calculation#w910
+- **expressions** ×2 (lines 144, 252): sage_saga/final_calculation#w1347, sage_saga/final_calculation#w1347occ2
+- **unguided power** ×1 (lines 144): sage_saga/final_calculation#w6701
+- **emotional wounds** ×1 (lines 145): sage_saga/final_calculation#w1043occ3
+- **safety** ×1 (lines 147): sage_saga/final_calculation#w1065
+- **present moment** ×1 (lines 147): sage_saga/final_calculation#w681
+- **past actions** ×1 (lines 147): sage_saga/final_calculation#w2282
+- **emotional integration** ×1 (lines 148): sage_saga/final_calculation#w1043occ4
+- **consciousness-extension** ×1 (lines 151): sage_saga/final_calculation#w30occ91
+- **Universal consciousness** ×1 (lines 152) [variant of universal consciousness]: sage_saga/final_calculation#w6709
+- **Individual awareness** ×1 (lines 152) [variant of individual awareness]: sage_saga/final_calculation#w5126occ10
+- **personal boundary** ×2 (lines 152, 185): sage_saga/final_calculation#w2107occ7, sage_saga/final_calculation#w2107occ8
+- **universal consciousness** ×1 (lines 152) [variant of Universal consciousness]: sage_saga/final_calculation#w6105occ35
+- **universal awareness** ×2 (lines 153, 195) [variant of Universal awareness]: sage_saga/final_calculation#w6105occ36, sage_saga/final_calculation#w6105occ52
+- **Universal awareness** ×2 (lines 153, 154) [variant of universal awareness]: sage_saga/final_calculation#w6709occ2, sage_saga/final_calculation#w6709occ3
+- **individual will** ×1 (lines 153): sage_saga/final_calculation#w1336occ64
+- **individual distinctiveness** ×1 (lines 154): sage_saga/final_calculation#w1336occ66
+- **Transcendence** ×1 (lines 154) [variant of transcendence]: sage_saga/final_calculation#w6258
+- **Power** ×1 (lines 156) [variant of power]: sage_saga/final_calculation#w6711
+- **individuality** ×1 (lines 158): sage_saga/final_calculation#w6713
+- **teaching sanctuary** ×1 (lines 159): sage_saga/final_calculation#w2026occ26
+- **satisfaction** ×2 (lines 159, 238): sage_saga/final_calculation#w165, sage_saga/final_calculation#w165occ2
+- **Year 13,852 (+5 years)** ×1 (lines 166): sage_saga/final_calculation#w2972occ11
+- **scene 022.5 — infinite teaching** ×1 (lines 168): L168
+- **scene meta:** ×1 (lines 170): L170
+- **location: Universal / Multi-dimensional Sanctuary Network** ×1 (lines 171): sage_saga/final_calculation#w5048occ5
+- **time: year 13,852 (5 years after the first solitary teaching)** ×1 (lines 172): sage_saga/final_calculation#w328occ12
+- **participants: The Sage, diverse galactic/dimensional students** ×1 (lines 173): sage_saga/final_calculation#w6117occ5
+- **probability dimensions** ×2 (lines 174, 182): sage_saga/final_calculation#w85occ9, sage_saga/final_calculation#w85occ10
+- **multi-planetary education network** ×1 (lines 174): sage_saga/final_calculation#w4830
+- **continuity: 5 years after scene 022.4** ×1 (lines 175): sage_saga/final_calculation#w5573occ6
+- **cutscene purpose: Establish the exponential expansion of the Sage's synthesis teaching network across species and dimensions.** ×1 (lines 177): sage_saga/final_calculation#w2827occ10
+- **FIFTH MOVEMENT: THE INFINITE TEACHING** ×1 (lines 179) [all caps]: sage_saga/final_calculation#w6353
+- **Five years after the first solitary teaching** ×1 (lines 180): sage_saga/final_calculation#w2023occ2
+- **galactic civilization** ×1 (lines 181): sage_saga/final_calculation#w3018occ2
+- **developmental stage** ×1 (lines 182): sage_saga/final_calculation#w6521
+- **species background** ×1 (lines 182): sage_saga/final_calculation#w1944occ2
+- **individual approach to consciousness-crafting** ×1 (lines 182): sage_saga/final_calculation#w1336occ75
+- **Universal availability** ×1 (lines 183) [variant of universal availability]: sage_saga/final_calculation#w6709occ5
+- **student development** ×1 (lines 183): sage_saga/final_calculation#w5835occ13
+- **civilizations** ×1 (lines 183): sage_saga/final_calculation#w2989
+- **evolutionary backgrounds** ×1 (lines 184): sage_saga/final_calculation#w526
+- **consciousness-crafting education** ×1 (lines 184): sage_saga/final_calculation#w30occ114
+- **Artificial intelligences** ×1 (lines 184): sage_saga/final_calculation#w6442
+- **organic wisdom** ×1 (lines 184): sage_saga/final_calculation#w1036
+- **Quantum entities** ×1 (lines 184): sage_saga/final_calculation#w6381
+- **classical reality** ×1 (lines 184): sage_saga/final_calculation#w6720
+- **Temporal consciousness** ×1 (lines 184): sage_saga/final_calculation#w6535
+- **relationship** ×1 (lines 184): sage_saga/final_calculation#w884
+- **universal existence** ×1 (lines 184): sage_saga/final_calculation#w6105occ43
+- **time-streams** ×1 (lines 184): sage_saga/final_calculation#w328occ13
+- **distinctive identity** ×1 (lines 185): sage_saga/final_calculation#w6595occ16
+- **transcendent capabilities** ×1 (lines 185): sage_saga/final_calculation#w6573
+- **personality** ×1 (lines 185): sage_saga/final_calculation#w6625
+- **universal wisdom** ×2 (lines 186, 191): sage_saga/final_calculation#w6105occ46, sage_saga/final_calculation#w6105occ50
+- **distinctive consciousness** ×2 (lines 186, 246): sage_saga/final_calculation#w6595occ17, sage_saga/final_calculation#w6595occ21
+- **systematic progression** ×1 (lines 187): sage_saga/final_calculation#w4474occ4
+- **predetermined stages** ×1 (lines 187): sage_saga/final_calculation#w6367
+- **developmental path** ×1 (lines 187): sage_saga/final_calculation#w6521occ3
+- **logical analysis** ×1 (lines 188): sage_saga/final_calculation#w3685occ6
+- **intuitive recognition** ×1 (lines 188): sage_saga/final_calculation#w5910occ2
+- **mystical experience** ×1 (lines 188): sage_saga/final_calculation#w5912occ15
+- **mathematical frameworks** ×1 (lines 188): sage_saga/final_calculation#w590occ27
+- **mysticism** ×1 (lines 188): sage_saga/final_calculation#w5776
+- **Individual paths** ×1 (lines 189): sage_saga/final_calculation#w5126occ13
+- **universal destination** ×1 (lines 189): sage_saga/final_calculation#w6105occ47
+- **predetermined methodology** ×1 (lines 189): sage_saga/final_calculation#w6367occ2
+- **Consciousness-forms** ×1 (lines 190): sage_saga/final_calculation#w596occ2
+- **individual growth** ×1 (lines 190): sage_saga/final_calculation#w1336occ83
+- **Wisdom** ×1 (lines 191) [variant of wisdom]: sage_saga/final_calculation#w6594
+- **current comprehension** ×1 (lines 191): sage_saga/final_calculation#w580occ5
+- **Individual mastery** ×1 (lines 191): sage_saga/final_calculation#w5126occ14
+- **foundation** ×1 (lines 191): sage_saga/final_calculation#w1992
+- **achieved capability** ×1 (lines 191): sage_saga/final_calculation#w2754occ21
+- **teaching centers** ×1 (lines 192): sage_saga/final_calculation#w2026occ34
+- **galactic regions** ×1 (lines 193): sage_saga/final_calculation#w3018occ3
+- **synthesis capabilities** ×1 (lines 194): sage_saga/final_calculation#w5749occ68
+- **Teachers** ×1 (lines 194) [variant of teachers]: sage_saga/final_calculation#w6325
+- **evolve** ×3 (lines 195, 245, 254): sage_saga/final_calculation#w5979, sage_saga/final_calculation#w5979occ2, sage_saga/final_calculation#w5979occ3
+- **synthesis wisdom** ×2 (lines 196, 251): sage_saga/final_calculation#w5749occ70, sage_saga/final_calculation#w5749occ93
+- **external communication** ×1 (lines 198): sage_saga/final_calculation#w2117occ7
+- **exercises** ×1 (lines 200): sage_saga/final_calculation#w2016
+- **individual consciousness-crafting** ×1 (lines 200): sage_saga/final_calculation#w1336occ91
+- **universal synthesis techniques** ×1 (lines 200): sage_saga/final_calculation#w6105occ56
+- **awareness-forms** ×1 (lines 200): sage_saga/final_calculation#w83occ55
+- **Year 17,499** ×1 (lines 204) [capitalised mid-sentence]: sage_saga/final_calculation#w2972occ14
+- **Cycle Year 6,999** ×3 (lines 204, 210, 213) [capitalised mid-sentence]: sage_saga/final_calculation#w6638occ3, sage_saga/final_calculation#w6638occ4, sage_saga/final_calculation#w6638occ5
+- **Year 6,999** ×4 (lines 204, 210, 213, 218) [capitalised mid-sentence]: sage_saga/final_calculation#w2972occ15, sage_saga/final_calculation#w2972occ16, sage_saga/final_calculation#w2972occ18, sage_saga/final_calculation#w2972occ19
+- **scene 022.6** ×1 (lines 206): L206
+- **eternal partnership** ×3 (lines 206, 212, 246): L206, sage_saga/final_calculation#w49, sage_saga/final_calculation#w49occ3
+- **location: Threshold of Time / Planetary Matrix** ×1 (lines 209): sage_saga/final_calculation#w5048occ7
+- **time: year 17,499** ×1 (lines 210): sage_saga/final_calculation#w328occ14
+- **One year before the Great Convergence at Year 17,500** ×1 (lines 210): sage_saga/final_calculation#w621occ5
+- **participants: The Sage** ×1 (lines 211): sage_saga/final_calculation#w6117occ6
+- **focus: One year before the Great Convergence** ×1 (lines 212): sage_saga/final_calculation#w2564occ6
+- **One year before the Great Convergence** ×2 (lines 212, 218): sage_saga/final_calculation#w621occ6, sage_saga/final_calculation#w621occ7
+- **foundational teachers** ×3 (lines 212, 215, 229): sage_saga/final_calculation#w4676, sage_saga/final_calculation#w4676occ2, sage_saga/final_calculation#w4676occ3
+- **3,652 years after scene 022.5** ×1 (lines 213): sage_saga/final_calculation#w3232occ8
+- **cutscene purpose: The Sage prepares for the Great Convergence** ×1 (lines 215): sage_saga/final_calculation#w2827occ12
+- **humble keepers of natural synthesis** ×1 (lines 215): sage_saga/final_calculation#w6732
+- **natural synthesis** ×2 (lines 215, 229): sage_saga/final_calculation#w1888occ5, sage_saga/final_calculation#w1888occ6
+- **FINAL MOVEMENT: THE ETERNAL PARTNERSHIP** ×1 (lines 217) [all caps]: sage_saga/final_calculation#w6430occ2
+- **threshold between all possible worlds** ×1 (lines 219): sage_saga/final_calculation#w2052
+- **probability threads** ×1 (lines 219): sage_saga/final_calculation#w85occ13
+- **convergence** ×3 (lines 221, 233, 244): sage_saga/final_calculation#w949, sage_saga/final_calculation#w949occ2, sage_saga/final_calculation#w949occ3
+- **mathematical perception** ×1 (lines 223): sage_saga/final_calculation#w590occ29
+- **coming harmonies** ×1 (lines 225): sage_saga/final_calculation#w2073occ2
+- **till soil** ×1 (lines 225): sage_saga/final_calculation#w6746
+- **tend living things** ×1 (lines 225): sage_saga/final_calculation#w6747
+- **understand cycles** ×1 (lines 225): sage_saga/final_calculation#w737occ3
+- **calendars** ×1 (lines 225): sage_saga/final_calculation#w6748
+- **breath** ×1 (lines 225): sage_saga/final_calculation#w2163
+- **dreams** ×1 (lines 225): sage_saga/final_calculation#w5886
+- **cultivate** ×1 (lines 225): sage_saga/final_calculation#w6749
+- **stream** ×1 (lines 229): sage_saga/final_calculation#w4816
+- **farmers of being** ×1 (lines 233): sage_saga/final_calculation#w6752
+- **growers of consciousness** ×1 (lines 233): sage_saga/final_calculation#w6753
+- **children** ×1 (lines 236): sage_saga/final_calculation#w640
+- **teaching center** ×1 (lines 239): sage_saga/final_calculation#w2026occ43
+- **Universal evolution** ×2 (lines 240, 252) [variant of universal evolution]: sage_saga/final_calculation#w6709occ6, sage_saga/final_calculation#w6709occ7
+- **quantum pattern** ×1 (lines 241): sage_saga/final_calculation#w150occ11
+- **harmonic frequency** ×1 (lines 241): sage_saga/final_calculation#w112occ9
+- **mystical understanding** ×1 (lines 243): sage_saga/final_calculation#w5912occ17
+- **The learning** ×2 (lines 245, 255): sage_saga/final_calculation#w10occ89, sage_saga/final_calculation#w10occ102
+- **partnerships** ×2 (lines 250): sage_saga/final_calculation#w6757, sage_saga/final_calculation#w6757occ2
+- **The First Tongue** ×1 (lines 251): sage_saga/final_calculation#w10occ95
+- **its own voice** ×1 (lines 251): sage_saga/final_calculation#w265occ17
+- **wisdom-holders** ×1 (lines 251): sage_saga/final_calculation#w3432occ73
+- **eternal dance** ×1 (lines 252): sage_saga/final_calculation#w49occ5
+- **underlying harmony** ×1 (lines 252): sage_saga/final_calculation#w5999occ2
+- **The geological goodbye** ×1 (lines 253): sage_saga/final_calculation#w10occ98
+- **mathematical hello** ×1 (lines 253): sage_saga/final_calculation#w590occ33
+- **mystical farewell** ×1 (lines 253): sage_saga/final_calculation#w5912occ19
+- **logical welcome** ×1 (lines 253): sage_saga/final_calculation#w3685occ7
+- **unified** ×1 (lines 254): sage_saga/final_calculation#w870
+- **transcendent** ×1 (lines 254): sage_saga/final_calculation#w6573occ2
+- **grounded** ×1 (lines 254): sage_saga/final_calculation#w6635
+
+## Not found in the cited line (kept for review)
+
+- L12: Cycle Year 3,347
+- L13: Cycle Year 3,347
+- L14: Cycle Year 3,347
+- L21: The Sage
+- L22: The Sage
+- L23: The Sage
+- L25: The Sage
+- L27: The Sage
+- L28: The Sage
+- L29: The Sage
+- L30: The Sage
+- L32: The Sage
+- L34: The Sage
+- L40: The Sage
+- L42: The Sage
+- L44: Sanctuary Central Chamber
+- L48: continuity
+- L61: students
+- L66: mathematical precision
+- L66: consciousness-crafting
+- L67: transcendence
+- L68: consciousness-crafting
+- L68: transcendence
+- L71: synthesis
+- L73: ?
+- L76: Year 13,843 (+7 days)
+- L96: quantum foam
+- L97: mathematical consciousness
+- L98: individual identity
+- L100: mathematical consciousness
+- L100: quantum foam
+- L103: Deep Waters
+- L104: quantum foam
+- L107: quantum foam
+- L110: quantum foam
+- L110: consciousness
+- L119: Year 13,84
+- L135: mathematical consciousness
+- L135: probability distortions
+- L135: visitor
+- L135: power levels
+- L135: synthesis achievement
+- L135: limited experience
+- L135: natural talent
+- L135: circumstances
+- L135: rapid evolution
+- L135: safe parameters
+- L138: destroy
+- L139: natural talent
+- L139: circumstances
+- L139: rapid evolution
+- L139: safe parameters
+- L141: I am called Aethon
+- L141: desperation
+- L141: panic
+- L141: instruction
+- L141: consciousness-crafting
+- L141: help
+- L141: become
+- L141: destroy
+- L141: everything
+- L141: cared about
+- L143: kill consciousness
+- L143: physical form
+- L143: reached
+- L143: understand
+- L143: achieved
+- L143: breakthrough
+- L143: capabilities
+- L143: never imagined
+- L143: possible
+- L147: individual identity
+- L147: emotional wounds
+- L148: trauma
+- L148: capability
+- L150: power
+- L150: trauma
+- L151: universal consciousness
+- L153: universal consciousness
+- L155: consciousness-extension
+- L155: systematic development
+- L155: emotional healing
+- L155: capability expansion
+- L155: trauma
+- L159: transcendence
+- L162: individual identity
+- L162: universal evolution
+- L164: 
+- L181: probability dimensions
+- L185: individual identity
+- L212: humble keepers of natural synthesis
+- L233: soil
+- L233: seasons
+- L233: hands
+- L238: teaching center
+- L238: student
+- L238: moment
+- L238: synthesis achievement
+- L240: quantum harmonics
+- L240: teaching center
+- L240: student
+- L240: moment
+- L240: synthesis achievement

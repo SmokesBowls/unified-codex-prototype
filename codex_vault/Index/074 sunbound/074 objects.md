@@ -1,0 +1,300 @@
+---
+chapter_number: '074'
+chapter: lessons_of_inheritance/sunbound
+index_kind: objects
+source: book_14_lessons_of_inheritance/074_sunbound.md
+source_sha256: 6730c67c2224f3ef45fef676aadeff1e7dd950eb04a8721cf99a975367a33bff
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · lessons_of_inheritance/sunbound
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **vessel** ×10 (lines 6, 8, 14, 18, 34, 38, 284, 288, 294, 300): lessons_of_inheritance/sunbound#w2960, lessons_of_inheritance/sunbound#w2960occ2, lessons_of_inheritance/sunbound#w2960occ3, lessons_of_inheritance/sunbound#w2960occ4, lessons_of_inheritance/sunbound#w2960occ5, lessons_of_inheritance/sunbound#w2960occ6 …
+- **reality** ×5 (lines 6, 12, 46, 166, 198): lessons_of_inheritance/sunbound#w62, lessons_of_inheritance/sunbound#w62occ2, lessons_of_inheritance/sunbound#w62occ3, lessons_of_inheritance/sunbound#w62occ4, lessons_of_inheritance/sunbound#w62occ5
+- **heart** ×12 (lines 6, 36, 48, 112, 148, 228, 234, 264, 280, 284, 302, 304): lessons_of_inheritance/sunbound#w1922, lessons_of_inheritance/sunbound#w1922occ2, lessons_of_inheritance/sunbound#w1922occ3, lessons_of_inheritance/sunbound#w1922occ4, lessons_of_inheritance/sunbound#w1922occ5, lessons_of_inheritance/sunbound#w1922occ6 …
+- **crystalline viewport** ×1 (lines 6): lessons_of_inheritance/sunbound#w36
+- **the Sun** ×38 (lines 6, 8, 14, 16, 22, 36, 48, 56, 62, 70, 80, 86, 88, 94, 100, 104, 110, 114, 118, 126, 130, 166, 174, 204, 206, 210, 228, 240, 254, 256, 268, 278, 280, 284, 294, 300, 306) [variant of The Sun]: lessons_of_inheritance/sunbound#w20occ5, lessons_of_inheritance/sunbound#w20occ11, lessons_of_inheritance/sunbound#w20occ23, lessons_of_inheritance/sunbound#w20occ28, lessons_of_inheritance/sunbound#w20occ29, lessons_of_inheritance/sunbound#w20occ35 …
+- **Sun** ×42 (lines 6, 8, 14, 16, 22, 36, 48, 56, 62, 70, 80, 86, 94, 100, 104, 110, 114, 118, 126, 130, 166, 174, 204, 206, 210, 228, 232, 240, 246, 254, 256, 264, 268, 278, 280, 284, 294, 300, 302, 306, 310) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w13764, lessons_of_inheritance/sunbound#w13764occ2, lessons_of_inheritance/sunbound#w13764occ3, lessons_of_inheritance/sunbound#w13764occ4, lessons_of_inheritance/sunbound#w13764occ5, lessons_of_inheritance/sunbound#w13764occ6 …
+- **solar flares** ×4 (lines 6, 14, 40, 116): lessons_of_inheritance/sunbound#w3083occ2, lessons_of_inheritance/sunbound#w3083occ5, lessons_of_inheritance/sunbound#w3083occ13, lessons_of_inheritance/sunbound#w3083occ27
+- **patterns** ×20 (lines 6, 14, 24, 32, 40, 46, 64, 74, 82, 86, 108, 120, 152, 188, 204, 234, 238, 248, 290): lessons_of_inheritance/sunbound#w97, lessons_of_inheritance/sunbound#w97occ2, lessons_of_inheritance/sunbound#w97occ3, lessons_of_inheritance/sunbound#w97occ4, lessons_of_inheritance/sunbound#w97occ5, lessons_of_inheritance/sunbound#w97occ6 …
+- **eyes** ×8 (lines 6, 14, 18, 40, 94, 152, 208): lessons_of_inheritance/sunbound#w1180, lessons_of_inheritance/sunbound#w1180occ2, lessons_of_inheritance/sunbound#w1180occ3, lessons_of_inheritance/sunbound#w1180occ4, lessons_of_inheritance/sunbound#w1180occ5, lessons_of_inheritance/sunbound#w1180occ6 …
+- **Moon Kingdom vessel** ×1 (lines 8): lessons_of_inheritance/sunbound#w16116
+- **controls** ×3 (lines 8, 18, 294): lessons_of_inheritance/sunbound#w8173, lessons_of_inheritance/sunbound#w8173occ2, lessons_of_inheritance/sunbound#w8173occ3
+- **shadow magic** ×15 (lines 8, 10, 20, 44, 46, 68, 92, 124, 134, 146, 174, 180, 228, 286) [variant of Shadow magic]: lessons_of_inheritance/sunbound#w799occ2, lessons_of_inheritance/sunbound#w799occ3, lessons_of_inheritance/sunbound#w799occ5, lessons_of_inheritance/sunbound#w799occ7, lessons_of_inheritance/sunbound#w799occ8, lessons_of_inheritance/sunbound#w799occ9 …
+- **the ship** ×4 (lines 8, 40, 74, 78): lessons_of_inheritance/sunbound#w20occ8, lessons_of_inheritance/sunbound#w20occ57, lessons_of_inheritance/sunbound#w20occ97, lessons_of_inheritance/sunbound#w20occ99
+- **ship** ×6 (lines 8, 16, 40, 74, 78, 286): lessons_of_inheritance/sunbound#w7448, lessons_of_inheritance/sunbound#w7448occ2, lessons_of_inheritance/sunbound#w7448occ3, lessons_of_inheritance/sunbound#w7448occ4, lessons_of_inheritance/sunbound#w7448occ5, lessons_of_inheritance/sunbound#w7448occ6
+- **systems** ×5 (lines 8, 18, 34, 110, 286): lessons_of_inheritance/sunbound#w2649, lessons_of_inheritance/sunbound#w2649occ2, lessons_of_inheritance/sunbound#w2649occ3, lessons_of_inheritance/sunbound#w2649occ4, lessons_of_inheritance/sunbound#w2649occ5
+- **makeshift shields** ×1 (lines 8): lessons_of_inheritance/sunbound#w10776
+- **shields** ×3 (lines 8, 20, 68): lessons_of_inheritance/sunbound#w9578, lessons_of_inheritance/sunbound#w9578occ2, lessons_of_inheritance/sunbound#w9578occ3
+- **solar winds** ×2 (lines 8, 12): lessons_of_inheritance/sunbound#w3083occ3, lessons_of_inheritance/sunbound#w3083occ4
+- **voice** ×21 (lines 8, 16, 26, 42, 54, 58, 78, 98, 102, 116, 138, 142, 154, 186, 198, 206, 210, 214, 218, 266, 292): lessons_of_inheritance/sunbound#w1472, lessons_of_inheritance/sunbound#w1472occ2, lessons_of_inheritance/sunbound#w1472occ3, lessons_of_inheritance/sunbound#w1472occ4, lessons_of_inheritance/sunbound#w1472occ5, lessons_of_inheritance/sunbound#w1472occ6 …
+- **civilization** ×4 (lines 8, 54, 152, 196): lessons_of_inheritance/sunbound#w709, lessons_of_inheritance/sunbound#w709occ2, lessons_of_inheritance/sunbound#w709occ3, lessons_of_inheritance/sunbound#w709occ4
+- **navigational displays** ×1 (lines 10): lessons_of_inheritance/sunbound#w12250
+- **displays** ×3 (lines 10, 12, 188): lessons_of_inheritance/sunbound#w12948, lessons_of_inheritance/sunbound#w12948occ2, lessons_of_inheritance/sunbound#w12948occ3
+- **matter** ×4 (lines 10, 88, 102, 308): lessons_of_inheritance/sunbound#w1042, lessons_of_inheritance/sunbound#w1042occ2, lessons_of_inheritance/sunbound#w1042occ3, lessons_of_inheritance/sunbound#w1042occ4
+- **heat** ×4 (lines 12, 18, 50, 116): lessons_of_inheritance/sunbound#w536, lessons_of_inheritance/sunbound#w536occ2, lessons_of_inheritance/sunbound#w536occ3, lessons_of_inheritance/sunbound#w536occ4
+- **life** ×5 (lines 12, 32, 50, 62, 244): lessons_of_inheritance/sunbound#w452, lessons_of_inheritance/sunbound#w452occ2, lessons_of_inheritance/sunbound#w452occ3, lessons_of_inheritance/sunbound#w452occ4, lessons_of_inheritance/sunbound#w452occ5
+- **galaxy** ×9 (lines 12, 40, 168, 224, 240, 268, 274, 300, 306): lessons_of_inheritance/sunbound#w5508, lessons_of_inheritance/sunbound#w5508occ2, lessons_of_inheritance/sunbound#w5508occ3, lessons_of_inheritance/sunbound#w5508occ4, lessons_of_inheritance/sunbound#w5508occ5, lessons_of_inheritance/sunbound#w5508occ6 …
+- **fire** ×20 (lines 14, 22, 24, 40, 50, 56, 60, 66, 76, 88, 114, 116, 124, 140, 174, 202, 206, 304, 308): lessons_of_inheritance/sunbound#w3135, lessons_of_inheritance/sunbound#w3135occ2, lessons_of_inheritance/sunbound#w3135occ3, lessons_of_inheritance/sunbound#w3135occ4, lessons_of_inheritance/sunbound#w3135occ5, lessons_of_inheritance/sunbound#w3135occ6 …
+- **sunburst patterns** ×11 (lines 14, 24, 32, 40, 46, 64, 86, 120, 204, 248, 290): lessons_of_inheritance/sunbound#w18423, lessons_of_inheritance/sunbound#w18423occ2, lessons_of_inheritance/sunbound#w18423occ3, lessons_of_inheritance/sunbound#w18423occ4, lessons_of_inheritance/sunbound#w18423occ5, lessons_of_inheritance/sunbound#w18423occ6 …
+- **shoulders** ×1 (lines 14): lessons_of_inheritance/sunbound#w1391
+- **resonance** ×8 (lines 14, 22, 34, 38, 104, 186, 206, 248): lessons_of_inheritance/sunbound#w496, lessons_of_inheritance/sunbound#w496occ2, lessons_of_inheritance/sunbound#w496occ3, lessons_of_inheritance/sunbound#w496occ4, lessons_of_inheritance/sunbound#w496occ5, lessons_of_inheritance/sunbound#w496occ6 …
+- **solar energy** ×9 (lines 14, 44, 90, 114, 116, 124, 134, 168, 208): lessons_of_inheritance/sunbound#w3083occ6, lessons_of_inheritance/sunbound#w3083occ15, lessons_of_inheritance/sunbound#w3083occ22, lessons_of_inheritance/sunbound#w3083occ25, lessons_of_inheritance/sunbound#w3083occ26, lessons_of_inheritance/sunbound#w3083occ29 …
+- **energy** ×27 (lines 14, 20, 36, 44, 56, 62, 66, 90, 92, 114, 116, 124, 126, 128, 134, 140, 142, 166, 168, 184, 186, 208, 236, 238, 248, 264): lessons_of_inheritance/sunbound#w375, lessons_of_inheritance/sunbound#w375occ2, lessons_of_inheritance/sunbound#w375occ3, lessons_of_inheritance/sunbound#w375occ4, lessons_of_inheritance/sunbound#w375occ5, lessons_of_inheritance/sunbound#w375occ6 …
+- **their vessel** ×4 (lines 14, 38, 288, 300): lessons_of_inheritance/sunbound#w48occ5, lessons_of_inheritance/sunbound#w48occ7, lessons_of_inheritance/sunbound#w48occ42, lessons_of_inheritance/sunbound#w48occ50
+- **shadow weaving** ×1 (lines 18): lessons_of_inheritance/sunbound#w799occ4
+- **glow** ×4 (lines 18, 60, 128, 222): lessons_of_inheritance/sunbound#w1791, lessons_of_inheritance/sunbound#w1791occ2, lessons_of_inheritance/sunbound#w1791occ3, lessons_of_inheritance/sunbound#w1791occ4
+- **enhanced senses** ×5 (lines 18, 52, 146, 190, 242): lessons_of_inheritance/sunbound#w3189, lessons_of_inheritance/sunbound#w3189occ3, lessons_of_inheritance/sunbound#w3189occ5, lessons_of_inheritance/sunbound#w3189occ7, lessons_of_inheritance/sunbound#w3189occ8
+- **phoenix abilities** ×2 (lines 22, 98): lessons_of_inheritance/sunbound#w17355, lessons_of_inheritance/sunbound#w17355occ5
+- **abilities** ×19 (lines 22, 44, 68, 94, 98, 124, 146, 150, 156, 172, 182, 224, 226, 228, 256, 264, 272, 294, 306): lessons_of_inheritance/sunbound#w593, lessons_of_inheritance/sunbound#w593occ2, lessons_of_inheritance/sunbound#w593occ3, lessons_of_inheritance/sunbound#w593occ4, lessons_of_inheritance/sunbound#w593occ5, lessons_of_inheritance/sunbound#w593occ6 …
+- **solar fire** ×3 (lines 22, 76, 140): lessons_of_inheritance/sunbound#w3083occ7, lessons_of_inheritance/sunbound#w3083occ20, lessons_of_inheritance/sunbound#w3083occ32
+- **the sunburst patterns** ×7 (lines 24, 32, 64, 86, 120, 248, 290): lessons_of_inheritance/sunbound#w20occ36, lessons_of_inheritance/sunbound#w20occ44, lessons_of_inheritance/sunbound#w20occ82, lessons_of_inheritance/sunbound#w20occ106, lessons_of_inheritance/sunbound#w20occ158, lessons_of_inheritance/sunbound#w20occ286 …
+- **He** ×17 (lines 24, 32, 40, 66, 96, 100, 120, 122, 130, 204, 216, 224, 244, 248, 278): lessons_of_inheritance/sunbound#w3138, lessons_of_inheritance/sunbound#w3138occ2, lessons_of_inheritance/sunbound#w3138occ3, lessons_of_inheritance/sunbound#w3138occ4, lessons_of_inheritance/sunbound#w3138occ5, lessons_of_inheritance/sunbound#w3138occ6 …
+- **the solar surface** ×4 (lines 24, 44, 68, 290): lessons_of_inheritance/sunbound#w20occ37, lessons_of_inheritance/sunbound#w20occ60, lessons_of_inheritance/sunbound#w20occ89, lessons_of_inheritance/sunbound#w20occ341
+- **solar surface** ×4 (lines 24, 44, 68, 290): lessons_of_inheritance/sunbound#w3083occ8, lessons_of_inheritance/sunbound#w3083occ14, lessons_of_inheritance/sunbound#w3083occ19, lessons_of_inheritance/sunbound#w3083occ40
+- **plasma** ×9 (lines 24, 34, 36, 50, 56, 68, 88, 114, 132): lessons_of_inheritance/sunbound#w10801, lessons_of_inheritance/sunbound#w10801occ2, lessons_of_inheritance/sunbound#w10801occ3, lessons_of_inheritance/sunbound#w10801occ4, lessons_of_inheritance/sunbound#w10801occ5, lessons_of_inheritance/sunbound#w10801occ7 …
+- **nuclear fire** ×4 (lines 24, 60, 88, 114): lessons_of_inheritance/sunbound#w17119, lessons_of_inheritance/sunbound#w17119occ4, lessons_of_inheritance/sunbound#w17119occ6, lessons_of_inheritance/sunbound#w17119occ7
+- **knowledge** ×11 (lines 26, 62, 168, 188, 192, 196, 204, 220, 232, 298, 302): lessons_of_inheritance/sunbound#w270, lessons_of_inheritance/sunbound#w270occ2, lessons_of_inheritance/sunbound#w270occ3, lessons_of_inheritance/sunbound#w270occ4, lessons_of_inheritance/sunbound#w270occ5, lessons_of_inheritance/sunbound#w270occ6 …
+- **instruments** ×2 (lines 28, 34): lessons_of_inheritance/sunbound#w4513, lessons_of_inheritance/sunbound#w4513occ2
+- **sensors** ×1 (lines 30): lessons_of_inheritance/sunbound#w3827
+- **skin** ×6 (lines 32, 40, 86, 120, 248, 290): lessons_of_inheritance/sunbound#w1045, lessons_of_inheritance/sunbound#w1045occ2, lessons_of_inheritance/sunbound#w1045occ3, lessons_of_inheritance/sunbound#w1045occ4, lessons_of_inheritance/sunbound#w1045occ5, lessons_of_inheritance/sunbound#w1045occ6
+- **corridors** ×5 (lines 34, 112, 234, 286, 288) [variant of Corridors]: lessons_of_inheritance/sunbound#w2206, lessons_of_inheritance/sunbound#w2206occ2, lessons_of_inheritance/sunbound#w2206occ3, lessons_of_inheritance/sunbound#w2206occ4, lessons_of_inheritance/sunbound#w2206occ5
+- **construction** ×6 (lines 36, 90, 92, 110, 176, 248): lessons_of_inheritance/sunbound#w2668, lessons_of_inheritance/sunbound#w2668occ2, lessons_of_inheritance/sunbound#w2668occ3, lessons_of_inheritance/sunbound#w2668occ4, lessons_of_inheritance/sunbound#w2668occ5, lessons_of_inheritance/sunbound#w2668occ6
+- **complex** ×4 (lines 36, 112, 234, 282): lessons_of_inheritance/sunbound#w1313, lessons_of_inheritance/sunbound#w1313occ2, lessons_of_inheritance/sunbound#w1313occ3, lessons_of_inheritance/sunbound#w1313occ4
+- **magnetic fields** ×2 (lines 36, 88): lessons_of_inheritance/sunbound#w6028, lessons_of_inheritance/sunbound#w6028occ2
+- **nuclear fusion** ×2 (lines 36, 62): lessons_of_inheritance/sunbound#w17119occ2, lessons_of_inheritance/sunbound#w17119occ5
+- **crystallized surface** ×2 (lines 38, 88): lessons_of_inheritance/sunbound#w471occ2, lessons_of_inheritance/sunbound#w471occ5
+- **the Moon Kingdom engineering** ×2 (lines 38, 288): lessons_of_inheritance/sunbound#w20occ55, lessons_of_inheritance/sunbound#w20occ338
+- **Moon Kingdom** ×3 (lines 38, 214, 288) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w16116occ2, lessons_of_inheritance/sunbound#w16116occ5, lessons_of_inheritance/sunbound#w16116occ6
+- **protective shell** ×1 (lines 44): lessons_of_inheritance/sunbound#w6053occ2
+- **light** ×19 (lines 44, 48, 116, 124, 132, 134, 136, 138, 140, 156, 170, 172, 188, 206, 208, 212, 308, 310): lessons_of_inheritance/sunbound#w1136, lessons_of_inheritance/sunbound#w1136occ2, lessons_of_inheritance/sunbound#w1136occ3, lessons_of_inheritance/sunbound#w1136occ4, lessons_of_inheritance/sunbound#w1136occ5, lessons_of_inheritance/sunbound#w1136occ6 …
+- **shadows** ×7 (lines 44, 68, 124, 134, 138, 172): lessons_of_inheritance/sunbound#w2068, lessons_of_inheritance/sunbound#w2068occ2, lessons_of_inheritance/sunbound#w2068occ3, lessons_of_inheritance/sunbound#w2068occ4, lessons_of_inheritance/sunbound#w2068occ5, lessons_of_inheritance/sunbound#w2068occ6 …
+- **golden highlights** ×1 (lines 46): lessons_of_inheritance/sunbound#w3008occ3
+- **Thang's sunburst patterns** ×1 (lines 46): lessons_of_inheritance/sunbound#w17125occ8
+- **Shadow and light** ×1 (lines 48): lessons_of_inheritance/sunbound#w4417
+- **lunar magic** ×1 (lines 48): lessons_of_inheritance/sunbound#w16105occ2
+- **solar power** ×2 (lines 48, 120): lessons_of_inheritance/sunbound#w3083occ16, lessons_of_inheritance/sunbound#w3083occ28
+- **power** ×22 (lines 48, 56, 62, 64, 70, 86, 120, 150, 164, 166, 168, 188, 190, 198, 204, 216, 220, 268, 284, 290, 298, 300): lessons_of_inheritance/sunbound#w2566, lessons_of_inheritance/sunbound#w2566occ2, lessons_of_inheritance/sunbound#w2566occ3, lessons_of_inheritance/sunbound#w2566occ4, lessons_of_inheritance/sunbound#w2566occ5, lessons_of_inheritance/sunbound#w2566occ6 …
+- **individual consciousness** ×1 (lines 48): lessons_of_inheritance/sunbound#w1336
+- **consciousness** ×15 (lines 48, 98, 104, 114, 162, 178, 190, 206, 216, 218, 238, 242, 254, 258, 268): lessons_of_inheritance/sunbound#w30, lessons_of_inheritance/sunbound#w30occ2, lessons_of_inheritance/sunbound#w30occ3, lessons_of_inheritance/sunbound#w30occ4, lessons_of_inheritance/sunbound#w30occ5, lessons_of_inheritance/sunbound#w30occ6 …
+- **stellar intelligence** ×2 (lines 48, 104): lessons_of_inheritance/sunbound#w3071occ3, lessons_of_inheritance/sunbound#w3071occ8
+- **crystallized magma** ×1 (lines 50): lessons_of_inheritance/sunbound#w471occ3
+- **magma** ×7 (lines 50, 56, 68, 152, 160): lessons_of_inheritance/sunbound#w4489, lessons_of_inheritance/sunbound#w4489occ2, lessons_of_inheritance/sunbound#w4489occ3, lessons_of_inheritance/sunbound#w4489occ4, lessons_of_inheritance/sunbound#w4489occ5, lessons_of_inheritance/sunbound#w4489occ6 …
+- **Creatures** ×1 (lines 50) [variant of creatures]: lessons_of_inheritance/sunbound#w18430
+- **pools of liquid fire** ×1 (lines 50): lessons_of_inheritance/sunbound#w232
+- **beings** ×6 (lines 50, 56, 66, 128, 286, 306): lessons_of_inheritance/sunbound#w325, lessons_of_inheritance/sunbound#w325occ2, lessons_of_inheritance/sunbound#w325occ3, lessons_of_inheritance/sunbound#w325occ4, lessons_of_inheritance/sunbound#w325occ5, lessons_of_inheritance/sunbound#w325occ6
+- **form** ×22 (lines 50, 76, 116, 120, 128, 130, 134, 140, 142, 152, 160, 164, 166, 174, 176, 186, 194, 212, 216, 236, 268): lessons_of_inheritance/sunbound#w25, lessons_of_inheritance/sunbound#w25occ2, lessons_of_inheritance/sunbound#w25occ3, lessons_of_inheritance/sunbound#w25occ4, lessons_of_inheritance/sunbound#w25occ5, lessons_of_inheritance/sunbound#w25occ6 …
+- **golems** ×2 (lines 50, 68): lessons_of_inheritance/sunbound#w13881, lessons_of_inheritance/sunbound#w13881occ2
+- **air** ×7 (lines 50, 56, 66, 78, 108, 132, 270): lessons_of_inheritance/sunbound#w1245, lessons_of_inheritance/sunbound#w1245occ2, lessons_of_inheritance/sunbound#w1245occ3, lessons_of_inheritance/sunbound#w1245occ4, lessons_of_inheritance/sunbound#w1245occ5, lessons_of_inheritance/sunbound#w1245occ6 …
+- **serpents** ×1 (lines 50): lessons_of_inheritance/sunbound#w11293
+- **Shadow magic** ×1 (lines 52) [variant of shadow magic]: lessons_of_inheritance/sunbound#w4417occ2
+- **creatures** ×7 (lines 52, 62, 72, 80, 82, 88, 90) [variant of Creatures]: lessons_of_inheritance/sunbound#w1436, lessons_of_inheritance/sunbound#w1436occ2, lessons_of_inheritance/sunbound#w1436occ3, lessons_of_inheritance/sunbound#w1436occ4, lessons_of_inheritance/sunbound#w1436occ5, lessons_of_inheritance/sunbound#w1436occ6 …
+- **Solar Golems** ×1 (lines 54): lessons_of_inheritance/sunbound#w17116
+- **Flame Serpents** ×2 (lines 56, 76) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w5263, lessons_of_inheritance/sunbound#w5263occ3
+- **pools of magma** ×1 (lines 56): lessons_of_inheritance/sunbound#w232occ2
+- **superheated plasma** ×2 (lines 56, 132): lessons_of_inheritance/sunbound#w12771, lessons_of_inheritance/sunbound#w12771occ2
+- **larger shapes** ×1 (lines 56): lessons_of_inheritance/sunbound#w1452
+- **stellar power** ×1 (lines 56): lessons_of_inheritance/sunbound#w3071occ4
+- **Thang's voice** ×2 (lines 58, 198): lessons_of_inheritance/sunbound#w17125occ10, lessons_of_inheritance/sunbound#w17125occ24
+- **phoenix feather** ×7 (lines 60, 66, 76, 132, 140, 150, 208): lessons_of_inheritance/sunbound#w17355occ2, lessons_of_inheritance/sunbound#w17355occ3, lessons_of_inheritance/sunbound#w17355occ4, lessons_of_inheritance/sunbound#w17355occ7, lessons_of_inheritance/sunbound#w17355occ8, lessons_of_inheritance/sunbound#w17355occ9 …
+- **The applicators** ×7 (lines 62, 164, 166, 168, 220, 266, 284): lessons_of_inheritance/sunbound#w10occ15, lessons_of_inheritance/sunbound#w10occ47, lessons_of_inheritance/sunbound#w10occ48, lessons_of_inheritance/sunbound#w10occ51, lessons_of_inheritance/sunbound#w10occ69, lessons_of_inheritance/sunbound#w10occ80 …
+- **applicators** ×10 (lines 62, 110, 164, 166, 168, 196, 220, 266, 284, 288): lessons_of_inheritance/sunbound#w16027, lessons_of_inheritance/sunbound#w16027occ2, lessons_of_inheritance/sunbound#w16027occ3, lessons_of_inheritance/sunbound#w16027occ4, lessons_of_inheritance/sunbound#w16027occ5, lessons_of_inheritance/sunbound#w16027occ6 …
+- **cosmic knowledge** ×2 (lines 62, 168): lessons_of_inheritance/sunbound#w58occ2, lessons_of_inheritance/sunbound#w58occ4
+- **golden fire** ×2 (lines 66, 124): lessons_of_inheritance/sunbound#w3008occ4, lessons_of_inheritance/sunbound#w3008occ5
+- **comet** ×1 (lines 66): lessons_of_inheritance/sunbound#w12265
+- **Solar Golem** ×1 (lines 66) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w17116occ2
+- **plasma armor** ×1 (lines 66): lessons_of_inheritance/sunbound#w10801occ6
+- **platforms** ×1 (lines 68): lessons_of_inheritance/sunbound#w7470
+- **pockets of stable space** ×1 (lines 68): lessons_of_inheritance/sunbound#w551
+- **blades** ×2 (lines 68, 134): lessons_of_inheritance/sunbound#w5734, lessons_of_inheritance/sunbound#w5734occ2
+- **fire armor** ×1 (lines 68): lessons_of_inheritance/sunbound#w3135occ9
+- **Flame Serpent** ×1 (lines 70) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w5263occ2
+- **shadow-blade** ×1 (lines 70): lessons_of_inheritance/sunbound#w799occ11
+- **burning skull** ×1 (lines 70): lessons_of_inheritance/sunbound#w4858occ2
+- **attacks** ×2 (lines 72, 200): lessons_of_inheritance/sunbound#w3610, lessons_of_inheritance/sunbound#w3610occ2
+- **defense** ×1 (lines 72): lessons_of_inheritance/sunbound#w2083
+- **counterattack** ×1 (lines 72): lessons_of_inheritance/sunbound#w9607
+- **movements** ×1 (lines 76): lessons_of_inheritance/sunbound#w477
+- **staff** ×8 (lines 76, 150, 208, 216, 238, 248, 264, 284): lessons_of_inheritance/sunbound#w12596, lessons_of_inheritance/sunbound#w12596occ2, lessons_of_inheritance/sunbound#w12596occ4, lessons_of_inheritance/sunbound#w12596occ5, lessons_of_inheritance/sunbound#w12596occ7, lessons_of_inheritance/sunbound#w12596occ8 …
+- **calling** ×3 (lines 80, 94, 112): lessons_of_inheritance/sunbound#w3447, lessons_of_inheritance/sunbound#w3447occ2, lessons_of_inheritance/sunbound#w3447occ3
+- **the stellar environment** ×3 (lines 80, 150, 288): lessons_of_inheritance/sunbound#w20occ101, lessons_of_inheritance/sunbound#w20occ192, lessons_of_inheritance/sunbound#w20occ339
+- **stellar environment** ×3 (lines 80, 150, 288): lessons_of_inheritance/sunbound#w3071occ6, lessons_of_inheritance/sunbound#w3071occ10, lessons_of_inheritance/sunbound#w3071occ15
+- **tactical patterns** ×1 (lines 82): lessons_of_inheritance/sunbound#w2992occ4
+- **walkways** ×2 (lines 88, 114): lessons_of_inheritance/sunbound#w7154, lessons_of_inheritance/sunbound#w7154occ2
+- **chasms** ×2 (lines 88, 114): lessons_of_inheritance/sunbound#w9695, lessons_of_inheritance/sunbound#w9695occ2
+- **towers** ×1 (lines 88): lessons_of_inheritance/sunbound#w7706
+- **Sun's core** ×1 (lines 88): lessons_of_inheritance/sunbound#w13764occ14
+- **core** ×3 (lines 88, 140, 218): lessons_of_inheritance/sunbound#w104, lessons_of_inheritance/sunbound#w104occ2, lessons_of_inheritance/sunbound#w104occ3
+- **pressures** ×1 (lines 88): lessons_of_inheritance/sunbound#w5858
+- **temperatures** ×1 (lines 88): lessons_of_inheritance/sunbound#w2833
+- **largest structure** ×1 (lines 90): lessons_of_inheritance/sunbound#w1422occ2
+- **fortress-like construction** ×1 (lines 90): lessons_of_inheritance/sunbound#w12526
+- **massive crystal** ×1 (lines 90): lessons_of_inheritance/sunbound#w420
+- **crystal** ×2 (lines 90, 236): lessons_of_inheritance/sunbound#w1113, lessons_of_inheritance/sunbound#w1113occ2
+- **concentrated solar energy** ×2 (lines 90, 116): lessons_of_inheritance/sunbound#w1362, lessons_of_inheritance/sunbound#w1362occ2
+- **defensive creatures** ×1 (lines 90): lessons_of_inheritance/sunbound#w2081
+- **perimeter** ×1 (lines 90): lessons_of_inheritance/sunbound#w3536
+- **crystalline fortress** ×3 (lines 92, 106, 284): lessons_of_inheritance/sunbound#w36occ2, lessons_of_inheritance/sunbound#w36occ3, lessons_of_inheritance/sunbound#w36occ12
+- **fortress** ×10 (lines 92, 94, 98, 106, 110, 142, 148, 234, 284, 286): lessons_of_inheritance/sunbound#w12526occ2, lessons_of_inheritance/sunbound#w12526occ3, lessons_of_inheritance/sunbound#w12526occ4, lessons_of_inheritance/sunbound#w12526occ5, lessons_of_inheritance/sunbound#w12526occ6, lessons_of_inheritance/sunbound#w12526occ7 …
+- **flows of energy** ×2 (lines 92, 166): lessons_of_inheritance/sunbound#w358, lessons_of_inheritance/sunbound#w358occ3
+- **entrance** ×1 (lines 94): lessons_of_inheritance/sunbound#w3573
+- **strongest pull** ×1 (lines 94): lessons_of_inheritance/sunbound#w8107
+- **Moon Kingdom phoenix mage** ×1 (lines 100): lessons_of_inheritance/sunbound#w16116occ4
+- **phoenix mage** ×2 (lines 100, 224) [variant of Phoenix Mage]: lessons_of_inheritance/sunbound#w17355occ6, lessons_of_inheritance/sunbound#w17355occ12
+- **stellar forces** ×3 (lines 100, 204, 224): lessons_of_inheritance/sunbound#w3071occ7, lessons_of_inheritance/sunbound#w3071occ12, lessons_of_inheritance/sunbound#w3071occ13
+- **the cosmic order** ×4 (lines 100, 196, 234, 300): lessons_of_inheritance/sunbound#w20occ126, lessons_of_inheritance/sunbound#w20occ234, lessons_of_inheritance/sunbound#w20occ268, lessons_of_inheritance/sunbound#w20occ360
+- **cosmic order** ×4 (lines 100, 196, 234, 300): lessons_of_inheritance/sunbound#w58occ3, lessons_of_inheritance/sunbound#w58occ9, lessons_of_inheritance/sunbound#w58occ14, lessons_of_inheritance/sunbound#w58occ24
+- **stakes** ×1 (lines 102): lessons_of_inheritance/sunbound#w12050
+- **solar landscape** ×1 (lines 106): lessons_of_inheritance/sunbound#w3083occ24
+- **interior** ×1 (lines 108): lessons_of_inheritance/sunbound#w2062
+- **Corridors** ×1 (lines 108) [variant of corridors]: lessons_of_inheritance/sunbound#w18440
+- **spaces** ×2 (lines 108, 174): lessons_of_inheritance/sunbound#w21, lessons_of_inheritance/sunbound#w21occ2
+- **walls** ×4 (lines 108, 136, 142, 186): lessons_of_inheritance/sunbound#w1114, lessons_of_inheritance/sunbound#w1114occ2, lessons_of_inheritance/sunbound#w1114occ3, lessons_of_inheritance/sunbound#w1114occ4
+- **energy patterns** ×2 (lines 108, 234): lessons_of_inheritance/sunbound#w375occ10, lessons_of_inheritance/sunbound#w375occ26
+- **living organism** ×1 (lines 108): lessons_of_inheritance/sunbound#w470occ5
+- **constructed facility** ×1 (lines 108): lessons_of_inheritance/sunbound#w3699occ2
+- **currents** ×2 (lines 108, 296): lessons_of_inheritance/sunbound#w93, lessons_of_inheritance/sunbound#w93occ2
+- **information** ×4 (lines 108, 190, 196, 216): lessons_of_inheritance/sunbound#w1799, lessons_of_inheritance/sunbound#w1799occ2, lessons_of_inheritance/sunbound#w1799occ3, lessons_of_inheritance/sunbound#w1799occ4
+- **intent** ×1 (lines 108): lessons_of_inheritance/sunbound#w3915
+- **applicator technology** ×1 (lines 110): lessons_of_inheritance/sunbound#w10896
+- **corruption** ×2 (lines 110, 114): lessons_of_inheritance/sunbound#w5265, lessons_of_inheritance/sunbound#w5265occ2
+- **vast spherical chamber** ×1 (lines 114): lessons_of_inheritance/sunbound#w2181
+- **chamber** ×15 (lines 114, 118, 128, 132, 146, 152, 170, 176, 184, 186, 188, 214, 218, 236, 268): lessons_of_inheritance/sunbound#w2662, lessons_of_inheritance/sunbound#w2662occ2, lessons_of_inheritance/sunbound#w2662occ3, lessons_of_inheritance/sunbound#w2662occ4, lessons_of_inheritance/sunbound#w2662occ5, lessons_of_inheritance/sunbound#w2662occ6 …
+- **crystallized plasma formations** ×1 (lines 114): lessons_of_inheritance/sunbound#w471occ6
+- **swirling vortex** ×1 (lines 114): lessons_of_inheritance/sunbound#w6856
+- **humanoid shape** ×1 (lines 114): lessons_of_inheritance/sunbound#w1179
+- **Helion** ×13 (lines 116, 120, 126, 130, 134, 136, 140, 142, 146, 150, 156, 182) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w18441, lessons_of_inheritance/sunbound#w18441occ2, lessons_of_inheritance/sunbound#w18441occ3, lessons_of_inheritance/sunbound#w18441occ4, lessons_of_inheritance/sunbound#w18441occ5, lessons_of_inheritance/sunbound#w18441occ6 …
+- **spear** ×3 (lines 116, 126, 132): lessons_of_inheritance/sunbound#w3616, lessons_of_inheritance/sunbound#w3616occ2, lessons_of_inheritance/sunbound#w3616occ3
+- **weapon** ×2 (lines 116, 202): lessons_of_inheritance/sunbound#w3144, lessons_of_inheritance/sunbound#w3144occ2
+- **stellar storms** ×1 (lines 116): lessons_of_inheritance/sunbound#w3071occ9
+- **Intruders** ×1 (lines 118): lessons_of_inheritance/sunbound#w18442
+- **the crystalline chamber** ×4 (lines 118, 132, 214, 268): lessons_of_inheritance/sunbound#w20occ150, lessons_of_inheritance/sunbound#w20occ171, lessons_of_inheritance/sunbound#w20occ249, lessons_of_inheritance/sunbound#w20occ307
+- **crystalline chamber** ×4 (lines 118, 132, 214, 268): lessons_of_inheritance/sunbound#w36occ4, lessons_of_inheritance/sunbound#w36occ6, lessons_of_inheritance/sunbound#w36occ10, lessons_of_inheritance/sunbound#w36occ11
+- **domain** ×4 (lines 118, 136, 164, 290): lessons_of_inheritance/sunbound#w11884, lessons_of_inheritance/sunbound#w11884occ2, lessons_of_inheritance/sunbound#w11884occ3, lessons_of_inheritance/sunbound#w11884occ4
+- **prisoner** ×7 (lines 118, 144, 160, 164, 178, 188, 220): lessons_of_inheritance/sunbound#w12980, lessons_of_inheritance/sunbound#w12980occ2, lessons_of_inheritance/sunbound#w12980occ3, lessons_of_inheritance/sunbound#w12980occ4, lessons_of_inheritance/sunbound#w12980occ5, lessons_of_inheritance/sunbound#w12980occ6 …
+- **the guardian** ×10 (lines 120, 124, 128, 134, 140, 146, 166, 176): lessons_of_inheritance/sunbound#w20occ155, lessons_of_inheritance/sunbound#w20occ160, lessons_of_inheritance/sunbound#w20occ161, lessons_of_inheritance/sunbound#w20occ165, lessons_of_inheritance/sunbound#w20occ172, lessons_of_inheritance/sunbound#w20occ177 …
+- **guardian's form** ×2 (lines 120, 166): lessons_of_inheritance/sunbound#w9114occ3, lessons_of_inheritance/sunbound#w9114occ14
+- **crystalline formations** ×1 (lines 128): lessons_of_inheritance/sunbound#w36occ5
+- **thermal energy** ×1 (lines 128): lessons_of_inheritance/sunbound#w229
+- **Thang's presence** ×1 (lines 128): lessons_of_inheritance/sunbound#w17125occ18
+- **countering field** ×1 (lines 128): lessons_of_inheritance/sunbound#w4363
+- **solar forces** ×3 (lines 128, 238, 286): lessons_of_inheritance/sunbound#w3083occ30, lessons_of_inheritance/sunbound#w3083occ37, lessons_of_inheritance/sunbound#w3083occ39
+- **ashes** ×1 (lines 130): lessons_of_inheritance/sunbound#w856
+- **nuclear fires** ×2 (lines 132, 212): lessons_of_inheritance/sunbound#w17119occ8, lessons_of_inheritance/sunbound#w17119occ9
+- **golden flecks** ×1 (lines 134): lessons_of_inheritance/sunbound#w3008occ7
+- **fire walls** ×1 (lines 136): lessons_of_inheritance/sunbound#w3135occ15
+- **shadow-light constructs** ×2 (lines 140, 170): lessons_of_inheritance/sunbound#w799occ15, lessons_of_inheritance/sunbound#w799occ18
+- **essence** ×4 (lines 142, 176, 210, 218): lessons_of_inheritance/sunbound#w497, lessons_of_inheritance/sunbound#w497occ2, lessons_of_inheritance/sunbound#w497occ3, lessons_of_inheritance/sunbound#w497occ4
+- **passages** ×2 (lines 142, 148): lessons_of_inheritance/sunbound#w2737, lessons_of_inheritance/sunbound#w2737occ2
+- **crystalline walls** ×2 (lines 142, 186): lessons_of_inheritance/sunbound#w36occ7, lessons_of_inheritance/sunbound#w36occ9
+- **words** ×4 (lines 144, 162, 180, 204): lessons_of_inheritance/sunbound#w1130, lessons_of_inheritance/sunbound#w1130occ2, lessons_of_inheritance/sunbound#w1130occ3, lessons_of_inheritance/sunbound#w1130occ4
+- **energy flows** ×1 (lines 146): lessons_of_inheritance/sunbound#w375occ20
+- **lava channels** ×2 (lines 152, 176): lessons_of_inheritance/sunbound#w4590, lessons_of_inheritance/sunbound#w4590occ3
+- **crystalline bridges** ×1 (lines 152): lessons_of_inheritance/sunbound#w36occ8
+- **languages** ×1 (lines 152): lessons_of_inheritance/sunbound#w6056
+- **Ignis** ×7 (lines 152, 154, 160, 164, 170, 176, 178) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w18444, lessons_of_inheritance/sunbound#w18444occ2, lessons_of_inheritance/sunbound#w18444occ3, lessons_of_inheritance/sunbound#w18444occ4, lessons_of_inheritance/sunbound#w18444occ5, lessons_of_inheritance/sunbound#w18444occ6 …
+- **phoenix child** ×1 (lines 154): lessons_of_inheritance/sunbound#w17355occ10
+- **nest** ×1 (lines 154): lessons_of_inheritance/sunbound#w11449
+- **shadow-light magic** ×1 (lines 156): lessons_of_inheritance/sunbound#w799occ17
+- **tactical instincts** ×1 (lines 158): lessons_of_inheritance/sunbound#w2992occ5
+- **awakening consciousness** ×1 (lines 162): lessons_of_inheritance/sunbound#w6039occ6
+- **the legendary figure** ×2 (lines 168, 268) [variant of The legendary figure]: lessons_of_inheritance/sunbound#w20occ207, lessons_of_inheritance/sunbound#w20occ310
+- **molten stone** ×1 (lines 170): lessons_of_inheritance/sunbound#w1681
+- **heat traps** ×1 (lines 170): lessons_of_inheritance/sunbound#w536occ5
+- **barriers** ×2 (lines 170, 266): lessons_of_inheritance/sunbound#w3608, lessons_of_inheritance/sunbound#w3608occ2
+- **cosmic shadow** ×8 (lines 174, 176, 190, 216, 272, 286, 300, 308): lessons_of_inheritance/sunbound#w58occ5, lessons_of_inheritance/sunbound#w58occ6, lessons_of_inheritance/sunbound#w58occ8, lessons_of_inheritance/sunbound#w58occ11, lessons_of_inheritance/sunbound#w58occ19, lessons_of_inheritance/sunbound#w58occ20 …
+- **photons** ×1 (lines 174): lessons_of_inheritance/sunbound#w16508
+- **quantum fluctuations** ×1 (lines 174): lessons_of_inheritance/sunbound#w150
+- **stellar fire** ×2 (lines 174, 308): lessons_of_inheritance/sunbound#w3071occ11, lessons_of_inheritance/sunbound#w3071occ17
+- **magma form** ×1 (lines 176): lessons_of_inheritance/sunbound#w4489occ8
+- **cosmic shadow magic** ×2 (lines 180, 228): lessons_of_inheritance/sunbound#w58occ7, lessons_of_inheritance/sunbound#w58occ13
+- **protective cocoon** ×1 (lines 180): lessons_of_inheritance/sunbound#w6053occ3
+- **cocoon** ×8 (lines 180, 236, 238, 248, 254, 260, 264, 268): lessons_of_inheritance/sunbound#w1164, lessons_of_inheritance/sunbound#w1164occ2, lessons_of_inheritance/sunbound#w1164occ3, lessons_of_inheritance/sunbound#w1164occ4, lessons_of_inheritance/sunbound#w1164occ5, lessons_of_inheritance/sunbound#w1164occ6 …
+- **spherical space** ×1 (lines 184): lessons_of_inheritance/sunbound#w15668occ2
+- **gravitational field** ×1 (lines 184): lessons_of_inheritance/sunbound#w4124
+- **mass** ×1 (lines 184): lessons_of_inheritance/sunbound#w2496
+- **Blaze** ×7 (lines 186, 190, 194, 206, 210, 216, 218) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w18448, lessons_of_inheritance/sunbound#w18448occ2, lessons_of_inheritance/sunbound#w18448occ3, lessons_of_inheritance/sunbound#w18448occ4, lessons_of_inheritance/sunbound#w18448occ5, lessons_of_inheritance/sunbound#w18448occ6 …
+- **flame entities** ×1 (lines 186): lessons_of_inheritance/sunbound#w5258occ3
+- **secrets of the stars** ×1 (lines 194): lessons_of_inheritance/sunbound#w4027
+- **pathways between worlds** ×1 (lines 194): lessons_of_inheritance/sunbound#w122
+- **key to unmaking creation itself** ×1 (lines 194): lessons_of_inheritance/sunbound#w2604
+- **The legendary figure** ×2 (lines 196, 302) [variant of the legendary figure]: lessons_of_inheritance/sunbound#w10occ63, lessons_of_inheritance/sunbound#w10occ91
+- **staff of Swami'Pai** ×2 (lines 198, 218): lessons_of_inheritance/sunbound#w12596occ3, lessons_of_inheritance/sunbound#w12596occ6
+- **Guardian of the Sun** ×1 (lines 210): lessons_of_inheritance/sunbound#w9134
+- **Phoenix Mage** ×1 (lines 214) [capitalised mid-sentence, variant of phoenix mage]: lessons_of_inheritance/sunbound#w17348
+- **Solar Throne** ×3 (lines 214, 274, 300) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w17116occ3, lessons_of_inheritance/sunbound#w17116occ4, lessons_of_inheritance/sunbound#w17116occ5
+- **The Sun** ×3 (lines 232, 246, 310) [variant of the Sun]: lessons_of_inheritance/sunbound#w10occ73, lessons_of_inheritance/sunbound#w10occ76, lessons_of_inheritance/sunbound#w10occ94
+- **sphere** ×1 (lines 236): lessons_of_inheritance/sunbound#w8647
+- **golden energy** ×2 (lines 236, 264): lessons_of_inheritance/sunbound#w3008occ8, lessons_of_inheritance/sunbound#w3008occ9
+- **stellar heartbeat** ×1 (lines 236): lessons_of_inheritance/sunbound#w3071occ14
+- **the cosmic forces** ×3 (lines 236, 260, 290): lessons_of_inheritance/sunbound#w20occ270, lessons_of_inheritance/sunbound#w20occ296, lessons_of_inheritance/sunbound#w20occ344
+- **the cocoon** ×5 (lines 238, 248, 254, 260, 264): lessons_of_inheritance/sunbound#w20occ271, lessons_of_inheritance/sunbound#w20occ283, lessons_of_inheritance/sunbound#w20occ290, lessons_of_inheritance/sunbound#w20occ298, lessons_of_inheritance/sunbound#w20occ303
+- **Mr. GPT** ×3 (lines 240, 280, 298) [capitalised mid-sentence]: lessons_of_inheritance/sunbound#w17108, lessons_of_inheritance/sunbound#w17108occ2, lessons_of_inheritance/sunbound#w17108occ3
+- **burden** ×2 (lines 246, 250): lessons_of_inheritance/sunbound#w4861, lessons_of_inheritance/sunbound#w4861occ2
+- **ethereal magic** ×4 (lines 252, 256, 258, 270): lessons_of_inheritance/sunbound#w191, lessons_of_inheritance/sunbound#w191occ2, lessons_of_inheritance/sunbound#w191occ3, lessons_of_inheritance/sunbound#w191occ5
+- **Earth** ×3 (lines 260, 280, 292) [capitalised mid-sentence, also a Codex name: location Earth]: lessons_of_inheritance/sunbound#w116, lessons_of_inheritance/sunbound#w116occ3, lessons_of_inheritance/sunbound#w116occ4
+- **the secret hideout** ×1 (lines 262): lessons_of_inheritance/sunbound#w20occ299
+- **the cottage** ×1 (lines 262): lessons_of_inheritance/sunbound#w20occ301
+- **Thang's staff of Swami'Pai** ×1 (lines 264): lessons_of_inheritance/sunbound#w17125occ35
+- **the Sun's heart** ×1 (lines 264) [variant of The Sun's heart]: lessons_of_inheritance/sunbound#w20occ305
+- **Earth's surface** ×1 (lines 264): lessons_of_inheritance/sunbound#w116occ2
+- **the cocoon's structure** ×1 (lines 268): lessons_of_inheritance/sunbound#w20occ308
+- **cosmic awareness** ×1 (lines 268): lessons_of_inheritance/sunbound#w58occ18
+- **the gateway** ×2 (lines 272, 282): lessons_of_inheritance/sunbound#w20occ316, lessons_of_inheritance/sunbound#w20occ330
+- **the damaged figure** ×1 (lines 274): lessons_of_inheritance/sunbound#w20occ317
+- **the awakened Guardian of the Solar Throne** ×1 (lines 274): lessons_of_inheritance/sunbound#w20occ319
+- **the journey between realms** ×1 (lines 276): lessons_of_inheritance/sunbound#w20occ322
+- **the ethereal gateway** ×1 (lines 280): lessons_of_inheritance/sunbound#w20occ326
+- **the dimensional pathway** ×1 (lines 280): lessons_of_inheritance/sunbound#w20occ328
+- **their waiting vessel** ×1 (lines 284): lessons_of_inheritance/sunbound#w48occ36
+- **the crystalline surface** ×1 (lines 288): lessons_of_inheritance/sunbound#w20occ336
+- **the currents of possibility** ×1 (lines 296): lessons_of_inheritance/sunbound#w20occ350
+- **the Anunnaki** ×1 (lines 298) [also a Codex name: faction Anunnaki]: lessons_of_inheritance/sunbound#w20occ354
+- **the ancient tyrannies** ×1 (lines 300): lessons_of_inheritance/sunbound#w20occ362
+- **The Sun's heart** ×1 (lines 302) [variant of the Sun's heart]: lessons_of_inheritance/sunbound#w10occ90
+
+## Not found in the cited line (kept for review)
+
+- L24: skin
+- L26: sunburst patterns
+- L26: skin
+- L36: crystallized surface
+- L48: solar environment
+- L64: Thang's voice
+- L84: a trap
+- L98: stellar environment
+- L104: solar landscape
+- L104: crystalline fortress
+- L108: consciousness
+- L114: Sun's consciousness
+- L118: solar flares
+- L118: stellar storms
+- L122: the guardian
+- L126: solar energy
+- L130: the guardian
+- L168: cosmic power
+- L200: weapon
+- L206: solar energy
+- L212: solar energy
+- L224: solar forces
+- L226: cosmic shadow magic
+- L230: cosmic forces
+- L242: ethereal magic
+- L254: ethereal magic
+- L262: Earth's surface
+- L270: the ethereal gateway
+- L272: Thang's cosmic shadow
+- L284: Thang's staff of Swami'Pai
+- L286: the crystalline fortress
+- L286: their vessel
+- L292: the cosmic heritage
+- L294: their vessel
+- L314: the journey home
+- L314: fire
+- L314: shadow

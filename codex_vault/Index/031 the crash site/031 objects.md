@@ -1,0 +1,607 @@
+---
+chapter_number: '031'
+chapter: the_ragnarok/the_crash_site
+index_kind: objects
+source: book_06_the_ragnarok/031_the_crash_site.md
+source_sha256: 238e819c00c89d71442c45b1d7e3444d92e981093d575f36dd0de5f1f02cde78
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/the_crash_site
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **three millennia** ×2 (lines 6, 167): the_ragnarok/the_crash_site#w696, the_ragnarok/the_crash_site#w696occ5
+- **Zephyr** ×88 (lines 6, 10, 16, 18, 20, 24, 28, 32, 34, 44, 48, 52, 54, 56, 58, 60, 66, 72, 76, 80, 90, 92, 98, 135, 139, 141, 145, 147, 151, 157, 159, 167, 177, 183, 189, 193, 201, 207, 213, 223, 225, 227, 237, 241, 245, 251, 255, 257, 263, 265, 269, 271, 279, 283, 295, 301, 305, 313, 321, 325, 331, 335, 337, 341, 347, 349, 355, 363, 367, 373, 381, 387, 391, 397, 401, 403, 411, 413, 421, 433, 437, 451, 457, 459) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w5480, the_ragnarok/the_crash_site#w5480occ2, the_ragnarok/the_crash_site#w5480occ3, the_ragnarok/the_crash_site#w5480occ4, the_ragnarok/the_crash_site#w5480occ5, the_ragnarok/the_crash_site#w5480occ6 …
+- **Sage** ×7 (lines 6, 20, 26, 58, 74, 401, 413) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w5627, the_ragnarok/the_crash_site#w5627occ2, the_ragnarok/the_crash_site#w5627occ3, the_ragnarok/the_crash_site#w5627occ4, the_ragnarok/the_crash_site#w5627occ5, the_ragnarok/the_crash_site#w5627occ6 …
+- **Torn** ×16 (lines 8, 12, 20, 26, 28, 34, 42, 44, 48, 56, 78, 88, 96, 106, 122) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w10580, the_ragnarok/the_crash_site#w10580occ2, the_ragnarok/the_crash_site#w10580occ3, the_ragnarok/the_crash_site#w10580occ4, the_ragnarok/the_crash_site#w10580occ5, the_ragnarok/the_crash_site#w10580occ6 …
+- **reality** ×4 (lines 10, 22, 221, 361): the_ragnarok/the_crash_site#w62, the_ragnarok/the_crash_site#w62occ2, the_ragnarok/the_crash_site#w62occ3, the_ragnarok/the_crash_site#w62occ4
+- **Anunnaki** ×9 (lines 12, 38, 137, 203, 255, 383, 385, 391, 395) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: the_ragnarok/the_crash_site#w2976, the_ragnarok/the_crash_site#w2976occ2, the_ragnarok/the_crash_site#w2976occ3, the_ragnarok/the_crash_site#w2976occ4, the_ragnarok/the_crash_site#w2976occ5, the_ragnarok/the_crash_site#w2976occ6 …
+- **hands** ×7 (lines 12, 141, 199, 263, 361, 389): the_ragnarok/the_crash_site#w570, the_ragnarok/the_crash_site#w570occ2, the_ragnarok/the_crash_site#w570occ3, the_ragnarok/the_crash_site#w570occ4, the_ragnarok/the_crash_site#w570occ5, the_ragnarok/the_crash_site#w570occ6 …
+- **time** ×9 (lines 14, 22, 161, 201, 237, 277, 321, 421, 433): the_ragnarok/the_crash_site#w328, the_ragnarok/the_crash_site#w328occ2, the_ragnarok/the_crash_site#w328occ3, the_ragnarok/the_crash_site#w328occ4, the_ragnarok/the_crash_site#w328occ5, the_ragnarok/the_crash_site#w328occ6 …
+- **something** ×13 (lines 16, 68, 102, 241, 251, 253, 325, 335, 341, 453, 459, 461): the_ragnarok/the_crash_site#w128, the_ragnarok/the_crash_site#w128occ2, the_ragnarok/the_crash_site#w128occ3, the_ragnarok/the_crash_site#w128occ4, the_ragnarok/the_crash_site#w128occ5, the_ragnarok/the_crash_site#w128occ6 …
+- **resonance** ×3 (lines 16, 281, 451): the_ragnarok/the_crash_site#w496, the_ragnarok/the_crash_site#w496occ2, the_ragnarok/the_crash_site#w496occ3
+- **you** ×29 (lines 20, 70, 74, 118, 120, 155, 205, 207, 217, 243, 265, 303, 311, 323, 339, 341, 345, 381, 405, 411, 421, 459): the_ragnarok/the_crash_site#w1279, the_ragnarok/the_crash_site#w1279occ2, the_ragnarok/the_crash_site#w1279occ3, the_ragnarok/the_crash_site#w1279occ4, the_ragnarok/the_crash_site#w1279occ5, the_ragnarok/the_crash_site#w1279occ6 …
+- **physics** ×4 (lines 22, 145, 167, 331): the_ragnarok/the_crash_site#w2997, the_ragnarok/the_crash_site#w2997occ2, the_ragnarok/the_crash_site#w2997occ3, the_ragnarok/the_crash_site#w2997occ4
+- **senses** ×5 (lines 24, 127, 241, 253, 451): the_ragnarok/the_crash_site#w7871, the_ragnarok/the_crash_site#w7871occ2, the_ragnarok/the_crash_site#w7871occ3, the_ragnarok/the_crash_site#w7871occ4, the_ragnarok/the_crash_site#w7871occ5
+- **will** ×7 (lines 32, 74, 309, 323, 395, 435, 453): the_ragnarok/the_crash_site#w872, the_ragnarok/the_crash_site#w872occ2, the_ragnarok/the_crash_site#w872occ5, the_ragnarok/the_crash_site#w872occ6, the_ragnarok/the_crash_site#w872occ7, the_ragnarok/the_crash_site#w872occ8 …
+- **space** ×3 (lines 34, 235, 381): the_ragnarok/the_crash_site#w190, the_ragnarok/the_crash_site#w190occ2, the_ragnarok/the_crash_site#w190occ3
+- **consciousness** ×2 (lines 34, 453): the_ragnarok/the_crash_site#w30, the_ragnarok/the_crash_site#w30occ2
+- **once** ×6 (lines 42, 76, 137, 453, 461): the_ragnarok/the_crash_site#w351, the_ragnarok/the_crash_site#w351occ2, the_ragnarok/the_crash_site#w351occ3, the_ragnarok/the_crash_site#w351occ4, the_ragnarok/the_crash_site#w351occ5, the_ragnarok/the_crash_site#w351occ6
+- **amber** ×2 (lines 44, 439): the_ragnarok/the_crash_site#w7781, the_ragnarok/the_crash_site#w7781occ2
+- **old friend** ×3 (lines 48, 80, 112): the_ragnarok/the_crash_site#w2286occ2, the_ragnarok/the_crash_site#w2286occ3, the_ragnarok/the_crash_site#w2286occ4
+- **figures** ×3 (lines 50, 301, 391): the_ragnarok/the_crash_site#w6892, the_ragnarok/the_crash_site#w6892occ2, the_ragnarok/the_crash_site#w6892occ3
+- **the Brajor** ×3 (lines 52, 76, 80): the_ragnarok/the_crash_site#w20occ41, the_ragnarok/the_crash_site#w20occ59, the_ragnarok/the_crash_site#w20occ63
+- **Lyra** ×3 (lines 54, 68, 76) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w10622, the_ragnarok/the_crash_site#w10622occ3, the_ragnarok/the_crash_site#w10622occ5
+- **Recognition** ×2 (lines 56, 399): the_ragnarok/the_crash_site#w2179, the_ragnarok/the_crash_site#w2179occ2
+- **power** ×5 (lines 56, 351, 373, 455): the_ragnarok/the_crash_site#w2566, the_ragnarok/the_crash_site#w2566occ2, the_ragnarok/the_crash_site#w2566occ4, the_ragnarok/the_crash_site#w2566occ5, the_ragnarok/the_crash_site#w2566occ6
+- **Lyra's expression** ×1 (lines 62): the_ragnarok/the_crash_site#w10622occ2
+- **The scaled ones** ×1 (lines 62): the_ragnarok/the_crash_site#w10occ15
+- **Their scouts** ×1 (lines 62): the_ragnarok/the_crash_site#w293
+- **our waters** ×1 (lines 62): the_ragnarok/the_crash_site#w315occ2
+- **the impact site** ×1 (lines 62): the_ragnarok/the_crash_site#w20occ49
+- **impact** ×4 (lines 62, 131, 177, 273): the_ragnarok/the_crash_site#w534, the_ragnarok/the_crash_site#w534occ3, the_ragnarok/the_crash_site#w534occ4, the_ragnarok/the_crash_site#w534occ5
+- **The Federation's ships** ×1 (lines 62): the_ragnarok/the_crash_site#w10occ16
+- **vultures** ×1 (lines 62): the_ragnarok/the_crash_site#w10627
+- **death** ×5 (lines 62, 139, 159, 255, 459): the_ragnarok/the_crash_site#w2988, the_ragnarok/the_crash_site#w2988occ2, the_ragnarok/the_crash_site#w2988occ3, the_ragnarok/the_crash_site#w2988occ4, the_ragnarok/the_crash_site#w2988occ5
+- **It wasn't a question.** ×1 (lines 64): the_ragnarok/the_crash_site#w291occ2
+- **If help is possible** ×1 (lines 66): the_ragnarok/the_crash_site#w4107
+- **For a long moment** ×2 (lines 68, 427): the_ragnarok/the_crash_site#w572occ2, the_ragnarok/the_crash_site#w572occ3
+- **her ancient eyes** ×1 (lines 68): the_ragnarok/the_crash_site#w109occ5
+- **his face** ×2 (lines 68, 181): the_ragnarok/the_crash_site#w136occ13, the_ragnarok/the_crash_site#w136occ31
+- **Finally** ×2 (lines 68, 114): the_ragnarok/the_crash_site#w7349, the_ragnarok/the_crash_site#w7349occ2
+- **aided us** ×1 (lines 70): the_ragnarok/the_crash_site#w10629
+- **during the Third Cleansing** ×1 (lines 70): the_ragnarok/the_crash_site#w533
+- **the deep-spawn** ×1 (lines 70): the_ragnarok/the_crash_site#w20occ51
+- **rose from the abyss** ×1 (lines 70): the_ragnarok/the_crash_site#w422occ2
+- **We offer safe passage** ×1 (lines 70): the_ragnarok/the_crash_site#w354occ5
+- **perhaps more** ×1 (lines 70): the_ragnarok/the_crash_site#w839occ2
+- **should you need it** ×1 (lines 70): the_ragnarok/the_crash_site#w818
+- **Your friendship** ×1 (lines 72): the_ragnarok/the_crash_site#w3882
+- **is gift enough** ×1 (lines 72): the_ragnarok/the_crash_site#w237occ4
+- **Though** ×1 (lines 72): the_ragnarok/the_crash_site#w3044
+- **your scouts** ×1 (lines 72): the_ragnarok/the_crash_site#w3890occ3
+- **hear of anything unusual** ×1 (lines 72): the_ragnarok/the_crash_site#w4752
+- **at the crash site** ×1 (lines 72): the_ragnarok/the_crash_site#w220occ3
+- **the crash** ×10 (lines 72, 110, 122, 167, 277, 281, 283, 367, 447, 467): the_ragnarok/the_crash_site#w20occ53, the_ragnarok/the_crash_site#w20occ87, the_ragnarok/the_crash_site#w20occ92, the_ragnarok/the_crash_site#w20occ123, the_ragnarok/the_crash_site#w20occ187, the_ragnarok/the_crash_site#w20occ193 …
+- **survivors in need** ×1 (lines 72): the_ragnarok/the_crash_site#w903
+- **conflicts arising** ×1 (lines 72): the_ragnarok/the_crash_site#w2637
+- **word sent to the Southern Wastes** ×1 (lines 72): the_ragnarok/the_crash_site#w2569
+- **It will be done** ×1 (lines 74): the_ragnarok/the_crash_site#w291occ3
+- **Lyra gestured** ×1 (lines 74): the_ragnarok/the_crash_site#w10622occ4
+- **the semi-circle of Brajor** ×1 (lines 74): the_ragnarok/the_crash_site#w20occ55
+- **parted** ×1 (lines 74): the_ragnarok/the_crash_site#w10633
+- **creating a clear path** ×1 (lines 74): the_ragnarok/the_crash_site#w588
+- **May the currents guide you** ×1 (lines 74): the_ragnarok/the_crash_site#w919
+- **may whatever you find be worth the finding** ×1 (lines 74): the_ragnarok/the_crash_site#w915
+- **They crossed the remaining water** ×1 (lines 76): the_ragnarok/the_crash_site#w257occ5
+- **in peace** ×1 (lines 76): the_ragnarok/the_crash_site#w19occ12
+- **watching** ×1 (lines 76): the_ragnarok/the_crash_site#w1453
+- **until they reached the far shore** ×1 (lines 76): the_ragnarok/the_crash_site#w1098
+- **glanced back** ×1 (lines 76): the_ragnarok/the_crash_site#w8110
+- **to see Lyra** ×1 (lines 76): the_ragnarok/the_crash_site#w71occ15
+- **still standing in the shallows** ×1 (lines 76): the_ragnarok/the_crash_site#w428
+- **her form** ×1 (lines 76): the_ragnarok/the_crash_site#w109occ6
+- **already beginning to merge back into the water itself** ×1 (lines 76): the_ragnarok/the_crash_site#w858
+- **Good people** ×1 (lines 78): the_ragnarok/the_crash_site#w7814
+- **observed** ×1 (lines 78): the_ragnarok/the_crash_site#w108
+- **The best often are** ×1 (lines 80): the_ragnarok/the_crash_site#w10occ18
+- **agreed** ×2 (lines 80, 98): the_ragnarok/the_crash_site#w921, the_ragnarok/the_crash_site#w921occ2
+- **Remember them** ×1 (lines 80): the_ragnarok/the_crash_site#w7588
+- **The coming days** ×1 (lines 80): the_ragnarok/the_crash_site#w10occ19
+- **will need allies** ×1 (lines 80): the_ragnarok/the_crash_site#w872occ3
+- **remember their debts** ×1 (lines 80): the_ragnarok/the_crash_site#w819
+- **as clearly as their grievances** ×1 (lines 80): the_ragnarok/the_crash_site#w52occ10
+- **Beyond the Cerulean Waters** ×1 (lines 82): the_ragnarok/the_crash_site#w6790
+- **lay the Southern Wastes** ×1 (lines 82): the_ragnarok/the_crash_site#w1355
+- **a name that did the region a grave disservice** ×1 (lines 82): the_ragnarok/the_crash_site#w27occ21
+- **Yes** ×2 (lines 82, 425): the_ragnarok/the_crash_site#w492, the_ragnarok/the_crash_site#w492occ2
+- **it was desert** ×1 (lines 82): the_ragnarok/the_crash_site#w281occ6
+- **but it was far from wasted** ×1 (lines 82): the_ragnarok/the_crash_site#w55occ8
+- **Life** ×2 (lines 82, 133): the_ragnarok/the_crash_site#w236, the_ragnarok/the_crash_site#w236occ2
+- **thrived here** ×1 (lines 82): the_ragnarok/the_crash_site#w8799
+- **for those who knew where to look** ×1 (lines 82): the_ragnarok/the_crash_site#w324occ10
+- **hardy scrub brush** ×1 (lines 82): the_ragnarok/the_crash_site#w10635
+- **that could survive months without rain** ×1 (lines 82): the_ragnarok/the_crash_site#w60occ17
+- **insects** ×1 (lines 82): the_ragnarok/the_crash_site#w8588
+- **that had evolved a thousand ingenious ways** ×1 (lines 82): the_ragnarok/the_crash_site#w60occ18
+- **to conserve water** ×1 (lines 82): the_ragnarok/the_crash_site#w71occ18
+- **and predators** ×1 (lines 82): the_ragnarok/the_crash_site#w24occ20
+- **perfectly adapted** ×1 (lines 82): the_ragnarok/the_crash_site#w1905
+- **to hunt in the merciless heat** ×1 (lines 82): the_ragnarok/the_crash_site#w71occ19
+- **Including** ×1 (lines 84): the_ragnarok/the_crash_site#w10639
+- **the Dregons** ×2 (lines 84, 88): the_ragnarok/the_crash_site#w20occ68, the_ragnarok/the_crash_site#w20occ73
+- **They encountered** ×1 (lines 86): the_ragnarok/the_crash_site#w257occ6
+- **the first pack** ×1 (lines 86): the_ragnarok/the_crash_site#w20occ69
+- **three hours into the Wastes** ×1 (lines 86): the_ragnarok/the_crash_site#w696occ2
+- **as the sun reached its apex** ×1 (lines 86): the_ragnarok/the_crash_site#w52occ12
+- **and turned the sand into a griddle** ×1 (lines 86): the_ragnarok/the_crash_site#w24occ21
+- **sand** ×6 (lines 86, 88, 92, 98, 277, 447): the_ragnarok/the_crash_site#w1312, the_ragnarok/the_crash_site#w1312occ2, the_ragnarok/the_crash_site#w1312occ3, the_ragnarok/the_crash_site#w1312occ4, the_ragnarok/the_crash_site#w1312occ5, the_ragnarok/the_crash_site#w1312occ6
+- **that would have been unbearable for anyone less resilient** ×1 (lines 86): the_ragnarok/the_crash_site#w60occ19
+- **Six of them** ×1 (lines 86): the_ragnarok/the_crash_site#w6475
+- **lean and mean** ×1 (lines 86): the_ragnarok/the_crash_site#w10642
+- **with vestigial wing-structures** ×1 (lines 86): the_ragnarok/the_crash_site#w88occ8
+- **structures** ×2 (lines 86, 241): the_ragnarok/the_crash_site#w779, the_ragnarok/the_crash_site#w779occ2
+- **that spoke of an evolutionary path toward flight** ×1 (lines 86): the_ragnarok/the_crash_site#w60occ20
+- **that had never quite succeeded** ×1 (lines 86): the_ragnarok/the_crash_site#w60occ21
+- **Territorial** ×1 (lines 88): the_ragnarok/the_crash_site#w10643
+- **observed unnecessarily** ×1 (lines 88): the_ragnarok/the_crash_site#w108occ2
+- **as the Dregons** ×1 (lines 88): the_ragnarok/the_crash_site#w52occ13
+- **began their threat display** ×1 (lines 88): the_ragnarok/the_crash_site#w577occ2
+- **spreading those useless wings** ×1 (lines 88): the_ragnarok/the_crash_site#w2926
+- **hissing to reveal rows of needle-sharp teeth** ×1 (lines 88): the_ragnarok/the_crash_site#w10645
+- **stamping clawed feet in the sand** ×1 (lines 88): the_ragnarok/the_crash_site#w10647
+- **And stupid** ×1 (lines 90): the_ragnarok/the_crash_site#w658occ4
+- **added** ×1 (lines 90): the_ragnarok/the_crash_site#w317
+- **as the lead Dregon** ×1 (lines 90): the_ragnarok/the_crash_site#w52occ14
+- **lunged** ×1 (lines 90): the_ragnarok/the_crash_site#w4689
+- **What followed was less a fight than an educational demonstration** ×1 (lines 92): the_ragnarok/the_crash_site#w411occ2
+- **in why attacking ancient cosmic beings** ×1 (lines 92): the_ragnarok/the_crash_site#w19occ16
+- **and their giant companions** ×1 (lines 92): the_ragnarok/the_crash_site#w24occ23
+- **companions** ×7 (lines 92, 307, 315, 329, 341, 343, 387): the_ragnarok/the_crash_site#w3461, the_ragnarok/the_crash_site#w3461occ2, the_ragnarok/the_crash_site#w3461occ3, the_ragnarok/the_crash_site#w3461occ4, the_ragnarok/the_crash_site#w3461occ5, the_ragnarok/the_crash_site#w3461occ6 …
+- **was inadvisable** ×1 (lines 92): the_ragnarok/the_crash_site#w69occ13
+- **didn't even use magic** ×1 (lines 92): the_ragnarok/the_crash_site#w695occ5
+- **magic** ×8 (lines 92, 151, 161, 193, 355, 363, 409) [variant of Magic]: the_ragnarok/the_crash_site#w288, the_ragnarok/the_crash_site#w288occ2, the_ragnarok/the_crash_site#w288occ3, the_ragnarok/the_crash_site#w288occ4, the_ragnarok/the_crash_site#w288occ5, the_ragnarok/the_crash_site#w288occ6 …
+- **a simple redirection of momentum** ×1 (lines 92): the_ragnarok/the_crash_site#w27occ26
+- **sent the lead Dregon** ×1 (lines 92): the_ragnarok/the_crash_site#w1778occ2
+- **tumbling past him into the sand** ×1 (lines 92): the_ragnarok/the_crash_site#w9594
+- **Torn's contribution** ×1 (lines 92): the_ragnarok/the_crash_site#w10580occ14
+- **was more direct** ×1 (lines 92): the_ragnarok/the_crash_site#w69occ14
+- **one massive backhand** ×1 (lines 92): the_ragnarok/the_crash_site#w556occ2
+- **that sent a Dregon** ×1 (lines 92): the_ragnarok/the_crash_site#w60occ22
+- **The pack retreated** ×1 (lines 94): the_ragnarok/the_crash_site#w10occ20
+- **hissing and snarling** ×1 (lines 94): the_ragnarok/the_crash_site#w10645occ2
+- **pride wounded but survival instinct intact** ×1 (lines 94): the_ragnarok/the_crash_site#w2891
+- **Buttholes** ×1 (lines 96): the_ragnarok/the_crash_site#w10654
+- **summarized succinctly** ×1 (lines 96): the_ragnarok/the_crash_site#w650
+- **Always have been** ×1 (lines 98): the_ragnarok/the_crash_site#w5844
+- **Though I suppose we're trespassing in their hunting grounds** ×1 (lines 98): the_ragnarok/the_crash_site#w3044occ2
+- **From their perspective** ×1 (lines 98): the_ragnarok/the_crash_site#w6812
+- **we're the buttholes** ×1 (lines 98): the_ragnarok/the_crash_site#w309occ6
+- **Philosophy later** ×1 (lines 100): the_ragnarok/the_crash_site#w10661
+- **Walking now** ×1 (lines 100): the_ragnarok/the_crash_site#w10567
+- **They pushed deeper into the Wastes** ×1 (lines 102): the_ragnarok/the_crash_site#w257occ7
+- **the crash site** ×2 (lines 102, 439) [variant of The crash site]: the_ragnarok/the_crash_site#w20occ80, the_ragnarok/the_crash_site#w20occ269
+- **drawing closer with each mile** ×1 (lines 102): the_ragnarok/the_crash_site#w1012
+- **By late afternoon** ×1 (lines 102): the_ragnarok/the_crash_site#w1668occ2
+- **they could see it** ×1 (lines 102): the_ragnarok/the_crash_site#w139occ8
+- **a scar across the landscape** ×1 (lines 102): the_ragnarok/the_crash_site#w27occ28
+- **a canyon of torn earth and burning metal** ×1 (lines 102): the_ragnarok/the_crash_site#w27occ29
+- **metal** ×4 (lines 102, 137, 159, 273): the_ragnarok/the_crash_site#w6899, the_ragnarok/the_crash_site#w6899occ2, the_ragnarok/the_crash_site#w6899occ3, the_ragnarok/the_crash_site#w6899occ4
+- **that stretched for miles** ×1 (lines 102): the_ragnarok/the_crash_site#w60occ23
+- **The ship** ×5 (lines 102, 177, 189, 213, 223) [variant of the ship]: the_ragnarok/the_crash_site#w10occ21, the_ragnarok/the_crash_site#w10occ35, the_ragnarok/the_crash_site#w10occ42, the_ragnarok/the_crash_site#w10occ46, the_ragnarok/the_crash_site#w10occ47
+- **and "ship" seemed inadequate for something the size of a small city** ×1 (lines 102): the_ragnarok/the_crash_site#w24occ26
+- **had hit at an angle** ×1 (lines 102): the_ragnarok/the_crash_site#w98occ12
+- **carving through desert and stone** ×1 (lines 102): the_ragnarok/the_crash_site#w2757
+- **before finally embedding itself into the foothills of the northern mountains** ×1 (lines 102): the_ragnarok/the_crash_site#w326occ3
+- **And from those mountains** ×1 (lines 104): the_ragnarok/the_crash_site#w658occ5
+- **Torn saw his distant kin** ×1 (lines 104): the_ragnarok/the_crash_site#w10580occ16
+- **Mountain Giants** ×1 (lines 106): the_ragnarok/the_crash_site#w2439
+- **he breathed** ×2 (lines 106, 155): the_ragnarok/the_crash_site#w161occ7, the_ragnarok/the_crash_site#w161occ10
+- **stopping in his tracks** ×1 (lines 106): the_ragnarok/the_crash_site#w1872
+- **Even at this distance** ×1 (lines 106): the_ragnarok/the_crash_site#w843
+- **they were visible** ×1 (lines 106): the_ragnarok/the_crash_site#w139occ9
+- **three of them** ×1 (lines 106): the_ragnarok/the_crash_site#w696occ3
+- **each easily twice Torn's height** ×1 (lines 106): the_ragnarok/the_crash_site#w198occ4
+- **moving down from their highland homes** ×1 (lines 106): the_ragnarok/the_crash_site#w789
+- **to investigate the intrusion into their territory** ×1 (lines 106): the_ragnarok/the_crash_site#w71occ21
+- **Zephyr studied his companion's face** ×1 (lines 108): the_ragnarok/the_crash_site#w5480occ24
+- **reading the conflict there** ×1 (lines 108): the_ragnarok/the_crash_site#w2092
+- **You should go to them** ×1 (lines 108): the_ragnarok/the_crash_site#w1445occ4
+- **But the crash site** ×1 (lines 110): the_ragnarok/the_crash_site#w285occ3
+- **will still be there** ×1 (lines 112): the_ragnarok/the_crash_site#w872occ4
+- **Your people won't appreciate a lowland giant arriving with an unknown mage** ×1 (lines 112): the_ragnarok/the_crash_site#w3882occ2
+- **and ignoring diplomatic courtesy** ×1 (lines 112): the_ragnarok/the_crash_site#w24occ28
+- **Go** ×3 (lines 112, 120, 425): the_ragnarok/the_crash_site#w9275, the_ragnarok/the_crash_site#w9275occ2, the_ragnarok/the_crash_site#w9275occ3
+- **Explain we mean no harm** ×1 (lines 112): the_ragnarok/the_crash_site#w5145
+- **Smooth the way** ×1 (lines 112): the_ragnarok/the_crash_site#w10666
+- **Zephyr's smile** ×1 (lines 112): the_ragnarok/the_crash_site#w5480occ25
+- **was gentle** ×1 (lines 112): the_ragnarok/the_crash_site#w69occ15
+- **Torn hesitated** ×1 (lines 114): the_ragnarok/the_crash_site#w10580occ18
+- **torn between duty to his companion** ×1 (lines 114): the_ragnarok/the_crash_site#w6653occ3
+- **and responsibility to his distant kin** ×1 (lines 114): the_ragnarok/the_crash_site#w24occ29
+- **he nodded** ×1 (lines 114): the_ragnarok/the_crash_site#w161occ8
+- **Don't do anything stupid without me** ×1 (lines 114): the_ragnarok/the_crash_site#w2103
+- **When have I ever** ×1 (lines 116): the_ragnarok/the_crash_site#w543
+- **Do you want the list chronologically or by severity** ×1 (lines 118): the_ragnarok/the_crash_site#w2103occ2
+- **Despite everything** ×1 (lines 120): the_ragnarok/the_crash_site#w4356
+- **Zephyr laughed** ×1 (lines 120): the_ragnarok/the_crash_site#w5480occ26
+- **He watched Torn lumber off toward the mountain giants** ×1 (lines 122): the_ragnarok/the_crash_site#w3138occ2
+- **then turned his full attention to the crash site** ×1 (lines 122): the_ragnarok/the_crash_site#w235
+- **sprawling before him** ×1 (lines 122): the_ragnarok/the_crash_site#w8281
+- **Time to see what tragedy the universe had delivered today** ×1 (lines 124): the_ragnarok/the_crash_site#w15
+- **The crash site** ×1 (lines 127) [variant of the crash site]: the_ragnarok/the_crash_site#w10occ22
+- **wasn't just chaos** ×1 (lines 127): the_ragnarok/the_crash_site#w69occ16
+- **it was a layered catastrophe** ×1 (lines 127): the_ragnarok/the_crash_site#w281occ9
+- **that spoke to the violence of the ship's final moments** ×1 (lines 127): the_ragnarok/the_crash_site#w60occ24
+- **the ship** ×5 (lines 127, 227, 283, 295, 351) [variant of The ship]: the_ragnarok/the_crash_site#w20occ95, the_ragnarok/the_crash_site#w20occ150, the_ragnarok/the_crash_site#w20occ197, the_ragnarok/the_crash_site#w20occ203, the_ragnarok/the_crash_site#w20occ229
+- **The vessel** ×1 (lines 127): the_ragnarok/the_crash_site#w10occ23
+- **had carved a canyon through the desert** ×1 (lines 127): the_ragnarok/the_crash_site#w98occ14
+- **each section telling a different story of destruction** ×1 (lines 127): the_ragnarok/the_crash_site#w198occ5
+- **Zephyr approached methodically** ×1 (lines 127): the_ragnarok/the_crash_site#w5480occ27
+- **his cosmic senses cataloging the devastation** ×1 (lines 127): the_ragnarok/the_crash_site#w136occ21
+- **while his ancient mind calculated trajectories** ×1 (lines 127): the_ragnarok/the_crash_site#w312
+- **his ancient mind** ×2 (lines 127, 167): the_ragnarok/the_crash_site#w136occ22, the_ragnarok/the_crash_site#w136occ26
+- **impact velocities** ×1 (lines 127): the_ragnarok/the_crash_site#w534occ2
+- **and survival probabilities** ×1 (lines 127): the_ragnarok/the_crash_site#w24occ30
+- **The math was grim** ×1 (lines 129): the_ragnarok/the_crash_site#w10occ24
+- **The forward sections** ×1 (lines 131) [variant of the forward sections]: the_ragnarok/the_crash_site#w10occ25
+- **had taken the initial impact** ×1 (lines 131): the_ragnarok/the_crash_site#w98occ15
+- **complete structural failure** ×1 (lines 131): the_ragnarok/the_crash_site#w2639
+- **crushed beyond recognition** ×1 (lines 131): the_ragnarok/the_crash_site#w4916
+- **Moving aft** ×1 (lines 131): the_ragnarok/the_crash_site#w7542
+- **the damage lessened incrementally** ×1 (lines 131): the_ragnarok/the_crash_site#w20occ99
+- **though "lessened" was relative when dealing with a city-sized vessel torn apart by gravity and inertia** ×1 (lines 131): the_ragnarok/the_crash_site#w247occ3
+- **Some sections** ×1 (lines 131): the_ragnarok/the_crash_site#w1209
+- **burned with chemical fires** ×1 (lines 131): the_ragnarok/the_crash_site#w4571
+- **fires** ×2 (lines 131, 157): the_ragnarok/the_crash_site#w10319, the_ragnarok/the_crash_site#w10319occ2
+- **that would take days to extinguish** ×1 (lines 131): the_ragnarok/the_crash_site#w60occ25
+- **Others lay dark and silent** ×1 (lines 131): the_ragnarok/the_crash_site#w1214
+- **power completely severed** ×1 (lines 131): the_ragnarok/the_crash_site#w2566occ3
+- **A few** ×1 (lines 131): the_ragnarok/the_crash_site#w233occ5
+- **miraculously** ×1 (lines 131): the_ragnarok/the_crash_site#w10680
+- **still showed signs of functioning systems** ×1 (lines 131): the_ragnarok/the_crash_site#w428occ3
+- **flickering emergency lights** ×1 (lines 131): the_ragnarok/the_crash_site#w3548
+- **the whine of failing air recyclers** ×1 (lines 131): the_ragnarok/the_crash_site#w20occ100
+- **air** ×5 (lines 131, 323, 335, 351): the_ragnarok/the_crash_site#w1245, the_ragnarok/the_crash_site#w1245occ2, the_ragnarok/the_crash_site#w1245occ3, the_ragnarok/the_crash_site#w1245occ4, the_ragnarok/the_crash_site#w1245occ5
+- **and the omnipresent wail of alarms screaming into the desert air** ×1 (lines 131): the_ragnarok/the_crash_site#w24occ33
+- **alarms** ×2 (lines 131, 177): the_ragnarok/the_crash_site#w10490, the_ragnarok/the_crash_site#w10490occ2
+- **the sounds** ×2 (lines 133, 135): the_ragnarok/the_crash_site#w20occ103, the_ragnarok/the_crash_site#w20occ105
+- **voices** ×5 (lines 133, 285, 287, 375): the_ragnarok/the_crash_site#w2284, the_ragnarok/the_crash_site#w2284occ2, the_ragnarok/the_crash_site#w2284occ3, the_ragnarok/the_crash_site#w2284occ4, the_ragnarok/the_crash_site#w2284occ5
+- **the wreckage of technology** ×1 (lines 133): the_ragnarok/the_crash_site#w20occ104
+- **The first survivor** ×1 (lines 137): the_ragnarok/the_crash_site#w10occ28
+- **a collapsed bulkhead** ×1 (lines 137): the_ragnarok/the_crash_site#w27occ37
+- **genetic modifications** ×1 (lines 137): the_ragnarok/the_crash_site#w3014
+- **the being** ×3 (lines 139, 159) [variant of The being]: the_ragnarok/the_crash_site#w20occ108, the_ragnarok/the_crash_site#w20occ118, the_ragnarok/the_crash_site#w20occ121
+- **soft golden light** ×1 (lines 141): the_ragnarok/the_crash_site#w1723
+- **legs** ×2 (lines 143, 335): the_ragnarok/the_crash_site#w1220, the_ragnarok/the_crash_site#w1220occ2
+- **the bulkhead** ×1 (lines 145) [variant of The bulkhead]: the_ragnarok/the_crash_site#w20occ110
+- **Magic** ×1 (lines 145) [variant of magic]: the_ragnarok/the_crash_site#w5811
+- **mass** ×3 (lines 145, 281, 361): the_ragnarok/the_crash_site#w2496, the_ragnarok/the_crash_site#w2496occ2, the_ragnarok/the_crash_site#w2496occ3
+- **friction** ×1 (lines 145): the_ragnarok/the_crash_site#w188
+- **The bulkhead** ×1 (lines 145) [variant of the bulkhead]: the_ragnarok/the_crash_site#w10occ29
+- **The survivor** ×1 (lines 145) [variant of the survivor]: the_ragnarok/the_crash_site#w10occ30
+- **The being** ×1 (lines 149) [variant of the being]: the_ragnarok/the_crash_site#w10occ31
+- **the survivor** ×1 (lines 151) [variant of The survivor]: the_ragnarok/the_crash_site#w20occ113
+- **healing magic** ×1 (lines 151): the_ragnarok/the_crash_site#w417
+- **basic life support** ×1 (lines 151): the_ragnarok/the_crash_site#w1185
+- **blood vessels** ×1 (lines 151): the_ragnarok/the_crash_site#w3611occ2
+- **vessels** ×2 (lines 151, 453): the_ragnarok/the_crash_site#w2948, the_ragnarok/the_crash_site#w2948occ2
+- **The survivor's eyes** ×1 (lines 153): the_ragnarok/the_crash_site#w10occ32
+- **shelter** ×2 (lines 157, 231): the_ragnarok/the_crash_site#w1734, the_ragnarok/the_crash_site#w1734occ2
+- **The next hour** ×1 (lines 159): the_ragnarok/the_crash_site#w10occ33
+- **crisis management** ×1 (lines 159): the_ragnarok/the_crash_site#w5423
+- **A survivor** ×1 (lines 159): the_ragnarok/the_crash_site#w233occ6
+- **twisted metal** ×2 (lines 159, 273): the_ragnarok/the_crash_site#w4034, the_ragnarok/the_crash_site#w4034occ4
+- **survivors** ×6 (lines 159, 253, 287, 411, 421, 423): the_ragnarok/the_crash_site#w903occ2, the_ragnarok/the_crash_site#w903occ3, the_ragnarok/the_crash_site#w903occ4, the_ragnarok/the_crash_site#w903occ5, the_ragnarok/the_crash_site#w903occ6, the_ragnarok/the_crash_site#w903occ7
+- **crew quarters** ×1 (lines 163): the_ragnarok/the_crash_site#w3549
+- **Snoring** ×1 (lines 165): the_ragnarok/the_crash_site#w10708
+- **two bunks** ×1 (lines 169): the_ragnarok/the_crash_site#w212
+- **two men** ×3 (lines 169, 209, 241): the_ragnarok/the_crash_site#w212occ2, the_ragnarok/the_crash_site#w212occ3, the_ragnarok/the_crash_site#w212occ7
+- **Sleeping** ×1 (lines 171): the_ragnarok/the_crash_site#w10714
+- **Peacefully** ×1 (lines 173): the_ragnarok/the_crash_site#w10715
+- **the world** ×1 (lines 175): the_ragnarok/the_crash_site#w20occ124
+- **sound** ×1 (lines 177): the_ragnarok/the_crash_site#w567
+- **leaner** ×1 (lines 181): the_ragnarok/the_crash_site#w10721
+- **younger** ×1 (lines 181): the_ragnarok/the_crash_site#w3613
+- **scars** ×2 (lines 181, 263): the_ragnarok/the_crash_site#w5323, the_ragnarok/the_crash_site#w5323occ2
+- **his throat** ×1 (lines 183): the_ragnarok/the_crash_site#w136occ32
+- **The stocky one** ×1 (lines 187) [variant of the stocky one]: the_ragnarok/the_crash_site#w10occ41
+- **The lean one** ×2 (lines 191, 199) [variant of the lean one]: the_ragnarok/the_crash_site#w10occ43, the_ragnarok/the_crash_site#w10occ44
+- **weapons** ×4 (lines 195, 277, 301, 391): the_ragnarok/the_crash_site#w3042, the_ragnarok/the_crash_site#w3042occ2, the_ragnarok/the_crash_site#w3042occ3, the_ragnarok/the_crash_site#w3042occ4
+- **the stocky one** ×4 (lines 197, 205, 217, 223) [variant of The stocky one]: the_ragnarok/the_crash_site#w20occ132, the_ragnarok/the_crash_site#w20occ135, the_ragnarok/the_crash_site#w20occ142, the_ragnarok/the_crash_site#w20occ147
+- **defensive stance** ×1 (lines 197): the_ragnarok/the_crash_site#w2081
+- **fighting experience** ×1 (lines 197): the_ragnarok/the_crash_site#w1217
+- **ready** ×1 (lines 199): the_ragnarok/the_crash_site#w1419
+- **guards** ×6 (lines 203, 233, 383, 391, 413, 437): the_ragnarok/the_crash_site#w3476, the_ragnarok/the_crash_site#w3476occ2, the_ragnarok/the_crash_site#w3476occ3, the_ragnarok/the_crash_site#w3476occ4, the_ragnarok/the_crash_site#w3476occ5, the_ragnarok/the_crash_site#w3476occ6
+- **The two men** ×1 (lines 209): the_ragnarok/the_crash_site#w10occ45
+- **corridor** ×4 (lines 209, 227, 245, 285): the_ragnarok/the_crash_site#w7141, the_ragnarok/the_crash_site#w7141occ2, the_ragnarok/the_crash_site#w7141occ3, the_ragnarok/the_crash_site#w7141occ4
+- **the lean one** ×1 (lines 211) [variant of The lean one]: the_ragnarok/the_crash_site#w20occ138
+- **approximately two hours** ×1 (lines 213): the_ragnarok/the_crash_site#w210
+- **shared look** ×1 (lines 215): the_ragnarok/the_crash_site#w509
+- **hysterical** ×1 (lines 215): the_ragnarok/the_crash_site#w10738
+- **laughter** ×2 (lines 215, 221): the_ragnarok/the_crash_site#w5897, the_ragnarok/the_crash_site#w5897occ2
+- **absurdity** ×1 (lines 215): the_ragnarok/the_crash_site#w10740
+- **Kael** ×5 (lines 217, 219, 227, 237, 249) [capitalised mid-sentence, also a Codex name: character Kael]: the_ragnarok/the_crash_site#w8998, the_ragnarok/the_crash_site#w8998occ2, the_ragnarok/the_crash_site#w8998occ3, the_ragnarok/the_crash_site#w8998occ4, the_ragnarok/the_crash_site#w8998occ5
+- **Roric** ×5 (lines 223, 229, 231, 239, 247) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w10742, the_ragnarok/the_crash_site#w10742occ2, the_ragnarok/the_crash_site#w10742occ3, the_ragnarok/the_crash_site#w10742occ4, the_ragnarok/the_crash_site#w10742occ5
+- **walls** ×1 (lines 233): the_ragnarok/the_crash_site#w1114
+- **chains** ×1 (lines 233): the_ragnarok/the_crash_site#w427
+- **Freedom** ×1 (lines 235): the_ragnarok/the_crash_site#w5476
+- **Opportunity** ×1 (lines 235): the_ragnarok/the_crash_site#w8616
+- **Water** ×1 (lines 237): the_ragnarok/the_crash_site#w208
+- **soil** ×1 (lines 237): the_ragnarok/the_crash_site#w1254
+- **mountain foothills** ×1 (lines 237): the_ragnarok/the_crash_site#w717occ2
+- **A home** ×1 (lines 239): the_ragnarok/the_crash_site#w233occ8
+- **a small settlement** ×1 (lines 241): the_ragnarok/the_crash_site#w27occ62
+- **salvaged ship materials** ×1 (lines 241): the_ragnarok/the_crash_site#w9823
+- **supplies** ×1 (lines 243): the_ragnarok/the_crash_site#w10752
+- **body** ×22 (lines 255, 257, 263, 273, 277, 281, 297, 303, 313, 319, 341, 349, 351, 353, 357, 363, 377, 381, 387): the_ragnarok/the_crash_site#w565, the_ragnarok/the_crash_site#w565occ2, the_ragnarok/the_crash_site#w565occ3, the_ragnarok/the_crash_site#w565occ4, the_ragnarok/the_crash_site#w565occ5, the_ragnarok/the_crash_site#w565occ6 …
+- **a command section** ×1 (lines 255): the_ragnarok/the_crash_site#w27occ67
+- **armor** ×9 (lines 255, 259, 277, 297, 301, 307, 393): the_ragnarok/the_crash_site#w7457, the_ragnarok/the_crash_site#w7457occ2, the_ragnarok/the_crash_site#w7457occ3, the_ragnarok/the_crash_site#w7457occ4, the_ragnarok/the_crash_site#w7457occ5, the_ragnarok/the_crash_site#w7457occ6 …
+- **debris** ×5 (lines 257, 263, 285, 297, 313): the_ragnarok/the_crash_site#w124, the_ragnarok/the_crash_site#w124occ2, the_ragnarok/the_crash_site#w124occ3, the_ragnarok/the_crash_site#w124occ4, the_ragnarok/the_crash_site#w124occ5
+- **warriors** ×9 (lines 259, 273, 281, 317, 387, 439, 449, 453, 461): the_ragnarok/the_crash_site#w3368, the_ragnarok/the_crash_site#w3368occ2, the_ragnarok/the_crash_site#w3368occ3, the_ragnarok/the_crash_site#w3368occ4, the_ragnarok/the_crash_site#w3368occ5, the_ragnarok/the_crash_site#w3368occ6 …
+- **A stylized flame** ×1 (lines 259): the_ragnarok/the_crash_site#w233occ9
+- **a broken chain** ×1 (lines 259): the_ragnarok/the_crash_site#w27occ69
+- **Gerald's symbol** ×1 (lines 261): the_ragnarok/the_crash_site#w10761
+- **the five** ×5 (lines 265, 271, 281, 397, 439): the_ragnarok/the_crash_site#w20occ179, the_ragnarok/the_crash_site#w20occ183, the_ragnarok/the_crash_site#w20occ195, the_ragnarok/the_crash_site#w20occ251, the_ragnarok/the_crash_site#w20occ270
+- **the left flank** ×1 (lines 265): the_ragnarok/the_crash_site#w20occ181
+- **Gerald** ×6 (lines 267, 271, 277, 281, 449) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w10761occ2, the_ragnarok/the_crash_site#w10761occ4, the_ragnarok/the_crash_site#w10761occ5, the_ragnarok/the_crash_site#w10761occ6, the_ragnarok/the_crash_site#w10761occ8, the_ragnarok/the_crash_site#w10761occ9
+- **Gerald's signature** ×1 (lines 269): the_ragnarok/the_crash_site#w10761occ3
+- **loyalty** ×2 (lines 273, 451): the_ragnarok/the_crash_site#w7673, the_ragnarok/the_crash_site#w7673occ2
+- **desert sky** ×1 (lines 277): the_ragnarok/the_crash_site#w1508occ8
+- **containers** ×1 (lines 281): the_ragnarok/the_crash_site#w10777
+- **aft sections** ×1 (lines 289): the_ragnarok/the_crash_site#w10674occ2
+- **official teams** ×2 (lines 289, 291): the_ragnarok/the_crash_site#w3431, the_ragnarok/the_crash_site#w3431occ2
+- **salvage rights** ×1 (lines 295): the_ragnarok/the_crash_site#w10779occ2
+- **plasma pistol** ×2 (lines 319, 337): the_ragnarok/the_crash_site#w10801, the_ragnarok/the_crash_site#w10801occ2
+- **survival instincts** ×2 (lines 325, 343): the_ragnarok/the_crash_site#w814occ4, the_ragnarok/the_crash_site#w814occ5
+- **metal bar** ×1 (lines 331): the_ragnarok/the_crash_site#w6899occ5
+- **vibroknives** ×1 (lines 335): the_ragnarok/the_crash_site#w10816
+- **working** ×3 (lines 335, 455, 459): the_ragnarok/the_crash_site#w635, the_ragnarok/the_crash_site#w635occ2, the_ragnarok/the_crash_site#w635occ3
+- **Emergency lighting** ×1 (lines 351): the_ragnarok/the_crash_site#w7959
+- **conduits** ×1 (lines 351): the_ragnarok/the_crash_site#w364
+- **a massive beam** ×1 (lines 353): the_ragnarok/the_crash_site#w27occ94
+- **electricity** ×2 (lines 353, 361): the_ragnarok/the_crash_site#w10826, the_ragnarok/the_crash_site#w10826occ2
+- **The First Tongue** ×1 (lines 361): the_ragnarok/the_crash_site#w10occ72
+- **The beam's mass** ×1 (lines 361): the_ragnarok/the_crash_site#w10occ73
+- **Gravity** ×1 (lines 361): the_ragnarok/the_crash_site#w10828
+- **The beam** ×1 (lines 363): the_ragnarok/the_crash_site#w10occ75
+- **ALARM** ×1 (lines 365) [all caps]: the_ragnarok/the_crash_site#w10830
+- **general emergency klaxons** ×1 (lines 367): the_ragnarok/the_crash_site#w10831
+- **a console** ×1 (lines 367): the_ragnarok/the_crash_site#w27occ97
+- **A holographic display** ×1 (lines 367): the_ragnarok/the_crash_site#w233occ11
+- **UNAUTHORIZED MAGICAL SIGNATURE DETECTED** ×1 (lines 369) [all caps]: the_ragnarok/the_crash_site#w10834
+- **SECURITY ALERT TRANSMITTED** ×1 (lines 370) [all caps]: the_ragnarok/the_crash_site#w10838
+- **RESPONSE TEAM DISPATCHED** ×1 (lines 371) [all caps]: the_ragnarok/the_crash_site#w10841
+- **running footsteps** ×1 (lines 375): the_ragnarok/the_crash_site#w1424
+- **multiple beings** ×1 (lines 375): the_ragnarok/the_crash_site#w1860
+- **military cadence** ×1 (lines 375): the_ragnarok/the_crash_site#w3049
+- **two minutes** ×1 (lines 377): the_ragnarok/the_crash_site#w212occ9
+- **an ancient being** ×1 (lines 381): the_ragnarok/the_crash_site#w1138occ12
+- **an old man's body** ×1 (lines 381): the_ragnarok/the_crash_site#w1138occ13
+- **his companions** ×1 (lines 387): the_ragnarok/the_crash_site#w136occ57
+- **Gerald's inner circle** ×1 (lines 387): the_ragnarok/the_crash_site#w10761occ7
+- **The Sage** ×1 (lines 401): the_ragnarok/the_crash_site#w10occ79
+- **These bodies** ×1 (lines 405): the_ragnarok/the_crash_site#w522occ4
+- **The guards** ×2 (lines 413, 437): the_ragnarok/the_crash_site#w10occ81, the_ragnarok/the_crash_site#w10occ83
+- **Those bodies** ×2 (lines 415, 433): the_ragnarok/the_crash_site#w513occ2, the_ragnarok/the_crash_site#w513occ3
+- **proper authorities** ×1 (lines 417): the_ragnarok/the_crash_site#w273occ2
+- **the forward sections** ×2 (lines 421, 437) [variant of The forward sections]: the_ragnarok/the_crash_site#w20occ264, the_ragnarok/the_crash_site#w20occ267
+- **Triple time** ×1 (lines 433): the_ragnarok/the_crash_site#w10869
+- **the five bodies** ×1 (lines 437): the_ragnarok/the_crash_site#w20occ268
+- **subtle applications of force** ×1 (lines 437): the_ragnarok/the_crash_site#w1451occ3
+- **the desert twilight** ×1 (lines 439): the_ragnarok/the_crash_site#w20occ273
+- **shadow** ×1 (lines 439): the_ragnarok/the_crash_site#w799
+- **the sounds of the crash site** ×1 (lines 447): the_ragnarok/the_crash_site#w20occ274
+- **the whisper of wind** ×1 (lines 447): the_ragnarok/the_crash_site#w20occ276
+- **night birds** ×1 (lines 447): the_ragnarok/the_crash_site#w1683
+- **Five warriors** ×1 (lines 449): the_ragnarok/the_crash_site#w2023occ2
+- **physical boundaries** ×1 (lines 451): the_ragnarok/the_crash_site#w192
+- **devotion** ×1 (lines 451): the_ragnarok/the_crash_site#w10875
+- **commitment** ×1 (lines 451): the_ragnarok/the_crash_site#w6507
+- **potential** ×1 (lines 453): the_ragnarok/the_crash_site#w40
+- **skill** ×1 (lines 453): the_ragnarok/the_crash_site#w1987
+- **Echo Tower** ×2 (lines 457, 461) [capitalised mid-sentence]: the_ragnarok/the_crash_site#w9131, the_ragnarok/the_crash_site#w9131occ2
+- **the tower** ×1 (lines 459): the_ragnarok/the_crash_site#w20occ282
+- **transformations** ×1 (lines 461): the_ragnarok/the_crash_site#w6133
+
+## Not found in the cited line (kept for review)
+
+- L1: smoke-stained sky
+- L2: ancient eyes
+- L3: horizon
+- L4: cosmic frequencies
+- L5: technology
+- L6: desperation
+- L7: violence
+- L8: dimensional signature
+- L9: scars
+- L10: granite-grey skin
+- L11: stories
+- L12: lessons
+- L13: falling star
+- L14: cosmic frequencies
+- L15: falling prison
+- L16: Anunnaki vessel
+- L17: dimensional signature
+- L18: wounds
+- L19: time
+- L20: normal causality
+- L21: bubble
+- L22: rules
+- L23: tragedy
+- L24: immortal sage
+- L25: weight
+- L26: normal physics
+- L27: linear tyranny
+- L28: vast possibilities
+- L29: singular now
+- L30: mortal existence
+- L31: south-southwest
+- L32: Cerulean Waters
+- L33: Southern Wastes
+- L34: days
+- L35: desert
+- L36: uncooperative
+- L37: coastal scrubland
+- L38: rocky shores
+- L39: Cerulean Sea
+- L40: water's edge
+- L41: Brajor
+- L42: rest
+- L43: camp
+- L44: flat space
+- L45: sitting
+- L46: meditation
+- L47: consciousness
+- L48: probability currents
+- L49: crashed vessel
+- L50: factions
+- L51: Federation oversight
+- L52: Anunnaki recovery teams
+- L53: scavengers
+- L54: opportunity
+- L55: signatures
+- L56: embers
+- L57: survivors
+- L58: dawn
+- L59: Cerulean Waters
+- L60: sun
+- L61: eastern sky
+- L62: amber
+- L63: rose
+- L64: water
+- L65: shallow
+- L66: mile
+- L67: reach
+- L68: Torn's knees
+- L69: Zephyr's waist
+- L70: warm
+- L71: bathwater
+- L72: clear
+- L73: glass
+- L74: fish
+- L75: passage
+- L76: silver flashes
+- L77: morning light
+- L78: water
+- L79: churn
+- L80: war-club
+- L81: Torn's back
+- L82: hand
+- L83: peace
+- L84: old friend
+- L85: enemies
+- L86: figure
+- L87: surface
+- L88: humanoid
+- L89: distinctly other
+- L90: pale skin
+- L91: shimmer
+- L92: flesh
+- L93: water
+- L94: Brajor
+- L95: semi-circle
+- L96: loose
+- L97: central figure
+- L98: spiritual weight
+- L99: leadership
+- L100: female
+- L101: gender
+- L102: fluid
+- L103: eyes
+- L104: abyssal trenches
+- L105: Lyra Tidecaller
+- L106: spiritual weight
+- L107: tides
+- L108: whispered
+- L109: coming
+- L110: disturbance
+- L111: heavens
+- L112: wound
+- L113: sky
+- L114: smoke-stained horizon
+- L115: something
+- L116: significant
+- L70: The Brajor
+- L70: debts
+- L93: flying twenty feet
+- L125: 
+- L133: the passengers
+- L147: the survivor
+- L151: the survivor's eyes
+- L155: the survivor
+- L155: the survivor's breath
+- L159: a compartment
+- L161: a survivor
+- L161: a survivor with a shard of hull plating
+- L161: the wound
+- L161: the shard
+- L161: the being
+- L169: a compartment
+- L179: the first man
+- L179: stocky
+- L179: weathered
+- L179: hard labor
+- L179: mouth
+- L179: lumber mill
+- L181: the second man
+- L185: his voice
+- L189: his voice
+- L193: his voice
+- L195: a tiny thread of magic
+- L195: mental ping
+- L195: cosmic equivalent
+- L195: ice water
+- L201: the stocky one
+- L201: stance
+- L201: completely
+- L203: an old man
+- L203: weathered
+- L203: white-haired
+- L203: simple robes
+- L205: guards
+- L205: slavers
+- L205: Anunnaki security
+- L207: the stocky one
+- L207: stance
+- L207: slightly
+- L215: the two men
+- L221: the wreckage
+- L225: the ship
+- L237: the valley
+- L245: the wreckage
+- L251: the disaster
+- L255: a support beam
+- L257: armor
+- L263: the Battle of Ashren Gate
+- L267: weapons
+- L273: an alcove
+- L273: a bulkhead
+- L275: the crash
+- L279: armor
+- L279: armor style
+- L279: the same symbol
+- L283: cargo bay
+- L293: salvage
+- L299: voices
+- L305: body
+- L309: body
+- L311: body
+- L315: body
+- L317: armor
+- L323: body
+- L327: body
+- L333: body
+- L339: weapon
+- L345: body
+- L347: body
+- L349: debris
+- L357: a warrior's body
+- L359: a decision
+- L373: magic
+- L379: a body
+- L383: an alcove
+- L385: Anunnaki guards
+- L387: a fifth body
+- L389: six Anunnaki guards
+- L393: a leader
+- L393: more figures
+- L393: a full squad
+- L395: a command presence
+- L397: a guard leader
+- L403: a leader
+- L407: the rites they're owed
+- L409: a leader's grip
+- L411: a reputation
+- L413: a leader's jaw
+- L419: a leader
+- L421: a counter-offer
+- L423: a leader's face
+- L425: a leader
+- L433: the bodies
+- L461: the Five

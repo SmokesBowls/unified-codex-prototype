@@ -1,0 +1,291 @@
+---
+chapter_number: '061'
+chapter: blood_and_legacy/the_hier
+index_kind: objects
+source: book_11_blood_and_legacy/061_the_hier.md
+source_sha256: 7561c006fb13ddfad4d32cc900c9afce37d8366155b8de5c4c8c06bf051c423f
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/the_hier
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **the Earth** ×6 (lines 6, 10, 44, 48, 130, 162) [also a Codex name: location Earth]: blood_and_legacy/the_hier#w20occ2, blood_and_legacy/the_hier#w20occ20, blood_and_legacy/the_hier#w20occ115, blood_and_legacy/the_hier#w20occ126, blood_and_legacy/the_hier#w20occ299, blood_and_legacy/the_hier#w20occ352
+- **Earth** ×22 (lines 6, 10, 22, 48, 88, 90, 98, 104, 108, 124, 128, 130, 132, 144, 150, 154, 156, 162, 166, 172, 176) [capitalised mid-sentence, variant of earth, also a Codex name: location Earth]: blood_and_legacy/the_hier#w116, blood_and_legacy/the_hier#w116occ2, blood_and_legacy/the_hier#w116occ3, blood_and_legacy/the_hier#w116occ5, blood_and_legacy/the_hier#w116occ6, blood_and_legacy/the_hier#w116occ7 …
+- **the Moon Kingdom** ×12 (lines 6, 20, 22, 34, 42, 78, 80, 90, 114, 124, 144, 152) [variant of The Moon Kingdom]: blood_and_legacy/the_hier#w20occ5, blood_and_legacy/the_hier#w20occ43, blood_and_legacy/the_hier#w20occ53, blood_and_legacy/the_hier#w20occ93, blood_and_legacy/the_hier#w20occ113, blood_and_legacy/the_hier#w20occ189 …
+- **Moon Kingdom of Lyraleth** ×1 (lines 6) [?]: blood_and_legacy/the_hier#w16116
+- **Towers of pure crystal** ×1 (lines 8): blood_and_legacy/the_hier#w17332
+- **crystal** ×9 (lines 8, 10, 48, 60, 106, 108, 114, 118): blood_and_legacy/the_hier#w1113, blood_and_legacy/the_hier#w1113occ2, blood_and_legacy/the_hier#w1113occ3, blood_and_legacy/the_hier#w1113occ4, blood_and_legacy/the_hier#w1113occ5, blood_and_legacy/the_hier#w1113occ6 …
+- **faceted walls** ×1 (lines 8): blood_and_legacy/the_hier#w15510
+- **the light** ×4 (lines 8, 72, 120, 134): blood_and_legacy/the_hier#w20occ11, blood_and_legacy/the_hier#w20occ177, blood_and_legacy/the_hier#w20occ277, blood_and_legacy/the_hier#w20occ310
+- **light** ×12 (lines 8, 18, 24, 30, 72, 114, 118, 120, 122, 130, 134): blood_and_legacy/the_hier#w1136, blood_and_legacy/the_hier#w1136occ2, blood_and_legacy/the_hier#w1136occ3, blood_and_legacy/the_hier#w1136occ4, blood_and_legacy/the_hier#w1136occ5, blood_and_legacy/the_hier#w1136occ6 …
+- **cascades of color** ×1 (lines 8): blood_and_legacy/the_hier#w5481
+- **interior spaces** ×1 (lines 8): blood_and_legacy/the_hier#w2062
+- **rainbows** ×1 (lines 8): blood_and_legacy/the_hier#w11481
+- **lunar magic** ×4 (lines 8, 64, 72, 108): blood_and_legacy/the_hier#w16105occ3, blood_and_legacy/the_hier#w16105occ13, blood_and_legacy/the_hier#w16105occ14, blood_and_legacy/the_hier#w16105occ20
+- **Royal Observatory** ×1 (lines 10) [capitalised mid-sentence]: blood_and_legacy/the_hier#w17334
+- **palace** ×3 (lines 10, 82): blood_and_legacy/the_hier#w17335, blood_and_legacy/the_hier#w17335occ2, blood_and_legacy/the_hier#w17335occ3
+- **command center** ×1 (lines 10) [also a Codex name: location command center]: blood_and_legacy/the_hier#w892
+- **Astral Resonance Chamber** ×1 (lines 10) [capitalised mid-sentence]: blood_and_legacy/the_hier#w17336
+- **transparent walls** ×1 (lines 10): blood_and_legacy/the_hier#w7298
+- **Rongtai Voidwhisper** ×1 (lines 12): blood_and_legacy/the_hier#w17130
+- **chamber** ×9 (lines 12, 18, 30, 38, 58, 62, 72, 86, 118): blood_and_legacy/the_hier#w2662, blood_and_legacy/the_hier#w2662occ2, blood_and_legacy/the_hier#w2662occ3, blood_and_legacy/the_hier#w2662occ4, blood_and_legacy/the_hier#w2662occ5, blood_and_legacy/the_hier#w2662occ6 …
+- **form** ×5 (lines 12, 30, 98, 114, 136): blood_and_legacy/the_hier#w25, blood_and_legacy/the_hier#w25occ2, blood_and_legacy/the_hier#w25occ3, blood_and_legacy/the_hier#w25occ4, blood_and_legacy/the_hier#w25occ5
+- **silver hair** ×2 (lines 12, 32): blood_and_legacy/the_hier#w7438, blood_and_legacy/the_hier#w7438occ2
+- **moonlight** ×3 (lines 12, 86, 158): blood_and_legacy/the_hier#w12721, blood_and_legacy/the_hier#w12721occ2, blood_and_legacy/the_hier#w12721occ3
+- **violet eyes** ×1 (lines 12): blood_and_legacy/the_hier#w7233
+- **galaxies** ×2 (lines 12, 118): blood_and_legacy/the_hier#w10920, blood_and_legacy/the_hier#w10920occ2
+- **Assyrian royal line** ×1 (lines 14): blood_and_legacy/the_hier#w17069
+- **their entire civilization** ×2 (lines 14, 148): blood_and_legacy/the_hier#w48occ2, blood_and_legacy/the_hier#w48occ36
+- **Ethereal Realm** ×1 (lines 14) [capitalised mid-sentence]: blood_and_legacy/the_hier#w11
+- **wisdom** ×11 (lines 14, 32, 42, 98, 110, 114, 166, 170, 174) [?]: blood_and_legacy/the_hier#w3432, blood_and_legacy/the_hier#w3432occ2, blood_and_legacy/the_hier#w3432occ3, blood_and_legacy/the_hier#w3432occ4, blood_and_legacy/the_hier#w3432occ5, blood_and_legacy/the_hier#w3432occ6 …
+- **readings** ×3 (lines 16, 18, 40) [?]: blood_and_legacy/the_hier#w7305, blood_and_legacy/the_hier#w7305occ2, blood_and_legacy/the_hier#w7305occ3
+- **voice** ×25 (lines 16, 22, 38, 44, 46, 50, 56, 62, 66, 70, 82, 88, 92, 94, 104, 108, 112, 116, 132, 140, 150, 158, 160): blood_and_legacy/the_hier#w1472, blood_and_legacy/the_hier#w1472occ2, blood_and_legacy/the_hier#w1472occ3, blood_and_legacy/the_hier#w1472occ4, blood_and_legacy/the_hier#w1472occ5, blood_and_legacy/the_hier#w1472occ6 …
+- **harmonics** ×7 (lines 16, 58, 62, 98, 106, 116, 118): blood_and_legacy/the_hier#w998, blood_and_legacy/the_hier#w998occ2, blood_and_legacy/the_hier#w998occ3, blood_and_legacy/the_hier#w998occ4, blood_and_legacy/the_hier#w998occ5, blood_and_legacy/the_hier#w998occ6 …
+- **dimensions** ×5 (lines 16, 64, 116, 120, 126): blood_and_legacy/the_hier#w250, blood_and_legacy/the_hier#w250occ2, blood_and_legacy/the_hier#w250occ3, blood_and_legacy/the_hier#w250occ4, blood_and_legacy/the_hier#w250occ5
+- **instrument panel** ×1 (lines 16): blood_and_legacy/the_hier#w2742
+- **energy** ×7 (lines 16, 72, 76, 78, 106, 118, 130): blood_and_legacy/the_hier#w375, blood_and_legacy/the_hier#w375occ2, blood_and_legacy/the_hier#w375occ3, blood_and_legacy/the_hier#w375occ4, blood_and_legacy/the_hier#w375occ5, blood_and_legacy/the_hier#w375occ6 …
+- **Thang Phoenixheart** ×1 (lines 18) [capitalised mid-sentence]: blood_and_legacy/the_hier#w17125
+- **heir** ×12 (lines 18, 88, 94, 104, 108, 116, 120, 128, 146, 158, 164, 168): blood_and_legacy/the_hier#w16226, blood_and_legacy/the_hier#w16226occ2, blood_and_legacy/the_hier#w16226occ3, blood_and_legacy/the_hier#w16226occ4, blood_and_legacy/the_hier#w16226occ5, blood_and_legacy/the_hier#w16226occ6 …
+- **physical** ×7 (lines 18, 46, 66, 76, 116, 126, 136): blood_and_legacy/the_hier#w192, blood_and_legacy/the_hier#w192occ3, blood_and_legacy/the_hier#w192occ4, blood_and_legacy/the_hier#w192occ5, blood_and_legacy/the_hier#w192occ6, blood_and_legacy/the_hier#w192occ7 …
+- **presence** ×3 (lines 18, 30, 46) [?]: blood_and_legacy/the_hier#w863, blood_and_legacy/the_hier#w863occ2, blood_and_legacy/the_hier#w863occ3
+- **life** ×10 (lines 18, 32, 100, 106, 108, 128, 134, 140, 152): blood_and_legacy/the_hier#w452, blood_and_legacy/the_hier#w452occ2, blood_and_legacy/the_hier#w452occ3, blood_and_legacy/the_hier#w452occ4, blood_and_legacy/the_hier#w452occ5, blood_and_legacy/the_hier#w452occ6 …
+- **red hair** ×1 (lines 18): blood_and_legacy/the_hier#w794
+- **golden eyes** ×2 (lines 18, 146): blood_and_legacy/the_hier#w3008, blood_and_legacy/the_hier#w3008occ3
+- **Rongtai** ×17 (lines 20, 22, 38, 40, 52, 54, 56, 64, 86, 88, 94, 122, 136, 144, 148, 154, 172) [capitalised mid-sentence, ?]: blood_and_legacy/the_hier#w17130occ2, blood_and_legacy/the_hier#w17130occ3, blood_and_legacy/the_hier#w17130occ4, blood_and_legacy/the_hier#w17130occ5, blood_and_legacy/the_hier#w17130occ6, blood_and_legacy/the_hier#w17130occ7 …
+- **Thang** ×22 (lines 20, 22, 26, 38, 42, 46, 52, 60, 76, 82, 86, 94, 102, 104, 110, 122, 132, 140, 146, 156, 160, 172) [capitalised mid-sentence, ?]: blood_and_legacy/the_hier#w17125occ2, blood_and_legacy/the_hier#w17125occ3, blood_and_legacy/the_hier#w17125occ4, blood_and_legacy/the_hier#w17125occ5, blood_and_legacy/the_hier#w17125occ6, blood_and_legacy/the_hier#w17125occ7 …
+- **Moon Kingdom** ×14 (lines 20, 22, 34, 42, 62, 78, 80, 90, 114, 124, 144, 152, 166, 174) [capitalised mid-sentence]: blood_and_legacy/the_hier#w16116occ2, blood_and_legacy/the_hier#w16116occ3, blood_and_legacy/the_hier#w16116occ4, blood_and_legacy/the_hier#w16116occ5, blood_and_legacy/the_hier#w16116occ6, blood_and_legacy/the_hier#w16116occ7 …
+- **Phoenix Host** ×1 (lines 20) [capitalised mid-sentence]: blood_and_legacy/the_hier#w17348
+- **power** ×13 (lines 20, 30, 78, 88, 98, 106, 108, 146, 154, 160, 166, 172) [?]: blood_and_legacy/the_hier#w2566, blood_and_legacy/the_hier#w2566occ2, blood_and_legacy/the_hier#w2566occ3, blood_and_legacy/the_hier#w2566occ4, blood_and_legacy/the_hier#w2566occ5, blood_and_legacy/the_hier#w2566occ6 …
+- **harmony** ×3 (lines 20, 108, 152): blood_and_legacy/the_hier#w720, blood_and_legacy/the_hier#w720occ2, blood_and_legacy/the_hier#w720occ3
+- **the Queen** ×20 (lines 22, 32, 36, 44, 52, 56, 78, 88, 94, 98, 100, 104, 106, 114, 120, 122, 124, 130, 164): blood_and_legacy/the_hier#w20occ49, blood_and_legacy/the_hier#w20occ82, blood_and_legacy/the_hier#w20occ95, blood_and_legacy/the_hier#w20occ116, blood_and_legacy/the_hier#w20occ141, blood_and_legacy/the_hier#w20occ146 …
+- **Queen** ×30 (lines 22, 32, 36, 42, 44, 48, 52, 56, 68, 78, 84, 88, 90, 94, 98, 100, 104, 106, 110, 114, 120, 122, 124, 130, 138, 148, 150, 158, 164) [capitalised mid-sentence]: blood_and_legacy/the_hier#w2978, blood_and_legacy/the_hier#w2978occ3, blood_and_legacy/the_hier#w2978occ4, blood_and_legacy/the_hier#w2978occ5, blood_and_legacy/the_hier#w2978occ6, blood_and_legacy/the_hier#w2978occ7 …
+- **commander** ×2 (lines 22, 110): blood_and_legacy/the_hier#w7859, blood_and_legacy/the_hier#w7859occ2
+- **Lunar Defense Corps** ×2 (lines 22, 150) [capitalised mid-sentence]: blood_and_legacy/the_hier#w15279, blood_and_legacy/the_hier#w15279occ2
+- **primary display** ×1 (lines 24): blood_and_legacy/the_hier#w948occ2
+- **streams of crystalline light** ×1 (lines 24): blood_and_legacy/the_hier#w528
+- **three-dimensional models** ×1 (lines 24): blood_and_legacy/the_hier#w696occ2
+- **stellar movements** ×1 (lines 24): blood_and_legacy/the_hier#w3071
+- **gravitational influences** ×1 (lines 24): blood_and_legacy/the_hier#w4124
+- **solar system** ×3 (lines 24, 28): blood_and_legacy/the_hier#w3083occ3, blood_and_legacy/the_hier#w3083occ4, blood_and_legacy/the_hier#w3083occ5
+- **cosmos** ×4 (lines 24, 34, 118, 170): blood_and_legacy/the_hier#w6808, blood_and_legacy/the_hier#w6808occ2, blood_and_legacy/the_hier#w6808occ3, blood_and_legacy/the_hier#w6808occ4
+- **Nibiru** ×4 (lines 26, 28, 40, 46) [capitalised mid-sentence]: blood_and_legacy/the_hier#w4120, blood_and_legacy/the_hier#w4120occ2, blood_and_legacy/the_hier#w4120occ3, blood_and_legacy/the_hier#w4120occ4
+- **phoenix blood** ×2 (lines 26, 156): blood_and_legacy/the_hier#w17355, blood_and_legacy/the_hier#w17355occ3
+- **instruments** ×6 (lines 26, 28, 36, 40, 46, 86): blood_and_legacy/the_hier#w4513, blood_and_legacy/the_hier#w4513occ2, blood_and_legacy/the_hier#w4513occ3, blood_and_legacy/the_hier#w4513occ4, blood_and_legacy/the_hier#w4513occ5, blood_and_legacy/the_hier#w4513occ6
+- **Wanderer** ×2 (lines 26, 50) [capitalised mid-sentence]: blood_and_legacy/the_hier#w17356, blood_and_legacy/the_hier#w17356occ2
+- **crystalline air** ×1 (lines 28) [?]: blood_and_legacy/the_hier#w36occ3
+- **astronomical instruments** ×1 (lines 28) [?]: blood_and_legacy/the_hier#w17358
+- **trajectory** ×1 (lines 28) [?]: blood_and_legacy/the_hier#w804
+- **inner solar system** ×1 (lines 28) [?]: blood_and_legacy/the_hier#w5954
+- **temperature** ×1 (lines 30) [?]: blood_and_legacy/the_hier#w2912
+- **physical form** ×1 (lines 30) [?]: blood_and_legacy/the_hier#w192occ2
+- **Queen Lyralei Moonheart** ×2 (lines 30, 168) [capitalised mid-sentence, ?]: blood_and_legacy/the_hier#w2978occ2, blood_and_legacy/the_hier#w2978occ32
+- **sovereign** ×3 (lines 30, 38, 138): blood_and_legacy/the_hier#w16594, blood_and_legacy/the_hier#w16594occ2, blood_and_legacy/the_hier#w16594occ3
+- **lunar realm** ×1 (lines 30) [?]: blood_and_legacy/the_hier#w16105occ5
+- **prophecies** ×13 (lines 30, 34, 36, 50, 52, 90, 108, 128, 146, 156, 158, 168, 170) [?]: blood_and_legacy/the_hier#w17327, blood_and_legacy/the_hier#w17327occ2, blood_and_legacy/the_hier#w17327occ3, blood_and_legacy/the_hier#w17327occ4, blood_and_legacy/the_hier#w17327occ5, blood_and_legacy/the_hier#w17327occ6 …
+- **grandmother's grandmother** ×1 (lines 30) [?]: blood_and_legacy/the_hier#w17172
+- **throne** ×9 (lines 30, 34, 38, 50, 56, 98, 104, 168, 174) [?]: blood_and_legacy/the_hier#w5637, blood_and_legacy/the_hier#w5637occ2, blood_and_legacy/the_hier#w5637occ3, blood_and_legacy/the_hier#w5637occ4, blood_and_legacy/the_hier#w5637occ5, blood_and_legacy/the_hier#w5637occ6 …
+- **woman** ×4 (lines 32, 38, 110, 172): blood_and_legacy/the_hier#w7762, blood_and_legacy/the_hier#w7762occ2, blood_and_legacy/the_hier#w7762occ3, blood_and_legacy/the_hier#w7762occ4
+- **moonbeams** ×1 (lines 32) [?]: blood_and_legacy/the_hier#w17362
+- **luminous blue eyes** ×1 (lines 32) [?]: blood_and_legacy/the_hier#w4545
+- **compassion** ×2 (lines 32, 114) [?]: blood_and_legacy/the_hier#w9692, blood_and_legacy/the_hier#w9692occ2
+- **robes** ×1 (lines 32) [?]: blood_and_legacy/the_hier#w10657
+- **aurora** ×1 (lines 32) [?]: blood_and_legacy/the_hier#w5961
+- **lunar throne** ×3 (lines 34, 98, 168) [?]: blood_and_legacy/the_hier#w16105occ7, blood_and_legacy/the_hier#w16105occ19, blood_and_legacy/the_hier#w16105occ27
+- **way** ×6 (lines 34, 66, 102, 112, 114, 152): blood_and_legacy/the_hier#w1104, blood_and_legacy/the_hier#w1104occ2, blood_and_legacy/the_hier#w1104occ3, blood_and_legacy/the_hier#w1104occ4, blood_and_legacy/the_hier#w1104occ5, blood_and_legacy/the_hier#w1104occ6
+- **Your Majesty** ×5 (lines 38, 46, 54, 92, 112) [capitalised mid-sentence, ?]: blood_and_legacy/the_hier#w3882, blood_and_legacy/the_hier#w3882occ2, blood_and_legacy/the_hier#w3882occ3, blood_and_legacy/the_hier#w3882occ4, blood_and_legacy/the_hier#w3882occ5
+- **crystalline structure** ×1 (lines 38) [?]: blood_and_legacy/the_hier#w36occ4
+- **moon** ×1 (lines 38) [?]: blood_and_legacy/the_hier#w269
+- **mentor** ×2 (lines 38, 110): blood_and_legacy/the_hier#w13240, blood_and_legacy/the_hier#w13240occ2
+- **shadow-sight** ×2 (lines 40, 144) [?]: blood_and_legacy/the_hier#w799occ3, blood_and_legacy/the_hier#w799occ11
+- **the magical resonances** ×2 (lines 40, 142): blood_and_legacy/the_hier#w20occ111, blood_and_legacy/the_hier#w20occ322
+- **Earth dwellers** ×1 (lines 44) [?]: blood_and_legacy/the_hier#w116occ4
+- **universe** ×4 (lines 46, 80, 110, 152): blood_and_legacy/the_hier#w3472, blood_and_legacy/the_hier#w3472occ2, blood_and_legacy/the_hier#w3472occ3, blood_and_legacy/the_hier#w3472occ4
+- **space-time** ×4 (lines 46, 64, 78, 122): blood_and_legacy/the_hier#w190occ2, blood_and_legacy/the_hier#w190occ3, blood_and_legacy/the_hier#w190occ5, blood_and_legacy/the_hier#w190occ6
+- **great crystal window** ×1 (lines 48) [?]: blood_and_legacy/the_hier#w261
+- **blue-green world** ×2 (lines 48, 128) [?]: blood_and_legacy/the_hier#w449occ2, blood_and_legacy/the_hier#w449occ3
+- **Fifth Coming** ×3 (lines 50, 52, 170) [capitalised mid-sentence, ?]: blood_and_legacy/the_hier#w4405, blood_and_legacy/the_hier#w4405occ2, blood_and_legacy/the_hier#w4405occ3
+- **ancient enemies** ×2 (lines 50, 70) [?]: blood_and_legacy/the_hier#w821occ4, blood_and_legacy/the_hier#w821occ5
+- **lunar shadow** ×2 (lines 50, 128) [?]: blood_and_legacy/the_hier#w16105occ10, blood_and_legacy/the_hier#w16105occ21
+- **terrestrial earth magic** ×2 (lines 50, 128) [?]: blood_and_legacy/the_hier#w14587occ3, blood_and_legacy/the_hier#w14587occ4
+- **earth** ×4 (lines 50, 88, 128, 164) [variant of Earth, also a Codex name: location Earth]: blood_and_legacy/the_hier#w1717, blood_and_legacy/the_hier#w1717occ2, blood_and_legacy/the_hier#w1717occ3, blood_and_legacy/the_hier#w1717occ4
+- **The prophecies of the Fifth Coming** ×1 (lines 52): blood_and_legacy/the_hier#w10occ20
+- **the Fifth Coming** ×2 (lines 52, 170): blood_and_legacy/the_hier#w20occ138, blood_and_legacy/the_hier#w20occ373
+- **the lunar nobility** ×1 (lines 52): blood_and_legacy/the_hier#w20occ140
+- **bond** ×2 (lines 54, 138): blood_and_legacy/the_hier#w5738, blood_and_legacy/the_hier#w5738occ2
+- **the stars** ×1 (lines 56): blood_and_legacy/the_hier#w20occ145
+- **the cosmic patterns** ×1 (lines 56): blood_and_legacy/the_hier#w20occ148
+- **The throne** ×3 (lines 56, 104, 174): blood_and_legacy/the_hier#w10occ21, blood_and_legacy/the_hier#w10occ39, blood_and_legacy/the_hier#w10occ67
+- **the magics** ×2 (lines 56, 174): blood_and_legacy/the_hier#w20occ151, blood_and_legacy/the_hier#w20occ392
+- **face** ×6 (lines 56, 68, 110, 136, 166, 174): blood_and_legacy/the_hier#w625, blood_and_legacy/the_hier#w625occ2, blood_and_legacy/the_hier#w625occ3, blood_and_legacy/the_hier#w625occ4, blood_and_legacy/the_hier#w625occ5, blood_and_legacy/the_hier#w625occ6
+- **the chamber's warning systems** ×1 (lines 58): blood_and_legacy/the_hier#w20occ152
+- **The crystalline walls** ×1 (lines 58) [variant of the crystalline walls]: blood_and_legacy/the_hier#w10occ22
+- **crystalline walls** ×3 (lines 58, 72, 118): blood_and_legacy/the_hier#w36occ5, blood_and_legacy/the_hier#w36occ7, blood_and_legacy/the_hier#w36occ9
+- **the fundamental stability of the kingdom** ×1 (lines 58): blood_and_legacy/the_hier#w20occ153
+- **the hilt of his crystalline blade** ×1 (lines 60): blood_and_legacy/the_hier#w20occ155
+- **his family** ×1 (lines 60): blood_and_legacy/the_hier#w136occ15
+- **His phoenix senses** ×1 (lines 60): blood_and_legacy/the_hier#w3129occ3
+- **The harmonics** ×1 (lines 62): blood_and_legacy/the_hier#w10occ23
+- **the Moon Kingdom's defenses** ×1 (lines 62): blood_and_legacy/the_hier#w20occ160
+- **the shadow realm** ×1 (lines 64) [variant of The shadow realm]: blood_and_legacy/the_hier#w20occ161
+- **the ethereal dimensions** ×1 (lines 64): blood_and_legacy/the_hier#w20occ162
+- **The shadows** ×1 (lines 66): blood_and_legacy/the_hier#w10occ24
+- **The shadow realm** ×1 (lines 66) [variant of the shadow realm]: blood_and_legacy/the_hier#w10occ25
+- **The final phase of the conflict** ×1 (lines 68): blood_and_legacy/the_hier#w10occ26
+- **The final gambit of our ancient enemies** ×1 (lines 70): blood_and_legacy/the_hier#w10occ27
+- **the chamber's defensive systems** ×1 (lines 72): blood_and_legacy/the_hier#w20occ172
+- **the crystalline walls** ×2 (lines 72, 118) [variant of The crystalline walls]: blood_and_legacy/the_hier#w20occ173, blood_and_legacy/the_hier#w20occ274
+- **the radiance** ×1 (lines 72): blood_and_legacy/the_hier#w20occ174
+- **The attackers** ×1 (lines 74): blood_and_legacy/the_hier#w10occ28
+- **the recorded history of cosmic warfare** ×1 (lines 74): blood_and_legacy/the_hier#w20occ181
+- **the threat** ×1 (lines 76): blood_and_legacy/the_hier#w20occ183
+- **The lunar civilization** ×1 (lines 80): blood_and_legacy/the_hier#w10occ31
+- **the barriers** ×2 (lines 80, 98): blood_and_legacy/the_hier#w20occ193, blood_and_legacy/the_hier#w20occ228
+- **The applicators** ×1 (lines 80): blood_and_legacy/the_hier#w10occ32
+- **applicators** ×3 (lines 80, 82, 124): blood_and_legacy/the_hier#w16027, blood_and_legacy/the_hier#w16027occ2, blood_and_legacy/the_hier#w16027occ3
+- **survival** ×4 (lines 80, 100, 118, 148): blood_and_legacy/the_hier#w814, blood_and_legacy/the_hier#w814occ2, blood_and_legacy/the_hier#w814occ3, blood_and_legacy/the_hier#w814occ4
+- **tactical displays** ×1 (lines 82): blood_and_legacy/the_hier#w2992
+- **devices** ×1 (lines 86): blood_and_legacy/the_hier#w7747
+- **the heir** ×6 (lines 88, 94, 116, 120, 128, 168) [variant of The heir]: blood_and_legacy/the_hier#w20occ203, blood_and_legacy/the_hier#w20occ214, blood_and_legacy/the_hier#w20occ270, blood_and_legacy/the_hier#w20occ279, blood_and_legacy/the_hier#w20occ297, blood_and_legacy/the_hier#w20occ371
+- **shadow and earth magic** ×2 (lines 88, 164): blood_and_legacy/the_hier#w799occ7, blood_and_legacy/the_hier#w799occ12
+- **the power** ×4 (lines 88, 108, 160, 172): blood_and_legacy/the_hier#w20occ204, blood_and_legacy/the_hier#w20occ256, blood_and_legacy/the_hier#w20occ351, blood_and_legacy/the_hier#w20occ388
+- **fulfill** ×4 (lines 90, 104, 120, 166): blood_and_legacy/the_hier#w5170, blood_and_legacy/the_hier#w5170occ2, blood_and_legacy/the_hier#w5170occ3, blood_and_legacy/the_hier#w5170occ4
+- **command** ×4 (lines 94, 120, 150, 166): blood_and_legacy/the_hier#w892occ2, blood_and_legacy/the_hier#w892occ3, blood_and_legacy/the_hier#w892occ4, blood_and_legacy/the_hier#w892occ5
+- **Train** ×3 (lines 94, 116, 120): blood_and_legacy/the_hier#w17386, blood_and_legacy/the_hier#w17386occ2, blood_and_legacy/the_hier#w17386occ3
+- **crystalline construct** ×1 (lines 96): blood_and_legacy/the_hier#w36occ8
+- **lunar existence** ×1 (lines 96): blood_and_legacy/the_hier#w16105occ17
+- **sacrifice** ×6 (lines 96, 112, 118, 148, 164, 168): blood_and_legacy/the_hier#w2895, blood_and_legacy/the_hier#w2895occ2, blood_and_legacy/the_hier#w2895occ3, blood_and_legacy/the_hier#w2895occ4, blood_and_legacy/the_hier#w2895occ5, blood_and_legacy/the_hier#w2895occ6
+- **Heart of Lyraleth** ×4 (lines 98, 100, 106, 118): blood_and_legacy/the_hier#w11917, blood_and_legacy/the_hier#w11917occ2, blood_and_legacy/the_hier#w11917occ3, blood_and_legacy/the_hier#w11917occ4
+- **controls** ×2 (lines 98, 106): blood_and_legacy/the_hier#w8173, blood_and_legacy/the_hier#w8173occ2
+- **ruler** ×3 (lines 98, 138, 166): blood_and_legacy/the_hier#w17387, blood_and_legacy/the_hier#w17387occ2, blood_and_legacy/the_hier#w17387occ3
+- **her life** ×4 (lines 100, 106, 108, 140): blood_and_legacy/the_hier#w109occ59, blood_and_legacy/the_hier#w109occ62, blood_and_legacy/the_hier#w109occ64, blood_and_legacy/the_hier#w109occ91
+- **The heir** ×4 (lines 104, 108, 158, 164) [variant of the heir]: blood_and_legacy/the_hier#w10occ40, blood_and_legacy/the_hier#w10occ41, blood_and_legacy/the_hier#w10occ59, blood_and_legacy/the_hier#w10occ61
+- **the bridge between worlds** ×2 (lines 104, 164): blood_and_legacy/the_hier#w20occ240, blood_and_legacy/the_hier#w20occ358
+- **transformation** ×4 (lines 106, 118, 122, 176): blood_and_legacy/the_hier#w335, blood_and_legacy/the_hier#w335occ2, blood_and_legacy/the_hier#w335occ3, blood_and_legacy/the_hier#w335occ4
+- **transcendence** ×2 (lines 106, 118): blood_and_legacy/the_hier#w5926, blood_and_legacy/the_hier#w5926occ2
+- **tears** ×1 (lines 110): blood_and_legacy/the_hier#w6463
+- **spiritual guide** ×1 (lines 110): blood_and_legacy/the_hier#w10617
+- **childhood** ×1 (lines 110): blood_and_legacy/the_hier#w17392
+- **arts of war** ×1 (lines 110): blood_and_legacy/the_hier#w11560occ3
+- **mysteries of cosmic responsibility** ×1 (lines 110): blood_and_legacy/the_hier#w6440occ3
+- **leader** ×1 (lines 110): blood_and_legacy/the_hier#w3430
+- **her wisdom** ×2 (lines 110, 166): blood_and_legacy/the_hier#w109occ67, blood_and_legacy/the_hier#w109occ107
+- **body** ×1 (lines 114): blood_and_legacy/the_hier#w565
+- **Love** ×2 (lines 116, 120): blood_and_legacy/the_hier#w3442, blood_and_legacy/the_hier#w3442occ2
+- **birthright** ×2 (lines 116, 120): blood_and_legacy/the_hier#w17394, blood_and_legacy/the_hier#w17394occ2
+- **crescendo** ×1 (lines 118): blood_and_legacy/the_hier#w13143
+- **price** ×2 (lines 118, 168): blood_and_legacy/the_hier#w4578, blood_and_legacy/the_hier#w4578occ2
+- **gift** ×2 (lines 118, 124): blood_and_legacy/the_hier#w911, blood_and_legacy/the_hier#w911occ2
+- **seeds** ×2 (lines 120, 168): blood_and_legacy/the_hier#w760, blood_and_legacy/the_hier#w760occ2
+- **hearts** ×2 (lines 120, 174): blood_and_legacy/the_hier#w3293, blood_and_legacy/the_hier#w3293occ2
+- **explosion** ×1 (lines 122): blood_and_legacy/the_hier#w3693
+- **visual phenomenon** ×1 (lines 122): blood_and_legacy/the_hier#w5699
+- **restructuring** ×1 (lines 122): blood_and_legacy/the_hier#w17395
+- **local reality** ×1 (lines 122): blood_and_legacy/the_hier#w5624occ2
+- **their home** ×2 (lines 124, 148): blood_and_legacy/the_hier#w48occ24, blood_and_legacy/the_hier#w48occ34
+- **dimensional winds** ×1 (lines 132): blood_and_legacy/the_hier#w95occ2
+- **the horizon** ×2 (lines 134, 142): blood_and_legacy/the_hier#w20occ307, blood_and_legacy/the_hier#w20occ321
+- **emptiness** ×1 (lines 138): blood_and_legacy/the_hier#w7455
+- **wound** ×2 (lines 138, 148): blood_and_legacy/the_hier#w3571, blood_and_legacy/the_hier#w3571occ2
+- **soul** ×1 (lines 138): blood_and_legacy/the_hier#w4523
+- **the crater** ×1 (lines 142): blood_and_legacy/the_hier#w20occ318
+- **the wind** ×1 (lines 142): blood_and_legacy/the_hier#w20occ320
+- **Smoke** ×1 (lines 142): blood_and_legacy/the_hier#w11687
+- **their Queen** ×1 (lines 148): blood_and_legacy/the_hier#w48occ35
+- **The Queen's final command** ×1 (lines 150): blood_and_legacy/the_hier#w10occ57
+- **magical traditions** ×2 (lines 152, 162): blood_and_legacy/the_hier#w374occ13, blood_and_legacy/the_hier#w374occ15
+- **her shadows** ×1 (lines 154): blood_and_legacy/the_hier#w109occ97
+- **human cultures** ×1 (lines 162): blood_and_legacy/the_hier#w5447occ4
+- **languages** ×1 (lines 162): blood_and_legacy/the_hier#w6056
+- **lunar wisdom** ×2 (lines 166, 170): blood_and_legacy/the_hier#w16105occ26, blood_and_legacy/the_hier#w16105occ28
+- **terrestrial power** ×1 (lines 166): blood_and_legacy/the_hier#w14587occ8
+- **her magical abilities** ×1 (lines 166): blood_and_legacy/the_hier#w109occ106
+- **human consciousness** ×2 (lines 168, 176): blood_and_legacy/the_hier#w5447occ5, blood_and_legacy/the_hier#w5447occ7
+- **The lunar throne** ×1 (lines 168): blood_and_legacy/the_hier#w10occ63
+- **the cosmos** ×1 (lines 170): blood_and_legacy/the_hier#w20occ374
+- **earth magic** ×1 (lines 170): blood_and_legacy/the_hier#w1717occ5
+- **shadow arts** ×1 (lines 170): blood_and_legacy/the_hier#w799occ13
+- **immortal purpose** ×1 (lines 170): blood_and_legacy/the_hier#w8952
+- **the Earth's landscape** ×1 (lines 172): blood_and_legacy/the_hier#w20occ381
+- **the smoke of burning villages** ×1 (lines 172): blood_and_legacy/the_hier#w20occ382
+- **the sounds of impossible conflicts** ×1 (lines 172): blood_and_legacy/the_hier#w20occ383
+- **the weight of cosmic responsibility** ×1 (lines 172): blood_and_legacy/the_hier#w20occ384
+- **the bridge between past and future** ×1 (lines 172): blood_and_legacy/the_hier#w20occ385
+- **the guardians of traditions** ×1 (lines 172): blood_and_legacy/the_hier#w20occ386
+- **the teachers** ×1 (lines 172): blood_and_legacy/the_hier#w20occ387
+- **The Moon Kingdom** ×1 (lines 174) [variant of the Moon Kingdom]: blood_and_legacy/the_hier#w10occ66
+- **the fate of Earth** ×1 (lines 176): blood_and_legacy/the_hier#w20occ394
+- **the future of human consciousness** ×1 (lines 176): blood_and_legacy/the_hier#w20occ395
+
+## Not found in the cited line (kept for review)
+
+- L50: Queen | ?
+- L52: the advisors
+- L60: the solar fire
+- L60: the lunar crystal
+- L62: the protective measure
+- L66: the foundation of their magical civilization
+- L68: the ancient enemies
+- L72: the scope of the crisis
+- L74: the microscopic
+- L74: the individual units
+- L74: the magical enhancement
+- L76: the strategic mind
+- L76: the biological weapons
+- L76: the magical constructs
+- L76: the energy sources
+- L76: the physical laws
+- L76: the magical workings
+- L78: the applicators
+- L80: the magical defenses
+- L80: the hostile intrusion
+- L84: crystallized moonlight
+- L92: Moon Kingdom
+- L94: Moon Kingdom
+- L102: Moon Kingdom
+- L104: Moon Kingdom
+- L113: voice
+- L110: grief
+- L110: desperate hope
+- L110: sacrifice
+- L116: cosmic responsibility
+- L132: physical forms
+- L132: crystalline matrices
+- L132: consciousness
+- L132: cosmic distances
+- L132: gravitational songs
+- L132: planets
+- L132: solar systems
+- L132: astronomical texts
+- L134: blue-green world
+- L134: pulse
+- L134: possibility
+- L134: Earth
+- L134: continents
+- L134: oceans
+- L134: map
+- L134: destiny
+- L134: heir
+- L134: lunar shadow
+- L134: terrestrial earth magic
+- L136: crystalline cocoons
+- L136: crater
+- L136: orbit
+- L146: the Lunar Defense Corps
+- L148: the Queen
+- L152: the Earth's surface
+- L166: the Moon Kingdom
+- L166: her courage
+- L166: her fundamental humanity
+- L172: the shoulders
+- L172: the young woman
+- L172: the foundations of reality
+- L174: the crystalline spires
+- L174: the ancient wisdom
+- L176: the lunar guardian
+- L176: the greatest transformation

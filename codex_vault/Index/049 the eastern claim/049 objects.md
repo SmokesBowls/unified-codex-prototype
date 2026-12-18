@@ -1,0 +1,650 @@
+---
+chapter_number: '049'
+chapter: bureaucratic_debt/the_eastern_claim
+index_kind: objects
+source: book_09_bureaucratic_debt/049_the_eastern_claim.md
+source_sha256: e7fe220c4923a4a409586654ac306fd957782043ce6c0f66ec8478ab3408ac8b
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/the_eastern_claim
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **ACT** ×16 (lines 4, 107, 123, 145, 215, 240, 271, 299, 356, 382, 402, 544, 568, 589, 604, 624) [all caps]: bureaucratic_debt/the_eastern_claim#w13674, bureaucratic_debt/the_eastern_claim#w13674occ5, bureaucratic_debt/the_eastern_claim#w13674occ6, bureaucratic_debt/the_eastern_claim#w13674occ7, bureaucratic_debt/the_eastern_claim#w13674occ8, bureaucratic_debt/the_eastern_claim#w13674occ9 …
+- **Geralt** ×87 (lines 6, 11, 16, 23, 26, 35, 39, 46, 61, 65, 67, 71, 72, 79, 81, 86, 95, 109, 110, 112, 115, 117, 119, 138, 150, 152, 161, 177, 181, 187, 193, 211, 217, 226, 242, 250, 260, 264, 273, 279, 290, 305, 308, 311, 317, 319, 326, 328, 340, 344, 350, 368, 374, 378, 394, 404, 406, 456, 463, 465, 481, 490, 494, 513, 516, 530, 538, 546, 562, 579, 598, 606, 618, 630, 633, 638, 640, 646, 653, 665) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/the_eastern_claim#w6822, bureaucratic_debt/the_eastern_claim#w6822occ2, bureaucratic_debt/the_eastern_claim#w6822occ3, bureaucratic_debt/the_eastern_claim#w6822occ4, bureaucratic_debt/the_eastern_claim#w6822occ5, bureaucratic_debt/the_eastern_claim#w6822occ6 …
+- **Zephyr** ×6 (lines 6, 79, 626, 631, 636, 665) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w5480, bureaucratic_debt/the_eastern_claim#w5480occ2, bureaucratic_debt/the_eastern_claim#w5480occ3, bureaucratic_debt/the_eastern_claim#w5480occ4, bureaucratic_debt/the_eastern_claim#w5480occ5, bureaucratic_debt/the_eastern_claim#w5480occ6
+- **The applicator** ×12 (lines 6, 20, 32, 37, 58, 109, 117, 138, 181, 289, 319, 418) [variant of the applicator]: bureaucratic_debt/the_eastern_claim#w10occ2, bureaucratic_debt/the_eastern_claim#w10occ11, bureaucratic_debt/the_eastern_claim#w10occ13, bureaucratic_debt/the_eastern_claim#w10occ15, bureaucratic_debt/the_eastern_claim#w10occ18, bureaucratic_debt/the_eastern_claim#w10occ36 …
+- **applicator** ×19 (lines 6, 20, 32, 37, 58, 83, 109, 117, 138, 155, 181, 206, 228, 289, 319, 368, 376, 418, 538): bureaucratic_debt/the_eastern_claim#w10896, bureaucratic_debt/the_eastern_claim#w10896occ2, bureaucratic_debt/the_eastern_claim#w10896occ3, bureaucratic_debt/the_eastern_claim#w10896occ4, bureaucratic_debt/the_eastern_claim#w10896occ5, bureaucratic_debt/the_eastern_claim#w10896occ6 …
+- **head** ×8 (lines 6, 49, 109, 138, 149, 319, 530, 650): bureaucratic_debt/the_eastern_claim#w1224, bureaucratic_debt/the_eastern_claim#w1224occ2, bureaucratic_debt/the_eastern_claim#w1224occ3, bureaucratic_debt/the_eastern_claim#w1224occ4, bureaucratic_debt/the_eastern_claim#w1224occ5, bureaucratic_debt/the_eastern_claim#w1224occ6 …
+- **data** ×10 (lines 6, 8, 83, 262, 326, 410, 478, 532, 570, 575): bureaucratic_debt/the_eastern_claim#w1804, bureaucratic_debt/the_eastern_claim#w1804occ2, bureaucratic_debt/the_eastern_claim#w1804occ3, bureaucratic_debt/the_eastern_claim#w1804occ4, bureaucratic_debt/the_eastern_claim#w1804occ5, bureaucratic_debt/the_eastern_claim#w1804occ6 …
+- **Ambient Temp** ×1 (lines 7): bureaucratic_debt/the_eastern_claim#w11568
+- **Wind** ×1 (lines 7) [variant of wind]: bureaucratic_debt/the_eastern_claim#w1298
+- **Bio-signatures** ×1 (lines 7): bureaucratic_debt/the_eastern_claim#w12752
+- **the silence** ×3 (lines 8, 163, 528): bureaucratic_debt/the_eastern_claim#w20occ2, bureaucratic_debt/the_eastern_claim#w20occ72, bureaucratic_debt/the_eastern_claim#w20occ258
+- **silence** ×10 (lines 8, 63, 163, 199, 260, 362, 520, 528, 657): bureaucratic_debt/the_eastern_claim#w665, bureaucratic_debt/the_eastern_claim#w665occ2, bureaucratic_debt/the_eastern_claim#w665occ3, bureaucratic_debt/the_eastern_claim#w665occ4, bureaucratic_debt/the_eastern_claim#w665occ5, bureaucratic_debt/the_eastern_claim#w665occ6 …
+- **The network** ×7 (lines 8, 155, 279, 514, 538, 560, 608): bureaucratic_debt/the_eastern_claim#w10occ5, bureaucratic_debt/the_eastern_claim#w10occ46, bureaucratic_debt/the_eastern_claim#w10occ74, bureaucratic_debt/the_eastern_claim#w10occ141, bureaucratic_debt/the_eastern_claim#w10occ145, bureaucratic_debt/the_eastern_claim#w10occ151 …
+- **network** ×12 (lines 8, 155, 279, 410, 514, 538, 560, 577, 591, 620, 633, 655): bureaucratic_debt/the_eastern_claim#w2800, bureaucratic_debt/the_eastern_claim#w2800occ2, bureaucratic_debt/the_eastern_claim#w2800occ3, bureaucratic_debt/the_eastern_claim#w2800occ4, bureaucratic_debt/the_eastern_claim#w2800occ5, bureaucratic_debt/the_eastern_claim#w2800occ6 …
+- **energy** ×8 (lines 8, 73, 254, 262, 509, 538, 577, 631): bureaucratic_debt/the_eastern_claim#w375, bureaucratic_debt/the_eastern_claim#w375occ2, bureaucratic_debt/the_eastern_claim#w375occ3, bureaucratic_debt/the_eastern_claim#w375occ4, bureaucratic_debt/the_eastern_claim#w375occ5, bureaucratic_debt/the_eastern_claim#w375occ6 …
+- **The Five Mikas** ×6 (lines 10, 81, 93, 295, 434, 509) [variant of the Five Mikas]: bureaucratic_debt/the_eastern_claim#w10occ6, bureaucratic_debt/the_eastern_claim#w10occ27, bureaucratic_debt/the_eastern_claim#w10occ34, bureaucratic_debt/the_eastern_claim#w10occ78, bureaucratic_debt/the_eastern_claim#w10occ117, bureaucratic_debt/the_eastern_claim#w10occ138
+- **Five** ×12 (lines 10, 81, 93, 115, 155, 388, 398, 404, 434, 494, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w2023, bureaucratic_debt/the_eastern_claim#w2023occ2, bureaucratic_debt/the_eastern_claim#w2023occ3, bureaucratic_debt/the_eastern_claim#w2023occ4, bureaucratic_debt/the_eastern_claim#w2023occ5, bureaucratic_debt/the_eastern_claim#w2023occ7 …
+- **loud** ×3 (lines 10, 24, 305): bureaucratic_debt/the_eastern_claim#w5842, bureaucratic_debt/the_eastern_claim#w5842occ2, bureaucratic_debt/the_eastern_claim#w5842occ3
+- **wind (White)** ×1 (lines 11): bureaucratic_debt/the_eastern_claim#w579
+- **red dust** ×1 (lines 11): bureaucratic_debt/the_eastern_claim#w794
+- **Red, Green** ×1 (lines 11) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w3506
+- **Oreck** ×56 (lines 14, 21, 58, 59, 65, 66, 69, 73, 79, 83, 86, 89, 95, 100, 109, 110, 114, 127, 139, 149, 152, 177, 179, 189, 201, 223, 225, 234, 248, 273, 275, 281, 292, 293, 310, 328, 344, 358, 370, 378, 404, 424, 494, 516, 530, 562, 583, 591, 598, 630, 635, 638, 640, 650, 655, 665) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/the_eastern_claim#w8879, bureaucratic_debt/the_eastern_claim#w8879occ2, bureaucratic_debt/the_eastern_claim#w8879occ3, bureaucratic_debt/the_eastern_claim#w8879occ4, bureaucratic_debt/the_eastern_claim#w8879occ5, bureaucratic_debt/the_eastern_claim#w8879occ6 …
+- **The dragon armor** ×5 (lines 16, 117, 183, 350, 606): bureaucratic_debt/the_eastern_claim#w10occ8, bureaucratic_debt/the_eastern_claim#w10occ39, bureaucratic_debt/the_eastern_claim#w10occ50, bureaucratic_debt/the_eastern_claim#w10occ98, bureaucratic_debt/the_eastern_claim#w10occ162
+- **dragon armor** ×6 (lines 16, 65, 117, 183, 350, 606): bureaucratic_debt/the_eastern_claim#w9129, bureaucratic_debt/the_eastern_claim#w9129occ2, bureaucratic_debt/the_eastern_claim#w9129occ3, bureaucratic_debt/the_eastern_claim#w9129occ4, bureaucratic_debt/the_eastern_claim#w9129occ5, bureaucratic_debt/the_eastern_claim#w9129occ6
+- **armor** ×17 (lines 16, 26, 35, 65, 117, 149, 183, 195, 211, 232, 285, 319, 340, 350, 368, 419, 606): bureaucratic_debt/the_eastern_claim#w7457, bureaucratic_debt/the_eastern_claim#w7457occ2, bureaucratic_debt/the_eastern_claim#w7457occ3, bureaucratic_debt/the_eastern_claim#w7457occ4, bureaucratic_debt/the_eastern_claim#w7457occ5, bureaucratic_debt/the_eastern_claim#w7457occ6 …
+- **The reptilian woman (Sythara)** ×1 (lines 20): bureaucratic_debt/the_eastern_claim#w10occ10
+- **Sythara** ×8 (lines 20, 48, 71, 100, 101, 114, 136, 141) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w14907, bureaucratic_debt/the_eastern_claim#w14907occ2, bureaucratic_debt/the_eastern_claim#w14907occ3, bureaucratic_debt/the_eastern_claim#w14907occ4, bureaucratic_debt/the_eastern_claim#w14907occ5, bureaucratic_debt/the_eastern_claim#w14907occ6 …
+- **Subject: Female Reptilian** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w5871
+- **Height: 2.03m** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14908
+- **Muscle density: High** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14910
+- **Scar clusters (old combat): Right flank, left forearm** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14643
+- **Stance: Defensive/Guarding** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14911
+- **Probable mate-bond to primary target (Oreck)** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14913
+- **Threat Level: Moderate-High** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w3043
+- **Suggestion: Disarm first** ×1 (lines 21): bureaucratic_debt/the_eastern_claim#w14915
+- **eyes** ×14 (lines 24, 43, 61, 73, 79, 115, 130, 275, 368, 370, 424, 494, 562, 665): bureaucratic_debt/the_eastern_claim#w1180, bureaucratic_debt/the_eastern_claim#w1180occ2, bureaucratic_debt/the_eastern_claim#w1180occ3, bureaucratic_debt/the_eastern_claim#w1180occ4, bureaucratic_debt/the_eastern_claim#w1180occ5, bureaucratic_debt/the_eastern_claim#w1180occ6 …
+- **end** ×2 (lines 24, 669): bureaucratic_debt/the_eastern_claim#w1091, bureaucratic_debt/the_eastern_claim#w1091occ2
+- **wind** ×7 (lines 24, 155, 217, 295, 424, 490, 520) [variant of Wind]: bureaucratic_debt/the_eastern_claim#w579occ2, bureaucratic_debt/the_eastern_claim#w579occ3, bureaucratic_debt/the_eastern_claim#w579occ4, bureaucratic_debt/the_eastern_claim#w579occ5, bureaucratic_debt/the_eastern_claim#w579occ6, bureaucratic_debt/the_eastern_claim#w579occ7 …
+- **The armor** ×9 (lines 26, 149, 195, 211, 232, 285, 319, 368, 419): bureaucratic_debt/the_eastern_claim#w10occ12, bureaucratic_debt/the_eastern_claim#w10occ44, bureaucratic_debt/the_eastern_claim#w10occ51, bureaucratic_debt/the_eastern_claim#w10occ54, bureaucratic_debt/the_eastern_claim#w10occ57, bureaucratic_debt/the_eastern_claim#w10occ76 …
+- **ACT 2: THE FAMILY - A CALCULATION OF VULNERABILITIES** ×1 (lines 30) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ2
+- **Multiple juvenile bio-signs** ×1 (lines 33): bureaucratic_debt/the_eastern_claim#w2076
+- **Age range: 0.8 - 10.3 Earth-standard years** ×1 (lines 33): bureaucratic_debt/the_eastern_claim#w14926
+- **hand** ×17 (lines 35, 37, 59, 69, 114, 179, 232, 293, 328, 344, 346, 358, 394, 404, 465, 494, 516): bureaucratic_debt/the_eastern_claim#w1919, bureaucratic_debt/the_eastern_claim#w1919occ2, bureaucratic_debt/the_eastern_claim#w1919occ3, bureaucratic_debt/the_eastern_claim#w1919occ4, bureaucratic_debt/the_eastern_claim#w1919occ5, bureaucratic_debt/the_eastern_claim#w1919occ6 …
+- **forced** ×2 (lines 35, 551): bureaucratic_debt/the_eastern_claim#w1027, bureaucratic_debt/the_eastern_claim#w1027occ2
+- **The oldest juvenile (Vorrik)** ×1 (lines 37): bureaucratic_debt/the_eastern_claim#w10occ14
+- **Vorrik** ×3 (lines 37, 50, 128) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w14937, bureaucratic_debt/the_eastern_claim#w14937occ2, bureaucratic_debt/the_eastern_claim#w14937occ3
+- **voice** ×24 (lines 39, 86, 100, 103, 149, 155, 173, 177, 189, 248, 317, 352, 392, 396, 418, 430, 462, 477, 490, 498, 513, 560, 659): bureaucratic_debt/the_eastern_claim#w1472, bureaucratic_debt/the_eastern_claim#w1472occ2, bureaucratic_debt/the_eastern_claim#w1472occ3, bureaucratic_debt/the_eastern_claim#w1472occ4, bureaucratic_debt/the_eastern_claim#w1472occ5, bureaucratic_debt/the_eastern_claim#w1472occ6 …
+- **A hatchling. Designation: Kree** ×1 (lines 43): bureaucratic_debt/the_eastern_claim#w233occ5
+- **Kree** ×6 (lines 43, 48, 49, 69, 134) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w14944, bureaucratic_debt/the_eastern_claim#w14944occ2, bureaucratic_debt/the_eastern_claim#w14944occ3, bureaucratic_debt/the_eastern_claim#w14944occ4, bureaucratic_debt/the_eastern_claim#w14944occ5, bureaucratic_debt/the_eastern_claim#w14944occ6
+- **tail** ×2 (lines 43, 583): bureaucratic_debt/the_eastern_claim#w4779, bureaucratic_debt/the_eastern_claim#w4779occ2
+- **Bio-signature** ×1 (lines 45): bureaucratic_debt/the_eastern_claim#w12752occ2
+- **sound** ×13 (lines 49, 86, 91, 135, 141, 248, 260, 319, 340, 392, 448, 520) [variant of Sound, variant of SOUND]: bureaucratic_debt/the_eastern_claim#w567, bureaucratic_debt/the_eastern_claim#w567occ2, bureaucratic_debt/the_eastern_claim#w567occ3, bureaucratic_debt/the_eastern_claim#w567occ4, bureaucratic_debt/the_eastern_claim#w567occ5, bureaucratic_debt/the_eastern_claim#w567occ6 …
+- **stones** ×4 (lines 49, 273, 295, 509): bureaucratic_debt/the_eastern_claim#w1886, bureaucratic_debt/the_eastern_claim#w1886occ2, bureaucratic_debt/the_eastern_claim#w1886occ3, bureaucratic_debt/the_eastern_claim#w1886occ4
+- **heat** ×4 (lines 50, 91, 340, 350): bureaucratic_debt/the_eastern_claim#w536, bureaucratic_debt/the_eastern_claim#w536occ2, bureaucratic_debt/the_eastern_claim#w536occ4, bureaucratic_debt/the_eastern_claim#w536occ5
+- **ACT 3: ORECK EMERGES - THE UNCHANGED VARIABLE** ×1 (lines 54) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ3
+- **The back door** ×1 (lines 56): bureaucratic_debt/the_eastern_claim#w10occ17
+- **Subject: Oreck** ×1 (lines 59): bureaucratic_debt/the_eastern_claim#w5871occ2
+- **Status: Prime physical condition** ×1 (lines 59): bureaucratic_debt/the_eastern_claim#w3211
+- **condition** ×3 (lines 59, 115, 648): bureaucratic_debt/the_eastern_claim#w5119, bureaucratic_debt/the_eastern_claim#w5119occ2, bureaucratic_debt/the_eastern_claim#w5119occ3
+- **Chroniton decay signature: Stable** ×1 (lines 59): bureaucratic_debt/the_eastern_claim#w11004
+- **Weapon (Cleaver): Not in hand** ×1 (lines 59): bureaucratic_debt/the_eastern_claim#w9850
+- **Psychological profile: Elevated protective instinct** ×1 (lines 59): bureaucratic_debt/the_eastern_claim#w14959
+- **Threat Level: Extreme** ×2 (lines 59, 152): bureaucratic_debt/the_eastern_claim#w3043occ4, bureaucratic_debt/the_eastern_claim#w3043occ5
+- **The hearth fire** ×2 (lines 63, 91): bureaucratic_debt/the_eastern_claim#w10occ21, bureaucratic_debt/the_eastern_claim#w10occ30
+- **void** ×5 (lines 66, 388, 481, 620, 671) [variant of Void]: bureaucratic_debt/the_eastern_claim#w1123, bureaucratic_debt/the_eastern_claim#w1123occ2, bureaucratic_debt/the_eastern_claim#w1123occ3, bureaucratic_debt/the_eastern_claim#w1123occ4, bureaucratic_debt/the_eastern_claim#w1123occ5
+- **blood** ×5 (lines 66, 187, 293, 469, 579): bureaucratic_debt/the_eastern_claim#w3611, bureaucratic_debt/the_eastern_claim#w3611occ2, bureaucratic_debt/the_eastern_claim#w3611occ3, bureaucratic_debt/the_eastern_claim#w3611occ4, bureaucratic_debt/the_eastern_claim#w3611occ5
+- **ember** ×6 (lines 69, 114, 115, 134, 295): bureaucratic_debt/the_eastern_claim#w5575, bureaucratic_debt/the_eastern_claim#w5575occ2, bureaucratic_debt/the_eastern_claim#w5575occ3, bureaucratic_debt/the_eastern_claim#w5575occ4, bureaucratic_debt/the_eastern_claim#w5575occ5, bureaucratic_debt/the_eastern_claim#w5575occ6
+- **bright** ×2 (lines 69, 305): bureaucratic_debt/the_eastern_claim#w3868, bureaucratic_debt/the_eastern_claim#w3868occ2
+- **wrist** ×2 (lines 69, 344): bureaucratic_debt/the_eastern_claim#w8185, bureaucratic_debt/the_eastern_claim#w8185occ2
+- **Mika** ×3 (lines 71, 465, 494) [capitalised mid-sentence, also a Codex name: character Mika]: bureaucratic_debt/the_eastern_claim#w7362, bureaucratic_debt/the_eastern_claim#w7362occ2, bureaucratic_debt/the_eastern_claim#w7362occ3
+- **stone** ×14 (lines 72, 91, 101, 128, 256, 260, 322, 348, 358, 388, 440, 442, 490, 657): bureaucratic_debt/the_eastern_claim#w340, bureaucratic_debt/the_eastern_claim#w340occ2, bureaucratic_debt/the_eastern_claim#w340occ3, bureaucratic_debt/the_eastern_claim#w340occ4, bureaucratic_debt/the_eastern_claim#w340occ5, bureaucratic_debt/the_eastern_claim#w340occ6 …
+- **clan** ×3 (lines 73, 292, 293): bureaucratic_debt/the_eastern_claim#w14969, bureaucratic_debt/the_eastern_claim#w14969occ2, bureaucratic_debt/the_eastern_claim#w14969occ3
+- **the children** ×4 (lines 73, 86, 91, 127): bureaucratic_debt/the_eastern_claim#w20occ23, bureaucratic_debt/the_eastern_claim#w20occ25, bureaucratic_debt/the_eastern_claim#w20occ27, bureaucratic_debt/the_eastern_claim#w20occ52
+- **ACT 4: THE CONVERSATION - THE MORAL ALGORITHM** ×1 (lines 77) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ4
+- **They sat. Oreck** ×1 (lines 79): bureaucratic_debt/the_eastern_claim#w257occ2
+- **presence** ×3 (lines 79, 219, 532): bureaucratic_debt/the_eastern_claim#w863, bureaucratic_debt/the_eastern_claim#w863occ2, bureaucratic_debt/the_eastern_claim#w863occ3
+- **Karvex** ×3 (lines 81, 252, 324): bureaucratic_debt/the_eastern_claim#w14812, bureaucratic_debt/the_eastern_claim#w14812occ2, bureaucratic_debt/the_eastern_claim#w14812occ3
+- **The Ledger-Born** ×2 (lines 81, 113): bureaucratic_debt/the_eastern_claim#w10occ25, bureaucratic_debt/the_eastern_claim#w10occ38
+- **Ledger** ×7 (lines 81, 113, 115, 252, 265, 279, 514) [capitalised mid-sentence, variant of ledger]: bureaucratic_debt/the_eastern_claim#w14813, bureaucratic_debt/the_eastern_claim#w14813occ2, bureaucratic_debt/the_eastern_claim#w14813occ3, bureaucratic_debt/the_eastern_claim#w14813occ4, bureaucratic_debt/the_eastern_claim#w14813occ5, bureaucratic_debt/the_eastern_claim#w14813occ6 …
+- **The debt** ×6 (lines 81, 98, 112, 254, 498, 514): bureaucratic_debt/the_eastern_claim#w10occ26, bureaucratic_debt/the_eastern_claim#w10occ35, bureaucratic_debt/the_eastern_claim#w10occ37, bureaucratic_debt/the_eastern_claim#w10occ64, bureaucratic_debt/the_eastern_claim#w10occ134, bureaucratic_debt/the_eastern_claim#w10occ142
+- **the applicator** ×6 (lines 83, 155, 206, 228, 376, 538) [variant of The applicator]: bureaucratic_debt/the_eastern_claim#w20occ24, bureaucratic_debt/the_eastern_claim#w20occ69, bureaucratic_debt/the_eastern_claim#w20occ75, bureaucratic_debt/the_eastern_claim#w20occ87, bureaucratic_debt/the_eastern_claim#w20occ162, bureaucratic_debt/the_eastern_claim#w20occ265
+- **Heart rate: Increasing** ×1 (lines 84): bureaucratic_debt/the_eastern_claim#w11917
+- **Pupil dilation: 18%** ×1 (lines 84): bureaucratic_debt/the_eastern_claim#w14972
+- **Galvanic skin response: Spiking** ×1 (lines 84): bureaucratic_debt/the_eastern_claim#w14974
+- **Conclusion: Subject experiencing high stress/anger** ×1 (lines 84): bureaucratic_debt/the_eastern_claim#w8303
+- **Subject** ×8 (lines 84, 110, 139, 152, 320, 346) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w5871occ3, bureaucratic_debt/the_eastern_claim#w5871occ4, bureaucratic_debt/the_eastern_claim#w5871occ5, bureaucratic_debt/the_eastern_claim#w5871occ6, bureaucratic_debt/the_eastern_claim#w5871occ7, bureaucratic_debt/the_eastern_claim#w5871occ8 …
+- **story** ×4 (lines 86, 113, 115, 467): bureaucratic_debt/the_eastern_claim#w1966, bureaucratic_debt/the_eastern_claim#w1966occ2, bureaucratic_debt/the_eastern_claim#w1966occ3, bureaucratic_debt/the_eastern_claim#w1966occ4
+- **The ledger** ×2 (lines 88, 246) [variant of THE LEDGER]: bureaucratic_debt/the_eastern_claim#w10occ28, bureaucratic_debt/the_eastern_claim#w10occ60
+- **ledger** ×7 (lines 88, 159, 332, 372, 496, 661) [variant of Ledger]: bureaucratic_debt/the_eastern_claim#w14744, bureaucratic_debt/the_eastern_claim#w14744occ2, bureaucratic_debt/the_eastern_claim#w14744occ5, bureaucratic_debt/the_eastern_claim#w14744occ6, bureaucratic_debt/the_eastern_claim#w14744occ7, bureaucratic_debt/the_eastern_claim#w14744occ8 …
+- **THE LEDGER** ×1 (lines 89) [all caps, variant of The ledger]: bureaucratic_debt/the_eastern_claim#w5472occ7
+- **The stone** ×3 (lines 91, 358, 442): bureaucratic_debt/the_eastern_claim#w10occ31, bureaucratic_debt/the_eastern_claim#w10occ101, bureaucratic_debt/the_eastern_claim#w10occ119
+- **water** ×11 (lines 91, 330, 340, 350, 384, 386, 388, 438, 490): bureaucratic_debt/the_eastern_claim#w571, bureaucratic_debt/the_eastern_claim#w571occ2, bureaucratic_debt/the_eastern_claim#w571occ3, bureaucratic_debt/the_eastern_claim#w571occ4, bureaucratic_debt/the_eastern_claim#w571occ5, bureaucratic_debt/the_eastern_claim#w571occ6 …
+- **air** ×12 (lines 91, 244, 248, 295, 346, 370, 386, 404, 424, 448, 585, 626): bureaucratic_debt/the_eastern_claim#w1245, bureaucratic_debt/the_eastern_claim#w1245occ2, bureaucratic_debt/the_eastern_claim#w1245occ3, bureaucratic_debt/the_eastern_claim#w1245occ4, bureaucratic_debt/the_eastern_claim#w1245occ5, bureaucratic_debt/the_eastern_claim#w1245occ6 …
+- **The water** ×5 (lines 91, 340, 384, 386, 438): bureaucratic_debt/the_eastern_claim#w10occ33, bureaucratic_debt/the_eastern_claim#w10occ94, bureaucratic_debt/the_eastern_claim#w10occ105, bureaucratic_debt/the_eastern_claim#w10occ106, bureaucratic_debt/the_eastern_claim#w10occ118
+- **the elemental lockdown** ×1 (lines 95): bureaucratic_debt/the_eastern_claim#w20occ30
+- **cold** ×13 (lines 95, 187, 223, 260, 322, 340, 384, 428, 500, 555, 577, 579, 633): bureaucratic_debt/the_eastern_claim#w2268, bureaucratic_debt/the_eastern_claim#w2268occ2, bureaucratic_debt/the_eastern_claim#w2268occ3, bureaucratic_debt/the_eastern_claim#w2268occ4, bureaucratic_debt/the_eastern_claim#w2268occ5, bureaucratic_debt/the_eastern_claim#w2268occ7 …
+- **words** ×7 (lines 102, 232, 378, 448, 640, 663, 665): bureaucratic_debt/the_eastern_claim#w1130, bureaucratic_debt/the_eastern_claim#w1130occ2, bureaucratic_debt/the_eastern_claim#w1130occ3, bureaucratic_debt/the_eastern_claim#w1130occ4, bureaucratic_debt/the_eastern_claim#w1130occ5, bureaucratic_debt/the_eastern_claim#w1130occ6 …
+- **CONTRACT** ×4 (lines 107, 449, 488, 505) [all caps]: bureaucratic_debt/the_eastern_claim#w14984, bureaucratic_debt/the_eastern_claim#w14984occ2, bureaucratic_debt/the_eastern_claim#w14984occ3, bureaucratic_debt/the_eastern_claim#w14984occ4
+- **the cleaver** ×1 (lines 109): bureaucratic_debt/the_eastern_claim#w20occ36
+- **cleaver** ×4 (lines 109, 179, 404, 635): bureaucratic_debt/the_eastern_claim#w12374, bureaucratic_debt/the_eastern_claim#w12374occ2, bureaucratic_debt/the_eastern_claim#w12374occ3, bureaucratic_debt/the_eastern_claim#w12374occ4
+- **core** ×3 (lines 110, 289, 350): bureaucratic_debt/the_eastern_claim#w104, bureaucratic_debt/the_eastern_claim#w104occ2, bureaucratic_debt/the_eastern_claim#w104occ3
+- **the hearth** ×1 (lines 114): bureaucratic_debt/the_eastern_claim#w20occ38
+- **the scales over his heart** ×1 (lines 114): bureaucratic_debt/the_eastern_claim#w20occ40
+- **250** ×3 (lines 115, 452, 494) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w11511, bureaucratic_debt/the_eastern_claim#w11511occ2, bureaucratic_debt/the_eastern_claim#w11511occ3
+- **line** ×2 (lines 117, 346): bureaucratic_debt/the_eastern_claim#w1372, bureaucratic_debt/the_eastern_claim#w1372occ2
+- **jagged** ×2 (lines 117, 550): bureaucratic_debt/the_eastern_claim#w11110, bureaucratic_debt/the_eastern_claim#w11110occ2
+- **First Tongue** ×3 (lines 117, 452, 465) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w1678, bureaucratic_debt/the_eastern_claim#w1678occ2, bureaucratic_debt/the_eastern_claim#w1678occ3
+- **The goodbye** ×1 (lines 125): bureaucratic_debt/the_eastern_claim#w10occ41
+- **the warm stone** ×1 (lines 128): bureaucratic_debt/the_eastern_claim#w20occ53
+- **the eyes on the high rock** ×1 (lines 130): bureaucratic_debt/the_eastern_claim#w20occ54
+- **rock** ×5 (lines 130, 364, 481, 530, 631): bureaucratic_debt/the_eastern_claim#w632, bureaucratic_debt/the_eastern_claim#w632occ2, bureaucratic_debt/the_eastern_claim#w632occ3, bureaucratic_debt/the_eastern_claim#w632occ4, bureaucratic_debt/the_eastern_claim#w632occ5
+- **the ecosystem of the family** ×1 (lines 132): bureaucratic_debt/the_eastern_claim#w20occ56
+- **the home-fire** ×1 (lines 134): bureaucratic_debt/the_eastern_claim#w20occ59
+- **The sound** ×1 (lines 141): bureaucratic_debt/the_eastern_claim#w10occ43
+- **the settlement** ×1 (lines 147): bureaucratic_debt/the_eastern_claim#w20occ63
+- **The thing in your head** ×1 (lines 149): bureaucratic_debt/the_eastern_claim#w10occ45
+- **the readout** ×1 (lines 152): bureaucratic_debt/the_eastern_claim#w20occ64
+- **the badlands** ×2 (lines 155, 173): bureaucratic_debt/the_eastern_claim#w20occ66, bureaucratic_debt/the_eastern_claim#w20occ74
+- **the Five Mikas** ×2 (lines 155, 388) [variant of The Five Mikas]: bureaucratic_debt/the_eastern_claim#w20occ67, bureaucratic_debt/the_eastern_claim#w20occ167
+- **Violet** ×4 (lines 155, 388, 394, 452) [capitalised mid-sentence, variant of violet]: bureaucratic_debt/the_eastern_claim#w7220, bureaucratic_debt/the_eastern_claim#w7220occ2, bureaucratic_debt/the_eastern_claim#w7220occ3, bureaucratic_debt/the_eastern_claim#w7220occ4
+- **storm** ×2 (lines 158, 462): bureaucratic_debt/the_eastern_claim#w4716, bureaucratic_debt/the_eastern_claim#w4716occ2
+- **sky** ×5 (lines 158, 171, 293, 346, 631): bureaucratic_debt/the_eastern_claim#w445, bureaucratic_debt/the_eastern_claim#w445occ2, bureaucratic_debt/the_eastern_claim#w445occ3, bureaucratic_debt/the_eastern_claim#w445occ4, bureaucratic_debt/the_eastern_claim#w445occ5
+- **the sky** ×4 (lines 171, 293, 346, 631): bureaucratic_debt/the_eastern_claim#w20occ73, bureaucratic_debt/the_eastern_claim#w20occ114, bureaucratic_debt/the_eastern_claim#w20occ144, bureaucratic_debt/the_eastern_claim#w20occ298
+- **reality** ×6 (lines 173, 346, 450, 475, 633, 661): bureaucratic_debt/the_eastern_claim#w62, bureaucratic_debt/the_eastern_claim#w62occ2, bureaucratic_debt/the_eastern_claim#w62occ3, bureaucratic_debt/the_eastern_claim#w62occ4, bureaucratic_debt/the_eastern_claim#w62occ5, bureaucratic_debt/the_eastern_claim#w62occ6
+- **FEDERATED REMNANT COUNCIL** ×1 (lines 175) [all caps]: bureaucratic_debt/the_eastern_claim#w15015
+- **DESIGNATE: GERALT OF THE DRAGON** ×1 (lines 175) [all caps]: bureaucratic_debt/the_eastern_claim#w15017
+- **Federation** ×10 (lines 177, 234, 258, 275, 313, 315, 570, 598, 631) [capitalised mid-sentence, variant of FEDERATION, also a Codex name: faction Federation]: bureaucratic_debt/the_eastern_claim#w7822, bureaucratic_debt/the_eastern_claim#w7822occ2, bureaucratic_debt/the_eastern_claim#w7822occ3, bureaucratic_debt/the_eastern_claim#w7822occ4, bureaucratic_debt/the_eastern_claim#w7822occ5, bureaucratic_debt/the_eastern_claim#w7822occ6 …
+- **POST-CONFLICT ACCORDS** ×1 (lines 185) [all caps]: bureaucratic_debt/the_eastern_claim#w15029
+- **IRONSPIRE** ×1 (lines 185) [all caps, variant of Ironspire]: bureaucratic_debt/the_eastern_claim#w15046
+- **SUNDRIFT** ×1 (lines 185) [all caps]: bureaucratic_debt/the_eastern_claim#w15047
+- **FALCON RIDGE ENCLAVE** ×1 (lines 185) [all caps]: bureaucratic_debt/the_eastern_claim#w14706
+- **Colonial charter** ×1 (lines 191): bureaucratic_debt/the_eastern_claim#w15052
+- **Article 14** ×1 (lines 191) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15054
+- **self** ×3 (lines 191, 467, 570): bureaucratic_debt/the_eastern_claim#w994, bureaucratic_debt/the_eastern_claim#w994occ2, bureaucratic_debt/the_eastern_claim#w994occ3
+- **FEDERATION** ×3 (lines 197, 624) [all caps, variant of Federation, also a Codex name: faction Federation]: bureaucratic_debt/the_eastern_claim#w15059, bureaucratic_debt/the_eastern_claim#w15059occ2, bureaucratic_debt/the_eastern_claim#w15059occ3
+- **Ironspire** ×3 (lines 201, 275, 636) [capitalised mid-sentence, variant of IRONSPIRE]: bureaucratic_debt/the_eastern_claim#w2635, bureaucratic_debt/the_eastern_claim#w2635occ2, bureaucratic_debt/the_eastern_claim#w2635occ3
+- **ANCHOR** ×3 (lines 215, 432, 479) [all caps, variant of Anchor]: bureaucratic_debt/the_eastern_claim#w12970, bureaucratic_debt/the_eastern_claim#w12970occ2, bureaucratic_debt/the_eastern_claim#w12970occ3
+- **stillness** ×3 (lines 217, 326, 532): bureaucratic_debt/the_eastern_claim#w6647, bureaucratic_debt/the_eastern_claim#w6647occ2, bureaucratic_debt/the_eastern_claim#w6647occ3
+- **mind** ×8 (lines 217, 260, 275, 326, 513, 534, 538, 591): bureaucratic_debt/the_eastern_claim#w1750, bureaucratic_debt/the_eastern_claim#w1750occ2, bureaucratic_debt/the_eastern_claim#w1750occ3, bureaucratic_debt/the_eastern_claim#w1750occ4, bureaucratic_debt/the_eastern_claim#w1750occ5, bureaucratic_debt/the_eastern_claim#w1750occ6 …
+- **Companion Protocol** ×6 (lines 219, 244, 303, 308, 326, 340) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15079, bureaucratic_debt/the_eastern_claim#w15079occ2, bureaucratic_debt/the_eastern_claim#w15079occ3, bureaucratic_debt/the_eastern_claim#w15079occ4, bureaucratic_debt/the_eastern_claim#w15079occ5, bureaucratic_debt/the_eastern_claim#w15079occ6
+- **Luminaire** ×20 (lines 221, 256, 282, 352, 372, 410, 420, 462, 477, 490, 498, 513, 532, 560, 570, 593, 600, 633, 648, 657) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w11797, bureaucratic_debt/the_eastern_claim#w11797occ2, bureaucratic_debt/the_eastern_claim#w11797occ3, bureaucratic_debt/the_eastern_claim#w11797occ4, bureaucratic_debt/the_eastern_claim#w11797occ5, bureaucratic_debt/the_eastern_claim#w11797occ6 …
+- **Sound** ×2 (lines 221) [capitalised mid-sentence, variant of sound, variant of SOUND]: bureaucratic_debt/the_eastern_claim#w1297, bureaucratic_debt/the_eastern_claim#w1297occ2
+- **Light** ×3 (lines 221, 254) [capitalised mid-sentence, variant of light, variant of LIGHT]: bureaucratic_debt/the_eastern_claim#w6849, bureaucratic_debt/the_eastern_claim#w6849occ2, bureaucratic_debt/the_eastern_claim#w6849occ3
+- **Anchor** ×7 (lines 221, 228, 279, 375, 408, 514) [capitalised mid-sentence, variant of ANCHOR]: bureaucratic_debt/the_eastern_claim#w11030, bureaucratic_debt/the_eastern_claim#w11030occ2, bureaucratic_debt/the_eastern_claim#w11030occ3, bureaucratic_debt/the_eastern_claim#w11030occ4, bureaucratic_debt/the_eastern_claim#w11030occ6, bureaucratic_debt/the_eastern_claim#w11030occ7 …
+- **resonance** ×3 (lines 221, 375, 551): bureaucratic_debt/the_eastern_claim#w496, bureaucratic_debt/the_eastern_claim#w496occ2, bureaucratic_debt/the_eastern_claim#w496occ3
+- **desert** ×1 (lines 223): bureaucratic_debt/the_eastern_claim#w1508
+- **awake** ×3 (lines 223, 234, 511): bureaucratic_debt/the_eastern_claim#w1830, bureaucratic_debt/the_eastern_claim#w1830occ2, bureaucratic_debt/the_eastern_claim#w1830occ3
+- **scars** ×2 (lines 225, 226): bureaucratic_debt/the_eastern_claim#w5323, bureaucratic_debt/the_eastern_claim#w5323occ2
+- **Hub** ×2 (lines 225, 494) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w13950, bureaucratic_debt/the_eastern_claim#w13950occ2
+- **hands** ×4 (lines 226, 315, 428, 530): bureaucratic_debt/the_eastern_claim#w570, bureaucratic_debt/the_eastern_claim#w570occ2, bureaucratic_debt/the_eastern_claim#w570occ3, bureaucratic_debt/the_eastern_claim#w570occ4
+- **neural interface scars** ×1 (lines 226): bureaucratic_debt/the_eastern_claim#w1037
+- **assimilation** ×2 (lines 228, 305): bureaucratic_debt/the_eastern_claim#w12538, bureaucratic_debt/the_eastern_claim#w12538occ2
+- **conversation** ×2 (lines 234, 532): bureaucratic_debt/the_eastern_claim#w4037, bureaucratic_debt/the_eastern_claim#w4037occ2
+- **light** ×11 (lines 242, 258, 265, 346, 358, 420, 428, 494, 511, 538, 553) [variant of Light, variant of LIGHT]: bureaucratic_debt/the_eastern_claim#w1136, bureaucratic_debt/the_eastern_claim#w1136occ2, bureaucratic_debt/the_eastern_claim#w1136occ3, bureaucratic_debt/the_eastern_claim#w1136occ4, bureaucratic_debt/the_eastern_claim#w1136occ5, bureaucratic_debt/the_eastern_claim#w1136occ6 …
+- **megaliths** ×1 (lines 244): bureaucratic_debt/the_eastern_claim#w15092
+- **waking** ×3 (lines 244, 570, 612): bureaucratic_debt/the_eastern_claim#w3561, bureaucratic_debt/the_eastern_claim#w3561occ2, bureaucratic_debt/the_eastern_claim#w3561occ3
+- **ledger-keeper** ×1 (lines 246): bureaucratic_debt/the_eastern_claim#w14744occ3
+- **senses** ×2 (lines 248, 305): bureaucratic_debt/the_eastern_claim#w7871, bureaucratic_debt/the_eastern_claim#w7871occ2
+- **function** ×3 (lines 252, 254, 279): bureaucratic_debt/the_eastern_claim#w3276, bureaucratic_debt/the_eastern_claim#w3276occ2, bureaucratic_debt/the_eastern_claim#w3276occ3
+- **awakening** ×2 (lines 252, 532): bureaucratic_debt/the_eastern_claim#w6039, bureaucratic_debt/the_eastern_claim#w6039occ2
+- **world** ×10 (lines 254, 279, 305, 358, 362, 410, 478, 490, 520, 661): bureaucratic_debt/the_eastern_claim#w510, bureaucratic_debt/the_eastern_claim#w510occ2, bureaucratic_debt/the_eastern_claim#w510occ3, bureaucratic_debt/the_eastern_claim#w510occ4, bureaucratic_debt/the_eastern_claim#w510occ5, bureaucratic_debt/the_eastern_claim#w510occ6 …
+- **coordinates** ×2 (lines 260, 452): bureaucratic_debt/the_eastern_claim#w1149, bureaucratic_debt/the_eastern_claim#w1149occ2
+- **memory** ×4 (lines 260, 358, 465, 532): bureaucratic_debt/the_eastern_claim#w768, bureaucratic_debt/the_eastern_claim#w768occ2, bureaucratic_debt/the_eastern_claim#w768occ3, bureaucratic_debt/the_eastern_claim#w768occ4
+- **Forgotten Valley** ×3 (lines 262, 313, 330) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w10317, bureaucratic_debt/the_eastern_claim#w10317occ2, bureaucratic_debt/the_eastern_claim#w10317occ3
+- **Site Prime** ×1 (lines 262) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w4132
+- **The Ghost Spire** ×4 (lines 262, 372, 475, 657): bureaucratic_debt/the_eastern_claim#w10occ70, bureaucratic_debt/the_eastern_claim#w10occ104, bureaucratic_debt/the_eastern_claim#w10occ127, bureaucratic_debt/the_eastern_claim#w10occ179
+- **Ghost Spire** ×8 (lines 262, 372, 475, 518, 532, 556, 631, 657) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w11719, bureaucratic_debt/the_eastern_claim#w11719occ2, bureaucratic_debt/the_eastern_claim#w11719occ3, bureaucratic_debt/the_eastern_claim#w11719occ4, bureaucratic_debt/the_eastern_claim#w11719occ5, bureaucratic_debt/the_eastern_claim#w11719occ6 …
+- **Spire** ×22 (lines 262, 264, 273, 308, 360, 372, 390, 398, 475, 478, 481, 490, 494, 511, 518, 532, 556, 570, 620, 631, 638, 657) [capitalised mid-sentence, variant of SPIRE, variant of spire]: bureaucratic_debt/the_eastern_claim#w11128, bureaucratic_debt/the_eastern_claim#w11128occ2, bureaucratic_debt/the_eastern_claim#w11128occ3, bureaucratic_debt/the_eastern_claim#w11128occ4, bureaucratic_debt/the_eastern_claim#w11128occ5, bureaucratic_debt/the_eastern_claim#w11128occ6 …
+- **Void Spire** ×2 (lines 264, 273) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w5570, bureaucratic_debt/the_eastern_claim#w5570occ2
+- **choice** ×4 (lines 267, 463, 496, 635): bureaucratic_debt/the_eastern_claim#w294, bureaucratic_debt/the_eastern_claim#w294occ2, bureaucratic_debt/the_eastern_claim#w294occ3, bureaucratic_debt/the_eastern_claim#w294occ4
+- **chroniton-flecked eyes** ×1 (lines 275): bureaucratic_debt/the_eastern_claim#w10964occ2
+- **valley** ×9 (lines 275, 293, 352, 390, 404, 426, 520, 530, 663): bureaucratic_debt/the_eastern_claim#w2643, bureaucratic_debt/the_eastern_claim#w2643occ2, bureaucratic_debt/the_eastern_claim#w2643occ3, bureaucratic_debt/the_eastern_claim#w2643occ4, bureaucratic_debt/the_eastern_claim#w2643occ5, bureaucratic_debt/the_eastern_claim#w2643occ6 …
+- **god** ×3 (lines 275, 293, 494): bureaucratic_debt/the_eastern_claim#w8628, bureaucratic_debt/the_eastern_claim#w8628occ2, bureaucratic_debt/the_eastern_claim#w8628occ3
+- **payment** ×2 (lines 279, 492): bureaucratic_debt/the_eastern_claim#w8867, bureaucratic_debt/the_eastern_claim#w8867occ2
+- **Geralt’s back** ×1 (lines 285): bureaucratic_debt/the_eastern_claim#w6822occ45
+- **spine** ×2 (lines 285, 414): bureaucratic_debt/the_eastern_claim#w7819, bureaucratic_debt/the_eastern_claim#w7819occ2
+- **Morse code** ×1 (lines 285): bureaucratic_debt/the_eastern_claim#w15107
+- **Earth’s wars** ×1 (lines 285): bureaucratic_debt/the_eastern_claim#w116occ2
+- **.--- ..- ... - / -.. --- / ..** ×1 (lines 286) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#p7occ278
+- **Armor core** ×1 (lines 289): bureaucratic_debt/the_eastern_claim#w8921
+- **neural lockdown** ×1 (lines 289): bureaucratic_debt/the_eastern_claim#w1037occ2
+- **Five Mikas** ×3 (lines 295, 509, 638) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w2023occ6, bureaucratic_debt/the_eastern_claim#w2023occ12, bureaucratic_debt/the_eastern_claim#w2023occ15
+- **sunlight** ×1 (lines 295): bureaucratic_debt/the_eastern_claim#w1400
+- **red stones** ×1 (lines 295): bureaucratic_debt/the_eastern_claim#w794occ2
+- **cobalt** ×1 (lines 295): bureaucratic_debt/the_eastern_claim#w13105
+- **violet** ×2 (lines 295, 550) [variant of Violet]: bureaucratic_debt/the_eastern_claim#w7233, bureaucratic_debt/the_eastern_claim#w7233occ3
+- **journey** ×1 (lines 301): bureaucratic_debt/the_eastern_claim#w2275
+- **trek** ×1 (lines 301): bureaucratic_debt/the_eastern_claim#w14705
+- **convergence** ×1 (lines 301): bureaucratic_debt/the_eastern_claim#w949
+- **safe path** ×1 (lines 303): bureaucratic_debt/the_eastern_claim#w2408
+- **predator’s territory** ×1 (lines 303): bureaucratic_debt/the_eastern_claim#w5709occ2
+- **hidden spring** ×1 (lines 303): bureaucratic_debt/the_eastern_claim#w2715
+- **waste** ×1 (lines 303): bureaucratic_debt/the_eastern_claim#w3108
+- **vessel** ×3 (lines 303, 420): bureaucratic_debt/the_eastern_claim#w2960, bureaucratic_debt/the_eastern_claim#w2960occ2, bureaucratic_debt/the_eastern_claim#w2960occ3
+- **heat-haze** ×1 (lines 305): bureaucratic_debt/the_eastern_claim#w536occ3
+- **distant creatures** ×1 (lines 305): bureaucratic_debt/the_eastern_claim#w1707occ2
+- **subsonic grind** ×1 (lines 305): bureaucratic_debt/the_eastern_claim#w12913
+- **continental plates** ×1 (lines 305): bureaucratic_debt/the_eastern_claim#w217
+- **Neural load** ×1 (lines 307): bureaucratic_debt/the_eastern_claim#w1195
+- **safe parameters** ×1 (lines 307): bureaucratic_debt/the_eastern_claim#w2408occ2
+- **Anchor symbiosis** ×1 (lines 307): bureaucratic_debt/the_eastern_claim#w11030occ5
+- **stasis** ×2 (lines 307, 616): bureaucratic_debt/the_eastern_claim#w388, bureaucratic_debt/the_eastern_claim#w388occ2
+- **lips** ×2 (lines 308, 469): bureaucratic_debt/the_eastern_claim#w6957, bureaucratic_debt/the_eastern_claim#w6957occ2
+- **threshold** ×4 (lines 308, 392, 463, 595): bureaucratic_debt/the_eastern_claim#w2052, bureaucratic_debt/the_eastern_claim#w2052occ2, bureaucratic_debt/the_eastern_claim#w2052occ3, bureaucratic_debt/the_eastern_claim#w2052occ4
+- **80%** ×5 (lines 308, 375, 376, 460, 471) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w13957, bureaucratic_debt/the_eastern_claim#w13957occ2, bureaucratic_debt/the_eastern_claim#w13957occ3, bureaucratic_debt/the_eastern_claim#w13957occ4, bureaucratic_debt/the_eastern_claim#w13957occ5
+- **the Spire** ×7 (lines 308, 360, 390, 398, 481, 490, 570): bureaucratic_debt/the_eastern_claim#w20occ124, bureaucratic_debt/the_eastern_claim#w20occ153, bureaucratic_debt/the_eastern_claim#w20occ169, bureaucratic_debt/the_eastern_claim#w20occ181, bureaucratic_debt/the_eastern_claim#w20occ233, bureaucratic_debt/the_eastern_claim#w20occ238 …
+- **fever patient** ×1 (lines 310): bureaucratic_debt/the_eastern_claim#w13135
+- **make room for her** ×1 (lines 311): bureaucratic_debt/the_eastern_claim#w2355occ2
+- **soldiers** ×1 (lines 315): bureaucratic_debt/the_eastern_claim#w4818
+- **diplomatic skiff** ×1 (lines 315): bureaucratic_debt/the_eastern_claim#w3847
+- **canyon floor** ×1 (lines 315): bureaucratic_debt/the_eastern_claim#w10662occ5
+- **hatch** ×1 (lines 315): bureaucratic_debt/the_eastern_claim#w3821
+- **Emissary** ×3 (lines 315, 322, 328) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15124, bureaucratic_debt/the_eastern_claim#w15124occ2, bureaucratic_debt/the_eastern_claim#w15124occ3
+- **body** ×3 (lines 319, 350, 424): bureaucratic_debt/the_eastern_claim#w565, bureaucratic_debt/the_eastern_claim#w565occ2, bureaucratic_debt/the_eastern_claim#w565occ3
+- **Threat! Threat! Energy signature masked! Subject is not biological!** ×1 (lines 320): bureaucratic_debt/the_eastern_claim#w3043occ7
+- **tools** ×1 (lines 322): bureaucratic_debt/the_eastern_claim#w2862
+- **ledger-stone** ×1 (lines 322): bureaucratic_debt/the_eastern_claim#w14744occ4
+- **panic** ×1 (lines 326): bureaucratic_debt/the_eastern_claim#w4641
+- **smoke-charge** ×1 (lines 328): bureaucratic_debt/the_eastern_claim#w7928
+- **belt** ×1 (lines 328): bureaucratic_debt/the_eastern_claim#w7466
+- **canyon trail** ×1 (lines 328): bureaucratic_debt/the_eastern_claim#w10662occ6
+- **raging river** ×1 (lines 328): bureaucratic_debt/the_eastern_claim#w4793
+- **foreclosure** ×2 (lines 328, 348) [variant of FORECLOSURE]: bureaucratic_debt/the_eastern_claim#w14819, bureaucratic_debt/the_eastern_claim#w14819occ2
+- **cold water** ×1 (lines 330): bureaucratic_debt/the_eastern_claim#w2268occ6
+- **current** ×2 (lines 330, 344): bureaucratic_debt/the_eastern_claim#w580, bureaucratic_debt/the_eastern_claim#w580occ2
+- **chase** ×3 (lines 330, 346, 348): bureaucratic_debt/the_eastern_claim#w10492, bureaucratic_debt/the_eastern_claim#w10492occ2, bureaucratic_debt/the_eastern_claim#w10492occ3
+- **war** ×2 (lines 332, 598): bureaucratic_debt/the_eastern_claim#w4695, bureaucratic_debt/the_eastern_claim#w4695occ2
+- **BOOK 9 - epic 3 THE GHOST SPIRE** ×1 (lines 336): bureaucratic_debt/the_eastern_claim#w15129
+- **SPIRE** ×3 (lines 336, 432, 505) [all caps, variant of Spire, variant of spire]: bureaucratic_debt/the_eastern_claim#w15131, bureaucratic_debt/the_eastern_claim#w15131occ2, bureaucratic_debt/the_eastern_claim#w15131occ3
+- **ACT 1: THE RIVER'S DELIVERANCE** ×1 (lines 338) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ12
+- **liquid absence** ×1 (lines 340): bureaucratic_debt/the_eastern_claim#w33
+- **orientation** ×1 (lines 340): bureaucratic_debt/the_eastern_claim#w5224
+- **scaled hand** ×1 (lines 344): bureaucratic_debt/the_eastern_claim#w3786occ2
+- **roaring dark** ×1 (lines 344): bureaucratic_debt/the_eastern_claim#w12440
+- **surface** ×3 (lines 344, 386, 428): bureaucratic_debt/the_eastern_claim#w398, bureaucratic_debt/the_eastern_claim#w398occ2, bureaucratic_debt/the_eastern_claim#w398occ3
+- **gasping** ×1 (lines 344): bureaucratic_debt/the_eastern_claim#w7402
+- **white foam** ×1 (lines 344): bureaucratic_debt/the_eastern_claim#w2131occ2
+- **The Auditor** ×7 (lines 346, 392, 428, 454, 483, 500, 503): bureaucratic_debt/the_eastern_claim#w10occ95, bureaucratic_debt/the_eastern_claim#w10occ108, bureaucratic_debt/the_eastern_claim#w10occ116, bureaucratic_debt/the_eastern_claim#w10occ122, bureaucratic_debt/the_eastern_claim#w10occ130, bureaucratic_debt/the_eastern_claim#w10occ135 …
+- **Auditor** ×8 (lines 346, 392, 428, 450, 454, 483, 500, 503) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15135, bureaucratic_debt/the_eastern_claim#w15135occ2, bureaucratic_debt/the_eastern_claim#w15135occ3, bureaucratic_debt/the_eastern_claim#w15135occ4, bureaucratic_debt/the_eastern_claim#w15135occ5, bureaucratic_debt/the_eastern_claim#w15135occ6 …
+- **canyon rim** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w10662occ7
+- **scribing motion** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w15136
+- **cold blue light** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w2268occ8
+- **filing notation** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w7127
+- **collection** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w1805
+- **Route** ×1 (lines 346): bureaucratic_debt/the_eastern_claim#w15137
+- **Watercourse 7-B** ×1 (lines 346) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15138
+- **ETA** ×1 (lines 346) [all caps]: bureaucratic_debt/the_eastern_claim#w15140
+- **gravel bar** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w4875
+- **vomited river water** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w15143
+- **shaking** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w10079
+- **friction heat** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w188
+- **limbs** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w1319
+- **clothes** ×1 (lines 350): bureaucratic_debt/the_eastern_claim#w7169
+- **glow** ×2 (lines 358, 511): bureaucratic_debt/the_eastern_claim#w1791, bureaucratic_debt/the_eastern_claim#w1791occ2
+- **the shore** ×1 (lines 364): bureaucratic_debt/the_eastern_claim#w20occ155
+- **island** ×9 (lines 364, 366, 368, 386, 388, 394, 440, 473, 530): bureaucratic_debt/the_eastern_claim#w2063, bureaucratic_debt/the_eastern_claim#w2063occ2, bureaucratic_debt/the_eastern_claim#w2063occ3, bureaucratic_debt/the_eastern_claim#w2063occ4, bureaucratic_debt/the_eastern_claim#w2063occ5, bureaucratic_debt/the_eastern_claim#w2063occ6 …
+- **dark rock** ×2 (lines 364, 530): bureaucratic_debt/the_eastern_claim#w1698occ3, bureaucratic_debt/the_eastern_claim#w1698occ5
+- **the island** ×6 (lines 366, 388, 394, 440, 473, 530): bureaucratic_debt/the_eastern_claim#w20occ157, bureaucratic_debt/the_eastern_claim#w20occ166, bureaucratic_debt/the_eastern_claim#w20occ174, bureaucratic_debt/the_eastern_claim#w20occ206, bureaucratic_debt/the_eastern_claim#w20occ225, bureaucratic_debt/the_eastern_claim#w20occ259
+- **Symbiosis** ×4 (lines 376, 396, 412, 471) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w13005, bureaucratic_debt/the_eastern_claim#w13005occ2, bureaucratic_debt/the_eastern_claim#w13005occ3, bureaucratic_debt/the_eastern_claim#w13005occ4
+- **the valley entrance** ×3 (lines 390, 404, 530): bureaucratic_debt/the_eastern_claim#w20occ170, bureaucratic_debt/the_eastern_claim#w20occ185, bureaucratic_debt/the_eastern_claim#w20occ260
+- **the path** ×1 (lines 392): bureaucratic_debt/the_eastern_claim#w20occ172
+- **heartbeat** ×2 (lines 394, 511): bureaucratic_debt/the_eastern_claim#w1450, bureaucratic_debt/the_eastern_claim#w1450occ2
+- **the soil** ×2 (lines 396, 481) [variant of The soil]: bureaucratic_debt/the_eastern_claim#w20occ177, bureaucratic_debt/the_eastern_claim#w20occ236
+- **the seed** ×2 (lines 396, 481): bureaucratic_debt/the_eastern_claim#w20occ178, bureaucratic_debt/the_eastern_claim#w20occ237
+- **The soil** ×1 (lines 396) [variant of the soil]: bureaucratic_debt/the_eastern_claim#w10occ109
+- **null-space** ×2 (lines 398, 473): bureaucratic_debt/the_eastern_claim#w12993occ4, bureaucratic_debt/the_eastern_claim#w12993occ5
+- **the fractured air** ×1 (lines 404): bureaucratic_debt/the_eastern_claim#w20occ184
+- **the cardinal points** ×1 (lines 404): bureaucratic_debt/the_eastern_claim#w20occ186
+- **redefinition** ×2 (lines 410, 462): bureaucratic_debt/the_eastern_claim#w15171, bureaucratic_debt/the_eastern_claim#w15171occ2
+- **the memories of a slave** ×1 (lines 410): bureaucratic_debt/the_eastern_claim#w20occ187
+- **the gentle hum of the sleeping Needles** ×1 (lines 410): bureaucratic_debt/the_eastern_claim#w20occ188
+- **the pain** ×1 (lines 414): bureaucratic_debt/the_eastern_claim#w20occ191
+- **risk** ×3 (lines 418, 596, 606): bureaucratic_debt/the_eastern_claim#w914, bureaucratic_debt/the_eastern_claim#w914occ2, bureaucratic_debt/the_eastern_claim#w914occ3
+- **silver thread** ×2 (lines 420, 513): bureaucratic_debt/the_eastern_claim#w7438occ2, bureaucratic_debt/the_eastern_claim#w7438occ3
+- **75%** ×3 (lines 422, 573, 596) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15176, bureaucratic_debt/the_eastern_claim#w15176occ2, bureaucratic_debt/the_eastern_claim#w15176occ3
+- **scroll** ×6 (lines 428, 446, 454, 483, 500, 503): bureaucratic_debt/the_eastern_claim#w15178, bureaucratic_debt/the_eastern_claim#w15178occ2, bureaucratic_debt/the_eastern_claim#w15178occ3, bureaucratic_debt/the_eastern_claim#w15178occ4, bureaucratic_debt/the_eastern_claim#w15178occ5, bureaucratic_debt/the_eastern_claim#w15178occ6
+- **law** ×2 (lines 428, 500): bureaucratic_debt/the_eastern_claim#w3020, bureaucratic_debt/the_eastern_claim#w3020occ2
+- **FORECLOSURE** ×2 (lines 432, 505) [all caps, variant of foreclosure]: bureaucratic_debt/the_eastern_claim#w15180, bureaucratic_debt/the_eastern_claim#w15180occ2
+- **COSMIC** ×2 (lines 437, 505) [all caps]: bureaucratic_debt/the_eastern_claim#w5245, bureaucratic_debt/the_eastern_claim#w5245occ2
+- **plasma** ×1 (lines 444): bureaucratic_debt/the_eastern_claim#w10801
+- **ARTICLE 1: ALL ENERGY WITHIN THE DISPUTED REALM IS SUBJECT TO AUDIT.** ×1 (lines 445) [all caps, ?]: bureaucratic_debt/the_eastern_claim#w15190occ3
+- **ARTICLE 0: REALITY ITSELF IS A SIGNATORY TO THIS CONTRACT.** ×1 (lines 449) [all caps, ?]: bureaucratic_debt/the_eastern_claim#w15190occ4
+- **vacuum** ×1 (lines 450): bureaucratic_debt/the_eastern_claim#w13054
+- **siblings** ×1 (lines 452): bureaucratic_debt/the_eastern_claim#w15210
+- **powers** ×1 (lines 452): bureaucratic_debt/the_eastern_claim#w6164
+- **legal precedent** ×1 (lines 452): bureaucratic_debt/the_eastern_claim#w7758
+- **ACT 5: 80%** ×1 (lines 460) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ16
+- **archives** ×1 (lines 465): bureaucratic_debt/the_eastern_claim#w303
+- **tablet** ×1 (lines 465): bureaucratic_debt/the_eastern_claim#w9523
+- **future** ×2 (lines 465, 494): bureaucratic_debt/the_eastern_claim#w2638, bureaucratic_debt/the_eastern_claim#w2638occ2
+- **teacher** ×1 (lines 465): bureaucratic_debt/the_eastern_claim#w5098
+- **towering** ×1 (lines 475): bureaucratic_debt/the_eastern_claim#w2174
+- **crystalline structure** ×1 (lines 475): bureaucratic_debt/the_eastern_claim#w36occ2
+- **structure** ×2 (lines 475, 554): bureaucratic_debt/the_eastern_claim#w1594, bureaucratic_debt/the_eastern_claim#w1594occ2
+- **scale** ×1 (lines 475): bureaucratic_debt/the_eastern_claim#w2729
+- **mountain** ×1 (lines 475): bureaucratic_debt/the_eastern_claim#w717
+- **lens** ×1 (lines 475): bureaucratic_debt/the_eastern_claim#w11032
+- **node** ×4 (lines 475, 552, 554, 614): bureaucratic_debt/the_eastern_claim#w6219, bureaucratic_debt/the_eastern_claim#w6219occ2, bureaucratic_debt/the_eastern_claim#w6219occ3, bureaucratic_debt/the_eastern_claim#w6219occ4
+- **Void Core** ×1 (lines 475) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w5570occ3
+- **SOUND** ×1 (lines 477) [all caps, variant of sound, variant of Sound]: bureaucratic_debt/the_eastern_claim#w15213
+- **Beacon Needles** ×1 (lines 477) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15214
+- **LIGHT** ×1 (lines 478) [all caps, variant of Light, variant of light]: bureaucratic_debt/the_eastern_claim#w15215
+- **bloodied** ×1 (lines 481): bureaucratic_debt/the_eastern_claim#w7319
+- **whole** ×2 (lines 481, 513): bureaucratic_debt/the_eastern_claim#w2524, bureaucratic_debt/the_eastern_claim#w2524occ2
+- **ERROR** ×2 (lines 484, 501) [all caps]: bureaucratic_debt/the_eastern_claim#w9918, bureaucratic_debt/the_eastern_claim#w9918occ2
+- **PARADIGM SHIFT DETECTED** ×1 (lines 484) [all caps]: bureaucratic_debt/the_eastern_claim#w15218
+- **SUBJECT STATUS** ×1 (lines 484) [all caps]: bureaucratic_debt/the_eastern_claim#w9712occ2
+- **STATUS** ×2 (lines 484, 505) [all caps]: bureaucratic_debt/the_eastern_claim#w9720, bureaucratic_debt/the_eastern_claim#w9720occ2
+- **DEBT PARAMETERS** ×1 (lines 484) [all caps]: bureaucratic_debt/the_eastern_claim#w15220
+- **LEDGER CONTEXT** ×1 (lines 484) [all caps]: bureaucratic_debt/the_eastern_claim#w14796occ2
+- **CORRUPTED** ×2 (lines 484, 550) [all caps]: bureaucratic_debt/the_eastern_claim#w13812, bureaucratic_debt/the_eastern_claim#w13812occ2
+- **ACT 6: THE NEW CONTRACT** ×1 (lines 488) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ17
+- **Legion** ×4 (lines 494, 570, 620, 646) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: bureaucratic_debt/the_eastern_claim#w10923, bureaucratic_debt/the_eastern_claim#w10923occ2, bureaucratic_debt/the_eastern_claim#w10923occ3, bureaucratic_debt/the_eastern_claim#w10923occ4
+- **protocol** ×1 (lines 494): bureaucratic_debt/the_eastern_claim#w3091
+- **tears** ×1 (lines 494): bureaucratic_debt/the_eastern_claim#w6463
+- **vengeance** ×1 (lines 494): bureaucratic_debt/the_eastern_claim#w9873
+- **guardian** ×1 (lines 494): bureaucratic_debt/the_eastern_claim#w9114
+- **debits** ×1 (lines 496): bureaucratic_debt/the_eastern_claim#w15224
+- **credits** ×1 (lines 496): bureaucratic_debt/the_eastern_claim#w15225
+- **sacrifice** ×1 (lines 496): bureaucratic_debt/the_eastern_claim#w2895
+- **RECALCULATING** ×2 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15228, bureaucratic_debt/the_eastern_claim#w15228occ2
+- **CLASSIFICATION ERROR** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15229
+- **SUBJECTS** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15230
+- **DEBTORS** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15231
+- **UNIVERSAL BALANCE SHEET** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w6781
+- **UNIVERSE** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15237
+- **DEBT** ×1 (lines 501) [all caps]: bureaucratic_debt/the_eastern_claim#w15220occ2
+- **apology** ×1 (lines 503): bureaucratic_debt/the_eastern_claim#w2385
+- **VOIDED** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15239
+- **NULLIFIED** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15240
+- **ARCHITECT** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15241
+- **SOVEREIGN** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15243
+- **EXEMPT** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15244
+- **ACCOUNTING** ×1 (lines 505) [all caps]: bureaucratic_debt/the_eastern_claim#w15245
+- **base elements** ×1 (lines 509): bureaucratic_debt/the_eastern_claim#w2480
+- **puddles** ×1 (lines 509): bureaucratic_debt/the_eastern_claim#w15248
+- **breezes** ×1 (lines 509): bureaucratic_debt/the_eastern_claim#w12816
+- **embers** ×1 (lines 509): bureaucratic_debt/the_eastern_claim#w10605
+- **violet shimmer** ×1 (lines 509): bureaucratic_debt/the_eastern_claim#w7233occ2
+- **brilliance** ×1 (lines 511): bureaucratic_debt/the_eastern_claim#w13541
+- **alive** ×1 (lines 511): bureaucratic_debt/the_eastern_claim#w1304
+- **BOOK 9 - epic 4 THE NETWORK SPEAKS** ×1 (lines 524): bureaucratic_debt/the_eastern_claim#w15129occ2
+- **ACT 1: THE FIRST BREATH** ×1 (lines 526) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ18
+- **machine** ×2 (lines 528, 598): bureaucratic_debt/the_eastern_claim#w5758, bureaucratic_debt/the_eastern_claim#w5758occ2
+- **subsystems** ×1 (lines 528): bureaucratic_debt/the_eastern_claim#w15253
+- **whisper** ×1 (lines 532): bureaucratic_debt/the_eastern_claim#w1232
+- **intuition** ×1 (lines 532): bureaucratic_debt/the_eastern_claim#w992
+- **eight centuries** ×1 (lines 532): bureaucratic_debt/the_eastern_claim#w2110occ3
+- **dormant observation** ×1 (lines 532): bureaucratic_debt/the_eastern_claim#w7394occ5
+- **information** ×1 (lines 532): bureaucratic_debt/the_eastern_claim#w1799
+- **harmonic visualization** ×1 (lines 538): bureaucratic_debt/the_eastern_claim#w112occ3
+- **constellation of resonant frequencies** ×1 (lines 538): bureaucratic_debt/the_eastern_claim#w7801
+- **Eleven points of light** ×1 (lines 538): bureaucratic_debt/the_eastern_claim#w13831
+- **glowing threads of energy** ×1 (lines 538): bureaucratic_debt/the_eastern_claim#w1837occ2
+- **eleven canonical spires** ×1 (lines 548): bureaucratic_debt/the_eastern_claim#w11266
+- **spires** ×6 (lines 548, 564, 570, 596, 606, 653): bureaucratic_debt/the_eastern_claim#w2586, bureaucratic_debt/the_eastern_claim#w2586occ2, bureaucratic_debt/the_eastern_claim#w2586occ3, bureaucratic_debt/the_eastern_claim#w2586occ4, bureaucratic_debt/the_eastern_claim#w2586occ5, bureaucratic_debt/the_eastern_claim#w2586occ6
+- **nodes** ×6 (lines 548, 553, 570, 577, 591, 608): bureaucratic_debt/the_eastern_claim#w5201, bureaucratic_debt/the_eastern_claim#w5201occ2, bureaucratic_debt/the_eastern_claim#w5201occ3, bureaucratic_debt/the_eastern_claim#w5201occ4, bureaucratic_debt/the_eastern_claim#w5201occ5, bureaucratic_debt/the_eastern_claim#w5201occ6
+- **Mars** ×4 (lines 550, 570, 573, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w13002, bureaucratic_debt/the_eastern_claim#w13002occ2, bureaucratic_debt/the_eastern_claim#w13002occ3, bureaucratic_debt/the_eastern_claim#w13002occ4
+- **pulsing, aggressive red-violet** ×1 (lines 550): bureaucratic_debt/the_eastern_claim#w2803
+- **ACTIVE** ×3 (lines 550, 551, 552) [all caps]: bureaucratic_debt/the_eastern_claim#w9721, bureaucratic_debt/the_eastern_claim#w9721occ2, bureaucratic_debt/the_eastern_claim#w9721occ3
+- **signal** ×1 (lines 550): bureaucratic_debt/the_eastern_claim#w5600
+- **violent** ×1 (lines 550): bureaucratic_debt/the_eastern_claim#w987
+- **Zar’Vokh** ×5 (lines 551, 570, 573, 614, 653) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15257, bureaucratic_debt/the_eastern_claim#w15257occ2, bureaucratic_debt/the_eastern_claim#w15257occ3, bureaucratic_debt/the_eastern_claim#w15257occ4, bureaucratic_debt/the_eastern_claim#w15257occ5
+- **sickly, feverish yellow** ×1 (lines 551): bureaucratic_debt/the_eastern_claim#w11127
+- **ILLEGITIMATE** ×1 (lines 551) [all caps]: bureaucratic_debt/the_eastern_claim#w15261
+- **artificial** ×1 (lines 551): bureaucratic_debt/the_eastern_claim#w3780
+- **Umbra Planes** ×2 (lines 552, 610) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15262, bureaucratic_debt/the_eastern_claim#w15262occ2
+- **bleeding tendrils of pure shadow** ×1 (lines 552): bureaucratic_debt/the_eastern_claim#w1145occ2
+- **surrounding lattice** ×1 (lines 552): bureaucratic_debt/the_eastern_claim#w2685
+- **DIMENSIONAL BLEED DETECTED** ×1 (lines 552) [all caps]: bureaucratic_debt/the_eastern_claim#w15264
+- **Pyroclast** ×4 (lines 553, 570, 612, 653) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15266, bureaucratic_debt/the_eastern_claim#w15266occ2, bureaucratic_debt/the_eastern_claim#w15266occ3, bureaucratic_debt/the_eastern_claim#w15266occ4
+- **Umbrageous** ×2 (lines 553, 616) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15267, bureaucratic_debt/the_eastern_claim#w15267occ2
+- **Xytheria** ×2 (lines 553, 570) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15268, bureaucratic_debt/the_eastern_claim#w15268occ2
+- **Three dormant nodes** ×1 (lines 553): bureaucratic_debt/the_eastern_claim#w142
+- **flickered erratically** ×1 (lines 553): bureaucratic_debt/the_eastern_claim#w2048occ4
+- **DESTABILIZING** ×1 (lines 553) [all caps]: bureaucratic_debt/the_eastern_claim#w15269
+- **Shattered Mind** ×2 (lines 554, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w10922, bureaucratic_debt/the_eastern_claim#w10922occ2
+- **barely a ghost** ×1 (lines 554): bureaucratic_debt/the_eastern_claim#w1249
+- **scattered** ×1 (lines 554): bureaucratic_debt/the_eastern_claim#w783
+- **KEEPER ORPHANED** ×1 (lines 554) [all caps]: bureaucratic_debt/the_eastern_claim#w15271
+- **SIGNAL LOST** ×1 (lines 554) [all caps]: bureaucratic_debt/the_eastern_claim#w15273
+- **Ceres** ×2 (lines 555, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15275, bureaucratic_debt/the_eastern_claim#w15275occ2
+- **steady, cold blue** ×1 (lines 555): bureaucratic_debt/the_eastern_claim#w348occ6
+- **LOCKED** ×1 (lines 555) [all caps]: bureaucratic_debt/the_eastern_claim#w13377
+- **HEAVILY MONITORED** ×1 (lines 555) [all caps]: bureaucratic_debt/the_eastern_claim#w15276
+- **Earth Prime (Ghost Spire)** ×1 (lines 556) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w116occ3
+- **calm, radiant silver** ×1 (lines 556): bureaucratic_debt/the_eastern_claim#w3914occ5
+- **ONLINE** ×1 (lines 556) [all caps]: bureaucratic_debt/the_eastern_claim#w13369
+- **STABLE** ×1 (lines 556) [all caps]: bureaucratic_debt/the_eastern_claim#w15278
+- **Lunar** ×1 (lines 557) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15279
+- **faint, almost invisible shimmer** ×1 (lines 557): bureaucratic_debt/the_eastern_claim#w1839occ5
+- **MINIMAL** ×1 (lines 557) [all caps]: bureaucratic_debt/the_eastern_claim#w15280
+- **HIDDEN** ×1 (lines 557) [all caps]: bureaucratic_debt/the_eastern_claim#w15281
+- **The 11th Node** ×1 (lines 558): bureaucratic_debt/the_eastern_claim#w10occ150
+- **11th** ×2 (lines 558, 620): bureaucratic_debt/the_eastern_claim#w15282, bureaucratic_debt/the_eastern_claim#w15282occ2
+- **blank, dark sphere** ×1 (lines 558): bureaucratic_debt/the_eastern_claim#w4622
+- **LOCATION UNKNOWN** ×1 (lines 558) [all caps]: bureaucratic_debt/the_eastern_claim#w15283
+- **STATUS UNREADABLE** ×1 (lines 558) [all caps]: bureaucratic_debt/the_eastern_claim#w9720occ3
+- **Dragon Wars** ×2 (lines 560, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w4535, bureaucratic_debt/the_eastern_claim#w4535occ3
+- **logs** ×3 (lines 570, 575, 577): bureaucratic_debt/the_eastern_claim#w10346, bureaucratic_debt/the_eastern_claim#w10346occ2, bureaucratic_debt/the_eastern_claim#w10346occ3
+- **graph** ×1 (lines 572): bureaucratic_debt/the_eastern_claim#w15292
+- **constellation** ×1 (lines 572): bureaucratic_debt/the_eastern_claim#w7801occ2
+- **Network Inversion Threshold** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w3171
+- **Current Stability** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w9531occ2
+- **53%** ×1 (lines 573) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15295
+- **Dangerous Threshold** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w5617
+- **Catastrophic Collapse** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w14999occ2
+- **85% and above** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w15296
+- **47%** ×1 (lines 573) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w2545
+- **additional uncontrolled activation** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w3663
+- **8 to 12 percentage points** ×1 (lines 573): bureaucratic_debt/the_eastern_claim#w3483occ2
+- **resonance signatures** ×1 (lines 577): bureaucratic_debt/the_eastern_claim#w496occ4
+- **Anunnaki energy patterns** ×1 (lines 577): bureaucratic_debt/the_eastern_claim#w2976occ2
+- **implication** ×1 (lines 585): bureaucratic_debt/the_eastern_claim#w7484
+- **spire** ×5 (lines 591, 593, 616, 633) [variant of Spire, variant of SPIRE]: bureaucratic_debt/the_eastern_claim#w4655, bureaucratic_debt/the_eastern_claim#w4655occ2, bureaucratic_debt/the_eastern_claim#w4655occ3, bureaucratic_debt/the_eastern_claim#w4655occ4, bureaucratic_debt/the_eastern_claim#w4655occ5
+- **Keeper** ×5 (lines 593, 610, 612, 616, 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w1052, bureaucratic_debt/the_eastern_claim#w1052occ2, bureaucratic_debt/the_eastern_claim#w1052occ3, bureaucratic_debt/the_eastern_claim#w1052occ4, bureaucratic_debt/the_eastern_claim#w1052occ5
+- **localized inversion events** ×1 (lines 596): bureaucratic_debt/the_eastern_claim#w1306
+- **math** ×2 (lines 600, 606): bureaucratic_debt/the_eastern_claim#w10673, bureaucratic_debt/the_eastern_claim#w10673occ2
+- **network map** ×1 (lines 608): bureaucratic_debt/the_eastern_claim#w2800occ10
+- **designation ‘Aetheric Coil’** ×1 (lines 612): bureaucratic_debt/the_eastern_claim#w3000
+- **uncontrolled feedback loop** ×1 (lines 612): bureaucratic_debt/the_eastern_claim#w9615occ3
+- **transit protocols** ×1 (lines 612): bureaucratic_debt/the_eastern_claim#w5095
+- **corrupting** ×1 (lines 612): bureaucratic_debt/the_eastern_claim#w13509
+- **volatile dimensional eddies** ×1 (lines 612): bureaucratic_debt/the_eastern_claim#w4711
+- **Queen’s hybrid Observer** ×1 (lines 614): bureaucratic_debt/the_eastern_claim#w2978
+- **weaponized** ×1 (lines 614): bureaucratic_debt/the_eastern_claim#w13157
+- **broadcast weapon** ×1 (lines 614): bureaucratic_debt/the_eastern_claim#w7870occ2
+- **neutralized** ×1 (lines 614): bureaucratic_debt/the_eastern_claim#w5317
+- **Dragon Legion** ×1 (lines 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w4535occ2
+- **Lunar Spire** ×1 (lines 620) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15279occ2
+- **swords** ×1 (lines 628): bureaucratic_debt/the_eastern_claim#w15325
+- **team** ×2 (lines 631, 653): bureaucratic_debt/the_eastern_claim#w9754, bureaucratic_debt/the_eastern_claim#w9754occ2
+- **surgeon** ×1 (lines 631): bureaucratic_debt/the_eastern_claim#w13979
+- **diplomat** ×1 (lines 631): bureaucratic_debt/the_eastern_claim#w15327
+- **pilot** ×1 (lines 631): bureaucratic_debt/the_eastern_claim#w10424
+- **thief** ×1 (lines 631): bureaucratic_debt/the_eastern_claim#w11715
+- **ACT 7: THE CALL TO ARMS** ×1 (lines 644) [all caps]: bureaucratic_debt/the_eastern_claim#w13674occ24
+- **scout** ×2 (lines 648, 671): bureaucratic_debt/the_eastern_claim#w4991, bureaucratic_debt/the_eastern_claim#w4991occ2
+- **Xal’Zirith** ×1 (lines 648) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w10250
+- **chroniton signature** ×1 (lines 648): bureaucratic_debt/the_eastern_claim#w10964occ4
+- **dimensional instabilities** ×1 (lines 648): bureaucratic_debt/the_eastern_claim#w95occ3
+- **Void Jump** ×1 (lines 648) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w5570occ4
+- **Kaelen** ×2 (lines 650, 653) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w10929, bureaucratic_debt/the_eastern_claim#w10929occ2
+- **Eastern Fume-Wastes** ×1 (lines 651) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w4137
+- **Fume-Wastes** ×2 (lines 651, 671) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15340, bureaucratic_debt/the_eastern_claim#w15340occ2
+- **Umbra** ×1 (lines 653): bureaucratic_debt/the_eastern_claim#w15262occ3
+- **dimensional barriers** ×1 (lines 661): bureaucratic_debt/the_eastern_claim#w95occ4
+- **Ethereal Realm** ×1 (lines 661) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w11
+- **Shadow Plane** ×1 (lines 661) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w4417
+- **Void** ×1 (lines 661) [capitalised mid-sentence, variant of void]: bureaucratic_debt/the_eastern_claim#w5570occ5
+- **physical world** ×1 (lines 661): bureaucratic_debt/the_eastern_claim#w192occ5
+- **ontological crisis** ×1 (lines 661): bureaucratic_debt/the_eastern_claim#w14112occ2
+- **Assyria** ×1 (lines 661) [capitalised mid-sentence]: bureaucratic_debt/the_eastern_claim#w15345
+- **mission** ×1 (lines 667): bureaucratic_debt/the_eastern_claim#w1106
+- **trip** ×1 (lines 671): bureaucratic_debt/the_eastern_claim#w13504
+- **broken scout** ×1 (lines 671): bureaucratic_debt/the_eastern_claim#w2530
+- **end of chapter 049-the eastern claim** ×1 (lines 673): bureaucratic_debt/the_eastern_claim#w1091occ3
+
+## Not found in the cited line (kept for review)
+
+- L14: dragon armor
+- L24: Geralt
+- L25: Geralt
+- L28: 
+- L35: The applicator
+- L38: Vorrik
+- L40: Geralt
+- L41: Geralt
+- L52: 
+- L61: Oreck
+- L66: Geralt
+- L71: Oreck
+- L75: 
+- L86: the home
+- L91: the clay jug
+- L97: the debt
+- L98: the cosmic bailiffs
+- L100: the canyon
+- L101: the home
+- L102: the canyon
+- L103: the home
+- L105: 
+- L107: 
+- L110: the applicator
+- L115: the life-fire
+- L119: the applicator
+- L121: 
+- L123: 
+- L129: the Father
+- L131: the Father
+- L134: the children
+- L134: the Kree
+- L135: the little ember
+- L136: the home
+- L139: the applicator
+- L141: the dirge
+- L143: 
+- L145: 
+- L150: the readout
+- L151: the Subject: Oreck
+- L153: the Subject: Oreck
+- L153: the Threat Level: Extreme
+- L153: the Ally Integrity: 100%
+- L157: the applicator
+- L158: the applicator
+- L159: the applicator
+- L161: the silence
+- L165: 
+- L167: 
+- L169: 
+- L173: the sky
+- L175: POST-CONFLICT ACCORDS
+- L175: IRONSPIRE
+- L175: SUNDRIFT
+- L175: FALCON RIDGE ENCLAVE
+- L177: cleaver
+- L187: IRONSPIRE
+- L189: IRONSPIRE
+- L193: POST-CONFLICT ACCORDS
+- L195: dragon armor
+- L197: POST-CONFLICT ACCORDS
+- L197: IRONSPIRE
+- L197: SUNDRIFT
+- L197: FALCON RIDGE ENCLAVE
+- L207: applicator
+- L208: applicator
+- L209: applicator
+- L211: applicator
+- L217: Companion Protocol
+- L236: Federation
+- L240: Companion Protocol
+- L242: Companion Protocol
+- L248: Companion Protocol
+- L253: Ledger
+- L254: Ledger
+- L262: applicator
+- L265: Void Spire
+- L267: Void Spire
+- L269: Void Spire
+- L271: Companion Protocol
+- L286: JUST DO IT
+- L292: Geralt
+- L292: mate
+- L292: firstborn
+- L297: ACT 5: THE ROAD TO THE FORGOTTEN VALLEY
+- L310: Geralt
+- L334: BOOK 9 - epic 3 THE GHOST SPIRE
+- L342: Companion Protocol
+- L350: steam
+- L358: the torches
+- L364: the lake
+- L364: the willows
+- L364: the island
+- L368: the applicator
+- L370: the chroniton-enhanced eyes
+- L374: the Anchor
+- L376: the neural cascade event
+- L376: the personality dissolution
+- L378: the Symbiosis
+- L384: the air
+- L384: the reeds
+- L384: the lily pads
+- L384: the path
+- L386: the ball of steady, sun-like flame
+- L390: the Auditor
+- L394: the Five Mikas
+- L394: the hand
+- L394: the chest
+- L394: the heartbeat
+- L396: the planet
+- L398: the Five Mik, the guardians
+- L404: the cleaver
+- L406: the Anchor
+- L410: the memories of a rebel
+- L410: the memories of a lover
+- L410: the memories of a leader
+- L410: the cosmic weather
+- L410: the network integrity reports
+- L412: the Symbiosis
+- L416: the Symbiosis
+- L418: the cortical overload
+- L418: the hemorrhage risk
+- L420: the armor
+- L420: the vibrating plates
+- L420: the structural integrity
+- L422: the Symbiosis
+- L424: the blood
+- L424: the nose
+- L424: the ears
+- L424: the eyes
+- L426: the grey figure
+- L428: the scroll
+- L430: the voice
+- L432: the FORECLOSURE PROCEEDINGS
+- L432: the ASSETS
+- L432: the ANCHOR
+- L432: the PARTITIONED FUNCTION
+- L432: the NULL-STATE SPIRE
+- L432: the LIQUIDATION
+- L436: the lake
+- L437: the ARTICLE
+- L437: the SUB-SECTION
+- L437: the ELEMENTAL INTERFERENCE
+- L437: the COSMIC REPOSSESSION
+- L437: the VOID
+- L440: the stone spikes
+- L441: the ARTICLE
+- L441: the PHYSICAL OBSTRUCTION
+- L441: the DULY APPOINTED AUDITOR
+- L441: the NULL
+- L458: 
+- L463: Luminaire
+- L463: voice
+- L469: Geralt
+- L486: 
+- L492: Ledger
+- L498: Ledger
+- L498: transaction
+- L503: bow
+- L507: Auditor
+- L522: 
+- L532: Geralt
+- L532: integration
+- L577: Spire’s newly-accessed logs
+- L581: Anunnaki
+- L587: ACT
+- L591: dragon armor
+- L593: Federation
+- L593: machine-gods
+- L602: ACT
+- L610: priority markers
+- L653: Pyroc last
+- L659: Luminaire

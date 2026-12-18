@@ -1,0 +1,1705 @@
+---
+chapter_number: '036'
+chapter: the_ragnarok/highland_giants
+index_kind: objects
+source: book_06_the_ragnarok/036_highland_giants.md
+source_sha256: b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_ragnarok/highland_giants
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **processor core** ×1 (lines 4): the_ragnarok/highland_giants#w11963
+- **core** ×8 (lines 4, 32, 54, 70, 78, 82, 148): the_ragnarok/highland_giants#w104, the_ragnarok/highland_giants#w104occ2, the_ragnarok/highland_giants#w104occ3, the_ragnarok/highland_giants#w104occ4, the_ragnarok/highland_giants#w104occ5, the_ragnarok/highland_giants#w104occ6 …
+- **Dren’s arm** ×1 (lines 4): the_ragnarok/highland_giants#w9743
+- **eyes** ×32 (lines 4, 12, 18, 22, 24, 30, 38, 44, 46, 56, 58, 64, 66, 68, 70, 74, 78, 86, 90, 102, 106, 140, 142, 144, 146, 148, 150, 152): the_ragnarok/highland_giants#w1180, the_ragnarok/highland_giants#w1180occ2, the_ragnarok/highland_giants#w1180occ3, the_ragnarok/highland_giants#w1180occ4, the_ragnarok/highland_giants#w1180occ5, the_ragnarok/highland_giants#w1180occ6 …
+- **warriors** ×8 (lines 4, 6, 8, 106, 136, 138, 146, 148): the_ragnarok/highland_giants#w3368, the_ragnarok/highland_giants#w3368occ2, the_ragnarok/highland_giants#w3368occ3, the_ragnarok/highland_giants#w3368occ4, the_ragnarok/highland_giants#w3368occ5, the_ragnarok/highland_giants#w3368occ6 …
+- **The Tower** ×3 (lines 4, 8, 16) [variant of the Tower]: the_ragnarok/highland_giants#w10occ5, the_ragnarok/highland_giants#w10occ8, the_ragnarok/highland_giants#w10occ16
+- **fractured** ×8 (lines 4, 16, 78, 80, 92, 106, 142, 150): the_ragnarok/highland_giants#w2541, the_ragnarok/highland_giants#w2541occ2, the_ragnarok/highland_giants#w2541occ4, the_ragnarok/highland_giants#w2541occ5, the_ragnarok/highland_giants#w2541occ6, the_ragnarok/highland_giants#w2541occ7 …
+- **Mika** ×58 (lines 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 56, 60, 62, 66, 78, 86, 90, 98, 102, 104, 106, 136, 138, 140, 142, 144, 146, 148, 150, 152) [capitalised mid-sentence, also a Codex name: character Mika]: the_ragnarok/highland_giants#w7362, the_ragnarok/highland_giants#w7362occ2, the_ragnarok/highland_giants#w7362occ3, the_ragnarok/highland_giants#w7362occ4, the_ragnarok/highland_giants#w7362occ5, the_ragnarok/highland_giants#w7362occ6 …
+- **Oreck** ×15 (lines 4, 6, 12, 14, 20, 22, 24, 142, 150) [capitalised mid-sentence, also a Codex name: character Oreck]: the_ragnarok/highland_giants#w8879, the_ragnarok/highland_giants#w8879occ2, the_ragnarok/highland_giants#w8879occ3, the_ragnarok/highland_giants#w8879occ4, the_ragnarok/highland_giants#w8879occ5, the_ragnarok/highland_giants#w8879occ6 …
+- **Geralt** ×126 (lines 4, 6, 8, 10, 12, 14, 18, 20, 22, 24, 28, 30, 32, 34, 36, 38, 42, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 84, 86, 88, 90, 94, 96, 98, 100, 102, 104, 106, 128, 136, 138, 140, 142, 144, 146, 150, 152) [capitalised mid-sentence, also a Codex name: character Geralt]: the_ragnarok/highland_giants#w6822, the_ragnarok/highland_giants#w6822occ2, the_ragnarok/highland_giants#w6822occ3, the_ragnarok/highland_giants#w6822occ4, the_ragnarok/highland_giants#w6822occ5, the_ragnarok/highland_giants#w6822occ6 …
+- **army** ×9 (lines 4, 10, 16, 22, 24, 52, 58, 146, 152): the_ragnarok/highland_giants#w4580, the_ragnarok/highland_giants#w4580occ2, the_ragnarok/highland_giants#w4580occ3, the_ragnarok/highland_giants#w4580occ4, the_ragnarok/highland_giants#w4580occ5, the_ragnarok/highland_giants#w4580occ6 …
+- **the Tower** ×9 (lines 4, 6, 10, 12, 138, 140, 150, 152) [variant of The Tower]: the_ragnarok/highland_giants#w20occ7, the_ragnarok/highland_giants#w20occ8, the_ragnarok/highland_giants#w20occ19, the_ragnarok/highland_giants#w20occ35, the_ragnarok/highland_giants#w20occ402, the_ragnarok/highland_giants#w20occ410 …
+- **the bleed** ×3 (lines 6, 12, 146): the_ragnarok/highland_giants#w20occ11, the_ragnarok/highland_giants#w20occ27, the_ragnarok/highland_giants#w20occ447
+- **face** ×14 (lines 6, 8, 38, 52, 54, 62, 98, 142, 144, 146, 148): the_ragnarok/highland_giants#w625, the_ragnarok/highland_giants#w625occ2, the_ragnarok/highland_giants#w625occ3, the_ragnarok/highland_giants#w625occ4, the_ragnarok/highland_giants#w625occ5, the_ragnarok/highland_giants#w625occ6 …
+- **the distortion** ×1 (lines 6): the_ragnarok/highland_giants#w20occ13
+- **obsidian** ×9 (lines 8, 12, 18, 22, 30, 32, 86, 125, 152) [variant of Obsidian]: the_ragnarok/highland_giants#w4603, the_ragnarok/highland_giants#w4603occ2, the_ragnarok/highland_giants#w4603occ3, the_ragnarok/highland_giants#w4603occ4, the_ragnarok/highland_giants#w4603occ5, the_ragnarok/highland_giants#w4603occ6 …
+- **storm** ×11 (lines 8, 20, 74, 76, 144, 146, 148): the_ragnarok/highland_giants#w4716, the_ragnarok/highland_giants#w4716occ2, the_ragnarok/highland_giants#w4716occ4, the_ragnarok/highland_giants#w4716occ5, the_ragnarok/highland_giants#w4716occ6, the_ragnarok/highland_giants#w4716occ7 …
+- **Commander** ×13 (lines 8, 22, 40, 48, 58, 86, 98, 106, 140, 142, 146, 152) [capitalised mid-sentence]: the_ragnarok/highland_giants#w5602, the_ragnarok/highland_giants#w5602occ2, the_ragnarok/highland_giants#w5602occ3, the_ragnarok/highland_giants#w5602occ4, the_ragnarok/highland_giants#w5602occ5, the_ragnarok/highland_giants#w5602occ6 …
+- **answers** ×6 (lines 10, 14, 60, 68, 84, 138) [variant of Answers]: the_ragnarok/highland_giants#w6915, the_ragnarok/highland_giants#w6915occ2, the_ragnarok/highland_giants#w6915occ3, the_ragnarok/highland_giants#w6915occ4, the_ragnarok/highland_giants#w6915occ5, the_ragnarok/highland_giants#w6915occ6
+- **throat** ×2 (lines 10, 62): the_ragnarok/highland_giants#w6875, the_ragnarok/highland_giants#w6875occ2
+- **the Echo Tower** ×3 (lines 10, 12, 138) [variant of The Echo Tower]: the_ragnarok/highland_giants#w20occ23, the_ragnarok/highland_giants#w20occ31, the_ragnarok/highland_giants#w20occ399
+- **Echo Tower** ×6 (lines 10, 12, 14, 136, 138, 148) [capitalised mid-sentence]: the_ragnarok/highland_giants#w9131, the_ragnarok/highland_giants#w9131occ2, the_ragnarok/highland_giants#w9131occ3, the_ragnarok/highland_giants#w9131occ6, the_ragnarok/highland_giants#w9131occ7, the_ragnarok/highland_giants#w9131occ8
+- **The air** ×12 (lines 10, 14, 22, 58, 66, 86, 88, 92, 96, 136, 140, 150): the_ragnarok/highland_giants#w10occ10, the_ragnarok/highland_giants#w10occ12, the_ragnarok/highland_giants#w10occ21, the_ragnarok/highland_giants#w10occ62, the_ragnarok/highland_giants#w10occ81, the_ragnarok/highland_giants#w10occ123 …
+- **air** ×21 (lines 10, 14, 22, 34, 58, 64, 66, 70, 74, 78, 82, 86, 88, 92, 96, 136, 140, 150, 152): the_ragnarok/highland_giants#w1245, the_ragnarok/highland_giants#w1245occ2, the_ragnarok/highland_giants#w1245occ3, the_ragnarok/highland_giants#w1245occ4, the_ragnarok/highland_giants#w1245occ5, the_ragnarok/highland_giants#w1245occ6 …
+- **ozone** ×5 (lines 10, 136, 142, 148, 152): the_ragnarok/highland_giants#w9894, the_ragnarok/highland_giants#w9894occ2, the_ragnarok/highland_giants#w9894occ3, the_ragnarok/highland_giants#w9894occ4, the_ragnarok/highland_giants#w9894occ5
+- **regret** ×1 (lines 10): the_ragnarok/highland_giants#w333
+- **boots** ×9 (lines 12, 30, 70, 88, 138, 142, 152): the_ragnarok/highland_giants#w11037, the_ragnarok/highland_giants#w11037occ2, the_ragnarok/highland_giants#w11037occ3, the_ragnarok/highland_giants#w11037occ4, the_ragnarok/highland_giants#w11037occ5, the_ragnarok/highland_giants#w11037occ6 …
+- **the passage** ×1 (lines 12): the_ragnarok/highland_giants#w20occ30
+- **Zypher** ×9 (lines 12, 18, 20, 22, 24, 152) [capitalised mid-sentence]: the_ragnarok/highland_giants#w11982, the_ragnarok/highland_giants#w11982occ3, the_ragnarok/highland_giants#w11982occ4, the_ragnarok/highland_giants#w11982occ5, the_ragnarok/highland_giants#w11982occ6, the_ragnarok/highland_giants#w11982occ7 …
+- **the crash site** ×1 (lines 12): the_ragnarok/highland_giants#w20occ32
+- **The corridor** ×3 (lines 14, 18, 142): the_ragnarok/highland_giants#w10occ11, the_ragnarok/highland_giants#w10occ17, the_ragnarok/highland_giants#w10occ159
+- **ancient stone** ×2 (lines 14, 152): the_ragnarok/highland_giants#w821, the_ragnarok/highland_giants#w821occ8
+- **something metallic** ×1 (lines 14): the_ragnarok/highland_giants#w128
+- **The Echo Tower** ×3 (lines 14, 136, 148) [variant of the Echo Tower]: the_ragnarok/highland_giants#w10occ13, the_ragnarok/highland_giants#w10occ153, the_ragnarok/highland_giants#w10occ166
+- **Zypher's folly** ×1 (lines 14): the_ragnarok/highland_giants#w11982occ2
+- **the Sage** ×3 (lines 14, 152): the_ragnarok/highland_giants#w20occ37, the_ragnarok/highland_giants#w20occ41, the_ragnarok/highland_giants#w20occ487
+- **the soldiers** ×1 (lines 14): the_ragnarok/highland_giants#w20occ38
+- **existence** ×7 (lines 14, 88, 104, 106, 117, 150): the_ragnarok/highland_giants#w377, the_ragnarok/highland_giants#w377occ2, the_ragnarok/highland_giants#w377occ3, the_ragnarok/highland_giants#w377occ4, the_ragnarok/highland_giants#w377occ5, the_ragnarok/highland_giants#w377occ6 …
+- **moments** ×4 (lines 16, 88, 92, 148): the_ragnarok/highland_giants#w1488, the_ragnarok/highland_giants#w1488occ2, the_ragnarok/highland_giants#w1488occ3, the_ragnarok/highland_giants#w1488occ4
+- **The Sage's chamber** ×1 (lines 16): the_ragnarok/highland_giants#w10occ15
+- **fear** ×5 (lines 16, 54, 60, 70): the_ragnarok/highland_giants#w1397, the_ragnarok/highland_giants#w1397occ2, the_ragnarok/highland_giants#w1397occ3, the_ragnarok/highland_giants#w1397occ4, the_ragnarok/highland_giants#w1397occ5
+- **artifacts** ×1 (lines 18): the_ragnarok/highland_giants#w9177
+- **a single, immense mirror** ×1 (lines 18): the_ragnarok/highland_giants#w27occ11
+- **liquid obsidian** ×1 (lines 18): the_ragnarok/highland_giants#w33
+- **the mirror** ×4 (lines 18, 20, 22): the_ragnarok/highland_giants#w20occ47, the_ragnarok/highland_giants#w20occ49, the_ragnarok/highland_giants#w20occ60, the_ragnarok/highland_giants#w20occ63
+- **a desolate courtyard** ×1 (lines 18): the_ragnarok/highland_giants#w27occ12
+- **a bruised sky** ×1 (lines 18): the_ragnarok/highland_giants#w27occ13
+- **Five arched doorways** ×1 (lines 18): the_ragnarok/highland_giants#w2023
+- **the courtyard’s center** ×1 (lines 18): the_ragnarok/highland_giants#w20occ48
+- **the five** ×2 (lines 18, 60) [variant of the Five]: the_ragnarok/highland_giants#w20occ50, the_ragnarok/highland_giants#w20occ202
+- **five open chambers** ×1 (lines 18): the_ragnarok/highland_giants#w1670occ2
+- **impossible glass** ×1 (lines 20): the_ragnarok/highland_giants#w802occ4
+- **the chamber** ×1 (lines 20): the_ragnarok/highland_giants#w20occ53
+- **the bruised sky** ×1 (lines 20): the_ragnarok/highland_giants#w20occ54
+- **the mirrored courtyard** ×1 (lines 20): the_ragnarok/highland_giants#w20occ55
+- **the roiling heavens** ×1 (lines 20): the_ragnarok/highland_giants#w20occ56
+- **resolve** ×6 (lines 20, 54, 60, 70, 150, 152): the_ragnarok/highland_giants#w5040, the_ragnarok/highland_giants#w5040occ2, the_ragnarok/highland_giants#w5040occ3, the_ragnarok/highland_giants#w5040occ4, the_ragnarok/highland_giants#w5040occ5, the_ragnarok/highland_giants#w5040occ6
+- **the sterile obsidian chamber** ×1 (lines 22): the_ragnarok/highland_giants#w20occ64
+- **the desolate courtyard** ×1 (lines 22): the_ragnarok/highland_giants#w20occ66
+- **water** ×6 (lines 22, 46, 58, 80, 125, 142): the_ragnarok/highland_giants#w571, the_ragnarok/highland_giants#w571occ2, the_ragnarok/highland_giants#w571occ3, the_ragnarok/highland_giants#w571occ4, the_ragnarok/highland_giants#w571occ5, the_ragnarok/highland_giants#w571occ6
+- **Aeon Keepers** ×3 (lines 22, 56, 80) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_ragnarok/highland_giants#w45, the_ragnarok/highland_giants#w45occ3, the_ragnarok/highland_giants#w45occ4
+- **Nephoretti** ×4 (lines 22, 56, 58, 64) [capitalised mid-sentence]: the_ragnarok/highland_giants#w688, the_ragnarok/highland_giants#w688occ2, the_ragnarok/highland_giants#w688occ3, the_ragnarok/highland_giants#w688occ4
+- **armor** ×23 (lines 22, 30, 32, 38, 44, 48, 52, 56, 58, 64, 66, 68, 74, 80, 82, 84, 86, 142, 144, 148): the_ragnarok/highland_giants#w7457, the_ragnarok/highland_giants#w7457occ2, the_ragnarok/highland_giants#w7457occ3, the_ragnarok/highland_giants#w7457occ4, the_ragnarok/highland_giants#w7457occ5, the_ragnarok/highland_giants#w7457occ6 …
+- **the five open doorways** ×1 (lines 24): the_ragnarok/highland_giants#w20occ73
+- **The Echo Chamber** ×1 (lines 24): the_ragnarok/highland_giants#w10occ22
+- **will** ×9 (lines 24, 60, 70, 76, 78, 82, 96, 138) [emphasis]: the_ragnarok/highland_giants#w872, the_ragnarok/highland_giants#w872occ2, the_ragnarok/highland_giants#w872occ3, the_ragnarok/highland_giants#w872occ4, the_ragnarok/highland_giants#w872occ5, the_ragnarok/highland_giants#w872occ6 …
+- **path** ×15 (lines 24, 30, 34, 52, 58, 60, 62, 68, 86, 90, 98, 138, 140, 146): the_ragnarok/highland_giants#w5188, the_ragnarok/highland_giants#w5188occ2, the_ragnarok/highland_giants#w5188occ3, the_ragnarok/highland_giants#w5188occ4, the_ragnarok/highland_giants#w5188occ5, the_ragnarok/highland_giants#w5188occ6 …
+- **+++++++++++++++++** ×1 (lines 26): the_ragnarok/highland_giants#p4253
+- **the crater’s northern rim** ×1 (lines 28): the_ragnarok/highland_giants#w20occ77
+- **the fused glass** ×1 (lines 28): the_ragnarok/highland_giants#w20occ78
+- **the harsh ochre sands** ×1 (lines 28): the_ragnarok/highland_giants#w20occ79
+- **The Edge of the World Chasm** ×1 (lines 28): the_ragnarok/highland_giants#w10occ23
+- **the Scorch** ×2 (lines 28, 32): the_ragnarok/highland_giants#w20occ81, the_ragnarok/highland_giants#w20occ105
+- **the wind** ×5 (lines 28, 32, 56, 62, 66): the_ragnarok/highland_giants#w20occ83, the_ragnarok/highland_giants#w20occ104, the_ragnarok/highland_giants#w20occ183, the_ragnarok/highland_giants#w20occ222, the_ragnarok/highland_giants#w20occ240
+- **wind** ×7 (lines 28, 32, 34, 56, 60, 62, 66): the_ragnarok/highland_giants#w579, the_ragnarok/highland_giants#w579occ2, the_ragnarok/highland_giants#w579occ3, the_ragnarok/highland_giants#w579occ4, the_ragnarok/highland_giants#w579occ5, the_ragnarok/highland_giants#w579occ6 …
+- **his scarf** ×1 (lines 28): the_ragnarok/highland_giants#w136occ12
+- **eye** ×2 (lines 28, 62): the_ragnarok/highland_giants#w2211, the_ragnarok/highland_giants#w2211occ2
+- **the dunes** ×1 (lines 28): the_ragnarok/highland_giants#w20occ85
+- **predators** ×3 (lines 28, 32, 46): the_ragnarok/highland_giants#w4322, the_ragnarok/highland_giants#w4322occ2, the_ragnarok/highland_giants#w4322occ3
+- **blade** ×3 (lines 28, 48, 62): the_ragnarok/highland_giants#w4553, the_ragnarok/highland_giants#w4553occ2, the_ragnarok/highland_giants#w4553occ3
+- **the Heart** ×3 (lines 30, 32): the_ragnarok/highland_giants#w20occ89, the_ragnarok/highland_giants#w20occ97, the_ragnarok/highland_giants#w20occ107
+- **The applicator** ×6 (lines 30, 48, 56, 66, 76, 80): the_ragnarok/highland_giants#w10occ24, the_ragnarok/highland_giants#w10occ44, the_ragnarok/highland_giants#w10occ58, the_ragnarok/highland_giants#w10occ80, the_ragnarok/highland_giants#w10occ103, the_ragnarok/highland_giants#w10occ112
+- **applicator** ×21 (lines 30, 48, 52, 56, 58, 66, 68, 70, 74, 76, 78, 80, 82, 86, 98, 100, 140, 144): the_ragnarok/highland_giants#w10896, the_ragnarok/highland_giants#w10896occ2, the_ragnarok/highland_giants#w10896occ3, the_ragnarok/highland_giants#w10896occ4, the_ragnarok/highland_giants#w10896occ5, the_ragnarok/highland_giants#w10896occ6 …
+- **The dragon armor** ×2 (lines 30, 52): the_ragnarok/highland_giants#w10occ25, the_ragnarok/highland_giants#w10occ45
+- **dragon armor** ×5 (lines 30, 38, 52, 142, 148): the_ragnarok/highland_giants#w9129, the_ragnarok/highland_giants#w9129occ3, the_ragnarok/highland_giants#w9129occ5, the_ragnarok/highland_giants#w9129occ7, the_ragnarok/highland_giants#w9129occ8
+- **the ancient dragon** ×1 (lines 32): the_ragnarok/highland_giants#w20occ102
+- **rocky plateaus** ×1 (lines 34): the_ragnarok/highland_giants#w10361
+- **elevation** ×1 (lines 34): the_ragnarok/highland_giants#w7675
+- **Snow-capped peaks** ×1 (lines 34): the_ragnarok/highland_giants#w12039
+- **peaks** ×7 (lines 34, 46, 52, 56, 58, 60, 72): the_ragnarok/highland_giants#w2577, the_ragnarok/highland_giants#w2577occ2, the_ragnarok/highland_giants#w2577occ3, the_ragnarok/highland_giants#w2577occ4, the_ragnarok/highland_giants#w2577occ5, the_ragnarok/highland_giants#w2577occ6 …
+- **Scrubby trees** ×1 (lines 34): the_ragnarok/highland_giants#w12041
+- **groundwater** ×1 (lines 34): the_ragnarok/highland_giants#w12042
+- **fractured stone** ×1 (lines 34): the_ragnarok/highland_giants#w2541occ3
+- **Sand** ×1 (lines 34): the_ragnarok/highland_giants#w2218
+- **gravel** ×1 (lines 34): the_ragnarok/highland_giants#w4875
+- **packed earth** ×1 (lines 34): the_ragnarok/highland_giants#w2248
+- **alpine grasses** ×1 (lines 34): the_ragnarok/highland_giants#w11819
+- **pine** ×1 (lines 34): the_ragnarok/highland_giants#w11691
+- **ice** ×7 (lines 34, 62, 64, 74, 76, 78) [variant of Ice]: the_ragnarok/highland_giants#w1030, the_ragnarok/highland_giants#w1030occ2, the_ragnarok/highland_giants#w1030occ3, the_ragnarok/highland_giants#w1030occ5, the_ragnarok/highland_giants#w1030occ6, the_ragnarok/highland_giants#w1030occ7 …
+- **ridge** ×1 (lines 34): the_ragnarok/highland_giants#w3342
+- **muscles** ×1 (lines 34): the_ragnarok/highland_giants#w1034
+- **lungs** ×1 (lines 34): the_ragnarok/highland_giants#w1358
+- **cleaner air** ×1 (lines 34): the_ragnarok/highland_giants#w12044
+- **sheltered valley bowl** ×1 (lines 34): the_ragnarok/highland_giants#w10772
+- **rushing glacial stream** ×1 (lines 34): the_ragnarok/highland_giants#w6060
+- **small encampment** ×1 (lines 34): the_ragnarok/highland_giants#w1634occ2
+- **Sturdy hide tents** ×1 (lines 34): the_ragnarok/highland_giants#w12047
+- **central fire pit** ×1 (lines 34): the_ragnarok/highland_giants#w2636
+- **fire** ×11 (lines 34, 36, 38, 46, 50, 52, 56, 58, 64, 68, 150): the_ragnarok/highland_giants#w3135, the_ragnarok/highland_giants#w3135occ2, the_ragnarok/highland_giants#w3135occ3, the_ragnarok/highland_giants#w3135occ5, the_ragnarok/highland_giants#w3135occ6, the_ragnarok/highland_giants#w3135occ7 …
+- **Sharpened stakes** ×1 (lines 34): the_ragnarok/highland_giants#w12049
+- **defensive perimeter** ×1 (lines 34): the_ragnarok/highland_giants#w2081
+- **eight figures** ×1 (lines 34): the_ragnarok/highland_giants#w2110
+- **military precision** ×1 (lines 34): the_ragnarok/highland_giants#w3049
+- **patched leathers** ×1 (lines 34): the_ragnarok/highland_giants#w12052
+- **Legion training** ×1 (lines 34): the_ragnarok/highland_giants#w10923
+- **Weapons** ×1 (lines 36): the_ragnarok/highland_giants#w3589
+- **blades** ×1 (lines 36): the_ragnarok/highland_giants#w5734
+- **spear shafts** ×1 (lines 36): the_ragnarok/highland_giants#w3616
+- **Postures** ×1 (lines 36): the_ragnarok/highland_giants#w12055
+- **Star Needle emblem** ×4 (lines 36, 60, 66, 72): the_ragnarok/highland_giants#w6579, the_ragnarok/highland_giants#w6579occ4, the_ragnarok/highland_giants#w6579occ5, the_ragnarok/highland_giants#w6579occ6
+- **vambrace** ×2 (lines 36, 60): the_ragnarok/highland_giants#w11103, the_ragnarok/highland_giants#w11103occ2
+- **perimeter stakes** ×1 (lines 36): the_ragnarok/highland_giants#w3536occ3
+- **broad-shouldered man** ×1 (lines 36): the_ragnarok/highland_giants#w12056
+- **woman** ×4 (lines 36, 38, 44, 142): the_ragnarok/highland_giants#w7762, the_ragnarok/highland_giants#w7762occ2, the_ragnarok/highland_giants#w7762occ3, the_ragnarok/highland_giants#w7762occ4
+- **dark braids** ×1 (lines 36): the_ragnarok/highland_giants#w1698occ4
+- **ash-stained hands** ×1 (lines 38): the_ragnarok/highland_giants#w447
+- **leggings** ×1 (lines 38): the_ragnarok/highland_giants#w12061
+- **spear** ×2 (lines 40, 44): the_ragnarok/highland_giants#w3616occ2, the_ragnarok/highland_giants#w3616occ3
+- **Legion** ×8 (lines 44, 54, 66, 78, 106, 138, 144, 152) [capitalised mid-sentence, also a Codex name: faction Liberation movement (Geralt's)]: the_ragnarok/highland_giants#w10923occ2, the_ragnarok/highland_giants#w10923occ3, the_ragnarok/highland_giants#w10923occ4, the_ragnarok/highland_giants#w10923occ5, the_ragnarok/highland_giants#w10923occ7, the_ragnarok/highland_giants#w10923occ8 …
+- **dragon-scale pattern** ×1 (lines 44): the_ragnarok/highland_giants#w9129occ4
+- **defiance** ×4 (lines 44, 68, 72, 86): the_ragnarok/highland_giants#w5276, the_ragnarok/highland_giants#w5276occ2, the_ragnarok/highland_giants#w5276occ3, the_ragnarok/highland_giants#w5276occ4
+- **raw** ×9 (lines 44, 54, 64, 74, 92, 98, 106, 142, 144): the_ragnarok/highland_giants#w202, the_ragnarok/highland_giants#w202occ2, the_ragnarok/highland_giants#w202occ3, the_ragnarok/highland_giants#w202occ4, the_ragnarok/highland_giants#w202occ5, the_ragnarok/highland_giants#w202occ6 …
+- **Smoked meat** ×1 (lines 46): the_ragnarok/highland_giants#w12076
+- **fire pit** ×1 (lines 46): the_ragnarok/highland_giants#w3135occ4
+- **hide stool** ×1 (lines 46): the_ragnarok/highland_giants#w6937occ2
+- **kaff** ×1 (lines 46): the_ragnarok/highland_giants#w12079
+- **dented pot** ×1 (lines 46): the_ragnarok/highland_giants#w12080
+- **the peaks** ×3 (lines 46, 56, 58): the_ragnarok/highland_giants#w20occ143, the_ragnarok/highland_giants#w20occ185, the_ragnarok/highland_giants#w20occ187
+- **Giants pass** ×1 (lines 46): the_ragnarok/highland_giants#w1378
+- **lean scout** ×1 (lines 48): the_ragnarok/highland_giants#w10642
+- **Jorik** ×40 (lines 48, 50, 54, 58, 60, 62, 64, 66, 68, 70, 72, 74, 86, 88, 92, 98, 100, 102, 136, 140) [capitalised mid-sentence, also a Codex name: character Jorik]: the_ragnarok/highland_giants#w12089, the_ragnarok/highland_giants#w12089occ2, the_ragnarok/highland_giants#w12089occ3, the_ragnarok/highland_giants#w12089occ4, the_ragnarok/highland_giants#w12089occ5, the_ragnarok/highland_giants#w12089occ6 …
+- **Star Needle resonance** ×1 (lines 48): the_ragnarok/highland_giants#w6579occ2
+- **resonance** ×16 (lines 48, 60, 66, 70, 74, 76, 78, 80, 86, 90, 96, 98, 104, 106, 111, 136): the_ragnarok/highland_giants#w496, the_ragnarok/highland_giants#w496occ2, the_ragnarok/highland_giants#w496occ3, the_ragnarok/highland_giants#w496occ4, the_ragnarok/highland_giants#w496occ5, the_ragnarok/highland_giants#w496occ6 …
+- **pull** ×8 (lines 48, 56, 68, 80, 144, 148, 152): the_ragnarok/highland_giants#w1857, the_ragnarok/highland_giants#w1857occ2, the_ragnarok/highland_giants#w1857occ3, the_ragnarok/highland_giants#w1857occ4, the_ragnarok/highland_giants#w1857occ5, the_ragnarok/highland_giants#w1857occ6 …
+- **Giants** ×16 (lines 48, 52, 54, 56, 58, 60, 62, 70, 72, 76) [capitalised mid-sentence]: the_ragnarok/highland_giants#w1378occ2, the_ragnarok/highland_giants#w1378occ3, the_ragnarok/highland_giants#w1378occ4, the_ragnarok/highland_giants#w1378occ5, the_ragnarok/highland_giants#w1378occ6, the_ragnarok/highland_giants#w1378occ7 …
+- **data** ×2 (lines 48, 72): the_ragnarok/highland_giants#w1804, the_ragnarok/highland_giants#w1804occ2
+- **Cognitive Ascendancy** ×1 (lines 48): the_ragnarok/highland_giants#w3353
+- **Annunaki pre-collapse** ×1 (lines 48): the_ragnarok/highland_giants#w12096
+- **stolen fire** ×4 (lines 50, 58, 64, 68): the_ragnarok/highland_giants#w8140, the_ragnarok/highland_giants#w8140occ2, the_ragnarok/highland_giants#w8140occ4, the_ragnarok/highland_giants#w8140occ5
+- **Needle Spires** ×1 (lines 52) [capitalised mid-sentence]: the_ragnarok/highland_giants#w3448occ3
+- **Akashic records** ×1 (lines 52) [variant of Akashic Records]: the_ragnarok/highland_giants#w259
+- **the Whispering Stone** ×4 (lines 52, 58, 60, 76): the_ragnarok/highland_giants#w20occ159, the_ragnarok/highland_giants#w20occ194, the_ragnarok/highland_giants#w20occ211, the_ragnarok/highland_giants#w20occ285
+- **a long, dark bundle** ×1 (lines 54): the_ragnarok/highland_giants#w27occ46
+- **cured hides** ×1 (lines 54): the_ragnarok/highland_giants#w12105
+- **a weapon** ×1 (lines 54): the_ragnarok/highland_giants#w27occ47
+- **a bow** ×1 (lines 54): the_ragnarok/highland_giants#w27occ48
+- **bow** ×11 (lines 54, 58, 60, 62, 64, 66, 72, 86, 136): the_ragnarok/highland_giants#w10624, the_ragnarok/highland_giants#w10624occ2, the_ragnarok/highland_giants#w10624occ3, the_ragnarok/highland_giants#w10624occ4, the_ragnarok/highland_giants#w10624occ5, the_ragnarok/highland_giants#w10624occ6 …
+- **horn** ×3 (lines 54, 62, 86) [variant of Horn]: the_ragnarok/highland_giants#w12107, the_ragnarok/highland_giants#w12107occ2, the_ragnarok/highland_giants#w12107occ3
+- **sinew** ×3 (lines 54, 62): the_ragnarok/highland_giants#w1035, the_ragnarok/highland_giants#w1035occ2, the_ragnarok/highland_giants#w1035occ3
+- **dark, resilient wood** ×1 (lines 54): the_ragnarok/highland_giants#w1698occ6
+- **the firelight** ×1 (lines 54): the_ragnarok/highland_giants#w20occ163
+- **Horn** ×1 (lines 54) [variant of horn]: the_ragnarok/highland_giants#w12109
+- **an arrow** ×2 (lines 54, 62): the_ragnarok/highland_giants#w1138occ2, the_ragnarok/highland_giants#w1138occ3
+- **arrow** ×6 (lines 54, 62): the_ragnarok/highland_giants#w12112, the_ragnarok/highland_giants#w12112occ2, the_ragnarok/highland_giants#w12112occ3, the_ragnarok/highland_giants#w12112occ4, the_ragnarok/highland_giants#w12112occ5, the_ragnarok/highland_giants#w12112occ6
+- **thick shaft** ×1 (lines 54): the_ragnarok/highland_giants#w6862occ7
+- **obsidian head** ×1 (lines 54): the_ragnarok/highland_giants#w4603occ7
+- **a leaf** ×1 (lines 54): the_ragnarok/highland_giants#w27occ52
+- **necessity** ×4 (lines 54, 56, 60, 72): the_ragnarok/highland_giants#w936, the_ragnarok/highland_giants#w936occ2, the_ragnarok/highland_giants#w936occ3, the_ragnarok/highland_giants#w936occ4
+- **potential** ×8 (lines 54, 72, 76, 80, 96, 100, 126) [emphasis]: the_ragnarok/highland_giants#w40, the_ragnarok/highland_giants#w40occ2, the_ragnarok/highland_giants#w40occ3, the_ragnarok/highland_giants#w40occ4, the_ragnarok/highland_giants#w40occ5, the_ragnarok/highland_giants#w40occ6 …
+- **a canopy of icy stars** ×1 (lines 56): the_ragnarok/highland_giants#w27occ56
+- **the Star Needle Spire** ×1 (lines 56): the_ragnarok/highland_giants#w20occ175
+- **Needle Spire** ×4 (lines 56, 66, 78, 80) [capitalised mid-sentence]: the_ragnarok/highland_giants#w3448occ4, the_ragnarok/highland_giants#w3448occ7, the_ragnarok/highland_giants#w3448occ9, the_ragnarok/highland_giants#w3448occ10
+- **Spire** ×11 (lines 56, 60, 66, 68, 72, 78, 80, 94, 100) [capitalised mid-sentence, variant of spire]: the_ragnarok/highland_giants#w11128, the_ragnarok/highland_giants#w11128occ2, the_ragnarok/highland_giants#w11128occ3, the_ragnarok/highland_giants#w11128occ4, the_ragnarok/highland_giants#w11128occ5, the_ragnarok/highland_giants#w11128occ6 …
+- **unseen eyes** ×1 (lines 56): the_ragnarok/highland_giants#w8870occ3
+- **Psychic signatures** ×1 (lines 56): the_ragnarok/highland_giants#w11944
+- **Aeon-Keeper thought-form manifestations** ×1 (lines 56): the_ragnarok/highland_giants#w45occ2
+- **mist** ×11 (lines 56, 58, 60, 62, 64, 68, 70): the_ragnarok/highland_giants#w1363, the_ragnarok/highland_giants#w1363occ2, the_ragnarok/highland_giants#w1363occ3, the_ragnarok/highland_giants#w1363occ4, the_ragnarok/highland_giants#w1363occ5, the_ragnarok/highland_giants#w1363occ6 …
+- **low hum** ×2 (lines 56, 138): the_ragnarok/highland_giants#w1365occ7, the_ragnarok/highland_giants#w1365occ9
+- **the mountain's chroniton thrum** ×1 (lines 56): the_ragnarok/highland_giants#w20occ179
+- **the dragon scale gauntlet** ×1 (lines 56): the_ragnarok/highland_giants#w20occ186
+- **predawn light** ×1 (lines 58): the_ragnarok/highland_giants#w12129
+- **layered furs** ×1 (lines 58): the_ragnarok/highland_giants#w2140
+- **a quiver of heavy arrows** ×1 (lines 58): the_ragnarok/highland_giants#w27occ59
+- **faint, swirling symbols** ×1 (lines 58): the_ragnarok/highland_giants#w1839occ2
+- **the Harbinger** ×2 (lines 60, 68): the_ragnarok/highland_giants#w20occ197, the_ragnarok/highland_giants#w20occ245
+- **Harbinger** ×2 (lines 60, 68) [capitalised mid-sentence]: the_ragnarok/highland_giants#w10249, the_ragnarok/highland_giants#w10249occ2
+- **the Five** ×2 (lines 60, 66) [variant of the five]: the_ragnarok/highland_giants#w20occ198, the_ragnarok/highland_giants#w20occ236
+- **Five** ×3 (lines 60, 66, 78) [capitalised mid-sentence]: the_ragnarok/highland_giants#w2023occ2, the_ragnarok/highland_giants#w2023occ3, the_ragnarok/highland_giants#w2023occ4
+- **the crashsite** ×1 (lines 60): the_ragnarok/highland_giants#w20occ201
+- **the Star Needle emblem** ×3 (lines 60, 66, 72): the_ragnarok/highland_giants#w20occ205, the_ragnarok/highland_giants#w20occ234, the_ragnarok/highland_giants#w20occ268
+- **archives** ×4 (lines 60, 70, 72, 88): the_ragnarok/highland_giants#w303, the_ragnarok/highland_giants#w303occ2, the_ragnarok/highland_giants#w303occ3, the_ragnarok/highland_giants#w303occ4
+- **Handholds** ×1 (lines 62): the_ragnarok/highland_giants#w12153
+- **Chroniton winds** ×1 (lines 62): the_ragnarok/highland_giants#w11004
+- **rock** ×3 (lines 62, 64, 68): the_ragnarok/highland_giants#w632, the_ragnarok/highland_giants#w632occ2, the_ragnarok/highland_giants#w632occ3
+- **mountain goat** ×1 (lines 62): the_ragnarok/highland_giants#w717occ9
+- **ledge** ×3 (lines 62, 64): the_ragnarok/highland_giants#w11075, the_ragnarok/highland_giants#w11075occ2, the_ragnarok/highland_giants#w11075occ3
+- **Ice** ×1 (lines 62) [variant of ice]: the_ragnarok/highland_giants#w5820
+- **massive horn bow** ×1 (lines 62): the_ragnarok/highland_giants#w420occ3
+- **drake** ×2 (lines 62): the_ragnarok/highland_giants#w11073, the_ragnarok/highland_giants#w11073occ2
+- **wing joint** ×1 (lines 62): the_ragnarok/highland_giants#w3184
+- **breathing** ×2 (lines 62, 66): the_ragnarok/highland_giants#w587, the_ragnarok/highland_giants#w587occ2
+- **savage grin** ×1 (lines 62): the_ragnarok/highland_giants#w5662
+- **bowman** ×1 (lines 62): the_ragnarok/highland_giants#w12164
+- **colossal cave mouth** ×1 (lines 62): the_ragnarok/highland_giants#w11571
+- **Giant's threshold** ×1 (lines 62): the_ragnarok/highland_giants#w1399occ2
+- **boot** ×2 (lines 64, 140): the_ragnarok/highland_giants#w11002, the_ragnarok/highland_giants#w11002occ2
+- **vapour** ×2 (lines 64, 70): the_ragnarok/highland_giants#w12166, the_ragnarok/highland_giants#w12166occ2
+- **platform** ×2 (lines 64, 100): the_ragnarok/highland_giants#w2842, the_ragnarok/highland_giants#w2842occ2
+- **solidified mist** ×1 (lines 64): the_ragnarok/highland_giants#w1210
+- **cloud-stone** ×1 (lines 64): the_ragnarok/highland_giants#w7942
+- **Althurion** ×13 (lines 64, 66, 68, 70, 72, 74, 76, 78, 84) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12170, the_ragnarok/highland_giants#w12170occ2, the_ragnarok/highland_giants#w12170occ3, the_ragnarok/highland_giants#w12170occ4, the_ragnarok/highland_giants#w12170occ5, the_ragnarok/highland_giants#w12170occ6 …
+- **First Speaker** ×2 (lines 64, 74) [capitalised mid-sentence]: the_ragnarok/highland_giants#w1678occ2, the_ragnarok/highland_giants#w1678occ3
+- **skin** ×3 (lines 64, 74, 148): the_ragnarok/highland_giants#w1045, the_ragnarok/highland_giants#w1045occ2, the_ragnarok/highland_giants#w1045occ3
+- **glacial ice** ×2 (lines 64, 76): the_ragnarok/highland_giants#w2172occ2, the_ragnarok/highland_giants#w2172occ3
+- **winter sky** ×1 (lines 64): the_ragnarok/highland_giants#w5333
+- **Tendrils** ×1 (lines 64): the_ragnarok/highland_giants#w12172
+- **cloud** ×3 (lines 64, 68, 70): the_ragnarok/highland_giants#w7942occ2, the_ragnarok/highland_giants#w7942occ3, the_ragnarok/highland_giants#w7942occ5
+- **harmonics** ×12 (lines 64, 66, 68, 70, 72, 74, 78, 82, 98, 100): the_ragnarok/highland_giants#w998, the_ragnarok/highland_giants#w998occ2, the_ragnarok/highland_giants#w998occ3, the_ragnarok/highland_giants#w998occ4, the_ragnarok/highland_giants#w998occ5, the_ragnarok/highland_giants#w998occ6 …
+- **Aetherhold** ×2 (lines 64, 68) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12174, the_ragnarok/highland_giants#w12174occ2
+- **Giantsong** ×2 (lines 64, 68) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12175, the_ragnarok/highland_giants#w12175occ2
+- **understanding** ×5 (lines 66, 68, 72, 76, 150): the_ragnarok/highland_giants#w638, the_ragnarok/highland_giants#w638occ2, the_ragnarok/highland_giants#w638occ3, the_ragnarok/highland_giants#w638occ4, the_ragnarok/highland_giants#w638occ5
+- **purpose** ×12 (lines 66, 72, 76, 78, 82, 84, 94, 96, 104, 106, 150) [variant of Purpose]: the_ragnarok/highland_giants#w292, the_ragnarok/highland_giants#w292occ2, the_ragnarok/highland_giants#w292occ3, the_ragnarok/highland_giants#w292occ4, the_ragnarok/highland_giants#w292occ5, the_ragnarok/highland_giants#w292occ6 …
+- **Giant’s harmonic structure** ×1 (lines 66): the_ragnarok/highland_giants#w1399occ3
+- **harmonic hum** ×2 (lines 68, 102): the_ragnarok/highland_giants#w112occ3, the_ragnarok/highland_giants#w112occ8
+- **Xal'Zirith** ×1 (lines 68) [emphasis]: the_ragnarok/highland_giants#w10250
+- **psychic stain** ×1 (lines 68): the_ragnarok/highland_giants#w4646occ4
+- **Devourer** ×3 (lines 68) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12185, the_ragnarok/highland_giants#w12185occ2, the_ragnarok/highland_giants#w12185occ3
+- **spire** ×22 (lines 68, 78, 80, 82, 84, 86, 90, 94, 96, 98, 104) [variant of Spire]: the_ragnarok/highland_giants#w4655, the_ragnarok/highland_giants#w4655occ2, the_ragnarok/highland_giants#w4655occ3, the_ragnarok/highland_giants#w4655occ4, the_ragnarok/highland_giants#w4655occ5, the_ragnarok/highland_giants#w4655occ6 …
+- **Answers** ×2 (lines 68, 152) [variant of answers]: the_ragnarok/highland_giants#w11478, the_ragnarok/highland_giants#w11478occ2
+- **focus** ×8 (lines 68, 70, 74, 86, 96, 106, 142, 146): the_ragnarok/highland_giants#w2564, the_ragnarok/highland_giants#w2564occ2, the_ragnarok/highland_giants#w2564occ3, the_ragnarok/highland_giants#w2564occ4, the_ragnarok/highland_giants#w2564occ5, the_ragnarok/highland_giants#w2564occ6 …
+- **trial** ×2 (lines 68, 72): the_ragnarok/highland_giants#w2601, the_ragnarok/highland_giants#w2601occ2
+- **clouds** ×1 (lines 68): the_ragnarok/highland_giants#w1144
+- **bridge** ×5 (lines 68, 70, 78): the_ragnarok/highland_giants#w283, the_ragnarok/highland_giants#w283occ2, the_ragnarok/highland_giants#w283occ3, the_ragnarok/highland_giants#w283occ4, the_ragnarok/highland_giants#w283occ5
+- **cloud-bridge** ×1 (lines 70): the_ragnarok/highland_giants#w7942occ4
+- **balance** ×1 (lines 70): the_ragnarok/highland_giants#w178
+- **Intent** ×1 (lines 70): the_ragnarok/highland_giants#w12191
+- **substance** ×1 (lines 70): the_ragnarok/highland_giants#w1011
+- **Anger** ×1 (lines 70): the_ragnarok/highland_giants#w7493
+- **Doubt** ×1 (lines 70): the_ragnarok/highland_giants#w12193
+- **Clarity** ×1 (lines 70): the_ragnarok/highland_giants#w12194
+- **Mika’s determined smile** ×1 (lines 70): the_ragnarok/highland_giants#w7362occ29
+- **Varik’s loyalty** ×1 (lines 70): the_ragnarok/highland_giants#w10983
+- **desperate hope** ×2 (lines 70, 140): the_ragnarok/highland_giants#w2402occ4, the_ragnarok/highland_giants#w2402occ9
+- **250** ×1 (lines 70) [capitalised mid-sentence]: the_ragnarok/highland_giants#w11511
+- **Purpose** ×2 (lines 70, 78) [variant of purpose]: the_ragnarok/highland_giants#w479, the_ragnarok/highland_giants#w479occ2
+- **steps** ×2 (lines 70, 140): the_ragnarok/highland_giants#w1401, the_ragnarok/highland_giants#w1401occ2
+- **plaza** ×3 (lines 70, 72, 74): the_ragnarok/highland_giants#w11686, the_ragnarok/highland_giants#w11686occ2, the_ragnarok/highland_giants#w11686occ3
+- **living cloud** ×1 (lines 70): the_ragnarok/highland_giants#w470occ2
+- **ice-crystal** ×1 (lines 70): the_ragnarok/highland_giants#w1030occ4
+- **libraries** ×1 (lines 70): the_ragnarok/highland_giants#w4683
+- **frozen lightning** ×1 (lines 70): the_ragnarok/highland_giants#w1921occ3
+- **suspended raindrops** ×1 (lines 70): the_ragnarok/highland_giants#w2491occ3
+- **frost-pale eyes** ×1 (lines 70): the_ragnarok/highland_giants#w2137
+- **Buried Resonance** ×2 (lines 72, 78) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12088occ3, the_ragnarok/highland_giants#w12088occ4
+- **Annunaki artifact** ×1 (lines 72): the_ragnarok/highland_giants#w12096occ2
+- **Akashic Records** ×4 (lines 72, 80, 88, 140) [capitalised mid-sentence, variant of Akashic records]: the_ragnarok/highland_giants#w259occ2, the_ragnarok/highland_giants#w259occ3, the_ragnarok/highland_giants#w259occ6, the_ragnarok/highland_giants#w259occ17
+- **pulse** ×4 (lines 72, 80, 106, 150): the_ragnarok/highland_giants#w1838, the_ragnarok/highland_giants#w1838occ2, the_ragnarok/highland_giants#w1838occ3, the_ragnarok/highland_giants#w1838occ4
+- **tool** ×1 (lines 72): the_ragnarok/highland_giants#w3145
+- **responsibility** ×1 (lines 72): the_ragnarok/highland_giants#w295
+- **guardianship** ×1 (lines 72): the_ragnarok/highland_giants#w9182
+- **unique bow** ×1 (lines 72): the_ragnarok/highland_giants#w738
+- **Humanity’s footprint** ×1 (lines 72): the_ragnarok/highland_giants#w9441
+- **cloud plaza** ×1 (lines 74): the_ragnarok/highland_giants#w7942occ6
+- **circular dais** ×1 (lines 74): the_ragnarok/highland_giants#w8194occ2
+- **dais** ×3 (lines 74, 76): the_ragnarok/highland_giants#w12201, the_ragnarok/highland_giants#w12201occ2, the_ragnarok/highland_giants#w12201occ3
+- **harmonic sigils** ×1 (lines 74): the_ragnarok/highland_giants#w112occ5
+- **plinth** ×2 (lines 74, 76): the_ragnarok/highland_giants#w12202, the_ragnarok/highland_giants#w12202occ2
+- **blue ice** ×1 (lines 74): the_ragnarok/highland_giants#w449occ2
+- **sphere** ×2 (lines 74, 76): the_ragnarok/highland_giants#w8647, the_ragnarok/highland_giants#w8647occ2
+- **storm-light** ×1 (lines 74): the_ragnarok/highland_giants#w4716occ3
+- **chaotic chroniton energy** ×1 (lines 74): the_ragnarok/highland_giants#w1911
+- **Vortex** ×1 (lines 74) [capitalised mid-sentence, variant of vortex]: the_ragnarok/highland_giants#w12203
+- **vortex** ×4 (lines 74, 76) [variant of Vortex]: the_ragnarok/highland_giants#w1942, the_ragnarok/highland_giants#w1942occ2, the_ragnarok/highland_giants#w1942occ3, the_ragnarok/highland_giants#w1942occ4
+- **temporal static** ×1 (lines 74): the_ragnarok/highland_giants#w133occ5
+- **chroniton density** ×1 (lines 74): the_ragnarok/highland_giants#w10964occ3
+- **safe thresholds** ×1 (lines 74): the_ragnarok/highland_giants#w2408
+- **Zaron’s spirit** ×1 (lines 74): the_ragnarok/highland_giants#w8917occ4
+- **Kaelen** ×1 (lines 74) [capitalised mid-sentence]: the_ragnarok/highland_giants#w10929
+- **Nexus** ×2 (lines 74, 80) [capitalised mid-sentence]: the_ragnarok/highland_giants#w2766, the_ragnarok/highland_giants#w2766occ2
+- **tripartite signature** ×5 (lines 74, 82, 86, 96, 98): the_ragnarok/highland_giants#w10934, the_ragnarok/highland_giants#w10934occ2, the_ragnarok/highland_giants#w10934occ3, the_ragnarok/highland_giants#w10934occ4, the_ragnarok/highland_giants#w10934occ5
+- **Mika’s retrieval** ×2 (lines 74, 96): the_ragnarok/highland_giants#w7362occ30, the_ragnarok/highland_giants#w7362occ34
+- **archway** ×6 (lines 76, 115, 136, 138, 140, 142): the_ragnarok/highland_giants#w11597, the_ragnarok/highland_giants#w11597occ2, the_ragnarok/highland_giants#w11597occ3, the_ragnarok/highland_giants#w11597occ4, the_ragnarok/highland_giants#w11597occ5, the_ragnarok/highland_giants#w11597occ6
+- **chroniton pathways** ×1 (lines 80): the_ragnarok/highland_giants#w10964occ5
+- **Annunaki code** ×1 (lines 80): the_ragnarok/highland_giants#w12096occ4
+- **cold metal** ×1 (lines 80): the_ragnarok/highland_giants#w2268occ5
+- **shimmering strands of light** ×1 (lines 80): the_ragnarok/highland_giants#w4844occ2
+- **vrill energy** ×1 (lines 80): the_ragnarok/highland_giants#w92
+- **temporal eddies** ×2 (lines 80, 106): the_ragnarok/highland_giants#w133occ6, the_ragnarok/highland_giants#w133occ7
+- **Void Spire** ×2 (lines 80, 100) [capitalised mid-sentence]: the_ragnarok/highland_giants#w5570, the_ragnarok/highland_giants#w5570occ2
+- **Continuum Nexus** ×1 (lines 80) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12223
+- **space-time** ×1 (lines 80): the_ragnarok/highland_giants#w190
+- **Akashic pathway** ×2 (lines 80, 102): the_ragnarok/highland_giants#w259occ4, the_ragnarok/highland_giants#w259occ11
+- **void spiers** ×1 (lines 80): the_ragnarok/highland_giants#w1123occ2
+- **needle spiers** ×1 (lines 80): the_ragnarok/highland_giants#w3481
+- **Grand spire** ×1 (lines 80): the_ragnarok/highland_giants#w4896
+- **Resonant Keeper** ×4 (lines 84, 102, 116, 140) [capitalised mid-sentence]: the_ragnarok/highland_giants#w11796, the_ragnarok/highland_giants#w11796occ2, the_ragnarok/highland_giants#w11796occ3, the_ragnarok/highland_giants#w11796occ4
+- **stairwell** ×2 (lines 86, 100): the_ragnarok/highland_giants#w12238, the_ragnarok/highland_giants#w12238occ2
+- **stairs** ×4 (lines 88, 90, 136, 138): the_ragnarok/highland_giants#w8579, the_ragnarok/highland_giants#w8579occ2, the_ragnarok/highland_giants#w8579occ3, the_ragnarok/highland_giants#w8579occ4
+- **starscapes** ×2 (lines 88, 136): the_ragnarok/highland_giants#w12239, the_ragnarok/highland_giants#w12239occ2
+- **constellations** ×1 (lines 88): the_ragnarok/highland_giants#w2933
+- **battles** ×2 (lines 88, 142): the_ragnarok/highland_giants#w9733, the_ragnarok/highland_giants#w9733occ2
+- **Nebulae** ×1 (lines 88): the_ragnarok/highland_giants#w12240
+- **equations** ×1 (lines 88): the_ragnarok/highland_giants#w3454
+- **galaxies** ×2 (lines 88, 102): the_ragnarok/highland_giants#w10920, the_ragnarok/highland_giants#w10920occ2
+- **whispered secrets** ×1 (lines 88): the_ragnarok/highland_giants#w1566
+- **senses** ×2 (lines 88, 98): the_ragnarok/highland_giants#w7871, the_ragnarok/highland_giants#w7871occ2
+- **Light Aspect** ×8 (lines 92, 94, 96, 98, 100) [capitalised mid-sentence]: the_ragnarok/highland_giants#w6849, the_ragnarok/highland_giants#w6849occ2, the_ragnarok/highland_giants#w6849occ3, the_ragnarok/highland_giants#w6849occ4, the_ragnarok/highland_giants#w6849occ5, the_ragnarok/highland_giants#w6849occ6 …
+- **Sound Aspect** ×6 (lines 92, 94, 96, 98, 100) [capitalised mid-sentence]: the_ragnarok/highland_giants#w1297occ2, the_ragnarok/highland_giants#w1297occ3, the_ragnarok/highland_giants#w1297occ4, the_ragnarok/highland_giants#w1297occ7, the_ragnarok/highland_giants#w1297occ8, the_ragnarok/highland_giants#w1297occ9
+- **Catalyst** ×3 (lines 94, 100, 104) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12252, the_ragnarok/highland_giants#w12252occ3, the_ragnarok/highland_giants#w12252occ4
+- **Luminara** ×12 (lines 94, 96, 102, 104, 106, 109, 140) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12253, the_ragnarok/highland_giants#w12253occ2, the_ragnarok/highland_giants#w12253occ3, the_ragnarok/highland_giants#w12253occ4, the_ragnarok/highland_giants#w12253occ5, the_ragnarok/highland_giants#w12253occ6 …
+- **Locator** ×2 (lines 94, 96) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12259, the_ragnarok/highland_giants#w12259occ2
+- **harmonic overlap** ×1 (lines 96): the_ragnarok/highland_giants#w112occ6
+- **configured spire** ×1 (lines 96): the_ragnarok/highland_giants#w7734
+- **Catalyst’s halves** ×1 (lines 96): the_ragnarok/highland_giants#w12252occ2
+- **Star Needle applicator** ×3 (lines 98, 100, 144): the_ragnarok/highland_giants#w6579occ7, the_ragnarok/highland_giants#w6579occ8, the_ragnarok/highland_giants#w6579occ9
+- **Mika’s face** ×1 (lines 98): the_ragnarok/highland_giants#w7362occ35
+- **Sound Half** ×2 (lines 98) [capitalised mid-sentence]: the_ragnarok/highland_giants#w1297occ5, the_ragnarok/highland_giants#w1297occ6
+- **chroniton fury** ×1 (lines 98): the_ragnarok/highland_giants#w10964occ7
+- **spatial dimensions** ×1 (lines 98): the_ragnarok/highland_giants#w9341
+- **obsidian stair** ×1 (lines 100) [also a Codex name: location obsidian stairwell]: the_ragnarok/highland_giants#w4603occ9
+- **Akashic substrate** ×1 (lines 100): the_ragnarok/highland_giants#w259occ9
+- **chroniton torrent** ×1 (lines 100): the_ragnarok/highland_giants#w10964occ8
+- **obsidian underfoot** ×1 (lines 100): the_ragnarok/highland_giants#w4603occ10
+- **harmonic potential** ×1 (lines 100): the_ragnarok/highland_giants#w112occ7
+- **Light and Sound** ×2 (lines 100, 112): the_ragnarok/highland_giants#w6849occ9, the_ragnarok/highland_giants#w6849occ10
+- **Akashic starscape** ×1 (lines 102): the_ragnarok/highland_giants#w259occ10
+- **Spire node** ×1 (lines 102): the_ragnarok/highland_giants#w11128occ12
+- **Akashic flow** ×3 (lines 104, 113, 140): the_ragnarok/highland_giants#w259occ12, the_ragnarok/highland_giants#w259occ14, the_ragnarok/highland_giants#w259occ16
+- **Legion Commander** ×1 (lines 106) [capitalised mid-sentence]: the_ragnarok/highland_giants#w10923occ6
+- **Mika’s raw, desperate focus** ×1 (lines 106): the_ragnarok/highland_giants#w7362occ39
+- **Geralt’s survival** ×1 (lines 106): the_ragnarok/highland_giants#w6822occ108
+- **temporal bleed** ×1 (lines 106): the_ragnarok/highland_giants#w133occ8
+- **Xal'Zirith’s scar** ×1 (lines 106): the_ragnarok/highland_giants#w10250occ2
+- **chroniton chaos** ×1 (lines 106): the_ragnarok/highland_giants#w10964occ10
+- **Eddy** ×4 (lines 106, 144, 148) [capitalised mid-sentence]: the_ragnarok/highland_giants#w12278, the_ragnarok/highland_giants#w12278occ2, the_ragnarok/highland_giants#w12278occ3, the_ragnarok/highland_giants#w12278occ4
+- **Mika’s psychic signature** ×1 (lines 106): the_ragnarok/highland_giants#w7362occ41
+- **bond** ×3 (lines 106, 148, 152): the_ragnarok/highland_giants#w5738, the_ragnarok/highland_giants#w5738occ2, the_ragnarok/highland_giants#w5738occ3
+- **harmonic resonance** ×1 (lines 111): the_ragnarok/highland_giants#w112occ9
+- **the archway** ×4 (lines 115, 138, 140, 142): the_ragnarok/highland_giants#w20occ389, the_ragnarok/highland_giants#w20occ397, the_ragnarok/highland_giants#w20occ406, the_ragnarok/highland_giants#w20occ418
+- **Sound to activate** ×1 (lines 117): the_ragnarok/highland_giants#w1297occ12
+- **solid ground** ×1 (lines 121): the_ragnarok/highland_giants#w4777occ2
+- **pyramid** ×1 (lines 124): the_ragnarok/highland_giants#w2465
+- **roots** ×1 (lines 124): the_ragnarok/highland_giants#w7780
+- **luminous potential** ×1 (lines 126): the_ragnarok/highland_giants#w4545occ4
+- **material anchor** ×1 (lines 128): the_ragnarok/highland_giants#w2725occ3
+- **///////////** ×1 (lines 134): the_ragnarok/highland_giants#p4439occ9
+- **Obsidian** ×1 (lines 136) [variant of obsidian]: the_ragnarok/highland_giants#w7036
+- **chroniton light** ×1 (lines 136): the_ragnarok/highland_giants#w10964occ11
+- **shadowed corridor** ×1 (lines 136): the_ragnarok/highland_giants#w11727occ2
+- **damp stone** ×1 (lines 136): the_ragnarok/highland_giants#w11693occ2
+- **voices** ×2 (lines 136, 140): the_ragnarok/highland_giants#w2284, the_ragnarok/highland_giants#w2284occ2
+- **Zypher’s domain** ×1 (lines 136): the_ragnarok/highland_giants#w11982occ10
+- **resurrected warriors** ×1 (lines 136): the_ragnarok/highland_giants#w12285
+- **torchlight** ×2 (lines 138, 142): the_ragnarok/highland_giants#w12290, the_ragnarok/highland_giants#w12290occ2
+- **rough-hewn stone** ×1 (lines 138): the_ragnarok/highland_giants#w1334occ5
+- **entrance hall** ×1 (lines 138): the_ragnarok/highland_giants#w3573occ3
+- **muffled tread** ×1 (lines 138): the_ragnarok/highland_giants#w11172
+- **displaced warriors** ×1 (lines 138): the_ragnarok/highland_giants#w2128
+- **Mika’s presence** ×1 (lines 138): the_ragnarok/highland_giants#w7362occ44
+- **psychic chill** ×1 (lines 138): the_ragnarok/highland_giants#w4646occ7
+- **breath** ×5 (lines 142, 146, 152): the_ragnarok/highland_giants#w2163, the_ragnarok/highland_giants#w2163occ2, the_ragnarok/highland_giants#w2163occ3, the_ragnarok/highland_giants#w2163occ4, the_ragnarok/highland_giants#w2163occ5
+- **arms** ×5 (lines 142, 146, 148, 150): the_ragnarok/highland_giants#w1221, the_ragnarok/highland_giants#w1221occ2, the_ragnarok/highland_giants#w1221occ3, the_ragnarok/highland_giants#w1221occ4, the_ragnarok/highland_giants#w1221occ5
+- **armored forearm** ×1 (lines 146): the_ragnarok/highland_giants#w9031occ2
+
+## Not found in the cited line (kept for review)
+
+- L4: the Saltwick ledger | ?
+- L5: the Tower
+- L5: the flats
+- L5: Mika
+- L5: Oreck’s impassive lenses
+- L5: Geralt
+- L5: the Sage
+- L5: the army
+- L7: the Tower’s entrance
+- L7: the column
+- L7: Mika
+- L7: the soldiers
+- L7: the desert grime
+- L7: the Tower
+- L8: the Tower’s dark maw
+- L8: the Sage
+- L8: answers
+- L8: the Echo Tower
+- L9: the Echo Tower
+- L14: the walls
+- L14: the soldiers' faces
+- L14: the soldiers' presence
+- L16: the corridor
+- L16: the footsteps
+- L16: the voices
+- L16: the junction
+- L16: the corridors
+- L18: the circular chamber
+- L18: the Sage
+- L22: the bruised, turbulent sky
+- L22: the biers of shimmering energy
+- L28: the depths
+- L28: the Heart’s crater
+- L28: the path
+- L28: the chasm’s edge
+- L38: pauldron
+- L42: Commander
+- L44: applicator
+- L50: Star Needle resonance
+- L50: Giants
+- L54: a dragon scale gauntlet
+- L56: a fire
+- L58: a longbow
+- L60: a vambrace
+- L60: the Star Needle Spire
+- L64: applicator
+- L64: Giant’s harmonic structure
+- L64: Star Needle emblem
+- L64: resonance
+- L64: Star Needle Spire
+- L64: Five
+- L64: Legion
+- L66: Star Needle Spire
+- L66: Star Needle Spire
+- L66: Xal'Zirith
+- L66: Harbinger
+- L66: psychic stain
+- L66: Giantsong
+- L66: Nephoretti
+- L66: Star Needle Spire
+- L66: Devourer
+- L66: answers
+- L66: Devourer
+- L66: answers
+- L68: breathing
+- L68: Star Needle Spire
+- L68: Nephoretti
+- L68: Giant’s harmonic structure
+- L68: Star Needle Spire
+- L70: Saltwick ledger | ?
+- L74: Whispering Stone
+- L74: symbols
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: harmony
+- L74: sigil
+- L74: pain
+- L74: temporal shards
+- L74: psychic feedback
+- L74: mind
+- L74: image
+- L74: Giants
+- L74: language
+- L74: 
+- L80: tripartite signature
+- L80: will
+- L81: applicator
+- L81: chroniton lattice
+- L81: Annunaki modifications
+- L81: broadcast harmonics
+- L81: beacon
+- L81: fanfare
+- L81: key
+- L81: resonant probe
+- L81: applicator
+- L81: armor
+- L81: will
+- L81: spire
+- L81: hum
+- L81: mountain
+- L81: armor
+- L81: Luminaire
+- L81: Resonant Keeper
+- L81: signature
+- L81: causeway
+- L82: horn bow
+- L82: applicator’s precision
+- L82: armor’s defiance
+- L82: Mika
+- L82: resonance
+- L82: obsidian stairwell
+- L82: darkness
+- L83: stairs
+- L83: boots
+- L83: Akashic Records
+- L83: starscapes
+- L83: constellations
+- L83: battles
+- L83: moments
+- L83: nebulae
+- L83: equations
+- L83: galaxies
+- L83: whispered secrets
+- L83: air
+- L83: existence
+- L83: senses
+- L84: stairs
+- L84: boots
+- L84: Akashic Records
+- L84: starscapes
+- L84: constellations
+- L84: battles
+- L84: moments
+- L84: nebulae
+- L84: equations
+- L84: galaxies
+- L84: whispered secrets
+- L84: air
+- L84: existence
+- L84: senses
+- L85: stairs
+- L85: boots
+- L85: Akashic Records
+- L85: starscapes
+- L85: constellations
+- L85: battles
+- L85: moments
+- L85: nebulae
+- L85: equations
+- L85: galaxies
+- L85: whispered secrets
+- L85: air
+- L85: existence
+- L85: senses
+- L86: stairs
+- L86: boots
+- L86: Akashic Records
+- L86: starscapes
+- L86: constellations
+- L86: battles
+- L86: moments
+- L86: nebulae
+- L86: equations
+- L86: galaxies
+- L86: whispered secrets
+- L86: existence
+- L86: senses
+- L87: stairs
+- L87: boots
+- L87: Akashic Records
+- L87: starscapes
+- L87: constellations
+- L87: battles
+- L87: moments
+- L87: nebulae
+- L87: equations
+- L87: galaxies
+- L87: whispered secrets
+- L87: air
+- L87: existence
+- L87: senses
+- L89: stairs
+- L89: boots
+- L89: Akashic Records
+- L89: starscapes
+- L89: constellations
+- L89: battles
+- L89: moments
+- L89: nebulae
+- L89: equations
+- L89: galaxies
+- L89: whispered secrets
+- L89: air
+- L89: existence
+- L89: senses
+- L90: boots
+- L90: Akashic Records
+- L90: starscapes
+- L90: constellations
+- L90: battles
+- L90: moments
+- L90: nebulae
+- L90: equations
+- L90: galaxies
+- L90: whispered secrets
+- L90: air
+- L90: existence
+- L90: senses
+- L91: stairs
+- L91: boots
+- L91: Akashic Records
+- L91: starscapes
+- L91: constellations
+- L91: battles
+- L91: moments
+- L91: nebulae
+- L91: equations
+- L91: galaxies
+- L91: whispered secrets
+- L91: air
+- L91: existence
+- L91: senses
+- L92: stairs
+- L92: boots
+- L92: Akashic Records
+- L92: starscapes
+- L92: constellations
+- L92: battles
+- L92: nebulae
+- L92: equations
+- L92: galaxies
+- L92: whispered secrets
+- L92: existence
+- L92: senses
+- L93: stairs
+- L93: boots
+- L93: Akashic Records
+- L93: starscapes
+- L93: constellations
+- L93: battles
+- L93: moments
+- L93: nebulae
+- L93: equations
+- L93: galaxies
+- L93: whispered secrets
+- L93: air
+- L93: existence
+- L93: senses
+- L94: stairs
+- L94: boots
+- L94: Akashic Records
+- L94: starscapes
+- L94: constellations
+- L94: battles
+- L94: moments
+- L94: nebulae
+- L94: equations
+- L94: galaxies
+- L94: whispered secrets
+- L94: air
+- L94: existence
+- L94: senses
+- L98: obsidian stair
+- L99: Impact
+- L106: Mika’s echo of existence
+- L106: Mika’s primal drive
+- L107: 
+- L110: Luminara
+- L117: Light to navigate
+- L119: material aspect
+- L120: material existence
+- L122: physical form
+- L126: water
+- L129: applicator
+- L136: Akashic library
+- L136: path
+- L136: answers
+- L136: Legion
+- L136: Mika’s faith
+- L136: indomitable will
+- L138: Jorik
+- L138: applicator
+- L138: humming
+- L138: resonance
+- L138: air
+- L138: walls
+- L138: voices
+- L138: soldiers
+- L138: command
+- L138: Mika’s voice
+- L138: corridor
+- L138: Salt
+- L138: boot
+- L138: soldiers
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L138: corridor
+- L138: silence
+- L138: soldiers
+- L138: motion
+- L138: mouths
+- L138: Oreck
+- L138: lenses
+- L138: Dren
+- L138: water canteen
+- L138: clatter
+- L138: void
+- L138: dust
+- L138: dragon armor
+- L138: eyes
+- L146: dragon armor
+- L146: salt-crusted stone
+- L146: Eddy
+- L146: hands
+- L146: shoulders
+- L146: small of her back
+- L146: Commander's edge
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: harsh light
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: Dragon armor
+- L146: temporal chaos
+- L146: voids
+- L146: moments
+- L146: centuries
+- L146: Eddy
+- L146: skin
+- L146: dragon armor
+- L146: Echo Tower corridor
+- L146: light
+- L146: salt-crusted stone
+- L146: boots
+- L146: ozone
+- L146: temporal energy
+- L146: Echo Tower corridor
+- L146: salt-crusted stone
+- L146: armor
+- L146: chest plate
+- L146: Oreck
+- L146: lenses
+- L146: hearts
+- L146: 
+
+> Output cut off at the token cap for lines 70–78, 115–144, 146–154: objects late in those lines may be missing.

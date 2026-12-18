@@ -1,0 +1,986 @@
+{
+ "chapter": "the_ragnarok/the_crash_site",
+ "basis": "mention (an occurrence is a name in the text, not presence)",
+ "known": {
+  "proposed.char.kael": {
+   "title": "Kael",
+   "group": "Characters",
+   "note": "Characters/Kael",
+   "occurrences": [
+    {
+     "occ": "w8998",
+     "line": 217,
+     "start": 17289,
+     "end": 17293,
+     "text": "Kael"
+    },
+    {
+     "occ": "w8998occ2",
+     "line": 219,
+     "start": 17396,
+     "end": 17400,
+     "text": "Kael"
+    },
+    {
+     "occ": "w8998occ3",
+     "line": 227,
+     "start": 18032,
+     "end": 18036,
+     "text": "Kael"
+    },
+    {
+     "occ": "w8998occ4",
+     "line": 237,
+     "start": 18797,
+     "end": 18801,
+     "text": "Kael"
+    },
+    {
+     "occ": "w8998occ5",
+     "line": 249,
+     "start": 20070,
+     "end": 20074,
+     "text": "Kael"
+    }
+   ],
+   "surfaces": {
+    "Kael": 5
+   }
+  },
+  "proposed.char.geralt": {
+   "title": "Geralt",
+   "group": "Characters",
+   "note": "Characters/Geralt",
+   "occurrences": [
+    {
+     "occ": "w6822",
+     "line": 16,
+     "start": 1718,
+     "end": 1724,
+     "text": "Geralt"
+    },
+    {
+     "occ": "w6822occ2",
+     "line": 16,
+     "start": 1772,
+     "end": 1778,
+     "text": "Geralt"
+    }
+   ],
+   "surfaces": {
+    "Geralt": 2
+   }
+  },
+  "proposed.char.the_five": {
+   "title": "The Five",
+   "group": "Characters",
+   "note": "Characters/The Five",
+   "occurrences": [
+    {
+     "occ": "w10occ86",
+     "line": 463,
+     "start": 36723,
+     "end": 36731,
+     "text": "The Five"
+    }
+   ],
+   "surfaces": {
+    "The Five": 1
+   }
+  },
+  "proposed.loc.city_ship_a_cargo_bay": {
+   "title": "cargo bay",
+   "group": "Locations",
+   "note": "Locations/cargo bay",
+   "occurrences": [
+    {
+     "occ": "w3304",
+     "line": 281,
+     "start": 23058,
+     "end": 23067,
+     "text": "cargo bay"
+    }
+   ],
+   "surfaces": {
+    "cargo bay": 1
+   }
+  },
+  "proposed.faction.anunnaki": {
+   "title": "Anunnaki",
+   "group": "Factions",
+   "note": "Factions/Anunnaki",
+   "occurrences": [
+    {
+     "occ": "w2976",
+     "line": 12,
+     "start": 1066,
+     "end": 1074,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ2",
+     "line": 38,
+     "start": 3851,
+     "end": 3859,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ3",
+     "line": 137,
+     "start": 11986,
+     "end": 11994,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ4",
+     "line": 203,
+     "start": 16590,
+     "end": 16598,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ5",
+     "line": 255,
+     "start": 20661,
+     "end": 20669,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ6",
+     "line": 383,
+     "start": 31095,
+     "end": 31103,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ7",
+     "line": 385,
+     "start": 31281,
+     "end": 31289,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ8",
+     "line": 391,
+     "start": 31673,
+     "end": 31681,
+     "text": "Anunnaki"
+    },
+    {
+     "occ": "w2976occ9",
+     "line": 395,
+     "start": 32061,
+     "end": 32069,
+     "text": "Anunnaki"
+    }
+   ],
+   "surfaces": {
+    "Anunnaki": 9
+   }
+  },
+  "proposed.faction.federation": {
+   "title": "Federation",
+   "group": "Factions",
+   "note": "Factions/Federation",
+   "occurrences": [
+    {
+     "occ": "w7822",
+     "line": 38,
+     "start": 3829,
+     "end": 3839,
+     "text": "Federation"
+    },
+    {
+     "occ": "w7822occ2",
+     "line": 62,
+     "start": 5978,
+     "end": 5988,
+     "text": "Federation"
+    }
+   ],
+   "surfaces": {
+    "Federation": 2
+   }
+  }
+ },
+ "candidates": {
+  "Zephyr": [
+   {
+    "occ": "w5480",
+    "line": 6,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ2",
+    "line": 10,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ3",
+    "line": 16,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ4",
+    "line": 18,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ5",
+    "line": 20,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ6",
+    "line": 24,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ7",
+    "line": 28,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ8",
+    "line": 32,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ9",
+    "line": 34,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ10",
+    "line": 44,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ11",
+    "line": 48,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ12",
+    "line": 52,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ13",
+    "line": 54,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ14",
+    "line": 56,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ15",
+    "line": 58,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ16",
+    "line": 60,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ17",
+    "line": 66,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ18",
+    "line": 72,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ19",
+    "line": 76,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ20",
+    "line": 80,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ21",
+    "line": 90,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ22",
+    "line": 92,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ23",
+    "line": 98,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ24",
+    "line": 108,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ25",
+    "line": 112,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ26",
+    "line": 120,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ27",
+    "line": 127,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ28",
+    "line": 135,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ29",
+    "line": 139,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ30",
+    "line": 141,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ31",
+    "line": 145,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ32",
+    "line": 147,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ33",
+    "line": 151,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ34",
+    "line": 157,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ35",
+    "line": 159,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ36",
+    "line": 159,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ37",
+    "line": 167,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ38",
+    "line": 177,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ39",
+    "line": 183,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ40",
+    "line": 189,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ41",
+    "line": 193,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ42",
+    "line": 201,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ43",
+    "line": 207,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ44",
+    "line": 213,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ45",
+    "line": 223,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ46",
+    "line": 225,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ47",
+    "line": 227,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ48",
+    "line": 237,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ49",
+    "line": 241,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ50",
+    "line": 245,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ51",
+    "line": 251,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ52",
+    "line": 255,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ53",
+    "line": 257,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ54",
+    "line": 263,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ55",
+    "line": 265,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ56",
+    "line": 269,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ57",
+    "line": 271,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ58",
+    "line": 271,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ59",
+    "line": 279,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ60",
+    "line": 283,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ61",
+    "line": 295,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ62",
+    "line": 301,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ63",
+    "line": 301,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ64",
+    "line": 305,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ65",
+    "line": 313,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ66",
+    "line": 321,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ67",
+    "line": 325,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ68",
+    "line": 331,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ69",
+    "line": 331,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ70",
+    "line": 335,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ71",
+    "line": 337,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ72",
+    "line": 341,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ73",
+    "line": 347,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ74",
+    "line": 349,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ75",
+    "line": 355,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ76",
+    "line": 363,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ77",
+    "line": 367,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ78",
+    "line": 373,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ79",
+    "line": 381,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ80",
+    "line": 387,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ81",
+    "line": 391,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ82",
+    "line": 397,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ83",
+    "line": 401,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ84",
+    "line": 403,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ85",
+    "line": 411,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ86",
+    "line": 413,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ87",
+    "line": 421,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ88",
+    "line": 433,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w5480occ89",
+    "line": 437,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ90",
+    "line": 451,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ91",
+    "line": 457,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w5480occ92",
+    "line": 459,
+    "sentence_initial": true
+   }
+  ],
+  "Gerald": [
+   {
+    "occ": "w10761",
+    "line": 261,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10761occ2",
+    "line": 267,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10761occ3",
+    "line": 269,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10761occ4",
+    "line": 271,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10761occ5",
+    "line": 277,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10761occ6",
+    "line": 281,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10761occ7",
+    "line": 387,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10761occ8",
+    "line": 449,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10761occ9",
+    "line": 449,
+    "sentence_initial": false
+   }
+  ],
+  "Brajor": [
+   {
+    "occ": "w4467",
+    "line": 32,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ2",
+    "line": 50,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ3",
+    "line": 52,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ4",
+    "line": 56,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ5",
+    "line": 68,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ6",
+    "line": 74,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ7",
+    "line": 76,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w4467occ8",
+    "line": 80,
+    "sentence_initial": false
+   }
+  ],
+  "Lyra": [
+   {
+    "occ": "w10622",
+    "line": 54,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ2",
+    "line": 62,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ3",
+    "line": 68,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10622occ4",
+    "line": 74,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10622occ5",
+    "line": 76,
+    "sentence_initial": false
+   }
+  ],
+  "Roric": [
+   {
+    "occ": "w10742",
+    "line": 223,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10742occ2",
+    "line": 229,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10742occ3",
+    "line": 231,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10742occ4",
+    "line": 239,
+    "sentence_initial": true
+   },
+   {
+    "occ": "w10742occ5",
+    "line": 247,
+    "sentence_initial": false
+   }
+  ],
+  "Cerulean": [
+   {
+    "occ": "w10593",
+    "line": 24,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10593occ2",
+    "line": 28,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10593occ3",
+    "line": 44,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10593occ4",
+    "line": 82,
+    "sentence_initial": false
+   }
+  ],
+  "Dregon": [
+   {
+    "occ": "w10649",
+    "line": 90,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10649occ2",
+    "line": 92,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10649occ3",
+    "line": 92,
+    "sentence_initial": false
+   }
+  ],
+  "CHAPTER": [
+   {
+    "occ": "w9935",
+    "line": 4,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w9935occ2",
+    "line": 443,
+    "sentence_initial": false
+   }
+  ],
+  "Dregons": [
+   {
+    "occ": "w10640",
+    "line": 84,
+    "sentence_initial": false
+   },
+   {
+    "occ": "w10640occ2",
+    "line": 88,
+    "sentence_initial": false
+   }
+  ],
+  "THE": [
+   {
+    "occ": "w5472",
+    "line": 4,
+    "sentence_initial": true
+   }
+  ],
+  "CRASH": [
+   {
+    "occ": "w10574",
+    "line": 4,
+    "sentence_initial": false
+   }
+  ],
+  "SITE": [
+   {
+    "occ": "w10575",
+    "line": 4,
+    "sentence_initial": false
+   }
+  ],
+  "Please": [
+   {
+    "occ": "w8236",
+    "line": 139,
+    "sentence_initial": true
+   }
+  ],
+  "YOU": [
+   {
+    "occ": "w5240",
+    "line": 219,
+    "sentence_initial": false
+   }
+  ],
+  "Ashren": [
+   {
+    "occ": "w10766",
+    "line": 265,
+    "sentence_initial": false
+   }
+  ],
+  "UNAUTHORIZED": [
+   {
+    "occ": "w10834",
+    "line": 369,
+    "sentence_initial": true
+   }
+  ],
+  "MAGICAL": [
+   {
+    "occ": "w10835",
+    "line": 369,
+    "sentence_initial": false
+   }
+  ],
+  "SIGNATURE": [
+   {
+    "occ": "w10836",
+    "line": 369,
+    "sentence_initial": false
+   }
+  ],
+  "DETECTED": [
+   {
+    "occ": "w10837",
+    "line": 369,
+    "sentence_initial": false
+   }
+  ],
+  "ALERT": [
+   {
+    "occ": "w10839",
+    "line": 370,
+    "sentence_initial": false
+   }
+  ],
+  "TRANSMITTED": [
+   {
+    "occ": "w10840",
+    "line": 370,
+    "sentence_initial": false
+   }
+  ],
+  "TEAM": [
+   {
+    "occ": "w10842",
+    "line": 371,
+    "sentence_initial": false
+   }
+  ],
+  "DISPATCHED": [
+   {
+    "occ": "w10843",
+    "line": 371,
+    "sentence_initial": false
+   }
+  ],
+  "END": [
+   {
+    "occ": "w10872",
+    "line": 443,
+    "sentence_initial": true
+   }
+  ]
+ },
+ "source": {
+  "path": "book_06_the_ragnarok/031_the_crash_site.md",
+  "sha256": "238e819c00c89d71442c45b1d7e3444d92e981093d575f36dd0de5f1f02cde78",
+  "ledger_token_stream_sha256": "809719777fc33caed68a43527f02055378d0d6535342a0e0dea51b178abd4b12"
+ }
+}

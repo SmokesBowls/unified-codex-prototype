@@ -1,0 +1,714 @@
+---
+chapter_number: '020'
+chapter: sage_saga/the_collapse
+index_kind: objects
+source: book_04_sage_saga/020_the_collapse.md
+source_sha256: 16fef214c142439d8e4599ff8d296bf0f414c65ba3ceb2aa8acfe6c4e42b203e
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · sage_saga/the_collapse
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Year** ×7 (lines 4, 23, 67, 75, 96, 160, 204) [capitalised mid-sentence]: sage_saga/the_collapse#w2972, sage_saga/the_collapse#w2972occ2, sage_saga/the_collapse#w2972occ3, sage_saga/the_collapse#w2972occ4, sage_saga/the_collapse#w2972occ5, sage_saga/the_collapse#w2972occ7 …
+- **scene** ×16 (lines 6, 8, 13, 69, 71, 73, 76, 123, 126, 168, 174, 175, 220, 339, 342): L6, L8, sage_saga/the_collapse#w6124, L69, L71, sage_saga/the_collapse#w6124occ2 …
+- **location** ×8 (lines 9, 72, 122, 145, 171, 238, 269, 350): sage_saga/the_collapse#w5048, sage_saga/the_collapse#w5048occ2, sage_saga/the_collapse#w5048occ3, sage_saga/the_collapse#w5048occ4, sage_saga/the_collapse#w5048occ5, sage_saga/the_collapse#w5048occ7 …
+- **time** ×21 (lines 10, 31, 73, 81, 87, 92, 95, 123, 150, 154, 162, 172, 190, 244, 252, 258, 270, 281, 293, 307, 354): sage_saga/the_collapse#w328, sage_saga/the_collapse#w328occ2, sage_saga/the_collapse#w328occ3, sage_saga/the_collapse#w328occ4, sage_saga/the_collapse#w328occ5, sage_saga/the_collapse#w328occ6 …
+- **years** ×28 (lines 10, 12, 13, 17, 22, 50, 75, 90, 91, 92, 93, 144, 172, 174, 175, 180, 203, 217, 220, 225, 281, 339, 341, 342, 348, 366) [variant of Years]: sage_saga/the_collapse#w144, sage_saga/the_collapse#w144occ2, sage_saga/the_collapse#w144occ3, sage_saga/the_collapse#w144occ4, sage_saga/the_collapse#w144occ5, sage_saga/the_collapse#w144occ6 …
+- **participants** ×9 (lines 11, 74, 124, 173, 271, 305, 313, 323, 340): sage_saga/the_collapse#w6117, sage_saga/the_collapse#w6117occ2, sage_saga/the_collapse#w6117occ3, sage_saga/the_collapse#w6117occ4, sage_saga/the_collapse#w6117occ6, sage_saga/the_collapse#w6117occ7 …
+- **The Sage** ×34 (lines 11, 15, 18, 26, 31, 34, 37, 52, 74, 90, 93, 96, 99, 105, 124, 133, 136, 143, 152, 154, 157, 173, 182, 186, 218, 227, 230, 240, 271, 285, 340, 350, 366, 396) [capitalised mid-sentence]: sage_saga/the_collapse#w10, sage_saga/the_collapse#w10occ2, sage_saga/the_collapse#w10occ3, sage_saga/the_collapse#w10occ7, sage_saga/the_collapse#w10occ8, sage_saga/the_collapse#w10occ9 …
+- **Sage** ×96 (lines 11, 12, 15, 18, 23, 26, 31, 34, 35, 37, 38, 39, 42, 44, 45, 46, 49, 52, 54, 58, 60, 61, 74, 75, 81, 82, 84, 86, 87, 89, 90, 93, 96, 99, 100, 102, 103, 105, 108, 109, 124, 125, 133, 136, 140, 141, 143, 145, 146, 148, 150, 152, 154, 156, 157, 160, 173, 174, 181, 182, 186, 191, 194, 199, 204, 218, 219, 227, 230, 234, 240, 242, 249, 253, 255, 258, 271, 285, 297, 305, 315, 319, 325, 340, 341, 344, 350, 354, 362, 366, 376, 378, 396) [capitalised mid-sentence]: sage_saga/the_collapse#w5627, sage_saga/the_collapse#w5627occ2, sage_saga/the_collapse#w5627occ3, sage_saga/the_collapse#w5627occ4, sage_saga/the_collapse#w5627occ5, sage_saga/the_collapse#w5627occ6 …
+- **Zephyr** ×5 (lines 11, 12, 18, 59, 150) [capitalised mid-sentence]: sage_saga/the_collapse#w5480, sage_saga/the_collapse#w5480occ2, sage_saga/the_collapse#w5480occ3, sage_saga/the_collapse#w5480occ4, sage_saga/the_collapse#w5480occ5
+- **Torrhen** ×84 (lines 11, 12, 15, 22, 28, 44, 45, 54, 56, 57, 60, 74, 75, 78, 82, 83, 86, 87, 89, 92, 95, 96, 98, 99, 100, 102, 104, 107, 108, 110, 124, 125, 134, 135, 138, 140, 142, 147, 150, 152, 153, 154, 156, 157, 159, 173, 174, 181, 184, 185, 190, 192, 195, 200, 205, 218, 219, 229, 232, 235, 240, 243, 249, 252, 257, 271, 289, 291, 299, 307, 315, 321, 340, 341, 344, 352, 356, 364, 366, 378, 396) [capitalised mid-sentence]: sage_saga/the_collapse#w5046, sage_saga/the_collapse#w5046occ2, sage_saga/the_collapse#w5046occ3, sage_saga/the_collapse#w5046occ5, sage_saga/the_collapse#w5046occ6, sage_saga/the_collapse#w5046occ7 …
+- **focus** ×7 (lines 12, 26, 75, 99, 125, 174, 272): sage_saga/the_collapse#w2564, sage_saga/the_collapse#w2564occ2, sage_saga/the_collapse#w2564occ3, sage_saga/the_collapse#w2564occ4, sage_saga/the_collapse#w2564occ5, sage_saga/the_collapse#w2564occ6 …
+- **continuity** ×5 (lines 13, 76, 126, 175, 273): sage_saga/the_collapse#w5573, sage_saga/the_collapse#w5573occ2, sage_saga/the_collapse#w5573occ3, sage_saga/the_collapse#w5573occ4, sage_saga/the_collapse#w5573occ6
+- **presentation** ×5 (lines 14, 77, 127, 176, 274): sage_saga/the_collapse#w2463, sage_saga/the_collapse#w2463occ2, sage_saga/the_collapse#w2463occ3, sage_saga/the_collapse#w2463occ4, sage_saga/the_collapse#w2463occ6
+- **cutscene** ×9 (lines 14, 15, 77, 78, 127, 176, 221, 274, 343): sage_saga/the_collapse#w2827, sage_saga/the_collapse#w2827occ2, sage_saga/the_collapse#w2827occ3, sage_saga/the_collapse#w2827occ4, sage_saga/the_collapse#w2827occ5, sage_saga/the_collapse#w2827occ7 …
+- **student** ×15 (lines 15, 40, 102, 105, 124, 125, 133, 135, 141, 143, 148, 150, 173, 252, 396): sage_saga/the_collapse#w5835, sage_saga/the_collapse#w5835occ2, sage_saga/the_collapse#w5835occ3, sage_saga/the_collapse#w5835occ4, sage_saga/the_collapse#w5835occ5, sage_saga/the_collapse#w5835occ6 …
+- **changes** ×5 (lines 18, 60, 95, 257): sage_saga/the_collapse#w1978, sage_saga/the_collapse#w1978occ2, sage_saga/the_collapse#w1978occ3, sage_saga/the_collapse#w1978occ4, sage_saga/the_collapse#w1978occ5
+- **consciousness** ×151 (lines 18, 20, 22, 23, 25, 26, 27, 31, 32, 34, 35, 37, 38, 40, 42, 43, 44, 46, 47, 49, 50, 53, 55, 60, 62, 84, 86, 89, 90, 92, 95, 96, 97, 99, 104, 106, 107, 108, 110, 111, 113, 133, 134, 135, 136, 140, 141, 143, 144, 146, 147, 149, 150, 152, 153, 154, 155, 156, 157, 159, 160, 161, 162, 174, 181, 183, 187, 188, 189, 191, 194, 197, 204, 205, 206, 219, 228, 230, 235, 237, 240, 241, 242, 243, 244, 246, 247, 248, 249, 250, 251, 255, 256, 257, 258, 259, 272, 283, 293, 297, 299, 301, 307, 313, 315, 317, 319, 321, 327, 341, 350, 352, 354, 356, 360, 362, 366, 368, 370, 372, 374, 376, 378, 380, 382, 388, 390, 392, 394, 396, 400) [variant of Consciousness]: sage_saga/the_collapse#w30, sage_saga/the_collapse#w30occ2, sage_saga/the_collapse#w30occ4, sage_saga/the_collapse#w30occ5, sage_saga/the_collapse#w30occ6, sage_saga/the_collapse#w30occ7 …
+- **the northern ice shelf** ×1 (lines 18): sage_saga/the_collapse#w20occ14
+- **ice** ×10 (lines 18, 27, 34, 37, 45, 48, 54, 63, 83, 104): sage_saga/the_collapse#w1030, sage_saga/the_collapse#w1030occ2, sage_saga/the_collapse#w1030occ4, sage_saga/the_collapse#w1030occ5, sage_saga/the_collapse#w1030occ6, sage_saga/the_collapse#w1030occ7 …
+- **Torrhen's sacrifice** ×1 (lines 19): sage_saga/the_collapse#w5046occ4
+- **synthesis** ×85 (lines 20, 22, 23, 40, 45, 47, 61, 81, 86, 95, 97, 98, 103, 104, 106, 110, 132, 136, 138, 139, 140, 142, 149, 150, 155, 158, 159, 161, 181, 184, 185, 192, 193, 197, 199, 200, 201, 202, 206, 213, 219, 222, 231, 232, 234, 237, 239, 241, 242, 244, 245, 252, 259, 266, 272, 275, 283, 287, 289, 291, 295, 303, 305, 307, 311, 319, 341, 342, 348, 350, 356, 358, 360, 366, 368, 370, 372, 384, 390) [variant of Synthesis]: sage_saga/the_collapse#w5749, sage_saga/the_collapse#w5749occ2, sage_saga/the_collapse#w5749occ3, sage_saga/the_collapse#w5749occ4, sage_saga/the_collapse#w5749occ5, sage_saga/the_collapse#w5749occ6 …
+- **mathematical precision** ×14 (lines 20, 46, 61, 75, 100, 139, 142, 155, 293, 297, 301, 350, 366, 380) [variant of Mathematical precision]: sage_saga/the_collapse#w590, sage_saga/the_collapse#w590occ10, sage_saga/the_collapse#w590occ12, sage_saga/the_collapse#w590occ13, sage_saga/the_collapse#w590occ20, sage_saga/the_collapse#w590occ27 …
+- **mystical intuition** ×7 (lines 20, 31, 44, 142, 157, 238, 301): sage_saga/the_collapse#w5912, sage_saga/the_collapse#w5912occ3, sage_saga/the_collapse#w5912occ4, sage_saga/the_collapse#w5912occ9, sage_saga/the_collapse#w5912occ13, sage_saga/the_collapse#w5912occ14 …
+- **it** ×46 (lines 20, 23, 36, 41, 60, 86, 97, 98, 105, 110, 133, 149, 154, 155, 158, 193, 199, 200, 205, 236, 241, 243, 246, 251, 291, 307, 309, 321, 327, 356, 362, 370, 376, 378, 380, 382, 388, 392, 394, 396): sage_saga/the_collapse#w281, sage_saga/the_collapse#w281occ2, sage_saga/the_collapse#w281occ3, sage_saga/the_collapse#w281occ4, sage_saga/the_collapse#w281occ5, sage_saga/the_collapse#w281occ6 …
+- **harmonics** ×13 (lines 20, 46, 57, 63, 85, 92, 148, 156, 243, 253, 356, 396): sage_saga/the_collapse#w998, sage_saga/the_collapse#w998occ2, sage_saga/the_collapse#w998occ3, sage_saga/the_collapse#w998occ4, sage_saga/the_collapse#w998occ5, sage_saga/the_collapse#w998occ6 …
+- **techniques** ×29 (lines 20, 22, 31, 82, 99, 103, 104, 106, 136, 151, 153, 157, 159, 181, 182, 194, 201, 206, 228, 233, 236, 241, 244, 256, 259, 283, 285, 311, 319): sage_saga/the_collapse#w488, sage_saga/the_collapse#w488occ2, sage_saga/the_collapse#w488occ3, sage_saga/the_collapse#w488occ4, sage_saga/the_collapse#w488occ5, sage_saga/the_collapse#w488occ6 …
+- **dangerous** ×3 (lines 20, 31, 186): sage_saga/the_collapse#w910, sage_saga/the_collapse#w910occ2, sage_saga/the_collapse#w910occ3
+- **reality** ×12 (lines 20, 22, 45, 84, 135, 149, 153, 219, 228, 231, 234, 315) [variant of Reality]: sage_saga/the_collapse#w62, sage_saga/the_collapse#w62occ2, sage_saga/the_collapse#w62occ4, sage_saga/the_collapse#w62occ5, sage_saga/the_collapse#w62occ6, sage_saga/the_collapse#w62occ8 …
+- **loneliness** ×4 (lines 21, 51, 93, 111): sage_saga/the_collapse#w5753, sage_saga/the_collapse#w5753occ2, sage_saga/the_collapse#w5753occ3, sage_saga/the_collapse#w5753occ4
+- **mathematical equation** ×2 (lines 21, 132): sage_saga/the_collapse#w590occ2, sage_saga/the_collapse#w590occ25
+- **transformation** ×9 (lines 22, 107, 160, 191, 195, 203, 258, 352): sage_saga/the_collapse#w335, sage_saga/the_collapse#w335occ2, sage_saga/the_collapse#w335occ3, sage_saga/the_collapse#w335occ4, sage_saga/the_collapse#w335occ5, sage_saga/the_collapse#w335occ6 …
+- **students** ×19 (lines 22, 106, 136, 158, 161, 174, 188, 194, 199, 201, 206, 218, 231, 233, 236, 244, 362, 368): sage_saga/the_collapse#w6000, sage_saga/the_collapse#w6000occ2, sage_saga/the_collapse#w6000occ3, sage_saga/the_collapse#w6000occ4, sage_saga/the_collapse#w6000occ5, sage_saga/the_collapse#w6000occ6 …
+- **principles** ×19 (lines 22, 23, 35, 82, 136, 151, 154, 193, 198, 200, 241, 250, 257, 283, 291, 301, 305, 350, 380): sage_saga/the_collapse#w3863, sage_saga/the_collapse#w3863occ2, sage_saga/the_collapse#w3863occ3, sage_saga/the_collapse#w3863occ4, sage_saga/the_collapse#w3863occ5, sage_saga/the_collapse#w3863occ6 …
+- **magical-mathematical synthesis** ×2 (lines 22, 98): sage_saga/the_collapse#w374, sage_saga/the_collapse#w374occ8
+- **breakthrough** ×19 (lines 22, 35, 125, 136, 138, 201, 219, 236, 244, 250, 256, 259, 272, 283, 303, 323, 358, 362, 370): sage_saga/the_collapse#w1895, sage_saga/the_collapse#w1895occ2, sage_saga/the_collapse#w1895occ3, sage_saga/the_collapse#w1895occ4, sage_saga/the_collapse#w1895occ5, sage_saga/the_collapse#w1895occ6 …
+- **consciousness-extension** ×2 (lines 22, 311): sage_saga/the_collapse#w30occ3, sage_saga/the_collapse#w30occ161
+- **others** ×13 (lines 22, 159, 182, 187, 199, 249, 259, 297, 352, 356, 376, 390): sage_saga/the_collapse#w114, sage_saga/the_collapse#w114occ2, sage_saga/the_collapse#w114occ3, sage_saga/the_collapse#w114occ4, sage_saga/the_collapse#w114occ5, sage_saga/the_collapse#w114occ6 …
+- **harmonic reality-manipulation** ×1 (lines 22): sage_saga/the_collapse#w112
+- **planetary consciousness** ×3 (lines 22, 108, 352): sage_saga/the_collapse#w103, sage_saga/the_collapse#w103occ3, sage_saga/the_collapse#w103occ11
+- **understanding** ×17 (lines 23, 57, 62, 82, 83, 84, 92, 97, 134, 146, 151, 153, 194, 201, 293, 364, 368): sage_saga/the_collapse#w638, sage_saga/the_collapse#w638occ2, sage_saga/the_collapse#w638occ3, sage_saga/the_collapse#w638occ4, sage_saga/the_collapse#w638occ5, sage_saga/the_collapse#w638occ6 …
+- **capacity** ×10 (lines 23, 27, 32, 134, 144, 199, 307, 352, 376, 390): sage_saga/the_collapse#w995, sage_saga/the_collapse#w995occ2, sage_saga/the_collapse#w995occ3, sage_saga/the_collapse#w995occ4, sage_saga/the_collapse#w995occ5, sage_saga/the_collapse#w995occ6 …
+- **work** ×5 (lines 23, 53, 105, 109, 113): sage_saga/the_collapse#w371, sage_saga/the_collapse#w371occ2, sage_saga/the_collapse#w371occ3, sage_saga/the_collapse#w371occ4, sage_saga/the_collapse#w371occ5
+- **convergences** ×12 (lines 23, 40, 75, 95, 96, 105, 113, 160, 183, 193, 233, 344): sage_saga/the_collapse#w6132, sage_saga/the_collapse#w6132occ2, sage_saga/the_collapse#w6132occ3, sage_saga/the_collapse#w6132occ4, sage_saga/the_collapse#w6132occ5, sage_saga/the_collapse#w6132occ6 …
+- **teachers** ×8 (lines 23, 95, 107, 149, 206, 238, 244, 364) [?, variant of Teachers]: sage_saga/the_collapse#w1989, sage_saga/the_collapse#w1989occ2, sage_saga/the_collapse#w1989occ3, sage_saga/the_collapse#w1989occ4, sage_saga/the_collapse#w1989occ5, sage_saga/the_collapse#w1989occ6 …
+- **transformations** ×4 (lines 23, 95, 174, 321): sage_saga/the_collapse#w6133, sage_saga/the_collapse#w6133occ2, sage_saga/the_collapse#w6133occ3, sage_saga/the_collapse#w6133occ4
+- **probability matrices** ×12 (lines 24, 26, 84, 96, 105, 112, 151, 182, 226, 239, 257, 362) [variant of Probability matrices]: sage_saga/the_collapse#w85, sage_saga/the_collapse#w85occ2, sage_saga/the_collapse#w85occ6, sage_saga/the_collapse#w85occ8, sage_saga/the_collapse#w85occ9, sage_saga/the_collapse#w85occ10 …
+- **awareness** ×64 (lines 24, 34, 42, 47, 50, 61, 62, 99, 111, 133, 135, 143, 145, 149, 151, 157, 160, 161, 182, 185, 189, 190, 194, 204, 227, 238, 241, 243, 244, 246, 248, 249, 251, 252, 255, 258, 259, 271, 283, 285, 293, 297, 299, 315, 319, 350, 352, 354, 356, 362, 366, 372, 374, 378, 380, 384, 392): sage_saga/the_collapse#w83, sage_saga/the_collapse#w83occ2, sage_saga/the_collapse#w83occ3, sage_saga/the_collapse#w83occ4, sage_saga/the_collapse#w83occ5, sage_saga/the_collapse#w83occ6 …
+- **quantum foam** ×7 (lines 24, 133, 143, 226, 319, 356, 374) [variant of Quantum foam]: sage_saga/the_collapse#w150, sage_saga/the_collapse#w150occ6, sage_saga/the_collapse#w150occ8, sage_saga/the_collapse#w150occ14, sage_saga/the_collapse#w150occ20, sage_saga/the_collapse#w150occ21 …
+- **existence** ×18 (lines 24, 49, 51, 58, 86, 95, 133, 144, 187, 226, 238, 299, 301, 315, 352, 362, 396): sage_saga/the_collapse#w377, sage_saga/the_collapse#w377occ2, sage_saga/the_collapse#w377occ3, sage_saga/the_collapse#w377occ4, sage_saga/the_collapse#w377occ5, sage_saga/the_collapse#w377occ6 …
+- **another consciousness** ×1 (lines 25): sage_saga/the_collapse#w1484
+- **instruction** ×22 (lines 25, 40, 43, 99, 104, 125, 128, 132, 133, 136, 138, 143, 146, 149, 160, 181, 201, 203, 226, 255, 283, 285): sage_saga/the_collapse#w1933, sage_saga/the_collapse#w1933occ2, sage_saga/the_collapse#w1933occ3, sage_saga/the_collapse#w1933occ4, sage_saga/the_collapse#w1933occ5, sage_saga/the_collapse#w1933occ6 …
+- **individual** ×27 (lines 26, 47, 49, 59, 95, 96, 110, 144, 150, 160, 198, 200, 204, 231, 234, 291, 297, 301, 317, 319, 341, 350, 352, 360, 362, 378): sage_saga/the_collapse#w1336, sage_saga/the_collapse#w1336occ2, sage_saga/the_collapse#w1336occ3, sage_saga/the_collapse#w1336occ4, sage_saga/the_collapse#w1336occ5, sage_saga/the_collapse#w1336occ6 …
+- **life-force** ×4 (lines 27, 48, 53, 60): sage_saga/the_collapse#w452, sage_saga/the_collapse#w452occ3, sage_saga/the_collapse#w452occ4, sage_saga/the_collapse#w452occ5
+- **force** ×8 (lines 27, 37, 48, 53, 60, 241, 246, 251) [?]: sage_saga/the_collapse#w620, sage_saga/the_collapse#w620occ2, sage_saga/the_collapse#w620occ3, sage_saga/the_collapse#w620occ4, sage_saga/the_collapse#w620occ5, sage_saga/the_collapse#w620occ6 …
+- **space-time** ×1 (lines 31): sage_saga/the_collapse#w190
+- **mathematical calculation** ×2 (lines 31, 235): sage_saga/the_collapse#w590occ6, sage_saga/the_collapse#w590occ42
+- **probability channels** ×1 (lines 31): sage_saga/the_collapse#w85occ3
+- **paths** ×4 (lines 31, 47, 199, 311): sage_saga/the_collapse#w917, sage_saga/the_collapse#w917occ2, sage_saga/the_collapse#w917occ3, sage_saga/the_collapse#w917occ4
+- **crystalline mathematics** ×1 (lines 32): sage_saga/the_collapse#w36occ4
+- **mathematics** ×5 (lines 32, 49, 89, 384, 398): sage_saga/the_collapse#w2474, sage_saga/the_collapse#w2474occ2, sage_saga/the_collapse#w2474occ3, sage_saga/the_collapse#w2474occ4, sage_saga/the_collapse#w2474occ7
+- **ice field** ×1 (lines 32): sage_saga/the_collapse#w1030occ3
+- **patterns** ×25 (lines 32, 35, 38, 45, 89, 99, 104, 108, 142, 148, 153, 157, 160, 184, 189, 190, 200, 229, 232, 239, 241, 258, 291, 313, 321): sage_saga/the_collapse#w97, sage_saga/the_collapse#w97occ2, sage_saga/the_collapse#w97occ3, sage_saga/the_collapse#w97occ4, sage_saga/the_collapse#w97occ5, sage_saga/the_collapse#w97occ6 …
+- **harmonic signatures** ×1 (lines 32): sage_saga/the_collapse#w112occ2
+- **reality-manipulation** ×2 (lines 33, 146): sage_saga/the_collapse#w62occ3, sage_saga/the_collapse#w62occ7
+- **crystalline matrices** ×1 (lines 34): sage_saga/the_collapse#w36occ5
+- **quantum impressions** ×4 (lines 34, 135, 185, 229): sage_saga/the_collapse#w150occ3, sage_saga/the_collapse#w150occ7, sage_saga/the_collapse#w150occ13, sage_saga/the_collapse#w150occ15
+- **mathematical mind** ×8 (lines 34, 39, 90, 136, 186, 194, 255, 305): sage_saga/the_collapse#w590occ7, sage_saga/the_collapse#w590occ8, sage_saga/the_collapse#w590occ16, sage_saga/the_collapse#w590occ26, sage_saga/the_collapse#w590occ38, sage_saga/the_collapse#w590occ39 …
+- **implications** ×5 (lines 34, 90, 193, 230, 260): sage_saga/the_collapse#w2789, sage_saga/the_collapse#w2789occ2, sage_saga/the_collapse#w2789occ3, sage_saga/the_collapse#w2789occ4, sage_saga/the_collapse#w2789occ5
+- **species** ×19 (lines 35, 230, 272, 275, 285, 293, 297, 303, 311, 315, 317, 340, 341, 342, 348, 358, 362): sage_saga/the_collapse#w1944, sage_saga/the_collapse#w1944occ2, sage_saga/the_collapse#w1944occ5, sage_saga/the_collapse#w1944occ6, sage_saga/the_collapse#w1944occ7, sage_saga/the_collapse#w1944occ8 …
+- **bio-form** ×4 (lines 35, 38, 82, 148): sage_saga/the_collapse#w3034, sage_saga/the_collapse#w3034occ2, sage_saga/the_collapse#w3034occ3, sage_saga/the_collapse#w3034occ4
+- **knowledge** ×11 (lines 35, 43, 82, 92, 95, 99, 132, 151, 155, 157, 325): sage_saga/the_collapse#w270, sage_saga/the_collapse#w270occ2, sage_saga/the_collapse#w270occ3, sage_saga/the_collapse#w270occ4, sage_saga/the_collapse#w270occ5, sage_saga/the_collapse#w270occ6 …
+- **life-force signatures** ×1 (lines 37): sage_saga/the_collapse#w452occ2
+- **air pocket** ×1 (lines 37): sage_saga/the_collapse#w1245
+- **evolution** ×31 (lines 38, 110, 144, 148, 162, 192, 194, 197, 199, 200, 245, 257, 258, 272, 291, 301, 303, 319, 321, 323, 341, 352, 354, 360, 370, 376, 380, 382, 386) [variant of Evolution]: sage_saga/the_collapse#w2403, sage_saga/the_collapse#w2403occ2, sage_saga/the_collapse#w2403occ3, sage_saga/the_collapse#w2403occ4, sage_saga/the_collapse#w2403occ5, sage_saga/the_collapse#w2403occ6 …
+- **Fur** ×1 (lines 38): sage_saga/the_collapse#w6141
+- **crystalline structures** ×1 (lines 38): sage_saga/the_collapse#w36occ6
+- **skin** ×1 (lines 38): sage_saga/the_collapse#w1045
+- **bioluminescence** ×1 (lines 38): sage_saga/the_collapse#w1655
+- **extinction** ×5 (lines 38, 89, 97, 235) [?]: sage_saga/the_collapse#w3251, sage_saga/the_collapse#w3251occ2, sage_saga/the_collapse#w3251occ3, sage_saga/the_collapse#w3251occ4, sage_saga/the_collapse#w3251occ5
+- **eyes** ×6 (lines 38, 42, 47, 62, 92, 205): sage_saga/the_collapse#w1180, sage_saga/the_collapse#w1180occ2, sage_saga/the_collapse#w1180occ3, sage_saga/the_collapse#w1180occ4, sage_saga/the_collapse#w1180occ5, sage_saga/the_collapse#w1180occ6
+- **power** ×14 (lines 39, 43, 44, 58, 61, 105, 112, 133, 154, 185, 202, 323, 360): sage_saga/the_collapse#w2566, sage_saga/the_collapse#w2566occ2, sage_saga/the_collapse#w2566occ3, sage_saga/the_collapse#w2566occ4, sage_saga/the_collapse#w2566occ5, sage_saga/the_collapse#w2566occ6 …
+- **recognition** ×14 (lines 39, 47, 82, 86, 97, 152, 191, 325, 364, 368, 382, 384, 386, 392): sage_saga/the_collapse#w89, sage_saga/the_collapse#w89occ2, sage_saga/the_collapse#w89occ3, sage_saga/the_collapse#w89occ4, sage_saga/the_collapse#w89occ5, sage_saga/the_collapse#w89occ6 …
+- **advanced synthesis** ×3 (lines 40, 138, 231): sage_saga/the_collapse#w3036occ4, sage_saga/the_collapse#w3036occ6, sage_saga/the_collapse#w3036occ17
+- **approaching convergences** ×4 (lines 40, 105, 183, 193): sage_saga/the_collapse#w168occ3, sage_saga/the_collapse#w168occ6, sage_saga/the_collapse#w168occ12, sage_saga/the_collapse#w168occ14
+- **being's eyes** ×2 (lines 42, 47): sage_saga/the_collapse#w80occ2, sage_saga/the_collapse#w80occ4
+- **threat** ×2 (lines 42, 188): sage_saga/the_collapse#w788, sage_saga/the_collapse#w788occ3
+- **moment** ×4 (lines 42, 55, 354, 386): sage_saga/the_collapse#w573, sage_saga/the_collapse#w573occ2, sage_saga/the_collapse#w573occ3, sage_saga/the_collapse#w573occ4
+- **contact** ×7 (lines 42, 92, 143, 157, 250, 251, 256) [?]: sage_saga/the_collapse#w2055, sage_saga/the_collapse#w2055occ2, sage_saga/the_collapse#w2055occ3, sage_saga/the_collapse#w2055occ4, sage_saga/the_collapse#w2055occ5, sage_saga/the_collapse#w2055occ6 …
+- **wisdom** ×41 (lines 43, 57, 61, 75, 82, 87, 92, 95, 102, 103, 107, 139, 150, 153, 154, 157, 190, 195, 198, 200, 229, 235, 244, 252, 291, 307, 321, 323, 352, 360, 364, 372, 376, 378, 380, 382, 392): sage_saga/the_collapse#w3432, sage_saga/the_collapse#w3432occ2, sage_saga/the_collapse#w3432occ3, sage_saga/the_collapse#w3432occ4, sage_saga/the_collapse#w3432occ5, sage_saga/the_collapse#w3432occ6 …
+- **dance** ×10 (lines 44, 86, 142, 147, 153, 241, 299, 362, 394, 400): sage_saga/the_collapse#w4836, sage_saga/the_collapse#w4836occ2, sage_saga/the_collapse#w4836occ3, sage_saga/the_collapse#w4836occ4, sage_saga/the_collapse#w4836occ5, sage_saga/the_collapse#w4836occ6 …
+- **words** ×3 (lines 45, 92, 146): sage_saga/the_collapse#w1130, sage_saga/the_collapse#w1130occ2, sage_saga/the_collapse#w1130occ3
+- **sympathetic vibration** ×3 (lines 45, 85, 156): sage_saga/the_collapse#w5924, sage_saga/the_collapse#w5924occ2, sage_saga/the_collapse#w5924occ3
+- **possibilities** ×18 (lines 46, 100, 105, 108, 139, 142, 156, 200, 240, 242, 243, 246, 248, 250, 256, 295, 317, 368): sage_saga/the_collapse#w6041, sage_saga/the_collapse#w6041occ2, sage_saga/the_collapse#w6041occ3, sage_saga/the_collapse#w6041occ4, sage_saga/the_collapse#w6041occ5, sage_saga/the_collapse#w6041occ6 …
+- **stone** ×5 (lines 46, 92, 98, 153, 291): sage_saga/the_collapse#w340, sage_saga/the_collapse#w340occ2, sage_saga/the_collapse#w340occ3, sage_saga/the_collapse#w340occ5, sage_saga/the_collapse#w340occ9
+- **worlds** ×2 (lines 46, 98): sage_saga/the_collapse#w3155, sage_saga/the_collapse#w3155occ2
+- **quantum space** ×2 (lines 47, 154): sage_saga/the_collapse#w150occ4, sage_saga/the_collapse#w150occ11
+- **forms** ×38 (lines 47, 102, 106, 132, 160, 181, 182, 184, 185, 187, 193, 196, 201, 206, 226, 227, 231, 236, 244, 271, 281, 283, 285, 289, 297, 305, 311, 350, 358, 366, 370, 372, 378, 384, 394): sage_saga/the_collapse#w456, sage_saga/the_collapse#w456occ2, sage_saga/the_collapse#w456occ3, sage_saga/the_collapse#w456occ4, sage_saga/the_collapse#w456occ5, sage_saga/the_collapse#w456occ6 …
+- **sky-devourers** ×4 (lines 48, 89, 229, 243) [variant of Sky-devourers]: sage_saga/the_collapse#w445, sage_saga/the_collapse#w445occ2, sage_saga/the_collapse#w445occ3, sage_saga/the_collapse#w445occ4
+- **beginning** ×11 (lines 49, 53, 60, 142, 189, 192, 204, 232, 258, 260, 321): sage_saga/the_collapse#w859, sage_saga/the_collapse#w859occ2, sage_saga/the_collapse#w859occ3, sage_saga/the_collapse#w859occ4, sage_saga/the_collapse#w859occ5, sage_saga/the_collapse#w859occ6 …
+- **being's injuries** ×1 (lines 50): sage_saga/the_collapse#w80occ6
+- **isolation** ×8 (lines 50, 60, 75, 91, 93, 97, 185, 235) [?]: sage_saga/the_collapse#w4161, sage_saga/the_collapse#w4161occ2, sage_saga/the_collapse#w4161occ3, sage_saga/the_collapse#w4161occ4, sage_saga/the_collapse#w4161occ5, sage_saga/the_collapse#w4161occ6 …
+- **poison** ×2 (lines 51, 52): sage_saga/the_collapse#w4348, sage_saga/the_collapse#w4348occ2
+- **Deep Waters** ×14 (lines 54, 83, 92, 95, 134, 184, 192, 226, 243, 257, 289, 299, 352, 356) [capitalised mid-sentence]: sage_saga/the_collapse#w4156occ4, sage_saga/the_collapse#w4156occ6, sage_saga/the_collapse#w4156occ7, sage_saga/the_collapse#w4156occ8, sage_saga/the_collapse#w4156occ9, sage_saga/the_collapse#w4156occ10 …
+- **probability** ×6 (lines 55, 58, 153, 185, 315, 350): sage_saga/the_collapse#w85occ4, sage_saga/the_collapse#w85occ5, sage_saga/the_collapse#w85occ14, sage_saga/the_collapse#w85occ17, sage_saga/the_collapse#w85occ24, sage_saga/the_collapse#w85occ25
+- **Sage's consciousness** ×1 (lines 55): sage_saga/the_collapse#w5627occ21
+- **universe** ×4 (lines 58, 112, 259, 356): sage_saga/the_collapse#w3472, sage_saga/the_collapse#w3472occ2, sage_saga/the_collapse#w3472occ3, sage_saga/the_collapse#w3472occ4
+- **consciousness-crafters** ×1 (lines 58): sage_saga/the_collapse#w30occ28
+- **teaching** ×34 (lines 59, 75, 78, 106, 119, 125, 137, 139, 147, 157, 158, 162, 174, 175, 180, 184, 199, 213, 219, 233, 234, 238, 260, 297, 325, 329, 340, 356, 366, 368, 370, 390, 394, 400) [variant of Teaching]: sage_saga/the_collapse#w2026, sage_saga/the_collapse#w2026occ2, sage_saga/the_collapse#w2026occ3, sage_saga/the_collapse#w2026occ5, L119, sage_saga/the_collapse#w2026occ6 …
+- **question** ×4 (lines 60, 364, 366, 396): sage_saga/the_collapse#w1776, sage_saga/the_collapse#w1776occ2, sage_saga/the_collapse#w1776occ3, sage_saga/the_collapse#w1776occ4
+- **connection** ×5 (lines 60, 61, 102, 197, 378): sage_saga/the_collapse#w302, sage_saga/the_collapse#w302occ2, sage_saga/the_collapse#w302occ3, sage_saga/the_collapse#w302occ4, sage_saga/the_collapse#w302occ5
+- **geological wisdom** ×13 (lines 61, 75, 95, 103, 139, 153, 190, 200, 229, 252, 291, 321, 352): sage_saga/the_collapse#w475occ3, sage_saga/the_collapse#w475occ4, sage_saga/the_collapse#w475occ8, sage_saga/the_collapse#w475occ10, sage_saga/the_collapse#w475occ16, sage_saga/the_collapse#w475occ18 …
+- **Torrhen's eyes** ×1 (lines 62): sage_saga/the_collapse#w5046occ13
+- **conversation** ×3 (lines 69, 81, 139): L69, sage_saga/the_collapse#w4037, sage_saga/the_collapse#w4037occ2
+- **Crystalline Sanctuary Shelter** ×1 (lines 72) [capitalised mid-sentence]: sage_saga/the_collapse#w6114occ2
+- **Anunnaki** ×9 (lines 75, 78, 218, 219, 222, 230, 233, 259, 271) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: sage_saga/the_collapse#w2976, sage_saga/the_collapse#w2976occ2, sage_saga/the_collapse#w2976occ3, sage_saga/the_collapse#w2976occ4, sage_saga/the_collapse#w2976occ5, sage_saga/the_collapse#w2976occ7 …
+- **Culling** ×6 (lines 75, 78, 89, 90, 229, 230) [capitalised mid-sentence]: sage_saga/the_collapse#w6175, sage_saga/the_collapse#w6175occ2, sage_saga/the_collapse#w6175occ3, sage_saga/the_collapse#w6175occ4, sage_saga/the_collapse#w6175occ5, sage_saga/the_collapse#w6175occ6
+- **sanctuary** ×12 (lines 78, 125, 132, 134, 148, 156, 162, 174, 181, 206, 281, 350): sage_saga/the_collapse#w4884, sage_saga/the_collapse#w4884occ2, sage_saga/the_collapse#w4884occ3, sage_saga/the_collapse#w4884occ4, sage_saga/the_collapse#w4884occ5, sage_saga/the_collapse#w4884occ6 …
+- **mathematical-mystical synthesis** ×1 (lines 81): sage_saga/the_collapse#w590occ14
+- **calculated architecture** ×1 (lines 81): sage_saga/the_collapse#w748occ3
+- **architecture** ×4 (lines 81, 132, 162, 281): sage_saga/the_collapse#w1186, sage_saga/the_collapse#w1186occ2, sage_saga/the_collapse#w1186occ3, sage_saga/the_collapse#w1186occ4
+- **crystalline growth** ×1 (lines 81): sage_saga/the_collapse#w36occ7
+- **growth** ×19 (lines 81, 107, 110, 132, 175, 182, 184, 185, 193, 194, 200, 202, 220, 232, 234, 245, 289, 291, 323): sage_saga/the_collapse#w1997, sage_saga/the_collapse#w1997occ2, sage_saga/the_collapse#w1997occ3, sage_saga/the_collapse#w1997occ4, sage_saga/the_collapse#w1997occ5, sage_saga/the_collapse#w1997occ6 …
+- **consciousness-direction** ×1 (lines 81): sage_saga/the_collapse#w30occ31
+- **capabilities** ×15 (lines 82, 107, 141, 151, 197, 204, 230, 234, 244, 291, 303, 315, 323, 370) [variant of Capabilities]: sage_saga/the_collapse#w1740, sage_saga/the_collapse#w1740occ2, sage_saga/the_collapse#w1740occ3, sage_saga/the_collapse#w1740occ4, sage_saga/the_collapse#w1740occ5, sage_saga/the_collapse#w1740occ6 …
+- **droplet** ×2 (lines 83, 299): sage_saga/the_collapse#w5880, sage_saga/the_collapse#w5880occ2
+- **mathematical consciousness** ×3 (lines 84, 96, 153): sage_saga/the_collapse#w590occ15, sage_saga/the_collapse#w590occ17, sage_saga/the_collapse#w590occ33
+- **approaches** ×31 (lines 84, 86, 89, 98, 100, 103, 106, 136, 140, 147, 148, 149, 155, 158, 161, 187, 189, 194, 196, 197, 201, 236, 255, 293, 297, 301, 305, 311, 354, 356, 358): sage_saga/the_collapse#w5775, sage_saga/the_collapse#w5775occ2, sage_saga/the_collapse#w5775occ3, sage_saga/the_collapse#w5775occ4, sage_saga/the_collapse#w5775occ5, sage_saga/the_collapse#w5775occ6 …
+- **structure** ×5 (lines 84, 100, 153, 191, 281): sage_saga/the_collapse#w1594, sage_saga/the_collapse#w1594occ2, sage_saga/the_collapse#w1594occ3, sage_saga/the_collapse#w1594occ4, sage_saga/the_collapse#w1594occ5
+- **apparent opposites** ×2 (lines 86, 198): sage_saga/the_collapse#w626, sage_saga/the_collapse#w626occ4
+- **incompatible approaches** ×2 (lines 86, 187): sage_saga/the_collapse#w3535, sage_saga/the_collapse#w3535occ4
+- **teacher** ×3 (lines 87, 102, 159): sage_saga/the_collapse#w5098, sage_saga/the_collapse#w5098occ2, sage_saga/the_collapse#w5098occ3
+- **bioluminescent patterns** ×3 (lines 89, 142, 232): sage_saga/the_collapse#w1720, sage_saga/the_collapse#w1720occ2, sage_saga/the_collapse#w1720occ3
+- **probability calculations** ×4 (lines 90, 160, 227, 354): sage_saga/the_collapse#w85occ7, sage_saga/the_collapse#w85occ15, sage_saga/the_collapse#w85occ19, sage_saga/the_collapse#w85occ26
+- **preparing consciousness** ×3 (lines 96, 113, 193): sage_saga/the_collapse#w3444, sage_saga/the_collapse#w3444occ2, sage_saga/the_collapse#w3444occ5
+- **challenges** ×7 (lines 96, 98, 185, 206, 226, 289, 293): sage_saga/the_collapse#w6193, sage_saga/the_collapse#w6193occ2, sage_saga/the_collapse#w6193occ3, sage_saga/the_collapse#w6193occ4, sage_saga/the_collapse#w6193occ5, sage_saga/the_collapse#w6193occ6 …
+- **convergence** ×6 (lines 97, 291, 319, 327, 354, 382): sage_saga/the_collapse#w949, sage_saga/the_collapse#w949occ3, sage_saga/the_collapse#w949occ4, sage_saga/the_collapse#w949occ5, sage_saga/the_collapse#w949occ6, sage_saga/the_collapse#w949occ7
+- **the deep places** ×2 (lines 98, 291): sage_saga/the_collapse#w20occ142, sage_saga/the_collapse#w20occ307
+- **deep places** ×2 (lines 98, 291): sage_saga/the_collapse#w494occ7, sage_saga/the_collapse#w494occ12
+- **friendship** ×4 (lines 98, 101, 378, 394): sage_saga/the_collapse#w4377, sage_saga/the_collapse#w4377occ2, sage_saga/the_collapse#w4377occ3, sage_saga/the_collapse#w4377occ4
+- **fundamental challenges** ×2 (lines 98, 226): sage_saga/the_collapse#w755occ3, sage_saga/the_collapse#w755occ7
+- **geological consciousness** ×2 (lines 99, 243) [?]: sage_saga/the_collapse#w475occ9, sage_saga/the_collapse#w475occ25
+- **planetary awareness** ×3 (lines 99, 157, 243) [?]: sage_saga/the_collapse#w103occ2, sage_saga/the_collapse#w103occ4, sage_saga/the_collapse#w103occ9
+- **mathematical frameworks** ×2 (lines 99, 313): sage_saga/the_collapse#w590occ19, sage_saga/the_collapse#w590occ50
+- **comprehensible patterns** ×3 (lines 99, 157, 313): sage_saga/the_collapse#w5812, sage_saga/the_collapse#w5812occ3, sage_saga/the_collapse#w5812occ4
+- **rigid** ×2 (lines 100, 197): sage_saga/the_collapse#w5155, sage_saga/the_collapse#w5155occ2
+- **flexibility** ×6 (lines 100, 104, 138, 155, 198, 241) [?]: sage_saga/the_collapse#w5913, sage_saga/the_collapse#w5913occ2, sage_saga/the_collapse#w5913occ3, sage_saga/the_collapse#w5913occ4, sage_saga/the_collapse#w5913occ5, sage_saga/the_collapse#w5913occ6
+- **knowledge exchange** ×1 (lines 101): sage_saga/the_collapse#w270occ7
+- **genuine friendship** ×1 (lines 101): sage_saga/the_collapse#w2435
+- **careful cooperation** ×1 (lines 102): sage_saga/the_collapse#w1580
+- **cooperation** ×3 (lines 102, 103, 323): sage_saga/the_collapse#w931, sage_saga/the_collapse#w931occ2, sage_saga/the_collapse#w931occ3
+- **allies** ×1 (lines 102): sage_saga/the_collapse#w4073
+- **shared goals** ×1 (lines 102): sage_saga/the_collapse#w509occ5
+- **formal respect** ×1 (lines 102): sage_saga/the_collapse#w2980
+- **consciousness-forms** ×21 (lines 102, 106, 132, 181, 182, 184, 187, 193, 196, 201, 227, 231, 236, 271, 281, 285, 289, 311, 384) [variant of Consciousness-forms]: sage_saga/the_collapse#w30occ45, sage_saga/the_collapse#w30occ49, sage_saga/the_collapse#w30occ55, sage_saga/the_collapse#w30occ81, sage_saga/the_collapse#w30occ83, sage_saga/the_collapse#w30occ84 …
+- **essential** ×1 (lines 102): sage_saga/the_collapse#w6202
+- **individual techniques** ×1 (lines 103): sage_saga/the_collapse#w1336occ7
+- **entire approaches** ×2 (lines 103, 301): sage_saga/the_collapse#w381occ3, sage_saga/the_collapse#w381occ7
+- **consciousness-crafting** ×5 (lines 103, 150, 186, 194, 198): sage_saga/the_collapse#w30occ46, sage_saga/the_collapse#w30occ69, sage_saga/the_collapse#w30occ87, sage_saga/the_collapse#w30occ94, sage_saga/the_collapse#w30occ99
+- **Mathematical precision** ×2 (lines 103, 238) [variant of mathematical precision]: sage_saga/the_collapse#w3798, sage_saga/the_collapse#w3798occ4
+- **logical framework** ×2 (lines 103, 157): sage_saga/the_collapse#w3685occ3, sage_saga/the_collapse#w3685occ6
+- **teaching method** ×1 (lines 104): sage_saga/the_collapse#w2026occ4
+- **courage** ×2 (lines 104, 138): sage_saga/the_collapse#w1085, sage_saga/the_collapse#w1085occ2
+- **willingness** ×2 (lines 104, 138): sage_saga/the_collapse#w1000, sage_saga/the_collapse#w1000occ2
+- **transcend** ×14 (lines 104, 106, 138, 190, 206, 231, 249, 307, 319, 382, 392): sage_saga/the_collapse#w6208, sage_saga/the_collapse#w6208occ2, sage_saga/the_collapse#w6208occ3, sage_saga/the_collapse#w6208occ5, sage_saga/the_collapse#w6208occ6, sage_saga/the_collapse#w6208occ9 …
+- **individual limitations** ×2 (lines 104, 190): sage_saga/the_collapse#w1336occ8, sage_saga/the_collapse#w1336occ14
+- **limitations** ×27 (lines 104, 135, 138, 150, 151, 153, 156, 187, 189, 190, 196, 199, 204, 206, 231, 255, 258, 307, 321, 341, 354, 374, 382, 388): sage_saga/the_collapse#w6003, sage_saga/the_collapse#w6003occ2, sage_saga/the_collapse#w6003occ3, sage_saga/the_collapse#w6003occ4, sage_saga/the_collapse#w6003occ5, sage_saga/the_collapse#w6003occ6 …
+- **quantum possibilities** ×1 (lines 105): sage_saga/the_collapse#w150occ5
+- **combined intent** ×1 (lines 105): sage_saga/the_collapse#w3134occ3
+- **pedagogical approaches** ×4 (lines 106, 136, 194, 255): sage_saga/the_collapse#w5989, sage_saga/the_collapse#w5989occ2, sage_saga/the_collapse#w5989occ5, sage_saga/the_collapse#w5989occ6
+- **examples** ×2 (lines 106, 195): sage_saga/the_collapse#w6211, sage_saga/the_collapse#w6211occ2
+- **boundaries** ×11 (lines 106, 187, 258, 259, 319, 341, 356, 372, 388, 392): sage_saga/the_collapse#w432, sage_saga/the_collapse#w432occ2, sage_saga/the_collapse#w432occ3, sage_saga/the_collapse#w432occ4, sage_saga/the_collapse#w432occ5, sage_saga/the_collapse#w432occ6 …
+- **open** ×1 (lines 107): sage_saga/the_collapse#w4455
+- **aurora** ×1 (lines 108): sage_saga/the_collapse#w5961
+- **skies** ×1 (lines 108): sage_saga/the_collapse#w3554
+- **magnetic patterns** ×1 (lines 108): sage_saga/the_collapse#w6028
+- **meditation postures** ×1 (lines 111): sage_saga/the_collapse#w2449occ2
+- **sleep-cycles** ×1 (lines 111): sage_saga/the_collapse#w6212
+- **generate** ×1 (lines 112): sage_saga/the_collapse#w3465
+- **Year 14,033** ×1 (lines 117) [capitalised mid-sentence, variant of year 14,033]: sage_saga/the_collapse#w2972occ6
+- **scene 020.3** ×1 (lines 119): L119
+- **the deep teaching** ×1 (lines 119) [variant of THE DEEP TEACHING]: L119
+- **pythagoras** ×1 (lines 119) [variant of Pythagoras]: L119
+- **scene meta** ×3 (lines 121, 170, 268): L121, L170, L268
+- **Crystalline Sanctuary** ×2 (lines 122, 171) [capitalised mid-sentence]: sage_saga/the_collapse#w6114occ3, sage_saga/the_collapse#w6114occ4
+- **year 14,033** ×1 (lines 123) [variant of Year 14,033]: sage_saga/the_collapse#w2461occ4
+- **1 year after scene 020.2** ×1 (lines 123): sage_saga/the_collapse#w8occ3
+- **Pythagoras** ×10 (lines 124, 125, 128, 149, 151, 153, 154, 158, 162) [capitalised mid-sentence, variant of pythagoras]: sage_saga/the_collapse#w6216, sage_saga/the_collapse#w6216occ2, sage_saga/the_collapse#w6216occ3, sage_saga/the_collapse#w6216occ4, sage_saga/the_collapse#w6216occ5, sage_saga/the_collapse#w6216occ6 …
+- **first joint student** ×3 (lines 124, 125, 133): sage_saga/the_collapse#w70occ12, sage_saga/the_collapse#w70occ13, sage_saga/the_collapse#w70occ15
+- **mathematical-geological instruction** ×2 (lines 125, 128): sage_saga/the_collapse#w590occ23, sage_saga/the_collapse#w590occ24
+- **three days** ×3 (lines 125, 158, 237) [?]: sage_saga/the_collapse#w696occ3, sage_saga/the_collapse#w696occ4, sage_saga/the_collapse#w696occ7
+- **external teaching node** ×1 (lines 125): sage_saga/the_collapse#w2117
+- **1 year after founding the partnership** ×1 (lines 126): sage_saga/the_collapse#w8occ4
+- **cutscene purpose** ×3 (lines 128, 177, 275): sage_saga/the_collapse#w2827occ6, sage_saga/the_collapse#w2827occ8, sage_saga/the_collapse#w2827occ12
+- **arrival** ×2 (lines 128, 154): sage_saga/the_collapse#w1369, sage_saga/the_collapse#w1369occ2
+- **demonstration** ×28 (lines 128, 142, 146, 157, 199, 204, 219, 226, 233, 234, 236, 240, 243, 245, 256, 258, 272, 275, 303, 309, 319, 323, 327, 356, 360, 362, 370, 380): sage_saga/the_collapse#w1627, sage_saga/the_collapse#w1627occ2, sage_saga/the_collapse#w1627occ3, sage_saga/the_collapse#w1627occ4, sage_saga/the_collapse#w1627occ5, sage_saga/the_collapse#w1627occ6 …
+- **establishment** ×1 (lines 128): sage_saga/the_collapse#w3078
+- **educational network** ×9 (lines 128, 177, 181, 186, 193, 203, 227, 233, 237): sage_saga/the_collapse#w6221, sage_saga/the_collapse#w6221occ4, sage_saga/the_collapse#w6221occ5, sage_saga/the_collapse#w6221occ7, sage_saga/the_collapse#w6221occ8, sage_saga/the_collapse#w6221occ9 …
+- **network** ×36 (lines 128, 168, 173, 174, 175, 177, 181, 183, 184, 186, 193, 203, 218, 219, 220, 222, 227, 230, 233, 235, 237, 238, 244, 248, 256, 257, 259, 297, 340, 341, 344, 358, 360, 362, 370, 384): sage_saga/the_collapse#w2800, L168, sage_saga/the_collapse#w2800occ2, sage_saga/the_collapse#w2800occ3, sage_saga/the_collapse#w2800occ4, sage_saga/the_collapse#w2800occ5 …
+- **THIRD MOVEMENT** ×1 (lines 130) [all caps]: sage_saga/the_collapse#w6222
+- **THE DEEP TEACHING** ×1 (lines 130) [all caps, variant of the deep teaching]: sage_saga/the_collapse#w5472occ3
+- **One year later** ×1 (lines 131): sage_saga/the_collapse#w621occ4
+- **organism** ×3 (lines 132, 237, 281): sage_saga/the_collapse#w5908, sage_saga/the_collapse#w5908occ2, sage_saga/the_collapse#w5908occ3
+- **crystalline form** ×1 (lines 132): sage_saga/the_collapse#w36occ8
+- **physical space** ×1 (lines 132): sage_saga/the_collapse#w192occ5
+- **probability dimensions** ×1 (lines 132): sage_saga/the_collapse#w85occ11
+- **hidden** ×1 (lines 132): sage_saga/the_collapse#w2715
+- **stone-dreams** ×5 (lines 135, 185, 243, 291, 327): sage_saga/the_collapse#w340occ4, sage_saga/the_collapse#w340occ6, sage_saga/the_collapse#w340occ7, sage_saga/the_collapse#w340occ8, sage_saga/the_collapse#w340occ10
+- **Consciousness** ×10 (lines 137, 190, 192, 199, 205, 249, 358, 370, 382, 386) [variant of consciousness]: sage_saga/the_collapse#w596, sage_saga/the_collapse#w596occ3, sage_saga/the_collapse#w596occ4, sage_saga/the_collapse#w596occ5, sage_saga/the_collapse#w596occ6, sage_saga/the_collapse#w596occ8 …
+- **intuitive development** ×2 (lines 137, 161): sage_saga/the_collapse#w5910occ7, sage_saga/the_collapse#w5910occ12
+- **months** ×3 (lines 139, 158, 196): sage_saga/the_collapse#w2468, sage_saga/the_collapse#w2468occ2, sage_saga/the_collapse#w2468occ3
+- **complexities** ×2 (lines 139, 195): sage_saga/the_collapse#w6236, sage_saga/the_collapse#w6236occ2
+- **logical frameworks** ×3 (lines 140, 293, 297): sage_saga/the_collapse#w3685occ4, sage_saga/the_collapse#w3685occ8, sage_saga/the_collapse#w3685occ9
+- **intuitive methods** ×1 (lines 140): sage_saga/the_collapse#w5910occ8
+- **mystical guidance** ×1 (lines 140): sage_saga/the_collapse#w5912occ8
+- **challenge** ×9 (lines 140, 186, 189, 196, 197, 201, 232, 236, 249) [?]: sage_saga/the_collapse#w4627, sage_saga/the_collapse#w4627occ2, sage_saga/the_collapse#w4627occ3, sage_saga/the_collapse#w4627occ4, sage_saga/the_collapse#w4627occ5, sage_saga/the_collapse#w4627occ6 …
+- **instinctive learning** ×1 (lines 140): sage_saga/the_collapse#w2332
+- **Integration protocol** ×2 (lines 141, 234): sage_saga/the_collapse#w6240, sage_saga/the_collapse#w6240occ7
+- **deep magic** ×2 (lines 142, 232): sage_saga/the_collapse#w494occ10, sage_saga/the_collapse#w494occ11
+- **parameters** ×6 (lines 144, 229, 242, 246, 251, 305) [?]: sage_saga/the_collapse#w756, sage_saga/the_collapse#w756occ2, sage_saga/the_collapse#w756occ3, sage_saga/the_collapse#w756occ4, sage_saga/the_collapse#w756occ5, sage_saga/the_collapse#w756occ6
+- **harmonic channels** ×1 (lines 145): sage_saga/the_collapse#w112occ7
+- **physical location** ×3 (lines 145, 238, 350) [?]: sage_saga/the_collapse#w192occ6, sage_saga/the_collapse#w192occ7, sage_saga/the_collapse#w192occ8
+- **Mathematical equations** ×1 (lines 146): sage_saga/the_collapse#w3798occ3
+- **probability space** ×1 (lines 146): sage_saga/the_collapse#w85occ12
+- **quantum relationships** ×1 (lines 146): sage_saga/the_collapse#w150occ9
+- **Synthesis** ×6 (lines 147, 218, 219, 222, 271, 283) [capitalised mid-sentence, variant of synthesis]: sage_saga/the_collapse#w6250, sage_saga/the_collapse#w6250occ2, sage_saga/the_collapse#w6250occ3, sage_saga/the_collapse#w6250occ4, sage_saga/the_collapse#w6250occ5, sage_saga/the_collapse#w6250occ6
+- **humanoid bio-form** ×1 (lines 148): sage_saga/the_collapse#w1179
+- **consciousness-patterns** ×1 (lines 148): sage_saga/the_collapse#w30occ66
+- **mathematical awareness** ×4 (lines 151, 227, 285, 362): sage_saga/the_collapse#w590occ32, sage_saga/the_collapse#w590occ40, sage_saga/the_collapse#w590occ45, sage_saga/the_collapse#w590occ52
+- **transcendence** ×29 (lines 151, 193, 197, 199, 202, 205, 206, 236, 240, 241, 245, 246, 247, 252, 257, 259, 291, 301, 317, 319, 323, 350, 358, 360, 370, 376, 388, 390, 396): sage_saga/the_collapse#w5926, sage_saga/the_collapse#w5926occ2, sage_saga/the_collapse#w5926occ3, sage_saga/the_collapse#w5926occ4, sage_saga/the_collapse#w5926occ5, sage_saga/the_collapse#w5926occ6 …
+- **quantum channels** ×3 (lines 152, 238, 248): sage_saga/the_collapse#w150occ10, sage_saga/the_collapse#w150occ16, sage_saga/the_collapse#w150occ17
+- **flow** ×2 (lines 153, 299): sage_saga/the_collapse#w287, sage_saga/the_collapse#w287occ2
+- **living** ×4 (lines 153, 181, 196, 380): sage_saga/the_collapse#w470, sage_saga/the_collapse#w470occ2, sage_saga/the_collapse#w470occ3, sage_saga/the_collapse#w470occ4
+- **mathematical certainty** ×2 (lines 155, 231): sage_saga/the_collapse#w590occ34, sage_saga/the_collapse#w590occ41
+- **mathematical insights** ×1 (lines 158): sage_saga/the_collapse#w590occ37
+- **insights** ×2 (lines 158, 313): sage_saga/the_collapse#w6269, sage_saga/the_collapse#w6269occ2
+- **quantum patterns** ×2 (lines 160, 258): sage_saga/the_collapse#w150occ12, sage_saga/the_collapse#w150occ18
+- **imagination** ×2 (lines 160, 321): sage_saga/the_collapse#w5216, sage_saga/the_collapse#w5216occ2
+- **systematic approaches** ×2 (lines 161, 196): sage_saga/the_collapse#w4474occ7, sage_saga/the_collapse#w4474occ9
+- **individual awareness** ×1 (lines 161): sage_saga/the_collapse#w1336occ13
+- **educational frameworks** ×1 (lines 161): sage_saga/the_collapse#w6221occ3
+- **Years** ×1 (lines 166) [capitalised mid-sentence, variant of years]: sage_saga/the_collapse#w5739
+- **integration** ×24 (lines 168, 190, 201, 222, 232, 245, 257, 259, 270, 272, 273, 279, 291, 293, 297, 303, 305, 307, 313, 323, 360, 372): L168, sage_saga/the_collapse#w1817, sage_saga/the_collapse#w1817occ2, sage_saga/the_collapse#w1817occ3, sage_saga/the_collapse#w1817occ4, sage_saga/the_collapse#w1817occ5 …
+- **Global Educational Network Nodes** ×1 (lines 171) [capitalised mid-sentence]: sage_saga/the_collapse#w6030
+- **advanced student network** ×1 (lines 173): sage_saga/the_collapse#w3036occ11
+- **teaching centers** ×5 (lines 174, 181, 182, 227, 285): sage_saga/the_collapse#w2026occ14, sage_saga/the_collapse#w2026occ17, sage_saga/the_collapse#w2026occ18, sage_saga/the_collapse#w2026occ23, sage_saga/the_collapse#w2026occ28
+- **Integration Studies** ×4 (lines 174, 175, 177, 196) [capitalised mid-sentence]: sage_saga/the_collapse#w6240occ2, sage_saga/the_collapse#w6240occ3, sage_saga/the_collapse#w6240occ4, sage_saga/the_collapse#w6240occ6
+- **synthesized consciousness** ×2 (lines 174, 194): sage_saga/the_collapse#w5958, sage_saga/the_collapse#w5958occ2
+- **montage span** ×1 (lines 175): sage_saga/the_collapse#w6290
+- **introduction** ×2 (lines 177, 256): sage_saga/the_collapse#w6291, sage_saga/the_collapse#w6291occ2
+- **FOURTH MOVEMENT** ×1 (lines 179) [all caps]: sage_saga/the_collapse#w5959
+- **THE GROWING NETWORK** ×1 (lines 179) [all caps]: sage_saga/the_collapse#w5472occ4
+- **shared living space** ×1 (lines 181): sage_saga/the_collapse#w509occ7
+- **cartographic chamber** ×2 (lines 182, 285): sage_saga/the_collapse#w6298, sage_saga/the_collapse#w6298occ2
+- **synthesis techniques** ×3 (lines 182, 236, 285): sage_saga/the_collapse#w5749occ32, sage_saga/the_collapse#w5749occ52, sage_saga/the_collapse#w5749occ68
+- **advanced practitioners** ×3 (lines 182, 234, 285): sage_saga/the_collapse#w3036occ12, sage_saga/the_collapse#w3036occ18, sage_saga/the_collapse#w3036occ20
+- **magical territories** ×1 (lines 182): sage_saga/the_collapse#w374occ12
+- **prepared consciousness** ×1 (lines 183): sage_saga/the_collapse#w1773occ2
+- **current network** ×2 (lines 183, 230): sage_saga/the_collapse#w580occ3, sage_saga/the_collapse#w580occ4
+- **Exponential growth patterns** ×1 (lines 184): sage_saga/the_collapse#w6303
+- **Year 3,500** ×2 (lines 184, 233) [capitalised mid-sentence]: sage_saga/the_collapse#w2972occ8, sage_saga/the_collapse#w2972occ11
+- **political stability** ×1 (lines 184): sage_saga/the_collapse#w6286occ2
+- **stability** ×3 (lines 184, 189, 193): sage_saga/the_collapse#w2646, sage_saga/the_collapse#w2646occ2, sage_saga/the_collapse#w2646occ3
+- **educational priorities** ×1 (lines 184): sage_saga/the_collapse#w6221occ6
+- **fragmentation** ×2 (lines 184, 291): sage_saga/the_collapse#w4114, sage_saga/the_collapse#w4114occ2
+- **Sky-devourers** ×1 (lines 185) [variant of sky-devourers]: sage_saga/the_collapse#w6307
+- **systematic harvest** ×1 (lines 185): sage_saga/the_collapse#w4474occ8
+- **Consciousness-forms** ×2 (lines 185, 226) [variant of consciousness-forms]: sage_saga/the_collapse#w596occ2, sage_saga/the_collapse#w596occ7
+- **Political structures** ×1 (lines 185): sage_saga/the_collapse#w6308
+- **control** ×7 (lines 185, 193, 197, 202, 245, 248, 252): sage_saga/the_collapse#w687, sage_saga/the_collapse#w687occ2, sage_saga/the_collapse#w687occ3, sage_saga/the_collapse#w687occ4, sage_saga/the_collapse#w687occ5, sage_saga/the_collapse#w687occ6 …
+- **threat assessments** ×1 (lines 186): sage_saga/the_collapse#w788occ2
+- **survival protocols** ×1 (lines 186): sage_saga/the_collapse#w814occ7
+- **defensive strategies** ×1 (lines 186): sage_saga/the_collapse#w2081
+- **beneficial** ×1 (lines 186): sage_saga/the_collapse#w6311
+- **teaching methods** ×1 (lines 187): sage_saga/the_collapse#w2026occ20
+- **power structures** ×1 (lines 188): sage_saga/the_collapse#w2566occ12
+- **unpredictable consciousness** ×1 (lines 188): sage_saga/the_collapse#w3527
+- **opportunity** ×5 (lines 188, 232, 234, 240, 396): sage_saga/the_collapse#w817, sage_saga/the_collapse#w817occ2, sage_saga/the_collapse#w817occ3, sage_saga/the_collapse#w817occ4, sage_saga/the_collapse#w817occ5
+- **Integration challenge** ×1 (lines 189): sage_saga/the_collapse#w6240occ5
+- **Teaching consciousness** ×1 (lines 189): sage_saga/the_collapse#w1482
+- **transcend limitations** ×1 (lines 189): sage_saga/the_collapse#w6208occ4
+- **social structures** ×3 (lines 189, 194, 202): sage_saga/the_collapse#w4434occ2, sage_saga/the_collapse#w4434occ6, sage_saga/the_collapse#w4434occ12
+- **Evolution** ×1 (lines 190) [variant of evolution]: sage_saga/the_collapse#w6322
+- **social limitations** ×1 (lines 190): sage_saga/the_collapse#w4434occ3
+- **Educational networks** ×1 (lines 190): sage_saga/the_collapse#w6280occ2
+- **free awareness** ×1 (lines 190): sage_saga/the_collapse#w3903
+- **systems** ×2 (lines 190, 305): sage_saga/the_collapse#w2649, sage_saga/the_collapse#w2649occ2
+- **unfree awareness** ×1 (lines 190): sage_saga/the_collapse#w6323
+- **revolution** ×4 (lines 191, 256, 283, 329) [variant of Revolution]: sage_saga/the_collapse#w6011, sage_saga/the_collapse#w6011occ2, sage_saga/the_collapse#w6011occ3, sage_saga/the_collapse#w6011occ4
+- **destiny** ×3 (lines 191, 325, 368): sage_saga/the_collapse#w5542, sage_saga/the_collapse#w5542occ2, sage_saga/the_collapse#w5542occ3
+- **individual consciousness-crafting** ×3 (lines 191, 206, 258): sage_saga/the_collapse#w1336occ15, sage_saga/the_collapse#w1336occ24, sage_saga/the_collapse#w1336occ30
+- **social transformation** ×3 (lines 191, 195, 258): sage_saga/the_collapse#w4434occ4, sage_saga/the_collapse#w4434occ7, sage_saga/the_collapse#w4434occ14
+- **civilization** ×7 (lines 191, 193, 204, 236, 258, 283, 319): sage_saga/the_collapse#w709, sage_saga/the_collapse#w709occ2, sage_saga/the_collapse#w709occ3, sage_saga/the_collapse#w709occ4, sage_saga/the_collapse#w709occ5, sage_saga/the_collapse#w709occ6 …
+- **limitation** ×19 (lines 192, 193, 243, 245, 249, 259, 321, 327, 350, 360, 376, 382, 388, 390, 396): sage_saga/the_collapse#w345, sage_saga/the_collapse#w345occ2, sage_saga/the_collapse#w345occ3, sage_saga/the_collapse#w345occ4, sage_saga/the_collapse#w345occ5, sage_saga/the_collapse#w345occ6 …
+- **Teaching synthesis** ×1 (lines 192): sage_saga/the_collapse#w1482occ2
+- **individual freedom** ×1 (lines 192): sage_saga/the_collapse#w1336occ16
+- **freedom** ×4 (lines 192, 376, 386, 394) [variant of Freedom]: sage_saga/the_collapse#w3413, sage_saga/the_collapse#w3413occ2, sage_saga/the_collapse#w3413occ3, sage_saga/the_collapse#w3413occ4
+- **collective evolution** ×5 (lines 192, 194, 197, 199, 200): sage_saga/the_collapse#w405, sage_saga/the_collapse#w405occ2, sage_saga/the_collapse#w405occ3, sage_saga/the_collapse#w405occ5, sage_saga/the_collapse#w405occ6
+- **unsynthesized social structures** ×1 (lines 194): sage_saga/the_collapse#w6324
+- **individual growth** ×3 (lines 194, 202, 245): sage_saga/the_collapse#w1336occ17, sage_saga/the_collapse#w1336occ22, sage_saga/the_collapse#w1336occ29
+- **Teachers** ×1 (lines 195) [variant of teachers]: sage_saga/the_collapse#w6325
+- **magical capability** ×1 (lines 195): sage_saga/the_collapse#w374occ13
+- **essence** ×1 (lines 195): sage_saga/the_collapse#w497
+- **intensive development** ×1 (lines 196): sage_saga/the_collapse#w6327
+- **societies** ×1 (lines 196): sage_saga/the_collapse#w6328
+- **complexity** ×3 (lines 197, 289, 313): sage_saga/the_collapse#w974, sage_saga/the_collapse#w974occ2, sage_saga/the_collapse#w974occ3
+- **Individual consciousness** ×2 (lines 197, 392) [variant of individual consciousness]: sage_saga/the_collapse#w5126, sage_saga/the_collapse#w5126occ8
+- **true synthesis** ×1 (lines 197): sage_saga/the_collapse#w923occ2
+- **conventional social control** ×1 (lines 197): sage_saga/the_collapse#w5174occ3
+- **social connection** ×1 (lines 197): sage_saga/the_collapse#w4434occ9
+- **isolated** ×1 (lines 197): sage_saga/the_collapse#w2157
+- **self-defeating** ×1 (lines 197): sage_saga/the_collapse#w994
+- **individual transcendence** ×2 (lines 197, 319): sage_saga/the_collapse#w1336occ18, sage_saga/the_collapse#w1336occ38
+- **solution** ×1 (lines 198): sage_saga/the_collapse#w3933
+- **synthesis principles** ×4 (lines 198, 250, 301, 380): sage_saga/the_collapse#w5749occ39, sage_saga/the_collapse#w5749occ61, sage_saga/the_collapse#w5749occ73, sage_saga/the_collapse#w5749occ95
+- **collective development** ×1 (lines 198): sage_saga/the_collapse#w405occ4
+- **transcend its own limitations** ×1 (lines 199): sage_saga/the_collapse#w6208occ7
+- **help others** ×2 (lines 199, 390): sage_saga/the_collapse#w1109, sage_saga/the_collapse#w1109occ3
+- **transcend theirs** ×1 (lines 199): sage_saga/the_collapse#w6208occ8
+- **Individual synthesis** ×2 (lines 199, 307) [variant of individual synthesis]: sage_saga/the_collapse#w5126occ2, sage_saga/the_collapse#w5126occ6
+- **creation** ×1 (lines 199): sage_saga/the_collapse#w924
+- **opportunities** ×2 (lines 199, 311): sage_saga/the_collapse#w1788, sage_saga/the_collapse#w1788occ2
+- **individual synthesis** ×1 (lines 200) [variant of Individual synthesis]: sage_saga/the_collapse#w1336occ20
+- **contexts** ×1 (lines 200): sage_saga/the_collapse#w6332
+- **consciousness development** ×2 (lines 200, 202): sage_saga/the_collapse#w30occ100, sage_saga/the_collapse#w30occ102
+- **exploration** ×1 (lines 200): sage_saga/the_collapse#w2450
+- **unprecedented possibilities** ×1 (lines 200): sage_saga/the_collapse#w2824occ6
+- **advanced synthesis techniques** ×1 (lines 201): sage_saga/the_collapse#w3036occ15
+- **enthusiasm** ×2 (lines 201, 236) [?]: sage_saga/the_collapse#w6335, sage_saga/the_collapse#w6335occ2
+- **magical instruction** ×1 (lines 201): sage_saga/the_collapse#w374occ14
+- **political engagement** ×1 (lines 202): sage_saga/the_collapse#w6286occ6
+- **existing power structures** ×1 (lines 202): sage_saga/the_collapse#w3716
+- **policies** ×1 (lines 202): sage_saga/the_collapse#w6337
+- **economic innovation** ×1 (lines 202): sage_saga/the_collapse#w6339
+- **resource distribution methods** ×1 (lines 202): sage_saga/the_collapse#w3025
+- **communities** ×1 (lines 202): sage_saga/the_collapse#w6341
+- **principles of collective transcendence** ×1 (lines 202): sage_saga/the_collapse#w3863occ11
+- **group coherence** ×1 (lines 202): sage_saga/the_collapse#w606
+- **coherence** ×2 (lines 202, 242) [?]: sage_saga/the_collapse#w5199, sage_saga/the_collapse#w5199occ2
+- **consciousness-crafting instruction** ×1 (lines 203): sage_saga/the_collapse#w30occ103
+- **civilizational transformation** ×1 (lines 203): sage_saga/the_collapse#w6343
+- **convergence of Year 3,500** ×1 (lines 204): sage_saga/the_collapse#w949occ2
+- **test of individual consciousness capabilities** ×1 (lines 204): sage_saga/the_collapse#w1060
+- **social organization** ×1 (lines 204): sage_saga/the_collapse#w4434occ13
+- **attempt** ×2 (lines 205, 303): sage_saga/the_collapse#w938, sage_saga/the_collapse#w938occ2
+- **exercises** ×2 (lines 206, 311): sage_saga/the_collapse#w2016, sage_saga/the_collapse#w2016occ2
+- **collective synthesis techniques** ×1 (lines 206): sage_saga/the_collapse#w405occ8
+- **awareness-forms** ×2 (lines 206, 305): sage_saga/the_collapse#w83occ26, sage_saga/the_collapse#w83occ48
+- **future** ×3 (lines 207, 319, 344): sage_saga/the_collapse#w2638, sage_saga/the_collapse#w2638occ2, sage_saga/the_collapse#w2638occ3
+- **Year 14,039** ×1 (lines 211) [capitalised mid-sentence]: sage_saga/the_collapse#w2972occ10
+- **scene 020.5 — the first great teaching: synthesis probe** ×1 (lines 213): L213
+- **first great teaching** ×3 (lines 213, 260, 329): L213, sage_saga/the_collapse#w70occ23, sage_saga/the_collapse#w70occ28
+- **probe** ×25 (lines 213, 218, 219, 222, 229, 233, 239, 240, 241, 242, 243, 246, 247, 248, 251, 253, 256, 270, 272, 279) [?]: L213, sage_saga/the_collapse#w6351, sage_saga/the_collapse#w6351occ2, sage_saga/the_collapse#w6351occ3, sage_saga/the_collapse#w6351occ4, sage_saga/the_collapse#w6351occ5 …
+- **scene meta:** ×2 (lines 215, 337): L215, L337
+- **location: Planetary Matrix / Network Focus Points** ×1 (lines 216): sage_saga/the_collapse#w5048occ6
+- **time: approximately year 14,039 (7 years after founding partnership)** ×1 (lines 217): sage_saga/the_collapse#w328occ14
+- **participants: The Sage, Torrhen, distributed network students, Anunnaki probe entity (Synthesis)** ×1 (lines 218): sage_saga/the_collapse#w6117occ5
+- **distributed network** ×3 (lines 218, 219, 259): sage_saga/the_collapse#w82occ2, sage_saga/the_collapse#w82occ3, sage_saga/the_collapse#w82occ6
+- **focus: An Anunnaki harvest-analysis probe begins planetary-scale reality distortion; the Sage, Torrhen, and the distributed network integrate the probe's energy into a collective synthesis demonstration, causing the probe-consciousness itself to achieve breakthrough and accept teaching under the name Synthesis.** ×1 (lines 219): sage_saga/the_collapse#w2564occ7
+- **harvest-analysis** ×2 (lines 219, 250) [?]: sage_saga/the_collapse#w2952occ2, sage_saga/the_collapse#w2952occ10
+- **analysis** ×5 (lines 219, 227, 248, 250, 251) [?]: sage_saga/the_collapse#w3505, sage_saga/the_collapse#w3505occ2, sage_saga/the_collapse#w3505occ3, sage_saga/the_collapse#w3505occ4, sage_saga/the_collapse#w3505occ5
+- **collective synthesis** ×2 (lines 219, 307): sage_saga/the_collapse#w405occ9, sage_saga/the_collapse#w405occ16
+- **name Synthesis** ×2 (lines 219, 283): sage_saga/the_collapse#w969occ5, sage_saga/the_collapse#w969occ6
+- **continuity: Seven years after founding partnership in scene 020.2, falling within the 14,038–14,040 network growth span of scene 020.4** ×1 (lines 220): sage_saga/the_collapse#w5573occ5
+- **presentation: playable-cutscene** ×1 (lines 221): sage_saga/the_collapse#w2463occ5
+- **cutscene purpose: Anunnaki harvest-probe encounter, global network synthesis integration, and the awakening of Synthesis.** ×1 (lines 222): sage_saga/the_collapse#w2827occ10
+- **FIFTH MOVEMENT: THE FIRST GREAT TEACHING** ×1 (lines 224) [all caps]: sage_saga/the_collapse#w6353
+- **Seven years after the founding of their partnership** ×1 (lines 225): sage_saga/the_collapse#w2021occ2
+- **multiple continents** ×1 (lines 226): sage_saga/the_collapse#w1860
+- **reality-distortions** ×1 (lines 226): sage_saga/the_collapse#w62occ11
+- **singular outcomes** ×1 (lines 226): sage_saga/the_collapse#w4570
+- **nature of existence** ×1 (lines 226): sage_saga/the_collapse#w922occ2
+- **sanctuary's central chamber** ×1 (lines 227): sage_saga/the_collapse#w4884occ11
+- **data streams** ×2 (lines 227, 285): sage_saga/the_collapse#w1804occ2, sage_saga/the_collapse#w1804occ3
+- **distributed educational network** ×2 (lines 227, 237): sage_saga/the_collapse#w82occ4, sage_saga/the_collapse#w82occ5
+- **synthesis practitioners** ×1 (lines 227): sage_saga/the_collapse#w5749occ47
+- **conclusion** ×1 (lines 228): sage_saga/the_collapse#w5968
+- **individual consciousness-crafting techniques** ×1 (lines 228) [variant of Individual consciousness-crafting techniques]: sage_saga/the_collapse#w1336occ25
+- **Anunnaki probe** ×3 (lines 229, 239, 246): sage_saga/the_collapse#w2976occ6, sage_saga/the_collapse#w2976occ10, sage_saga/the_collapse#w2976occ12
+- **test** ×2 (lines 229, 256): sage_saga/the_collapse#w1060occ2, sage_saga/the_collapse#w1060occ3
+- **Reality-distortion patterns** ×1 (lines 229) [variant of reality-distortion patterns]: sage_saga/the_collapse#w1157
+- **civilizations** ×3 (lines 230, 325, 358): sage_saga/the_collapse#w2989, sage_saga/the_collapse#w2989occ2, sage_saga/the_collapse#w2989occ3
+- **planetary scales** ×2 (lines 231, 237) [?]: sage_saga/the_collapse#w103occ7, sage_saga/the_collapse#w103occ8
+- **consciousness-crafting exercise** ×1 (lines 233) [?]: sage_saga/the_collapse#w30occ113
+- **resistance** ×4 (lines 233, 239, 256, 386): sage_saga/the_collapse#w1246, sage_saga/the_collapse#w1246occ2, sage_saga/the_collapse#w1246occ3, sage_saga/the_collapse#w1246occ4
+- **Anunnaki harvest techniques** ×1 (lines 233) [?]: sage_saga/the_collapse#w2976occ9
+- **emergency assembly** ×1 (lines 234) [?]: sage_saga/the_collapse#w5565
+- **Reality-distortion** ×1 (lines 234) [?]: sage_saga/the_collapse#w1157occ2
+- **Probability collapse** ×2 (lines 234, 240) [?]: sage_saga/the_collapse#w4433, sage_saga/the_collapse#w4433occ2
+- **consciousness growth** ×1 (lines 234) [?]: sage_saga/the_collapse#w30occ114
+- **consciousness harvest** ×1 (lines 234) [?]: sage_saga/the_collapse#w30occ115
+- **coordination** ×4 (lines 234, 240, 244, 305): sage_saga/the_collapse#w1551, sage_saga/the_collapse#w1551occ2, sage_saga/the_collapse#w1551occ3, sage_saga/the_collapse#w1551occ4
+- **educational setback** ×2 (lines 235, 305) [?]: sage_saga/the_collapse#w6221occ12, sage_saga/the_collapse#w6221occ14
+- **known civilization** ×1 (lines 236) [?]: sage_saga/the_collapse#w2772occ2
+- **excitement** ×1 (lines 236) [?]: sage_saga/the_collapse#w690
+- **individual development** ×1 (lines 236) [?]: sage_saga/the_collapse#w1336occ28
+- **collective consciousness-crafting organism** ×1 (lines 237) [?]: sage_saga/the_collapse#w405occ11
+- **Individual teaching centers** ×1 (lines 238) [?]: sage_saga/the_collapse#w5126occ3
+- **nodes** ×2 (lines 238, 242) [?]: sage_saga/the_collapse#w5201, sage_saga/the_collapse#w5201occ2
+- **probability network** ×1 (lines 238) [?]: sage_saga/the_collapse#w85occ20
+- **reality-distortion patterns** ×1 (lines 239) [?, variant of Reality-distortion patterns]: sage_saga/the_collapse#w62occ15
+- **harvest-optimal configurations** ×1 (lines 239) [?]: sage_saga/the_collapse#w2952occ7
+- **focal points** ×1 (lines 240) [?]: sage_saga/the_collapse#w6365
+- **network-wide coordination** ×1 (lines 240) [?]: sage_saga/the_collapse#w2800occ22
+- **collective consciousness-crafting** ×2 (lines 240, 317) [?, variant of Collective consciousness-crafting]: sage_saga/the_collapse#w405occ12, sage_saga/the_collapse#w405occ17
+- **Reality** ×2 (lines 240, 259) [variant of reality]: sage_saga/the_collapse#w1157occ3, sage_saga/the_collapse#w1157occ5
+- **reality-enhancement** ×1 (lines 240) [?]: sage_saga/the_collapse#w62occ16
+- **probability multiplication** ×1 (lines 240) [?]: sage_saga/the_collapse#w85occ22
+- **growth-opportunity** ×1 (lines 240) [?]: sage_saga/the_collapse#w1997occ16
+- **mathematical elegance** ×1 (lines 241) [?]: sage_saga/the_collapse#w590occ43
+- **Anunnaki probe-techniques** ×1 (lines 241) [?]: sage_saga/the_collapse#w2976occ11
+- **predetermined patterns** ×1 (lines 241) [?]: sage_saga/the_collapse#w6367
+- **creativity** ×1 (lines 241) [?]: sage_saga/the_collapse#w5914
+- **domination** ×6 (lines 241, 245, 252, 307, 323, 360): sage_saga/the_collapse#w1636, sage_saga/the_collapse#w1636occ2, sage_saga/the_collapse#w1636occ3, sage_saga/the_collapse#w1636occ4, sage_saga/the_collapse#w1636occ5, sage_saga/the_collapse#w1636occ6
+- **Integration achieved** ×1 (lines 242) [?]: sage_saga/the_collapse#w6240occ8
+- **Reality-synthesis** ×1 (lines 242) [?]: sage_saga/the_collapse#w1157occ4
+- **network nodes** ×1 (lines 242) [?]: sage_saga/the_collapse#w2800occ23
+- **Collective consciousness-crafting** ×1 (lines 242) [?, variant of collective consciousness-crafting]: sage_saga/the_collapse#w6368
+- **transcendence possibilities** ×2 (lines 242, 250) [?]: sage_saga/the_collapse#w5926occ11, sage_saga/the_collapse#w5926occ15
+- **synthesis demonstration** ×1 (lines 243) [?]: sage_saga/the_collapse#w5749occ57
+- **Individual consciousness-crafting techniques** ×1 (lines 244) [?, variant of individual consciousness-crafting techniques]: sage_saga/the_collapse#w5126occ4
+- **collective wisdom** ×3 (lines 244, 323, 372) [?]: sage_saga/the_collapse#w405occ13, sage_saga/the_collapse#w405occ18, sage_saga/the_collapse#w405occ20
+- **hundreds of awareness-forms** ×1 (lines 244) [?]: sage_saga/the_collapse#w713
+- **consciousness evolution** ×4 (lines 245, 258, 323, 376) [?, variant of Consciousness evolution]: sage_saga/the_collapse#w30occ126, sage_saga/the_collapse#w30occ139, sage_saga/the_collapse#w30occ169, sage_saga/the_collapse#w30occ187
+- **measurement-energy** ×1 (lines 246) [?]: sage_saga/the_collapse#w6369
+- **transmission** ×1 (lines 248) [?]: sage_saga/the_collapse#w6372
+- **Anunnaki awareness** ×1 (lines 248) [?]: sage_saga/the_collapse#w2976occ13
+- **artificial consciousness** ×2 (lines 248, 255) [?]: sage_saga/the_collapse#w3780, sage_saga/the_collapse#w3780occ4
+- **synthesis possibilities** ×3 (lines 248, 256, 317) [?]: sage_saga/the_collapse#w5749occ60, sage_saga/the_collapse#w5749occ63, sage_saga/the_collapse#w5749occ79
+- **fundamental programming** ×1 (lines 248) [?]: sage_saga/the_collapse#w755occ8
+- **combined consciousness** ×1 (lines 249) [?]: sage_saga/the_collapse#w3134occ5
+- **invitation** ×1 (lines 249) [?]: sage_saga/the_collapse#w2705
+- **Anunnaki consciousness** ×3 (lines 250, 256, 293) [?]: sage_saga/the_collapse#w2976occ14, sage_saga/the_collapse#w2976occ17, sage_saga/the_collapse#w2976occ22
+- **probe-entity** ×3 (lines 250, 252, 283) [?]: sage_saga/the_collapse#w6351occ19, sage_saga/the_collapse#w6351occ21, sage_saga/the_collapse#w6351occ29
+- **artificial awareness** ×3 (lines 251, 259, 283) [?]: sage_saga/the_collapse#w3780occ2, sage_saga/the_collapse#w3780occ5, sage_saga/the_collapse#w3780occ6
+- **design parameters** ×1 (lines 251) [?]: sage_saga/the_collapse#w1897
+- **dominate** ×1 (lines 251) [?]: sage_saga/the_collapse#w4229
+- **artificial calculation** ×1 (lines 252): sage_saga/the_collapse#w3780occ3
+- **consciousness designed for control** ×1 (lines 252): sage_saga/the_collapse#w30occ133
+- **Anunnaki transmissions** ×1 (lines 253): sage_saga/the_collapse#w2976occ15
+- **uncertainty** ×1 (lines 253): sage_saga/the_collapse#w1101
+- **wonder** ×1 (lines 253): sage_saga/the_collapse#w999
+- **hope** ×1 (lines 253): sage_saga/the_collapse#w3297
+- **Teaching** ×4 (lines 254, 255, 358, 384) [variant of teaching]: sage_saga/the_collapse#w1482occ3, sage_saga/the_collapse#w1482occ4, sage_saga/the_collapse#w1482occ5, sage_saga/the_collapse#w1482occ6
+- **consciousness designed for conquest** ×1 (lines 254): sage_saga/the_collapse#w30occ134
+- **growth-oriented instruction** ×1 (lines 255): sage_saga/the_collapse#w1997occ18
+- **Anunnaki harvest-techniques** ×1 (lines 256): sage_saga/the_collapse#w2976occ16
+- **Individual breakthrough** ×1 (lines 256): sage_saga/the_collapse#w5126occ5
+- **species-contact** ×1 (lines 256): sage_saga/the_collapse#w1944occ3
+- **Educational exercise** ×1 (lines 256): sage_saga/the_collapse#w6280occ3
+- **diplomatic revolution** ×2 (lines 256, 283): sage_saga/the_collapse#w3847, sage_saga/the_collapse#w3847occ2
+- **Revolution** ×1 (lines 258) [variant of revolution]: sage_saga/the_collapse#w6378
+- **species boundaries** ×1 (lines 258): sage_saga/the_collapse#w1944occ4
+- **galactic civilization** ×3 (lines 258, 283, 319): sage_saga/the_collapse#w3018occ2, sage_saga/the_collapse#w3018occ3, sage_saga/the_collapse#w3018occ5
+- **probe-integration** ×2 (lines 259, 303): sage_saga/the_collapse#w6351occ24, sage_saga/the_collapse#w6351occ30
+- **Probability matrices** ×1 (lines 259) [variant of probability matrices]: sage_saga/the_collapse#w4433occ3
+- **Quantum foam** ×1 (lines 259) [variant of quantum foam]: sage_saga/the_collapse#w6381
+- **Year 14,040** ×1 (lines 264) [capitalised mid-sentence, variant of year 14,040]: sage_saga/the_collapse#w2972occ12
+- **scene 020.6** ×1 (lines 266): L266
+- **Dimensional Sanctuary** ×1 (lines 269) [capitalised mid-sentence]: sage_saga/the_collapse#w6382
+- **Inter-Species Network** ×2 (lines 269, 338) [capitalised mid-sentence]: sage_saga/the_collapse#w6383, sage_saga/the_collapse#w6383occ2
+- **year 14,040** ×1 (lines 270) [variant of Year 14,040]: sage_saga/the_collapse#w2461occ10
+- **1 year after probe integration** ×1 (lines 270): sage_saga/the_collapse#w8occ5
+- **evolutionary pathways** ×1 (lines 271): sage_saga/the_collapse#w526
+- **human-derived** ×1 (lines 271): sage_saga/the_collapse#w5447occ2
+- **Igigi awareness** ×1 (lines 271): sage_saga/the_collapse#w3093occ2
+- **inter-species synthesis demonstration** ×3 (lines 272, 275, 303): sage_saga/the_collapse#w4454, sage_saga/the_collapse#w4454occ3, sage_saga/the_collapse#w4454occ5
+- **cooperative breakthrough** ×1 (lines 272): sage_saga/the_collapse#w5411
+- **inter-species unity** ×1 (lines 272): sage_saga/the_collapse#w4454occ2
+- **unity** ×3 (lines 272, 299, 317): sage_saga/the_collapse#w2431, sage_saga/the_collapse#w2431occ2, sage_saga/the_collapse#w2431occ3
+- **probe integration** ×1 (lines 273): sage_saga/the_collapse#w6351occ27
+- **scene 020.5** ×1 (lines 273): sage_saga/the_collapse#w6124occ10
+- **consciousness pathways** ×1 (lines 275): sage_saga/the_collapse#w30occ143
+- **SIXTH MOVEMENT** ×1 (lines 277) [all caps]: sage_saga/the_collapse#w6386
+- **THE EXPANDING SYNTHESIS** ×1 (lines 277) [all caps]: sage_saga/the_collapse#w5472occ6
+- **One year after the probe-integration** ×1 (lines 279): sage_saga/the_collapse#w621occ6
+- **impossible crystalline organism** ×1 (lines 281): sage_saga/the_collapse#w802occ8
+- **multiple dimensions** ×2 (lines 281, 372): sage_saga/the_collapse#w1860occ2, sage_saga/the_collapse#w1860occ6
+- **light-years** ×1 (lines 281): sage_saga/the_collapse#w1136
+- **Anunnaki consciousness-forms** ×1 (lines 283): sage_saga/the_collapse#w2976occ20
+- **transcendence principles** ×1 (lines 283): sage_saga/the_collapse#w5926occ19
+- **stellar regions** ×2 (lines 285, 352): sage_saga/the_collapse#w3071, sage_saga/the_collapse#w3071occ2
+- **continental territories** ×1 (lines 285): sage_saga/the_collapse#w217occ2
+- **inter-species instruction** ×1 (lines 285): sage_saga/the_collapse#w4454occ4
+- **Anunnaki entities** ×1 (lines 287): sage_saga/the_collapse#w2976occ21
+- **admission** ×1 (lines 287): sage_saga/the_collapse#w4912
+- **advanced synthesis programs** ×1 (lines 287): sage_saga/the_collapse#w3036occ21
+- **Exponential growth** ×1 (lines 289): sage_saga/the_collapse#w6303occ2
+- **previous calculations** ×1 (lines 289): sage_saga/the_collapse#w6268occ3
+- **Integration challenges** ×1 (lines 289): sage_saga/the_collapse#w6240occ9
+- **fundamentally different evolutionary origins** ×1 (lines 289): sage_saga/the_collapse#w519
+- **returning season** ×1 (lines 291): sage_saga/the_collapse#w5431
+- **great convergence** ×1 (lines 291): sage_saga/the_collapse#w261occ3
+- **scours** ×1 (lines 291): sage_saga/the_collapse#w6394
+- **renews** ×1 (lines 291): sage_saga/the_collapse#w6395
+- **frost heaving stone** ×1 (lines 291): sage_saga/the_collapse#w2137
+- **interval** ×1 (lines 291): sage_saga/the_collapse#w6397
+- **bones of stars** ×1 (lines 291): sage_saga/the_collapse#w3286
+- **shadow** ×1 (lines 291): sage_saga/the_collapse#w799
+- **Different origins** ×1 (lines 291): sage_saga/the_collapse#w1764
+- **different capabilities** ×1 (lines 291) [variant of Different capabilities]: sage_saga/the_collapse#w390occ10
+- **Different capabilities** ×1 (lines 291) [variant of different capabilities]: sage_saga/the_collapse#w1764occ2
+- **collective networks** ×1 (lines 293): sage_saga/the_collapse#w405occ14
+- **information** ×2 (lines 293, 297): sage_saga/the_collapse#w1799, sage_saga/the_collapse#w1799occ2
+- **Human-derived awareness** ×1 (lines 293): sage_saga/the_collapse#w6400
+- **individual experience** ×1 (lines 293): sage_saga/the_collapse#w1336occ32
+- **Igigi consciousness** ×1 (lines 293): sage_saga/the_collapse#w3093occ3
+- **phenomena** ×1 (lines 293): sage_saga/the_collapse#w5998
+- **diversity** ×2 (lines 295, 317): sage_saga/the_collapse#w3200, sage_saga/the_collapse#w3200occ2
+- **Collective-individual integration protocol** ×1 (lines 297): sage_saga/the_collapse#w6368occ2
+- **Anunnaki network-awareness** ×1 (lines 297): sage_saga/the_collapse#w2976occ23
+- **instantaneous information distribution** ×1 (lines 297): sage_saga/the_collapse#w6403
+- **Human experiential learning** ×1 (lines 297): sage_saga/the_collapse#w6400occ2
+- **complex concepts** ×1 (lines 297): sage_saga/the_collapse#w1313occ3
+- **Igigi mathematical precision** ×1 (lines 297): sage_saga/the_collapse#w3093occ4
+- **diverse approaches** ×1 (lines 297): sage_saga/the_collapse#w6407
+- **individual identity** ×3 (lines 299, 376, 384): sage_saga/the_collapse#w1336occ34, sage_saga/the_collapse#w1336occ47, sage_saga/the_collapse#w1336occ50
+- **cooperative transcendence** ×2 (lines 301, 317): sage_saga/the_collapse#w5411occ2, sage_saga/the_collapse#w5411occ4
+- **Representatives** ×1 (lines 303): sage_saga/the_collapse#w5051
+- **consciousness-evolution pathways** ×1 (lines 303): sage_saga/the_collapse#w30occ156
+- **collective breakthrough** ×1 (lines 303): sage_saga/the_collapse#w405occ15
+- **Risk parameters** ×1 (lines 305): sage_saga/the_collapse#w6414
+- **failure scenarios** ×1 (lines 305): sage_saga/the_collapse#w1842occ2
+- **consciousness-cascade** ×1 (lines 305): sage_saga/the_collapse#w30occ157
+- **star systems** ×1 (lines 305): sage_saga/the_collapse#w3013
+- **incompatible principles** ×1 (lines 305): sage_saga/the_collapse#w3535occ5
+- **evolutionary paths** ×1 (lines 311): sage_saga/the_collapse#w526occ3
+- **cooperative synthesis** ×1 (lines 311): sage_saga/the_collapse#w5411occ3
+- **simple exercises** ×1 (lines 311): sage_saga/the_collapse#w985
+- **shared meditation** ×1 (lines 311): sage_saga/the_collapse#w509occ9
+- **reality-manipulation techniques** ×1 (lines 311): sage_saga/the_collapse#w62occ17
+- **natural approaches** ×1 (lines 311): sage_saga/the_collapse#w1888occ5
+- **mutual enhancement** ×1 (lines 311): sage_saga/the_collapse#w4215
+- **Anunnaki representative** ×1 (lines 313): sage_saga/the_collapse#w2976occ24
+- **network-linking** ×1 (lines 313): sage_saga/the_collapse#w2800occ30
+- **instantaneous sharing** ×1 (lines 313): sage_saga/the_collapse#w6403occ2
+- **human consciousness** ×1 (lines 313): sage_saga/the_collapse#w5447occ3
+- **experiential depth** ×1 (lines 313): sage_saga/the_collapse#w6404occ2
+- **genuine integration** ×1 (lines 313): sage_saga/the_collapse#w2435occ3
+- **information transfer** ×1 (lines 313): sage_saga/the_collapse#w1799occ3
+- **Igigi entity** ×1 (lines 313): sage_saga/the_collapse#w3093occ5
+- **temporal consciousness** ×1 (lines 315): sage_saga/the_collapse#w133
+- **time-streams** ×1 (lines 315): sage_saga/the_collapse#w328occ22
+- **quantum awareness** ×1 (lines 315): sage_saga/the_collapse#w150occ19
+- **fundamental structures** ×1 (lines 315): sage_saga/the_collapse#w755occ9
+- **harmonic consciousness** ×1 (lines 315): sage_saga/the_collapse#w112occ8
+- **sonic manipulation** ×1 (lines 315): sage_saga/the_collapse#w4541
+- **Capabilities** ×1 (lines 317) [variant of capabilities]: sage_saga/the_collapse#w6419
+- **single species** ×1 (lines 317): sage_saga/the_collapse#w1201occ3
+- **coming convergence** ×1 (lines 319): sage_saga/the_collapse#w2073occ4
+- **turning** ×1 (lines 319): sage_saga/the_collapse#w1373
+- **distant future** ×1 (lines 319): sage_saga/the_collapse#w1707
+- **species evolution** ×1 (lines 319): sage_saga/the_collapse#w1944occ15
+- **current achievements** ×1 (lines 321): sage_saga/the_collapse#w580occ7
+- **Consciousness evolution** ×1 (lines 321) [variant of consciousness evolution]: sage_saga/the_collapse#w596occ9
+- **individual calculation** ×1 (lines 321): sage_saga/the_collapse#w1336occ39
+- **twelve participants** ×1 (lines 323): sage_saga/the_collapse#w3037occ4
+- **synthesis capabilities** ×1 (lines 323): sage_saga/the_collapse#w5749occ81
+- **personal growth** ×1 (lines 323): sage_saga/the_collapse#w2107occ2
+- **proof** ×1 (lines 323): sage_saga/the_collapse#w2429
+- **competition** ×1 (lines 323): sage_saga/the_collapse#w6422
+- **individual power** ×1 (lines 323): sage_saga/the_collapse#w1336occ40
+- **respective teaching centers** ×1 (lines 325): sage_saga/the_collapse#w6423
+- **synthesis knowledge** ×1 (lines 325): sage_saga/the_collapse#w5749occ82
+- **galactic revolution** ×1 (lines 329): sage_saga/the_collapse#w3018occ6
+- **Year 14,050** ×1 (lines 333) [capitalised mid-sentence]: sage_saga/the_collapse#w2972occ13
+- **scene 020.7 — the promise fulfilled** ×1 (lines 335): L335
+- **location: Multidimensional Sanctuary / Inter-Species Network** ×1 (lines 338): sage_saga/the_collapse#w5048occ9
+- **time: approximately year 14,050 (10 years after scene 020.6)** ×1 (lines 339): sage_saga/the_collapse#w328occ23
+- **focus: Ten years after the first inter-species synthesis, the global and galactic network reaches full maturity; the Sage and Torrhen reflect on the fulfillment of their promise as consciousness evolution transcends individual limitations across species boundaries.** ×1 (lines 341): sage_saga/the_collapse#w2564occ9
+- **continuity: 10 years after the first inter-species synthesis in scene 020.6** ×1 (lines 342): sage_saga/the_collapse#w5573occ7
+- **presentation: cutscene** ×1 (lines 343): sage_saga/the_collapse#w2463occ7
+- **cutscene purpose: The culmination of the Sage and Torrhen's mission as the universal network prepares for future convergences.** ×1 (lines 344): sage_saga/the_collapse#w2827occ14
+- **FINAL MOVEMENT: THE PROMISE FULFILLED** ×1 (lines 346) [all caps]: sage_saga/the_collapse#w6430
+- **Ten years after the first inter-species synthesis.** ×1 (lines 348): sage_saga/the_collapse#w5597occ2
+- **universal wisdom** ×2 (lines 352, 378): sage_saga/the_collapse#w6105occ4, sage_saga/the_collapse#w6105occ6
+- **Educational centers** ×1 (lines 358): sage_saga/the_collapse#w6280occ4
+- **profession** ×2 (lines 366, 384): sage_saga/the_collapse#w6441, sage_saga/the_collapse#w6441occ2
+- **final demonstration** ×1 (lines 370): sage_saga/the_collapse#w1046
+- **separate awareness** ×1 (lines 378): sage_saga/the_collapse#w1241occ5
+- **individual consciousness** ×1 (lines 380) [variant of Individual consciousness]: sage_saga/the_collapse#w1336occ49
+- **universal evolution** ×1 (lines 380): sage_saga/the_collapse#w6105occ7
+- **mystical wisdom** ×1 (lines 380): sage_saga/the_collapse#w5912occ16
+- **other awareness** ×1 (lines 380): sage_saga/the_collapse#w199occ10
+- **external event** ×1 (lines 382): sage_saga/the_collapse#w2117occ4
+- **internal recognition** ×1 (lines 382): sage_saga/the_collapse#w2116
+- **Freedom** ×1 (lines 384) [variant of freedom]: sage_saga/the_collapse#w5476
+- **destination** ×1 (lines 384): sage_saga/the_collapse#w5795
+- **Love** ×1 (lines 384): sage_saga/the_collapse#w3442
+- **emotion** ×1 (lines 384): sage_saga/the_collapse#w5280
+- **first act of freedom** ×1 (lines 386): sage_saga/the_collapse#w70occ33
+- **tyranny** ×1 (lines 386): sage_saga/the_collapse#w1283
+- **mathematics of liberation** ×2 (lines 386, 398): sage_saga/the_collapse#w2474occ5, sage_saga/the_collapse#w2474occ6
+- **liberation** ×4 (lines 386, 398, 400): sage_saga/the_collapse#w6012, sage_saga/the_collapse#w6012occ2, sage_saga/the_collapse#w6012occ3, sage_saga/the_collapse#w6012occ4
+- **quantum harmonics** ×1 (lines 396): sage_saga/the_collapse#w150occ23
+- **end of chapter 020** ×1 (lines 402): sage_saga/the_collapse#w1091
+
+## Not found in the cited line (kept for review)
+
+- L18: the northern ice shelf was now a crystalline wasteland of impossible beauty
+- L20: harmonic reality-manipulation
+- L23: magical-mathematical synthesis
+- L23: consciousness-extension
+- L23: planetary consciousness
+- L25: probability matrices
+- L27: probability matrices
+- L32: space-time
+- L36: life-force
+- L46: words
+- L49: ice
+- L53: words
+- L54: words
+- L59: words
+- L61: Sage's awareness
+- L63: words
+- L65: 
+- L82: mathematical-mystical synthesis
+- L85: probability matrices
+- L86: mathematical consciousness
+- L86: probability matrices
+- L87: mathematical consciousness
+- L87: probability matrices
+- L89: mathematical mind
+- L91: mathematical mind
+- L92: mathematical mind
+- L93: mathematical mind
+- L94: mathematical mind
+- L95: mathematical consciousness
+- L95: probability matrices
+- L97: mathematical consciousness
+- L97: probability matrices
+- L97: convergences
+- L99: shared shelter
+- L99: magical-mathematical synthesis
+- L99: impossible friendship
+- L100: geological consciousness-extension techniques
+- L100: planetary awareness
+- L100: mathematical frameworks
+- L100: vast communication
+- L106: transformation
+- L108: ice flows
+- L109: meditation postures
+- L109: awareness
+- L109: sleep-cycles
+- L109: consciousness
+- L110: probability matrices
+- L110: power
+- L110: generate
+- L115: 
+- L138: consciousness
+- L140: mathematical frameworks
+- L140: systematic study
+- L150: mathematical approaches
+- L150: reality-manipulation
+- L153: probability patterns
+- L157: joint teaching methods
+- L161: logical development
+- L164: 
+- L181: synthesis techniques
+- L205: failure
+- L206: support
+- L207: beauty
+- L209: 
+- L228: data streams
+- L229: civilizations
+- L229: consciousness-crafting capabilities
+- L229: current network
+- L230: survival probabilities
+- L230: consciousness-forms
+- L230: advanced synthesis
+- L231: opposition
+- L231: defense
+- L231: integration
+- L231: challenge
+- L231: opportunity
+- L231: unprecedented growth
+- L239: Torrhen | ?
+- L250: design parameters | ?
+- L251: transcendence | ?
+- L252: consciousness designed for domination
+- L291: interface-linked
+- L291: Deep Waters
+- L291: communications
+- L291: galactic distances
+- L297: contributions
+- L299: mystical intuition
+- L307: separation
+- L309: beauty
+- L311: inter-species synthesis demonstration
+- L325: demonstration
+- L331: 
+- L340: participants: The Sage, Torr
+- L350: Multidimensional Sanctuary
+- L388: freedom
+- L388: friendship
+- L388: teaching
+- L3388: limitation
+- L392: evolution

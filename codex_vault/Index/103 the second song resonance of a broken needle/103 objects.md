@@ -1,0 +1,511 @@
+---
+chapter_number: '103'
+chapter: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle
+index_kind: objects
+source: book_20_the_discordant_pulse_south/103_the_second_song_resonance_of_a_broken_needle.md
+source_sha256: 298c9eb336df4bdc8d3a67769267e905e7bb16006fa4f0a00039ee6d5abaca33
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Second Song** ×2 (lines 4, 464) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3033, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3033occ2
+- **the Veil** ×7 (lines 8, 10, 30, 48, 70, 220, 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ12, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ28, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ44, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ68, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ218 …
+- **Veil** ×9 (lines 8, 10, 16, 26, 30, 48, 70, 220, 278) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w187occ6 …
+- **Aeon Keepers** ×7 (lines 8, 42, 44, 54, 88, 200, 206) [capitalised mid-sentence, also a Codex name: faction Aeon Keepers]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w45occ6 …
+- **landed** ×9 (lines 10, 52, 162, 220, 276, 282, 364, 396, 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1353occ6 …
+- **pulse** ×44 (lines 10, 26, 54, 58, 62, 66, 70, 80, 84, 136, 146, 150, 154, 162, 164, 176, 180, 184, 186, 188, 224, 230, 232, 280, 302, 306, 326, 328, 332, 338, 346, 360, 386, 400, 420, 422, 426, 438, 450, 460): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ6 …
+- **the northern void needle** ×1 (lines 10): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ7
+- **needle** ×58 (lines 10, 12, 18, 20, 24, 26, 30, 46, 54, 56, 58, 62, 68, 70, 80, 82, 106, 112, 118, 122, 126, 132, 138, 140, 146, 160, 164, 176, 180, 184, 186, 198, 208, 224, 230, 232, 234, 280, 288, 290, 304, 310, 324, 330, 340, 346, 358, 360, 386, 394, 400, 418, 424, 432, 460, 466): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ7 …
+- **vrill** ×18 (lines 10, 26, 42, 50, 130, 160, 202, 206, 246, 252, 264, 266, 278, 292, 302, 326, 384): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ7, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ8 …
+- **currents** ×7 (lines 10, 30, 42, 220, 302, 344, 360): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w93occ6 …
+- **The southern void needle** ×1 (lines 10): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ6
+- **erratic** ×9 (lines 10, 30, 54, 70, 80, 128, 152, 186, 306): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11519occ6 …
+- **the second thousand** ×2 (lines 14, 24): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ14, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ20
+- **thought** ×12 (lines 14, 26, 30, 94, 116, 224, 278, 280, 364, 396, 450, 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w23occ6 …
+- **forces** ×2 (lines 14, 186): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w476, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w476occ2
+- **Probability streams** ×1 (lines 16): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4433
+- **the Annunaki** ×1 (lines 18): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ17
+- **the needle** ×38 (lines 18, 56, 58, 70, 82, 106, 112, 118, 122, 126, 132, 138, 140, 146, 162, 164, 174, 176, 180, 184, 186, 198, 232, 288, 290, 304, 324, 330, 340, 346, 358, 394, 400, 418, 424, 426, 432, 460) [variant of The needle]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ18, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ52, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ56, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ69, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ94, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ112 …
+- **southern continent** ×5 (lines 18, 20, 34, 76, 442): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ7, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ8, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ10
+- **ancient archives** ×1 (lines 20): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ2
+- **The void needle** ×2 (lines 20, 46): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ11, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ20
+- **something** ×26 (lines 24, 62, 96, 116, 138, 152, 174, 176, 190, 198, 206, 208, 260, 296, 306, 332, 346, 402, 404, 408, 424, 448, 462) [variant of Something]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w128occ6 …
+- **land** ×5 (lines 24, 208, 302, 346, 442): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w460, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w460occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w460occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w460occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w460occ5
+- **vrill strands** ×1 (lines 26): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ2
+- **the standard Nephoretti template** ×1 (lines 26): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ24
+- **geomancy** ×2 (lines 26, 290): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19866, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19866occ2
+- **language capacity** ×1 (lines 26): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w645
+- **the damaged needle** ×1 (lines 26): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ25
+- **the thousand seeds** ×1 (lines 28): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ26
+- **The northern seeds** ×1 (lines 30): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ17
+- **water** ×9 (lines 30, 80, 138, 200, 226, 240, 250, 252, 396): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w571occ6 …
+- **vrill currents** ×2 (lines 30, 360): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ22
+- **the southern continent** ×2 (lines 34, 76): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ32, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ72
+- **the ground** ×7 (lines 40, 56, 70, 80, 122, 132, 302) [variant of The ground]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ34, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ51, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ70, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ91, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ134, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ146 …
+- **Teryn** ×30 (lines 40, 48, 52, 62, 76, 82, 86, 94, 98, 102, 106, 110, 116, 124, 130, 140, 158, 176, 184, 206, 212, 312, 316, 334, 338, 342, 356, 434, 438, 448) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19867occ6 …
+- **eyes** ×10 (lines 40, 64, 110, 116, 118, 156, 310, 334, 362, 412): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1180occ6 …
+- **darkness** ×5 (lines 40, 76, 124, 140, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1694occ5
+- **crater** ×3 (lines 42, 78, 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1256, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1256occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1256occ3
+- **air** ×6 (lines 42, 78, 80, 128, 460): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1245occ6
+- **the Aeon Keepers** ×5 (lines 42, 44, 54, 200, 206) [also a Codex name: faction Aeon Keepers]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ39, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ42, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ48, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ208, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ213
+- **The landscape** ×1 (lines 44): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ19
+- **Rivers of cooling basalt** ×1 (lines 44): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w17213
+- **black cliffs** ×1 (lines 44): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923
+- **cliffs** ×8 (lines 44, 274, 394, 400, 414, 418, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9251occ6 …
+- **a mountain** ×1 (lines 44): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ13
+- **metal** ×2 (lines 44, 58): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6899, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6899occ2
+- **crystal** ×12 (lines 44, 58, 124, 128, 136, 148, 152, 156, 164, 174, 278, 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ6 …
+- **crystalline core** ×1 (lines 48): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w36
+- **a diagonal fault** ×1 (lines 48): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ17
+- **pulses of light** ×1 (lines 48): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12840occ2
+- **others** ×21 (lines 50, 64, 78, 80, 112, 122, 128, 148, 164, 210, 224, 242, 258, 280, 314, 336, 344, 416, 422, 436, 464): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w114occ6 …
+- **ash** ×7 (lines 50, 56, 64, 130, 266, 278, 286): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w447occ6 …
+- **survivors** ×20 (lines 52, 60, 64, 82, 162, 212, 230, 264, 302, 312, 326, 330, 344, 346, 354, 362, 384, 418, 432, 436): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w903occ6 …
+- **ridge** ×2 (lines 52, 424): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3342, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3342occ2
+- **broken needle** ×5 (lines 54, 62, 68, 80, 466): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ7, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ16
+- **The pulse** ×13 (lines 54, 58, 66, 84, 136, 150, 154, 164, 188, 232, 338, 400, 438) [variant of the pulse]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ21, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ23, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ25, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ29, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ41, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ44 …
+- **worked stone** ×3 (lines 56, 76, 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w765occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w765occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w765occ4
+- **stone** ×17 (lines 56, 76, 80, 100, 118, 138, 160, 174, 176, 188, 226, 248, 286, 290, 332, 380): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ6 …
+- **ancient paving** ×3 (lines 56, 80, 108): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ7
+- **A plaza** ×1 (lines 56): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w233occ6
+- **plaza** ×18 (lines 56, 58, 60, 68, 76, 80, 92, 100, 108, 110, 158, 164, 172, 178, 196, 310, 334, 426): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11686occ6 …
+- **The fracture** ×1 (lines 58): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ22
+- **sedimentary rock** ×1 (lines 58): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19872
+- **the pulse** ×11 (lines 62, 164, 184, 280, 326, 332, 346, 420, 422, 450) [variant of The pulse]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ58, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ176, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ200, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ264, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ325, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ335 …
+- **No one** ×4 (lines 68, 158, 190, 348): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1865, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1865occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1865occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1865occ4
+- **the ancient plaza** ×3 (lines 68, 76, 310): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ65, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ75, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ310
+- **ancient plaza** ×3 (lines 68, 76, 310): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ10
+- **fallen stones** ×3 (lines 68, 100, 174) [variant of Fallen stones]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1374occ4
+- **III. The First Attack** ×1 (lines 74): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14649
+- **dawn** ×3 (lines 76, 160, 266): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1674, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1674occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1674occ3
+- **hands** ×8 (lines 76, 102, 128, 148, 160, 252, 372, 400): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w570occ6 …
+- **days** ×16 (lines 78, 162, 172, 178, 224, 238, 292, 294, 304, 314, 328, 344, 360, 384, 402): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2003occ6 …
+- **sulfur air** ×1 (lines 78): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w14277occ2
+- **the wind** ×2 (lines 78, 296): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ80, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ284
+- **glassy stones** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10918
+- **windbreaks** ×2 (lines 80, 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19875, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19875occ2
+- **perimeter** ×2 (lines 80, 176): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3536, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3536occ2
+- **twisted swamp** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4034
+- **swamp** ×15 (lines 80, 96, 108, 158, 198, 202, 242, 306, 312, 354, 360, 372, 380, 424, 440): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ7 …
+- **knee-deep water** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11621
+- **rust** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11415
+- **trees** ×5 (lines 80, 162, 202, 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1714occ5
+- **roots** ×5 (lines 80, 198, 226, 258, 264): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ7
+- **walked** ×6 (lines 80, 162, 176, 224, 280, 332): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w886occ6
+- **moisture** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3950
+- **wet cloth** ×1 (lines 80): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1152
+- **Kael** ×10 (lines 82, 90, 122, 136, 156, 166, 178, 200, 434, 458) [capitalised mid-sentence, also a Codex name: character Kael]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8998occ6 …
+- **Movement** ×1 (lines 96): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1370
+- **the swamp** ×11 (lines 96, 158, 242, 306, 312, 354, 372, 380, 424, 440, 454): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ104, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ166, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ237, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ307, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ317, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ360 …
+- **Something** ×3 (lines 96, 306, 462) [variant of something]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w392, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w392occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w392occ3
+- **Three figures** ×1 (lines 100): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w142
+- **Pelagor** ×1 (lines 100): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w480
+- **Earth’s crucible** ×1 (lines 100): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w116
+- **docile creatures** ×1 (lines 102): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7785
+- **creatures** ×2 (lines 102, 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1436, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1436occ2
+- **The Keepers** ×6 (lines 102, 204, 232, 316, 342, 400) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ32, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ58, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ67, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ88, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ94, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ104
+- **northern continent** ×1 (lines 102): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w958occ3
+- **swamp tree** ×1 (lines 104): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ3
+- **sound** ×9 (lines 104, 132, 138, 146, 148, 166, 296, 450, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w567occ6 …
+- **the broken spire** ×3 (lines 108, 332, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ115, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ333, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ478
+- **broken spire** ×4 (lines 108, 332, 424, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ8, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ12, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ14, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ15
+- **the giants** ×12 (lines 108, 132, 148, 176, 300, 302, 364, 368, 440, 450): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ116, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ144, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ157, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ192, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ289, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ294 …
+- **giants** ×33 (lines 108, 118, 132, 148, 152, 158, 176, 226, 242, 284, 290, 292, 296, 300, 302, 326, 344, 354, 364, 368, 372, 380, 388, 418, 422, 440, 450, 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1126occ6 …
+- **the giant** ×6 (lines 114, 240, 244, 254, 258, 264): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ123, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ233, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ240, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ246, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ250, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ254
+- **giant** ×15 (lines 114, 116, 238, 240, 242, 244, 254, 258, 264, 354, 364, 370, 380, 408, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ6 …
+- **arm** ×4 (lines 118, 124, 240, 284): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4872, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4872occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4872occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4872occ4
+- **a gap in the needle’s base** ×1 (lines 122): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ36
+- **a fissure where the ancient structure met the ground** ×1 (lines 122): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ37
+- **ancient structure** ×2 (lines 122, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ8, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ13
+- **a Nephoretti** ×4 (lines 122, 282, 286, 300): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ38, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ94, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ96, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ100
+- **rough crystal** ×1 (lines 124): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1334occ3
+- **walls** ×5 (lines 128, 152, 160, 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1114occ5
+- **footsteps** ×3 (lines 132, 148, 152): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2061, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2061occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2061occ3
+- **massive fingers** ×1 (lines 132): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w420occ3
+- **a sound like grinding stones** ×1 (lines 132): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ41
+- **weakening** ×2 (lines 136, 186): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18211, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18211occ2
+- **A drip** ×1 (lines 138): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w233occ10
+- **a new kind of fear** ×1 (lines 140): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ43
+- **////////** ×1 (lines 143): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#p4439
+- **IV. The First Harmony** ×1 (lines 144): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16153
+- **wall** ×8 (lines 148, 160, 164, 174, 176, 310, 346, 434): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1709occ6 …
+- **a memory** ×1 (lines 148): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ45
+- **a hesitation** ×1 (lines 152): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ46
+- **a shift** ×1 (lines 152): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ47
+- **strengthening** ×2 (lines 152, 188): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10898, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10898occ2
+- **a breath** ×1 (lines 152): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ48
+- **fading** ×3 (lines 152, 158, 188): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1650, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1650occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1650occ3
+- **a whisper** ×1 (lines 156): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ49
+- **Fallen stones** ×1 (lines 160) [variant of fallen stones]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19888
+- **rough walls** ×1 (lines 160): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1334occ4
+- **broken paving** ×1 (lines 160): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2530occ9
+- **the needle’s base** ×2 (lines 160, 310): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ169, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ315
+- **stronger geomantic sense** ×1 (lines 160): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3471
+- **pressing vrill** ×1 (lines 160): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2022
+- **cracks** ×3 (lines 160, 302, 384): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w629, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w629occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w629occ3
+- **blocks** ×1 (lines 160): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2470
+- **fused** ×2 (lines 160, 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842occ3
+- **hidden** ×1 (lines 162): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2715
+- **roots of the walking trees** ×1 (lines 162): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ2
+- **needle’s pulse** ×2 (lines 162, 426): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ30, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ59
+- **beacon** ×2 (lines 162, 312): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10707, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10707occ2
+- **a hundred Nephoretti** ×1 (lines 164): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ52
+- **a proper barrier** ×1 (lines 164): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ53
+- **the light** ×3 (lines 166, 340, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ180, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ341, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ479
+- **V. The Safe Perimeter** ×1 (lines 170): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16933
+- **a scattering of fallen stones** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ55
+- **a settlement** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ56
+- **settlement** ×5 (lines 174, 342, 432, 450, 460): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10750occ5
+- **The wall** ×2 (lines 174, 346): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ53, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ96
+- **fused stone** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4842occ2
+- **vrill-charged crystal** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ9
+- **needle’s outer fractures** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3481occ32
+- **fractures** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4814
+- **Shelters** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19892
+- **first week** ×4 (lines 174, 228, 368, 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w70occ8, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w70occ11, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w70occ15, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w70occ16
+- **proper structures** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w273occ3
+- **sloping roofs** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w15993
+- **interior spaces** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2062
+- **woven reeds** ×1 (lines 174): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1812occ4
+- **steadier** ×3 (lines 176, 306, 346): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9051, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9051occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9051occ3
+- **a line of moss-covered stones** ×1 (lines 178): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ58
+- **boundary** ×3 (lines 178, 440, 450): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1047, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1047occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1047occ3
+- **the plaza’s original extent** ×1 (lines 178): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ195
+- **the lowlands** ×5 (lines 178, 290, 302, 328, 384): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ196, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ274, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ296, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ327, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ398
+- **north** ×5 (lines 180, 280, 296, 300): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6226occ5
+- **voices** ×5 (lines 188, 296, 346, 460, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2284, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2284occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2284occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2284occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2284occ5
+- **steadying** ×1 (lines 188): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11806
+- **heartbeats** ×1 (lines 188): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1266
+- **VI. The Outer Structures** ×1 (lines 194): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16936
+- **beyond the immediate plaza** ×1 (lines 196): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w378occ2
+- **The ground** ×1 (lines 198) [variant of the ground]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ57
+- **Fallen columns** ×1 (lines 200): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19888occ2
+- **black water** ×1 (lines 200): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2923occ3
+- **a ring of low buildings** ×1 (lines 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ66
+- **workshops or dwellings** ×1 (lines 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18311
+- **stone roofs** ×1 (lines 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ11
+- **sediment** ×1 (lines 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2091
+- **roots of swamp trees** ×1 (lines 202): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7780occ4
+- **a carving** ×1 (lines 204): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ67
+- **The void needles** ×1 (lines 206): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ59
+- **season** ×5 (lines 208, 346, 354, 416, 432): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5057, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5057occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5057occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5057occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5057occ5
+- **The needle** ×3 (lines 208, 234, 280) [variant of the needle]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ61, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ68, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ80
+- **the heart** ×1 (lines 208): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ214
+- **scouts** ×3 (lines 210, 346, 354): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5631, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5631occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5631occ3
+- **Renn** ×16 (lines 210, 276, 286, 288, 300, 314, 356, 358, 366, 380, 388, 394, 434, 436, 446, 452) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19896occ6 …
+- **Groups of three** ×1 (lines 212): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8474
+- **safe paths** ×1 (lines 212): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2408occ4
+- **VII. The Delta Group** ×1 (lines 216): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16941
+- **tidal channels** ×1 (lines 218): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w231
+- **mangrove forests** ×1 (lines 218): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19899
+- **the delta** ×6 (lines 220, 224, 242, 252, 328, 344): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ217, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ223, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ239, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ244, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ328, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ345
+- **dry ground** ×1 (lines 222): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2001
+- **the needle’s pulse** ×3 (lines 224, 360, 386) [variant of The needle’s pulse]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ222, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ364, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ400
+- **a massive mangrove** ×1 (lines 226): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ73
+- **a stone foundation** ×1 (lines 226): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ74
+- **a woman** ×4 (lines 226, 310, 362, 412): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ75, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ105, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ123, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ145
+- **The needle’s pulse** ×1 (lines 230) [variant of the needle’s pulse]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ65
+- **a giant** ×4 (lines 238, 370, 408, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ80, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ128, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ141, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ153
+- **The sentry** ×1 (lines 240): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ69
+- **The water** ×1 (lines 250): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ73
+- **the vrill current** ×1 (lines 252): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ243
+- **The mangrove** ×1 (lines 254) [variant of the mangrove]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ75
+- **The branch** ×1 (lines 258): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ76
+- **the mangrove** ×1 (lines 264) [variant of The mangrove]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ253
+- **the sentry’s body** ×1 (lines 266): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ256
+- **VIII. The Fire Mountain Group** ×1 (lines 272): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16952
+- **volcanic vents** ×2 (lines 274, 292): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ7
+- **obsidian cliffs** ×1 (lines 274): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4603
+- **the scorched earth** ×1 (lines 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ261
+- **The crater** ×1 (lines 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10occ79
+- **shattered crystal** ×1 (lines 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w307occ2
+- **the sky** ×3 (lines 278, 332, 364): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ262, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ334, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ371
+- **iron** ×1 (lines 278): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3390
+- **a cave system** ×2 (lines 282, 362): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ93, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ122
+- **cave** ×5 (lines 282, 362, 364, 408, 416): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4922, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4922occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4922occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4922occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4922occ5
+- **volcanic rock** ×2 (lines 282, 362): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ9
+- **torn cloth** ×1 (lines 284): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6653occ2
+- **clawed stone** ×1 (lines 286): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7172occ2
+- **shattered crystals** ×1 (lines 286): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w307occ3
+- **vrill-ash** ×1 (lines 286): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w92occ18
+- **journey** ×5 (lines 290, 300, 326, 360, 418): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2275, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2275occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2275occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2275occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2275occ5
+- **terrain** ×4 (lines 290, 304, 360, 418): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3128occ4
+- **caves** ×8 (lines 292, 294, 296, 300, 354, 368, 382, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w548occ6 …
+- **singing** ×2 (lines 294, 450): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2588, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2588occ2
+- **the volcanic glare** ×1 (lines 300): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ293
+- **the horizon** ×1 (lines 304): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ305
+- **its upper reaches** ×1 (lines 306): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w265occ19
+- **the haze** ×1 (lines 306): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ308
+- **lights** ×3 (lines 306, 364, 426): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3781, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3781occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3781occ3
+- **the shelters** ×2 (lines 310, 346): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ312, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ353
+- **dark hair** ×1 (lines 310): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1698occ2
+- **steady eyes** ×2 (lines 310, 362): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w348occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w348occ5
+- **IX. The Thread** ×1 (lines 322): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16958
+- **weeks** ×3 (lines 324, 374, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6274, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6274occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w6274occ3
+- **a scout** ×1 (lines 324): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w27occ108
+- **rafts** ×1 (lines 326): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19908
+- **mangrove wood** ×1 (lines 326): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19899occ5
+- **trunks** ×2 (lines 326, 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16980, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16980occ2
+- **vines** ×1 (lines 326): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11574
+- **mile** ×2 (lines 326, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10507, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10507occ2
+- **patient** ×4 (lines 332, 380, 454, 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w145, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w145occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w145occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w145occ4
+- **home** ×5 (lines 338, 340, 386, 420, 438): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2709, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2709occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2709occ3, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2709occ4, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2709occ5
+- **dangers** ×1 (lines 344): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w17276
+- **smaller giants** ×1 (lines 344): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1430occ3
+- **western reaches** ×1 (lines 344): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w13877
+- **tools** ×2 (lines 354, 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2862, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2862occ2
+- **stone axes** ×1 (lines 354): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ18
+- **battering rams** ×1 (lines 354): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w9219
+- **shadows** ×2 (lines 358, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2068, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2068occ2
+- **crystal shards** ×1 (lines 358): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1113occ12
+- **pulse‑anchors** ×1 (lines 358): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1838occ36
+- **the lights** ×1 (lines 364): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ370
+- **stone trees** ×1 (lines 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ19
+- **volcanic soil** ×1 (lines 370): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ10
+- **stone axe** ×1 (lines 372): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w340occ20
+- **volcanic glass** ×1 (lines 372): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1511occ11
+- **grove giants** ×4 (lines 388, 440, 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ5, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ6, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ7, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ9
+- **iron-rich cliffs** ×1 (lines 400): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3390occ2
+- **waves** ×2 (lines 400, 416): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1350, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1350occ2
+- **driftwood** ×1 (lines 408): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19916
+- **sweet, smoky scent** ×1 (lines 408): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11346
+- **the fire** ×1 (lines 408): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w20occ418
+- **bioluminescence** ×2 (lines 410, 434): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1655, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1655occ2
+- **silver‑grey skin** ×1 (lines 412): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w7438
+- **name** ×1 (lines 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w969
+- **Ione** ×3 (lines 414, 416, 436) [capitalised mid-sentence]: the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19918, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19918occ2, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w19918occ3
+- **cold** ×1 (lines 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2268
+- **tidal pools** ×1 (lines 414): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w231occ2
+- **winter storms** ×1 (lines 416): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5333
+- **storms** ×2 (lines 416, 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5761, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5761occ2
+- **coast** ×2 (lines 420, 436): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1667, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1667occ2
+- **beaches** ×1 (lines 422): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2072
+- **sunset** ×1 (lines 424): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1654
+- **evening work‑song** ×1 (lines 426): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2889occ2
+- **XII. Convergence** ×1 (lines 430): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w16977
+- **eastern trail** ×1 (lines 434): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w8015occ4
+- **highlands group** ×1 (lines 436): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5429occ5
+- **southern coast** ×1 (lines 436): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3499occ9
+- **darkening landscape** ×1 (lines 440): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w5733
+- **ancient stones** ×1 (lines 440): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w821occ12
+- **big ones** ×2 (lines 440, 444): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12083, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12083occ2
+- **war of territories** ×1 (lines 442): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4695
+- **giant clan** ×1 (lines 442): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w10581occ16
+- **way of life** ×1 (lines 442): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1104occ13
+- **grove ones** ×1 (lines 444): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w18738occ8
+- **herd** ×2 (lines 444, 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11713, the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w11713occ2
+- **cliff ones** ×1 (lines 444): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w624occ2
+- **unified** ×1 (lines 444): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w870
+- **work‑songs** ×1 (lines 450): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w371occ8
+- **kill** ×1 (lines 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3884
+- **strategy** ×1 (lines 452): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w3504
+- **swamp ones** ×1 (lines 454): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w12831occ17
+- **evening air** ×1 (lines 460): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2889occ3
+- **damaged core** ×1 (lines 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w4366occ8
+- **harmony** ×1 (lines 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w720
+- **create** ×1 (lines 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w708
+- **destroy** ×1 (lines 462): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w2835
+- **chapter 103-the second song resonance of a broken needle** ×1 (lines 466): the_discordant_pulse_south/the_second_song_resonance_of_a_broken_needle#w1092occ2
+
+## Not found in the cited line (kept for review)
+
+- L12: the southern void needle
+- L26: thought-seeds
+- L26: consciousness-patterns
+- L26: vrill-sense
+- L32: the second thousand
+- L36: 
+- L40: the Aeon Keepers
+- L48: the void needle
+- L50: the Aeon Keepers
+- L52: the Aeon Keepers
+- L58: the Veil
+- L60: memory-seeds
+- L66: broken needle
+- L70: broken needle
+- L86: pulse
+- L88: needle
+- L92: Aeon Keepers
+- L94: eastern edge of the plaza
+- L96: mist
+- L98: Three figures
+- L98: fallen stones
+- L98: plaza
+- L102: northern variants
+- L106: eastern edge of the plaza
+- L114: needle
+- L120: giants
+- L124: an injured arm
+- L124: a chest
+- L126: a space
+- L126: a chamber
+- L126: a pulse
+- L126: a rhythm
+- L126: the spire
+- L126: veins of crystal
+- L126: dark and dead
+- L126: flickering with pale light
+- L126: a floor
+- L126: smooth
+- L126: hands older than memory
+- L126: air
+- L126: hummed
+- L128: heads
+- L130: giants
+- L132: a massive finger
+- L132: an opening
+- L134: a whisper
+- L136: a hand
+- L136: a crystal vein
+- L136: a surface
+- L136: a pulse
+- L136: a rhythm
+- L136: a beat
+- L138: a rhythm
+- L142: 
+- L146: a sound
+- L148: a note
+- L148: a throat
+- L150: a pulse
+- L152: a rhythm
+- L152: a beat
+- L152: a pause
+- L152: a light
+- L152: a fading
+- L154: a pulse
+- L156: a hand
+- L156: a crystal vein
+- L156: a voice
+- L164: a wall
+- L164: a low wall
+- L164: a rampart
+- L164: fused stone
+- L164: vrill-charged crystal
+- L164: fractures
+- L164: needle’s outer fractures
+- L166: a hand
+- L166: a crystal vein
+- L166: a light
+- L166: twilight
+- L168: 
+- L174: a wall
+- L174: a rampart
+- L174: a spire’s base
+- L176: a perimeter
+- L176: a hand
+- L176: a wall’s surface
+- L176: a vibration
+- L176: a pulse
+- L178: an eastern boundary
+- L180: a line of moss-covered stones
+- L180: an eastern boundary
+- L180: the plaza’s original extent
+- L182: a line of moss-covered stones
+- L182: an eastern boundary
+- L182: the plaza’s original extent
+- L184: a pulse
+- L186: a pulse
+- L188: a hand
+- L188: a surface
+- L188: a pulse
+- L188: a light
+- L190: a song
+- L190: wordless
+- L190: work
+- L190: shaping stone
+- L190: weaving reeds
+- L190: standing watch
+- L192: 
+- L200: the tower
+- L200: the courtyard
+- L206: the Aeon Keepers’ memory-seeds
+- L214: 
+- L228: the giants
+- L236: the needle
+- L242: the water
+- L246: the mangrove
+- L248: the vrill
+- L256: the branch
+- L260: the giant
+- L262: the mangrove
+- L268: the sentry’s body
+- L270: 
+- L278: the thought-seed
+- L296: stony faces
+- L298: the wind
+- L302: the terrain
+- L306: the needle
+- L306: the needle’s base
+- L308: the wall
+- L308: shelters
+- L308: the Nephoretti
+- L312: the needle
+- L312: the pulse
+- L314: the needle
+- L318: the pulse
+- L320: 
+- L326: the delta
+- L326: the lowlands
+- L326: the delta
+- L326: firmer ground
+- L328: the pulse
+- L330: the pulse
+- L334: the needle
+- L334: the light
+- L334: the needle’s broken core
+- L336: the needle
+- L336: the pulse
+- L340: the needle’s broken core
+- L342: the pulse
+- L348: the pulse
+- L362: the needle’s pulse
+- L362: the vrill
+- L366: the needle’s pulse
+- L366: vrill
+- L370: the grove of stone trees
+- L374: the needle’s pulse
+- L374: vrill
+- L376: the needle’s pulse
+- L376: vrill
+- L380: the needle’s pulse
+- L380: vrill
+- L382: the needle’s pulse
+- L382: vrill
+- L384: the needle’s pulse
+- L386: vrill
+- L388: the needle’s pulse
+- L390: the needle’s pulse
+- L390: vrill
+- L394: the needle’s pulse
+- L396: the needle’s pulse
+- L400: the needle’s pulse
+- L404: the needle’s pulse
+- L406: the needle’s pulse
+- L414: silver‑grey skin
+- L414: eyes
+- L414: landings
+- L416: journey
+- L416: needle
+- L416: terrain
+- L416: giants
+- L420: journey
+- L444: pulse
+- L448: needle
+- L448: pulse
+- L448: settlement
+- L448: evening air
+- L450: evening air
+- L454: Renn
+- L454: grove ones
+- L456: Teryn
+- L456: highlands
+- L456: Nessa’s group
+- L460: Teryn
+- L464: broken needle

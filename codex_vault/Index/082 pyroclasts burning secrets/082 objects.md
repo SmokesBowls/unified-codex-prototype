@@ -1,0 +1,258 @@
+---
+chapter_number: '082'
+chapter: legends_and_gods/pyroclasts_burning_secrets
+index_kind: objects
+source: book_15_legends_and_gods/082_pyroclasts_burning_secrets.md
+source_sha256: 83d29b73a96e064dea8733139fa67336a7862d9f3fd2e08a6a0fa8ed707785ed
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · legends_and_gods/pyroclasts_burning_secrets
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Pyroclast** ×12 (lines 4, 6, 12, 40, 102, 136, 142, 177, 249, 259, 281, 315) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w15266, legends_and_gods/pyroclasts_burning_secrets#w15266occ2, legends_and_gods/pyroclasts_burning_secrets#w15266occ3, legends_and_gods/pyroclasts_burning_secrets#w15266occ4, legends_and_gods/pyroclasts_burning_secrets#w15266occ5, legends_and_gods/pyroclasts_burning_secrets#w15266occ6 …
+- **air** ×4 (lines 6, 38, 102, 152): legends_and_gods/pyroclasts_burning_secrets#w1245, legends_and_gods/pyroclasts_burning_secrets#w1245occ2, legends_and_gods/pyroclasts_burning_secrets#w1245occ3, legends_and_gods/pyroclasts_burning_secrets#w1245occ4
+- **Keen** ×37 (lines 6, 8, 14, 20, 26, 32, 38, 42, 46, 54, 58, 60, 70, 84, 88, 94, 96, 106, 110, 122, 128, 134, 148, 160, 166, 170, 179, 183, 195, 205, 221, 255, 269, 287, 291, 305) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w6613, legends_and_gods/pyroclasts_burning_secrets#w6613occ2, legends_and_gods/pyroclasts_burning_secrets#w6613occ3, legends_and_gods/pyroclasts_burning_secrets#w6613occ4, legends_and_gods/pyroclasts_burning_secrets#w6613occ5, legends_and_gods/pyroclasts_burning_secrets#w6613occ6 …
+- **Viên** ×49 (lines 6, 8, 16, 24, 26, 38, 42, 44, 50, 58, 60, 66, 78, 90, 94, 96, 110, 116, 122, 130, 136, 146, 150, 156, 160, 168, 170, 179, 189, 199, 203, 205, 207, 215, 221, 225, 237, 243, 247, 253, 257, 271, 275, 291, 295, 303, 311) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w5454, legends_and_gods/pyroclasts_burning_secrets#w5454occ2, legends_and_gods/pyroclasts_burning_secrets#w5454occ3, legends_and_gods/pyroclasts_burning_secrets#w5454occ4, legends_and_gods/pyroclasts_burning_secrets#w5454occ5, legends_and_gods/pyroclasts_burning_secrets#w5454occ6 …
+- **caldera** ×10 (lines 6, 18, 24, 34, 56, 74, 94, 100, 102, 279): legends_and_gods/pyroclasts_burning_secrets#w13850, legends_and_gods/pyroclasts_burning_secrets#w13850occ2, legends_and_gods/pyroclasts_burning_secrets#w13850occ3, legends_and_gods/pyroclasts_burning_secrets#w13850occ4, legends_and_gods/pyroclasts_burning_secrets#w13850occ5, legends_and_gods/pyroclasts_burning_secrets#w13850occ6 …
+- **magma rivers** ×1 (lines 6): legends_and_gods/pyroclasts_burning_secrets#w4489
+- **obsidian formations** ×1 (lines 6): legends_and_gods/pyroclasts_burning_secrets#w4603
+- **light** ×13 (lines 6, 24, 40, 114, 166, 185, 207, 227, 263, 311, 315): legends_and_gods/pyroclasts_burning_secrets#w1136, legends_and_gods/pyroclasts_burning_secrets#w1136occ2, legends_and_gods/pyroclasts_burning_secrets#w1136occ3, legends_and_gods/pyroclasts_burning_secrets#w1136occ4, legends_and_gods/pyroclasts_burning_secrets#w1136occ5, legends_and_gods/pyroclasts_burning_secrets#w1136occ7 …
+- **horizon** ×2 (lines 6, 18): legends_and_gods/pyroclasts_burning_secrets#w1613, legends_and_gods/pyroclasts_burning_secrets#w1613occ2
+- **voice** ×12 (lines 8, 36, 60, 112, 150, 183, 185, 203, 213, 229, 265, 293): legends_and_gods/pyroclasts_burning_secrets#w1472, legends_and_gods/pyroclasts_burning_secrets#w1472occ2, legends_and_gods/pyroclasts_burning_secrets#w1472occ3, legends_and_gods/pyroclasts_burning_secrets#w1472occ4, legends_and_gods/pyroclasts_burning_secrets#w1472occ5, legends_and_gods/pyroclasts_burning_secrets#w1472occ6 …
+- **temporal patterns** ×7 (lines 10, 110, 118, 156, 189, 241, 271): legends_and_gods/pyroclasts_burning_secrets#w133, legends_and_gods/pyroclasts_burning_secrets#w133occ4, legends_and_gods/pyroclasts_burning_secrets#w133occ5, legends_and_gods/pyroclasts_burning_secrets#w133occ9, legends_and_gods/pyroclasts_burning_secrets#w133occ14, legends_and_gods/pyroclasts_burning_secrets#w133occ16 …
+- **patterns** ×12 (lines 10, 28, 110, 118, 144, 156, 181, 189, 207, 241, 271): legends_and_gods/pyroclasts_burning_secrets#w97, legends_and_gods/pyroclasts_burning_secrets#w97occ2, legends_and_gods/pyroclasts_burning_secrets#w97occ3, legends_and_gods/pyroclasts_burning_secrets#w97occ4, legends_and_gods/pyroclasts_burning_secrets#w97occ5, legends_and_gods/pyroclasts_burning_secrets#w97occ6 …
+- **skin** ×12 (lines 10, 40, 118, 156, 189, 207, 225, 227, 241, 271, 311): legends_and_gods/pyroclasts_burning_secrets#w1045, legends_and_gods/pyroclasts_burning_secrets#w1045occ2, legends_and_gods/pyroclasts_burning_secrets#w1045occ3, legends_and_gods/pyroclasts_burning_secrets#w1045occ4, legends_and_gods/pyroclasts_burning_secrets#w1045occ5, legends_and_gods/pyroclasts_burning_secrets#w1045occ6 …
+- **Seed Jump** ×8 (lines 10, 78, 88, 269, 271, 285, 303, 309) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w12255, legends_and_gods/pyroclasts_burning_secrets#w12255occ2, legends_and_gods/pyroclasts_burning_secrets#w12255occ3, legends_and_gods/pyroclasts_burning_secrets#w12255occ4, legends_and_gods/pyroclasts_burning_secrets#w12255occ5, legends_and_gods/pyroclasts_burning_secrets#w12255occ6 …
+- **crystalline formation** ×1 (lines 12): legends_and_gods/pyroclasts_burning_secrets#w36occ2
+- **spiritual form** ×3 (lines 14, 179, 195): legends_and_gods/pyroclasts_burning_secrets#w10617, legends_and_gods/pyroclasts_burning_secrets#w10617occ10, legends_and_gods/pyroclasts_burning_secrets#w10617occ12
+- **Resonant Prism** ×6 (lines 16, 42, 44, 189, 193, 269) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w11796, legends_and_gods/pyroclasts_burning_secrets#w11796occ2, legends_and_gods/pyroclasts_burning_secrets#w11796occ3, legends_and_gods/pyroclasts_burning_secrets#w11796occ4, legends_and_gods/pyroclasts_burning_secrets#w11796occ5, legends_and_gods/pyroclasts_burning_secrets#w11796occ6
+- **Observer** ×28 (lines 16, 18, 48, 52, 66, 72, 102, 104, 108, 114, 126, 136, 138, 142, 172, 179, 183, 189, 201, 219, 223, 231, 233, 249, 265, 267, 277) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w5872, legends_and_gods/pyroclasts_burning_secrets#w5872occ2, legends_and_gods/pyroclasts_burning_secrets#w5872occ3, legends_and_gods/pyroclasts_burning_secrets#w5872occ4, legends_and_gods/pyroclasts_burning_secrets#w5872occ5, legends_and_gods/pyroclasts_burning_secrets#w5872occ6 …
+- **planetary systems** ×3 (lines 16, 142, 249): legends_and_gods/pyroclasts_burning_secrets#w103, legends_and_gods/pyroclasts_burning_secrets#w103occ3, legends_and_gods/pyroclasts_burning_secrets#w103occ4
+- **Void Spire** ×9 (lines 18, 42, 70, 76, 114, 235, 251, 257, 261) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w5570, legends_and_gods/pyroclasts_burning_secrets#w5570occ2, legends_and_gods/pyroclasts_burning_secrets#w5570occ5, legends_and_gods/pyroclasts_burning_secrets#w5570occ7, legends_and_gods/pyroclasts_burning_secrets#w5570occ8, legends_and_gods/pyroclasts_burning_secrets#w5570occ10 …
+- **Spire** ×10 (lines 18, 42, 70, 72, 76, 114, 235, 251, 257, 261) [capitalised mid-sentence, variant of spire]: legends_and_gods/pyroclasts_burning_secrets#w11128, legends_and_gods/pyroclasts_burning_secrets#w11128occ2, legends_and_gods/pyroclasts_burning_secrets#w11128occ3, legends_and_gods/pyroclasts_burning_secrets#w11128occ4, legends_and_gods/pyroclasts_burning_secrets#w11128occ5, legends_and_gods/pyroclasts_burning_secrets#w11128occ6 …
+- **central caldera** ×3 (lines 18, 56, 74): legends_and_gods/pyroclasts_burning_secrets#w2636, legends_and_gods/pyroclasts_burning_secrets#w2636occ2, legends_and_gods/pyroclasts_burning_secrets#w2636occ3
+- **applicators** ×4 (lines 20, 40, 54, 189): legends_and_gods/pyroclasts_burning_secrets#w16027, legends_and_gods/pyroclasts_burning_secrets#w16027occ2, legends_and_gods/pyroclasts_burning_secrets#w16027occ3, legends_and_gods/pyroclasts_burning_secrets#w16027occ4
+- **geyser** ×1 (lines 22): legends_and_gods/pyroclasts_burning_secrets#w17913
+- **magma** ×3 (lines 22, 38, 74): legends_and_gods/pyroclasts_burning_secrets#w4489occ2, legends_and_gods/pyroclasts_burning_secrets#w4489occ3, legends_and_gods/pyroclasts_burning_secrets#w4489occ4
+- **fissure** ×1 (lines 22): legends_and_gods/pyroclasts_burning_secrets#w11114
+- **molten rock** ×2 (lines 22, 140): legends_and_gods/pyroclasts_burning_secrets#w1681, legends_and_gods/pyroclasts_burning_secrets#w1681occ3
+- **ash-filled sky** ×2 (lines 22, 140): legends_and_gods/pyroclasts_burning_secrets#w447occ2, legends_and_gods/pyroclasts_burning_secrets#w447occ3
+- **refraction of light** ×1 (lines 24): legends_and_gods/pyroclasts_burning_secrets#w16534
+- **rock formation** ×1 (lines 24): legends_and_gods/pyroclasts_burning_secrets#w632occ2
+- **path** ×14 (lines 24, 34, 56, 80, 92, 102, 112, 114, 201, 235, 245, 263, 287): legends_and_gods/pyroclasts_burning_secrets#w5188, legends_and_gods/pyroclasts_burning_secrets#w5188occ2, legends_and_gods/pyroclasts_burning_secrets#w5188occ3, legends_and_gods/pyroclasts_burning_secrets#w5188occ4, legends_and_gods/pyroclasts_burning_secrets#w5188occ5, legends_and_gods/pyroclasts_burning_secrets#w5188occ6 …
+- **structure** ×8 (lines 24, 74, 78, 118, 152, 181, 185, 233): legends_and_gods/pyroclasts_burning_secrets#w1594, legends_and_gods/pyroclasts_burning_secrets#w1594occ2, legends_and_gods/pyroclasts_burning_secrets#w1594occ3, legends_and_gods/pyroclasts_burning_secrets#w1594occ4, legends_and_gods/pyroclasts_burning_secrets#w1594occ5, legends_and_gods/pyroclasts_burning_secrets#w1594occ6 …
+- **fingers** ×2 (lines 28, 84): legends_and_gods/pyroclasts_burning_secrets#w1757, legends_and_gods/pyroclasts_burning_secrets#w1757occ2
+- **volcanic glass** ×1 (lines 28): legends_and_gods/pyroclasts_burning_secrets#w1511
+- **volcanic activity** ×1 (lines 32): legends_and_gods/pyroclasts_burning_secrets#w1511occ2
+- **narrow path** ×1 (lines 34): legends_and_gods/pyroclasts_burning_secrets#w7153
+- **sulfurous vents** ×1 (lines 34): legends_and_gods/pyroclasts_burning_secrets#w18804
+- **figure** ×5 (lines 34, 36, 40, 205, 207): legends_and_gods/pyroclasts_burning_secrets#w6896, legends_and_gods/pyroclasts_burning_secrets#w6896occ2, legends_and_gods/pyroclasts_burning_secrets#w6896occ3, legends_and_gods/pyroclasts_burning_secrets#w6896occ4, legends_and_gods/pyroclasts_burning_secrets#w6896occ5
+- **armor** ×1 (lines 34): legends_and_gods/pyroclasts_burning_secrets#w7457
+- **heat** ×6 (lines 34, 76, 92, 102, 114, 142): legends_and_gods/pyroclasts_burning_secrets#w536, legends_and_gods/pyroclasts_burning_secrets#w536occ2, legends_and_gods/pyroclasts_burning_secrets#w536occ3, legends_and_gods/pyroclasts_burning_secrets#w536occ4, legends_and_gods/pyroclasts_burning_secrets#w536occ5, legends_and_gods/pyroclasts_burning_secrets#w536occ6
+- **gauntlets** ×4 (lines 34, 76, 142, 247): legends_and_gods/pyroclasts_burning_secrets#w9286, legends_and_gods/pyroclasts_burning_secrets#w9286occ2, legends_and_gods/pyroclasts_burning_secrets#w9286occ3, legends_and_gods/pyroclasts_burning_secrets#w9286occ4
+- **Visitors** ×1 (lines 36): legends_and_gods/pyroclasts_burning_secrets#w18805
+- **invaders** ×1 (lines 36): legends_and_gods/pyroclasts_burning_secrets#w3562
+- **projectiles** ×2 (lines 38): legends_and_gods/pyroclasts_burning_secrets#w9576, legends_and_gods/pyroclasts_burning_secrets#w9576occ2
+- **Rhazorn** ×30 (lines 40, 44, 48, 52, 56, 58, 64, 68, 76, 84, 86, 92, 102, 104, 108, 112, 114, 120, 130, 132, 138, 142, 144, 154, 158, 203, 209, 219, 281, 299) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w18808, legends_and_gods/pyroclasts_burning_secrets#w18808occ2, legends_and_gods/pyroclasts_burning_secrets#w18808occ3, legends_and_gods/pyroclasts_burning_secrets#w18808occ4, legends_and_gods/pyroclasts_burning_secrets#w18808occ5, legends_and_gods/pyroclasts_burning_secrets#w18808occ6 …
+- **temporal energy** ×4 (lines 42, 164, 168, 199): legends_and_gods/pyroclasts_burning_secrets#w133occ2, legends_and_gods/pyroclasts_burning_secrets#w133occ10, legends_and_gods/pyroclasts_burning_secrets#w133occ11, legends_and_gods/pyroclasts_burning_secrets#w133occ15
+- **Temporal Guardian** ×1 (lines 42) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w6535
+- **Earth** ×5 (lines 42, 48, 253, 291) [capitalised mid-sentence, also a Codex name: location Earth]: legends_and_gods/pyroclasts_burning_secrets#w116, legends_and_gods/pyroclasts_burning_secrets#w116occ2, legends_and_gods/pyroclasts_burning_secrets#w116occ3, legends_and_gods/pyroclasts_burning_secrets#w116occ4, legends_and_gods/pyroclasts_burning_secrets#w116occ5
+- **Moon Kingdom** ×1 (lines 42) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w16116
+- **Xytheria** ×5 (lines 42, 88, 189, 263, 283) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w15268, legends_and_gods/pyroclasts_burning_secrets#w15268occ2, legends_and_gods/pyroclasts_burning_secrets#w15268occ3, legends_and_gods/pyroclasts_burning_secrets#w15268occ4, legends_and_gods/pyroclasts_burning_secrets#w15268occ5
+- **network** ×12 (lines 44, 52, 122, 187, 189, 213, 223, 261, 267, 285, 289, 293): legends_and_gods/pyroclasts_burning_secrets#w2800, legends_and_gods/pyroclasts_burning_secrets#w2800occ2, legends_and_gods/pyroclasts_burning_secrets#w2800occ4, legends_and_gods/pyroclasts_burning_secrets#w2800occ5, legends_and_gods/pyroclasts_burning_secrets#w2800occ6, legends_and_gods/pyroclasts_burning_secrets#w2800occ7 …
+- **Observers** ×3 (lines 46, 189, 213) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w7290, legends_and_gods/pyroclasts_burning_secrets#w7290occ2, legends_and_gods/pyroclasts_burning_secrets#w7290occ3
+- **Void Spires** ×1 (lines 46) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w5570occ3
+- **The Observer** ×7 (lines 52, 66, 104, 108, 126, 223, 231): legends_and_gods/pyroclasts_burning_secrets#w10occ9, legends_and_gods/pyroclasts_burning_secrets#w10occ13, legends_and_gods/pyroclasts_burning_secrets#w10occ17, legends_and_gods/pyroclasts_burning_secrets#w10occ18, legends_and_gods/pyroclasts_burning_secrets#w10occ24, legends_and_gods/pyroclasts_burning_secrets#w10occ42 …
+- **Aetheric Coil** ×26 (lines 52, 76, 104, 112, 122, 136, 154, 170, 174, 211, 217, 219, 221, 223, 227, 229, 235, 241, 245, 251, 261, 265, 273, 283, 289, 293) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w15314, legends_and_gods/pyroclasts_burning_secrets#w15314occ2, legends_and_gods/pyroclasts_burning_secrets#w15314occ3, legends_and_gods/pyroclasts_burning_secrets#w15314occ4, legends_and_gods/pyroclasts_burning_secrets#w15314occ5, legends_and_gods/pyroclasts_burning_secrets#w15314occ6 …
+- **Void Needle** ×3 (lines 54, 74, 189) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w5570occ4, legends_and_gods/pyroclasts_burning_secrets#w5570occ6, legends_and_gods/pyroclasts_burning_secrets#w5570occ9
+- **volcanic rock** ×3 (lines 58, 84, 116): legends_and_gods/pyroclasts_burning_secrets#w1511occ3, legends_and_gods/pyroclasts_burning_secrets#w1511occ5, legends_and_gods/pyroclasts_burning_secrets#w1511occ6
+- **crystalline structures** ×1 (lines 58): legends_and_gods/pyroclasts_burning_secrets#w36occ3
+- **primordial landscape** ×1 (lines 58): legends_and_gods/pyroclasts_burning_secrets#w66
+- **Nothing** ×1 (lines 62): legends_and_gods/pyroclasts_burning_secrets#w1499
+- **narrowed eyes** ×1 (lines 64): legends_and_gods/pyroclasts_burning_secrets#w7788occ2
+- **physical form** ×6 (lines 68, 104, 130, 154, 166, 179): legends_and_gods/pyroclasts_burning_secrets#w192, legends_and_gods/pyroclasts_burning_secrets#w192occ2, legends_and_gods/pyroclasts_burning_secrets#w192occ4, legends_and_gods/pyroclasts_burning_secrets#w192occ5, legends_and_gods/pyroclasts_burning_secrets#w192occ6, legends_and_gods/pyroclasts_burning_secrets#w192occ8
+- **dormant spire** ×5 (lines 68, 100, 130, 273, 289): legends_and_gods/pyroclasts_burning_secrets#w7394occ4, legends_and_gods/pyroclasts_burning_secrets#w7394occ6, legends_and_gods/pyroclasts_burning_secrets#w7394occ9, legends_and_gods/pyroclasts_burning_secrets#w7394occ15, legends_and_gods/pyroclasts_burning_secrets#w7394occ17
+- **spire** ×15 (lines 68, 78, 90, 100, 116, 118, 120, 130, 136, 140, 148, 233, 273, 279, 289) [variant of Spire]: legends_and_gods/pyroclasts_burning_secrets#w4655, legends_and_gods/pyroclasts_burning_secrets#w4655occ3, legends_and_gods/pyroclasts_burning_secrets#w4655occ4, legends_and_gods/pyroclasts_burning_secrets#w4655occ5, legends_and_gods/pyroclasts_burning_secrets#w4655occ7, legends_and_gods/pyroclasts_burning_secrets#w4655occ8 …
+- **consciousness** ×8 (lines 68, 104, 154, 170, 181, 221, 227, 309): legends_and_gods/pyroclasts_burning_secrets#w30, legends_and_gods/pyroclasts_burning_secrets#w30occ2, legends_and_gods/pyroclasts_burning_secrets#w30occ3, legends_and_gods/pyroclasts_burning_secrets#w30occ4, legends_and_gods/pyroclasts_burning_secrets#w30occ5, legends_and_gods/pyroclasts_burning_secrets#w30occ6 …
+- **spirit** ×1 (lines 68): legends_and_gods/pyroclasts_burning_secrets#w1803
+- **planetary matrix** ×1 (lines 68): legends_and_gods/pyroclasts_burning_secrets#w103occ2
+- **connection** ×17 (lines 68, 122, 138, 181, 195, 203, 205, 209, 219, 221, 223, 237, 263, 267, 285, 289, 301): legends_and_gods/pyroclasts_burning_secrets#w302, legends_and_gods/pyroclasts_burning_secrets#w302occ2, legends_and_gods/pyroclasts_burning_secrets#w302occ3, legends_and_gods/pyroclasts_burning_secrets#w302occ4, legends_and_gods/pyroclasts_burning_secrets#w302occ5, legends_and_gods/pyroclasts_burning_secrets#w302occ6 …
+- **network core** ×1 (lines 68): legends_and_gods/pyroclasts_burning_secrets#w2800occ3
+- **vast bowl** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w2181occ2
+- **blackened stone** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w6858
+- **lake** ×2 (lines 74, 140): legends_and_gods/pyroclasts_burning_secrets#w12945, legends_and_gods/pyroclasts_burning_secrets#w12945occ2
+- **perpetually churning magma** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w1826
+- **volcanic world** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w1511occ4
+- **world** ×10 (lines 74, 104, 168, 203, 221, 225, 253, 273, 285, 291): legends_and_gods/pyroclasts_burning_secrets#w510, legends_and_gods/pyroclasts_burning_secrets#w510occ2, legends_and_gods/pyroclasts_burning_secrets#w510occ3, legends_and_gods/pyroclasts_burning_secrets#w510occ4, legends_and_gods/pyroclasts_burning_secrets#w510occ5, legends_and_gods/pyroclasts_burning_secrets#w510occ6 …
+- **spire of crystal and metal** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w4655occ2
+- **surface** ×8 (lines 74, 84, 114, 116, 118, 144, 217): legends_and_gods/pyroclasts_burning_secrets#w398, legends_and_gods/pyroclasts_burning_secrets#w398occ2, legends_and_gods/pyroclasts_burning_secrets#w398occ3, legends_and_gods/pyroclasts_burning_secrets#w398occ4, legends_and_gods/pyroclasts_burning_secrets#w398occ5, legends_and_gods/pyroclasts_burning_secrets#w398occ6 …
+- **malevolent energy** ×1 (lines 74): legends_and_gods/pyroclasts_burning_secrets#w6994
+- **temporal senses** ×2 (lines 78, 146): legends_and_gods/pyroclasts_burning_secrets#w133occ3, legends_and_gods/pyroclasts_burning_secrets#w133occ8
+- **formation of crystals** ×1 (lines 84): legends_and_gods/pyroclasts_burning_secrets#w152occ3
+- **eruption cycle** ×1 (lines 90): legends_and_gods/pyroclasts_burning_secrets#w7287
+- **unprotected humans** ×1 (lines 92): legends_and_gods/pyroclasts_burning_secrets#w10146
+- **switchback path** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w14192
+- **engineered** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w4421
+- **naturally** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w2906
+- **Shield vents** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w12370
+- **cool air** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w2144
+- **survivable corridor** ×1 (lines 102): legends_and_gods/pyroclasts_burning_secrets#w5325
+- **chamber** ×14 (lines 104, 138, 152, 179, 205, 207, 227, 233, 241, 247, 261, 265, 279, 283): legends_and_gods/pyroclasts_burning_secrets#w2662, legends_and_gods/pyroclasts_burning_secrets#w2662occ2, legends_and_gods/pyroclasts_burning_secrets#w2662occ3, legends_and_gods/pyroclasts_burning_secrets#w2662occ4, legends_and_gods/pyroclasts_burning_secrets#w2662occ5, legends_and_gods/pyroclasts_burning_secrets#w2662occ6 …
+- **spire's core** ×1 (lines 104): legends_and_gods/pyroclasts_burning_secrets#w4655occ6
+- **spiritual warrior state** ×3 (lines 106, 126, 164): legends_and_gods/pyroclasts_burning_secrets#w10617occ2, legends_and_gods/pyroclasts_burning_secrets#w10617occ4, legends_and_gods/pyroclasts_burning_secrets#w10617occ7
+- **duality of state** ×1 (lines 108): legends_and_gods/pyroclasts_burning_secrets#w18814
+- **caldera floor** ×2 (lines 114, 140): legends_and_gods/pyroclasts_burning_secrets#w13850occ10, legends_and_gods/pyroclasts_burning_secrets#w13850occ11
+- **dark surface** ×2 (lines 114, 118): legends_and_gods/pyroclasts_burning_secrets#w1698occ2, legends_and_gods/pyroclasts_burning_secrets#w1698occ3
+- **geometric perfection** ×1 (lines 114): legends_and_gods/pyroclasts_burning_secrets#w1175
+- **hairline fractures** ×1 (lines 114): legends_and_gods/pyroclasts_burning_secrets#w14230
+- **trauma** ×1 (lines 114): legends_and_gods/pyroclasts_burning_secrets#w2321
+- **section** ×2 (lines 116, 146): legends_and_gods/pyroclasts_burning_secrets#w4200, legends_and_gods/pyroclasts_burning_secrets#w4200occ2
+- **crystalline material** ×1 (lines 116): legends_and_gods/pyroclasts_burning_secrets#w36occ4
+- **Guardian's touch** ×1 (lines 120): legends_and_gods/pyroclasts_burning_secrets#w9134occ2
+- **spiritual realm** ×2 (lines 128, 166): legends_and_gods/pyroclasts_burning_secrets#w10617occ5, legends_and_gods/pyroclasts_burning_secrets#w10617occ8
+- **temporal currents** ×1 (lines 128): legends_and_gods/pyroclasts_burning_secrets#w133occ6
+- **Observer's physical form** ×1 (lines 130): legends_and_gods/pyroclasts_burning_secrets#w5872occ13
+- **synchronization of abilities** ×1 (lines 132): legends_and_gods/pyroclasts_burning_secrets#w586
+- **applicator clusters** ×1 (lines 134): legends_and_gods/pyroclasts_burning_secrets#w10896occ2
+- **Moon Kingdom ruins** ×1 (lines 134): legends_and_gods/pyroclasts_burning_secrets#w16116occ2
+- **magma lake** ×1 (lines 140): legends_and_gods/pyroclasts_burning_secrets#w4489occ5
+- **massive doorway** ×1 (lines 144): legends_and_gods/pyroclasts_burning_secrets#w420occ2
+- **spire's surface** ×1 (lines 144): legends_and_gods/pyroclasts_burning_secrets#w4655occ13
+- **dark crystal** ×1 (lines 144): legends_and_gods/pyroclasts_burning_secrets#w1698occ4
+- **suspended crystalline structure** ×1 (lines 152): legends_and_gods/pyroclasts_burning_secrets#w2491
+- **complex geometric form** ×1 (lines 152): legends_and_gods/pyroclasts_burning_secrets#w1313
+- **vibration** ×1 (lines 152): legends_and_gods/pyroclasts_burning_secrets#w1473
+- **metal pool** ×1 (lines 156): legends_and_gods/pyroclasts_burning_secrets#w6899occ5
+- **crystal form** ×3 (lines 156, 211, 217): legends_and_gods/pyroclasts_burning_secrets#w1113occ4, legends_and_gods/pyroclasts_burning_secrets#w1113occ6, legends_and_gods/pyroclasts_burning_secrets#w1113occ7
+- **silvery light** ×1 (lines 166): legends_and_gods/pyroclasts_burning_secrets#w16201
+- **reality** ×2 (lines 168, 315): legends_and_gods/pyroclasts_burning_secrets#w62, legends_and_gods/pyroclasts_burning_secrets#w62occ2
+- **temporal sight** ×1 (lines 170): legends_and_gods/pyroclasts_burning_secrets#w133occ12
+- **physical crystal** ×1 (lines 170): legends_and_gods/pyroclasts_burning_secrets#w192occ7
+- **spaces between** ×2 (lines 170, 174): legends_and_gods/pyroclasts_burning_secrets#w21, legends_and_gods/pyroclasts_burning_secrets#w21occ2
+- **spiritual state** ×1 (lines 170): legends_and_gods/pyroclasts_burning_secrets#w10617occ9
+- **Aetheric Coil's physical form** ×1 (lines 179): legends_and_gods/pyroclasts_burning_secrets#w15314occ10
+- **bridge between realms** ×2 (lines 179, 221): legends_and_gods/pyroclasts_burning_secrets#w283occ3, legends_and_gods/pyroclasts_burning_secrets#w283occ4
+- **pocket dimension** ×3 (lines 181, 209, 221): legends_and_gods/pyroclasts_burning_secrets#w6139occ2, legends_and_gods/pyroclasts_burning_secrets#w6139occ3, legends_and_gods/pyroclasts_burning_secrets#w6139occ4
+- **floating** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w5223
+- **swirling patterns of energy** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w6856
+- **Aetheric Coil's consciousness** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w15314occ11
+- **complex geometric structure** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w1313occ2
+- **geometric structure** ×2 (lines 181, 185): legends_and_gods/pyroclasts_burning_secrets#w1175occ3, legends_and_gods/pyroclasts_burning_secrets#w1175occ4
+- **light and shadow** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w1136occ6
+- **brilliant glow** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w7434
+- **faint pulse** ×1 (lines 181): legends_and_gods/pyroclasts_burning_secrets#w1839occ2
+- **patterns of light** ×1 (lines 185): legends_and_gods/pyroclasts_burning_secrets#w97occ8
+- **Time-walker** ×1 (lines 187): legends_and_gods/pyroclasts_burning_secrets#w15
+- **spirit-dancer** ×1 (lines 187): legends_and_gods/pyroclasts_burning_secrets#w1803occ2
+- **ripple** ×1 (lines 191): legends_and_gods/pyroclasts_burning_secrets#w394
+- **Aetheric Coil's form** ×1 (lines 191): legends_and_gods/pyroclasts_burning_secrets#w15314occ12
+- **anchor** ×4 (lines 193, 195, 199, 203) [variant of Anchor]: legends_and_gods/pyroclasts_burning_secrets#w278, legends_and_gods/pyroclasts_burning_secrets#w278occ2, legends_and_gods/pyroclasts_burning_secrets#w278occ3, legends_and_gods/pyroclasts_burning_secrets#w278occ4
+- **conduit between worlds** ×1 (lines 197): legends_and_gods/pyroclasts_burning_secrets#w1458
+- **vessel** ×1 (lines 197): legends_and_gods/pyroclasts_burning_secrets#w2960
+- **fragment of something greater** ×1 (lines 201): legends_and_gods/pyroclasts_burning_secrets#w975
+- **veil between dimensions** ×1 (lines 205): legends_and_gods/pyroclasts_burning_secrets#w10260
+- **veins** ×3 (lines 207, 209, 227): legends_and_gods/pyroclasts_burning_secrets#w1423, legends_and_gods/pyroclasts_burning_secrets#w1423occ2, legends_and_gods/pyroclasts_burning_secrets#w1423occ3
+- **Xalthor** ×18 (lines 209, 211, 213, 217, 221, 227, 235, 241, 245, 251, 261, 265, 273, 289, 293, 297) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w18820, legends_and_gods/pyroclasts_burning_secrets#w18820occ2, legends_and_gods/pyroclasts_burning_secrets#w18820occ3, legends_and_gods/pyroclasts_burning_secrets#w18820occ4, legends_and_gods/pyroclasts_burning_secrets#w18820occ5, legends_and_gods/pyroclasts_burning_secrets#w18820occ6 …
+- **Umbrageous** ×14 (lines 209, 213, 215, 225, 235, 241, 251, 257, 263, 273, 285, 293, 301, 309) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w15267, legends_and_gods/pyroclasts_burning_secrets#w15267occ2, legends_and_gods/pyroclasts_burning_secrets#w15267occ3, legends_and_gods/pyroclasts_burning_secrets#w15267occ4, legends_and_gods/pyroclasts_burning_secrets#w15267occ5, legends_and_gods/pyroclasts_burning_secrets#w15267occ6 …
+- **Draco essence** ×4 (lines 209, 239, 277, 297): legends_and_gods/pyroclasts_burning_secrets#w16017, legends_and_gods/pyroclasts_burning_secrets#w16017occ4, legends_and_gods/pyroclasts_burning_secrets#w16017occ7, legends_and_gods/pyroclasts_burning_secrets#w16017occ8
+- **pool of liquid metal** ×2 (lines 211, 217): legends_and_gods/pyroclasts_burning_secrets#w562occ4, legends_and_gods/pyroclasts_burning_secrets#w562occ5
+- **suspended crystal form of Aetheric Coil** ×2 (lines 211, 217): legends_and_gods/pyroclasts_burning_secrets#w2491occ3, legends_and_gods/pyroclasts_burning_secrets#w2491occ4
+- **void** ×2 (lines 215, 315): legends_and_gods/pyroclasts_burning_secrets#w1123, legends_and_gods/pyroclasts_burning_secrets#w1123occ2
+- **Shadowborn Giants** ×3 (lines 215, 225, 273) [capitalised mid-sentence]: legends_and_gods/pyroclasts_burning_secrets#w18821occ2, legends_and_gods/pyroclasts_burning_secrets#w18821occ3, legends_and_gods/pyroclasts_burning_secrets#w18821occ8
+- **twisted spires** ×1 (lines 225): legends_and_gods/pyroclasts_burning_secrets#w4034
+- **ancient ruins** ×1 (lines 225): legends_and_gods/pyroclasts_burning_secrets#w821occ4
+- **cracked obsidian skin** ×1 (lines 225): legends_and_gods/pyroclasts_burning_secrets#w2010
+- **ethereal energies** ×1 (lines 225): legends_and_gods/pyroclasts_burning_secrets#w191
+- **Anchor** ×1 (lines 231) [capitalised mid-sentence, variant of anchor]: legends_and_gods/pyroclasts_burning_secrets#w11030
+- **lights** ×1 (lines 233): legends_and_gods/pyroclasts_burning_secrets#w3781
+- **cracks** ×1 (lines 233): legends_and_gods/pyroclasts_burning_secrets#w629
+- **Fractured Court of the Shadowborn** ×1 (lines 235): legends_and_gods/pyroclasts_burning_secrets#w12647
+- **Anunnaki** ×1 (lines 239) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: legends_and_gods/pyroclasts_burning_secrets#w2976
+- **control interface** ×3 (lines 241, 253, 263): legends_and_gods/pyroclasts_burning_secrets#w687occ2, legends_and_gods/pyroclasts_burning_secrets#w687occ3, legends_and_gods/pyroclasts_burning_secrets#w687occ4
+- **complex patterns** ×1 (lines 241): legends_and_gods/pyroclasts_burning_secrets#w1313occ3
+- **Rhazorn's gauntlets** ×1 (lines 247): legends_and_gods/pyroclasts_burning_secrets#w18808occ29
+- **Chapter 17: Pyroclast's Burning Secrets (revised ending)** ×1 (lines 259): legends_and_gods/pyroclasts_burning_secrets#w6765occ3
+- **Umbrageous node** ×1 (lines 265): legends_and_gods/pyroclasts_burning_secrets#w15267occ10
+- **Rhazorn's expression** ×1 (lines 267): legends_and_gods/pyroclasts_burning_secrets#w18808occ30
+- **Xalthor/Aetheric Coil** ×1 (lines 283): legends_and_gods/pyroclasts_burning_secrets#w18820occ16
+- **vortex** ×3 (lines 283, 299, 309): legends_and_gods/pyroclasts_burning_secrets#w1942, legends_and_gods/pyroclasts_burning_secrets#w1942occ2, legends_and_gods/pyroclasts_burning_secrets#w1942occ3
+- **massive obsidian figures** ×1 (lines 311): legends_and_gods/pyroclasts_burning_secrets#w420occ5
+- **cracked skin** ×1 (lines 311): legends_and_gods/pyroclasts_burning_secrets#w2010occ2
+- **arcane light** ×1 (lines 311): legends_and_gods/pyroclasts_burning_secrets#w18834
+- **structure of impossible geometry** ×1 (lines 311): legends_and_gods/pyroclasts_burning_secrets#w1594occ9
+- **Shadowborn Giants of the Fractured Court** ×1 (lines 311): legends_and_gods/pyroclasts_burning_secrets#w18821occ10
+- **blaze of light** ×1 (lines 315): legends_and_gods/pyroclasts_burning_secrets#w17303
+- **world of perpetual twilight** ×1 (lines 315): legends_and_gods/pyroclasts_burning_secrets#w510occ11
+
+## Not found in the cited line (kept for review)
+
+- L4: twin suns
+- L30: Keen
+- L42: Resonand Prism
+- L48: Warden of the Pyroclast Perimeter
+- L50: Observer
+- L50: Aetheric Coil
+- L56: applicators
+- L82: path
+- L86: hands
+- L88: hands
+- L94: hands
+- L96: hands
+- L98: hands
+- L100: hands
+- L110: spiritual warrior state
+- L112: duality of state
+- L124: spiritual warrior state
+- L132: temporal perception
+- L132: spiritual transference
+- L138: planetary systems
+- L138: catastrophic eruption
+- L142: Rhazorn's gauntlets
+- L148: spiritual warrior state
+- L150: Aetheric Coil
+- L152: pool of liquid metal
+- L158: temporal energy
+- L160: spiritual warrior state
+- L162: spiritual warrior state
+- L170: spiritual realm
+- L172: temporal dimensions
+- L177: chamber
+- L177: Aetheric Coil's physical form
+- L177: pocket dimension
+- L177: floating
+- L177: swirling patterns of energy
+- L177: Aetheric Coil's consciousness
+- L177: complex geometric structure
+- L177: light and shadow
+- L177: brilliant glow
+- L177: faint pulse
+- L179: pocket dimension
+- L179: floating
+- L179: swirling patterns of energy
+- L179: Aetheric Coil's consciousness
+- L179: complex geometric structure
+- L179: light and shadow
+- L179: brilliant glow
+- L179: faint pulse
+- L183: spiritual form
+- L185: light and shadow
+- L201: fragment of something ancient
+- L207: chamber's far corner
+- L209: Aetheric Coil
+- L213: Aetheric Coil
+- L215: Aetheric Coil
+- L231: voice
+- L237: temporal patterns
+- L255: Keen's hand
+- L257: Viên's thoughts
+- L271: Viên's temporal patterns
+- L273: Seed Jump
+- L289: Seed Jump
+- L301: Rhazorn
+- L307: Viên

@@ -1,0 +1,410 @@
+---
+chapter_number: '064'
+chapter: blood_and_legacy/pass_through_shadow_and_flame
+index_kind: objects
+source: book_11_blood_and_legacy/064_pass_through_shadow_and_flame.md
+source_sha256: 863e059b42bf4dcfa662713fb2ce3d999edea41be0934fbd52c8b6746386b7c7
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/pass_through_shadow_and_flame
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **Shadow** ×4 (lines 4, 260, 312, 374) [capitalised mid-sentence, variant of shadow]: blood_and_legacy/pass_through_shadow_and_flame#w4417, blood_and_legacy/pass_through_shadow_and_flame#w4417occ2, blood_and_legacy/pass_through_shadow_and_flame#w4417occ4, blood_and_legacy/pass_through_shadow_and_flame#w4417occ5
+- **forest** ×9 (lines 6, 10, 12, 16, 84, 104, 106, 112, 162): blood_and_legacy/pass_through_shadow_and_flame#w1413, blood_and_legacy/pass_through_shadow_and_flame#w1413occ2, blood_and_legacy/pass_through_shadow_and_flame#w1413occ3, blood_and_legacy/pass_through_shadow_and_flame#w1413occ4, blood_and_legacy/pass_through_shadow_and_flame#w1413occ5, blood_and_legacy/pass_through_shadow_and_flame#w1413occ6 …
+- **ancient oak** ×1 (lines 6): blood_and_legacy/pass_through_shadow_and_flame#w821
+- **pine** ×1 (lines 6): blood_and_legacy/pass_through_shadow_and_flame#w11691
+- **undergrowth** ×2 (lines 6, 106): blood_and_legacy/pass_through_shadow_and_flame#w13254, blood_and_legacy/pass_through_shadow_and_flame#w13254occ2
+- **terrain** ×2 (lines 6, 114): blood_and_legacy/pass_through_shadow_and_flame#w3128, blood_and_legacy/pass_through_shadow_and_flame#w3128occ2
+- **patterns** ×28 (lines 6, 10, 16, 34, 40, 50, 78, 84, 92, 108, 120, 126, 170, 174, 176, 184, 192, 200, 218, 258, 268, 270, 300, 304, 312, 344): blood_and_legacy/pass_through_shadow_and_flame#w97, blood_and_legacy/pass_through_shadow_and_flame#w97occ2, blood_and_legacy/pass_through_shadow_and_flame#w97occ3, blood_and_legacy/pass_through_shadow_and_flame#w97occ4, blood_and_legacy/pass_through_shadow_and_flame#w97occ5, blood_and_legacy/pass_through_shadow_and_flame#w97occ6 …
+- **existence** ×14 (lines 6, 136, 174, 200, 208, 264, 270, 272, 300, 306, 310, 372, 376): blood_and_legacy/pass_through_shadow_and_flame#w377, blood_and_legacy/pass_through_shadow_and_flame#w377occ2, blood_and_legacy/pass_through_shadow_and_flame#w377occ3, blood_and_legacy/pass_through_shadow_and_flame#w377occ4, blood_and_legacy/pass_through_shadow_and_flame#w377occ5, blood_and_legacy/pass_through_shadow_and_flame#w377occ6 …
+- **shadow** ×16 (lines 10, 26, 32, 40, 92, 134, 144, 170, 176, 198, 236, 240, 268, 312, 374, 378) [variant of Shadow]: blood_and_legacy/pass_through_shadow_and_flame#w799occ2, blood_and_legacy/pass_through_shadow_and_flame#w799occ3, blood_and_legacy/pass_through_shadow_and_flame#w799occ4, blood_and_legacy/pass_through_shadow_and_flame#w799occ5, blood_and_legacy/pass_through_shadow_and_flame#w799occ9, blood_and_legacy/pass_through_shadow_and_flame#w799occ10 …
+- **phoenix-enhanced vision** ×1 (lines 10): blood_and_legacy/pass_through_shadow_and_flame#w17355
+- **vision** ×2 (lines 10, 150): blood_and_legacy/pass_through_shadow_and_flame#w2717, blood_and_legacy/pass_through_shadow_and_flame#w2717occ2
+- **deer paths** ×1 (lines 10): blood_and_legacy/pass_through_shadow_and_flame#w17671
+- **paths** ×3 (lines 10, 16, 152): blood_and_legacy/pass_through_shadow_and_flame#w917, blood_and_legacy/pass_through_shadow_and_flame#w917occ2, blood_and_legacy/pass_through_shadow_and_flame#w917occ3
+- **fibonacci spirals** ×1 (lines 10): blood_and_legacy/pass_through_shadow_and_flame#w17672
+- **clearings** ×2 (lines 10, 16): blood_and_legacy/pass_through_shadow_and_flame#w17673, blood_and_legacy/pass_through_shadow_and_flame#w17673occ2
+- **pentagonal formations** ×1 (lines 10): blood_and_legacy/pass_through_shadow_and_flame#w17674
+- **trees** ×1 (lines 10): blood_and_legacy/pass_through_shadow_and_flame#w1714
+- **geometry** ×3 (lines 10, 16, 122): blood_and_legacy/pass_through_shadow_and_flame#w34, blood_and_legacy/pass_through_shadow_and_flame#w34occ2, blood_and_legacy/pass_through_shadow_and_flame#w34occ3
+- **searchlight** ×2 (lines 12, 32): blood_and_legacy/pass_through_shadow_and_flame#w17677, blood_and_legacy/pass_through_shadow_and_flame#w17677occ2
+- **infrastructure** ×11 (lines 12, 86, 130, 136, 188, 272, 288, 308, 322, 362): blood_and_legacy/pass_through_shadow_and_flame#w59, blood_and_legacy/pass_through_shadow_and_flame#w59occ2, blood_and_legacy/pass_through_shadow_and_flame#w59occ3, blood_and_legacy/pass_through_shadow_and_flame#w59occ4, blood_and_legacy/pass_through_shadow_and_flame#w59occ5, blood_and_legacy/pass_through_shadow_and_flame#w59occ6 …
+- **END EXPANSION** ×15 (lines 14, 28, 44, 58, 76, 110, 124, 158, 202, 226, 254, 284, 324, 348, 364) [all caps]: blood_and_legacy/pass_through_shadow_and_flame#w10872, blood_and_legacy/pass_through_shadow_and_flame#w10872occ2, blood_and_legacy/pass_through_shadow_and_flame#w10872occ3, blood_and_legacy/pass_through_shadow_and_flame#w10872occ4, blood_and_legacy/pass_through_shadow_and_flame#w10872occ5, blood_and_legacy/pass_through_shadow_and_flame#w10872occ6 …
+- **water channels** ×1 (lines 16): blood_and_legacy/pass_through_shadow_and_flame#w571
+- **Sundrift** ×1 (lines 16) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w11361
+- **the forest** ×5 (lines 16, 104, 106, 112, 162): blood_and_legacy/pass_through_shadow_and_flame#w20occ10, blood_and_legacy/pass_through_shadow_and_flame#w20occ97, blood_and_legacy/pass_through_shadow_and_flame#w20occ101, blood_and_legacy/pass_through_shadow_and_flame#w20occ105, blood_and_legacy/pass_through_shadow_and_flame#w20occ164
+- **presence** ×8 (lines 16, 96, 120, 126, 140, 146, 186, 212): blood_and_legacy/pass_through_shadow_and_flame#w863, blood_and_legacy/pass_through_shadow_and_flame#w863occ2, blood_and_legacy/pass_through_shadow_and_flame#w863occ3, blood_and_legacy/pass_through_shadow_and_flame#w863occ4, blood_and_legacy/pass_through_shadow_and_flame#w863occ5, blood_and_legacy/pass_through_shadow_and_flame#w863occ6 …
+- **mathematical relationships** ×1 (lines 16): blood_and_legacy/pass_through_shadow_and_flame#w590occ2
+- **growth** ×3 (lines 16, 166, 288): blood_and_legacy/pass_through_shadow_and_flame#w1997, blood_and_legacy/pass_through_shadow_and_flame#w1997occ2, blood_and_legacy/pass_through_shadow_and_flame#w1997occ3
+- **deer** ×1 (lines 16): blood_and_legacy/pass_through_shadow_and_flame#w17671occ2
+- **wildlife** ×1 (lines 16): blood_and_legacy/pass_through_shadow_and_flame#w17679
+- **principles** ×7 (lines 16, 208, 216, 258, 300, 360, 370): blood_and_legacy/pass_through_shadow_and_flame#w3863, blood_and_legacy/pass_through_shadow_and_flame#w3863occ2, blood_and_legacy/pass_through_shadow_and_flame#w3863occ3, blood_and_legacy/pass_through_shadow_and_flame#w3863occ4, blood_and_legacy/pass_through_shadow_and_flame#w3863occ5, blood_and_legacy/pass_through_shadow_and_flame#w3863occ6 …
+- **light** ×9 (lines 16, 22, 104, 120, 126, 170, 184, 192, 318): blood_and_legacy/pass_through_shadow_and_flame#w1136, blood_and_legacy/pass_through_shadow_and_flame#w1136occ2, blood_and_legacy/pass_through_shadow_and_flame#w1136occ3, blood_and_legacy/pass_through_shadow_and_flame#w1136occ4, blood_and_legacy/pass_through_shadow_and_flame#w1136occ5, blood_and_legacy/pass_through_shadow_and_flame#w1136occ6 …
+- **canopy** ×1 (lines 16): blood_and_legacy/pass_through_shadow_and_flame#w12120
+- **civilization** ×4 (lines 16, 82, 134, 136): blood_and_legacy/pass_through_shadow_and_flame#w709, blood_and_legacy/pass_through_shadow_and_flame#w709occ2, blood_and_legacy/pass_through_shadow_and_flame#w709occ3, blood_and_legacy/pass_through_shadow_and_flame#w709occ4
+- **hidden pathways** ×1 (lines 18): blood_and_legacy/pass_through_shadow_and_flame#w2715
+- **forces** ×23 (lines 18, 48, 54, 88, 92, 96, 106, 140, 156, 160, 162, 166, 170, 190, 264, 268, 290, 292, 296, 318, 332, 346, 374): blood_and_legacy/pass_through_shadow_and_flame#w476, blood_and_legacy/pass_through_shadow_and_flame#w476occ2, blood_and_legacy/pass_through_shadow_and_flame#w476occ3, blood_and_legacy/pass_through_shadow_and_flame#w476occ4, blood_and_legacy/pass_through_shadow_and_flame#w476occ5, blood_and_legacy/pass_through_shadow_and_flame#w476occ6 …
+- **awakened abilities** ×3 (lines 18, 36, 166): blood_and_legacy/pass_through_shadow_and_flame#w3114occ2, blood_and_legacy/pass_through_shadow_and_flame#w3114occ3, blood_and_legacy/pass_through_shadow_and_flame#w3114occ7
+- **abilities** ×9 (lines 18, 36, 42, 80, 166, 278, 306, 352, 366): blood_and_legacy/pass_through_shadow_and_flame#w593, blood_and_legacy/pass_through_shadow_and_flame#w593occ2, blood_and_legacy/pass_through_shadow_and_flame#w593occ3, blood_and_legacy/pass_through_shadow_and_flame#w593occ4, blood_and_legacy/pass_through_shadow_and_flame#w593occ5, blood_and_legacy/pass_through_shadow_and_flame#w593occ6 …
+- **resources** ×4 (lines 18, 82, 136, 370): blood_and_legacy/pass_through_shadow_and_flame#w3222, blood_and_legacy/pass_through_shadow_and_flame#w3222occ2, blood_and_legacy/pass_through_shadow_and_flame#w3222occ3, blood_and_legacy/pass_through_shadow_and_flame#w3222occ4
+- **Iron Guard Surveillance Technology** ×1 (lines 20) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w16741
+- **Searchlights** ×2 (lines 22, 30): blood_and_legacy/pass_through_shadow_and_flame#w15422, blood_and_legacy/pass_through_shadow_and_flame#w15422occ2
+- **facial recognition drones** ×1 (lines 22): blood_and_legacy/pass_through_shadow_and_flame#w17682
+- **Atlantean archives** ×1 (lines 22): blood_and_legacy/pass_through_shadow_and_flame#w17683
+- **fox** ×1 (lines 24): blood_and_legacy/pass_through_shadow_and_flame#w17684
+- **pelt** ×1 (lines 24): blood_and_legacy/pass_through_shadow_and_flame#w17685
+- **natural magic** ×1 (lines 24): blood_and_legacy/pass_through_shadow_and_flame#w1888occ3
+- **FALSE POSITIVE** ×1 (lines 24) [all caps]: blood_and_legacy/pass_through_shadow_and_flame#w16367
+- **Ironspire script** ×1 (lines 24): blood_and_legacy/pass_through_shadow_and_flame#w2635occ2
+- **system** ×8 (lines 24, 88, 100, 168, 186, 332, 336, 360): blood_and_legacy/pass_through_shadow_and_flame#w382, blood_and_legacy/pass_through_shadow_and_flame#w382occ2, blood_and_legacy/pass_through_shadow_and_flame#w382occ3, blood_and_legacy/pass_through_shadow_and_flame#w382occ4, blood_and_legacy/pass_through_shadow_and_flame#w382occ5, blood_and_legacy/pass_through_shadow_and_flame#w382occ6 …
+- **understanding** ×21 (lines 24, 48, 82, 90, 94, 134, 138, 140, 190, 196, 212, 262, 268, 272, 288, 300, 310, 312, 366, 368, 376): blood_and_legacy/pass_through_shadow_and_flame#w638, blood_and_legacy/pass_through_shadow_and_flame#w638occ2, blood_and_legacy/pass_through_shadow_and_flame#w638occ3, blood_and_legacy/pass_through_shadow_and_flame#w638occ4, blood_and_legacy/pass_through_shadow_and_flame#w638occ5, blood_and_legacy/pass_through_shadow_and_flame#w638occ6 …
+- **her shadow magic** ×9 (lines 26, 92, 134, 144, 168, 170, 236, 268, 312): blood_and_legacy/pass_through_shadow_and_flame#w109, blood_and_legacy/pass_through_shadow_and_flame#w109occ23, blood_and_legacy/pass_through_shadow_and_flame#w109occ27, blood_and_legacy/pass_through_shadow_and_flame#w109occ28, blood_and_legacy/pass_through_shadow_and_flame#w109occ31, blood_and_legacy/pass_through_shadow_and_flame#w109occ32 …
+- **search pattern** ×1 (lines 30): blood_and_legacy/pass_through_shadow_and_flame#w6125
+- **capabilities** ×11 (lines 30, 36, 78, 82, 100, 118, 136, 168, 186, 368): blood_and_legacy/pass_through_shadow_and_flame#w1740, blood_and_legacy/pass_through_shadow_and_flame#w1740occ2, blood_and_legacy/pass_through_shadow_and_flame#w1740occ3, blood_and_legacy/pass_through_shadow_and_flame#w1740occ4, blood_and_legacy/pass_through_shadow_and_flame#w1740occ5, blood_and_legacy/pass_through_shadow_and_flame#w1740occ6 …
+- **soldiers** ×2 (lines 30, 34): blood_and_legacy/pass_through_shadow_and_flame#w4818, blood_and_legacy/pass_through_shadow_and_flame#w4818occ2
+- **equipment** ×2 (lines 30, 34): blood_and_legacy/pass_through_shadow_and_flame#w7783, blood_and_legacy/pass_through_shadow_and_flame#w7783occ2
+- **darkness** ×4 (lines 30, 42, 156, 200): blood_and_legacy/pass_through_shadow_and_flame#w1694, blood_and_legacy/pass_through_shadow_and_flame#w1694occ2, blood_and_legacy/pass_through_shadow_and_flame#w1694occ3, blood_and_legacy/pass_through_shadow_and_flame#w1694occ4
+- **spectral analysis capabilities** ×1 (lines 30): blood_and_legacy/pass_through_shadow_and_flame#w9149
+- **luminous cone** ×1 (lines 32): blood_and_legacy/pass_through_shadow_and_flame#w4545
+- **massive oak** ×2 (lines 32, 40): blood_and_legacy/pass_through_shadow_and_flame#w420, blood_and_legacy/pass_through_shadow_and_flame#w420occ2
+- **trunk** ×1 (lines 32): blood_and_legacy/pass_through_shadow_and_flame#w13680
+- **human forms** ×1 (lines 32): blood_and_legacy/pass_through_shadow_and_flame#w5447occ2
+- **phoenix-enhanced senses** ×1 (lines 34): blood_and_legacy/pass_through_shadow_and_flame#w17355occ2
+- **enhanced senses** ×3 (lines 34, 46, 198): blood_and_legacy/pass_through_shadow_and_flame#w3189occ2, blood_and_legacy/pass_through_shadow_and_flame#w3189occ4, blood_and_legacy/pass_through_shadow_and_flame#w3189occ5
+- **intelligence archives** ×1 (lines 36): blood_and_legacy/pass_through_shadow_and_flame#w2173
+- **magical capabilities** ×1 (lines 36): blood_and_legacy/pass_through_shadow_and_flame#w374occ4
+- **countermeasures** ×1 (lines 36): blood_and_legacy/pass_through_shadow_and_flame#w5436
+- **phoenix fire** ×10 (lines 36, 50, 72, 120, 182, 190, 268, 278, 286, 312): blood_and_legacy/pass_through_shadow_and_flame#w17355occ3, blood_and_legacy/pass_through_shadow_and_flame#w17355occ4, blood_and_legacy/pass_through_shadow_and_flame#w17355occ5, blood_and_legacy/pass_through_shadow_and_flame#w17355occ7, blood_and_legacy/pass_through_shadow_and_flame#w17355occ11, blood_and_legacy/pass_through_shadow_and_flame#w17355occ12 …
+- **Rongtai's Power Cost** ×1 (lines 38): blood_and_legacy/pass_through_shadow_and_flame#w17130occ3
+- **her form** ×2 (lines 40, 84): blood_and_legacy/pass_through_shadow_and_flame#w109occ2, blood_and_legacy/pass_through_shadow_and_flame#w109occ19
+- **form** ×5 (lines 40, 84, 212, 242, 294): blood_and_legacy/pass_through_shadow_and_flame#w25, blood_and_legacy/pass_through_shadow_and_flame#w25occ2, blood_and_legacy/pass_through_shadow_and_flame#w25occ3, blood_and_legacy/pass_through_shadow_and_flame#w25occ4, blood_and_legacy/pass_through_shadow_and_flame#w25occ5
+- **underbrush** ×2 (lines 40, 112): blood_and_legacy/pass_through_shadow_and_flame#w16981, blood_and_legacy/pass_through_shadow_and_flame#w16981occ2
+- **young woman** ×1 (lines 40): blood_and_legacy/pass_through_shadow_and_flame#w321
+- **ethereal heritage** ×1 (lines 40): blood_and_legacy/pass_through_shadow_and_flame#w191
+- **black veins** ×2 (lines 40, 246): blood_and_legacy/pass_through_shadow_and_flame#w2923, blood_and_legacy/pass_through_shadow_and_flame#w2923occ3
+- **frost patterns** ×1 (lines 40): blood_and_legacy/pass_through_shadow_and_flame#w2137
+- **tissue necrosis** ×1 (lines 40): blood_and_legacy/pass_through_shadow_and_flame#w3347
+- **shadow-walking** ×1 (lines 40): blood_and_legacy/pass_through_shadow_and_flame#w799occ6
+- **cosmic power** ×1 (lines 42): blood_and_legacy/pass_through_shadow_and_flame#w58occ2
+- **flesh and blood** ×1 (lines 42): blood_and_legacy/pass_through_shadow_and_flame#w790
+- **her voice** ×8 (lines 42, 66, 88, 128, 172, 178, 210, 302): blood_and_legacy/pass_through_shadow_and_flame#w109occ8, blood_and_legacy/pass_through_shadow_and_flame#w109occ10, blood_and_legacy/pass_through_shadow_and_flame#w109occ22, blood_and_legacy/pass_through_shadow_and_flame#w109occ25, blood_and_legacy/pass_through_shadow_and_flame#w109occ34, blood_and_legacy/pass_through_shadow_and_flame#w109occ35 …
+- **multiple dimensions of perception** ×1 (lines 46): blood_and_legacy/pass_through_shadow_and_flame#w1860
+- **dimensions** ×23 (lines 46, 60, 74, 84, 104, 122, 130, 134, 136, 170, 174, 192, 198, 258, 264, 272, 280, 286, 294, 300, 318, 334, 376): blood_and_legacy/pass_through_shadow_and_flame#w250, blood_and_legacy/pass_through_shadow_and_flame#w250occ2, blood_and_legacy/pass_through_shadow_and_flame#w250occ3, blood_and_legacy/pass_through_shadow_and_flame#w250occ4, blood_and_legacy/pass_through_shadow_and_flame#w250occ5, blood_and_legacy/pass_through_shadow_and_flame#w250occ6 …
+- **approaching sounds** ×1 (lines 46): blood_and_legacy/pass_through_shadow_and_flame#w168
+- **worlds** ×5 (lines 46, 88, 136, 230, 352): blood_and_legacy/pass_through_shadow_and_flame#w3155, blood_and_legacy/pass_through_shadow_and_flame#w3155occ2, blood_and_legacy/pass_through_shadow_and_flame#w3155occ3, blood_and_legacy/pass_through_shadow_and_flame#w3155occ4, blood_and_legacy/pass_through_shadow_and_flame#w3155occ5
+- **conventional stealth techniques** ×1 (lines 46): blood_and_legacy/pass_through_shadow_and_flame#w5174
+- **techniques** ×4 (lines 46, 48, 80, 118): blood_and_legacy/pass_through_shadow_and_flame#w488, blood_and_legacy/pass_through_shadow_and_flame#w488occ2, blood_and_legacy/pass_through_shadow_and_flame#w488occ3, blood_and_legacy/pass_through_shadow_and_flame#w488occ4
+- **scope** ×9 (lines 48, 88, 130, 136, 172, 178, 260, 288, 376): blood_and_legacy/pass_through_shadow_and_flame#w6051, blood_and_legacy/pass_through_shadow_and_flame#w6051occ2, blood_and_legacy/pass_through_shadow_and_flame#w6051occ3, blood_and_legacy/pass_through_shadow_and_flame#w6051occ4, blood_and_legacy/pass_through_shadow_and_flame#w6051occ5, blood_and_legacy/pass_through_shadow_and_flame#w6051occ6 …
+- **local magical fields** ×1 (lines 48): blood_and_legacy/pass_through_shadow_and_flame#w5624
+- **magical fields** ×1 (lines 48): blood_and_legacy/pass_through_shadow_and_flame#w374occ5
+- **movement of individuals** ×1 (lines 48): blood_and_legacy/pass_through_shadow_and_flame#w1276
+- **awakened potential** ×1 (lines 48): blood_and_legacy/pass_through_shadow_and_flame#w3114occ4
+- **choices** ×6 (lines 48, 216, 310, 314, 372): blood_and_legacy/pass_through_shadow_and_flame#w1699, blood_and_legacy/pass_through_shadow_and_flame#w1699occ2, blood_and_legacy/pass_through_shadow_and_flame#w1699occ3, blood_and_legacy/pass_through_shadow_and_flame#w1699occ4, blood_and_legacy/pass_through_shadow_and_flame#w1699occ5, blood_and_legacy/pass_through_shadow_and_flame#w1699occ6
+- **his blood** ×4 (lines 50, 56, 96, 132): blood_and_legacy/pass_through_shadow_and_flame#w136occ2, blood_and_legacy/pass_through_shadow_and_flame#w136occ8, blood_and_legacy/pass_through_shadow_and_flame#w136occ13, blood_and_legacy/pass_through_shadow_and_flame#w136occ15
+- **civilized areas** ×1 (lines 50): blood_and_legacy/pass_through_shadow_and_flame#w7740
+- **human settlement** ×1 (lines 50): blood_and_legacy/pass_through_shadow_and_flame#w5447occ3
+- **natural landscape** ×1 (lines 50): blood_and_legacy/pass_through_shadow_and_flame#w1888occ4
+- **awakened nature** ×2 (lines 50, 298): blood_and_legacy/pass_through_shadow_and_flame#w3114occ5, blood_and_legacy/pass_through_shadow_and_flame#w3114occ10
+- **boundaries** ×9 (lines 50, 80, 94, 130, 176, 196, 270, 294, 374): blood_and_legacy/pass_through_shadow_and_flame#w432, blood_and_legacy/pass_through_shadow_and_flame#w432occ2, blood_and_legacy/pass_through_shadow_and_flame#w432occ3, blood_and_legacy/pass_through_shadow_and_flame#w432occ4, blood_and_legacy/pass_through_shadow_and_flame#w432occ5, blood_and_legacy/pass_through_shadow_and_flame#w432occ6 …
+- **Fire** ×3 (lines 52, 312, 374) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w5514, blood_and_legacy/pass_through_shadow_and_flame#w5514occ2, blood_and_legacy/pass_through_shadow_and_flame#w5514occ3
+- **stellar forces** ×2 (lines 54, 156): blood_and_legacy/pass_through_shadow_and_flame#w3071occ2, blood_and_legacy/pass_through_shadow_and_flame#w3071occ3
+- **internal temperature** ×1 (lines 54): blood_and_legacy/pass_through_shadow_and_flame#w2116
+- **thermal scanners** ×1 (lines 54): blood_and_legacy/pass_through_shadow_and_flame#w229
+- **cosmic citizenship** ×8 (lines 56, 106, 252, 282, 302, 354, 366, 372): blood_and_legacy/pass_through_shadow_and_flame#w58occ4, blood_and_legacy/pass_through_shadow_and_flame#w58occ9, blood_and_legacy/pass_through_shadow_and_flame#w58occ22, blood_and_legacy/pass_through_shadow_and_flame#w58occ29, blood_and_legacy/pass_through_shadow_and_flame#w58occ34, blood_and_legacy/pass_through_shadow_and_flame#w58occ42 …
+- **solar flares** ×1 (lines 56): blood_and_legacy/pass_through_shadow_and_flame#w3083
+- **geographical location** ×2 (lines 60, 196): blood_and_legacy/pass_through_shadow_and_flame#w14093, blood_and_legacy/pass_through_shadow_and_flame#w14093occ2
+- **multiple dimensions of reality** ×1 (lines 60): blood_and_legacy/pass_through_shadow_and_flame#w1860occ2
+- **reality** ×10 (lines 60, 90, 106, 138, 196, 204, 208, 242, 264, 362) [variant of Reality]: blood_and_legacy/pass_through_shadow_and_flame#w62, blood_and_legacy/pass_through_shadow_and_flame#w62occ2, blood_and_legacy/pass_through_shadow_and_flame#w62occ3, blood_and_legacy/pass_through_shadow_and_flame#w62occ4, blood_and_legacy/pass_through_shadow_and_flame#w62occ5, blood_and_legacy/pass_through_shadow_and_flame#w62occ6 …
+- **shadow magic** ×8 (lines 64, 78, 168, 258, 280, 286, 300, 344): blood_and_legacy/pass_through_shadow_and_flame#w799occ7, blood_and_legacy/pass_through_shadow_and_flame#w799occ8, blood_and_legacy/pass_through_shadow_and_flame#w799occ12, blood_and_legacy/pass_through_shadow_and_flame#w799occ18, blood_and_legacy/pass_through_shadow_and_flame#w799occ20, blood_and_legacy/pass_through_shadow_and_flame#w799occ21 …
+- **Ethereal Scholars' initiation** ×1 (lines 64): blood_and_legacy/pass_through_shadow_and_flame#w11occ2
+- **old maps** ×2 (lines 66, 128): blood_and_legacy/pass_through_shadow_and_flame#w2286, blood_and_legacy/pass_through_shadow_and_flame#w2286occ2
+- **dimensional resonance points** ×1 (lines 66): blood_and_legacy/pass_through_shadow_and_flame#w95
+- **libraries** ×1 (lines 68): blood_and_legacy/pass_through_shadow_and_flame#w4683
+- **galaxies** ×3 (lines 68, 290, 318): blood_and_legacy/pass_through_shadow_and_flame#w10920, blood_and_legacy/pass_through_shadow_and_flame#w10920occ2, blood_and_legacy/pass_through_shadow_and_flame#w10920occ3
+- **magical registries** ×1 (lines 70): blood_and_legacy/pass_through_shadow_and_flame#w374occ6
+- **Thang's phoenix fire** ×4 (lines 72, 120, 278, 312): blood_and_legacy/pass_through_shadow_and_flame#w17125occ8, blood_and_legacy/pass_through_shadow_and_flame#w17125occ12, blood_and_legacy/pass_through_shadow_and_flame#w17125occ27, blood_and_legacy/pass_through_shadow_and_flame#w17125occ30
+- **Anunnaki** ×1 (lines 72) [capitalised mid-sentence, also a Codex name: faction Anunnaki]: blood_and_legacy/pass_through_shadow_and_flame#w2976
+- **crystal shards** ×1 (lines 74): blood_and_legacy/pass_through_shadow_and_flame#w1113occ2
+- **multiple dimensions** ×6 (lines 74, 104, 174, 264, 294, 376): blood_and_legacy/pass_through_shadow_and_flame#w1860occ3, blood_and_legacy/pass_through_shadow_and_flame#w1860occ5, blood_and_legacy/pass_through_shadow_and_flame#w1860occ8, blood_and_legacy/pass_through_shadow_and_flame#w1860occ11, blood_and_legacy/pass_through_shadow_and_flame#w1860occ14, blood_and_legacy/pass_through_shadow_and_flame#w1860occ18
+- **realities** ×16 (lines 80, 114, 134, 188, 206, 210, 260, 272, 288, 294, 308, 314, 320, 326, 332, 372): blood_and_legacy/pass_through_shadow_and_flame#w8104, blood_and_legacy/pass_through_shadow_and_flame#w8104occ2, blood_and_legacy/pass_through_shadow_and_flame#w8104occ3, blood_and_legacy/pass_through_shadow_and_flame#w8104occ4, blood_and_legacy/pass_through_shadow_and_flame#w8104occ5, blood_and_legacy/pass_through_shadow_and_flame#w8104occ6 …
+- **experiences** ×5 (lines 80, 140, 242, 298, 368): blood_and_legacy/pass_through_shadow_and_flame#w6190, blood_and_legacy/pass_through_shadow_and_flame#w6190occ2, blood_and_legacy/pass_through_shadow_and_flame#w6190occ3, blood_and_legacy/pass_through_shadow_and_flame#w6190occ4, blood_and_legacy/pass_through_shadow_and_flame#w6190occ5
+- **consciousness** ×26 (lines 80, 88, 94, 140, 148, 160, 174, 188, 190, 200, 204, 212, 218, 238, 252, 286, 290, 300, 314, 318, 344, 376): blood_and_legacy/pass_through_shadow_and_flame#w30, blood_and_legacy/pass_through_shadow_and_flame#w30occ2, blood_and_legacy/pass_through_shadow_and_flame#w30occ3, blood_and_legacy/pass_through_shadow_and_flame#w30occ4, blood_and_legacy/pass_through_shadow_and_flame#w30occ5, blood_and_legacy/pass_through_shadow_and_flame#w30occ6 …
+- **process** ×4 (lines 80, 132, 184, 274): blood_and_legacy/pass_through_shadow_and_flame#w698, blood_and_legacy/pass_through_shadow_and_flame#w698occ2, blood_and_legacy/pass_through_shadow_and_flame#w698occ3, blood_and_legacy/pass_through_shadow_and_flame#w698occ4
+- **beings** ×4 (lines 82, 256, 260, 374): blood_and_legacy/pass_through_shadow_and_flame#w325, blood_and_legacy/pass_through_shadow_and_flame#w325occ2, blood_and_legacy/pass_through_shadow_and_flame#w325occ3, blood_and_legacy/pass_through_shadow_and_flame#w325occ4
+- **systems and networks** ×1 (lines 82): blood_and_legacy/pass_through_shadow_and_flame#w2649
+- **destinations** ×8 (lines 82, 92, 260, 288, 290, 294, 298, 374): blood_and_legacy/pass_through_shadow_and_flame#w7116, blood_and_legacy/pass_through_shadow_and_flame#w7116occ2, blood_and_legacy/pass_through_shadow_and_flame#w7116occ3, blood_and_legacy/pass_through_shadow_and_flame#w7116occ4, blood_and_legacy/pass_through_shadow_and_flame#w7116occ5, blood_and_legacy/pass_through_shadow_and_flame#w7116occ6 …
+- **the forest around them** ×1 (lines 84): blood_and_legacy/pass_through_shadow_and_flame#w20occ70
+- **network** ×33 (lines 84, 86, 98, 100, 130, 134, 144, 152, 168, 172, 174, 182, 184, 186, 190, 192, 206, 210, 216, 220, 260, 262, 272, 288, 300, 308, 320, 326, 332, 342, 354, 358, 370) [variant of Network]: blood_and_legacy/pass_through_shadow_and_flame#w2800, blood_and_legacy/pass_through_shadow_and_flame#w2800occ2, blood_and_legacy/pass_through_shadow_and_flame#w2800occ3, blood_and_legacy/pass_through_shadow_and_flame#w2800occ4, blood_and_legacy/pass_through_shadow_and_flame#w2800occ5, blood_and_legacy/pass_through_shadow_and_flame#w2800occ6 …
+- **his golden eyes** ×1 (lines 86): blood_and_legacy/pass_through_shadow_and_flame#w136occ11
+- **phoenix heritage** ×5 (lines 86, 132, 208, 306, 330): blood_and_legacy/pass_through_shadow_and_flame#w17355occ6, blood_and_legacy/pass_through_shadow_and_flame#w17355occ8, blood_and_legacy/pass_through_shadow_and_flame#w17355occ13, blood_and_legacy/pass_through_shadow_and_flame#w17355occ18, blood_and_legacy/pass_through_shadow_and_flame#w17355occ21
+- **memories** ×4 (lines 86, 148, 244, 278): blood_and_legacy/pass_through_shadow_and_flame#w542, blood_and_legacy/pass_through_shadow_and_flame#w542occ2, blood_and_legacy/pass_through_shadow_and_flame#w542occ3, blood_and_legacy/pass_through_shadow_and_flame#w542occ4
+- **civilizations** ×8 (lines 86, 118, 130, 180, 218, 222, 224, 296): blood_and_legacy/pass_through_shadow_and_flame#w2989, blood_and_legacy/pass_through_shadow_and_flame#w2989occ2, blood_and_legacy/pass_through_shadow_and_flame#w2989occ3, blood_and_legacy/pass_through_shadow_and_flame#w2989occ4, blood_and_legacy/pass_through_shadow_and_flame#w2989occ5, blood_and_legacy/pass_through_shadow_and_flame#w2989occ6 …
+- **space** ×10 (lines 86, 94, 122, 130, 176, 196, 206, 228, 342, 358): blood_and_legacy/pass_through_shadow_and_flame#w190, blood_and_legacy/pass_through_shadow_and_flame#w190occ2, blood_and_legacy/pass_through_shadow_and_flame#w190occ3, blood_and_legacy/pass_through_shadow_and_flame#w190occ4, blood_and_legacy/pass_through_shadow_and_flame#w190occ5, blood_and_legacy/pass_through_shadow_and_flame#w190occ6 …
+- **time** ×5 (lines 86, 94, 130, 176, 206): blood_and_legacy/pass_through_shadow_and_flame#w328, blood_and_legacy/pass_through_shadow_and_flame#w328occ2, blood_and_legacy/pass_through_shadow_and_flame#w328occ3, blood_and_legacy/pass_through_shadow_and_flame#w328occ4, blood_and_legacy/pass_through_shadow_and_flame#w328occ5
+- **cooperation** ×3 (lines 86, 268, 296): blood_and_legacy/pass_through_shadow_and_flame#w931, blood_and_legacy/pass_through_shadow_and_flame#w931occ2, blood_and_legacy/pass_through_shadow_and_flame#w931occ3
+- **roads** ×3 (lines 88, 260, 288): blood_and_legacy/pass_through_shadow_and_flame#w9205, blood_and_legacy/pass_through_shadow_and_flame#w9205occ2, blood_and_legacy/pass_through_shadow_and_flame#w9205occ3
+- **realms** ×6 (lines 88, 130, 196, 204, 304, 312): blood_and_legacy/pass_through_shadow_and_flame#w284, blood_and_legacy/pass_through_shadow_and_flame#w284occ2, blood_and_legacy/pass_through_shadow_and_flame#w284occ3, blood_and_legacy/pass_through_shadow_and_flame#w284occ4, blood_and_legacy/pass_through_shadow_and_flame#w284occ5, blood_and_legacy/pass_through_shadow_and_flame#w284occ6
+- **description** ×2 (lines 90, 292): blood_and_legacy/pass_through_shadow_and_flame#w6073, blood_and_legacy/pass_through_shadow_and_flame#w6073occ2
+- **The concept** ×1 (lines 94): blood_and_legacy/pass_through_shadow_and_flame#w10occ19
+- **possibilities** ×8 (lines 94, 130, 196, 212, 300, 304, 370, 376): blood_and_legacy/pass_through_shadow_and_flame#w6041, blood_and_legacy/pass_through_shadow_and_flame#w6041occ2, blood_and_legacy/pass_through_shadow_and_flame#w6041occ3, blood_and_legacy/pass_through_shadow_and_flame#w6041occ4, blood_and_legacy/pass_through_shadow_and_flame#w6041occ5, blood_and_legacy/pass_through_shadow_and_flame#w6041occ6 …
+- **eons** ×8 (lines 96, 218, 228, 264, 274, 314, 372, 374): blood_and_legacy/pass_through_shadow_and_flame#w3137, blood_and_legacy/pass_through_shadow_and_flame#w3137occ2, blood_and_legacy/pass_through_shadow_and_flame#w3137occ3, blood_and_legacy/pass_through_shadow_and_flame#w3137occ4, blood_and_legacy/pass_through_shadow_and_flame#w3137occ5, blood_and_legacy/pass_through_shadow_and_flame#w3137occ6 …
+- **her ethereal senses** ×1 (lines 98): blood_and_legacy/pass_through_shadow_and_flame#w109occ24
+- **transformation** ×6 (lines 98, 204, 278, 310, 312, 374): blood_and_legacy/pass_through_shadow_and_flame#w335, blood_and_legacy/pass_through_shadow_and_flame#w335occ2, blood_and_legacy/pass_through_shadow_and_flame#w335occ3, blood_and_legacy/pass_through_shadow_and_flame#w335occ4, blood_and_legacy/pass_through_shadow_and_flame#w335occ5, blood_and_legacy/pass_through_shadow_and_flame#w335occ6
+- **challenges** ×4 (lines 100, 298, 366, 370): blood_and_legacy/pass_through_shadow_and_flame#w6193, blood_and_legacy/pass_through_shadow_and_flame#w6193occ2, blood_and_legacy/pass_through_shadow_and_flame#w6193occ3, blood_and_legacy/pass_through_shadow_and_flame#w6193occ4
+- **The network** ×7 (lines 100, 134, 152, 174, 260, 354, 370): blood_and_legacy/pass_through_shadow_and_flame#w10occ21, blood_and_legacy/pass_through_shadow_and_flame#w10occ30, blood_and_legacy/pass_through_shadow_and_flame#w10occ39, blood_and_legacy/pass_through_shadow_and_flame#w10occ46, blood_and_legacy/pass_through_shadow_and_flame#w10occ74, blood_and_legacy/pass_through_shadow_and_flame#w10occ105 …
+- **intentions** ×5 (lines 100, 120, 126, 178, 180): blood_and_legacy/pass_through_shadow_and_flame#w733, blood_and_legacy/pass_through_shadow_and_flame#w733occ2, blood_and_legacy/pass_through_shadow_and_flame#w733occ3, blood_and_legacy/pass_through_shadow_and_flame#w733occ4, blood_and_legacy/pass_through_shadow_and_flame#w733occ5
+- **purposes** ×5 (lines 100, 178, 256, 368, 372): blood_and_legacy/pass_through_shadow_and_flame#w1193, blood_and_legacy/pass_through_shadow_and_flame#w1193occ2, blood_and_legacy/pass_through_shadow_and_flame#w1193occ3, blood_and_legacy/pass_through_shadow_and_flame#w1193occ4, blood_and_legacy/pass_through_shadow_and_flame#w1193occ5
+- **cosmic responsibilities** ×5 (lines 100, 268, 288, 298, 312): blood_and_legacy/pass_through_shadow_and_flame#w58occ8, blood_and_legacy/pass_through_shadow_and_flame#w58occ25, blood_and_legacy/pass_through_shadow_and_flame#w58occ30, blood_and_legacy/pass_through_shadow_and_flame#w58occ33, blood_and_legacy/pass_through_shadow_and_flame#w58occ36
+- **Forest Environmental Response** ×1 (lines 102) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w2444occ2
+- **the movement of sun or clouds** ×1 (lines 104): blood_and_legacy/pass_through_shadow_and_flame#w20occ99
+- **movement** ×2 (lines 104, 300): blood_and_legacy/pass_through_shadow_and_flame#w1276occ2, blood_and_legacy/pass_through_shadow_and_flame#w1276occ3
+- **The undergrowth** ×1 (lines 106): blood_and_legacy/pass_through_shadow_and_flame#w10occ23
+- **barriers** ×2 (lines 106, 136): blood_and_legacy/pass_through_shadow_and_flame#w3608, blood_and_legacy/pass_through_shadow_and_flame#w3608occ2
+- **balance** ×6 (lines 106, 260, 268, 312, 314, 374): blood_and_legacy/pass_through_shadow_and_flame#w178, blood_and_legacy/pass_through_shadow_and_flame#w178occ2, blood_and_legacy/pass_through_shadow_and_flame#w178occ3, blood_and_legacy/pass_through_shadow_and_flame#w178occ4, blood_and_legacy/pass_through_shadow_and_flame#w178occ5, blood_and_legacy/pass_through_shadow_and_flame#w178occ6
+- **the soil beneath their feet** ×1 (lines 108): blood_and_legacy/pass_through_shadow_and_flame#w20occ103
+- **subsonic frequencies** ×1 (lines 108): blood_and_legacy/pass_through_shadow_and_flame#w12913occ2
+- **Ancient root systems** ×1 (lines 108): blood_and_legacy/pass_through_shadow_and_flame#w3709occ2
+- **biological networks** ×1 (lines 108): blood_and_legacy/pass_through_shadow_and_flame#w1040
+- **The sounds of the forest** ×1 (lines 112): blood_and_legacy/pass_through_shadow_and_flame#w10occ24
+- **wind in the leaves** ×1 (lines 112): blood_and_legacy/pass_through_shadow_and_flame#w579
+- **the calls of birds** ×1 (lines 112): blood_and_legacy/pass_through_shadow_and_flame#w20occ107
+- **the rustle of small animals** ×1 (lines 112): blood_and_legacy/pass_through_shadow_and_flame#w20occ108
+- **The Northern Eye** ×3 (lines 114, 128, 204): blood_and_legacy/pass_through_shadow_and_flame#w10occ25, blood_and_legacy/pass_through_shadow_and_flame#w10occ29, blood_and_legacy/pass_through_shadow_and_flame#w10occ56
+- **Northern Eye** ×3 (lines 114, 128, 204) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w4131, blood_and_legacy/pass_through_shadow_and_flame#w4131occ3, blood_and_legacy/pass_through_shadow_and_flame#w4131occ4
+- **structure** ×9 (lines 114, 120, 126, 132, 134, 176, 182, 186, 228): blood_and_legacy/pass_through_shadow_and_flame#w1594, blood_and_legacy/pass_through_shadow_and_flame#w1594occ2, blood_and_legacy/pass_through_shadow_and_flame#w1594occ3, blood_and_legacy/pass_through_shadow_and_flame#w1594occ4, blood_and_legacy/pass_through_shadow_and_flame#w1594occ5, blood_and_legacy/pass_through_shadow_and_flame#w1594occ6 …
+- **Northern Eye Detailed Description** ×1 (lines 116) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w4131occ2
+- **The formation** ×1 (lines 118): blood_and_legacy/pass_through_shadow_and_flame#w10occ26
+- **the hillside** ×1 (lines 118): blood_and_legacy/pass_through_shadow_and_flame#w20occ114
+- **tools** ×1 (lines 118): blood_and_legacy/pass_through_shadow_and_flame#w2862
+- **geometric perfection** ×2 (lines 118, 126): blood_and_legacy/pass_through_shadow_and_flame#w1175occ4, blood_and_legacy/pass_through_shadow_and_flame#w1175occ5
+- **Crystalline formations** ×1 (lines 120): blood_and_legacy/pass_through_shadow_and_flame#w6114
+- **carved stone** ×1 (lines 120): blood_and_legacy/pass_through_shadow_and_flame#w443occ2
+- **stone** ×7 (lines 120, 138, 168, 170, 184, 192, 200): blood_and_legacy/pass_through_shadow_and_flame#w340, blood_and_legacy/pass_through_shadow_and_flame#w340occ2, blood_and_legacy/pass_through_shadow_and_flame#w340occ3, blood_and_legacy/pass_through_shadow_and_flame#w340occ4, blood_and_legacy/pass_through_shadow_and_flame#w340occ5, blood_and_legacy/pass_through_shadow_and_flame#w340occ6 …
+- **natural amphitheater acoustics** ×1 (lines 120): blood_and_legacy/pass_through_shadow_and_flame#w1888occ6
+- **wind** ×2 (lines 120, 360): blood_and_legacy/pass_through_shadow_and_flame#w579occ2, blood_and_legacy/pass_through_shadow_and_flame#w579occ3
+- **harmonic frequencies** ×2 (lines 120, 360): blood_and_legacy/pass_through_shadow_and_flame#w112occ2, blood_and_legacy/pass_through_shadow_and_flame#w112occ3
+- **sympathetic vibration** ×1 (lines 120): blood_and_legacy/pass_through_shadow_and_flame#w5924
+- **energies** ×7 (lines 120, 126, 138, 182, 228, 306, 358): blood_and_legacy/pass_through_shadow_and_flame#w6055, blood_and_legacy/pass_through_shadow_and_flame#w6055occ2, blood_and_legacy/pass_through_shadow_and_flame#w6055occ3, blood_and_legacy/pass_through_shadow_and_flame#w6055occ4, blood_and_legacy/pass_through_shadow_and_flame#w6055occ5, blood_and_legacy/pass_through_shadow_and_flame#w6055occ6 …
+- **visual effects** ×2 (lines 120, 126): blood_and_legacy/pass_through_shadow_and_flame#w5699, blood_and_legacy/pass_through_shadow_and_flame#w5699occ2
+- **aurora** ×3 (lines 120, 126, 176): blood_and_legacy/pass_through_shadow_and_flame#w5961, blood_and_legacy/pass_through_shadow_and_flame#w5961occ2, blood_and_legacy/pass_through_shadow_and_flame#w5961occ3
+- **sheets of colored light** ×2 (lines 120, 126): blood_and_legacy/pass_through_shadow_and_flame#w10047, blood_and_legacy/pass_through_shadow_and_flame#w10047occ2
+- **surface** ×7 (lines 120, 126, 176, 234, 238, 272): blood_and_legacy/pass_through_shadow_and_flame#w398, blood_and_legacy/pass_through_shadow_and_flame#w398occ2, blood_and_legacy/pass_through_shadow_and_flame#w398occ3, blood_and_legacy/pass_through_shadow_and_flame#w398occ4, blood_and_legacy/pass_through_shadow_and_flame#w398occ5, blood_and_legacy/pass_through_shadow_and_flame#w398occ6 …
+- **circle** ×1 (lines 122): blood_and_legacy/pass_through_shadow_and_flame#w5052
+- **Perspective** ×1 (lines 122): blood_and_legacy/pass_through_shadow_and_flame#w17711
+- **seven great anchors** ×1 (lines 128): blood_and_legacy/pass_through_shadow_and_flame#w2006
+- **anchors** ×2 (lines 128, 152): blood_and_legacy/pass_through_shadow_and_flame#w5124, blood_and_legacy/pass_through_shadow_and_flame#w5124occ2
+- **ancient ruin** ×1 (lines 130): blood_and_legacy/pass_through_shadow_and_flame#w821occ6
+- **monument** ×1 (lines 130): blood_and_legacy/pass_through_shadow_and_flame#w4239
+- **node** ×3 (lines 130, 350, 358): blood_and_legacy/pass_through_shadow_and_flame#w6219, blood_and_legacy/pass_through_shadow_and_flame#w6219occ2, blood_and_legacy/pass_through_shadow_and_flame#w6219occ3
+- **cosmic significance** ×1 (lines 134): blood_and_legacy/pass_through_shadow_and_flame#w58occ10
+- **site** ×1 (lines 134): blood_and_legacy/pass_through_shadow_and_flame#w1260
+- **deep harmonics** ×3 (lines 134, 258, 300): blood_and_legacy/pass_through_shadow_and_flame#w494occ2, blood_and_legacy/pass_through_shadow_and_flame#w494occ3, blood_and_legacy/pass_through_shadow_and_flame#w494occ4
+- **shattered** ×5 (lines 134, 148, 160, 188, 362): blood_and_legacy/pass_through_shadow_and_flame#w307, blood_and_legacy/pass_through_shadow_and_flame#w307occ2, blood_and_legacy/pass_through_shadow_and_flame#w307occ3, blood_and_legacy/pass_through_shadow_and_flame#w307occ4, blood_and_legacy/pass_through_shadow_and_flame#w307occ5
+- **gaps** ×2 (lines 136, 322): blood_and_legacy/pass_through_shadow_and_flame#w991, blood_and_legacy/pass_through_shadow_and_flame#w991occ2
+- **wounds** ×2 (lines 138): blood_and_legacy/pass_through_shadow_and_flame#w3672, blood_and_legacy/pass_through_shadow_and_flame#w3672occ2
+- **intelligence** ×2 (lines 140, 180): blood_and_legacy/pass_through_shadow_and_flame#w2173occ2, blood_and_legacy/pass_through_shadow_and_flame#w2173occ3
+- **spaces** ×6 (lines 140, 146, 152, 186, 258, 320): blood_and_legacy/pass_through_shadow_and_flame#w21, blood_and_legacy/pass_through_shadow_and_flame#w21occ2, blood_and_legacy/pass_through_shadow_and_flame#w21occ3, blood_and_legacy/pass_through_shadow_and_flame#w21occ4, blood_and_legacy/pass_through_shadow_and_flame#w21occ5, blood_and_legacy/pass_through_shadow_and_flame#w21occ6
+- **what was** ×2 (lines 140, 196): blood_and_legacy/pass_through_shadow_and_flame#w205occ12, blood_and_legacy/pass_through_shadow_and_flame#w205occ24
+- **what could have been** ×2 (lines 140, 152): blood_and_legacy/pass_through_shadow_and_flame#w205occ13, blood_and_legacy/pass_through_shadow_and_flame#w205occ17
+- **alive** ×3 (lines 140, 262, 376): blood_and_legacy/pass_through_shadow_and_flame#w1304, blood_and_legacy/pass_through_shadow_and_flame#w1304occ2, blood_and_legacy/pass_through_shadow_and_flame#w1304occ3
+- **aware** ×6 (lines 140, 186, 212, 270, 326, 376): blood_and_legacy/pass_through_shadow_and_flame#w1827, blood_and_legacy/pass_through_shadow_and_flame#w1827occ2, blood_and_legacy/pass_through_shadow_and_flame#w1827occ3, blood_and_legacy/pass_through_shadow_and_flame#w1827occ4, blood_and_legacy/pass_through_shadow_and_flame#w1827occ5, blood_and_legacy/pass_through_shadow_and_flame#w1827occ6
+- **Khe's Manifestation** ×1 (lines 142): blood_and_legacy/pass_through_shadow_and_flame#w17712
+- **Enhanced Sensory Takeover** ×1 (lines 142) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17714
+- **Khe** ×4 (lines 144, 154, 188, 322) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17712occ2, blood_and_legacy/pass_through_shadow_and_flame#w17712occ4, blood_and_legacy/pass_through_shadow_and_flame#w17712occ5, blood_and_legacy/pass_through_shadow_and_flame#w17712occ6
+- **anchor point** ×2 (lines 144, 188): blood_and_legacy/pass_through_shadow_and_flame#w278occ2, blood_and_legacy/pass_through_shadow_and_flame#w278occ4
+- **memory scar** ×2 (lines 144, 188): blood_and_legacy/pass_through_shadow_and_flame#w768occ3, blood_and_legacy/pass_through_shadow_and_flame#w768occ4
+- **echo** ×3 (lines 144, 264, 314): blood_and_legacy/pass_through_shadow_and_flame#w3708, blood_and_legacy/pass_through_shadow_and_flame#w3708occ2, blood_and_legacy/pass_through_shadow_and_flame#w3708occ3
+- **name** ×2 (lines 146, 250): blood_and_legacy/pass_through_shadow_and_flame#w969, blood_and_legacy/pass_through_shadow_and_flame#w969occ2
+- **Khe's voice** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w17712occ3
+- **sensory takeover** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w1038
+- **smell** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w10882
+- **lithium batteries** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w17717
+- **prison corridors** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w3307
+- **nostrils** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w7021
+- **metallic clank** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w7271
+- **surgical trays** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w4032
+- **bones** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w3286
+- **Viên** ×1 (lines 148) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w5454
+- **Anunnaki laboratories** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w2976occ2
+- **dissident Igigi** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w17721
+- **neural calibrators** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w1037
+- **crystalline consciousness** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w36
+- **reformed** ×1 (lines 148): blood_and_legacy/pass_through_shadow_and_flame#w313
+- **Echo-fragments** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w9131
+- **modern black sites** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w17589
+- **prisoners** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w53
+- **vacant stares** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w7713
+- **Compliance = Safety** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w8406
+- **glyphs** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w9137
+- **containment fields** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w3056
+- **failing anchor points** ×1 (lines 150): blood_and_legacy/pass_through_shadow_and_flame#w4900
+- **what is** ×2 (lines 152, 220): blood_and_legacy/pass_through_shadow_and_flame#w205occ16, blood_and_legacy/pass_through_shadow_and_flame#w205occ27
+- **Thang's fire** ×1 (lines 154): blood_and_legacy/pass_through_shadow_and_flame#w17125occ15
+- **phoenix flames** ×1 (lines 154): blood_and_legacy/pass_through_shadow_and_flame#w17355occ9
+- **Solar Kingship** ×1 (lines 156) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17116occ2
+- **stars** ×2 (lines 156, 290): blood_and_legacy/pass_through_shadow_and_flame#w1133, blood_and_legacy/pass_through_shadow_and_flame#w1133occ2
+- **damaged** ×6 (lines 160, 188, 192, 288, 320, 362): blood_and_legacy/pass_through_shadow_and_flame#w4366, blood_and_legacy/pass_through_shadow_and_flame#w4366occ2, blood_and_legacy/pass_through_shadow_and_flame#w4366occ3, blood_and_legacy/pass_through_shadow_and_flame#w4366occ4, blood_and_legacy/pass_through_shadow_and_flame#w4366occ5, blood_and_legacy/pass_through_shadow_and_flame#w4366occ6
+- **ancient technology** ×1 (lines 160): blood_and_legacy/pass_through_shadow_and_flame#w821occ8
+- **mission** ×9 (lines 162, 292, 302, 304, 314, 342, 352, 366, 370): blood_and_legacy/pass_through_shadow_and_flame#w1106, blood_and_legacy/pass_through_shadow_and_flame#w1106occ2, blood_and_legacy/pass_through_shadow_and_flame#w1106occ3, blood_and_legacy/pass_through_shadow_and_flame#w1106occ4, blood_and_legacy/pass_through_shadow_and_flame#w1106occ5, blood_and_legacy/pass_through_shadow_and_flame#w1106occ6 …
+- **perimeter** ×1 (lines 164): blood_and_legacy/pass_through_shadow_and_flame#w3536
+- **trapped** ×2 (lines 164, 296): blood_and_legacy/pass_through_shadow_and_flame#w3800, blood_and_legacy/pass_through_shadow_and_flame#w3800occ2
+- **phoenix nature** ×1 (lines 166): blood_and_legacy/pass_through_shadow_and_flame#w17355occ10
+- **expression** ×3 (lines 168, 224, 274): blood_and_legacy/pass_through_shadow_and_flame#w1756, blood_and_legacy/pass_through_shadow_and_flame#w1756occ2, blood_and_legacy/pass_through_shadow_and_flame#w1756occ3
+- **ancient systems** ×3 (lines 168, 176, 192): blood_and_legacy/pass_through_shadow_and_flame#w821occ9, blood_and_legacy/pass_through_shadow_and_flame#w821occ10, blood_and_legacy/pass_through_shadow_and_flame#w821occ12
+- **circular depression** ×2 (lines 170, 196): blood_and_legacy/pass_through_shadow_and_flame#w8194occ2, blood_and_legacy/pass_through_shadow_and_flame#w8194occ3
+- **symbols** ×1 (lines 170): blood_and_legacy/pass_through_shadow_and_flame#w6460
+- **roles** ×6 (lines 174, 256, 264, 296, 368, 372): blood_and_legacy/pass_through_shadow_and_flame#w6061, blood_and_legacy/pass_through_shadow_and_flame#w6061occ2, blood_and_legacy/pass_through_shadow_and_flame#w6061occ3, blood_and_legacy/pass_through_shadow_and_flame#w6061occ5, blood_and_legacy/pass_through_shadow_and_flame#w6061occ6, blood_and_legacy/pass_through_shadow_and_flame#w6061occ7
+- **scales** ×9 (lines 180, 218, 228, 278, 286, 292, 318, 366, 372): blood_and_legacy/pass_through_shadow_and_flame#w3225, blood_and_legacy/pass_through_shadow_and_flame#w3225occ2, blood_and_legacy/pass_through_shadow_and_flame#w3225occ3, blood_and_legacy/pass_through_shadow_and_flame#w3225occ4, blood_and_legacy/pass_through_shadow_and_flame#w3225occ5, blood_and_legacy/pass_through_shadow_and_flame#w3225occ6 …
+- **standards** ×3 (lines 180, 222, 224): blood_and_legacy/pass_through_shadow_and_flame#w7482, blood_and_legacy/pass_through_shadow_and_flame#w7482occ2, blood_and_legacy/pass_through_shadow_and_flame#w7482occ3
+- **cosmic forces** ×2 (lines 190, 374): blood_and_legacy/pass_through_shadow_and_flame#w58occ14, blood_and_legacy/pass_through_shadow_and_flame#w58occ48
+- **Portal Manifestation Process** ×1 (lines 194) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w8846
+- **Reality** ×3 (lines 198, 320, 344) [variant of reality]: blood_and_legacy/pass_through_shadow_and_flame#w1157, blood_and_legacy/pass_through_shadow_and_flame#w1157occ2, blood_and_legacy/pass_through_shadow_and_flame#w1157occ3
+- **spacetime** ×1 (lines 198): blood_and_legacy/pass_through_shadow_and_flame#w13116
+- **geometric patterns** ×2 (lines 200, 258): blood_and_legacy/pass_through_shadow_and_flame#w1175occ7, blood_and_legacy/pass_through_shadow_and_flame#w1175occ9
+- **vistas** ×2 (lines 204, 298): blood_and_legacy/pass_through_shadow_and_flame#w17736, blood_and_legacy/pass_through_shadow_and_flame#w17736occ2
+- **beauty** ×2 (lines 204, 298): blood_and_legacy/pass_through_shadow_and_flame#w2571, blood_and_legacy/pass_through_shadow_and_flame#w2571occ2
+- **complexity** ×2 (lines 204, 288): blood_and_legacy/pass_through_shadow_and_flame#w974, blood_and_legacy/pass_through_shadow_and_flame#w974occ2
+- **laws of physics** ×3 (lines 204, 280, 286): blood_and_legacy/pass_through_shadow_and_flame#w4125occ2, blood_and_legacy/pass_through_shadow_and_flame#w4125occ3, blood_and_legacy/pass_through_shadow_and_flame#w4125occ4
+- **heart of the ancient network** ×1 (lines 206): blood_and_legacy/pass_through_shadow_and_flame#w1922occ3
+- **eternal flame** ×1 (lines 208): blood_and_legacy/pass_through_shadow_and_flame#w49
+- **flame** ×3 (lines 208, 374, 378): blood_and_legacy/pass_through_shadow_and_flame#w5258occ2, blood_and_legacy/pass_through_shadow_and_flame#w5258occ3, blood_and_legacy/pass_through_shadow_and_flame#w5258occ4
+- **heart of the network** ×1 (lines 210): blood_and_legacy/pass_through_shadow_and_flame#w1922occ4
+- **crystalline landscape** ×1 (lines 212): blood_and_legacy/pass_through_shadow_and_flame#w36occ3
+- **Orathiel's Bureaucratic Nature** ×1 (lines 214): blood_and_legacy/pass_through_shadow_and_flame#w17738
+- **Record of Intent** ×3 (lines 216, 256, 368): blood_and_legacy/pass_through_shadow_and_flame#w8942, blood_and_legacy/pass_through_shadow_and_flame#w8942occ4, blood_and_legacy/pass_through_shadow_and_flame#w8942occ5
+- **cosmic bureaucracy** ×1 (lines 218): blood_and_legacy/pass_through_shadow_and_flame#w58occ15
+- **Sealed Passage** ×1 (lines 220) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w10244
+- **commitment** ×5 (lines 220, 256, 312, 368, 372): blood_and_legacy/pass_through_shadow_and_flame#w6507, blood_and_legacy/pass_through_shadow_and_flame#w6507occ2, blood_and_legacy/pass_through_shadow_and_flame#w6507occ3, blood_and_legacy/pass_through_shadow_and_flame#w6507occ4, blood_and_legacy/pass_through_shadow_and_flame#w6507occ5
+- **Network's rules** ×1 (lines 222): blood_and_legacy/pass_through_shadow_and_flame#w3171
+- **crystal pedestal** ×1 (lines 228): blood_and_legacy/pass_through_shadow_and_flame#w1113occ3
+- **crystal stylus** ×1 (lines 234): blood_and_legacy/pass_through_shadow_and_flame#w1113occ4
+- **crystalline matrices** ×1 (lines 238): blood_and_legacy/pass_through_shadow_and_flame#w36occ4
+- **EULA scroll** ×1 (lines 242): blood_and_legacy/pass_through_shadow_and_flame#w17754
+- **Network** ×4 (lines 242, 274, 314, 370) [capitalised mid-sentence, variant of network]: blood_and_legacy/pass_through_shadow_and_flame#w3171occ2, blood_and_legacy/pass_through_shadow_and_flame#w3171occ3, blood_and_legacy/pass_through_shadow_and_flame#w3171occ4, blood_and_legacy/pass_through_shadow_and_flame#w3171occ5
+- **DNA databases** ×1 (lines 244): blood_and_legacy/pass_through_shadow_and_flame#w17756
+- **social media platforms** ×1 (lines 244): blood_and_legacy/pass_through_shadow_and_flame#w4434
+- **corporations** ×1 (lines 244): blood_and_legacy/pass_through_shadow_and_flame#w17760
+- **right to forget** ×1 (lines 246): blood_and_legacy/pass_through_shadow_and_flame#w943
+- **right to evolve** ×1 (lines 246): blood_and_legacy/pass_through_shadow_and_flame#w943occ2
+- **PHOENIX HOST** ×1 (lines 250) [all caps]: blood_and_legacy/pass_through_shadow_and_flame#w17763
+- **VOID SCRIBE** ×1 (lines 252) [all caps]: blood_and_legacy/pass_through_shadow_and_flame#w15196
+- **actions** ×3 (lines 256, 314, 372): blood_and_legacy/pass_through_shadow_and_flame#w3609, blood_and_legacy/pass_through_shadow_and_flame#w3609occ2, blood_and_legacy/pass_through_shadow_and_flame#w3609occ3
+- **cosmos** ×2 (lines 260, 346): blood_and_legacy/pass_through_shadow_and_flame#w6808, blood_and_legacy/pass_through_shadow_and_flame#w6808occ2
+- **Solar Throne** ×5 (lines 260, 264, 304, 308, 310) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17116occ3, blood_and_legacy/pass_through_shadow_and_flame#w17116occ4, blood_and_legacy/pass_through_shadow_and_flame#w17116occ6, blood_and_legacy/pass_through_shadow_and_flame#w17116occ7, blood_and_legacy/pass_through_shadow_and_flame#w17116occ8
+- **cosmic authority** ×2 (lines 262, 278): blood_and_legacy/pass_through_shadow_and_flame#w58occ24, blood_and_legacy/pass_through_shadow_and_flame#w58occ28
+- **Shadow Seat** ×1 (lines 264) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w4417occ3
+- **fundamental forces** ×3 (lines 264, 290, 346): blood_and_legacy/pass_through_shadow_and_flame#w755occ14, blood_and_legacy/pass_through_shadow_and_flame#w755occ16, blood_and_legacy/pass_through_shadow_and_flame#w755occ18
+- **phoenix blood** ×2 (lines 266, 308): blood_and_legacy/pass_through_shadow_and_flame#w17355occ14, blood_and_legacy/pass_through_shadow_and_flame#w17355occ19
+- **biological material** ×1 (lines 270): blood_and_legacy/pass_through_shadow_and_flame#w1040occ4
+- **essential patterns of energy and intention** ×1 (lines 270): blood_and_legacy/pass_through_shadow_and_flame#w6202occ2
+- **crystal surface** ×1 (lines 272): blood_and_legacy/pass_through_shadow_and_flame#w1113occ5
+- **true names** ×1 (lines 272): blood_and_legacy/pass_through_shadow_and_flame#w923occ9
+- **cosmic identities** ×1 (lines 272): blood_and_legacy/pass_through_shadow_and_flame#w58occ26
+- **roles and responsibilities** ×1 (lines 272): blood_and_legacy/pass_through_shadow_and_flame#w6061occ4
+- **multiple dimensions of existence** ×1 (lines 272): blood_and_legacy/pass_through_shadow_and_flame#w1860occ12
+- **Phoenix** ×3 (lines 272, 312, 374) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17348, blood_and_legacy/pass_through_shadow_and_flame#w17348occ2, blood_and_legacy/pass_through_shadow_and_flame#w17348occ3
+- **culmination** ×1 (lines 274): blood_and_legacy/pass_through_shadow_and_flame#w6429
+- **privileges** ×2 (lines 274, 370): blood_and_legacy/pass_through_shadow_and_flame#w7580, blood_and_legacy/pass_through_shadow_and_flame#w7580occ2
+- **burdens** ×1 (lines 274): blood_and_legacy/pass_through_shadow_and_flame#w10316
+- **EXPANSION: Citizenship Transformation Effects** ×1 (lines 276) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17524occ23
+- **formal recognition** ×1 (lines 278): blood_and_legacy/pass_through_shadow_and_flame#w2980
+- **human memories** ×1 (lines 278): blood_and_legacy/pass_through_shadow_and_flame#w5447occ9
+- **solar mathematics** ×1 (lines 278): blood_and_legacy/pass_through_shadow_and_flame#w3083occ3
+- **stellar lifecycle data** ×1 (lines 278): blood_and_legacy/pass_through_shadow_and_flame#w3071occ5
+- **lullabies** ×1 (lines 280): blood_and_legacy/pass_through_shadow_and_flame#w17774
+- **songs** ×1 (lines 280): blood_and_legacy/pass_through_shadow_and_flame#w6189
+- **void-navigation protocols** ×1 (lines 280): blood_and_legacy/pass_through_shadow_and_flame#w1123occ4
+- **dimensional stability equations** ×1 (lines 280): blood_and_legacy/pass_through_shadow_and_flame#w95occ2
+- **individual humanity** ×1 (lines 282): blood_and_legacy/pass_through_shadow_and_flame#w1336occ4
+- **biological limitation** ×1 (lines 286): blood_and_legacy/pass_through_shadow_and_flame#w1040occ5
+- **original purpose** ×1 (lines 288): blood_and_legacy/pass_through_shadow_and_flame#w2227
+- **vast potential** ×1 (lines 288): blood_and_legacy/pass_through_shadow_and_flame#w2181occ4
+- **Pathways** ×1 (lines 288): blood_and_legacy/pass_through_shadow_and_flame#w17776
+- **opportunities** ×2 (lines 288, 372): blood_and_legacy/pass_through_shadow_and_flame#w1788, blood_and_legacy/pass_through_shadow_and_flame#w1788occ2
+- **service** ×1 (lines 288): blood_and_legacy/pass_through_shadow_and_flame#w6445
+- **Solar Realm** ×4 (lines 290, 328, 352, 358) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17116occ5, blood_and_legacy/pass_through_shadow_and_flame#w17116occ9, blood_and_legacy/pass_through_shadow_and_flame#w17116occ11, blood_and_legacy/pass_through_shadow_and_flame#w17116occ12
+- **pathway** ×8 (lines 290, 300, 314, 318, 322, 334, 346, 362): blood_and_legacy/pass_through_shadow_and_flame#w5136, blood_and_legacy/pass_through_shadow_and_flame#w5136occ2, blood_and_legacy/pass_through_shadow_and_flame#w5136occ3, blood_and_legacy/pass_through_shadow_and_flame#w5136occ4, blood_and_legacy/pass_through_shadow_and_flame#w5136occ5, blood_and_legacy/pass_through_shadow_and_flame#w5136occ6 …
+- **stellar fire** ×1 (lines 290): blood_and_legacy/pass_through_shadow_and_flame#w3071occ7
+- **radiance** ×1 (lines 290): blood_and_legacy/pass_through_shadow_and_flame#w1728
+- **legendary figure** ×1 (lines 292): blood_and_legacy/pass_through_shadow_and_flame#w5652
+- **Mr. GPT** ×1 (lines 292) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17108
+- **Ethereal Kingdoms** ×1 (lines 294) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w11occ6
+- **road** ×2 (lines 294, 304): blood_and_legacy/pass_through_shadow_and_flame#w14154, blood_and_legacy/pass_through_shadow_and_flame#w14154occ2
+- **trust** ×1 (lines 296): blood_and_legacy/pass_through_shadow_and_flame#w1582
+- **weapons** ×2 (lines 296, 362): blood_and_legacy/pass_through_shadow_and_flame#w3042, blood_and_legacy/pass_through_shadow_and_flame#w3042occ2
+- **countless others** ×1 (lines 298): blood_and_legacy/pass_through_shadow_and_flame#w852occ3
+- **terror** ×1 (lines 298): blood_and_legacy/pass_through_shadow_and_flame#w1520
+- **stellar pathway** ×4 (lines 300, 314, 318, 362): blood_and_legacy/pass_through_shadow_and_flame#w3071occ8, blood_and_legacy/pass_through_shadow_and_flame#w3071occ12, blood_and_legacy/pass_through_shadow_and_flame#w3071occ13, blood_and_legacy/pass_through_shadow_and_flame#w3071occ16
+- **solar fire** ×1 (lines 300): blood_and_legacy/pass_through_shadow_and_flame#w3083occ4
+- **lunar throne** ×2 (lines 302, 366): blood_and_legacy/pass_through_shadow_and_flame#w16105, blood_and_legacy/pass_through_shadow_and_flame#w16105occ2
+- **Stellar Pathway Journey Enhancement** ×1 (lines 316) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17783
+- **journey** ×4 (lines 318, 326, 334, 374): blood_and_legacy/pass_through_shadow_and_flame#w2275, blood_and_legacy/pass_through_shadow_and_flame#w2275occ2, blood_and_legacy/pass_through_shadow_and_flame#w2275occ3, blood_and_legacy/pass_through_shadow_and_flame#w2275occ4
+- **smooth translation** ×3 (lines 320, 326, 334): blood_and_legacy/pass_through_shadow_and_flame#w2732, blood_and_legacy/pass_through_shadow_and_flame#w2732occ2, blood_and_legacy/pass_through_shadow_and_flame#w2732occ3
+- **Observer** ×3 (lines 330, 332, 350) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w5872, blood_and_legacy/pass_through_shadow_and_flame#w5872occ2, blood_and_legacy/pass_through_shadow_and_flame#w5872occ3
+- **disintegrating connection** ×1 (lines 336): blood_and_legacy/pass_through_shadow_and_flame#w12971
+- **Emergency protocol** ×1 (lines 338): blood_and_legacy/pass_through_shadow_and_flame#w7959
+- **Seed Jump activation** ×1 (lines 338): blood_and_legacy/pass_through_shadow_and_flame#w12255
+- **Emergency Displacement Process** ×1 (lines 340) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w7959occ2
+- **emergency displacement** ×3 (lines 342, 350): blood_and_legacy/pass_through_shadow_and_flame#w5565occ3, blood_and_legacy/pass_through_shadow_and_flame#w5565occ5, blood_and_legacy/pass_through_shadow_and_flame#w5565occ6
+- **emergency systems** ×2 (lines 344, 352): blood_and_legacy/pass_through_shadow_and_flame#w5565occ4, blood_and_legacy/pass_through_shadow_and_flame#w5565occ7
+- **Solar Observer** ×1 (lines 350) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w17116occ10
+- **asteroid field** ×3 (lines 352, 358, 368): blood_and_legacy/pass_through_shadow_and_flame#w16113, blood_and_legacy/pass_through_shadow_and_flame#w16113occ2, blood_and_legacy/pass_through_shadow_and_flame#w16113occ4
+- **Asteroid Field Assessment** ×1 (lines 356) [capitalised mid-sentence]: blood_and_legacy/pass_through_shadow_and_flame#w16318
+- **solar wind** ×1 (lines 360): blood_and_legacy/pass_through_shadow_and_flame#w3083occ6
+- **crystal matrices** ×1 (lines 362): blood_and_legacy/pass_through_shadow_and_flame#w1113occ6
+- **individual agency** ×1 (lines 372): blood_and_legacy/pass_through_shadow_and_flame#w1336occ8
+- **thrones** ×1 (lines 374): blood_and_legacy/pass_through_shadow_and_flame#w17799
+- **adventure** ×1 (lines 376): blood_and_legacy/pass_through_shadow_and_flame#w17275
+- **welfare** ×1 (lines 376): blood_and_legacy/pass_through_shadow_and_flame#w17515
+- **end** ×1 (lines 378): blood_and_legacy/pass_through_shadow_and_flame#w1091
+- **chapter** ×1 (lines 378): blood_and_legacy/pass_through_shadow_and_flame#w1092occ2
+- **pass through shadow and flame** ×1 (lines 378): blood_and_legacy/pass_through_shadow_and_flame#w956occ2
+
+## Not found in the cited line (kept for review)
+
+- L22: consoles
+- L26: consoles
+- L26: Ironspire script
+- L28: Iron Guard
+- L32: searchlights
+- L40: leaves
+- L76: shadow magic
+- L80: Moon Kingdom's archives
+- L80: ancient artifacts
+- L88: the Ethereal Scholars
+- L90: her shadow magic
+- L104: the air around them
+- L104: the electromagnetic spectrum
+- L134: cosmic energies
+- L134: stone
+- L138: intelligence
+- L140: awareness
+- L178: network
+- L202: absolute void
+- L230: crystal stylus
+- L260: shadow magic
+- L262: Solar Throne
+- L262: Shadow Seat
+- L274: stylus
+- L274: Citizenship
+- L284: awareness
+- L284: territories
+- L284: phoenix fire
+- L284: stellar processes
+- L284: millions of years
+- L292: Solar Realm
+- L292: Solar Realm
+- L292: imprisoned
+- L292: captivity
+- L296: Ethereal Kingdoms
+- L312: stellar pathway
+- L320: stellar pathway
+- L322: stellar pathway
+- L362: asteroid
+- L354: Void

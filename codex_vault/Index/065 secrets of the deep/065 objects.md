@@ -1,0 +1,627 @@
+---
+chapter_number: '065'
+chapter: blood_and_legacy/secrets_of_the_deep
+index_kind: objects
+source: book_11_blood_and_legacy/065_secrets_of_the_deep.md
+source_sha256: 216b1aceeb6af68555e2569a2527c1cc0641433c1d5dc5365f0125785e344ee9
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · blood_and_legacy/secrets_of_the_deep
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **geometric water channels** ×1 (lines 6): blood_and_legacy/secrets_of_the_deep#w1175
+- **Falcon Ridge** ×5 (lines 6, 18, 230, 262, 444) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w14716, blood_and_legacy/secrets_of_the_deep#w14716occ2, blood_and_legacy/secrets_of_the_deep#w14716occ3, blood_and_legacy/secrets_of_the_deep#w14716occ4, blood_and_legacy/secrets_of_the_deep#w14716occ5
+- **Tran** ×47 (lines 6, 10, 12, 18, 26, 32, 34, 36, 74, 90, 92, 108, 112, 120, 124, 132, 136, 162, 182, 202, 216, 220, 224, 232, 238, 254, 278, 290, 310, 316, 322, 324, 330, 340, 346, 354, 356, 358, 362, 372, 380, 390, 406, 436, 458, 472, 476) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w5453, blood_and_legacy/secrets_of_the_deep#w5453occ2, blood_and_legacy/secrets_of_the_deep#w5453occ3, blood_and_legacy/secrets_of_the_deep#w5453occ4, blood_and_legacy/secrets_of_the_deep#w5453occ5, blood_and_legacy/secrets_of_the_deep#w5453occ6 …
+- **Viên** ×45 (lines 6, 10, 12, 20, 26, 42, 44, 48, 58, 82, 90, 102, 118, 120, 138, 146, 156, 158, 194, 224, 230, 246, 260, 292, 312, 314, 316, 326, 330, 332, 342, 346, 350, 366, 372, 376, 388, 396, 406, 418, 444, 460, 470, 474) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w5454, blood_and_legacy/secrets_of_the_deep#w5454occ2, blood_and_legacy/secrets_of_the_deep#w5454occ3, blood_and_legacy/secrets_of_the_deep#w5454occ4, blood_and_legacy/secrets_of_the_deep#w5454occ5, blood_and_legacy/secrets_of_the_deep#w5454occ6 …
+- **voice** ×34 (lines 6, 48, 70, 76, 92, 100, 116, 126, 140, 148, 156, 178, 196, 202, 232, 238, 246, 250, 266, 286, 290, 298, 312, 320, 342, 370, 380, 386, 396, 432, 444, 466, 470, 476): blood_and_legacy/secrets_of_the_deep#w1472, blood_and_legacy/secrets_of_the_deep#w1472occ2, blood_and_legacy/secrets_of_the_deep#w1472occ3, blood_and_legacy/secrets_of_the_deep#w1472occ4, blood_and_legacy/secrets_of_the_deep#w1472occ5, blood_and_legacy/secrets_of_the_deep#w1472occ6 …
+- **words** ×39 (lines 6, 80, 94, 130, 134, 150, 158, 160, 166, 172, 176, 184, 190, 192, 198, 204, 208, 234, 244, 248, 262, 268, 294, 300, 320, 364, 372, 388, 398, 404, 410, 414, 422, 426, 434, 438, 446, 456): blood_and_legacy/secrets_of_the_deep#w1130, blood_and_legacy/secrets_of_the_deep#w1130occ2, blood_and_legacy/secrets_of_the_deep#w1130occ3, blood_and_legacy/secrets_of_the_deep#w1130occ4, blood_and_legacy/secrets_of_the_deep#w1130occ5, blood_and_legacy/secrets_of_the_deep#w1130occ6 …
+- **harmonics** ×9 (lines 6, 70, 158, 252, 258, 284, 298, 342, 480): blood_and_legacy/secrets_of_the_deep#w998, blood_and_legacy/secrets_of_the_deep#w998occ2, blood_and_legacy/secrets_of_the_deep#w998occ3, blood_and_legacy/secrets_of_the_deep#w998occ4, blood_and_legacy/secrets_of_the_deep#w998occ5, blood_and_legacy/secrets_of_the_deep#w998occ6 …
+- **consciousness** ×67 (lines 6, 16, 60, 66, 70, 78, 80, 82, 84, 92, 94, 98, 106, 120, 126, 132, 138, 142, 158, 160, 162, 164, 166, 168, 174, 180, 184, 186, 188, 190, 210, 266, 272, 282, 288, 302, 304, 306, 316, 318, 322, 326, 332, 334, 336, 340, 344, 346, 348, 354, 356, 362, 364, 366, 370, 374, 376, 378, 408, 418, 440, 472, 484): blood_and_legacy/secrets_of_the_deep#w30, blood_and_legacy/secrets_of_the_deep#w30occ2, blood_and_legacy/secrets_of_the_deep#w30occ3, blood_and_legacy/secrets_of_the_deep#w30occ4, blood_and_legacy/secrets_of_the_deep#w30occ5, blood_and_legacy/secrets_of_the_deep#w30occ6 …
+- **stonework** ×2 (lines 6, 40): blood_and_legacy/secrets_of_the_deep#w776, blood_and_legacy/secrets_of_the_deep#w776occ2
+- **pulse** ×6 (lines 6, 44, 286, 300, 338, 406): blood_and_legacy/secrets_of_the_deep#w1838, blood_and_legacy/secrets_of_the_deep#w1838occ2, blood_and_legacy/secrets_of_the_deep#w1838occ3, blood_and_legacy/secrets_of_the_deep#w1838occ4, blood_and_legacy/secrets_of_the_deep#w1838occ5, blood_and_legacy/secrets_of_the_deep#w1838occ6
+- **blood** ×21 (lines 6, 10, 18, 20, 42, 48, 74, 82, 90, 124, 132, 146, 148, 162, 310, 350, 388, 422, 470) [variant of Blood]: blood_and_legacy/secrets_of_the_deep#w3611, blood_and_legacy/secrets_of_the_deep#w3611occ2, blood_and_legacy/secrets_of_the_deep#w3611occ3, blood_and_legacy/secrets_of_the_deep#w3611occ4, blood_and_legacy/secrets_of_the_deep#w3611occ5, blood_and_legacy/secrets_of_the_deep#w3611occ6 …
+- **recognition** ×32 (lines 6, 48, 60, 82, 90, 102, 108, 124, 126, 146, 152, 162, 164, 202, 218, 230, 232, 248, 268, 290, 312, 350, 380, 396, 402, 410, 416, 424, 444, 468, 478, 480): blood_and_legacy/secrets_of_the_deep#w89, blood_and_legacy/secrets_of_the_deep#w89occ2, blood_and_legacy/secrets_of_the_deep#w89occ3, blood_and_legacy/secrets_of_the_deep#w89occ4, blood_and_legacy/secrets_of_the_deep#w89occ5, blood_and_legacy/secrets_of_the_deep#w89occ6 …
+- **patterns** ×18 (lines 6, 22, 36, 68, 80, 104, 106, 152, 154, 196, 202, 322, 330, 430, 436, 444, 460, 470): blood_and_legacy/secrets_of_the_deep#w97, blood_and_legacy/secrets_of_the_deep#w97occ2, blood_and_legacy/secrets_of_the_deep#w97occ3, blood_and_legacy/secrets_of_the_deep#w97occ4, blood_and_legacy/secrets_of_the_deep#w97occ5, blood_and_legacy/secrets_of_the_deep#w97occ6 …
+- **destinies** ×3 (lines 6, 138, 450): blood_and_legacy/secrets_of_the_deep#w3015, blood_and_legacy/secrets_of_the_deep#w3015occ2, blood_and_legacy/secrets_of_the_deep#w3015occ3
+- **ancient** ×15 (lines 10, 36, 52, 54, 60, 70, 82, 106, 262, 334, 346, 354, 374, 404, 480): blood_and_legacy/secrets_of_the_deep#w821, blood_and_legacy/secrets_of_the_deep#w821occ2, blood_and_legacy/secrets_of_the_deep#w821occ3, blood_and_legacy/secrets_of_the_deep#w821occ4, blood_and_legacy/secrets_of_the_deep#w821occ5, blood_and_legacy/secrets_of_the_deep#w821occ6 …
+- **awareness** ×18 (lines 10, 68, 102, 140, 146, 164, 176, 196, 202, 208, 232, 290, 302, 370, 374, 426, 462, 472): blood_and_legacy/secrets_of_the_deep#w83, blood_and_legacy/secrets_of_the_deep#w83occ2, blood_and_legacy/secrets_of_the_deep#w83occ3, blood_and_legacy/secrets_of_the_deep#w83occ4, blood_and_legacy/secrets_of_the_deep#w83occ5, blood_and_legacy/secrets_of_the_deep#w83occ6 …
+- **forces** ×29 (lines 10, 20, 34, 48, 50, 82, 106, 138, 176, 180, 184, 194, 218, 232, 252, 262, 282, 288, 294, 298, 304, 322, 342, 406, 470, 474, 478, 482, 484): blood_and_legacy/secrets_of_the_deep#w476, blood_and_legacy/secrets_of_the_deep#w476occ2, blood_and_legacy/secrets_of_the_deep#w476occ3, blood_and_legacy/secrets_of_the_deep#w476occ4, blood_and_legacy/secrets_of_the_deep#w476occ5, blood_and_legacy/secrets_of_the_deep#w476occ6 …
+- **boots** ×1 (lines 10): blood_and_legacy/secrets_of_the_deep#w11037
+- **crimson blood** ×1 (lines 10) [variant of Crimson Blood]: blood_and_legacy/secrets_of_the_deep#w7797
+- **temporal** ×17 (lines 10, 20, 26, 42, 58, 90, 104, 144, 146, 158, 260, 316, 342, 376, 406, 470, 474): blood_and_legacy/secrets_of_the_deep#w133, blood_and_legacy/secrets_of_the_deep#w133occ2, blood_and_legacy/secrets_of_the_deep#w133occ3, blood_and_legacy/secrets_of_the_deep#w133occ4, blood_and_legacy/secrets_of_the_deep#w133occ5, blood_and_legacy/secrets_of_the_deep#w133occ7 …
+- **commitment** ×8 (lines 12, 208, 308, 408, 412, 438, 478, 482): blood_and_legacy/secrets_of_the_deep#w6507, blood_and_legacy/secrets_of_the_deep#w6507occ2, blood_and_legacy/secrets_of_the_deep#w6507occ3, blood_and_legacy/secrets_of_the_deep#w6507occ4, blood_and_legacy/secrets_of_the_deep#w6507occ5, blood_and_legacy/secrets_of_the_deep#w6507occ6 …
+- **sacrifice** ×8 (lines 12, 128, 132, 136, 162, 174, 422): blood_and_legacy/secrets_of_the_deep#w2895, blood_and_legacy/secrets_of_the_deep#w2895occ2, blood_and_legacy/secrets_of_the_deep#w2895occ3, blood_and_legacy/secrets_of_the_deep#w2895occ4, blood_and_legacy/secrets_of_the_deep#w2895occ5, blood_and_legacy/secrets_of_the_deep#w2895occ6 …
+- **END EXPANSION** ×10 (lines 14, 30, 46, 62, 122, 226, 280, 368, 392, 464) [all caps]: blood_and_legacy/secrets_of_the_deep#w10872, blood_and_legacy/secrets_of_the_deep#w10872occ2, blood_and_legacy/secrets_of_the_deep#w10872occ3, blood_and_legacy/secrets_of_the_deep#w10872occ4, blood_and_legacy/secrets_of_the_deep#w10872occ5, blood_and_legacy/secrets_of_the_deep#w10872occ6 …
+- **forgotten** ×4 (lines 16, 206, 432, 476): blood_and_legacy/secrets_of_the_deep#w2318, blood_and_legacy/secrets_of_the_deep#w2318occ2, blood_and_legacy/secrets_of_the_deep#w2318occ3, blood_and_legacy/secrets_of_the_deep#w2318occ4
+- **potentials** ×2 (lines 16, 102): blood_and_legacy/secrets_of_the_deep#w17546, blood_and_legacy/secrets_of_the_deep#w17546occ2
+- **development** ×27 (lines 16, 80, 92, 98, 106, 138, 146, 152, 162, 168, 176, 180, 182, 262, 288, 294, 298, 302, 386, 408, 420, 430, 436, 438, 444, 448, 454): blood_and_legacy/secrets_of_the_deep#w2794, blood_and_legacy/secrets_of_the_deep#w2794occ2, blood_and_legacy/secrets_of_the_deep#w2794occ3, blood_and_legacy/secrets_of_the_deep#w2794occ4, blood_and_legacy/secrets_of_the_deep#w2794occ5, blood_and_legacy/secrets_of_the_deep#w2794occ6 …
+- **purposes** ×5 (lines 16, 312, 326, 444, 482): blood_and_legacy/secrets_of_the_deep#w1193, blood_and_legacy/secrets_of_the_deep#w1193occ2, blood_and_legacy/secrets_of_the_deep#w1193occ3, blood_and_legacy/secrets_of_the_deep#w1193occ4, blood_and_legacy/secrets_of_the_deep#w1193occ5
+- **individual** ×15 (lines 16, 100, 124, 132, 134, 170, 174, 370, 410, 412, 424, 428, 442, 446, 482): blood_and_legacy/secrets_of_the_deep#w1336, blood_and_legacy/secrets_of_the_deep#w1336occ2, blood_and_legacy/secrets_of_the_deep#w1336occ3, blood_and_legacy/secrets_of_the_deep#w1336occ4, blood_and_legacy/secrets_of_the_deep#w1336occ5, blood_and_legacy/secrets_of_the_deep#w1336occ6 …
+- **understanding** ×66 (lines 16, 34, 40, 50, 64, 72, 76, 78, 82, 90, 92, 96, 100, 124, 138, 142, 146, 150, 152, 162, 170, 176, 178, 180, 188, 190, 192, 196, 198, 204, 208, 248, 262, 266, 272, 276, 292, 306, 308, 310, 322, 324, 326, 330, 334, 340, 350, 374, 380, 384, 394, 410, 412, 422, 432, 434, 436, 440, 444, 446, 450, 456, 462, 478): blood_and_legacy/secrets_of_the_deep#w638, blood_and_legacy/secrets_of_the_deep#w638occ2, blood_and_legacy/secrets_of_the_deep#w638occ3, blood_and_legacy/secrets_of_the_deep#w638occ4, blood_and_legacy/secrets_of_the_deep#w638occ5, blood_and_legacy/secrets_of_the_deep#w638occ6 …
+- **crimson** ×9 (lines 18, 42, 58, 74, 120, 316, 340, 372, 460): blood_and_legacy/secrets_of_the_deep#w7797occ2, blood_and_legacy/secrets_of_the_deep#w7797occ3, blood_and_legacy/secrets_of_the_deep#w7797occ4, blood_and_legacy/secrets_of_the_deep#w7797occ5, blood_and_legacy/secrets_of_the_deep#w7797occ7, blood_and_legacy/secrets_of_the_deep#w7797occ11 …
+- **precision** ×3 (lines 18, 40, 314): blood_and_legacy/secrets_of_the_deep#w153, blood_and_legacy/secrets_of_the_deep#w153occ2, blood_and_legacy/secrets_of_the_deep#w153occ4
+- **resonate** ×5 (lines 18, 252, 284, 342, 480): blood_and_legacy/secrets_of_the_deep#w1506, blood_and_legacy/secrets_of_the_deep#w1506occ2, blood_and_legacy/secrets_of_the_deep#w1506occ3, blood_and_legacy/secrets_of_the_deep#w1506occ4, blood_and_legacy/secrets_of_the_deep#w1506occ5
+- **heritage** ×7 (lines 18, 132, 146, 174, 340, 350, 482): blood_and_legacy/secrets_of_the_deep#w4739, blood_and_legacy/secrets_of_the_deep#w4739occ2, blood_and_legacy/secrets_of_the_deep#w4739occ3, blood_and_legacy/secrets_of_the_deep#w4739occ4, blood_and_legacy/secrets_of_the_deep#w4739occ5, blood_and_legacy/secrets_of_the_deep#w4739occ6 …
+- **scythe** ×13 (lines 18, 220, 224, 254, 278, 310, 318, 322, 330, 340, 380, 390, 406): blood_and_legacy/secrets_of_the_deep#w17161, blood_and_legacy/secrets_of_the_deep#w17161occ2, blood_and_legacy/secrets_of_the_deep#w17161occ3, blood_and_legacy/secrets_of_the_deep#w17161occ4, blood_and_legacy/secrets_of_the_deep#w17161occ5, blood_and_legacy/secrets_of_the_deep#w17161occ6 …
+- **balance** ×4 (lines 18, 178, 236, 448): blood_and_legacy/secrets_of_the_deep#w178, blood_and_legacy/secrets_of_the_deep#w178occ2, blood_and_legacy/secrets_of_the_deep#w178occ3, blood_and_legacy/secrets_of_the_deep#w178occ4
+- **steel** ×2 (lines 18, 278): blood_and_legacy/secrets_of_the_deep#w8619, blood_and_legacy/secrets_of_the_deep#w8619occ2
+- **journey** ×8 (lines 20, 208, 394, 416, 454, 462, 476, 478): blood_and_legacy/secrets_of_the_deep#w2275, blood_and_legacy/secrets_of_the_deep#w2275occ2, blood_and_legacy/secrets_of_the_deep#w2275occ3, blood_and_legacy/secrets_of_the_deep#w2275occ4, blood_and_legacy/secrets_of_the_deep#w2275occ5, blood_and_legacy/secrets_of_the_deep#w2275occ6 …
+- **Adrenochrome-enhanced blood** ×1 (lines 20): blood_and_legacy/secrets_of_the_deep#w17803
+- **enhanced** ×9 (lines 20, 26, 42, 48, 74, 156, 232, 322, 472): blood_and_legacy/secrets_of_the_deep#w3189, blood_and_legacy/secrets_of_the_deep#w3189occ2, blood_and_legacy/secrets_of_the_deep#w3189occ3, blood_and_legacy/secrets_of_the_deep#w3189occ4, blood_and_legacy/secrets_of_the_deep#w3189occ5, blood_and_legacy/secrets_of_the_deep#w3189occ7 …
+- **potential** ×8 (lines 20, 150, 268, 294, 308, 328, 484): blood_and_legacy/secrets_of_the_deep#w40, blood_and_legacy/secrets_of_the_deep#w40occ2, blood_and_legacy/secrets_of_the_deep#w40occ3, blood_and_legacy/secrets_of_the_deep#w40occ4, blood_and_legacy/secrets_of_the_deep#w40occ5, blood_and_legacy/secrets_of_the_deep#w40occ6 …
+- **dimensions** ×6 (lines 20, 52, 68, 216, 236, 406) [?]: blood_and_legacy/secrets_of_the_deep#w250, blood_and_legacy/secrets_of_the_deep#w250occ2, blood_and_legacy/secrets_of_the_deep#w250occ3, blood_and_legacy/secrets_of_the_deep#w250occ4, blood_and_legacy/secrets_of_the_deep#w250occ5, blood_and_legacy/secrets_of_the_deep#w250occ6
+- **power** ×19 (lines 20, 34, 48, 82, 120, 130, 132, 144, 268, 290, 308, 310, 324, 336, 340, 350, 402, 422, 482) [variant of Power]: blood_and_legacy/secrets_of_the_deep#w2566, blood_and_legacy/secrets_of_the_deep#w2566occ2, blood_and_legacy/secrets_of_the_deep#w2566occ3, blood_and_legacy/secrets_of_the_deep#w2566occ4, blood_and_legacy/secrets_of_the_deep#w2566occ5, blood_and_legacy/secrets_of_the_deep#w2566occ6 …
+- **abilities** ×32 (lines 20, 130, 146, 158, 208, 272, 308, 310, 312, 314, 316, 320, 322, 326, 328, 332, 334, 342, 344, 346, 348, 350, 372, 376, 412, 416, 424, 434, 440, 470, 478, 482): blood_and_legacy/secrets_of_the_deep#w593, blood_and_legacy/secrets_of_the_deep#w593occ2, blood_and_legacy/secrets_of_the_deep#w593occ3, blood_and_legacy/secrets_of_the_deep#w593occ4, blood_and_legacy/secrets_of_the_deep#w593occ5, blood_and_legacy/secrets_of_the_deep#w593occ6 …
+- **scales** ×13 (lines 20, 100, 104, 152, 168, 176, 218, 272, 304, 340, 342, 406, 422): blood_and_legacy/secrets_of_the_deep#w3225, blood_and_legacy/secrets_of_the_deep#w3225occ2, blood_and_legacy/secrets_of_the_deep#w3225occ3, blood_and_legacy/secrets_of_the_deep#w3225occ4, blood_and_legacy/secrets_of_the_deep#w3225occ5, blood_and_legacy/secrets_of_the_deep#w3225occ6 …
+- **eons** ×13 (lines 20, 78, 154, 298, 316, 346, 370, 374, 376, 384, 394, 410, 466): blood_and_legacy/secrets_of_the_deep#w3137, blood_and_legacy/secrets_of_the_deep#w3137occ2, blood_and_legacy/secrets_of_the_deep#w3137occ3, blood_and_legacy/secrets_of_the_deep#w3137occ4, blood_and_legacy/secrets_of_the_deep#w3137occ5, blood_and_legacy/secrets_of_the_deep#w3137occ6 …
+- **complex** ×13 (lines 22, 40, 44, 54, 100, 186, 210, 252, 264, 404, 430, 454, 480): blood_and_legacy/secrets_of_the_deep#w1313, blood_and_legacy/secrets_of_the_deep#w1313occ2, blood_and_legacy/secrets_of_the_deep#w1313occ3, blood_and_legacy/secrets_of_the_deep#w1313occ4, blood_and_legacy/secrets_of_the_deep#w1313occ5, blood_and_legacy/secrets_of_the_deep#w1313occ6 …
+- **solid bedrock** ×1 (lines 22): blood_and_legacy/secrets_of_the_deep#w4777
+- **path** ×3 (lines 22, 426, 432): blood_and_legacy/secrets_of_the_deep#w5188, blood_and_legacy/secrets_of_the_deep#w5188occ2, blood_and_legacy/secrets_of_the_deep#w5188occ3
+- **geometric patterns** ×2 (lines 22, 36): blood_and_legacy/secrets_of_the_deep#w1175occ4, blood_and_legacy/secrets_of_the_deep#w1175occ5
+- **stone** ×19 (lines 22, 28, 42, 44, 54, 58, 216, 220, 224, 274, 278, 284, 300, 322, 332, 356, 358, 466, 480) [variant of STONE]: blood_and_legacy/secrets_of_the_deep#w340, blood_and_legacy/secrets_of_the_deep#w340occ2, blood_and_legacy/secrets_of_the_deep#w340occ4, blood_and_legacy/secrets_of_the_deep#w340occ5, blood_and_legacy/secrets_of_the_deep#w340occ6, blood_and_legacy/secrets_of_the_deep#w340occ7 …
+- **cosmic** ×65 (lines 26, 40, 50, 60, 128, 132, 144, 146, 150, 152, 162, 164, 168, 170, 174, 176, 178, 182, 190, 192, 194, 206, 220, 232, 252, 258, 262, 268, 294, 298, 304, 316, 320, 328, 334, 340, 342, 344, 350, 358, 366, 380, 386, 398, 402, 406, 408, 420, 422, 430, 432, 436, 444, 448, 450, 462, 468, 478, 480, 484): blood_and_legacy/secrets_of_the_deep#w58, blood_and_legacy/secrets_of_the_deep#w58occ2, blood_and_legacy/secrets_of_the_deep#w58occ3, blood_and_legacy/secrets_of_the_deep#w58occ4, blood_and_legacy/secrets_of_the_deep#w58occ10, blood_and_legacy/secrets_of_the_deep#w58occ11 …
+- **time** ×15 (lines 26, 28, 42, 52, 80, 82, 84, 100, 158, 190, 298, 314, 406, 456, 474): blood_and_legacy/secrets_of_the_deep#w328, blood_and_legacy/secrets_of_the_deep#w328occ2, blood_and_legacy/secrets_of_the_deep#w328occ3, blood_and_legacy/secrets_of_the_deep#w328occ4, blood_and_legacy/secrets_of_the_deep#w328occ5, blood_and_legacy/secrets_of_the_deep#w328occ6 …
+- **senses** ×10 (lines 26, 48, 72, 82, 102, 156, 194, 254, 292, 472): blood_and_legacy/secrets_of_the_deep#w7871, blood_and_legacy/secrets_of_the_deep#w7871occ2, blood_and_legacy/secrets_of_the_deep#w7871occ3, blood_and_legacy/secrets_of_the_deep#w7871occ4, blood_and_legacy/secrets_of_the_deep#w7871occ5, blood_and_legacy/secrets_of_the_deep#w7871occ6 …
+- **input** ×2 (lines 26, 470): blood_and_legacy/secrets_of_the_deep#w6838, blood_and_legacy/secrets_of_the_deep#w6838occ2
+- **mathematical equations** ×1 (lines 26): blood_and_legacy/secrets_of_the_deep#w590occ2
+- **air** ×7 (lines 26, 86, 166, 216, 272, 322, 474) [?]: blood_and_legacy/secrets_of_the_deep#w1245, blood_and_legacy/secrets_of_the_deep#w1245occ2, blood_and_legacy/secrets_of_the_deep#w1245occ3, blood_and_legacy/secrets_of_the_deep#w1245occ4, blood_and_legacy/secrets_of_the_deep#w1245occ5, blood_and_legacy/secrets_of_the_deep#w1245occ6 …
+- **centuries** ×4 (lines 26, 32, 50, 410): blood_and_legacy/secrets_of_the_deep#w2340, blood_and_legacy/secrets_of_the_deep#w2340occ2, blood_and_legacy/secrets_of_the_deep#w2340occ3, blood_and_legacy/secrets_of_the_deep#w2340occ4
+- **microscopic inscriptions** ×1 (lines 28): blood_and_legacy/secrets_of_the_deep#w2561
+- **inscriptions** ×3 (lines 28, 34): blood_and_legacy/secrets_of_the_deep#w17191, blood_and_legacy/secrets_of_the_deep#w17191occ2, blood_and_legacy/secrets_of_the_deep#w17191occ3
+- **information** ×16 (lines 28, 80, 88, 92, 104, 118, 130, 132, 144, 176, 194, 198, 222, 242, 246, 454): blood_and_legacy/secrets_of_the_deep#w1799, blood_and_legacy/secrets_of_the_deep#w1799occ2, blood_and_legacy/secrets_of_the_deep#w1799occ3, blood_and_legacy/secrets_of_the_deep#w1799occ4, blood_and_legacy/secrets_of_the_deep#w1799occ5, blood_and_legacy/secrets_of_the_deep#w1799occ6 …
+- **real** ×4 (lines 28, 396, 460, 484): blood_and_legacy/secrets_of_the_deep#w2053, blood_and_legacy/secrets_of_the_deep#w2053occ2, blood_and_legacy/secrets_of_the_deep#w2053occ3, blood_and_legacy/secrets_of_the_deep#w2053occ4
+- **presence** ×15 (lines 28, 34, 54, 58, 66, 68, 72, 98, 164, 174, 218, 232, 236, 272, 290): blood_and_legacy/secrets_of_the_deep#w863, blood_and_legacy/secrets_of_the_deep#w863occ2, blood_and_legacy/secrets_of_the_deep#w863occ3, blood_and_legacy/secrets_of_the_deep#w863occ4, blood_and_legacy/secrets_of_the_deep#w863occ5, blood_and_legacy/secrets_of_the_deep#w863occ6 …
+- **systems** ×5 (lines 28, 74, 256, 258, 476): blood_and_legacy/secrets_of_the_deep#w2649, blood_and_legacy/secrets_of_the_deep#w2649occ2, blood_and_legacy/secrets_of_the_deep#w2649occ3, blood_and_legacy/secrets_of_the_deep#w2649occ4, blood_and_legacy/secrets_of_the_deep#w2649occ5
+- **convergence** ×3 (lines 32, 206, 466) [?]: blood_and_legacy/secrets_of_the_deep#w949, blood_and_legacy/secrets_of_the_deep#w949occ2, blood_and_legacy/secrets_of_the_deep#w949occ3
+- **circular depression** ×1 (lines 32): blood_and_legacy/secrets_of_the_deep#w8194
+- **dust** ×3 (lines 32, 74, 300): blood_and_legacy/secrets_of_the_deep#w2508, blood_and_legacy/secrets_of_the_deep#w2508occ2, blood_and_legacy/secrets_of_the_deep#w2508occ3
+- **waiting** ×11 (lines 32, 60, 68, 210, 286, 290, 384, 386, 394, 466, 478): blood_and_legacy/secrets_of_the_deep#w1067, blood_and_legacy/secrets_of_the_deep#w1067occ2, blood_and_legacy/secrets_of_the_deep#w1067occ3, blood_and_legacy/secrets_of_the_deep#w1067occ4, blood_and_legacy/secrets_of_the_deep#w1067occ5, blood_and_legacy/secrets_of_the_deep#w1067occ6 …
+- **natural** ×5 (lines 34, 36, 74, 130, 474): blood_and_legacy/secrets_of_the_deep#w1888, blood_and_legacy/secrets_of_the_deep#w1888occ2, blood_and_legacy/secrets_of_the_deep#w1888occ3, blood_and_legacy/secrets_of_the_deep#w1888occ4, blood_and_legacy/secrets_of_the_deep#w1888occ5
+- **seal** ×4 (lines 34, 36, 320): blood_and_legacy/secrets_of_the_deep#w8120, blood_and_legacy/secrets_of_the_deep#w8120occ2, blood_and_legacy/secrets_of_the_deep#w8120occ3, blood_and_legacy/secrets_of_the_deep#w8120occ4
+- **above** ×5 (lines 34, 92, 116, 432, 482): blood_and_legacy/secrets_of_the_deep#w1213, blood_and_legacy/secrets_of_the_deep#w1213occ2, blood_and_legacy/secrets_of_the_deep#w1213occ3, blood_and_legacy/secrets_of_the_deep#w1213occ4, blood_and_legacy/secrets_of_the_deep#w1213occ5
+- **fundamental** ×10 (lines 34, 80, 162, 172, 204, 330, 342, 442, 470, 484): blood_and_legacy/secrets_of_the_deep#w755, blood_and_legacy/secrets_of_the_deep#w755occ2, blood_and_legacy/secrets_of_the_deep#w755occ4, blood_and_legacy/secrets_of_the_deep#w755occ5, blood_and_legacy/secrets_of_the_deep#w755occ6, blood_and_legacy/secrets_of_the_deep#w755occ9 …
+- **matter** ×8 (lines 34, 60, 188, 190, 284, 298, 306, 310): blood_and_legacy/secrets_of_the_deep#w1042, blood_and_legacy/secrets_of_the_deep#w1042occ2, blood_and_legacy/secrets_of_the_deep#w1042occ3, blood_and_legacy/secrets_of_the_deep#w1042occ4, blood_and_legacy/secrets_of_the_deep#w1042occ5, blood_and_legacy/secrets_of_the_deep#w1042occ6 …
+- **stone steps** ×1 (lines 36): blood_and_legacy/secrets_of_the_deep#w340occ3
+- **depths** ×8 (lines 36, 208, 252, 256, 394, 454, 478, 482): blood_and_legacy/secrets_of_the_deep#w1088, blood_and_legacy/secrets_of_the_deep#w1088occ2, blood_and_legacy/secrets_of_the_deep#w1088occ3, blood_and_legacy/secrets_of_the_deep#w1088occ4, blood_and_legacy/secrets_of_the_deep#w1088occ5, blood_and_legacy/secrets_of_the_deep#w1088occ6 …
+- **walls** ×7 (lines 36, 44, 52, 58, 214, 292, 304): blood_and_legacy/secrets_of_the_deep#w1114, blood_and_legacy/secrets_of_the_deep#w1114occ2, blood_and_legacy/secrets_of_the_deep#w1114occ3, blood_and_legacy/secrets_of_the_deep#w1114occ4, blood_and_legacy/secrets_of_the_deep#w1114occ5, blood_and_legacy/secrets_of_the_deep#w1114occ6 …
+- **human** ×9 (lines 36, 50, 98, 162, 180, 200, 204, 440, 462): blood_and_legacy/secrets_of_the_deep#w5447, blood_and_legacy/secrets_of_the_deep#w5447occ2, blood_and_legacy/secrets_of_the_deep#w5447occ3, blood_and_legacy/secrets_of_the_deep#w5447occ5, blood_and_legacy/secrets_of_the_deep#w5447occ6, blood_and_legacy/secrets_of_the_deep#w5447occ7 …
+- **civilization** ×12 (lines 36, 50, 98, 128, 162, 176, 182, 194, 200, 204, 262, 442): blood_and_legacy/secrets_of_the_deep#w709, blood_and_legacy/secrets_of_the_deep#w709occ2, blood_and_legacy/secrets_of_the_deep#w709occ3, blood_and_legacy/secrets_of_the_deep#w709occ4, blood_and_legacy/secrets_of_the_deep#w709occ5, blood_and_legacy/secrets_of_the_deep#w709occ6 …
+- **knowledge** ×19 (lines 40, 78, 86, 90, 120, 142, 160, 174, 194, 208, 228, 242, 244, 250, 398, 400, 410, 416, 442): blood_and_legacy/secrets_of_the_deep#w270, blood_and_legacy/secrets_of_the_deep#w270occ2, blood_and_legacy/secrets_of_the_deep#w270occ3, blood_and_legacy/secrets_of_the_deep#w270occ4, blood_and_legacy/secrets_of_the_deep#w270occ5, blood_and_legacy/secrets_of_the_deep#w270occ6 …
+- **capabilities** ×5 (lines 40, 76, 398, 424, 478): blood_and_legacy/secrets_of_the_deep#w1740, blood_and_legacy/secrets_of_the_deep#w1740occ2, blood_and_legacy/secrets_of_the_deep#w1740occ3, blood_and_legacy/secrets_of_the_deep#w1740occ4, blood_and_legacy/secrets_of_the_deep#w1740occ5
+- **architecture** ×7 (lines 40, 42, 60, 64, 82, 240, 446): blood_and_legacy/secrets_of_the_deep#w1186, blood_and_legacy/secrets_of_the_deep#w1186occ2, blood_and_legacy/secrets_of_the_deep#w1186occ3, blood_and_legacy/secrets_of_the_deep#w1186occ4, blood_and_legacy/secrets_of_the_deep#w1186occ5, blood_and_legacy/secrets_of_the_deep#w1186occ6 …
+- **stability** ×3 (lines 40, 236, 474): blood_and_legacy/secrets_of_the_deep#w2646, blood_and_legacy/secrets_of_the_deep#w2646occ2, blood_and_legacy/secrets_of_the_deep#w2646occ3
+- **principles** ×14 (lines 40, 52, 64, 66, 72, 82, 146, 180, 232, 272, 288, 296, 316, 344): blood_and_legacy/secrets_of_the_deep#w3863, blood_and_legacy/secrets_of_the_deep#w3863occ2, blood_and_legacy/secrets_of_the_deep#w3863occ3, blood_and_legacy/secrets_of_the_deep#w3863occ4, blood_and_legacy/secrets_of_the_deep#w3863occ5, blood_and_legacy/secrets_of_the_deep#w3863occ6 …
+- **Tran's crimson fire** ×2 (lines 42, 58): blood_and_legacy/secrets_of_the_deep#w5453occ9, blood_and_legacy/secrets_of_the_deep#w5453occ10
+- **palm** ×4 (lines 44, 224, 332, 356): blood_and_legacy/secrets_of_the_deep#w2253, blood_and_legacy/secrets_of_the_deep#w2253occ2, blood_and_legacy/secrets_of_the_deep#w2253occ3, blood_and_legacy/secrets_of_the_deep#w2253occ4
+- **reality** ×15 (lines 48, 72, 144, 158, 172, 216, 220, 240, 242, 282, 292, 328, 342, 448, 474): blood_and_legacy/secrets_of_the_deep#w62, blood_and_legacy/secrets_of_the_deep#w62occ2, blood_and_legacy/secrets_of_the_deep#w62occ3, blood_and_legacy/secrets_of_the_deep#w62occ4, blood_and_legacy/secrets_of_the_deep#w62occ5, blood_and_legacy/secrets_of_the_deep#w62occ6 …
+- **implications** ×21 (lines 48, 80, 92, 104, 136, 144, 150, 156, 162, 198, 202, 230, 240, 246, 258, 262, 268, 288, 302, 398, 450) [?]: blood_and_legacy/secrets_of_the_deep#w2789, blood_and_legacy/secrets_of_the_deep#w2789occ2, blood_and_legacy/secrets_of_the_deep#w2789occ3, blood_and_legacy/secrets_of_the_deep#w2789occ4, blood_and_legacy/secrets_of_the_deep#w2789occ5, blood_and_legacy/secrets_of_the_deep#w2789occ6 …
+- **scope** ×20 (lines 50, 98, 150, 160, 176, 194, 200, 204, 206, 234, 252, 264, 294, 396, 416, 434, 440, 446, 484): blood_and_legacy/secrets_of_the_deep#w6051, blood_and_legacy/secrets_of_the_deep#w6051occ2, blood_and_legacy/secrets_of_the_deep#w6051occ3, blood_and_legacy/secrets_of_the_deep#w6051occ4, blood_and_legacy/secrets_of_the_deep#w6051occ5, blood_and_legacy/secrets_of_the_deep#w6051occ6 …
+- **tunnels** ×4 (lines 50, 64, 264, 476): blood_and_legacy/secrets_of_the_deep#w4893, blood_and_legacy/secrets_of_the_deep#w4893occ2, blood_and_legacy/secrets_of_the_deep#w4893occ3, blood_and_legacy/secrets_of_the_deep#w4893occ4
+- **hands** ×8 (lines 50, 74, 118, 220, 340, 342, 362, 386): blood_and_legacy/secrets_of_the_deep#w570, blood_and_legacy/secrets_of_the_deep#w570occ2, blood_and_legacy/secrets_of_the_deep#w570occ3, blood_and_legacy/secrets_of_the_deep#w570occ4, blood_and_legacy/secrets_of_the_deep#w570occ5, blood_and_legacy/secrets_of_the_deep#w570occ6 …
+- **Earth** ×3 (lines 50, 200, 482) [capitalised mid-sentence, variant of EARTH, also a Codex name: location Earth]: blood_and_legacy/secrets_of_the_deep#w116, blood_and_legacy/secrets_of_the_deep#w116occ2, blood_and_legacy/secrets_of_the_deep#w116occ3
+- **comprehension** ×4 (lines 54, 104, 152, 340): blood_and_legacy/secrets_of_the_deep#w2935, blood_and_legacy/secrets_of_the_deep#w2935occ2, blood_and_legacy/secrets_of_the_deep#w2935occ3, blood_and_legacy/secrets_of_the_deep#w2935occ4
+- **experiences** ×9 (lines 54, 86, 92, 96, 168, 170, 208, 430, 454) [?]: blood_and_legacy/secrets_of_the_deep#w6190, blood_and_legacy/secrets_of_the_deep#w6190occ2, blood_and_legacy/secrets_of_the_deep#w6190occ3, blood_and_legacy/secrets_of_the_deep#w6190occ4, blood_and_legacy/secrets_of_the_deep#w6190occ5, blood_and_legacy/secrets_of_the_deep#w6190occ6 …
+- **incarnation** ×6 (lines 54, 124, 138, 154, 210, 410) [?]: blood_and_legacy/secrets_of_the_deep#w11777, blood_and_legacy/secrets_of_the_deep#w11777occ2, blood_and_legacy/secrets_of_the_deep#w11777occ3, blood_and_legacy/secrets_of_the_deep#w11777occ4, blood_and_legacy/secrets_of_the_deep#w11777occ5, blood_and_legacy/secrets_of_the_deep#w11777occ6
+- **mountain** ×2 (lines 58, 402): blood_and_legacy/secrets_of_the_deep#w717, blood_and_legacy/secrets_of_the_deep#w717occ3
+- **intelligence** ×27 (lines 60, 68, 72, 76, 78, 80, 86, 92, 94, 98, 100, 104, 128, 130, 134, 142, 144, 150, 152, 154, 160, 162, 166, 174, 258, 264, 304): blood_and_legacy/secrets_of_the_deep#w2173, blood_and_legacy/secrets_of_the_deep#w2173occ2, blood_and_legacy/secrets_of_the_deep#w2173occ3, blood_and_legacy/secrets_of_the_deep#w2173occ4, blood_and_legacy/secrets_of_the_deep#w2173occ5, blood_and_legacy/secrets_of_the_deep#w2173occ6 …
+- **arrival** ×4 (lines 60, 210, 386, 430) [?]: blood_and_legacy/secrets_of_the_deep#w1369, blood_and_legacy/secrets_of_the_deep#w1369occ2, blood_and_legacy/secrets_of_the_deep#w1369occ3, blood_and_legacy/secrets_of_the_deep#w1369occ4
+- **chamber** ×24 (lines 64, 74, 82, 156, 158, 166, 194, 214, 216, 252, 258, 286, 292, 298, 304, 322, 338, 350, 360, 364, 386, 418, 426): blood_and_legacy/secrets_of_the_deep#w2662, blood_and_legacy/secrets_of_the_deep#w2662occ2, blood_and_legacy/secrets_of_the_deep#w2662occ3, blood_and_legacy/secrets_of_the_deep#w2662occ4, blood_and_legacy/secrets_of_the_deep#w2662occ5, blood_and_legacy/secrets_of_the_deep#w2662occ6 …
+- **ceiling** ×3 (lines 64, 300, 304): blood_and_legacy/secrets_of_the_deep#w4928, blood_and_legacy/secrets_of_the_deep#w4928occ2, blood_and_legacy/secrets_of_the_deep#w4928occ3
+- **crystalline formation** ×1 (lines 66): blood_and_legacy/secrets_of_the_deep#w36
+- **device** ×9 (lines 66, 70, 74, 78, 94, 106, 142, 156, 476): blood_and_legacy/secrets_of_the_deep#w5561, blood_and_legacy/secrets_of_the_deep#w5561occ2, blood_and_legacy/secrets_of_the_deep#w5561occ3, blood_and_legacy/secrets_of_the_deep#w5561occ4, blood_and_legacy/secrets_of_the_deep#w5561occ5, blood_and_legacy/secrets_of_the_deep#w5561occ6 …
+- **awakening** ×14 (lines 68, 138, 150, 152, 200, 204, 234, 252, 262, 286, 302, 314, 422, 444): blood_and_legacy/secrets_of_the_deep#w6039, blood_and_legacy/secrets_of_the_deep#w6039occ2, blood_and_legacy/secrets_of_the_deep#w6039occ3, blood_and_legacy/secrets_of_the_deep#w6039occ4, blood_and_legacy/secrets_of_the_deep#w6039occ5, blood_and_legacy/secrets_of_the_deep#w6039occ6 …
+- **overwhelming** ×2 (lines 70, 476): blood_and_legacy/secrets_of_the_deep#w1198, blood_and_legacy/secrets_of_the_deep#w1198occ2
+- **sound** ×4 (lines 72, 90, 274, 480): blood_and_legacy/secrets_of_the_deep#w567, blood_and_legacy/secrets_of_the_deep#w567occ2, blood_and_legacy/secrets_of_the_deep#w567occ3, blood_and_legacy/secrets_of_the_deep#w567occ4
+- **nature** ×38 (lines 74, 94, 104, 106, 132, 140, 150, 160, 172, 180, 184, 188, 192, 194, 198, 204, 240, 254, 266, 282, 292, 306, 316, 318, 324, 326, 328, 330, 346, 358, 378, 398, 414, 442, 446, 450, 484): blood_and_legacy/secrets_of_the_deep#w922, blood_and_legacy/secrets_of_the_deep#w922occ2, blood_and_legacy/secrets_of_the_deep#w922occ3, blood_and_legacy/secrets_of_the_deep#w922occ4, blood_and_legacy/secrets_of_the_deep#w922occ5, blood_and_legacy/secrets_of_the_deep#w922occ6 …
+- **immediate** ×17 (lines 74, 90, 102, 252, 334, 364, 408, 430, 436, 438, 444, 450, 454, 468, 472, 476): blood_and_legacy/secrets_of_the_deep#w888, blood_and_legacy/secrets_of_the_deep#w888occ2, blood_and_legacy/secrets_of_the_deep#w888occ3, blood_and_legacy/secrets_of_the_deep#w888occ5, blood_and_legacy/secrets_of_the_deep#w888occ6, blood_and_legacy/secrets_of_the_deep#w888occ7 …
+- **protocols** ×2 (lines 78, 476): blood_and_legacy/secrets_of_the_deep#w3057, blood_and_legacy/secrets_of_the_deep#w3057occ2
+- **the formality of his question** ×1 (lines 78): blood_and_legacy/secrets_of_the_deep#w20occ91
+- **archival intelligence** ×1 (lines 78): blood_and_legacy/secrets_of_the_deep#w6560
+- **the cheerful brightness** ×1 (lines 78): blood_and_legacy/secrets_of_the_deep#w20occ92
+- **function** ×5 (lines 80, 258, 268, 308, 378): blood_and_legacy/secrets_of_the_deep#w3276, blood_and_legacy/secrets_of_the_deep#w3276occ2, blood_and_legacy/secrets_of_the_deep#w3276occ3, blood_and_legacy/secrets_of_the_deep#w3276occ4, blood_and_legacy/secrets_of_the_deep#w3276occ5
+- **cosmic significance** ×4 (lines 80, 98, 104, 228): blood_and_legacy/secrets_of_the_deep#w58occ5, blood_and_legacy/secrets_of_the_deep#w58occ6, blood_and_legacy/secrets_of_the_deep#w58occ7, blood_and_legacy/secrets_of_the_deep#w58occ39
+- **galaxy** ×8 (lines 80, 106, 138, 156, 176, 240, 408, 484): blood_and_legacy/secrets_of_the_deep#w5508, blood_and_legacy/secrets_of_the_deep#w5508occ2, blood_and_legacy/secrets_of_the_deep#w5508occ3, blood_and_legacy/secrets_of_the_deep#w5508occ4, blood_and_legacy/secrets_of_the_deep#w5508occ5, blood_and_legacy/secrets_of_the_deep#w5508occ6 …
+- **conversation** ×4 (lines 82, 196, 252, 256): blood_and_legacy/secrets_of_the_deep#w4037, blood_and_legacy/secrets_of_the_deep#w4037occ2, blood_and_legacy/secrets_of_the_deep#w4037occ3, blood_and_legacy/secrets_of_the_deep#w4037occ4
+- **enhanced senses** ×1 (lines 82): blood_and_legacy/secrets_of_the_deep#w3189occ6
+- **Adrenochrome-laced blood** ×1 (lines 82): blood_and_legacy/secrets_of_the_deep#w17803occ2
+- **temporal mechanics** ×1 (lines 82): blood_and_legacy/secrets_of_the_deep#w133occ6
+- **mechanics** ×4 (lines 82, 104, 260, 474): blood_and_legacy/secrets_of_the_deep#w134, blood_and_legacy/secrets_of_the_deep#w134occ2, blood_and_legacy/secrets_of_the_deep#w134occ3, blood_and_legacy/secrets_of_the_deep#w134occ4
+- **dimensional interface** ×1 (lines 82): blood_and_legacy/secrets_of_the_deep#w95occ2
+- **challenge** ×11 (lines 84, 140, 196, 268, 288, 302, 308, 310, 386, 434, 456): blood_and_legacy/secrets_of_the_deep#w4627, blood_and_legacy/secrets_of_the_deep#w4627occ2, blood_and_legacy/secrets_of_the_deep#w4627occ3, blood_and_legacy/secrets_of_the_deep#w4627occ4, blood_and_legacy/secrets_of_the_deep#w4627occ5, blood_and_legacy/secrets_of_the_deep#w4627occ6 …
+- **everything** ×11 (lines 84, 132, 140, 198, 316, 332, 420, 468, 478, 480): blood_and_legacy/secrets_of_the_deep#w649, blood_and_legacy/secrets_of_the_deep#w649occ2, blood_and_legacy/secrets_of_the_deep#w649occ3, blood_and_legacy/secrets_of_the_deep#w649occ4, blood_and_legacy/secrets_of_the_deep#w649occ5, blood_and_legacy/secrets_of_the_deep#w649occ6 …
+- **relationship** ×5 (lines 84, 128, 306, 332, 380): blood_and_legacy/secrets_of_the_deep#w884, blood_and_legacy/secrets_of_the_deep#w884occ2, blood_and_legacy/secrets_of_the_deep#w884occ3, blood_and_legacy/secrets_of_the_deep#w884occ4, blood_and_legacy/secrets_of_the_deep#w884occ5
+- **mortality** ×1 (lines 84): blood_and_legacy/secrets_of_the_deep#w8744
+- **the question** ×2 (lines 86, 408): blood_and_legacy/secrets_of_the_deep#w20occ106, blood_and_legacy/secrets_of_the_deep#w20occ508
+- **processing** ×2 (lines 86, 94): blood_and_legacy/secrets_of_the_deep#w2074, blood_and_legacy/secrets_of_the_deep#w2074occ2
+- **memories** ×8 (lines 86, 92, 94, 112, 356, 366): blood_and_legacy/secrets_of_the_deep#w542, blood_and_legacy/secrets_of_the_deep#w542occ2, blood_and_legacy/secrets_of_the_deep#w542occ3, blood_and_legacy/secrets_of_the_deep#w542occ4, blood_and_legacy/secrets_of_the_deep#w542occ5, blood_and_legacy/secrets_of_the_deep#w542occ6 …
+- **consideration** ×1 (lines 86): blood_and_legacy/secrets_of_the_deep#w1624
+- **preparation** ×8 (lines 86, 194, 208, 394, 396, 408, 410, 416): blood_and_legacy/secrets_of_the_deep#w1576, blood_and_legacy/secrets_of_the_deep#w1576occ2, blood_and_legacy/secrets_of_the_deep#w1576occ3, blood_and_legacy/secrets_of_the_deep#w1576occ4, blood_and_legacy/secrets_of_the_deep#w1576occ5, blood_and_legacy/secrets_of_the_deep#w1576occ6 …
+- **precision of the measurement** ×1 (lines 88): blood_and_legacy/secrets_of_the_deep#w153occ3
+- **measurement** ×1 (lines 88): blood_and_legacy/secrets_of_the_deep#w6369
+- **complexity** ×1 (lines 88): blood_and_legacy/secrets_of_the_deep#w974
+- **Mika** ×4 (lines 88, 92, 96) [capitalised mid-sentence, also a Codex name: character Mika]: blood_and_legacy/secrets_of_the_deep#w7362, blood_and_legacy/secrets_of_the_deep#w7362occ2, blood_and_legacy/secrets_of_the_deep#w7362occ3, blood_and_legacy/secrets_of_the_deep#w7362occ4
+- **name** ×5 (lines 90, 112, 124, 126): blood_and_legacy/secrets_of_the_deep#w969, blood_and_legacy/secrets_of_the_deep#w969occ2, blood_and_legacy/secrets_of_the_deep#w969occ3, blood_and_legacy/secrets_of_the_deep#w969occ4, blood_and_legacy/secrets_of_the_deep#w969occ5
+- **resonances** ×1 (lines 90): blood_and_legacy/secrets_of_the_deep#w1044
+- **conscious understanding** ×1 (lines 90): blood_and_legacy/secrets_of_the_deep#w2317occ2
+- **whisper** ×1 (lines 92): blood_and_legacy/secrets_of_the_deep#w1232
+- **artificial consciousness** ×1 (lines 92): blood_and_legacy/secrets_of_the_deep#w3780
+- **personal** ×7 (lines 92, 98, 128, 132, 134, 428, 482): blood_and_legacy/secrets_of_the_deep#w2107, blood_and_legacy/secrets_of_the_deep#w2107occ2, blood_and_legacy/secrets_of_the_deep#w2107occ3, blood_and_legacy/secrets_of_the_deep#w2107occ4, blood_and_legacy/secrets_of_the_deep#w2107occ5, blood_and_legacy/secrets_of_the_deep#w2107occ7 …
+- **relationships** ×5 (lines 92, 96, 124, 170, 422): blood_and_legacy/secrets_of_the_deep#w707, blood_and_legacy/secrets_of_the_deep#w707occ2, blood_and_legacy/secrets_of_the_deep#w707occ3, blood_and_legacy/secrets_of_the_deep#w707occ4, blood_and_legacy/secrets_of_the_deep#w707occ5
+- **digital grief** ×1 (lines 94): blood_and_legacy/secrets_of_the_deep#w13938
+- **emotional responses** ×1 (lines 94): blood_and_legacy/secrets_of_the_deep#w1043occ2
+- **pain** ×3 (lines 94, 138, 372): blood_and_legacy/secrets_of_the_deep#w1199, blood_and_legacy/secrets_of_the_deep#w1199occ2, blood_and_legacy/secrets_of_the_deep#w1199occ3
+- **passage of decades** ×1 (lines 94): blood_and_legacy/secrets_of_the_deep#w1718
+- **existence** ×19 (lines 94, 170, 174, 176, 180, 192, 284, 286, 302, 306, 316, 336, 346, 374, 384, 408, 410, 418, 484): blood_and_legacy/secrets_of_the_deep#w377, blood_and_legacy/secrets_of_the_deep#w377occ2, blood_and_legacy/secrets_of_the_deep#w377occ3, blood_and_legacy/secrets_of_the_deep#w377occ4, blood_and_legacy/secrets_of_the_deep#w377occ5, blood_and_legacy/secrets_of_the_deep#w377occ6 …
+- **heart of the rebellion** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w1922
+- **Geralt's closest ally** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w6822
+- **partner in rebuilding the world after the Ragnarok** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w6210
+- **fifteen years** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w5328
+- **souls** ×2 (lines 96, 136): blood_and_legacy/secrets_of_the_deep#w12335, blood_and_legacy/secrets_of_the_deep#w12335occ2
+- **chains of slavery** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w427
+- **forged something new from the ashes of oppression** ×1 (lines 96): blood_and_legacy/secrets_of_the_deep#w5017
+- **new** ×3 (lines 96, 160, 480): blood_and_legacy/secrets_of_the_deep#w523, blood_and_legacy/secrets_of_the_deep#w523occ2, blood_and_legacy/secrets_of_the_deep#w523occ3
+- **ancient artifact** ×1 (lines 98): blood_and_legacy/secrets_of_the_deep#w821occ8
+- **advanced artificial intelligence** ×1 (lines 98): blood_and_legacy/secrets_of_the_deep#w3036occ2
+- **artificial intelligence** ×3 (lines 98, 144, 162): blood_and_legacy/secrets_of_the_deep#w3780occ2, blood_and_legacy/secrets_of_the_deep#w3780occ3, blood_and_legacy/secrets_of_the_deep#w3780occ4
+- **experience** ×9 (lines 98, 102, 204, 246, 254, 308, 410, 432, 444): blood_and_legacy/secrets_of_the_deep#w769, blood_and_legacy/secrets_of_the_deep#w769occ2, blood_and_legacy/secrets_of_the_deep#w769occ3, blood_and_legacy/secrets_of_the_deep#w769occ4, blood_and_legacy/secrets_of_the_deep#w769occ5, blood_and_legacy/secrets_of_the_deep#w769occ6 …
+- **fundamental development of human civilization** ×1 (lines 98): blood_and_legacy/secrets_of_the_deep#w755occ3
+- **struggles** ×1 (lines 98): blood_and_legacy/secrets_of_the_deep#w1339
+- **legends** ×2 (lines 98, 166): blood_and_legacy/secrets_of_the_deep#w14881, blood_and_legacy/secrets_of_the_deep#w14881occ3
+- **half-remembered stories** ×1 (lines 98): blood_and_legacy/secrets_of_the_deep#w1208
+- **triumph** ×3 (lines 100, 468, 478): blood_and_legacy/secrets_of_the_deep#w5458, blood_and_legacy/secrets_of_the_deep#w5458occ2, blood_and_legacy/secrets_of_the_deep#w5458occ3
+- **work** ×2 (lines 100, 234): blood_and_legacy/secrets_of_the_deep#w371, blood_and_legacy/secrets_of_the_deep#w371occ2
+- **slaves** ×1 (lines 100): blood_and_legacy/secrets_of_the_deep#w3584
+- **free** ×4 (lines 100, 134, 364): blood_and_legacy/secrets_of_the_deep#w3903, blood_and_legacy/secrets_of_the_deep#w3903occ2, blood_and_legacy/secrets_of_the_deep#w3903occ3, blood_and_legacy/secrets_of_the_deep#w3903occ4
+- **end** ×2 (lines 100, 486): blood_and_legacy/secrets_of_the_deep#w1091, blood_and_legacy/secrets_of_the_deep#w1091occ2
+- **Five Mikas** ×4 (lines 100, 102, 456) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w2023, blood_and_legacy/secrets_of_the_deep#w2023occ2, blood_and_legacy/secrets_of_the_deep#w2023occ3, blood_and_legacy/secrets_of_the_deep#w2023occ5
+- **loyal followers** ×2 (lines 100, 456): blood_and_legacy/secrets_of_the_deep#w9684, blood_and_legacy/secrets_of_the_deep#w9684occ2
+- **learned** ×7 (lines 100, 116, 168, 456, 478, 480): blood_and_legacy/secrets_of_the_deep#w2134, blood_and_legacy/secrets_of_the_deep#w2134occ2, blood_and_legacy/secrets_of_the_deep#w2134occ3, blood_and_legacy/secrets_of_the_deep#w2134occ4, blood_and_legacy/secrets_of_the_deep#w2134occ5, blood_and_legacy/secrets_of_the_deep#w2134occ6 …
+- **elemental languages** ×2 (lines 100, 456): blood_and_legacy/secrets_of_the_deep#w602, blood_and_legacy/secrets_of_the_deep#w602occ3
+- **human speech** ×1 (lines 100): blood_and_legacy/secrets_of_the_deep#w5447occ4
+- **legacy** ×4 (lines 100, 114, 132, 136): blood_and_legacy/secrets_of_the_deep#w4386, blood_and_legacy/secrets_of_the_deep#w4386occ2, blood_and_legacy/secrets_of_the_deep#w4386occ3, blood_and_legacy/secrets_of_the_deep#w4386occ4
+- **legends fade** ×1 (lines 100): blood_and_legacy/secrets_of_the_deep#w14881occ2
+- **temporal senses** ×3 (lines 102, 194, 292): blood_and_legacy/secrets_of_the_deep#w133occ8, blood_and_legacy/secrets_of_the_deep#w133occ14, blood_and_legacy/secrets_of_the_deep#w133occ16
+- **phrase** ×2 (lines 102, 416): blood_and_legacy/secrets_of_the_deep#w3267, blood_and_legacy/secrets_of_the_deep#w3267occ2
+- **possibilities** ×5 (lines 102, 180, 350, 454, 484): blood_and_legacy/secrets_of_the_deep#w6041, blood_and_legacy/secrets_of_the_deep#w6041occ2, blood_and_legacy/secrets_of_the_deep#w6041occ3, blood_and_legacy/secrets_of_the_deep#w6041occ4, blood_and_legacy/secrets_of_the_deep#w6041occ5
+- **futures** ×3 (lines 102, 454, 456): blood_and_legacy/secrets_of_the_deep#w5517, blood_and_legacy/secrets_of_the_deep#w5517occ2, blood_and_legacy/secrets_of_the_deep#w5517occ3
+- **cycles** ×2 (lines 104, 350): blood_and_legacy/secrets_of_the_deep#w2583, blood_and_legacy/secrets_of_the_deep#w2583occ2
+- **beings** ×19 (lines 104, 128, 134, 136, 170, 176, 180, 184, 188, 192, 258, 268, 282, 294, 306, 308, 316, 444, 462): blood_and_legacy/secrets_of_the_deep#w325, blood_and_legacy/secrets_of_the_deep#w325occ2, blood_and_legacy/secrets_of_the_deep#w325occ3, blood_and_legacy/secrets_of_the_deep#w325occ4, blood_and_legacy/secrets_of_the_deep#w325occ5, blood_and_legacy/secrets_of_the_deep#w325occ6 …
+- **bloodlines** ×13 (lines 104, 106, 116, 132, 154, 258, 264, 268, 286, 294, 308, 396): blood_and_legacy/secrets_of_the_deep#w17201, blood_and_legacy/secrets_of_the_deep#w17201occ2, blood_and_legacy/secrets_of_the_deep#w17201occ3, blood_and_legacy/secrets_of_the_deep#w17201occ4, blood_and_legacy/secrets_of_the_deep#w17201occ5, blood_and_legacy/secrets_of_the_deep#w17201occ6 …
+- **genetic structure** ×1 (lines 106): blood_and_legacy/secrets_of_the_deep#w3014
+- **cosmic signatures** ×2 (lines 106, 256): blood_and_legacy/secrets_of_the_deep#w58occ8, blood_and_legacy/secrets_of_the_deep#w58occ47
+- **Crimsonblood** ×2 (lines 108) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17816, blood_and_legacy/secrets_of_the_deep#w17816occ2
+- **attention** ×6 (lines 108, 210, 246, 256, 286, 478): blood_and_legacy/secrets_of_the_deep#w454, blood_and_legacy/secrets_of_the_deep#w454occ2, blood_and_legacy/secrets_of_the_deep#w454occ3, blood_and_legacy/secrets_of_the_deep#w454occ4, blood_and_legacy/secrets_of_the_deep#w454occ5, blood_and_legacy/secrets_of_the_deep#w454occ6
+- **reverence** ×4 (lines 108, 286, 386, 402): blood_and_legacy/secrets_of_the_deep#w8145, blood_and_legacy/secrets_of_the_deep#w8145occ2, blood_and_legacy/secrets_of_the_deep#w8145occ3, blood_and_legacy/secrets_of_the_deep#w8145occ4
+- **enhancement strain** ×1 (lines 108): blood_and_legacy/secrets_of_the_deep#w5687
+- **lineage** ×2 (lines 108, 144): blood_and_legacy/secrets_of_the_deep#w6118, blood_and_legacy/secrets_of_the_deep#w6118occ2
+- **Zaren Vael'Thakar** ×2 (lines 108, 112) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w12952, blood_and_legacy/secrets_of_the_deep#w12952occ2
+- **solar plexus** ×1 (lines 112): blood_and_legacy/secrets_of_the_deep#w3083
+- **ancestral memories** ×1 (lines 112): blood_and_legacy/secrets_of_the_deep#w2287
+- **DNA** ×1 (lines 112) [all caps]: blood_and_legacy/secrets_of_the_deep#w17756
+- **crimson fire** ×8 (lines 114, 278, 290, 310, 322, 354, 406, 458): blood_and_legacy/secrets_of_the_deep#w7797occ6, blood_and_legacy/secrets_of_the_deep#w7797occ8, blood_and_legacy/secrets_of_the_deep#w7797occ9, blood_and_legacy/secrets_of_the_deep#w7797occ10, blood_and_legacy/secrets_of_the_deep#w7797occ12, blood_and_legacy/secrets_of_the_deep#w7797occ14 …
+- **GPT** ×34 (lines 116, 168, 172, 174, 176, 178, 184, 190, 192, 198, 204, 208, 210, 232, 234, 244, 248, 256, 262, 276, 286, 294, 306, 324, 328, 372, 420, 426, 430, 438, 446, 454, 466) [all caps]: blood_and_legacy/secrets_of_the_deep#w17109, blood_and_legacy/secrets_of_the_deep#w17109occ2, blood_and_legacy/secrets_of_the_deep#w17109occ3, blood_and_legacy/secrets_of_the_deep#w17109occ4, blood_and_legacy/secrets_of_the_deep#w17109occ5, blood_and_legacy/secrets_of_the_deep#w17109occ6 …
+- **holographic projection** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w7302
+- **central crystal** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w2636occ3
+- **infinite shelves** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w1203
+- **blood vials** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w3611occ10
+- **Igigi script** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w3093
+- **database** ×1 (lines 116): blood_and_legacy/secrets_of_the_deep#w9667
+- **pharmaceutical giants** ×2 (lines 116, 388): blood_and_legacy/secrets_of_the_deep#w17826, blood_and_legacy/secrets_of_the_deep#w17826occ2
+- **23andMe databases** ×1 (lines 118): blood_and_legacy/secrets_of_the_deep#w17828
+- **genetic information** ×1 (lines 118): blood_and_legacy/secrets_of_the_deep#w3014occ2
+- **ancestry services** ×1 (lines 118): blood_and_legacy/secrets_of_the_deep#w16931
+- **rust-orange** ×1 (lines 120): blood_and_legacy/secrets_of_the_deep#w11415
+- **cosmic truth** ×1 (lines 120): blood_and_legacy/secrets_of_the_deep#w58occ9
+- **temporal energies** ×1 (lines 120): blood_and_legacy/secrets_of_the_deep#w133occ10
+- **chest** ×3 (lines 124, 332, 380): blood_and_legacy/secrets_of_the_deep#w1927, blood_and_legacy/secrets_of_the_deep#w1927occ2, blood_and_legacy/secrets_of_the_deep#w1927occ3
+- **deep** ×5 (lines 124, 274, 306, 440, 486): blood_and_legacy/secrets_of_the_deep#w494occ2, blood_and_legacy/secrets_of_the_deep#w494occ3, blood_and_legacy/secrets_of_the_deep#w494occ4, blood_and_legacy/secrets_of_the_deep#w494occ5, blood_and_legacy/secrets_of_the_deep#w494occ6
+- **Anunnaki Queen** ×1 (lines 130) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w2976occ2
+- **offspring** ×1 (lines 130): blood_and_legacy/secrets_of_the_deep#w17837
+- **experiments** ×1 (lines 130): blood_and_legacy/secrets_of_the_deep#w2764
+- **magical ability** ×1 (lines 132): blood_and_legacy/secrets_of_the_deep#w374
+- **inheritance** ×10 (lines 132, 268, 296, 308, 394, 398, 420, 430, 466, 484): blood_and_legacy/secrets_of_the_deep#w16227, blood_and_legacy/secrets_of_the_deep#w16227occ2, blood_and_legacy/secrets_of_the_deep#w16227occ3, blood_and_legacy/secrets_of_the_deep#w16227occ4, blood_and_legacy/secrets_of_the_deep#w16227occ5, blood_and_legacy/secrets_of_the_deep#w16227occ6 …
+- **life** ×2 (lines 132, 302): blood_and_legacy/secrets_of_the_deep#w452, blood_and_legacy/secrets_of_the_deep#w452occ2
+- **freedom** ×2 (lines 132, 172): blood_and_legacy/secrets_of_the_deep#w3413, blood_and_legacy/secrets_of_the_deep#w3413occ2
+- **Geralt** ×2 (lines 134, 168) [also a Codex name: character Geralt]: blood_and_legacy/secrets_of_the_deep#w6822occ2, blood_and_legacy/secrets_of_the_deep#w6822occ3
+- **responsibilities** ×13 (lines 134, 170, 194, 198, 208, 308, 398, 408, 412, 428, 446, 450, 484): blood_and_legacy/secrets_of_the_deep#w6665, blood_and_legacy/secrets_of_the_deep#w6665occ2, blood_and_legacy/secrets_of_the_deep#w6665occ3, blood_and_legacy/secrets_of_the_deep#w6665occ4, blood_and_legacy/secrets_of_the_deep#w6665occ5, blood_and_legacy/secrets_of_the_deep#w6665occ6 …
+- **survival** ×5 (lines 134, 208, 308, 412, 482): blood_and_legacy/secrets_of_the_deep#w814, blood_and_legacy/secrets_of_the_deep#w814occ2, blood_and_legacy/secrets_of_the_deep#w814occ3, blood_and_legacy/secrets_of_the_deep#w814occ4, blood_and_legacy/secrets_of_the_deep#w814occ5
+- **son** ×1 (lines 134): blood_and_legacy/secrets_of_the_deep#w8856
+- **weapon** ×2 (lines 134, 358): blood_and_legacy/secrets_of_the_deep#w3144, blood_and_legacy/secrets_of_the_deep#w3144occ2
+- **Queen's arsenal** ×1 (lines 134): blood_and_legacy/secrets_of_the_deep#w2978occ2
+- **destiny** ×12 (lines 136, 164, 198, 202, 234, 240, 250, 252, 334, 410, 420, 482): blood_and_legacy/secrets_of_the_deep#w5542, blood_and_legacy/secrets_of_the_deep#w5542occ2, blood_and_legacy/secrets_of_the_deep#w5542occ3, blood_and_legacy/secrets_of_the_deep#w5542occ4, blood_and_legacy/secrets_of_the_deep#w5542occ5, blood_and_legacy/secrets_of_the_deep#w5542occ6 …
+- **responsibility** ×8 (lines 136, 202, 240, 344, 384, 436, 448): blood_and_legacy/secrets_of_the_deep#w295, blood_and_legacy/secrets_of_the_deep#w295occ2, blood_and_legacy/secrets_of_the_deep#w295occ3, blood_and_legacy/secrets_of_the_deep#w295occ4, blood_and_legacy/secrets_of_the_deep#w295occ5, blood_and_legacy/secrets_of_the_deep#w295occ6 …
+- **cosmic tyranny** ×1 (lines 136): blood_and_legacy/secrets_of_the_deep#w58occ13
+- **cosmic pain** ×1 (lines 138): blood_and_legacy/secrets_of_the_deep#w58occ14
+- **brotherhood** ×3 (lines 138, 422, 480): blood_and_legacy/secrets_of_the_deep#w9025, blood_and_legacy/secrets_of_the_deep#w9025occ2, blood_and_legacy/secrets_of_the_deep#w9025occ3
+- **Adrenochrome** ×3 (lines 140, 260, 314) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17803occ3, blood_and_legacy/secrets_of_the_deep#w17803occ4, blood_and_legacy/secrets_of_the_deep#w17803occ5
+- **digital warmth** ×1 (lines 142): blood_and_legacy/secrets_of_the_deep#w13938occ2
+- **chaos** ×3 (lines 144, 296): blood_and_legacy/secrets_of_the_deep#w67, blood_and_legacy/secrets_of_the_deep#w67occ2, blood_and_legacy/secrets_of_the_deep#w67occ3
+- **form** ×15 (lines 144, 150, 178, 186, 218, 220, 230, 232, 248, 284, 298, 336, 354, 362, 374): blood_and_legacy/secrets_of_the_deep#w25, blood_and_legacy/secrets_of_the_deep#w25occ2, blood_and_legacy/secrets_of_the_deep#w25occ3, blood_and_legacy/secrets_of_the_deep#w25occ4, blood_and_legacy/secrets_of_the_deep#w25occ5, blood_and_legacy/secrets_of_the_deep#w25occ6 …
+- **mind** ×2 (lines 146, 220) [?]: blood_and_legacy/secrets_of_the_deep#w1750, blood_and_legacy/secrets_of_the_deep#w1750occ2
+- **prepared** ×6 (lines 146, 204, 342, 430, 454, 482): blood_and_legacy/secrets_of_the_deep#w1773, blood_and_legacy/secrets_of_the_deep#w1773occ2, blood_and_legacy/secrets_of_the_deep#w1773occ3, blood_and_legacy/secrets_of_the_deep#w1773occ4, blood_and_legacy/secrets_of_the_deep#w1773occ5, blood_and_legacy/secrets_of_the_deep#w1773occ6
+- **circumstances** ×5 (lines 150, 354, 466, 480, 484): blood_and_legacy/secrets_of_the_deep#w3256, blood_and_legacy/secrets_of_the_deep#w3256occ2, blood_and_legacy/secrets_of_the_deep#w3256occ3, blood_and_legacy/secrets_of_the_deep#w3256occ4, blood_and_legacy/secrets_of_the_deep#w3256occ5
+- **magic** ×4 (lines 150, 192, 200, 432): blood_and_legacy/secrets_of_the_deep#w288, blood_and_legacy/secrets_of_the_deep#w288occ2, blood_and_legacy/secrets_of_the_deep#w288occ3, blood_and_legacy/secrets_of_the_deep#w288occ4
+- **geometric channels** ×3 (lines 152, 208, 394): blood_and_legacy/secrets_of_the_deep#w1175occ7, blood_and_legacy/secrets_of_the_deep#w1175occ8, blood_and_legacy/secrets_of_the_deep#w1175occ10
+- **awakened abilities** ×3 (lines 158, 272, 308): blood_and_legacy/secrets_of_the_deep#w3114occ5, blood_and_legacy/secrets_of_the_deep#w3114occ9, blood_and_legacy/secrets_of_the_deep#w3114occ10
+- **wisdom** ×10 (lines 162, 174, 188, 268, 296, 308, 336, 430, 454, 482): blood_and_legacy/secrets_of_the_deep#w3432, blood_and_legacy/secrets_of_the_deep#w3432occ2, blood_and_legacy/secrets_of_the_deep#w3432occ3, blood_and_legacy/secrets_of_the_deep#w3432occ4, blood_and_legacy/secrets_of_the_deep#w3432occ5, blood_and_legacy/secrets_of_the_deep#w3432occ6 …
+- **generations** ×5 (lines 162, 174, 438, 440): blood_and_legacy/secrets_of_the_deep#w2701, blood_and_legacy/secrets_of_the_deep#w2701occ2, blood_and_legacy/secrets_of_the_deep#w2701occ3, blood_and_legacy/secrets_of_the_deep#w2701occ4, blood_and_legacy/secrets_of_the_deep#w2701occ5
+- **challenges** ×10 (lines 162, 194, 198, 254, 408, 416, 426, 428, 478, 482): blood_and_legacy/secrets_of_the_deep#w6193, blood_and_legacy/secrets_of_the_deep#w6193occ2, blood_and_legacy/secrets_of_the_deep#w6193occ3, blood_and_legacy/secrets_of_the_deep#w6193occ4, blood_and_legacy/secrets_of_the_deep#w6193occ5, blood_and_legacy/secrets_of_the_deep#w6193occ6 …
+- **role** ×4 (lines 164, 196, 202, 444): blood_and_legacy/secrets_of_the_deep#w1444, blood_and_legacy/secrets_of_the_deep#w1444occ2, blood_and_legacy/secrets_of_the_deep#w1444occ3, blood_and_legacy/secrets_of_the_deep#w1444occ4
+- **transformations** ×9 (lines 168, 170, 204, 240, 252, 400, 414, 434, 462) [?]: blood_and_legacy/secrets_of_the_deep#w6133, blood_and_legacy/secrets_of_the_deep#w6133occ2, blood_and_legacy/secrets_of_the_deep#w6133occ3, blood_and_legacy/secrets_of_the_deep#w6133occ4, blood_and_legacy/secrets_of_the_deep#w6133occ5, blood_and_legacy/secrets_of_the_deep#w6133occ6 …
+- **memory** ×9 (lines 170, 174, 244, 302, 336, 342, 418, 440, 448): blood_and_legacy/secrets_of_the_deep#w768, blood_and_legacy/secrets_of_the_deep#w768occ2, blood_and_legacy/secrets_of_the_deep#w768occ3, blood_and_legacy/secrets_of_the_deep#w768occ4, blood_and_legacy/secrets_of_the_deep#w768occ5, blood_and_legacy/secrets_of_the_deep#w768occ6 …
+- **claimed** ×2 (lines 172, 484): blood_and_legacy/secrets_of_the_deep#w2440, blood_and_legacy/secrets_of_the_deep#w2440occ2
+- **purpose** ×41 (lines 174, 184, 198, 202, 208, 242, 244, 250, 258, 266, 282, 296, 302, 304, 308, 314, 316, 326, 330, 332, 334, 336, 340, 344, 362, 374, 376, 384, 394, 402, 408, 412, 418, 422, 436, 446, 462, 478): blood_and_legacy/secrets_of_the_deep#w292, blood_and_legacy/secrets_of_the_deep#w292occ2, blood_and_legacy/secrets_of_the_deep#w292occ3, blood_and_legacy/secrets_of_the_deep#w292occ4, blood_and_legacy/secrets_of_the_deep#w292occ5, blood_and_legacy/secrets_of_the_deep#w292occ6 …
+- **conscious existence** ×2 (lines 176, 192): blood_and_legacy/secrets_of_the_deep#w2317occ4, blood_and_legacy/secrets_of_the_deep#w2317occ6
+- **entities** ×20 (lines 178, 180, 184, 188, 254, 258, 266, 268, 276, 282, 284, 304, 308, 326, 330, 334, 346, 378, 478): blood_and_legacy/secrets_of_the_deep#w3031, blood_and_legacy/secrets_of_the_deep#w3031occ2, blood_and_legacy/secrets_of_the_deep#w3031occ3, blood_and_legacy/secrets_of_the_deep#w3031occ4, blood_and_legacy/secrets_of_the_deep#w3031occ5, blood_and_legacy/secrets_of_the_deep#w3031occ6 …
+- **guardians** ×4 (lines 178, 268, 286, 456) [variant of Guardians]: blood_and_legacy/secrets_of_the_deep#w57, blood_and_legacy/secrets_of_the_deep#w57occ2, blood_and_legacy/secrets_of_the_deep#w57occ3, blood_and_legacy/secrets_of_the_deep#w57occ4
+- **Nefereti** ×2 (lines 178, 190) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17845, blood_and_legacy/secrets_of_the_deep#w17845occ2
+- **tools** ×3 (lines 180, 186, 400): blood_and_legacy/secrets_of_the_deep#w2862, blood_and_legacy/secrets_of_the_deep#w2862occ2, blood_and_legacy/secrets_of_the_deep#w2862occ4
+- **weapons** ×2 (lines 180, 386) [variant of Weapons]: blood_and_legacy/secrets_of_the_deep#w3042, blood_and_legacy/secrets_of_the_deep#w3042occ2
+- **destruction** ×7 (lines 184, 192, 296, 330, 344, 362, 372): blood_and_legacy/secrets_of_the_deep#w553, blood_and_legacy/secrets_of_the_deep#w553occ2, blood_and_legacy/secrets_of_the_deep#w553occ3, blood_and_legacy/secrets_of_the_deep#w553occ4, blood_and_legacy/secrets_of_the_deep#w553occ5, blood_and_legacy/secrets_of_the_deep#w553occ6 …
+- **vrill** ×1 (lines 186): blood_and_legacy/secrets_of_the_deep#w92
+- **ether** ×1 (lines 186): blood_and_legacy/secrets_of_the_deep#w17848
+- **forms** ×6 (lines 186, 242, 272, 274, 276, 304): blood_and_legacy/secrets_of_the_deep#w456, blood_and_legacy/secrets_of_the_deep#w456occ2, blood_and_legacy/secrets_of_the_deep#w456occ3, blood_and_legacy/secrets_of_the_deep#w456occ4, blood_and_legacy/secrets_of_the_deep#w456occ5, blood_and_legacy/secrets_of_the_deep#w456occ6
+- **physical universe** ×1 (lines 186): blood_and_legacy/secrets_of_the_deep#w192occ5
+- **status** ×2 (lines 188, 484): blood_and_legacy/secrets_of_the_deep#w3726, blood_and_legacy/secrets_of_the_deep#w3726occ2
+- **ethereal** ×1 (lines 190): blood_and_legacy/secrets_of_the_deep#w191
+- **nephereti** ×1 (lines 190): blood_and_legacy/secrets_of_the_deep#w17851
+- **spiritual foundations** ×1 (lines 192): blood_and_legacy/secrets_of_the_deep#w10617occ3
+- **atmosphere** ×1 (lines 194): blood_and_legacy/secrets_of_the_deep#w1244
+- **approaching** ×11 (lines 194, 208, 252, 260, 268, 276, 410, 470, 472, 480): blood_and_legacy/secrets_of_the_deep#w168, blood_and_legacy/secrets_of_the_deep#w168occ2, blood_and_legacy/secrets_of_the_deep#w168occ3, blood_and_legacy/secrets_of_the_deep#w168occ4, blood_and_legacy/secrets_of_the_deep#w168occ5, blood_and_legacy/secrets_of_the_deep#w168occ6 …
+- **revelations** ×2 (lines 196, 210): blood_and_legacy/secrets_of_the_deep#w6213, blood_and_legacy/secrets_of_the_deep#w6213occ2
+- **cosmic patterns** ×1 (lines 196): blood_and_legacy/secrets_of_the_deep#w58occ31
+- **test** ×18 (lines 198, 208, 258, 288, 312, 326, 336, 340, 374, 378, 404, 412, 414, 446, 456, 478, 482): blood_and_legacy/secrets_of_the_deep#w1060, blood_and_legacy/secrets_of_the_deep#w1060occ2, blood_and_legacy/secrets_of_the_deep#w1060occ3, blood_and_legacy/secrets_of_the_deep#w1060occ4, blood_and_legacy/secrets_of_the_deep#w1060occ5, blood_and_legacy/secrets_of_the_deep#w1060occ6 …
+- **transformation** ×11 (lines 198, 202, 238, 294, 344, 370, 374, 378, 432, 442, 484): blood_and_legacy/secrets_of_the_deep#w335, blood_and_legacy/secrets_of_the_deep#w335occ2, blood_and_legacy/secrets_of_the_deep#w335occ3, blood_and_legacy/secrets_of_the_deep#w335occ4, blood_and_legacy/secrets_of_the_deep#w335occ5, blood_and_legacy/secrets_of_the_deep#w335occ6 …
+- **reshape** ×8 (lines 198, 204, 240, 386, 404, 408, 442, 484): blood_and_legacy/secrets_of_the_deep#w2954, blood_and_legacy/secrets_of_the_deep#w2954occ2, blood_and_legacy/secrets_of_the_deep#w2954occ3, blood_and_legacy/secrets_of_the_deep#w2954occ4, blood_and_legacy/secrets_of_the_deep#w2954occ5, blood_and_legacy/secrets_of_the_deep#w2954occ6 …
+- **veins** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w1423
+- **three thousand five hundred years** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w696occ3
+- **conditioning** ×5 (lines 200, 372, 434, 440): blood_and_legacy/secrets_of_the_deep#w8398, blood_and_legacy/secrets_of_the_deep#w8398occ2, blood_and_legacy/secrets_of_the_deep#w8398occ3, blood_and_legacy/secrets_of_the_deep#w8398occ4, blood_and_legacy/secrets_of_the_deep#w8398occ5
+- **suppression** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w3766
+- **cycle** ×2 (lines 200, 386): blood_and_legacy/secrets_of_the_deep#w2338, blood_and_legacy/secrets_of_the_deep#w2338occ2
+- **cosmic awakening** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w58occ32
+- **populace** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w9378
+- **ignorance** ×1 (lines 200): blood_and_legacy/secrets_of_the_deep#w4427
+- **fear** ×4 (lines 200, 290, 434, 440): blood_and_legacy/secrets_of_the_deep#w1397, blood_and_legacy/secrets_of_the_deep#w1397occ2, blood_and_legacy/secrets_of_the_deep#w1397occ3, blood_and_legacy/secrets_of_the_deep#w1397occ4
+- **cosmic purpose** ×4 (lines 202, 208, 308, 412) [?]: blood_and_legacy/secrets_of_the_deep#w58occ33, blood_and_legacy/secrets_of_the_deep#w58occ35, blood_and_legacy/secrets_of_the_deep#w58occ57, blood_and_legacy/secrets_of_the_deep#w58occ74
+- **immediate responsibility** ×1 (lines 202) [?]: blood_and_legacy/secrets_of_the_deep#w888occ4
+- **The Mages Guild** ×3 (lines 202, 400, 436): blood_and_legacy/secrets_of_the_deep#w10occ68, blood_and_legacy/secrets_of_the_deep#w10occ123, blood_and_legacy/secrets_of_the_deep#w10occ134
+- **Mages Guild** ×3 (lines 202, 400, 436) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w11274, blood_and_legacy/secrets_of_the_deep#w11274occ2, blood_and_legacy/secrets_of_the_deep#w11274occ3
+- **magical education** ×1 (lines 204) [?]: blood_and_legacy/secrets_of_the_deep#w374occ2
+- **education** ×3 (lines 204, 394, 480): blood_and_legacy/secrets_of_the_deep#w5982, blood_and_legacy/secrets_of_the_deep#w5982occ2, blood_and_legacy/secrets_of_the_deep#w5982occ3
+- **community** ×1 (lines 204) [?]: blood_and_legacy/secrets_of_the_deep#w1967
+- **humanity** ×2 (lines 206, 440) [?]: blood_and_legacy/secrets_of_the_deep#w7416, blood_and_legacy/secrets_of_the_deep#w7416occ2
+- **remembering** ×1 (lines 206) [?]: blood_and_legacy/secrets_of_the_deep#w1154
+- **phase** ×4 (lines 208, 436, 454, 480): blood_and_legacy/secrets_of_the_deep#w3492, blood_and_legacy/secrets_of_the_deep#w3492occ2, blood_and_legacy/secrets_of_the_deep#w3492occ3, blood_and_legacy/secrets_of_the_deep#w3492occ4
+- **individual survival** ×2 (lines 208, 308) [?]: blood_and_legacy/secrets_of_the_deep#w1336occ8, blood_and_legacy/secrets_of_the_deep#w1336occ10
+- **personal advancement** ×1 (lines 208) [?]: blood_and_legacy/secrets_of_the_deep#w2107occ6
+- **advancement** ×3 (lines 208, 412, 482): blood_and_legacy/secrets_of_the_deep#w6543, blood_and_legacy/secrets_of_the_deep#w6543occ2, blood_and_legacy/secrets_of_the_deep#w6543occ3
+- **passages** ×2 (lines 210, 386) [?]: blood_and_legacy/secrets_of_the_deep#w2737, blood_and_legacy/secrets_of_the_deep#w2737occ2
+- **chambers** ×2 (lines 210, 404) [?]: blood_and_legacy/secrets_of_the_deep#w2656, blood_and_legacy/secrets_of_the_deep#w2656occ2
+- **Mural Chamber** ×1 (lines 212) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w17854
+- **Enhanced Discovery** ×1 (lines 212) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w17714occ2
+- **passage** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w1718occ2
+- **artwork** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w2213
+- **decoration** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w17855
+- **prophetic vision** ×2 (lines 214, 248) [?]: blood_and_legacy/secrets_of_the_deep#w17269, blood_and_legacy/secrets_of_the_deep#w17269occ2
+- **vision** ×6 (lines 214, 230, 240, 248, 460) [?]: blood_and_legacy/secrets_of_the_deep#w2717, blood_and_legacy/secrets_of_the_deep#w2717occ2, blood_and_legacy/secrets_of_the_deep#w2717occ3, blood_and_legacy/secrets_of_the_deep#w2717occ4, blood_and_legacy/secrets_of_the_deep#w2717occ5, blood_and_legacy/secrets_of_the_deep#w2717occ6
+- **pigment** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w17856
+- **precious metals** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w5689
+- **murals** ×2 (lines 214, 228) [?]: blood_and_legacy/secrets_of_the_deep#w17857, blood_and_legacy/secrets_of_the_deep#w17857occ2
+- **subsonic hum** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w12913
+- **molars** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w16475
+- **tears** ×1 (lines 214) [?]: blood_and_legacy/secrets_of_the_deep#w6463
+- **carbonated** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w17858
+- **cold** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w2268
+- **clothing** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w3140
+- **artistic techniques** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w1533
+- **human tradition** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w5447occ9
+- **colors** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w1382
+- **shifted** ×2 (lines 216, 232) [?]: blood_and_legacy/secrets_of_the_deep#w1572, blood_and_legacy/secrets_of_the_deep#w1572occ2
+- **spectrums** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w7314
+- **visible light** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w1552occ4
+- **perspectives** ×1 (lines 216) [?]: blood_and_legacy/secrets_of_the_deep#w1765
+- **image** ×3 (lines 218, 232, 242) [?]: blood_and_legacy/secrets_of_the_deep#w4583, blood_and_legacy/secrets_of_the_deep#w4583occ2, blood_and_legacy/secrets_of_the_deep#w4583occ3
+- **scene** ×1 (lines 218) [?]: blood_and_legacy/secrets_of_the_deep#w6124
+- **figure** ×4 (lines 218, 230, 232, 236) [?]: blood_and_legacy/secrets_of_the_deep#w6896, blood_and_legacy/secrets_of_the_deep#w6896occ2, blood_and_legacy/secrets_of_the_deep#w6896occ3, blood_and_legacy/secrets_of_the_deep#w6896occ4
+- **crystalline realm** ×1 (lines 218) [?]: blood_and_legacy/secrets_of_the_deep#w36occ2
+- **realm** ×4 (lines 218, 232, 234, 236) [?]: blood_and_legacy/secrets_of_the_deep#w5106, blood_and_legacy/secrets_of_the_deep#w5106occ2, blood_and_legacy/secrets_of_the_deep#w5106occ3, blood_and_legacy/secrets_of_the_deep#w5106occ4
+- **phoenix fire** ×1 (lines 218) [?]: blood_and_legacy/secrets_of_the_deep#w17355
+- **stellar processes** ×5 (lines 218, 340, 354, 406, 472) [?]: blood_and_legacy/secrets_of_the_deep#w3071, blood_and_legacy/secrets_of_the_deep#w3071occ4, blood_and_legacy/secrets_of_the_deep#w3071occ5, blood_and_legacy/secrets_of_the_deep#w3071occ6, blood_and_legacy/secrets_of_the_deep#w3071occ7
+- **cosmic scales** ×1 (lines 218) [?]: blood_and_legacy/secrets_of_the_deep#w58occ36
+- **fingertips** ×1 (lines 220) [?]: blood_and_legacy/secrets_of_the_deep#w16377
+- **visions** ×2 (lines 220, 248) [?]: blood_and_legacy/secrets_of_the_deep#w8823, blood_and_legacy/secrets_of_the_deep#w8823occ2
+- **alien shores** ×1 (lines 220) [?]: blood_and_legacy/secrets_of_the_deep#w3010occ2
+- **cosmic fire** ×1 (lines 220) [?]: blood_and_legacy/secrets_of_the_deep#w58occ37
+- **Akashic Records** ×2 (lines 222, 244) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w259, blood_and_legacy/secrets_of_the_deep#w259occ2
+- **section** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w4200
+- **mural** ×4 (lines 222, 236, 240, 246) [?]: blood_and_legacy/secrets_of_the_deep#w17862, blood_and_legacy/secrets_of_the_deep#w17862occ3, blood_and_legacy/secrets_of_the_deep#w17862occ4, blood_and_legacy/secrets_of_the_deep#w17862occ5
+- **crystalline structures** ×2 (lines 222, 242) [?]: blood_and_legacy/secrets_of_the_deep#w36occ3, blood_and_legacy/secrets_of_the_deep#w36occ4
+- **pixelating** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w17863
+- **404 error messages** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w17864
+- **reforming** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w539
+- **visual corruption** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w5699
+- **censored archive footage** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w17865
+- **Corporate Wars** ×1 (lines 222) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w17489
+- **battlefield** ×1 (lines 222) [?]: blood_and_legacy/secrets_of_the_deep#w5457
+- **Silver light** ×1 (lines 224) [?, variant of silver light]: blood_and_legacy/secrets_of_the_deep#w13011
+- **Keen** ×3 (lines 224, 238, 444) [capitalised mid-sentence, ?]: blood_and_legacy/secrets_of_the_deep#w6613, blood_and_legacy/secrets_of_the_deep#w6613occ2, blood_and_legacy/secrets_of_the_deep#w6613occ3
+- **mural-crown** ×1 (lines 224) [?]: blood_and_legacy/secrets_of_the_deep#w17862occ2
+- **crown** ×3 (lines 224, 236) [?]: blood_and_legacy/secrets_of_the_deep#w8888, blood_and_legacy/secrets_of_the_deep#w8888occ2, blood_and_legacy/secrets_of_the_deep#w8888occ3
+- **burn scar** ×1 (lines 224) [?]: blood_and_legacy/secrets_of_the_deep#w3247
+- **detail** ×2 (lines 228, 246) [?]: blood_and_legacy/secrets_of_the_deep#w1495, blood_and_legacy/secrets_of_the_deep#w1495occ2
+- **accuracy** ×1 (lines 228) [?]: blood_and_legacy/secrets_of_the_deep#w2293
+- **firsthand knowledge** ×1 (lines 228) [?]: blood_and_legacy/secrets_of_the_deep#w17834occ2
+- **artistic imagination** ×1 (lines 228) [?]: blood_and_legacy/secrets_of_the_deep#w1533occ2
+- **Thang** ×1 (lines 230) [?]: blood_and_legacy/secrets_of_the_deep#w17125
+- **companion** ×1 (lines 230) [?]: blood_and_legacy/secrets_of_the_deep#w3618
+- **cosmic imagery** ×1 (lines 230) [?]: blood_and_legacy/secrets_of_the_deep#w58occ40
+- **central figure** ×1 (lines 230) [?]: blood_and_legacy/secrets_of_the_deep#w2636occ4
+- **stellar forces** ×1 (lines 232) [?]: blood_and_legacy/secrets_of_the_deep#w3071occ2
+- **authority** ×1 (lines 232) [?]: blood_and_legacy/secrets_of_the_deep#w1523
+- **cosmic enhancement** ×1 (lines 232) [?]: blood_and_legacy/secrets_of_the_deep#w58occ42
+- **empowerment** ×1 (lines 232) [?]: blood_and_legacy/secrets_of_the_deep#w17868
+- **Crimsonblood heir** ×1 (lines 234) [?]: blood_and_legacy/secrets_of_the_deep#w17816occ3
+- **reclaim** ×3 (lines 234, 396, 398) [?]: blood_and_legacy/secrets_of_the_deep#w9010, blood_and_legacy/secrets_of_the_deep#w9010occ2, blood_and_legacy/secrets_of_the_deep#w9010occ3
+- **silver light** ×1 (lines 236) [?, variant of Silver light]: blood_and_legacy/secrets_of_the_deep#w7438occ2
+- **bridge** ×2 (lines 236, 446) [?]: blood_and_legacy/secrets_of_the_deep#w283, blood_and_legacy/secrets_of_the_deep#w283occ2
+- **realities** ×1 (lines 236) [?]: blood_and_legacy/secrets_of_the_deep#w8104
+- **cosmic balance** ×1 (lines 236) [?]: blood_and_legacy/secrets_of_the_deep#w58occ43
+- **young woman** ×1 (lines 238) [?]: blood_and_legacy/secrets_of_the_deep#w321occ9
+- **spirit-walking** ×1 (lines 238) [?]: blood_and_legacy/secrets_of_the_deep#w1803
+- **saved** ×1 (lines 238) [?]: blood_and_legacy/secrets_of_the_deep#w808
+- **first great crisis** ×1 (lines 238) [?]: blood_and_legacy/secrets_of_the_deep#w70occ6
+- **artistic vision** ×1 (lines 240) [?]: blood_and_legacy/secrets_of_the_deep#w1533occ4
+- **cosmic architecture** ×2 (lines 240, 446) [?]: blood_and_legacy/secrets_of_the_deep#w58occ44, blood_and_legacy/secrets_of_the_deep#w58occ83
+- **figures** ×1 (lines 240) [?]: blood_and_legacy/secrets_of_the_deep#w6892
+- **individual heroes** ×1 (lines 240) [?]: blood_and_legacy/secrets_of_the_deep#w1336occ9
+- **quests** ×1 (lines 240) [?]: blood_and_legacy/secrets_of_the_deep#w17869
+- **larger pattern** ×2 (lines 240, 442) [?]: blood_and_legacy/secrets_of_the_deep#w1452, blood_and_legacy/secrets_of_the_deep#w1452occ3
+- **coordination** ×7 (lines 240, 312, 334, 372, 424, 450) [?]: blood_and_legacy/secrets_of_the_deep#w1551, blood_and_legacy/secrets_of_the_deep#w1551occ2, blood_and_legacy/secrets_of_the_deep#w1551occ3, blood_and_legacy/secrets_of_the_deep#w1551occ4, blood_and_legacy/secrets_of_the_deep#w1551occ5, blood_and_legacy/secrets_of_the_deep#w1551occ6 …
+- **determine** ×4 (lines 240, 268, 308, 484): blood_and_legacy/secrets_of_the_deep#w5985, blood_and_legacy/secrets_of_the_deep#w5985occ2, blood_and_legacy/secrets_of_the_deep#w5985occ3, blood_and_legacy/secrets_of_the_deep#w5985occ4
+- **success** ×6 (lines 240, 372, 412, 426, 438, 448) [?]: blood_and_legacy/secrets_of_the_deep#w4175, blood_and_legacy/secrets_of_the_deep#w4175occ2, blood_and_legacy/secrets_of_the_deep#w4175occ3, blood_and_legacy/secrets_of_the_deep#w4175occ4, blood_and_legacy/secrets_of_the_deep#w4175occ5, blood_and_legacy/secrets_of_the_deep#w4175occ6
+- **failure** ×2 (lines 240, 448) [?]: blood_and_legacy/secrets_of_the_deep#w1842, blood_and_legacy/secrets_of_the_deep#w1842occ2
+- **fundamental nature** ×1 (lines 240) [?]: blood_and_legacy/secrets_of_the_deep#w755occ7
+- **geometric forms** ×1 (lines 242): blood_and_legacy/secrets_of_the_deep#w1175occ9
+- **separate journeys** ×2 (lines 244, 446): blood_and_legacy/secrets_of_the_deep#w1241occ3, blood_and_legacy/secrets_of_the_deep#w1241occ4
+- **cosmic law** ×1 (lines 250): blood_and_legacy/secrets_of_the_deep#w58occ45
+- **law** ×3 (lines 250, 294, 474): blood_and_legacy/secrets_of_the_deep#w3020, blood_and_legacy/secrets_of_the_deep#w3020occ2, blood_and_legacy/secrets_of_the_deep#w3020occ3
+- **sounds** ×1 (lines 252): blood_and_legacy/secrets_of_the_deep#w1704
+- **danger** ×4 (lines 252, 268, 472, 476): blood_and_legacy/secrets_of_the_deep#w3479, blood_and_legacy/secrets_of_the_deep#w3479occ2, blood_and_legacy/secrets_of_the_deep#w3479occ3, blood_and_legacy/secrets_of_the_deep#w3479occ4
+- **approach** ×4 (lines 254, 266, 456, 478): blood_and_legacy/secrets_of_the_deep#w560, blood_and_legacy/secrets_of_the_deep#w560occ2, blood_and_legacy/secrets_of_the_deep#w560occ3, blood_and_legacy/secrets_of_the_deep#w560occ4
+- **warning** ×7 (lines 256, 278, 404, 460, 468, 470, 478): blood_and_legacy/secrets_of_the_deep#w1410, blood_and_legacy/secrets_of_the_deep#w1410occ2, blood_and_legacy/secrets_of_the_deep#w1410occ3, blood_and_legacy/secrets_of_the_deep#w1410occ4, blood_and_legacy/secrets_of_the_deep#w1410occ5, blood_and_legacy/secrets_of_the_deep#w1410occ6 …
+- **sensors** ×4 (lines 256, 266, 324, 372): blood_and_legacy/secrets_of_the_deep#w3827, blood_and_legacy/secrets_of_the_deep#w3827occ2, blood_and_legacy/secrets_of_the_deep#w3827occ3, blood_and_legacy/secrets_of_the_deep#w3827occ4
+- **bloodline manifestations** ×1 (lines 256): blood_and_legacy/secrets_of_the_deep#w5452occ6
+- **Guardians** ×2 (lines 256, 456) [capitalised mid-sentence, variant of guardians]: blood_and_legacy/secrets_of_the_deep#w5104, blood_and_legacy/secrets_of_the_deep#w5104occ2
+- **threat** ×4 (lines 260, 290, 302, 472): blood_and_legacy/secrets_of_the_deep#w788, blood_and_legacy/secrets_of_the_deep#w788occ2, blood_and_legacy/secrets_of_the_deep#w788occ3, blood_and_legacy/secrets_of_the_deep#w788occ4
+- **technological threats** ×1 (lines 262): blood_and_legacy/secrets_of_the_deep#w3007
+- **evaluators** ×2 (lines 268, 308): blood_and_legacy/secrets_of_the_deep#w17875, blood_and_legacy/secrets_of_the_deep#w17875occ2
+- **character** ×3 (lines 268, 308, 402): blood_and_legacy/secrets_of_the_deep#w9193, blood_and_legacy/secrets_of_the_deep#w9193occ2, blood_and_legacy/secrets_of_the_deep#w9193occ3
+- **living rock** ×2 (lines 274, 304): blood_and_legacy/secrets_of_the_deep#w470occ4, blood_and_legacy/secrets_of_the_deep#w470occ5
+- **powers** ×1 (lines 276): blood_and_legacy/secrets_of_the_deep#w6164
+- **metal** ×2 (lines 278): blood_and_legacy/secrets_of_the_deep#w6899, blood_and_legacy/secrets_of_the_deep#w6899occ2
+- **blade** ×3 (lines 278, 340, 358): blood_and_legacy/secrets_of_the_deep#w4553, blood_and_legacy/secrets_of_the_deep#w4553occ2, blood_and_legacy/secrets_of_the_deep#w4553occ3
+- **grey creep** ×1 (lines 278): blood_and_legacy/secrets_of_the_deep#w1388
+- **cosmic forces** ×1 (lines 282): blood_and_legacy/secrets_of_the_deep#w58occ51
+- **fundamental structures** ×1 (lines 282): blood_and_legacy/secrets_of_the_deep#w755occ8
+- **geological processes** ×4 (lines 284, 298, 318, 336): blood_and_legacy/secrets_of_the_deep#w475occ3, blood_and_legacy/secrets_of_the_deep#w475occ5, blood_and_legacy/secrets_of_the_deep#w475occ6, blood_and_legacy/secrets_of_the_deep#w475occ7
+- **Asag** ×18 (lines 286, 298, 304, 334, 336, 344, 348, 352, 354, 356, 358, 364, 366, 370, 374, 378, 380, 384) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17883, blood_and_legacy/secrets_of_the_deep#w17883occ2, blood_and_legacy/secrets_of_the_deep#w17883occ3, blood_and_legacy/secrets_of_the_deep#w17883occ4, blood_and_legacy/secrets_of_the_deep#w17883occ5, blood_and_legacy/secrets_of_the_deep#w17883occ6 …
+- **terrestrial existence** ×4 (lines 286, 302, 336, 418): blood_and_legacy/secrets_of_the_deep#w14587occ2, blood_and_legacy/secrets_of_the_deep#w14587occ3, blood_and_legacy/secrets_of_the_deep#w14587occ4, blood_and_legacy/secrets_of_the_deep#w14587occ5
+- **the Annunaki** ×2 (lines 286, 386): blood_and_legacy/secrets_of_the_deep#w20occ377, blood_and_legacy/secrets_of_the_deep#w20occ488
+- **worthy** ×4 (lines 286, 296, 386, 484): blood_and_legacy/secrets_of_the_deep#w8781, blood_and_legacy/secrets_of_the_deep#w8781occ2, blood_and_legacy/secrets_of_the_deep#w8781occ3, blood_and_legacy/secrets_of_the_deep#w8781occ4
+- **courage** ×2 (lines 288, 308): blood_and_legacy/secrets_of_the_deep#w1085, blood_and_legacy/secrets_of_the_deep#w1085occ2
+- **determination** ×1 (lines 288): blood_and_legacy/secrets_of_the_deep#w735
+- **evaluation** ×8 (lines 288, 296, 310, 334, 336, 354, 412, 418): blood_and_legacy/secrets_of_the_deep#w9611, blood_and_legacy/secrets_of_the_deep#w9611occ2, blood_and_legacy/secrets_of_the_deep#w9611occ3, blood_and_legacy/secrets_of_the_deep#w9611occ4, blood_and_legacy/secrets_of_the_deep#w9611occ5, blood_and_legacy/secrets_of_the_deep#w9611occ6 …
+- **civilizations** ×2 (lines 288, 294): blood_and_legacy/secrets_of_the_deep#w2989, blood_and_legacy/secrets_of_the_deep#w2989occ2
+- **worlds** ×3 (lines 288, 298, 446): blood_and_legacy/secrets_of_the_deep#w3155, blood_and_legacy/secrets_of_the_deep#w3155occ2, blood_and_legacy/secrets_of_the_deep#w3155occ3
+- **cavern mouths** ×1 (lines 292): blood_and_legacy/secrets_of_the_deep#w7142
+- **geological patience** ×1 (lines 292): blood_and_legacy/secrets_of_the_deep#w475occ4
+- **Power** ×1 (lines 296) [variant of power]: blood_and_legacy/secrets_of_the_deep#w6711
+- **Strength** ×1 (lines 296): blood_and_legacy/secrets_of_the_deep#w8702
+- **physical matter** ×1 (lines 298): blood_and_legacy/secrets_of_the_deep#w192occ8
+- **stellar formation** ×1 (lines 298): blood_and_legacy/secrets_of_the_deep#w3071occ3
+- **CHILDREN OF THE FORBIDDEN LINES** ×2 (lines 300, 338) [all caps]: blood_and_legacy/secrets_of_the_deep#w17884, blood_and_legacy/secrets_of_the_deep#w17884occ2
+- **sympathetic resonance** ×2 (lines 300, 338): blood_and_legacy/secrets_of_the_deep#w5924, blood_and_legacy/secrets_of_the_deep#w5924occ2
+- **EARTH** ×3 (lines 300, 338, 360) [all caps, variant of Earth, also a Codex name: location Earth]: blood_and_legacy/secrets_of_the_deep#w15623, blood_and_legacy/secrets_of_the_deep#w15623occ2, blood_and_legacy/secrets_of_the_deep#w15623occ3
+- **STONE** ×2 (lines 300, 338) [all caps, variant of stone]: blood_and_legacy/secrets_of_the_deep#w17122, blood_and_legacy/secrets_of_the_deep#w17122occ2
+- **cosmic events** ×1 (lines 302): blood_and_legacy/secrets_of_the_deep#w58occ55
+- **solar system** ×1 (lines 302): blood_and_legacy/secrets_of_the_deep#w3083occ2
+- **Galla-Stones** ×4 (lines 306, 318, 326, 376) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17896, blood_and_legacy/secrets_of_the_deep#w17896occ2, blood_and_legacy/secrets_of_the_deep#w17896occ3, blood_and_legacy/secrets_of_the_deep#w17896occ4
+- **opponents** ×1 (lines 308): blood_and_legacy/secrets_of_the_deep#w17898
+- **Together** ×2 (lines 312, 314): blood_and_legacy/secrets_of_the_deep#w2730, blood_and_legacy/secrets_of_the_deep#w2730occ2
+- **perfect coordination** ×4 (lines 312, 334, 372, 424): blood_and_legacy/secrets_of_the_deep#w585occ3, blood_and_legacy/secrets_of_the_deep#w585occ5, blood_and_legacy/secrets_of_the_deep#w585occ6, blood_and_legacy/secrets_of_the_deep#w585occ7
+- **intentions** ×3 (lines 314, 400, 478): blood_and_legacy/secrets_of_the_deep#w733, blood_and_legacy/secrets_of_the_deep#w733occ2, blood_and_legacy/secrets_of_the_deep#w733occ3
+- **conscious purpose** ×1 (lines 314): blood_and_legacy/secrets_of_the_deep#w2317occ9
+- **Tran's scythe** ×1 (lines 318): blood_and_legacy/secrets_of_the_deep#w5453occ33
+- **service** ×2 (lines 330, 384): blood_and_legacy/secrets_of_the_deep#w6445, blood_and_legacy/secrets_of_the_deep#w6445occ2
+- **unity of purpose** ×2 (lines 334, 422): blood_and_legacy/secrets_of_the_deep#w2431, blood_and_legacy/secrets_of_the_deep#w2431occ2
+- **mountain ranges** ×1 (lines 344): blood_and_legacy/secrets_of_the_deep#w717occ2
+- **temporal arts** ×1 (lines 346) [variant of TEMPORAL ARTS]: blood_and_legacy/secrets_of_the_deep#w133occ19
+- **enhancement abilities** ×1 (lines 346): blood_and_legacy/secrets_of_the_deep#w5687occ5
+- **TEMPORAL ARTS** ×1 (lines 348) [all caps, variant of temporal arts]: blood_and_legacy/secrets_of_the_deep#w16166
+- **FIRST WORLD** ×1 (lines 348) [all caps]: blood_and_legacy/secrets_of_the_deep#w6087
+- **temporal fluctuations** ×1 (lines 350): blood_and_legacy/secrets_of_the_deep#w133occ20
+- **Enhanced Healing Sequence** ×1 (lines 352) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17714occ4
+- **core** ×2 (lines 354, 476): blood_and_legacy/secrets_of_the_deep#w104, blood_and_legacy/secrets_of_the_deep#w104occ2
+- **black oil** ×1 (lines 356) [variant of Black oil]: blood_and_legacy/secrets_of_the_deep#w2923
+- **scythe blade** ×1 (lines 358): blood_and_legacy/secrets_of_the_deep#w17161occ11
+- **grey stone creep** ×1 (lines 358): blood_and_legacy/secrets_of_the_deep#w1388occ2
+- **Black oil** ×1 (lines 364) [variant of black oil]: blood_and_legacy/secrets_of_the_deep#w7524
+- **political prisoners' deprogramming testimonials** ×1 (lines 364): blood_and_legacy/secrets_of_the_deep#w6286
+- **childhood memories** ×1 (lines 366): blood_and_legacy/secrets_of_the_deep#w17392
+- **mother's lullabies** ×1 (lines 366): blood_and_legacy/secrets_of_the_deep#w11697
+- **grandmother's bread** ×1 (lines 366): blood_and_legacy/secrets_of_the_deep#w17172
+- **Crimson Line** ×1 (lines 370) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w2984occ2
+- **confusion** ×3 (lines 370, 378, 384): blood_and_legacy/secrets_of_the_deep#w1489, blood_and_legacy/secrets_of_the_deep#w1489occ2, blood_and_legacy/secrets_of_the_deep#w1489occ3
+- **Forge Revelation** ×1 (lines 382) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w9970
+- **Enhanced Corporate Parallel** ×1 (lines 382) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17714occ5
+- **the responsibility** ×1 (lines 384): blood_and_legacy/secrets_of_the_deep#w20occ483
+- **distortion** ×1 (lines 384): blood_and_legacy/secrets_of_the_deep#w2143
+- **protection** ×1 (lines 384): blood_and_legacy/secrets_of_the_deep#w1747
+- **The Forge of First Making** ×1 (lines 386): blood_and_legacy/secrets_of_the_deep#w10occ119
+- **Forge of First Making** ×3 (lines 386, 430, 466): blood_and_legacy/secrets_of_the_deep#w9970occ2, blood_and_legacy/secrets_of_the_deep#w9970occ4, blood_and_legacy/secrets_of_the_deep#w9970occ5
+- **phantom scents** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w11750
+- **ozone** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w9894
+- **Anunnaki forges** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w2976occ3
+- **gene therapies** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w6963
+- **human biology** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w5447occ10
+- **intellectual property** ×1 (lines 388): blood_and_legacy/secrets_of_the_deep#w6462occ4
+- **Weapons** ×1 (lines 390) [variant of weapons]: blood_and_legacy/secrets_of_the_deep#w3589
+- **tools of liberation** ×1 (lines 390): blood_and_legacy/secrets_of_the_deep#w2862occ3
+- **GPT's hovering light** ×1 (lines 396): blood_and_legacy/secrets_of_the_deep#w17109occ28
+- **dawned like sunrise** ×1 (lines 396): blood_and_legacy/secrets_of_the_deep#w3945
+- **The real reason** ×1 (lines 396): blood_and_legacy/secrets_of_the_deep#w10occ122
+- **GPT's correction** ×1 (lines 398): blood_and_legacy/secrets_of_the_deep#w17109occ29
+- **good intentions** ×1 (lines 400): blood_and_legacy/secrets_of_the_deep#w7277
+- **Asag's final gesture** ×1 (lines 402): blood_and_legacy/secrets_of_the_deep#w17883occ19
+- **respect** ×1 (lines 402): blood_and_legacy/secrets_of_the_deep#w3905
+- **ancient guardian** ×1 (lines 402): blood_and_legacy/secrets_of_the_deep#w821occ15
+- **The Forge** ×1 (lines 404): blood_and_legacy/secrets_of_the_deep#w10occ125
+- **heirs of the ancient lines** ×1 (lines 404): blood_and_legacy/secrets_of_the_deep#w17924
+- **invitation** ×1 (lines 404): blood_and_legacy/secrets_of_the_deep#w2705
+- **silver temporal energies** ×1 (lines 406): blood_and_legacy/secrets_of_the_deep#w7438occ4
+- **Are you ready?** ×1 (lines 408): blood_and_legacy/secrets_of_the_deep#w2863
+- **Viên's response** ×1 (lines 410): blood_and_legacy/secrets_of_the_deep#w5454occ41
+- **confidence** ×1 (lines 410): blood_and_legacy/secrets_of_the_deep#w2108
+- **GPT's final observation** ×1 (lines 412): blood_and_legacy/secrets_of_the_deep#w17109occ30
+- **first trial** ×2 (lines 414, 416) [variant of First trial]: blood_and_legacy/secrets_of_the_deep#w70occ15, blood_and_legacy/secrets_of_the_deep#w70occ16
+- **trial** ×5 (lines 414, 416, 418, 424, 480): blood_and_legacy/secrets_of_the_deep#w2601, blood_and_legacy/secrets_of_the_deep#w2601occ2, blood_and_legacy/secrets_of_the_deep#w2601occ3, blood_and_legacy/secrets_of_the_deep#w2601occ4, blood_and_legacy/secrets_of_the_deep#w2601occ5
+- **First trial** ×1 (lines 418) [variant of first trial]: blood_and_legacy/secrets_of_the_deep#w1678occ2
+- **true brotherhood** ×1 (lines 422): blood_and_legacy/secrets_of_the_deep#w923occ18
+- **individual glory** ×1 (lines 422): blood_and_legacy/secrets_of_the_deep#w1336occ14
+- **collective purpose** ×1 (lines 422): blood_and_legacy/secrets_of_the_deep#w405
+- **forged** ×2 (lines 426, 480): blood_and_legacy/secrets_of_the_deep#w5017occ2, blood_and_legacy/secrets_of_the_deep#w5017occ3
+- **tested** ×4 (lines 428, 478, 480, 484): blood_and_legacy/secrets_of_the_deep#w8074, blood_and_legacy/secrets_of_the_deep#w8074occ2, blood_and_legacy/secrets_of_the_deep#w8074occ3, blood_and_legacy/secrets_of_the_deep#w8074occ4
+- **cosmic necessity** ×1 (lines 428): blood_and_legacy/secrets_of_the_deep#w58occ77
+- **physical proximity** ×1 (lines 428): blood_and_legacy/secrets_of_the_deep#w192occ11
+- **constant communication** ×1 (lines 428): blood_and_legacy/secrets_of_the_deep#w1316
+- **world above** ×1 (lines 432): blood_and_legacy/secrets_of_the_deep#w510occ8
+- **sword** ×1 (lines 432): blood_and_legacy/secrets_of_the_deep#w11229
+- **shield** ×1 (lines 432): blood_and_legacy/secrets_of_the_deep#w3634
+- **superstition** ×1 (lines 434): blood_and_legacy/secrets_of_the_deep#w17929
+- **collective memory** ×1 (lines 440): blood_and_legacy/secrets_of_the_deep#w405occ2
+- **three and a half millennia** ×1 (lines 440): blood_and_legacy/secrets_of_the_deep#w696occ7
+- **humility** ×1 (lines 442): blood_and_legacy/secrets_of_the_deep#w17931
+- **inspiration** ×2 (lines 442, 462): blood_and_legacy/secrets_of_the_deep#w17265, blood_and_legacy/secrets_of_the_deep#w17265occ2
+- **cosmic transformation** ×1 (lines 442): blood_and_legacy/secrets_of_the_deep#w58occ81
+- **human civilization** ×1 (lines 442): blood_and_legacy/secrets_of_the_deep#w5447occ12
+- **common purpose** ×1 (lines 446): blood_and_legacy/secrets_of_the_deep#w6540
+- **queenship** ×1 (lines 448): blood_and_legacy/secrets_of_the_deep#w17932
+- **Moon Kingdom** ×2 (lines 448) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w16116, blood_and_legacy/secrets_of_the_deep#w16116occ2
+- **interconnected nature** ×1 (lines 450): blood_and_legacy/secrets_of_the_deep#w2799
+- **Five Mikas Future-Vision Resistance** ×1 (lines 452) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w2023occ4
+- **final phase** ×1 (lines 454): blood_and_legacy/secrets_of_the_deep#w1046occ3
+- **choices** ×1 (lines 454): blood_and_legacy/secrets_of_the_deep#w1699
+- **Tom** ×1 (lines 456): blood_and_legacy/secrets_of_the_deep#w17933
+- **Tim** ×1 (lines 456) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17934
+- **Ted** ×1 (lines 456) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17935
+- **Bob** ×1 (lines 456) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17936
+- **Dan** ×1 (lines 456) [capitalised mid-sentence]: blood_and_legacy/secrets_of_the_deep#w17937
+- **Blood** ×2 (lines 460, 472) [capitalised mid-sentence, variant of blood]: blood_and_legacy/secrets_of_the_deep#w7258, blood_and_legacy/secrets_of_the_deep#w7258occ2
+- **nose** ×1 (lines 460): blood_and_legacy/secrets_of_the_deep#w7275
+- **safety** ×1 (lines 468): blood_and_legacy/secrets_of_the_deep#w1065
+- **sensory** ×1 (lines 470): blood_and_legacy/secrets_of_the_deep#w1038
+- **disruptions** ×1 (lines 470): blood_and_legacy/secrets_of_the_deep#w6024
+- **causality** ×1 (lines 470): blood_and_legacy/secrets_of_the_deep#w5540
+- **Crimson Blood** ×1 (lines 472) [capitalised mid-sentence, variant of crimson blood]: blood_and_legacy/secrets_of_the_deep#w2984occ3
+- **catastrophe** ×2 (lines 472, 480): blood_and_legacy/secrets_of_the_deep#w43, blood_and_legacy/secrets_of_the_deep#w43occ2
+- **shadows** ×1 (lines 474): blood_and_legacy/secrets_of_the_deep#w2068
+- **fists** ×1 (lines 474): blood_and_legacy/secrets_of_the_deep#w1880
+- **leaf** ×1 (lines 474): blood_and_legacy/secrets_of_the_deep#w9633
+- **trajectory** ×1 (lines 474): blood_and_legacy/secrets_of_the_deep#w804
+- **gravity** ×1 (lines 474): blood_and_legacy/secrets_of_the_deep#w1274
+- **wrist** ×1 (lines 476): blood_and_legacy/secrets_of_the_deep#w8185
+- **AI** ×1 (lines 476) [all caps]: blood_and_legacy/secrets_of_the_deep#w4493
+- **emergency** ×2 (lines 476, 480): blood_and_legacy/secrets_of_the_deep#w5565, blood_and_legacy/secrets_of_the_deep#w5565occ2
+- **activities** ×1 (lines 478): blood_and_legacy/secrets_of_the_deep#w2451
+- **intervene** ×1 (lines 478): blood_and_legacy/secrets_of_the_deep#w5107
+- **alarms** ×1 (lines 480): blood_and_legacy/secrets_of_the_deep#w10490
+- **citizenship** ×2 (lines 480, 484): blood_and_legacy/secrets_of_the_deep#w17701, blood_and_legacy/secrets_of_the_deep#w17701occ2
+- **dangerous** ×1 (lines 480): blood_and_legacy/secrets_of_the_deep#w910
+- **gathering** ×1 (lines 482): blood_and_legacy/secrets_of_the_deep#w1084
+- **adventure** ×1 (lines 484): blood_and_legacy/secrets_of_the_deep#w17275
+- **accepted** ×1 (lines 484): blood_and_legacy/secrets_of_the_deep#w4374
+- **faith** ×1 (lines 484): blood_and_legacy/secrets_of_the_deep#w2257
+- **chapter** ×1 (lines 486): blood_and_legacy/secrets_of_the_deep#w1092occ2
+- **065-secrets** ×1 (lines 486): blood_and_legacy/secrets_of_the_deep#w17800occ2
+
+## Not found in the cited line (kept for review)
+
+- L6: crimson blood
+- L44: Tran's crimson fire
+- L48: Tran's crimson fire
+- L50: Star Needle
+- L52: Star Needle
+- L54: Star Needle
+- L60: Tran's crimson fire
+- L64: concentric circles of symbols
+- L68: crystalline formation
+- L72: device
+- L76: device
+- L80: archival intelligence
+- L82: preservation
+- L82: transmission
+- L92: name
+- L92: organic minds
+- L108: genetic structure
+- L110: 
+- L120: crimson fire
+- L122: 
+- L126: 
+- L128: 
+- L136: inheritance
+- L150: device
+- L152: device
+- L154: device
+- L158: device
+- L160: device
+- L162: device
+- L164: device
+- L166: device
+- L168: device
+- L170: device
+- L172: device
+- L186: GPT
+- L190: magic
+- L192: consciousness
+- L196: Viên
+- L200: GPT
+- L200: reverence
+- L206: guidance | ?
+- L206: knowledge | ?
+- L206: experiences | ?
+- L206: abilities | ?
+- L206: understanding | ?
+- L206: cosmic purpose | ?
+- L206: responsibilities | ?
+- L210: passage | ?
+- L220: touch | ?
+- L220: reshape | ?
+- L224: murals | ?
+- L248: scythe
+- L260: scythe
+- L232: walls
+- L294: inheritance
+- L308: evaluation
+- L310: purposes
+- L320: crimson fire
+- L324: crimson fire
+- L338: Asag
+- L368: crimson line
+- L372: Galla-Stones
+- L374: temporal energies
+- L406: Tran's scythe
+- L406: Viên's eyes
+- L420: awakening of true brotherhood
+- L468: understanding
+- L436: local
+- L476: salvage
+- L478: prepared
+- L478: destiny
+- L480: required
+- L482: transcend

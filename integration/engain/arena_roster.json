@@ -1,0 +1,124 @@
+{
+  "PLACEHOLDER": "Every number in this file is a TEST-ONLY PLACEHOLDER for the gameplay arena. None is an approved gameplay value. A value the character's Codex profile declares wins over the placeholder here.",
+  "scene_id": "scene.gameplay_arena",
+  "title": "Gameplay arena (test only)",
+  "basic_attack": {
+    "command": "combat/damage",
+    "action_id": "action.basic_attack"
+  },
+  "player": {
+    "codex_record": "Geralt",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "placeholder": {
+      "health": 30,
+      "max_health": 30,
+      "resources": {
+        "resource.stamina": {
+          "current": 10,
+          "max": 10
+        },
+        "resource.mp": {
+          "current": 10,
+          "max": 10
+        }
+      },
+      "attributes": {
+        "STR": 10,
+        "AGI": 10,
+        "CON": 10,
+        "PER": 10,
+        "INT": 10,
+        "WIL": 10,
+        "END": 10
+      },
+      "abilities": {
+        "action.basic_attack": {
+          "kind": "physical",
+          "power": 5
+        }
+      }
+    }
+  },
+  "enemies": [
+    {
+      "entity_id": "arena.enemy.a",
+      "name": "Enemy A",
+      "position": [
+        -3,
+        0,
+        -6
+      ],
+      "placeholder": {
+        "health": 20,
+        "max_health": 20,
+        "resources": {
+          "resource.stamina": {
+            "current": 10,
+            "max": 10
+          },
+          "resource.mp": {
+            "current": 5,
+            "max": 5
+          }
+        },
+        "attributes": {
+          "STR": 10,
+          "AGI": 10,
+          "CON": 10,
+          "PER": 10,
+          "INT": 10,
+          "WIL": 10,
+          "END": 10
+        },
+        "abilities": {
+          "action.basic_attack": {
+            "kind": "physical",
+            "power": 5
+          }
+        }
+      }
+    },
+    {
+      "entity_id": "arena.enemy.b",
+      "name": "Enemy B",
+      "position": [
+        3,
+        0,
+        -6
+      ],
+      "placeholder": {
+        "health": 20,
+        "max_health": 20,
+        "resources": {
+          "resource.stamina": {
+            "current": 10,
+            "max": 10
+          },
+          "resource.mp": {
+            "current": 5,
+            "max": 5
+          }
+        },
+        "attributes": {
+          "STR": 10,
+          "AGI": 10,
+          "CON": 10,
+          "PER": 10,
+          "INT": 10,
+          "WIL": 10,
+          "END": 10
+        },
+        "abilities": {
+          "action.basic_attack": {
+            "kind": "physical",
+            "power": 5
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+---
+chapter_number: '054'
+chapter: bureaucratic_debt/tue_lunar_spire
+index_kind: objects
+source: book_09_bureaucratic_debt/054_tue_lunar_spire.md
+source_sha256: cd5ec688d3e5efabfeb399270a7cb236fb821a4150401423e890beb88315b0e6
+index_basis: identification only
+ids: temporary (unofficial Lexicon ledger)
+tags:
+- codex/index
+---
+
+# Objects · bureaucratic_debt/tue_lunar_spire
+
+Identification only: every object the text mentions, as worded. No owner, value, rank or approval.
+Count is information, not priority. `?` = the model was unsure; kept for review.
+
+- **repurposed Anunnaki skiff** ×1 (lines 12): bureaucratic_debt/tue_lunar_spire#w4532
+- **The asteroid field** ×2 (lines 14, 198): bureaucratic_debt/tue_lunar_spire#w10occ2, bureaucratic_debt/tue_lunar_spire#w10occ36
+- **causality** ×3 (lines 14, 78, 130): bureaucratic_debt/tue_lunar_spire#w5540, bureaucratic_debt/tue_lunar_spire#w5540occ2, bureaucratic_debt/tue_lunar_spire#w5540occ3
+- **time** ×13 (lines 14, 54, 62, 86, 96, 112, 157, 240, 244, 252, 254, 292): bureaucratic_debt/tue_lunar_spire#w328, bureaucratic_debt/tue_lunar_spire#w328occ2, bureaucratic_debt/tue_lunar_spire#w328occ3, bureaucratic_debt/tue_lunar_spire#w328occ4, bureaucratic_debt/tue_lunar_spire#w328occ5, bureaucratic_debt/tue_lunar_spire#w328occ6 …
+- **Geralt** ×29 (lines 16, 40, 48, 52, 54, 60, 68, 80, 84, 88, 104, 144, 157, 161, 171, 175, 183, 204, 218, 232, 236, 244, 250, 268, 270, 276, 284, 292, 294) [capitalised mid-sentence, also a Codex name: character Geralt]: bureaucratic_debt/tue_lunar_spire#w6822, bureaucratic_debt/tue_lunar_spire#w6822occ2, bureaucratic_debt/tue_lunar_spire#w6822occ3, bureaucratic_debt/tue_lunar_spire#w6822occ4, bureaucratic_debt/tue_lunar_spire#w6822occ5, bureaucratic_debt/tue_lunar_spire#w6822occ6 …
+- **cold bulkhead** ×1 (lines 16): bureaucratic_debt/tue_lunar_spire#w2268
+- **the Dragon Mail** ×5 (lines 16, 175, 220, 236, 294): bureaucratic_debt/tue_lunar_spire#w20occ6, bureaucratic_debt/tue_lunar_spire#w20occ109, bureaucratic_debt/tue_lunar_spire#w20occ151, bureaucratic_debt/tue_lunar_spire#w20occ157, bureaucratic_debt/tue_lunar_spire#w20occ168
+- **Dragon Mail** ×8 (lines 16, 175, 204, 220, 236, 242, 282, 294) [capitalised mid-sentence]: bureaucratic_debt/tue_lunar_spire#w4535, bureaucratic_debt/tue_lunar_spire#w4535occ2, bureaucratic_debt/tue_lunar_spire#w4535occ3, bureaucratic_debt/tue_lunar_spire#w4535occ4, bureaucratic_debt/tue_lunar_spire#w4535occ5, bureaucratic_debt/tue_lunar_spire#w4535occ6 …
+- **Kyh** ×12 (lines 18, 28, 44, 56, 60, 66, 148, 171, 214, 276, 280, 288) [capitalised mid-sentence]: bureaucratic_debt/tue_lunar_spire#w15603, bureaucratic_debt/tue_lunar_spire#w15603occ2, bureaucratic_debt/tue_lunar_spire#w15603occ3, bureaucratic_debt/tue_lunar_spire#w15603occ4, bureaucratic_debt/tue_lunar_spire#w15603occ5, bureaucratic_debt/tue_lunar_spire#w15603occ6 …
+- **Oreck** ×7 (lines 20, 46, 52, 56, 148, 163, 210) [capitalised mid-sentence, also a Codex name: character Oreck]: bureaucratic_debt/tue_lunar_spire#w8879, bureaucratic_debt/tue_lunar_spire#w8879occ2, bureaucratic_debt/tue_lunar_spire#w8879occ3, bureaucratic_debt/tue_lunar_spire#w8879occ4, bureaucratic_debt/tue_lunar_spire#w8879occ6, bureaucratic_debt/tue_lunar_spire#w8879occ7 …
+- **the Spire** ×4 (lines 20, 183, 202, 220): bureaucratic_debt/tue_lunar_spire#w20occ9, bureaucratic_debt/tue_lunar_spire#w20occ119, bureaucratic_debt/tue_lunar_spire#w20occ136, bureaucratic_debt/tue_lunar_spire#w20occ152
+- **Moon** ×8 (lines 24, 30, 60, 163, 234, 252, 270, 282) [capitalised mid-sentence]: bureaucratic_debt/tue_lunar_spire#w16116, bureaucratic_debt/tue_lunar_spire#w16116occ2, bureaucratic_debt/tue_lunar_spire#w16116occ3, bureaucratic_debt/tue_lunar_spire#w16116occ4, bureaucratic_debt/tue_lunar_spire#w16116occ5, bureaucratic_debt/tue_lunar_spire#w16116occ6 …
+- **Sea of Serenity** ×1 (lines 26): bureaucratic_debt/tue_lunar_spire#w10597
+- **standing stone** ×1 (lines 28): bureaucratic_debt/tue_lunar_spire#w1529
+- **MAGES' GUILD** ×1 (lines 34) [all caps, variant of Mages' Guild]: bureaucratic_debt/tue_lunar_spire#w16122
+- **stone circle** ×1 (lines 36): bureaucratic_debt/tue_lunar_spire#w340occ4
+- **dragon-scale armor** ×1 (lines 40): bureaucratic_debt/tue_lunar_spire#w9129
+- **armor** ×5 (lines 40, 74, 88, 183, 240): bureaucratic_debt/tue_lunar_spire#w7457, bureaucratic_debt/tue_lunar_spire#w7457occ2, bureaucratic_debt/tue_lunar_spire#w7457occ3, bureaucratic_debt/tue_lunar_spire#w7457occ4, bureaucratic_debt/tue_lunar_spire#w7457occ5
+- **eyes** ×9 (lines 40, 46, 80, 132, 216, 218, 234, 256, 280): bureaucratic_debt/tue_lunar_spire#w1180, bureaucratic_debt/tue_lunar_spire#w1180occ2, bureaucratic_debt/tue_lunar_spire#w1180occ3, bureaucratic_debt/tue_lunar_spire#w1180occ4, bureaucratic_debt/tue_lunar_spire#w1180occ5, bureaucratic_debt/tue_lunar_spire#w1180occ6 …
+- **perception** ×2 (lines 40, 98): bureaucratic_debt/tue_lunar_spire#w3112, bureaucratic_debt/tue_lunar_spire#w3112occ2
+- **his form** ×2 (lines 56, 132): bureaucratic_debt/tue_lunar_spire#w136occ10, bureaucratic_debt/tue_lunar_spire#w136occ20
+- **a story** ×3 (lines 56, 218, 224): bureaucratic_debt/tue_lunar_spire#w27occ28, bureaucratic_debt/tue_lunar_spire#w27occ136, bureaucratic_debt/tue_lunar_spire#w27occ140
+- **spiral staircase** ×1 (lines 62): bureaucratic_debt/tue_lunar_spire#w1906
+- **nebula** ×1 (lines 62): bureaucratic_debt/tue_lunar_spire#w4477
+- **Luminescent orbs** ×1 (lines 62): bureaucratic_debt/tue_lunar_spire#w3751
+- **Mages' Guild** ×1 (lines 64) [capitalised mid-sentence, variant of MAGES' GUILD]: bureaucratic_debt/tue_lunar_spire#w11274
+- **Archive of Unlight** ×1 (lines 66): bureaucratic_debt/tue_lunar_spire#w16138
+- **A sphere of muted gold** ×1 (lines 78): bureaucratic_debt/tue_lunar_spire#w233occ7
+- **the past** ×1 (lines 78): bureaucratic_debt/tue_lunar_spire#w20occ46
+- **potential futures** ×1 (lines 78): bureaucratic_debt/tue_lunar_spire#w40
+- **translucent layers of vellum** ×1 (lines 78): bureaucratic_debt/tue_lunar_spire#w1225
+- **Her scales** ×1 (lines 80): bureaucratic_debt/tue_lunar_spire#w74occ2
+- **chroniton feedback** ×1 (lines 80): bureaucratic_debt/tue_lunar_spire#w10964
+- **Vek'tar** ×2 (lines 80, 84): bureaucratic_debt/tue_lunar_spire#w15378, bureaucratic_debt/tue_lunar_spire#w15378occ2
+- **Applicator's spark** ×1 (lines 88): bureaucratic_debt/tue_lunar_spire#w7907
+- **human fatigue** ×1 (lines 88): bureaucratic_debt/tue_lunar_spire#w5447occ2
+- **ACT 4: THE TRAINING — LEVEL III & IV** ×1 (lines 92) [all caps]: bureaucratic_debt/tue_lunar_spire#w13674occ4
+- **LEVEL III: CAUSAL INERTIA CONTROL** ×1 (lines 94) [all caps]: bureaucratic_debt/tue_lunar_spire#w16059occ2
+- **Kaelen's training** ×2 (lines 98, 208): bureaucratic_debt/tue_lunar_spire#w10929occ2, bureaucratic_debt/tue_lunar_spire#w10929occ7
+- **the Nexus** ×3 (lines 100, 122, 144) [variant of The Nexus]: bureaucratic_debt/tue_lunar_spire#w20occ55, bureaucratic_debt/tue_lunar_spire#w20occ68, bureaucratic_debt/tue_lunar_spire#w20occ79
+- **a micro-history** ×1 (lines 100): bureaucratic_debt/tue_lunar_spire#w27occ57
+- **a single leaf** ×1 (lines 100): bureaucratic_debt/tue_lunar_spire#w27occ58
+- **a tree** ×1 (lines 100): bureaucratic_debt/tue_lunar_spire#w27occ59
+- **a forgotten forest** ×1 (lines 100): bureaucratic_debt/tue_lunar_spire#w27occ60
+- **a forest floor** ×1 (lines 100): bureaucratic_debt/tue_lunar_spire#w27occ61
+- **an event** ×1 (lines 102): bureaucratic_debt/tue_lunar_spire#w1138occ7
+- **a massive, thrumming cable** ×1 (lines 108): bureaucratic_debt/tue_lunar_spire#w27occ63
+- **brilliant blue force** ×1 (lines 108): bureaucratic_debt/tue_lunar_spire#w7434
+- **Causal Inertia Control** ×1 (lines 110): bureaucratic_debt/tue_lunar_spire#w16161
+- **the art of assigning this weight** ×1 (lines 110): bureaucratic_debt/tue_lunar_spire#w20occ59
+- **This shall stand** ×1 (lines 110): bureaucratic_debt/tue_lunar_spire#w1999occ6
+- **This may bend** ×1 (lines 110): bureaucratic_debt/tue_lunar_spire#w1999occ7
+- **This ripple** ×1 (lines 110): bureaucratic_debt/tue_lunar_spire#w1999occ8
+- **the death of a star** ×1 (lines 112): bureaucratic_debt/tue_lunar_spire#w20occ61
+- **a whispered secret between lovers** ×1 (lines 112): bureaucratic_debt/tue_lunar_spire#w27occ65
+- **a single altered choice** ×1 (lines 112): bureaucratic_debt/tue_lunar_spire#w27occ66
+- **the decision of a hunter to spare a wolf** ×1 (lines 112): bureaucratic_debt/tue_lunar_spire#w20occ64
+- **a phantom ache** ×1 (lines 112): bureaucratic_debt/tue_lunar_spire#w27occ69
+- **friends** ×2 (lines 114, 210): bureaucratic_debt/tue_lunar_spire#w4080, bureaucratic_debt/tue_lunar_spire#w4080occ2
+- **nodes** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w5201
+- **a vast, fragile network** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w27occ70
+- **Sythara's song** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w14907
+- **a stabilizing harmonic frequency** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w27occ71
+- **Oreck's loyalty** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w8879occ5
+- **a critical, stable variable** ×1 (lines 114): bureaucratic_debt/tue_lunar_spire#w27occ72
+- **Keepers** ×1 (lines 116) [capitalised mid-sentence]: bureaucratic_debt/tue_lunar_spire#w46
+- **humanity** ×1 (lines 116): bureaucratic_debt/tue_lunar_spire#w7416
+- **a ghost** ×3 (lines 116, 136, 157): bureaucratic_debt/tue_lunar_spire#w27occ73, bureaucratic_debt/tue_lunar_spire#w27occ81, bureaucratic_debt/tue_lunar_spire#w27occ95
+- **LEVEL IV: TEMPORAL SUPERPOSITION** ×1 (lines 118) [all caps]: bureaucratic_debt/tue_lunar_spire#w16059occ3
+- **multiple outcomes** ×1 (lines 120): bureaucratic_debt/tue_lunar_spire#w1860
+- **choose later** ×1 (lines 120): bureaucratic_debt/tue_lunar_spire#w916
+- **a recording** ×1 (lines 122): bureaucratic_debt/tue_lunar_spire#w27occ74
+- **a fragment of history** ×1 (lines 122): bureaucratic_debt/tue_lunar_spire#w27occ75
+- **a fly in amber** ×1 (lines 122): bureaucratic_debt/tue_lunar_spire#w27occ76
+- **The recording** ×2 (lines 126, 138): bureaucratic_debt/tue_lunar_spire#w10occ21, bureaucratic_debt/tue_lunar_spire#w10occ23
+- **a nexus point** ×1 (lines 126): bureaucratic_debt/tue_lunar_spire#w27occ77
+- **a decision** ×1 (lines 126): bureaucratic_debt/tue_lunar_spire#w27occ78
+- **an entire world** ×1 (lines 126): bureaucratic_debt/tue_lunar_spire#w1138occ10
+- **a perfect solution** ×1 (lines 130): bureaucratic_debt/tue_lunar_spire#w27occ79
+- **flicker** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w2252
+- **His body** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w3129occ4
+- **multiple states** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w1860occ2
+- **His voice** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w3129occ5
+- **ten different sentences** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w1951occ2
+- **His eyes** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w3129occ6
+- **ten different skies** ×1 (lines 132): bureaucratic_debt/tue_lunar_spire#w1951occ3
+- **a probability distribution** ×1 (lines 136): bureaucratic_debt/tue_lunar_spire#w27occ82
+- **a quantum smear** ×1 (lines 136): bureaucratic_debt/tue_lunar_spire#w27occ83
+- **Superposition** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w16173
+- **procrastination** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w16174
+- **wisdom** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w3432
+- **cowardice** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w5532
+- **a consciousness** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w27occ85
+- **the weight of a single, irrevocable choice** ×1 (lines 140): bureaucratic_debt/tue_lunar_spire#w20occ76
+- **Enheduanna's core** ×1 (lines 147): bureaucratic_debt/tue_lunar_spire#w15973
+- **wilderness** ×1 (lines 148): bureaucratic_debt/tue_lunar_spire#w10749
+- **the galaxy** ×1 (lines 148): bureaucratic_debt/tue_lunar_spire#w20occ84
+- **the dark** ×1 (lines 151): bureaucratic_debt/tue_lunar_spire#w20occ87
+- **ENOUGH.** ×1 (lines 153) [all caps]: bureaucratic_debt/tue_lunar_spire#w5302
+- **the superposition** ×1 (lines 155): bureaucratic_debt/tue_lunar_spire#w20occ88
+- **the river of time** ×1 (lines 157): bureaucratic_debt/tue_lunar_spire#w20occ92
+- **The Nexus** ×1 (lines 161) [variant of the Nexus]: bureaucratic_debt/tue_lunar_spire#w10occ28
+- **ACT 5: THE LIBRARY OF LIVING MEMORY** ×1 (lines 167) [all caps]: bureaucratic_debt/tue_lunar_spire#w13674occ5
+- **the Fracture Nexus** ×1 (lines 169): bureaucratic_debt/tue_lunar_spire#w20occ99
+- **the library** ×3 (lines 173, 214, 276) [variant of The library]: bureaucratic_debt/tue_lunar_spire#w20occ102, bureaucratic_debt/tue_lunar_spire#w20occ148, bureaucratic_debt/tue_lunar_spire#w20occ162
+- **the guild's archivist** ×1 (lines 177): bureaucratic_debt/tue_lunar_spire#w20occ112
+- **The Akashic Records** ×1 (lines 179): bureaucratic_debt/tue_lunar_spire#w10occ31
+- **the Spire on the Shattered Mind** ×1 (lines 186): bureaucratic_debt/tue_lunar_spire#w20occ124
+- **The library** ×1 (lines 188) [variant of the library]: bureaucratic_debt/tue_lunar_spire#w10occ32
+- **The shelves** ×1 (lines 190): bureaucratic_debt/tue_lunar_spire#w10occ33
+- **CONCEPT: THE SPIRE NETWORK.** ×1 (lines 192) [all caps]: bureaucratic_debt/tue_lunar_spire#w16202
+- **The Spires** ×1 (lines 194): bureaucratic_debt/tue_lunar_spire#w10occ34
+- **IMPRINT: THE SHATTERED MIND.** ×1 (lines 196) [all caps]: bureaucratic_debt/tue_lunar_spire#w16204
+- **REVELATION: THE QUEEN'S WORK.** ×1 (lines 200) [all caps]: bureaucratic_debt/tue_lunar_spire#w14864
+- **Anchor.** ×1 (lines 206): bureaucratic_debt/tue_lunar_spire#w11030occ2
+- **The silver sea** ×2 (lines 214, 230): bureaucratic_debt/tue_lunar_spire#w10occ40, bureaucratic_debt/tue_lunar_spire#w10occ42
+- **the Raw Narrative** ×1 (lines 216): bureaucratic_debt/tue_lunar_spire#w20occ150
+- **THE SEED OF STARS** ×1 (lines 228) [all caps]: bureaucratic_debt/tue_lunar_spire#w5472occ9
+- **luminous skin** ×1 (lines 234): bureaucratic_debt/tue_lunar_spire#w4545
+- **The Records** ×1 (lines 244): bureaucratic_debt/tue_lunar_spire#w10occ46
+- **a crystal sphere** ×1 (lines 246): bureaucratic_debt/tue_lunar_spire#w27occ144
+- **A seed** ×1 (lines 252): bureaucratic_debt/tue_lunar_spire#w233occ11
+- **A promise** ×1 (lines 252): bureaucratic_debt/tue_lunar_spire#w233occ12
+- **A beginning** ×1 (lines 252): bureaucratic_debt/tue_lunar_spire#w233occ13
+- **an heir** ×1 (lines 256): bureaucratic_debt/tue_lunar_spire#w1138occ13
+- **The Moon Kingdom** ×1 (lines 270): bureaucratic_debt/tue_lunar_spire#w10occ48
+- **The Moon Queen's final gift** ×1 (lines 282): bureaucratic_debt/tue_lunar_spire#w10occ51
+- **The seed of what must come** ×1 (lines 282): bureaucratic_debt/tue_lunar_spire#w10occ52
+- **a future** ×1 (lines 290): bureaucratic_debt/tue_lunar_spire#w27occ148
+- **prophecy** ×1 (lines 292): bureaucratic_debt/tue_lunar_spire#w9708
+
+## Not found in the cited line (kept for review)
+
+- L14: Dragon Mail
+- L18: Dragon Mail
+- L20: Void Jump
+- L22: Moon
+- L30: standing stone
+- L32: Sea of Serenity
+- L42: dragon-scale armor
+- L44: Mages' Guild
+- L46: Mages' Guild
+- L48: Mages' Guild
+- L50: Mages' Guild
+- L52: Mages' Guild
+- L54: Mages' Guild
+- L56: Mages' Guild
+- L58: Mages' Guild
+- L60: Mages' Guild
+- L68: Mages' Guild
+- L70: Mages' Guild
+- L72: Fracture Nexus
+- L78: the present
+- L80: a battle
+- L80: a peace treaty
+- L80: a child
+- L80: a star
+- L80: a love
+- L80: shimmering threads of causality
+- L82: an Arcturian woman
+- L80: her eye
+- L86: Vek'tar
+- L102: a fall
+- L104: a thread
+- L106: a star
+- L108: a thread
+- L110: a cartographer of consequence
+- L110: a soul
+- L112: a minor tremor
+- L124: The Witness
+- L128: a world saved through brutal war
+- L128: a world lost to peaceful surrender
+- L128: a world preserved through calculated sacrifice
+- L128: a world saved through miraculous intervention
+- L134: his consciousness
+- L134: timelines
+- L134: a single, irrevocable choice
+- L136: a consciousness
+- L136: a single entity
+- L142: consciousness
+- L146: a blade of temporal energy
+- L159: 
+- L163: the Moon
+- L165: 
+- L171: the Guild's main library
+- L181: the Akashic Records
+- L185: the Shattered Mind
+- L202: the Queen
+- L204: the Spire
+- L214: Dragon Mail
+- L218: the Spire
+- L222: temporal discipline
+- L226: 
+- L232: the Moon Queen
+- L234: Moon Kingdom
+- L238: Dragon Mail
+- L240: Dragon Mail
+- L248: a seed
+- L248: a promise
+- L248: a beginning
+- L250: a sphere
+- L254: a sphere
+- L258: a sphere
+- L260: a sphere
+- L262: a sphere
+- L264: a kiss
+- L264: a seal
+- L264: a promise
+- L266: a sphere
+- L268: a sphere
+- L272: 
+- L274: 
+- L278: a sphere
+- L280: Dragon Mail
+- L284: a sphere
+- L286: a sphere
+- L288: a sphere
+- L296: a countdown
